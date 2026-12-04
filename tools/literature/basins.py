@@ -22,7 +22,7 @@ NEW_BASINS = [
  ('in-western-ghats', 'India: west-flowing rivers of Kerala and coastal Karnataka', 'Kerala & Karnataka', 'South Asia', ['India'], [76.4, 10.0], 'Short Western Ghats rivers, the Vembanad lake catchment and associated estuaries.'),
  ('in-other', 'India (other rivers and national scope)', 'India other', 'South Asia', ['India'], [78.8, 19.5], 'Peninsular and Rajasthan rivers, and studies covering several Indian basins or the whole country.'),
  ('lk-rivers', 'Sri Lanka rivers', 'Sri Lanka', 'South Asia', ['Sri Lanka'], [80.6, 7.4], 'Kelani, Nilwala, Maha Oya, Deduru Oya, Mahaweli and other Sri Lankan rivers.'),
- ('ir-rivers', 'Iran rivers', 'Iran', 'West Asia', ['Iran'], [50.5, 35.5], 'Rivers of the Lake Urmia and Caspian basins.'),
+ ('ir-rivers', 'Iran rivers', 'Iran', 'West Asia', ['Iran'], [50.5, 35.5], 'Rivers of the Lake Urmia, Caspian and Persian Gulf basins.'),
  ('tr-rivers', 'Türkiye rivers', 'Türkiye', 'West Asia', ['Turkey'], [32.5, 40.6], 'Sakarya, Harşit and other Turkish rivers.'),
  ('rhone', 'Rhône and French Alpine rivers', 'Rhône', 'Europe', ['France', 'Switzerland'], [5.0, 44.9], 'Rhône and its Alpine tributaries (Drôme, Arve, Giffre and others).'),
  ('fr-other', 'France: Loire and other rivers and coasts', 'France other', 'Europe', ['France'], [1.0, 47.4], 'French sites outside the Rhône system.'),
@@ -32,22 +32,23 @@ NEW_BASINS = [
  ('vistula', 'Vistula (Polish Carpathian rivers)', 'Vistula', 'Europe', ['Poland'], [20.1, 49.6], 'Dunajec, Wisłoka and other Carpathian tributaries of the Vistula.'),
  ('danube', 'Danube', 'Danube', 'Europe', ['Hungary', 'Romania', 'Republic of Serbia', 'Germany', 'Austria', 'Slovakia', 'Croatia', 'Bulgaria', 'Moldova', 'Ukraine'], [21.2, 45.3], 'Danube tributaries including the Maros/Mureş, Velika Morava, Prahova and Buzău.'),
  ('gr-rivers', 'Greece rivers', 'Greece', 'Europe', ['Greece'], [22.2, 39.5], 'Pinios and other Greek rivers and torrents.'),
- ('nw-europe', 'North-west Europe: Ems and Rhine', 'NW Europe', 'Europe', ['Netherlands', 'Germany'], [7.1, 53.3], 'Ems estuary and lower Rhine.'),
+ ('nw-europe', 'North-west Europe: Ems, Rhine and Meuse', 'NW Europe', 'Europe', ['Netherlands', 'Germany', 'Belgium'], [7.1, 53.3], 'Ems estuary, lower Rhine and Meuse tributaries such as the Semois.'),
  ('mississippi', 'Mississippi–Missouri–Ohio–Arkansas', 'Mississippi', 'North America', ['United States'], [-91.2, 35.0], 'Mississippi system, including the Kansas, Arkansas, Allegheny and Wisconsin tributaries.'),
  ('us-pacific', 'United States: Pacific coast rivers', 'US Pacific', 'North America', ['United States'], [-122.0, 40.0], 'Rivers of California, Oregon and Washington.'),
  ('us-gulf', 'United States: Gulf coast rivers', 'US Gulf', 'North America', ['United States'], [-90.9, 30.8], 'Amite, Mobile and Texas rivers draining to the Gulf of Mexico.'),
  ('us-national', 'United States (national or multi-basin scope)', 'US national', 'North America', ['United States'], [-98.5, 39.5], 'Studies covering several US rivers.'),
  ('fraser', 'Fraser', 'Fraser', 'North America', ['Canada'], [-121.9, 49.2], 'Lower Fraser gravel reach, British Columbia.'),
  ('mx-ca-caribbean', 'Mexico, Central America and the Caribbean', 'Mesoamerica & Caribbean', 'Latin America & Caribbean', ['Mexico', 'Guatemala', 'Costa Rica', 'Jamaica'], [-90.5, 16.5], 'Usumacinta, Verde and rivers of Costa Rica and Jamaica.'),
- ('sa-rivers', 'South America: Paraíba do Sul, Cauca, Santa Lucía and others', 'South America', 'Latin America & Caribbean', ['Brazil', 'Colombia', 'Argentina', 'Uruguay'], [-55.0, -22.0], 'Studies from Brazil, Colombia, Argentina and Uruguay.'),
+ ('sa-rivers', 'South America: Paraíba do Sul, Cauca, Maipo and others', 'South America', 'Latin America & Caribbean', ['Brazil', 'Colombia', 'Argentina', 'Uruguay', 'Chile', 'Ecuador', 'Peru', 'Bolivia', 'Venezuela', 'Paraguay'], [-55.0, -22.0], 'Studies from rivers across South America.'),
  ('volta', 'Volta', 'Volta', 'West & Central Africa', ['Ghana', 'Burkina Faso', 'Togo', 'Benin', 'Ivory Coast', 'Mali'], [-0.9, 9.4], 'Volta Lake and the White and Black Volta.'),
  ('niger', 'Niger', 'Niger', 'West & Central Africa', ['Mali', 'Guinea', 'Niger', 'Nigeria', 'Benin'], [-7.9, 12.6], 'Niger River, including the Bamako reach.'),
  ('ng-rivers', 'Nigeria rivers', 'Nigeria', 'West & Central Africa', ['Nigeria'], [7.4, 8.6], 'Rivers and streams across Nigeria, from Niger State to the Niger Delta.'),
  ('bj-rivers', 'Benin: Ouémé, Mono and coastal lagoons', 'Benin', 'West & Central Africa', ['Benin'], [2.4, 6.5], 'Estuaries and lagoons of southern Benin.'),
  ('cm-rivers', 'Cameroon rivers', 'Cameroon', 'West & Central Africa', ['Cameroon'], [10.2, 5.7], 'Streams of the Cameroon western highlands and the Wouri estuary.'),
+ ('cv-coast', 'Cabo Verde: Santiago Island', 'Cabo Verde', 'West & Central Africa', ['Cape Verde'], [-23.6, 15.1], 'Shore and stream-mouth sand harvesting on Santiago Island.'),
  ('sl-rivers', 'Sierra Leone rivers', 'Sierra Leone', 'West & Central Africa', ['Sierra Leone'], [-13.1, 8.4], 'Orugu River and other streams near Freetown.'),
  ('uk-rivers', 'United Kingdom: Lough Neagh', 'Lough Neagh', 'Europe', ['United Kingdom'], [-6.4, 54.6], 'Lough Neagh in Northern Ireland, where sand is dredged from the lake bed.'),
- ('ru-rivers', 'Russia: Tom (Ob basin)', 'Tom', 'North & Central Asia', ['Russia'], [85.0, 56.4], 'Tom River in western Siberia.'),
+ ('ru-rivers', 'Russia rivers', 'Russia', 'North & Central Asia', ['Russia'], [85.0, 56.4], 'Tom River in western Siberia and lowland rivers elsewhere in Russia.'),
  ('uz-rivers', 'Uzbekistan: Kashkadarya', 'Kashkadarya', 'North & Central Asia', ['Uzbekistan'], [66.0, 38.9], 'Kashkadarya and Guzardarya rivers in southern Uzbekistan.'),
  ('ma-rivers', 'Morocco: Sebou', 'Morocco', 'North Africa', ['Morocco'], [-5.5, 34.3], 'Sebou River.'),
  ('et-rivers', 'Ethiopia: Lake Tana (Blue Nile headwaters)', 'Ethiopia', 'East Africa', ['Ethiopia'], [37.3, 12.0], 'Lake Tana and its tributaries.'),
@@ -144,7 +145,8 @@ def countries_for(no, cell):
 
 
 # Post-review studies: agents name a country and river when no vocabulary id fits ("Country: river").
-NO_BASIN = {'Cameroon': 'cm-rivers', 'Sierra Leone': 'sl-rivers', 'United Kingdom': 'uk-rivers', 'Russia': 'ru-rivers', 'Uzbekistan': 'uz-rivers'}
+NO_BASIN = {'Cameroon': 'cm-rivers', 'Sierra Leone': 'sl-rivers', 'United Kingdom': 'uk-rivers', 'Russia': 'ru-rivers', 'Uzbekistan': 'uz-rivers',
+            'Cape Verde': 'cv-coast', 'Cabo Verde': 'cv-coast', 'Chile': 'sa-rivers', 'Ecuador': 'sa-rivers', 'Peru': 'sa-rivers', 'Bolivia': 'sa-rivers', 'Belgium': 'nw-europe', 'Iran': 'ir-rivers'}
 # Country names as drawn on the site's map (Natural Earth names used in public/world-shapes.js).
 MAP_NAMES = {**C, 'United States of America': 'United States', 'US': 'United States', 'UK': 'United Kingdom', 'Türkiye': 'Turkey', 'Turkiye': 'Turkey',
              'Lao People\'s Democratic Republic': 'Lao PDR', 'Russian Federation': 'Russia', 'Republic of Korea': 'South Korea', 'Korea': 'South Korea',

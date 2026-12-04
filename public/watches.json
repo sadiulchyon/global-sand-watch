@@ -128,15 +128,19 @@
         "Argentina",
         "Australia",
         "Bangladesh",
+        "Belgium",
         "Benin",
         "Bhutan",
         "Brazil",
         "Cambodia",
         "Cameroon",
         "Canada",
+        "Cape Verde",
+        "Chile",
         "China",
         "Colombia",
         "Costa Rica",
+        "Ecuador",
         "Ethiopia",
         "France",
         "Germany",
@@ -192,6 +196,7 @@
         "chao-phraya",
         "cm-rivers",
         "cn-national",
+        "cv-coast",
         "danube",
         "ebro",
         "es-other",
@@ -211,6 +216,7 @@
         "it-rivers",
         "jp-rivers",
         "ke-athi",
+        "ke-national",
         "ke-rift-valley",
         "kh-coastal",
         "kr-rivers",
@@ -262,7 +268,7 @@
       "repositoryUrl": null,
       "hosted": true,
       "archivePath": "watches/literature/archive.json",
-      "collection": "Hosted by Global Sand Watch. Peer-reviewed studies and reports from three sources: the literature table of the 2026 Reviews of Geophysics review of river sand and gravel mining, the reference lists of the 2019 and 2022 UNEP Sand and Sustainability reports, and an OpenAlex search for studies published since January 2025. Bibliographic details come from Crossref; summaries were written by AI agents from abstracts or source pages and number-checked. All records await owner review."
+      "collection": "Hosted by Global Sand Watch. Peer-reviewed studies and reports from three sources: the literature table and reference lists of the 2026 Reviews of Geophysics review of river sand and gravel mining, the reference lists of the 2019 and 2022 UNEP Sand and Sustainability reports, and an OpenAlex search for studies published since January 2025. Bibliographic details come from Crossref; summaries were written by AI agents from abstracts or source pages and number-checked. All records await owner review."
     }
   ],
   "basins": [
@@ -884,7 +890,7 @@
         35.5
       ],
       "layer": "literature",
-      "note": "Rivers of the Lake Urmia and Caspian basins."
+      "note": "Rivers of the Lake Urmia, Caspian and Persian Gulf basins."
     },
     {
       "id": "tr-rivers",
@@ -1062,23 +1068,25 @@
     },
     {
       "id": "nw-europe",
-      "name": "North-west Europe: Ems and Rhine",
+      "name": "North-west Europe: Ems, Rhine and Meuse",
       "short": "NW Europe",
       "region": "Europe",
       "countries": [
         "Netherlands",
-        "Germany"
+        "Germany",
+        "Belgium"
       ],
       "covered": [
         "Netherlands",
-        "Germany"
+        "Germany",
+        "Belgium"
       ],
       "pin": [
         7.1,
         53.3
       ],
       "layer": "literature",
-      "note": "Ems estuary and lower Rhine."
+      "note": "Ems estuary, lower Rhine and Meuse tributaries such as the Semois."
     },
     {
       "id": "mississippi",
@@ -1196,27 +1204,35 @@
     },
     {
       "id": "sa-rivers",
-      "name": "South America: Paraíba do Sul, Cauca, Santa Lucía and others",
+      "name": "South America: Paraíba do Sul, Cauca, Maipo and others",
       "short": "South America",
       "region": "Latin America & Caribbean",
       "countries": [
         "Brazil",
         "Colombia",
         "Argentina",
-        "Uruguay"
+        "Uruguay",
+        "Chile",
+        "Ecuador",
+        "Peru",
+        "Bolivia",
+        "Venezuela",
+        "Paraguay"
       ],
       "covered": [
         "Brazil",
         "Colombia",
         "Argentina",
-        "Uruguay"
+        "Uruguay",
+        "Chile",
+        "Ecuador"
       ],
       "pin": [
         -55.0,
         -22.0
       ],
       "layer": "literature",
-      "note": "Studies from Brazil, Colombia, Argentina and Uruguay."
+      "note": "Studies from rivers across South America."
     },
     {
       "id": "volta",
@@ -1319,6 +1335,24 @@
       "note": "Streams of the Cameroon western highlands and the Wouri estuary."
     },
     {
+      "id": "cv-coast",
+      "name": "Cabo Verde: Santiago Island",
+      "short": "Cabo Verde",
+      "region": "West & Central Africa",
+      "countries": [
+        "Cape Verde"
+      ],
+      "covered": [
+        "Cape Verde"
+      ],
+      "pin": [
+        -23.6,
+        15.1
+      ],
+      "layer": "literature",
+      "note": "Shore and stream-mouth sand harvesting on Santiago Island."
+    },
+    {
       "id": "sl-rivers",
       "name": "Sierra Leone rivers",
       "short": "Sierra Leone",
@@ -1356,8 +1390,8 @@
     },
     {
       "id": "ru-rivers",
-      "name": "Russia: Tom (Ob basin)",
-      "short": "Tom",
+      "name": "Russia rivers",
+      "short": "Russia",
       "region": "North & Central Asia",
       "countries": [
         "Russia"
@@ -1370,7 +1404,7 @@
         56.4
       ],
       "layer": "literature",
-      "note": "Tom River in western Siberia."
+      "note": "Tom River in western Siberia and lowland rivers elsewhere in Russia."
     },
     {
       "id": "uz-rivers",

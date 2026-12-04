@@ -6,9 +6,10 @@ WORKDIR holds the intermediate files made by the other tools in this folder:
   lit/out_*.json                           agent-written summaries for those rows
   lit/web_*.json + lit/report_web_*.json   web-read candidates and their verify.py reports (optional)
   lit/new_items.json + lit/new_out_*.json  post-review studies from OpenAlex and their summaries (optional)
+  lit/cited_items.json + lit/cited_out_*.json  other works cited in the review (lit_cited.py) and their summaries (optional)
 Record ids are kept stable: a URL already in the archive keeps its id; new URLs get the next numbers.
 """
-import sys, json, re, glob, datetime
+import sys, json, re, glob, html, datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 sys.path.insert(0, str(Path(__file__).parent))
@@ -19,7 +20,7 @@ TODAY = datetime.date.today().isoformat()
 reg_path = repo / 'public/watches.json'; arc_path = repo / 'watches/literature/archive.json'
 reg = json.loads(reg_path.read_text())
 ROG = 'Park et al. (2026), Reviews of Geophysics, doi:10.1029/2024RG000868'
-clean = lambda s: re.sub(r'\s+', ' ', str(s or '')).strip()
+clean = lambda s: re.sub(r'\s+', ' ', html.unescape(str(s or ''))).strip()
 NA = lambda s: '' if clean(s).lower() in ('na', 'n/a', 'not stated', 'not specified', 'nil', '-', 'none') else clean(s)
 
 def canon(u):
@@ -61,13 +62,27 @@ def tidy(text):
 def fix_caps(name):
     return ' '.join(w.capitalize() if len(w) > 1 and w.isalpha() and w.isupper() else w for w in clean(name).split(' '))
 
+SMALL = {'a', 'an', 'and', 'as', 'at', 'by', 'for', 'from', 'in', 'of', 'on', 'or', 'over', 'the', 'to', 'with'}
+def fix_title(t):
+    """Crossref holds some titles in capitals; show them in title case."""
+    t = clean(t)
+    if not t.isupper(): return t
+    words = t.lower().split(' ')
+    return ' '.join(w if i and w in SMALL and not words[i - 1].endswith(':') else re.sub(r"[a-zà-ÿ]", lambda m: m.group(0).upper(), w, count=1) for i, w in enumerate(words))
+
 def lang(code): return {'en': 'English', 'fr': 'French', 'es': 'Spanish', 'pt': 'Portuguese', 'de': 'German', 'zh': 'Chinese', 'id': 'Indonesian', 'vi': 'Vietnamese', 'it': 'Italian', 'pl': 'Polish', 'tr': 'Turkish', 'ru': 'Russian', 'ja': 'Japanese', 'ko': 'Korean'}.get((code or 'en')[:2].lower(), 'English')
 
 records = []; problems = []
 basin_ids = {b['id'] for b in reg['basins']} | {b[0] for b in B.NEW_BASINS}
 
+STAGE_COLS = (('Driver', 'Drivers'), ('Extent', 'Extent'), ('Impact', 'Impacts'), ('Management', 'Management'))
+DOMAIN_COLS = (('Hydrogeomorphic', 'Hydrogeomorphic'), ('Ecological', 'Ecological'), ('Socio-economic', 'Socio-economic'))
+STAGE_NAMES = [n for _, n in STAGE_COLS]; DOMAIN_NAMES = [n for _, n in DOMAIN_COLS]
+flag_of = lambda row, k: clean(row[k]) not in ('', '0')
+
 # ---- A. Review table rows matched in Crossref ----
 rows = json.loads((work / 'rog/s1_rows.json').read_text()); res = {r['no']: r for r in json.loads((work / 'rog/resolved.json').read_text())}
+row_by_no = {str(r['No.']): r for r in rows}
 summ = {}
 for f in sorted(glob.glob(str(work / 'lit/out_*.json'))):
     for o in json.loads(Path(f).read_text()): summ[str(o['no'])] = o
@@ -85,7 +100,7 @@ for row in rows:
     other = NA(row['Other anthropogenic drivers'])
     based = 'the published abstract and the review\'s table entry' if r['abstract'] else 'the review\'s table entry alone (no abstract was available)'
     records.append({
-        'title': r['crTitle'], 'titleEn': r['crTitle'], 'publisher': r['journal'] or clean(row['Journal']), 'authors': authors(r['authors']), 'category': 'Research',
+        'title': fix_title(r['crTitle']), 'titleEn': fix_title(r['crTitle']), 'publisher': clean(r['journal']) or clean(row['Journal']), 'authors': authors(r['authors']), 'category': 'Research',
         'date': r['date'], 'dateKind': 'Published' if r['date'] else 'Publication date unverified', 'datePrecision': r['datePrecision'] or '',
         'dateEvidence': f"Crossref metadata ({r['dateField']})" if r['date'] else 'No publication date in Crossref metadata',
         'language': lang(r['language']), 'countries': B.countries_for(int(no), row['Country']), 'basins': B.ROW_BASINS[int(no)],
@@ -112,6 +127,19 @@ for f in sorted(glob.glob(str(work / 'lit/web_*.json'))):
         cat = (c.get('category') or 'Context').split()[0]
         ev = c.get('evidenceUrl') or c['url']
         src = c.get('source') or ''
+        row = row_by_no.get(str(c.get('no'))) if src.startswith('RoG Table') else None
+        if row:
+            base, listed = f"RoG review table, entry {c['no']}", 'Listed in the literature table of ' + ROG
+            frame = {'stages': [n for k, n in STAGE_COLS if flag_of(row, k)], 'domains': [n for k, n in DOMAIN_COLS if flag_of(row, k)], 'frameworkSource': 'review table'}
+            reported = {k: v for k, v in (('amount', NA(row['Amount of sand mined'])), ('method', NA(row['Method of estimating volume'])), ('area', NA(row['Size of mining area']))) if v}
+            if reported.get('amount', '').lower().startswith(('no ', 'not ')): reported.pop('amount')
+            if reported: frame['reported'] = reported
+            if NA(row['Other anthropogenic drivers']): frame['compoundDrivers'] = NA(row['Other anthropogenic drivers'])
+        else:
+            if src.startswith('RoG'): base, listed = 'RoG review, supporting-information reference list', 'Cited in ' + ROG
+            else: base, listed = src, 'Cited in ' + src.replace('bibliography', 'report bibliography').replace('references', 'report reference list')
+            st = [x for x in c.get('stages') or [] if x in STAGE_NAMES]; dm = [x for x in c.get('domains') or [] if x in DOMAIN_NAMES]
+            frame = {'stages': st, 'domains': dm, 'frameworkSource': 'AI agent coding of the source'} if st or dm else {}
         records.append({
             'title': clean(c.get('originalTitle') or c['title']), 'titleEn': clean(c['title']), 'publisher': clean(c.get('publisher')), 'authors': clean(c.get('authors')) or 'Not stated',
             'category': cat if cat in ('Research', 'Official', 'Context', 'News', 'Opinion', 'Project') else 'Context',
@@ -121,36 +149,42 @@ for f in sorted(glob.glob(str(work / 'lit/web_*.json'))):
             'location': clean(c.get('location')), 'rivers': [clean(x) for x in c.get('rivers') or [] if clean(x)],
             'materials': [clean(x) for x in c.get('materials') or ['Sand']], 'topics': [clean(t).lower() for t in c.get('topics') or []][:6],
             'summary': clean(c['summary']), 'hasLocalSummary': False, 'limitations': clean(c.get('limitations')),
-            'url': c['url'], 'doi': clean(c.get('doi')), 'evidenceUrl': ev if ev != c['url'] else '',
-            'evidenceBase': [src if not src.startswith('RoG') else f"RoG review table, entry {c.get('no')}"],
+            'url': c['url'], 'doi': clean(c.get('doi')), 'evidenceUrl': ev if ev != c['url'] else '', **frame,
+            'evidenceBase': [base],
             'review': 'Owner review pending',
-            'reviewDetail': ('Listed in the literature table of ' + ROG if src.startswith('RoG') else 'Cited in ' + src.replace('bibliography', 'report bibliography').replace('references', 'report reference list')) + '. An AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import.',
+            'reviewDetail': listed + '. An AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import.',
             'collectedAt': TODAY, 'figureQuotes': c.get('figureQuotes') or [],
         })
 
-# ---- C. Post-review studies from OpenAlex ----
-new_items = work / 'lit/new_items.json'
-if new_items.exists():
-    items = {x['key']: x for x in json.loads(new_items.read_text())}
-    for f in sorted(glob.glob(str(work / 'lit/new_out_*.json'))):
+# ---- C. Studies summarised from abstracts: OpenAlex search results and other works cited in the review ----
+ABSTRACT_ROUTES = (
+    ('new', lambda it: 'OpenAlex search, studies published since January 2025',
+     'Found by an OpenAlex title-and-abstract search for river sand and gravel mining studies published after the review\'s January 2025 cut-off.'),
+    ('cited', lambda it: 'RoG review, supporting-information reference list' if it.get('listed') == 'supporting' else 'RoG review, reference list',
+     'Cited in ' + ROG + '; read from the reference lists of the published paper.'))
+for prefix, base_of, found in ABSTRACT_ROUTES:
+    item_file = work / f'lit/{prefix}_items.json'
+    if not item_file.exists(): continue
+    items = {x['key']: x for x in json.loads(item_file.read_text())}
+    for f in sorted(glob.glob(str(work / f'lit/{prefix}_out_*.json'))):
         for o in json.loads(Path(f).read_text()):
             it = items.get(str(o.get('key')))
             if not it or o.get('relevant') is False: continue
             bad = numbers_ok(o['summary'], it['abstract'] + ' ' + it['title'])
-            if bad: problems.append(('number-new', it['key'], bad, o['summary'][:90])); continue
+            if bad: problems.append(('number-' + prefix, it['key'], bad, o['summary'][:90])); continue
             bs = [b for b in o.get('basins') or [] if b in basin_ids]
             if not bs and o.get('noBasin'):
                 nb = B.NO_BASIN.get(B.map_name(str(o['noBasin']).split(':')[0]))
                 if nb: bs = [nb]
                 else: problems.append(('no-basin', it['key'], o['noBasin']))
             bs = bs or ['global']
-            st = [x for x in o.get('stages') or [] if x in ('Drivers', 'Extent', 'Impacts', 'Management')]
-            dm = [x for x in o.get('domains') or [] if x in ('Hydrogeomorphic', 'Ecological', 'Socio-economic')]
+            st = [x for x in o.get('stages') or [] if x in STAGE_NAMES]
+            dm = [x for x in o.get('domains') or [] if x in DOMAIN_NAMES]
             squash = lambda t: re.sub(r'\s+', '', str(t))
             amount = clean((o.get('reported') or {}).get('amount'))
             if amount and squash(amount) not in squash(it['abstract']): problems.append(('amount-not-verbatim', it['key'], amount)); amount = ''
             records.append({
-                'title': it['title'], 'titleEn': clean(o.get('titleEn')) or it['title'], 'publisher': it['journal'], 'authors': authors(it['authors']), 'category': 'Research',
+                'title': fix_title(it['title']), 'titleEn': fix_title(o.get('titleEn')) or fix_title(it['title']), 'publisher': clean(it['journal']), 'authors': authors(it['authors']), 'category': 'Research',
                 'date': it['date'], 'dateKind': 'Published', 'datePrecision': it['datePrecision'], 'dateEvidence': it['dateEvidence'],
                 'language': lang(it.get('language')), 'countries': [B.map_name(x) for x in o.get('countries') or []], 'basins': bs,
                 'location': clean(o.get('location')), 'rivers': [clean(x) for x in o.get('rivers') or [] if clean(x)],
@@ -159,9 +193,9 @@ if new_items.exists():
                 'limitations': (clean(o.get('limitations')) + ' This summary is based on the published abstract; the full text was not re-read.').strip(),
                 'url': 'https://doi.org/' + it['doi'], 'doi': it['doi'],
                 'stages': st, 'domains': dm, 'frameworkSource': 'AI agent coding of the abstract', **({'reported': {'amount': amount}} if amount else {}),
-                'evidenceBase': ['OpenAlex search, studies published since January 2025'],
+                'evidenceBase': [base_of(it)],
                 'review': 'Owner review pending',
-                'reviewDetail': 'Found by an OpenAlex title-and-abstract search for river sand and gravel mining studies published after the review\'s January 2025 cut-off. Date from Crossref or OpenAlex metadata; summary written by an AI agent from the abstract and its figures checked against it.',
+                'reviewDetail': found + ' Date from Crossref or OpenAlex metadata; summary written by an AI agent from the abstract and its figures checked against it.',
                 'collectedAt': TODAY,
             })
 
@@ -211,14 +245,14 @@ watch = {
     'id': 'literature', 'name': 'Research literature', 'prefix': 'LIT', 'status': 'live', 'adapter': 'global-v1', 'kind': 'literature',
     'countries': sorted({c for r in out for c in r['countries']}), 'basins': sorted(used), 'defaultBasin': 'global', 'languages': sorted({r['language'] for r in out}),
     'archiveUrl': None, 'siteUrl': None, 'repositoryUrl': None, 'hosted': True, 'archivePath': 'watches/literature/archive.json',
-    'collection': 'Hosted by Global Sand Watch. Peer-reviewed studies and reports from three sources: the literature table of the 2026 Reviews of Geophysics review of river sand and gravel mining, the reference lists of the 2019 and 2022 UNEP Sand and Sustainability reports, and an OpenAlex search for studies published since January 2025. Bibliographic details come from Crossref; summaries were written by AI agents from abstracts or source pages and number-checked. All records await owner review.'
+    'collection': 'Hosted by Global Sand Watch. Peer-reviewed studies and reports from three sources: the literature table and reference lists of the 2026 Reviews of Geophysics review of river sand and gravel mining, the reference lists of the 2019 and 2022 UNEP Sand and Sustainability reports, and an OpenAlex search for studies published since January 2025. Bibliographic details come from Crossref; summaries were written by AI agents from abstracts or source pages and number-checked. All records await owner review.'
 }
 reg['watches'] = [w for w in reg['watches'] if w['id'] != 'literature'] + [watch]
 reg_path.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + '\n')
 arc_path.parent.mkdir(parents=True, exist_ok=True)
 arc = {'schemaVersion': 1, 'updated': TODAY, 'watch': 'literature',
        'sources': [
-           {'id': 'rog-review', 'name': 'River Sand and Gravel Mining: Global Drivers, Impacts, and Pathways for Sustainable Management (Park et al., 2026, Reviews of Geophysics)', 'url': 'https://doi.org/10.1029/2024RG000868', 'licence': 'CC BY 4.0', 'use': 'Literature table (authors\' copy of Supplementary Table S1, 14 June 2025): study list, framework coding and reported extraction figures.'},
+           {'id': 'rog-review', 'name': 'River Sand and Gravel Mining: Global Drivers, Impacts, and Pathways for Sustainable Management (Park et al., 2026, Reviews of Geophysics)', 'url': 'https://doi.org/10.1029/2024RG000868', 'licence': 'CC BY 4.0', 'use': 'Literature table (authors\' copy of Supplementary Table S1, 14 June 2025): study list, framework coding and reported extraction figures. Reference lists of the published paper: further cited studies.'},
            {'id': 'unep-2022', 'name': 'Sand and Sustainability: 10 strategic recommendations to avert a crisis (UNEP, 2022)', 'url': 'https://unepgrid.ch/en/resource/2022SAND', 'use': 'Bibliography screened for works about sand, gravel and aggregates.'},
            {'id': 'unep-2019', 'name': 'Sand and sustainability: Finding new solutions for environmental governance of global sand resources (UNEP, 2019)', 'url': 'https://unepgrid.ch/en/resource/2AD54533', 'use': 'Reference list screened for works about sand, gravel and aggregates.'},
            {'id': 'openalex', 'name': 'OpenAlex', 'url': 'https://openalex.org/', 'licence': 'CC0', 'use': 'Search for studies published since January 2025; abstracts.'},
