@@ -116,6 +116,153 @@
       "collection": "Hosted by Global Sand Watch. Seed collection of 19 November 2026 (sources read by AI research agents; dates and figures re-checked against each page), then a daily collector in this repository once its API keys are set. All records await owner review.",
       "hosted": true,
       "archivePath": "watches/rwanda/archive.json"
+    },
+    {
+      "id": "literature",
+      "name": "Research literature",
+      "prefix": "LIT",
+      "status": "live",
+      "adapter": "global-v1",
+      "kind": "literature",
+      "countries": [
+        "Argentina",
+        "Australia",
+        "Bangladesh",
+        "Benin",
+        "Bhutan",
+        "Brazil",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "China",
+        "Colombia",
+        "Costa Rica",
+        "Ethiopia",
+        "France",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Guatemala",
+        "Hungary",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Kenya",
+        "Lao PDR",
+        "Malaysia",
+        "Mali",
+        "Mexico",
+        "Morocco",
+        "Myanmar",
+        "Nepal",
+        "Netherlands",
+        "Nigeria",
+        "Pakistan",
+        "Philippines",
+        "Poland",
+        "Republic of Serbia",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "Sierra Leone",
+        "Singapore",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sri Lanka",
+        "Taiwan",
+        "Tanzania",
+        "Thailand",
+        "Turkey",
+        "Uganda",
+        "United Kingdom",
+        "United States",
+        "Uruguay",
+        "Uzbekistan",
+        "Viet Nam",
+        "Zimbabwe"
+      ],
+      "basins": [
+        "africa-regional",
+        "au-southeast",
+        "bj-rivers",
+        "chao-phraya",
+        "cm-rivers",
+        "cn-national",
+        "danube",
+        "ebro",
+        "es-other",
+        "et-rivers",
+        "fr-other",
+        "fraser",
+        "gbm",
+        "global",
+        "gr-rivers",
+        "huai",
+        "id-rivers",
+        "in-other",
+        "in-western-ghats",
+        "indus",
+        "ir-rivers",
+        "irrawaddy",
+        "it-rivers",
+        "jp-rivers",
+        "ke-athi",
+        "ke-rift-valley",
+        "kh-coastal",
+        "kr-rivers",
+        "limpopo",
+        "lk-rivers",
+        "ma-rivers",
+        "mekong",
+        "mississippi",
+        "mx-ca-caribbean",
+        "my-rivers",
+        "ng-rivers",
+        "niger",
+        "nw-europe",
+        "pearl",
+        "red-river",
+        "rhone",
+        "ru-rivers",
+        "rw-national",
+        "rw-nile",
+        "sa-rivers",
+        "salween",
+        "sea-regional",
+        "sl-rivers",
+        "tr-rivers",
+        "tw-rivers",
+        "tz-coastal",
+        "ug-rivers",
+        "uk-rivers",
+        "us-gulf",
+        "us-national",
+        "us-pacific",
+        "uz-rivers",
+        "vistula",
+        "vn-other",
+        "volta",
+        "yangtze",
+        "za-east-coast",
+        "zambezi"
+      ],
+      "defaultBasin": "global",
+      "languages": [
+        "Chinese",
+        "English",
+        "Indonesian",
+        "Russian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "hosted": true,
+      "archivePath": "watches/literature/archive.json",
+      "collection": "Hosted by Global Sand Watch. Peer-reviewed studies and reports from three sources: the literature table of the 2026 Reviews of Geophysics review of river sand and gravel mining, the reference lists of the 2019 and 2022 UNEP Sand and Sustainability reports, and an OpenAlex search for studies published since January 2025. Bibliographic details come from Crossref; summaries were written by AI agents from abstracts or source pages and number-checked. All records await owner review."
     }
   ],
   "basins": [
@@ -338,6 +485,1088 @@
         -1.55
       ],
       "note": "Rwanda-wide records, such as national policy, licensing and studies, that do not belong to a single basin."
+    },
+    {
+      "id": "yangtze",
+      "name": "Yangtze (Chang Jiang)",
+      "short": "Yangtze",
+      "region": "East Asia",
+      "countries": [
+        "China"
+      ],
+      "covered": [
+        "China"
+      ],
+      "pin": [
+        115.9,
+        29.6
+      ],
+      "layer": "literature",
+      "note": "Includes Poyang and Dongting lakes, Lake Taihu and the Han, Jialing and Xiang tributaries."
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl (Zhujiang)",
+      "short": "Pearl",
+      "region": "East Asia",
+      "countries": [
+        "China"
+      ],
+      "covered": [
+        "China"
+      ],
+      "pin": [
+        113.4,
+        22.9
+      ],
+      "layer": "literature",
+      "note": "Xijiang, Beijiang and Dongjiang, the Pearl River Delta and its estuary."
+    },
+    {
+      "id": "huai",
+      "name": "Huai (incl. Lake Hongze)",
+      "short": "Huai",
+      "region": "East Asia",
+      "countries": [
+        "China"
+      ],
+      "covered": [
+        "China"
+      ],
+      "pin": [
+        118.6,
+        33.3
+      ],
+      "layer": "literature",
+      "note": "Huai River system, Lake Hongze and the linked canal reaches in northern Jiangsu."
+    },
+    {
+      "id": "cn-national",
+      "name": "China (national or multi-basin scope)",
+      "short": "China national",
+      "region": "East Asia",
+      "countries": [
+        "China"
+      ],
+      "covered": [
+        "China"
+      ],
+      "pin": [
+        108.5,
+        35.0
+      ],
+      "layer": "literature",
+      "note": "Studies covering several Chinese rivers or China as a whole."
+    },
+    {
+      "id": "jp-rivers",
+      "name": "Japan rivers",
+      "short": "Japan",
+      "region": "East Asia",
+      "countries": [
+        "Japan"
+      ],
+      "covered": [
+        "Japan"
+      ],
+      "pin": [
+        136.6,
+        36.4
+      ],
+      "layer": "literature",
+      "note": "Studies of Japanese gravel-bed rivers such as the Tedori."
+    },
+    {
+      "id": "kr-rivers",
+      "name": "South Korea rivers",
+      "short": "South Korea",
+      "region": "East Asia",
+      "countries": [
+        "South Korea"
+      ],
+      "covered": [
+        "South Korea"
+      ],
+      "pin": [
+        126.7,
+        35.0
+      ],
+      "layer": "literature",
+      "note": "Studies of Korean rivers such as the Yeongsan."
+    },
+    {
+      "id": "tw-rivers",
+      "name": "Taiwan rivers",
+      "short": "Taiwan",
+      "region": "East Asia",
+      "countries": [
+        "Taiwan"
+      ],
+      "covered": [
+        "Taiwan"
+      ],
+      "pin": [
+        120.4,
+        23.4
+      ],
+      "layer": "literature",
+      "note": "Studies of Taiwanese rivers such as the Bachang."
+    },
+    {
+      "id": "red-river",
+      "name": "Red River (Hong–Thai Binh)",
+      "short": "Red River",
+      "region": "Southeast Asia",
+      "countries": [
+        "China",
+        "Viet Nam"
+      ],
+      "covered": [
+        "China",
+        "Viet Nam"
+      ],
+      "pin": [
+        105.9,
+        21.0
+      ],
+      "layer": "literature",
+      "note": "Red (Hong) and Thai Binh systems, including the Da and Cau tributaries and the delta."
+    },
+    {
+      "id": "vn-other",
+      "name": "Viet Nam: Dong Nai, Vu Gia–Thu Bon and other rivers",
+      "short": "Viet Nam other",
+      "region": "Southeast Asia",
+      "countries": [
+        "Viet Nam"
+      ],
+      "covered": [
+        "Viet Nam"
+      ],
+      "pin": [
+        107.9,
+        14.6
+      ],
+      "layer": "literature",
+      "note": "Vietnamese rivers outside the Mekong and Red River systems."
+    },
+    {
+      "id": "kh-coastal",
+      "name": "Cambodia: Koh Kong coastal estuaries",
+      "short": "Koh Kong",
+      "region": "Southeast Asia",
+      "countries": [
+        "Cambodia"
+      ],
+      "covered": [
+        "Cambodia"
+      ],
+      "pin": [
+        103.2,
+        11.4
+      ],
+      "layer": "literature",
+      "note": "Estuaries of south-west Cambodia dredged mainly for export sand; outside the Mekong system."
+    },
+    {
+      "id": "irrawaddy",
+      "name": "Ayeyarwady (Irrawaddy)",
+      "short": "Ayeyarwady",
+      "region": "Southeast Asia",
+      "countries": [
+        "Myanmar",
+        "India",
+        "China"
+      ],
+      "covered": [
+        "Myanmar",
+        "India"
+      ],
+      "pin": [
+        95.4,
+        19.6
+      ],
+      "layer": "literature",
+      "note": "Ayeyarwady and Chindwin (incl. the Imphal River in Manipur) and the Yangon-area delta rivers."
+    },
+    {
+      "id": "salween",
+      "name": "Salween (Thanlwin)",
+      "short": "Salween",
+      "region": "Southeast Asia",
+      "countries": [
+        "Myanmar",
+        "Thailand",
+        "China"
+      ],
+      "covered": [
+        "Myanmar",
+        "Thailand"
+      ],
+      "pin": [
+        97.7,
+        17.4
+      ],
+      "layer": "literature",
+      "note": "Salween River, including the Hpa-An reach."
+    },
+    {
+      "id": "chao-phraya",
+      "name": "Chao Phraya",
+      "short": "Chao Phraya",
+      "region": "Southeast Asia",
+      "countries": [
+        "Thailand"
+      ],
+      "covered": [
+        "Thailand"
+      ],
+      "pin": [
+        100.3,
+        15.4
+      ],
+      "layer": "literature",
+      "note": "Chao Phraya and Ping rivers."
+    },
+    {
+      "id": "my-rivers",
+      "name": "Malaysia rivers",
+      "short": "Malaysia",
+      "region": "Southeast Asia",
+      "countries": [
+        "Malaysia"
+      ],
+      "covered": [
+        "Malaysia"
+      ],
+      "pin": [
+        102.0,
+        4.6
+      ],
+      "layer": "literature",
+      "note": "Rivers and former mining lakes of Peninsular Malaysia (Selangor, Perak, Pahang, Kelantan)."
+    },
+    {
+      "id": "id-rivers",
+      "name": "Indonesia rivers",
+      "short": "Indonesia",
+      "region": "Southeast Asia",
+      "countries": [
+        "Indonesia"
+      ],
+      "covered": [
+        "Indonesia"
+      ],
+      "pin": [
+        112.0,
+        -7.6
+      ],
+      "layer": "literature",
+      "note": "Rivers of Java, Sulawesi, Sumatra and Bali, many fed by volcanic sediment."
+    },
+    {
+      "id": "sea-regional",
+      "name": "Southeast Asia (regional scope)",
+      "short": "SE Asia regional",
+      "region": "Southeast Asia",
+      "countries": [
+        "Brunei",
+        "Cambodia",
+        "Indonesia",
+        "Lao PDR",
+        "Malaysia",
+        "Myanmar",
+        "Philippines",
+        "Singapore",
+        "Thailand",
+        "Viet Nam",
+        "East Timor"
+      ],
+      "covered": [
+        "Philippines"
+      ],
+      "pin": [
+        108.0,
+        6.0
+      ],
+      "layer": "literature",
+      "note": "Region-wide studies, including the sand trade to Singapore."
+    },
+    {
+      "id": "indus",
+      "name": "Indus",
+      "short": "Indus",
+      "region": "South Asia",
+      "countries": [
+        "Pakistan",
+        "India",
+        "China",
+        "Afghanistan"
+      ],
+      "covered": [
+        "Pakistan",
+        "India"
+      ],
+      "pin": [
+        72.0,
+        32.5
+      ],
+      "layer": "literature",
+      "note": "Indus system, including the Jhelum, Beas and Kabul–Swat tributaries."
+    },
+    {
+      "id": "in-western-ghats",
+      "name": "India: west-flowing rivers of Kerala and coastal Karnataka",
+      "short": "Kerala & Karnataka",
+      "region": "South Asia",
+      "countries": [
+        "India"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        76.4,
+        10.0
+      ],
+      "layer": "literature",
+      "note": "Short Western Ghats rivers, the Vembanad lake catchment and associated estuaries."
+    },
+    {
+      "id": "in-other",
+      "name": "India (other rivers and national scope)",
+      "short": "India other",
+      "region": "South Asia",
+      "countries": [
+        "India"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        78.8,
+        19.5
+      ],
+      "layer": "literature",
+      "note": "Peninsular and Rajasthan rivers, and studies covering several Indian basins or the whole country."
+    },
+    {
+      "id": "lk-rivers",
+      "name": "Sri Lanka rivers",
+      "short": "Sri Lanka",
+      "region": "South Asia",
+      "countries": [
+        "Sri Lanka"
+      ],
+      "covered": [
+        "Sri Lanka"
+      ],
+      "pin": [
+        80.6,
+        7.4
+      ],
+      "layer": "literature",
+      "note": "Kelani, Nilwala, Maha Oya, Deduru Oya, Mahaweli and other Sri Lankan rivers."
+    },
+    {
+      "id": "ir-rivers",
+      "name": "Iran rivers",
+      "short": "Iran",
+      "region": "West Asia",
+      "countries": [
+        "Iran"
+      ],
+      "covered": [
+        "Iran"
+      ],
+      "pin": [
+        50.5,
+        35.5
+      ],
+      "layer": "literature",
+      "note": "Rivers of the Lake Urmia and Caspian basins."
+    },
+    {
+      "id": "tr-rivers",
+      "name": "Türkiye rivers",
+      "short": "Türkiye",
+      "region": "West Asia",
+      "countries": [
+        "Turkey"
+      ],
+      "covered": [
+        "Turkey"
+      ],
+      "pin": [
+        32.5,
+        40.6
+      ],
+      "layer": "literature",
+      "note": "Sakarya, Harşit and other Turkish rivers."
+    },
+    {
+      "id": "rhone",
+      "name": "Rhône and French Alpine rivers",
+      "short": "Rhône",
+      "region": "Europe",
+      "countries": [
+        "France",
+        "Switzerland"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        5.0,
+        44.9
+      ],
+      "layer": "literature",
+      "note": "Rhône and its Alpine tributaries (Drôme, Arve, Giffre and others)."
+    },
+    {
+      "id": "fr-other",
+      "name": "France: Loire and other rivers and coasts",
+      "short": "France other",
+      "region": "Europe",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        1.0,
+        47.4
+      ],
+      "layer": "literature",
+      "note": "French sites outside the Rhône system."
+    },
+    {
+      "id": "it-rivers",
+      "name": "Italy: Po, north-eastern and Apennine rivers",
+      "short": "Italy",
+      "region": "Europe",
+      "countries": [
+        "Italy"
+      ],
+      "covered": [
+        "Italy"
+      ],
+      "pin": [
+        11.6,
+        45.1
+      ],
+      "layer": "literature",
+      "note": "Po tributaries, the Piave, Brenta and Tagliamento, and the Arno and other Apennine rivers."
+    },
+    {
+      "id": "ebro",
+      "name": "Ebro",
+      "short": "Ebro",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -0.4,
+        41.7
+      ],
+      "layer": "literature",
+      "note": "Ebro and its Pyrenean tributaries."
+    },
+    {
+      "id": "es-other",
+      "name": "Spain: other rivers",
+      "short": "Spain other",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -1.2,
+        39.6
+      ],
+      "layer": "literature",
+      "note": "Mediterranean coastal rivers and ephemeral streams, and the Tagus–Jarama."
+    },
+    {
+      "id": "vistula",
+      "name": "Vistula (Polish Carpathian rivers)",
+      "short": "Vistula",
+      "region": "Europe",
+      "countries": [
+        "Poland"
+      ],
+      "covered": [
+        "Poland"
+      ],
+      "pin": [
+        20.1,
+        49.6
+      ],
+      "layer": "literature",
+      "note": "Dunajec, Wisłoka and other Carpathian tributaries of the Vistula."
+    },
+    {
+      "id": "danube",
+      "name": "Danube",
+      "short": "Danube",
+      "region": "Europe",
+      "countries": [
+        "Hungary",
+        "Romania",
+        "Republic of Serbia",
+        "Germany",
+        "Austria",
+        "Slovakia",
+        "Croatia",
+        "Bulgaria",
+        "Moldova",
+        "Ukraine"
+      ],
+      "covered": [
+        "Hungary",
+        "Romania",
+        "Republic of Serbia"
+      ],
+      "pin": [
+        21.2,
+        45.3
+      ],
+      "layer": "literature",
+      "note": "Danube tributaries including the Maros/Mureş, Velika Morava, Prahova and Buzău."
+    },
+    {
+      "id": "gr-rivers",
+      "name": "Greece rivers",
+      "short": "Greece",
+      "region": "Europe",
+      "countries": [
+        "Greece"
+      ],
+      "covered": [
+        "Greece"
+      ],
+      "pin": [
+        22.2,
+        39.5
+      ],
+      "layer": "literature",
+      "note": "Pinios and other Greek rivers and torrents."
+    },
+    {
+      "id": "nw-europe",
+      "name": "North-west Europe: Ems and Rhine",
+      "short": "NW Europe",
+      "region": "Europe",
+      "countries": [
+        "Netherlands",
+        "Germany"
+      ],
+      "covered": [
+        "Netherlands",
+        "Germany"
+      ],
+      "pin": [
+        7.1,
+        53.3
+      ],
+      "layer": "literature",
+      "note": "Ems estuary and lower Rhine."
+    },
+    {
+      "id": "mississippi",
+      "name": "Mississippi–Missouri–Ohio–Arkansas",
+      "short": "Mississippi",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -91.2,
+        35.0
+      ],
+      "layer": "literature",
+      "note": "Mississippi system, including the Kansas, Arkansas, Allegheny and Wisconsin tributaries."
+    },
+    {
+      "id": "us-pacific",
+      "name": "United States: Pacific coast rivers",
+      "short": "US Pacific",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -122.0,
+        40.0
+      ],
+      "layer": "literature",
+      "note": "Rivers of California, Oregon and Washington."
+    },
+    {
+      "id": "us-gulf",
+      "name": "United States: Gulf coast rivers",
+      "short": "US Gulf",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -90.9,
+        30.8
+      ],
+      "layer": "literature",
+      "note": "Amite, Mobile and Texas rivers draining to the Gulf of Mexico."
+    },
+    {
+      "id": "us-national",
+      "name": "United States (national or multi-basin scope)",
+      "short": "US national",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -98.5,
+        39.5
+      ],
+      "layer": "literature",
+      "note": "Studies covering several US rivers."
+    },
+    {
+      "id": "fraser",
+      "name": "Fraser",
+      "short": "Fraser",
+      "region": "North America",
+      "countries": [
+        "Canada"
+      ],
+      "covered": [
+        "Canada"
+      ],
+      "pin": [
+        -121.9,
+        49.2
+      ],
+      "layer": "literature",
+      "note": "Lower Fraser gravel reach, British Columbia."
+    },
+    {
+      "id": "mx-ca-caribbean",
+      "name": "Mexico, Central America and the Caribbean",
+      "short": "Mesoamerica & Caribbean",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Mexico",
+        "Guatemala",
+        "Costa Rica",
+        "Jamaica"
+      ],
+      "covered": [
+        "Mexico",
+        "Guatemala",
+        "Costa Rica",
+        "Jamaica"
+      ],
+      "pin": [
+        -90.5,
+        16.5
+      ],
+      "layer": "literature",
+      "note": "Usumacinta, Verde and rivers of Costa Rica and Jamaica."
+    },
+    {
+      "id": "sa-rivers",
+      "name": "South America: Paraíba do Sul, Cauca, Santa Lucía and others",
+      "short": "South America",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Brazil",
+        "Colombia",
+        "Argentina",
+        "Uruguay"
+      ],
+      "covered": [
+        "Brazil",
+        "Colombia",
+        "Argentina",
+        "Uruguay"
+      ],
+      "pin": [
+        -55.0,
+        -22.0
+      ],
+      "layer": "literature",
+      "note": "Studies from Brazil, Colombia, Argentina and Uruguay."
+    },
+    {
+      "id": "volta",
+      "name": "Volta",
+      "short": "Volta",
+      "region": "West & Central Africa",
+      "countries": [
+        "Ghana",
+        "Burkina Faso",
+        "Togo",
+        "Benin",
+        "Ivory Coast",
+        "Mali"
+      ],
+      "covered": [
+        "Ghana"
+      ],
+      "pin": [
+        -0.9,
+        9.4
+      ],
+      "layer": "literature",
+      "note": "Volta Lake and the White and Black Volta."
+    },
+    {
+      "id": "niger",
+      "name": "Niger",
+      "short": "Niger",
+      "region": "West & Central Africa",
+      "countries": [
+        "Mali",
+        "Guinea",
+        "Niger",
+        "Nigeria",
+        "Benin"
+      ],
+      "covered": [
+        "Mali",
+        "Nigeria"
+      ],
+      "pin": [
+        -7.9,
+        12.6
+      ],
+      "layer": "literature",
+      "note": "Niger River, including the Bamako reach."
+    },
+    {
+      "id": "ng-rivers",
+      "name": "Nigeria rivers",
+      "short": "Nigeria",
+      "region": "West & Central Africa",
+      "countries": [
+        "Nigeria"
+      ],
+      "covered": [
+        "Nigeria"
+      ],
+      "pin": [
+        7.4,
+        8.6
+      ],
+      "layer": "literature",
+      "note": "Rivers and streams across Nigeria, from Niger State to the Niger Delta."
+    },
+    {
+      "id": "bj-rivers",
+      "name": "Benin: Ouémé, Mono and coastal lagoons",
+      "short": "Benin",
+      "region": "West & Central Africa",
+      "countries": [
+        "Benin"
+      ],
+      "covered": [
+        "Benin"
+      ],
+      "pin": [
+        2.4,
+        6.5
+      ],
+      "layer": "literature",
+      "note": "Estuaries and lagoons of southern Benin."
+    },
+    {
+      "id": "cm-rivers",
+      "name": "Cameroon rivers",
+      "short": "Cameroon",
+      "region": "West & Central Africa",
+      "countries": [
+        "Cameroon"
+      ],
+      "covered": [
+        "Cameroon"
+      ],
+      "pin": [
+        10.2,
+        5.7
+      ],
+      "layer": "literature",
+      "note": "Streams of the Cameroon western highlands and the Wouri estuary."
+    },
+    {
+      "id": "sl-rivers",
+      "name": "Sierra Leone rivers",
+      "short": "Sierra Leone",
+      "region": "West & Central Africa",
+      "countries": [
+        "Sierra Leone"
+      ],
+      "covered": [
+        "Sierra Leone"
+      ],
+      "pin": [
+        -13.1,
+        8.4
+      ],
+      "layer": "literature",
+      "note": "Orugu River and other streams near Freetown."
+    },
+    {
+      "id": "uk-rivers",
+      "name": "United Kingdom: Lough Neagh",
+      "short": "Lough Neagh",
+      "region": "Europe",
+      "countries": [
+        "United Kingdom"
+      ],
+      "covered": [
+        "United Kingdom"
+      ],
+      "pin": [
+        -6.4,
+        54.6
+      ],
+      "layer": "literature",
+      "note": "Lough Neagh in Northern Ireland, where sand is dredged from the lake bed."
+    },
+    {
+      "id": "ru-rivers",
+      "name": "Russia: Tom (Ob basin)",
+      "short": "Tom",
+      "region": "North & Central Asia",
+      "countries": [
+        "Russia"
+      ],
+      "covered": [
+        "Russia"
+      ],
+      "pin": [
+        85.0,
+        56.4
+      ],
+      "layer": "literature",
+      "note": "Tom River in western Siberia."
+    },
+    {
+      "id": "uz-rivers",
+      "name": "Uzbekistan: Kashkadarya",
+      "short": "Kashkadarya",
+      "region": "North & Central Asia",
+      "countries": [
+        "Uzbekistan"
+      ],
+      "covered": [
+        "Uzbekistan"
+      ],
+      "pin": [
+        66.0,
+        38.9
+      ],
+      "layer": "literature",
+      "note": "Kashkadarya and Guzardarya rivers in southern Uzbekistan."
+    },
+    {
+      "id": "ma-rivers",
+      "name": "Morocco: Sebou",
+      "short": "Morocco",
+      "region": "North Africa",
+      "countries": [
+        "Morocco"
+      ],
+      "covered": [
+        "Morocco"
+      ],
+      "pin": [
+        -5.5,
+        34.3
+      ],
+      "layer": "literature",
+      "note": "Sebou River."
+    },
+    {
+      "id": "et-rivers",
+      "name": "Ethiopia: Lake Tana (Blue Nile headwaters)",
+      "short": "Ethiopia",
+      "region": "East Africa",
+      "countries": [
+        "Ethiopia"
+      ],
+      "covered": [
+        "Ethiopia"
+      ],
+      "pin": [
+        37.3,
+        12.0
+      ],
+      "layer": "literature",
+      "note": "Lake Tana and its tributaries."
+    },
+    {
+      "id": "ug-rivers",
+      "name": "Uganda: Lake Victoria and Nile wetlands",
+      "short": "Uganda",
+      "region": "East Africa",
+      "countries": [
+        "Uganda"
+      ],
+      "covered": [
+        "Uganda"
+      ],
+      "pin": [
+        32.0,
+        0.2
+      ],
+      "layer": "literature",
+      "note": "Lwera and other wetland and lakeshore sand sites."
+    },
+    {
+      "id": "tz-coastal",
+      "name": "Tanzania: coastal rivers and shores",
+      "short": "Tanzania",
+      "region": "East Africa",
+      "countries": [
+        "Tanzania"
+      ],
+      "covered": [
+        "Tanzania"
+      ],
+      "pin": [
+        39.2,
+        -6.8
+      ],
+      "layer": "literature",
+      "note": "Dar es Salaam rivers and the mainland and Zanzibar coasts."
+    },
+    {
+      "id": "limpopo",
+      "name": "Limpopo",
+      "short": "Limpopo",
+      "region": "Southern Africa",
+      "countries": [
+        "South Africa",
+        "Zimbabwe",
+        "Botswana",
+        "Mozambique"
+      ],
+      "covered": [
+        "South Africa"
+      ],
+      "pin": [
+        30.1,
+        -22.9
+      ],
+      "layer": "literature",
+      "note": "Limpopo tributaries in South Africa, including the Nzhelele."
+    },
+    {
+      "id": "za-east-coast",
+      "name": "South Africa: KwaZulu-Natal and Eastern Cape rivers",
+      "short": "South Africa east coast",
+      "region": "Southern Africa",
+      "countries": [
+        "South Africa"
+      ],
+      "covered": [
+        "South Africa"
+      ],
+      "pin": [
+        30.9,
+        -29.6
+      ],
+      "layer": "literature",
+      "note": "Mvoti, Mdloti, Umzimvubu and other east-coast rivers and estuaries."
+    },
+    {
+      "id": "zambezi",
+      "name": "Zambezi",
+      "short": "Zambezi",
+      "region": "Southern Africa",
+      "countries": [
+        "Zimbabwe",
+        "Zambia",
+        "Mozambique",
+        "Malawi",
+        "Angola",
+        "Namibia",
+        "Botswana"
+      ],
+      "covered": [
+        "Zimbabwe"
+      ],
+      "pin": [
+        30.6,
+        -17.6
+      ],
+      "layer": "literature",
+      "note": "Zambezi tributaries, including the Manyame catchment."
+    },
+    {
+      "id": "africa-regional",
+      "name": "Africa (continental scope)",
+      "short": "Africa regional",
+      "region": "Africa",
+      "countries": [],
+      "covered": [],
+      "pin": [
+        20.0,
+        2.0
+      ],
+      "layer": "literature",
+      "note": "Africa-wide studies."
+    },
+    {
+      "id": "au-southeast",
+      "name": "South-eastern Australia rivers",
+      "short": "SE Australia",
+      "region": "Oceania",
+      "countries": [
+        "Australia"
+      ],
+      "covered": [
+        "Australia"
+      ],
+      "pin": [
+        150.6,
+        -33.6
+      ],
+      "layer": "literature",
+      "note": "Hawkesbury–Nepean, Hunter and Gippsland rivers."
+    },
+    {
+      "id": "global",
+      "name": "Global and multi-region scope",
+      "short": "Global",
+      "region": "Global",
+      "countries": [],
+      "covered": [],
+      "pin": null,
+      "layer": "literature",
+      "note": "Global reviews, multi-country comparisons, laboratory and modelling studies with no single field site, and work on alternatives to river sand."
     }
   ]
 }

@@ -12,7 +12,22 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'watch', 'basin', 'country', 'category', 'theme', 'language', 'river', 'review', 'from', 'to'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'unep', 'language', 'river', 'review', 'from', 'to'];
+
+// UNEP (2022), Sand and Sustainability: 10 strategic recommendations to avert a crisis. Titles shortened;
+// the three levels are the report's own grouping. The matching rules are in scripts/adapters.mjs.
+export const UNEP = [
+  {n: 1, label: 'Recognise sand as a strategic resource', level: 'Setting the overarching agenda'},
+  {n: 2, label: 'Include place-based perspectives for just sand transitions', level: 'Setting the overarching agenda'},
+  {n: 3, label: 'Enable a paradigm shift to a regenerative and circular future', level: 'Setting the overarching agenda'},
+  {n: 4, label: 'Adopt strategic and integrated policy and legal frameworks', level: 'Institutional and legal structure'},
+  {n: 5, label: 'Establish ownership and access through mineral rights and consenting', level: 'Institutional and legal structure'},
+  {n: 6, label: 'Map, monitor and report sand resources', level: 'Implementation'},
+  {n: 7, label: 'Establish best practices, national standards and a coherent international framework', level: 'Implementation'},
+  {n: 8, label: 'Promote resource efficiency and circularity', level: 'Implementation'},
+  {n: 9, label: 'Source responsibly', level: 'Implementation'},
+  {n: 10, label: 'Restore ecosystems and compensate for remaining losses', level: 'Implementation'}
+];
 
 const searchCache = new WeakMap();
 function corpus(r) {
@@ -20,7 +35,7 @@ function corpus(r) {
   if (!c) {
     c = normalize([r.gid, r.title, r.titleEn, r.publisher, r.authors, r.summary, r.location,
       r.countries.join(' '), (r.counties || []).join(' '), r.rivers.join(' '), r.topics.join(' '), r.themes.join(' '),
-      r.materials.join(' '), r.doi].join(' '));
+      r.materials.join(' '), (r.stages || []).join(' '), (r.domains || []).join(' '), r.reported?.amount, r.doi].join(' '));
     searchCache.set(r, c);
   }
   return c;
@@ -31,6 +46,10 @@ export function matches(r, f, skip) {
   if (terms.length) { const c = corpus(r); if (!terms.every(t => c.includes(t))) return false; }
   const is = (key, test) => skip === key || !f[key] || test(f[key]);
   return is('watch', v => r.watch === v) &&
+    is('layer', v => r.layer === v) &&
+    is('stage', v => (r.stages || []).includes(v)) &&
+    is('domain', v => (r.domains || []).includes(v)) &&
+    is('unep', v => (r.unep || []).includes(Number(v))) &&
     is('basin', v => r.basins.includes(v)) &&
     is('country', v => r.countries.includes(v)) &&
     is('category', v => r.category === v) &&
@@ -81,13 +100,36 @@ export const CSV_COLUMNS = [
   ['Location', r => r.location], ['Counties / districts', r => (r.counties || []).join('; ')], ['Rivers', r => r.rivers.join('; ')],
   ['Title (original)', r => r.title], ['Title (English)', r => r.titleEn],
   ['Publisher', r => r.publisher], ['Category', r => r.category], ['Date', r => r.date || ''],
-  ['Date kind', r => r.dateKind], ['Language', r => r.language], ['Themes (derived)', r => r.themes.join('; ')],
+  ['Date precision', r => r.date ? r.datePrecision || 'day' : ''], ['Date kind', r => r.dateKind], ['Language', r => r.language], ['Themes (derived)', r => r.themes.join('; ')],
+  ['Stages', r => (r.stages || []).join('; ')], ['Impact domains', r => (r.domains || []).join('; ')], ['Stage and domain coding', r => r.frameworkSource || ''],
+  ['UNEP recommendations (derived)', r => (r.unep || []).join('; ')], ['Reported extraction', r => r.reported?.amount || ''], ['Listed in', r => (r.evidenceBase || []).join('; ')],
   ['Topics (member)', r => r.topics.join('; ')], ['Materials', r => r.materials.join('; ')],
   ['English summary', r => r.summary], ['Limitations', r => r.limitations],
   ['Review status', r => r.review], ['URL', r => r.url], ['DOI', r => r.doi]
 ];
 
+// Journal metadata often gives only a month or a year; those dates are stored as the first day of the
+// period with datePrecision set, and must not be shown as if the day were known.
 export function dateLabel(r) {
-  return r.date ? new Intl.DateTimeFormat('en', {year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC'})
-    .format(new Date(r.date + 'T12:00:00Z')) : 'Date unverified';
+  if (!r.date) return 'Date unverified';
+  if (r.datePrecision === 'year') return r.date.slice(0, 4);
+  const opts = r.datePrecision === 'month' ? {year: 'numeric', month: 'short'} : {year: 'numeric', month: 'short', day: 'numeric'};
+  return new Intl.DateTimeFormat('en', {...opts, timeZone: 'UTC'}).format(new Date(r.date + 'T12:00:00Z'));
+}
+
+// Reference-manager export (RIS) for the records in view.
+export function ris(records) {
+  const type = {Research: 'JOUR', Official: 'RPRT', News: 'NEWS', Opinion: 'NEWS', Project: 'RPRT', Context: 'GEN'};
+  const line = (tag, value) => value ? `${tag}  - ${String(value).replace(/\s+/g, ' ').trim()}` : '';
+  return records.map(r => [
+    line('TY', type[r.category] || 'GEN'),
+    line('TI', r.titleEn || r.title),
+    ...String(r.authors || '').replace(/\s+et al\.?$/, '').split(/,\s*/).filter(a => a && a !== 'Not stated').map(a => line('AU', a)),
+    line(r.category === 'Research' ? 'JO' : 'PB', r.publisher),
+    line('PY', r.date ? r.date.slice(0, 4) : ''),
+    line('DA', r.date ? (r.datePrecision === 'year' ? r.date.slice(0, 4) + '///' : r.datePrecision === 'month' ? r.date.slice(0, 7).replace('-', '/') + '//' : r.date.replace(/-/g, '/')) : ''),
+    line('DO', r.doi), line('UR', r.url), line('LA', r.language), line('AB', r.summary),
+    line('N1', `Summary written for Global Sand Watch (${r.gid || ''}); not the publisher's abstract.`),
+    'ER  - '
+  ].filter(Boolean).join('\r\n')).join('\r\n\r\n') + '\r\n';
 }

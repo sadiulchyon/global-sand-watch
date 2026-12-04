@@ -3,7 +3,8 @@
 //   node scripts/sync.mjs                 fetch from each watch's archiveUrl
 //   node scripts/sync.mjs --from DIR      read DIR/<watch-id>.json for member watches (offline / testing)
 //
-// Hosted regions (watches with archivePath, e.g. Kenya and Rwanda) are always read from this repository.
+// Hosted regions and layers (watches with archivePath: Kenya, Rwanda, the research literature) are always
+// read from this repository.
 //
 // If one watch cannot be fetched or parsed, its records from the previous global archive
 // are kept and the watch is marked stale, so a single outage never empties the archive.
@@ -78,20 +79,26 @@ for (const watch of registry.watches) {
 
 // The same article can be filed by two watches (e.g. a regional story). Keep both records,
 // since each watch's summary and review are its own, but link them so counts can be read carefully.
-const byUrl = new Map();
+// A study is the same source whether a watch filed its publisher page or its DOI, so DOIs are matched too.
+const doiOf = r => (String(r.doi || '').match(/10\.\d{4,9}\/\S+/) || String(r.url || '').match(/doi\.org\/(10\.\d{4,9}\/\S+)/i)?.slice(1) || [''])[0].toLowerCase().replace(/[.,;)]+$/, '');
+const bySource = new Map();
+const file = (key, r) => { if (!key) return; if (!bySource.has(key)) bySource.set(key, new Set()); bySource.get(key).add(r); };
 for (const r of records) {
-  const key = canonicalUrl(r.url);
-  if (!key) continue;
-  if (!byUrl.has(key)) byUrl.set(key, []);
-  byUrl.get(key).push(r);
+  delete r.alsoIn;
+  file(canonicalUrl(r.url), r);
+  const doi = doiOf(r);
+  file(doi && `doi:${doi}`, r);
 }
-let crossWatch = 0;
-for (const group of byUrl.values()) {
-  const watches = new Set(group.map(r => r.watch));
-  if (watches.size < 2) continue;
-  crossWatch++;
-  for (const r of group) r.alsoIn = group.filter(o => o !== r).map(o => o.gid);
+const linked = new Map();
+for (const group of bySource.values()) {
+  if (new Set([...group].map(r => r.watch)).size < 2) continue;
+  for (const r of group) {
+    if (!linked.has(r)) linked.set(r, new Set());
+    for (const o of group) if (o !== r && o.watch !== r.watch) linked.get(r).add(o.gid);
+  }
 }
+for (const [r, others] of linked) r.alsoIn = [...others].sort();
+const crossWatch = new Set([...linked.keys()].map(r => [r.gid, ...r.alsoIn].sort()[0])).size;
 
 records.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid));
 const archive = {
@@ -104,5 +111,5 @@ const archive = {
 };
 mkdirSync(path.dirname(outFile), {recursive: true});
 writeFileSync(outFile, JSON.stringify(archive) + '\n');
-console.log(`Wrote ${records.length} records from ${watchStatus.filter(w => w.records).length} watches; ${crossWatch} URLs shared across watches.`);
+console.log(`Wrote ${records.length} records from ${watchStatus.filter(w => w.records).length} watches; ${crossWatch} sources shared across watches.`);
 if (watchStatus.some(w => w.stale)) process.exitCode = 0; // stale data is reported, not fatal

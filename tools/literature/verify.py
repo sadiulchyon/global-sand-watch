@@ -1,0 +1,104 @@
+"""Verify candidate records: fetch each evidence URL, extract text, check dateQuote and figureQuotes verbatim.
+Usage: python3 -I verify.py candidates.json [more.json ...] --pages DIR --out report.json
+Each candidate is checked against c['evidenceUrl'] (or c['url']). Statuses: ok | quote | thin | fetch.
+"""
+import sys, json, re, html, hashlib, subprocess, unicodedata, urllib.request, time
+from pathlib import Path
+args = sys.argv[1:]
+pages = Path(args[args.index('--pages') + 1]); out = Path(args[args.index('--out') + 1]); pages.mkdir(parents=True, exist_ok=True)
+skip = {args[args.index('--pages') + 1], args[args.index('--out') + 1]}
+files = [a for a in args if a.endswith('.json') and a not in skip]
+SWIFT = str(Path(__file__).with_name('pdftext.swift'))
+UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36'
+
+def norm(s):
+    s = unicodedata.normalize('NFKC', html.unescape(s or ''))
+    for a, b in (('’', "'"), ('‘', "'"), ('“', '"'), ('”', '"'), ('–', '-'), ('—', '-'), ('‐', '-'), ('‑', '-'), ('\xa0', ' '), ('​', '')): s = s.replace(a, b)
+    s = re.sub(r'(\w)-\s*\n\s*(\w)', r'\1\2', s)
+    s = re.sub(r'\s+', ' ', s)
+    s = re.sub(r'\s+([.,;:!?)])', r'\1', s)
+    return s.replace('-', '').strip().lower()
+
+def json_text(raw):
+    chunks = re.findall(r'(?is)<script[^>]*>(.*?)</script>', raw)
+    t = ' '.join(chunks)
+    t = re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), t)
+    t = t.replace('\\n', ' ').replace('\\"', '"').replace('\\/', '/').replace('\\t', ' ')
+    return re.sub(r'(?s)<[^>]+>', ' ', t)
+
+def html_text(raw):
+    extra = json_text(raw)
+    body = re.sub(r'(?is)<(script|style|noscript)[^>]*>.*?</\1>', ' ', raw)
+    meta = ' '.join(re.findall(r'(?i)<meta[^>]+content="([^"]*)"', raw))
+    times = ' '.join(re.findall(r'(?i)datetime="([^"]*)"', raw))
+    return re.sub(r'(?s)<[^>]+>', ' ', body) + ' ' + meta + ' ' + times + ' ' + extra
+
+def api_text(raw):
+    # Crossref / OpenAlex JSON: flatten strings, rebuild OpenAlex inverted abstracts, expose date-parts as ISO strings.
+    try: d = json.loads(raw)
+    except Exception: return raw
+    parts = []
+    def walk(x, key=''):
+        if isinstance(x, dict):
+            if key == 'abstract_inverted_index' and x:
+                n = max(max(v) for v in x.values()) + 1; w = [''] * n
+                for wd, pos in x.items():
+                    for p in pos: w[p] = wd
+                parts.append(' '.join(w)); return
+            if 'date-parts' in x:
+                try:
+                    p = [str(v) for v in x['date-parts'][0] if v]; parts.append('-'.join([p[0]] + [v.zfill(2) for v in p[1:]]))
+                except Exception: pass
+            for k, v in x.items(): walk(v, k)
+        elif isinstance(x, list):
+            for v in x: walk(v, key)
+        elif x is not None: parts.append(re.sub(r'(?s)<[^>]+>', ' ', str(x)))
+    walk(d); return ' '.join(parts)
+
+def fetch(url):
+    key = hashlib.sha256(url.encode()).hexdigest()[:16]
+    for ext in ('.txt',):
+        c = pages / (key + ext)
+        if c.exists(): return c.read_text(errors='ignore')
+    last = None
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'text/html,application/pdf,application/json;q=0.9,*/*;q=0.8', 'Accept-Language': 'en'})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                data = r.read(); ctype = r.headers.get('Content-Type', '')
+            break
+        except Exception as e:
+            last = e; time.sleep(3)
+    else:
+        raise last
+    if data[:5] == b'%PDF-' or 'pdf' in ctype.lower():
+        f = pages / (key + '.pdf'); f.write_bytes(data)
+        text = subprocess.run(['swift', SWIFT, str(f)], capture_output=True, timeout=300).stdout.decode('utf8', 'ignore')
+    else:
+        raw = data.decode('utf8', 'ignore')
+        text = api_text(raw) if ('json' in ctype.lower() or raw.lstrip()[:1] in '{[') else html_text(raw)
+    (pages / (key + '.txt')).write_text(text)
+    return text
+
+report = []; counts = {}
+for f in files:
+    for c in json.loads(Path(f).read_text()):
+        ev = c.get('evidenceUrl') or c['url']
+        entry = {'url': c['url'], 'evidenceUrl': ev, 'file': f}
+        try:
+            t = norm(fetch(ev))
+            missing = [q for q in ([c.get('dateQuote')] if c.get('date') else []) + list(c.get('figureQuotes') or []) if q and norm(q) not in t]
+            nums = set(re.findall(r'\d[\d,.]*\d|\d', c.get('summary', '')))
+            quoted = ' '.join(list(c.get('figureQuotes') or []) + [c.get('dateQuote') or '', c.get('title') or '', c.get('originalTitle') or ''])
+            unbacked = sorted(n for n in nums if n.rstrip('.,') not in quoted and n.replace(',', '') not in quoted.replace(',', ''))
+            if len(t) < 400: entry.update(status='thin', chars=len(t))
+            elif missing: entry.update(status='quote', missing=missing[:4])
+            elif unbacked: entry.update(status='unbacked', numbers=unbacked[:8])
+            else: entry['status'] = 'ok'
+        except Exception as e:
+            entry.update(status='fetch', error=str(e)[:160])
+        counts[entry['status']] = counts.get(entry['status'], 0) + 1
+        report.append(entry)
+        print(f"{entry['status']:9s}", c['url'][:110], flush=True)
+out.write_text(json.dumps(report, ensure_ascii=False, indent=1))
+print(counts)

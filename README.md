@@ -1,6 +1,6 @@
 # Global Sand Watch
 
-One searchable archive of source-backed evidence on river sand extraction, by river basin and country. It combines independent member watches with countries that Global Sand Watch collects itself.
+One searchable archive of source-backed evidence on river sand extraction, by river basin and country. It combines independent member watches, countries that Global Sand Watch collects itself, and a worldwide layer of research studies.
 
 Live site: https://sadiulchyon.github.io/global-sand-watch/
 
@@ -10,6 +10,7 @@ Live site: https://sadiulchyon.github.io/global-sand-watch/
 | [Mekong Sand Watch](https://sadiulchyon.github.io/mekong-sand-watch/) | Mekong | Member watch, synced daily |
 | **Kenya** | Athi, Tana, Lake Victoria (KE), Rift Valley, Ewaso Ng'iro North, national | Hosted here: [plan](watches/kenya/collection-plan.json), [data](watches/kenya/archive.json), daily collector |
 | **Rwanda** | Nile and Congo headwaters, national | Hosted here: [plan](watches/rwanda/collection-plan.json), [data](watches/rwanda/archive.json), daily collector |
+| **Research literature** | River basins and countries worldwide | Hosted here: [data](watches/literature/archive.json), built with [tools/literature](tools/literature/) (run by hand, not by a workflow) |
 
 Member watches stay independent: each keeps its own collector, editorial policy, secrets, site and repository, and Global Sand Watch only reads their published `data/archive.json`. Hosted regions live entirely in this repository under `watches/<country>/`.
 
@@ -35,7 +36,8 @@ node scripts/build-pages.mjs   # static site in _site/
   - a heuristic basin split for Bangladesh: Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali records go to the SE hill-rivers basin, the rest to GBM.
 - Bangladesh records are included only when accepted by that watch. Mekong and Kenya records show their review status (mostly pending owner review) on every record.
 - If a member watch cannot be fetched, its previous records are kept and it is marked stale.
-- The same URL filed by two sources is kept in both and linked with `alsoIn`.
+- The same source filed by two collections (same URL or same DOI) is kept in both and linked with `alsoIn`.
+- It adds three rule-based indices so collections can be compared: themes, the stages and impact domains of the review below, and UNEP's ten recommendations (see [Evidence lenses](#evidence-lenses)).
 
 ## Hosted regions (Kenya, Rwanda)
 
@@ -49,6 +51,33 @@ Each hosted region has, under `watches/<id>/`:
 Kenya records are filed by the Water Resources Authority basin area of their named river and list the counties they name; Kenya-wide material goes to "Kenya (national scope)".
 
 `collector/collect.mjs` (adapted from the Mekong Sand Watch collector) runs from `.github/workflows/collect.yml` daily at 16:20 UTC, or by hand with `region`, `max_records` and `dry_run`. It searches (TinyFish), reads each original page (TinyFish, direct read, then a capped Firecrawl fallback), has Claude draft a record whose date and figure quotes must appear verbatim in the article, and requires a second Claude review before saving. It needs repository secrets `ANTHROPIC_API_KEY` and `TINYFISH_API_KEY` (`FIRECRAWL_API_KEY` optional); without them it fails safely and saves nothing.
+
+## Research literature layer
+
+`watches/literature/archive.json` holds research studies and reports in the global schema, with a few extra fields (`datePrecision`, `stages`, `domains`, `frameworkSource`, `reported`, `evidenceBase`). They come from three places:
+
+1. the literature table of Park et al. (2026), [River Sand and Gravel Mining: Global Drivers, Impacts, and Pathways for Sustainable Management](https://doi.org/10.1029/2024RG000868), *Reviews of Geophysics* (CC BY). The authors' copy of Supplementary Table S1 (14 June 2025, 336 entries) was used; the published review counts 411 works, so the list here is incomplete;
+2. the reference lists of UNEP's *Sand and Sustainability* reports ([2022](https://unepgrid.ch/en/resource/2022SAND), [2019](https://unepgrid.ch/en/resource/2AD54533));
+3. an [OpenAlex](https://openalex.org/) title-and-abstract search for studies published since the review's January 2025 cut-off.
+
+How a record is made (scripts in [tools/literature](tools/literature/)):
+
+- `lit_resolve.py` matches each table entry to a DOI in Crossref (title similarity checked) and takes the title, journal, authors and publication date from there. Entries with no confirmed DOI are read from their source page by a research agent instead, or left out.
+- `lit_fetch_new.py` and `lit_select_new.py` search OpenAlex, screen for relevance and confirm dates in Crossref.
+- AI agents write each summary from the abstract (and, for reviewed studies, the table entry). `import_literature.py` rejects any summary containing a number that is not in that text. Full papers are not re-read; every record says what its summary is based on.
+- Web-read sources (reports, pages without a DOI) go through `verify.py`, which re-downloads the page and requires the quoted date and every quoted figure to appear in it verbatim.
+- Stage and impact-domain coding and reported extraction figures come from the review's table. For post-review studies an agent codes stage and domain from the abstract, and an extraction figure is kept only if it is a verbatim phrase from the abstract.
+- Studies are filed under a river basin where the literature is dense and a country group elsewhere (`tools/literature/basins.py`). Global, laboratory and multi-region work goes to `global`, which has no map pin.
+
+Rebuild with `python3 -I tools/literature/import_literature.py . WORKDIR`, where `WORKDIR` holds the intermediate files named at the top of that script. Record IDs (`LIT-…`) stay stable across rebuilds. All records await owner review.
+
+## Evidence lenses
+
+- **Drivers → Extent → Impacts → Management**, and the hydrogeomorphic, ecological and socio-economic impact domains, follow the review above. Research records keep the review's coding (`frameworkSource: "review table"`) or an agent's coding; watch records are indexed by keyword rules (`frameworkSource: "derived"`).
+- **UNEP's ten recommendations** (2022) are matched to records by keyword rules over topics and titles (`unep: [numbers]`). The index points to relevant evidence. It is not an assessment of any country.
+- The site also lists reported extraction volumes with each study's estimation method, and the countries with the most research and no watch.
+
+The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `UNEP_RECOMMENDATIONS`).
 
 ## Deployment
 
@@ -65,4 +94,4 @@ Kenya records are filed by the Water Resources Authority basin area of their nam
 
 ## Limits
 
-Counts are of sources, not mining incidents. Coverage is uneven: Bangladesh is the only GBM country covered, the Mekong collection leans toward Viet Nam, Kenya (mostly English-language press, with little from the north and north-east) and Rwanda (mostly Kigali Today and Kinyarwanda press) are agent-collected seed archives still awaiting owner review, and countries not yet covered show no records. Acceptance is not independent verification.
+Counts are of sources, not mining incidents. A study and a news report are different kinds of evidence, and the research layer favours well-studied rivers and English-language journals. Coverage is uneven: Bangladesh is the only GBM country covered, the Mekong collection leans toward Viet Nam, Kenya (mostly English-language press, with little from the north and north-east) and Rwanda (mostly Kigali Today and Kinyarwanda press) are agent-collected seed archives still awaiting owner review, and countries not yet covered show no records. Acceptance is not independent verification.

@@ -4,8 +4,8 @@ import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {adapt, riverFacet, themesFor, CATEGORIES} from './adapters.mjs';
-import {csv, filterRecords, facetCounts, normalize, safeUrl, sortRecords} from '../public/core.js';
+import {adapt, riverFacet, themesFor, lensesFor, CATEGORIES, STAGES, DOMAINS, UNEP_RECOMMENDATIONS} from './adapters.mjs';
+import {UNEP, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = p => readFileSync(path.join(root, p), 'utf8');
@@ -17,6 +17,7 @@ const registry = JSON.parse(read('public/watches.json'));
 const basinIds = new Set(registry.basins.map(b => b.id));
 ok(basinIds.size === registry.basins.length, 'basin ids are unique');
 ok(new Set(registry.watches.map(w => w.id)).size === registry.watches.length, 'watch ids are unique');
+const stageNames = STAGES.map(x => x[0]), domainNames = DOMAINS.map(x => x[0]);
 for (const w of registry.watches) {
   ok(['live', 'planned', 'paused'].includes(w.status), `${w.id}: known status`);
   ok(w.basins.every(b => basinIds.has(b)) && basinIds.has(w.defaultBasin), `${w.id}: basins exist`);
@@ -29,6 +30,12 @@ for (const w of registry.watches) {
       ok(r.countries.every(c => w.countries.includes(c)) && r.basins.every(b => w.basins.includes(b)), `${r.id}: country and basin belong to ${w.id}`);
       ok(r.date === null ? /unverified/i.test(r.dateKind) : /\S/.test(r.dateEvidence), `${r.id}: date has evidence or is marked unverified`);
       ok(typeof r.review === 'string' && r.review && typeof r.summary === 'string' && r.summary.length > 40, `${r.id}: review and summary`);
+      if (w.kind === 'literature') {
+        ok(Array.isArray(r.evidenceBase) && r.evidenceBase.length, `${r.id}: says where the source was listed`);
+        ok(!r.doi || /^10\.\d{4,9}\/\S+$/.test(r.doi), `${r.id}: DOI format`);
+        ok(r.date === null || ['day', 'month', 'year'].includes(r.datePrecision), `${r.id}: date precision`);
+        if (r.frameworkSource) ok(r.stages.every(x => stageNames.includes(x)) && r.domains.every(x => domainNames.includes(x)), `${r.id}: framework coding uses known stages and domains`);
+      }
     }
     if (hostedArchive.records.length) ok(w.status === 'live', `${w.id}: has records so status should be live`);
   } else if (w.status === 'live') ok(safeUrl(w.archiveUrl) && safeUrl(w.siteUrl), `${w.id}: live watch has archive and site URLs`);
@@ -40,7 +47,10 @@ for (const w of registry.watches) {
 }
 for (const b of registry.basins) {
   ok(b.covered.every(c => b.countries.includes(c)), `${b.id}: covered countries are basin countries`);
-  ok(b.pin.length === 2 && Math.abs(b.pin[0]) <= 180 && Math.abs(b.pin[1]) <= 90, `${b.id}: pin is lon/lat`);
+  // Scopes with no single place on the map (global and multi-region studies) have no pin.
+  if (b.pin === null) ok(b.layer === 'literature' && !b.countries.length, `${b.id}: only place-less research scopes may omit a pin`);
+  else ok(b.pin.length === 2 && Math.abs(b.pin[0]) <= 180 && Math.abs(b.pin[1]) <= 90, `${b.id}: pin is lon/lat`);
+  ok(typeof b.region === 'string' && b.region && typeof b.name === 'string' && b.name, `${b.id}: has a name and region`);
 }
 
 // Archive
@@ -56,7 +66,9 @@ for (const r of archive.records) {
   ok(typeof r.title === 'string' && r.title.trim(), `${r.gid}: has title`);
   ok(typeof r.summary === 'string', `${r.gid}: summary is text`);
   ok(!r.url || safeUrl(r.url), `${r.gid}: url is http(s)`);
-  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
+  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
+  ok(['Watch records', 'Research literature'].includes(r.layer), `${r.gid}: layer`);
+  for (const g of r.alsoIn || []) ok(g !== r.gid, `${r.gid}: alsoIn does not point at itself`);
 }
 for (const w of archive.watches) {
   const n = archive.records.filter(r => r.watch === w.id).length;
@@ -83,10 +95,19 @@ ok(mk.records[0].rivers.join() === 'Hau / Bassac,Mekong', 'Mekong river aliases 
 ok(mk.records[0].review === 'Member review pending', 'Mekong pending review is preserved');
 ok(riverFacet('Not named') === '' && riverFacet('Padma River') === 'Padma', 'river facet cleanup');
 ok(!themesFor('Erosion threatens the river').includes('Violence & intimidation'), 'threatens is not violence');
+ok(!themesFor('Benthic community structure').includes('Livelihoods & community conflict') && themesFor('Community protests dredging').includes('Livelihoods & community conflict'), 'a benthic community is not a human one');
+ok(!themesFor('Impact of urban growth on a refined model').some(t => /Policy|Enforcement/.test(t)) && themesFor('Mining Act amended; court bans dredging').includes('Policy, law & courts'), 'impact, urban and refined are not Act, ban and fine');
+const lens = lensesFor({topics: ['Illegal extraction', 'Riverbank erosion'], materials: ['Sand'], titleEn: 'Mobile court fines dredger owners'});
+ok(lens.stages.includes('Impacts') && lens.stages.includes('Management') && lens.domains.includes('Hydrogeomorphic') && lens.frameworkSource === 'derived', 'stages and domains derived for watch records');
+ok(lens.unep.includes(9) && !lens.unep.includes(8), 'UNEP recommendation index');
+const coded = lensesFor({topics: ['erosion'], title: 'T', stages: ['Extent'], domains: [], frameworkSource: 'review table'});
+ok(coded.stages.join() === 'Extent' && coded.domains.length === 0 && coded.frameworkSource === 'review table', 'review coding is kept, not re-derived');
+ok(UNEP_RECOMMENDATIONS.length === 10 && UNEP_RECOMMENDATIONS.every((x, i) => x[0] === i + 1), 'ten UNEP recommendations in order');
+ok(UNEP.every((u, i) => u.n === i + 1 && u.label === UNEP_RECOMMENDATIONS[i][1]), 'UNEP labels in the browser match the indexing rules');
 
 // Browser helpers
 const recs = archive.records;
-ok(filterRecords(recs, {basin: 'mekong'}).every(r => r.watch === 'mekong'), 'basin filter');
+ok(filterRecords(recs, {basin: 'mekong'}).every(r => r.basins.includes('mekong')) && filterRecords(recs, {basin: 'mekong', layer: 'Watch records'}).every(r => r.watch === 'mekong'), 'basin filter');
 ok(filterRecords(recs, {q: 'vietnam'}).length === filterRecords(recs, {q: 'Viet Nam'}).length, 'country aliases in search');
 ok(normalize('Tiền') === 'tien', 'diacritics folded');
 const sorted = sortRecords(recs, 'newest');
@@ -95,6 +116,11 @@ const fc = facetCounts(recs, {basin: 'gbm'}, 'basin', r => r.basins);
 ok(fc.some(([v]) => v === 'mekong'), 'facet counts ignore their own filter');
 ok(csv([['=SUM(1)', 'a"b']]) === '﻿"\'=SUM(1)","a""b"', 'CSV escapes formulas and quotes');
 ok(safeUrl('javascript:alert(1)') === '', 'unsafe URLs rejected');
+ok(filterRecords(recs, {layer: 'Research literature'}).every(r => r.watch === 'literature'), 'layer filter');
+ok(filterRecords(recs, {stage: 'Extent', unep: '6'}).every(r => r.stages.includes('Extent') && r.unep.includes(6)), 'stage and UNEP filters');
+ok(dateLabel({date: '2019-01-01', datePrecision: 'year'}) === '2019' && dateLabel({date: '2019-03-01', datePrecision: 'month'}) === 'Mar 2019', 'coarse dates are not shown as days');
+const risText = ris([{category: 'Research', title: 'A study', authors: 'A. One, B. Two et al.', publisher: 'J', date: '2020-05-01', datePrecision: 'month', doi: '10.1/x', url: 'https://doi.org/10.1/x', summary: 'S'}]);
+ok(/^TY  - JOUR/.test(risText) && risText.includes('AU  - B. Two') && risText.includes('PY  - 2020') && risText.trim().endsWith('ER  -'), 'RIS export');
 
 // Collector helpers (the collector itself needs API keys and runs in GitHub Actions)
 const {focusedSearch, interleave, canonicalUrl} = await import('../collector/search-plan.mjs');
@@ -110,6 +136,7 @@ for (const w of registry.watches.filter(w => w.hosted && existsSync(path.join(ro
 
 // Static assets referenced by the page
 const html = read('public/index.html');
+for (const id of ['lit-regions', 'lens-framework', 'lens-unep', 'lens-volumes', 'lens-gaps', 'export-ris', 'toast']) ok(html.includes(`id="${id}"`), `page has #${id}`);
 for (const ref of ['styles.css', 'app.js', 'assets/mark.svg']) ok(html.includes(ref) && existsSync(path.join(root, 'public', ref)), `asset ${ref}`);
 ok(existsSync(path.join(root, 'public/world-shapes.js')), 'world shapes built');
 

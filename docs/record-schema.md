@@ -1,12 +1,12 @@
 # Global record schema (global-v1)
 
-Every record in `public/data/archive.json` has this shape. Member watches (Bangladesh, Mekong) are mapped into it by adapters in `scripts/adapters.mjs`. Hosted regions (Kenya, Rwanda) store their records directly in this shape in `watches/<id>/archive.json` as `{"schemaVersion": 1, "updated": "YYYY-MM-DD", "records": [...], "sources": [...], "runs": [...]}`.
+Every record in `public/data/archive.json` has this shape. Member watches (Bangladesh, Mekong) are mapped into it by adapters in `scripts/adapters.mjs`. Hosted regions (Kenya, Rwanda) and the research-literature layer store their records directly in this shape in `watches/<id>/archive.json` as `{"schemaVersion": 1, "updated": "YYYY-MM-DD", "records": [...], "sources": [...], "runs": [...]}`.
 
 | Field | Type | Notes |
 |---|---|---|
 | `gid` | string | Set by the aggregator: `<watch>:<sourceId>`. Not needed in member archives. |
 | `watch` | string | Set by the aggregator. |
-| `sourceId` / `id` | string | Record ID within its watch or region, stable forever (`BSW-…`, `MSW-…`, `KSW-…`, `RSW-…`). Hosted archives use `id`. |
+| `sourceId` / `id` | string | Record ID within its watch or region, stable forever (`BSW-…`, `MSW-…`, `KSW-…`, `RSW-…`, `LIT-…`). Hosted archives use `id`. |
 | `title` | string | Headline in the original language, as published. |
 | `titleEn` | string | English headline; empty if `title` is English. Machine-assisted translations must say so in `limitations`. |
 | `publisher`, `authors` | string | |
@@ -30,6 +30,21 @@ Every record in `public/data/archive.json` has this shape. Member watches (Bangl
 | `review` | string | `Accepted by member watch`, `Member review pending`, or for hosted regions `Owner review pending` / `Accepted`. |
 | `reviewDetail` | string | How it was reviewed. |
 | `collectedAt` | `YYYY-MM-DD` | When the member watch collected it. |
-| `alsoIn` | string[] | Set by the aggregator when another watch files the same URL. |
+| `alsoIn` | string[] | Set by the aggregator when another collection files the same URL or DOI. |
+| `layer` | string | Set by the aggregator: `Watch records` or `Research literature`. |
+| `stages` | string[] | `Drivers`, `Extent`, `Impacts`, `Management`. Kept if the record supplies them with `frameworkSource`; otherwise set by rule. |
+| `domains` | string[] | `Hydrogeomorphic`, `Ecological`, `Socio-economic`. Same rule as `stages`. |
+| `frameworkSource` | string | `review table`, `AI agent coding of the abstract`, or `derived` (keyword rules). |
+| `unep` | number[] | Set by the aggregator: UNEP (2022) recommendations 1–10 matched by keyword rules. |
+
+Research-literature records (`watches/literature/archive.json`) also carry:
+
+| Field | Type | Notes |
+|---|---|---|
+| `datePrecision` | `day`, `month`, `year` | Journal metadata often gives only a month or year. The date is stored as the first day of that period and displayed at its real precision. |
+| `reported` | object | `amount`, `method`, `area`: extraction figures as reported by the study, from the review table or verbatim from the abstract. |
+| `compoundDrivers` | string | Other human pressures the review table notes for the study site. |
+| `evidenceBase` | string[] | Where the source was listed (review table entry, UNEP report, OpenAlex search). |
+| `evidenceUrl` | string | Page that was read and checked, when it differs from `url`. |
 
 Rules that apply to every watch: keep original titles and dates; never take figures from search snippets; attribute allegations; record a null date rather than invent one; count repeated coverage of one incident as one incident in analysis, not in the archive.
