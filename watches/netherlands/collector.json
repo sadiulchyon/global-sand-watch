@@ -1,0 +1,47 @@
+{
+  "watch": "netherlands",
+  "country": "Netherlands",
+  "idPrefix": "NLD",
+  "label": "Netherlands",
+  "basins": [
+    {
+      "id": "nw-europe",
+      "name": "North-west Europe: Ems, Rhine and Meuse"
+    }
+  ],
+  "counties": [
+    "Friesland",
+    "South Holland"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "IJsselmeer",
+    "Valkenburgse Meer"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Netherlands sand mining",
+    "illegal sand mining Netherlands river",
+    "zandwinning rivier plas omwonenden",
+    "zandwinning Noordzee suppletie",
+    "grindwinning Maas Limburg"
+  ],
+  "historicalSearches": [
+    "Netherlands sand mining river",
+    "zandwinning rivier plas omwonenden"
+  ],
+  "focusedSearches": [
+    "North-west Europe: Ems, Rhine and Meuse sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|grindwinning|zandwinning",
+  "scope": "Only include sources substantively about sand and gravel extraction in Netherlands. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "North Sea dredging and coastal nourishment go to north-sea; rivers, pits and national items to nw-europe.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "nw-europe"
+}

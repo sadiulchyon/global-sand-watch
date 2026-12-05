@@ -1,0 +1,69 @@
+{
+ "watch": "poland",
+ "name": "Poland",
+ "status": "Seed collection: 4 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "POL",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "Polish",
+  "English"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "vistula",
+   "name": "Vistula (Polish Carpathian rivers)"
+  },
+  {
+   "id": "pl-other",
+   "name": "Poland: Oder, other rivers, coast and national scope"
+  }
+ ],
+ "basinAssignment": "Vistula and its tributaries go to vistula; Oder system, coast and national items to pl-other.",
+ "searchTerms": {
+  "Polish": [
+   "nielegalne wydobycie piasku z rzeki",
+   "wydobycie żwiru Dunajec",
+   "pobór kruszywa z rzeki Wisły",
+   "nielegalna żwirownia"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PAP",
+   "kind": "News"
+  },
+  {
+   "name": "Nauka w Polsce",
+   "kind": "News"
+  },
+  {
+   "name": "OKO.press",
+   "kind": "News"
+  },
+  {
+   "name": "TVN24",
+   "kind": "News"
+  },
+  {
+   "name": "Wody Polskie",
+   "kind": "News"
+  },
+  {
+   "name": "Notes from Poland",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}

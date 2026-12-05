@@ -1,0 +1,66 @@
+{
+  "watch": "iran",
+  "country": "Iran",
+  "idPrefix": "IRN",
+  "label": "Iran",
+  "basins": [
+    {
+      "id": "ir-rivers",
+      "name": "Iran rivers"
+    },
+    {
+      "id": "tigris-euphrates",
+      "name": "Tigris and Euphrates"
+    }
+  ],
+  "counties": [
+    "Bushehr",
+    "Fars",
+    "Gilan",
+    "Golestan",
+    "Khuzestan",
+    "Lorestan",
+    "Mazandaran",
+    "West Azerbaijan"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Babolrud",
+    "Gader River",
+    "Haraz River",
+    "Haraz road river",
+    "Jam River",
+    "Lake Urmia",
+    "Mohammadabad River",
+    "Riz River",
+    "Sefidrud",
+    "Shastkalateh River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Iran sand mining",
+    "illegal sand mining Iran river",
+    "برداشت غیرمجاز شن و ماسه رودخانه",
+    "برداشت بی رویه شن و ماسه",
+    "قاچاق شن و ماسه بستر رودخانه"
+  ],
+  "historicalSearches": [
+    "Iran sand mining river",
+    "برداشت غیرمجاز شن و ماسه رودخانه"
+  ],
+  "focusedSearches": [
+    "Iran rivers sand mining",
+    "Tigris and Euphrates sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|برداشت|قاچاق",
+  "scope": "Only include sources substantively about sand and gravel extraction in Iran. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Karun, Karkheh and other Tigris-system rivers go to tigris-euphrates; others and national items to ir-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ir-rivers"
+}

@@ -1,0 +1,63 @@
+{
+  "watch": "turkey",
+  "country": "Turkey",
+  "idPrefix": "TUR",
+  "label": "Türkiye",
+  "basins": [
+    {
+      "id": "tr-rivers",
+      "name": "Türkiye: rivers and coasts"
+    },
+    {
+      "id": "tigris-euphrates",
+      "name": "Tigris and Euphrates"
+    }
+  ],
+  "counties": [
+    "Afyonkarahisar",
+    "Antalya",
+    "Diyarbakir",
+    "Gaziantep",
+    "Hatay",
+    "Manisa",
+    "Sirnak"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Boğaz coast, Manavgat",
+    "Büyükkaraçay River",
+    "Dort Deresi",
+    "Euphrates",
+    "Gediz River",
+    "Mediterranean coast",
+    "Tigris"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Turkey sand mining",
+    "illegal sand mining Turkey river",
+    "kum ocağı dere",
+    "dereden kum çakıl alımı",
+    "kaçak kum alımı nehir",
+    "Sakarya kum ocağı"
+  ],
+  "historicalSearches": [
+    "Turkey sand mining river",
+    "kum ocağı dere"
+  ],
+  "focusedSearches": [
+    "Türkiye: rivers and coasts sand mining",
+    "Tigris and Euphrates sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|Sakarya|dereden|kaçak|kum",
+  "scope": "Only include sources substantively about sand and gravel extraction in Turkey. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Tigris (Dicle) and Euphrates (Fırat) and their tributaries go to tigris-euphrates; everything else to tr-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "tr-rivers"
+}

@@ -1,0 +1,69 @@
+{
+  "watch": "france",
+  "country": "France",
+  "idPrefix": "FRA",
+  "label": "France",
+  "basins": [
+    {
+      "id": "rhone",
+      "name": "Rhône and French Alpine rivers"
+    },
+    {
+      "id": "fr-other",
+      "name": "France: Loire and other rivers and coasts"
+    },
+    {
+      "id": "north-sea",
+      "name": "North Sea and neighbouring seas: marine aggregates"
+    }
+  ],
+  "counties": [
+    "Auvergne-Rhône-Alpes",
+    "Bourgogne-Franche-Comté",
+    "Brittany",
+    "Centre-Val de Loire",
+    "Normandy",
+    "Nouvelle-Aquitaine"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Atlantic coast",
+    "Drôme",
+    "English Channel",
+    "Gave d'Oloron",
+    "Lannion bay",
+    "Loire",
+    "Loire-Bretagne basin",
+    "North Sea",
+    "Rhône"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "France sand mining",
+    "illegal sand mining France river",
+    "extraction de granulats lit de la rivière",
+    "extraction illégale de sable plage",
+    "extraction de sable marin Lannion",
+    "gravières Loire extraction"
+  ],
+  "historicalSearches": [
+    "France sand mining river",
+    "extraction de granulats lit de la rivière"
+  ],
+  "focusedSearches": [
+    "Rhône and French Alpine rivers sand mining",
+    "France: Loire and other rivers and coasts sand mining",
+    "North Sea and neighbouring seas: marine aggregates sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extraction|gravières",
+  "scope": "Only include sources substantively about sand and gravel extraction in France. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Rhône system to rhone; marine aggregates off the Channel and North Sea coasts to north-sea; Loire, other rivers, other coasts and national items to fr-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "fr-other"
+}

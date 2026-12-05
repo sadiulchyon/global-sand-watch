@@ -1,0 +1,52 @@
+{
+  "watch": "iraq",
+  "country": "Iraq",
+  "idPrefix": "IRQ",
+  "label": "Iraq",
+  "basins": [
+    {
+      "id": "tigris-euphrates",
+      "name": "Tigris and Euphrates"
+    }
+  ],
+  "counties": [
+    "Erbil",
+    "Kirkuk",
+    "Nineveh",
+    "Sulaimaniyah"
+  ],
+  "adminLabel": "governorate",
+  "rivers": [
+    "Lesser Zab",
+    "Sirwan (Diyala) River",
+    "Tigris"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Iraq sand mining",
+    "illegal sand mining Iraq river",
+    "سرقة الرمال نهر دجلة",
+    "مقالع الحصى والرمل غير القانونية",
+    "تجريف نهر الفرات رمال",
+    "sand mining Iraq Tigris",
+    "gravel extraction Kurdistan river"
+  ],
+  "historicalSearches": [
+    "Iraq sand mining river",
+    "سرقة الرمال نهر دجلة"
+  ],
+  "focusedSearches": [
+    "Tigris and Euphrates sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|تجريف|سرقة|مقالع",
+  "scope": "Only include sources substantively about sand and gravel extraction in Iraq. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under tigris-euphrates.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "tigris-euphrates"
+}

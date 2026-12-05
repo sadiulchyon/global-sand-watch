@@ -1,0 +1,57 @@
+{
+  "watch": "uzbekistan",
+  "country": "Uzbekistan",
+  "idPrefix": "UZB",
+  "label": "Uzbekistan",
+  "basins": [
+    {
+      "id": "aral",
+      "name": "Amu Darya and Syr Darya"
+    },
+    {
+      "id": "uz-rivers",
+      "name": "Uzbekistan: other rivers and national scope"
+    }
+  ],
+  "counties": [
+    "Samarkand",
+    "Tashkent Region"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Chirchik",
+    "Kashkadarya",
+    "Naryn",
+    "Sangzor",
+    "Surkhandarya",
+    "Syr Darya",
+    "Zeravshan"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Uzbekistan sand mining",
+    "illegal sand mining Uzbekistan river",
+    "незаконная добыча песка и гравия Узбекистан река",
+    "добыча песчано-гравийной смеси река Чирчик",
+    "qum-shag‘al noqonuniy qazib olish daryo"
+  ],
+  "historicalSearches": [
+    "Uzbekistan sand mining river",
+    "незаконная добыча песка и гравия Узбекистан река"
+  ],
+  "focusedSearches": [
+    "Amu Darya and Syr Darya sand mining",
+    "Uzbekistan: other rivers and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|qum\\-shag‘al|добыча|незаконная",
+  "scope": "Only include sources substantively about sand and gravel extraction in Uzbekistan. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Amu Darya, Syr Darya and Zeravshan go to aral; Chirchik, Kashkadarya and other rivers and national items to uz-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "uz-rivers"
+}

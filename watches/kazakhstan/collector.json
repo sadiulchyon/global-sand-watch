@@ -1,0 +1,61 @@
+{
+  "watch": "kazakhstan",
+  "country": "Kazakhstan",
+  "idPrefix": "KAZ",
+  "label": "Kazakhstan",
+  "basins": [
+    {
+      "id": "aral",
+      "name": "Amu Darya and Syr Darya"
+    },
+    {
+      "id": "kz-other",
+      "name": "Kazakhstan: other rivers and national scope"
+    }
+  ],
+  "counties": [
+    "Almaty Region",
+    "Karaganda",
+    "Kostanay",
+    "Turkistan",
+    "West Kazakhstan",
+    "Zhetysu"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Karatal",
+    "Koksu",
+    "Kursai",
+    "Nura",
+    "Talgar",
+    "Tobyl",
+    "Ural"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Kazakhstan sand mining",
+    "illegal sand mining Kazakhstan river",
+    "незаконная добыча песка река Казахстан",
+    "добыча песчано-гравийной смеси Иртыш",
+    "добыча песка река Или"
+  ],
+  "historicalSearches": [
+    "Kazakhstan sand mining river",
+    "незаконная добыча песка река Казахстан"
+  ],
+  "focusedSearches": [
+    "Amu Darya and Syr Darya sand mining",
+    "Kazakhstan: other rivers and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|добыча|незаконная",
+  "scope": "Only include sources substantively about sand and gravel extraction in Kazakhstan. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Syr Darya goes to aral; other rivers and national items to kz-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "kz-other"
+}

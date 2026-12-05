@@ -1,0 +1,58 @@
+{
+  "watch": "romania",
+  "country": "Romania",
+  "idPrefix": "ROU",
+  "label": "Romania",
+  "basins": [
+    {
+      "id": "danube",
+      "name": "Danube"
+    }
+  ],
+  "counties": [
+    "Alba",
+    "Caraș-Severin",
+    "Constanța",
+    "Dolj",
+    "Gorj",
+    "Hunedoara",
+    "Mureș",
+    "Prahova"
+  ],
+  "adminLabel": "county",
+  "rivers": [
+    "Amaradia",
+    "Black Sea coast",
+    "Jiu",
+    "Moldova",
+    "Mureș",
+    "Orevița stream",
+    "Siret"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Romania sand mining",
+    "illegal sand mining Romania river",
+    "extracție ilegală de agregate minerale râu",
+    "balastieră ilegală Siret",
+    "furt de nisip și pietriș din albia râului"
+  ],
+  "historicalSearches": [
+    "Romania sand mining river",
+    "extracție ilegală de agregate minerale râu"
+  ],
+  "focusedSearches": [
+    "Danube sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|balastieră|extracție|furt",
+  "scope": "Only include sources substantively about sand and gravel extraction in Romania. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under danube.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "danube"
+}

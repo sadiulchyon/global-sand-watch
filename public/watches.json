@@ -361,7 +361,8 @@
       ],
       "defaultBasin": "indus",
       "languages": [
-        "English"
+        "English",
+        "Urdu"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -1162,6 +1163,7 @@
       ],
       "basins": [
         "chao-phraya",
+        "salween",
         "th-other"
       ],
       "defaultBasin": "th-other",
@@ -1177,6 +1179,399 @@
       "hosted": true,
       "archivePath": "watches/thailand/archive.json",
       "region": "Southeast Asia"
+    },
+    {
+      "id": "united-kingdom",
+      "name": "United Kingdom",
+      "prefix": "GBR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "United Kingdom"
+      ],
+      "basins": [
+        "uk-rivers",
+        "north-sea"
+      ],
+      "defaultBasin": "uk-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/united-kingdom/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/united-kingdom/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "france",
+      "name": "France",
+      "prefix": "FRA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "France"
+      ],
+      "basins": [
+        "rhone",
+        "fr-other",
+        "north-sea"
+      ],
+      "defaultBasin": "fr-other",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/france/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/france/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "belgium",
+      "name": "Belgium",
+      "prefix": "BEL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Belgium"
+      ],
+      "basins": [
+        "nw-europe",
+        "north-sea"
+      ],
+      "defaultBasin": "nw-europe",
+      "languages": [
+        "English",
+        "Dutch"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/belgium/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/belgium/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "netherlands",
+      "name": "Netherlands",
+      "prefix": "NLD",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Netherlands"
+      ],
+      "basins": [
+        "nw-europe"
+      ],
+      "defaultBasin": "nw-europe",
+      "languages": [
+        "Dutch"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/netherlands/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/netherlands/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "poland",
+      "name": "Poland",
+      "prefix": "POL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Poland"
+      ],
+      "basins": [
+        "vistula",
+        "pl-other"
+      ],
+      "defaultBasin": "pl-other",
+      "languages": [
+        "Polish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/poland/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/poland/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "hungary",
+      "name": "Hungary",
+      "prefix": "HUN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Hungary"
+      ],
+      "basins": [
+        "danube"
+      ],
+      "defaultBasin": "danube",
+      "languages": [
+        "Hungarian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/hungary/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/hungary/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "romania",
+      "name": "Romania",
+      "prefix": "ROU",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Romania"
+      ],
+      "basins": [
+        "danube"
+      ],
+      "defaultBasin": "danube",
+      "languages": [
+        "Romanian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/romania/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/romania/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "serbia",
+      "name": "Serbia",
+      "prefix": "SRB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Republic of Serbia"
+      ],
+      "basins": [
+        "danube"
+      ],
+      "defaultBasin": "danube",
+      "languages": [
+        "Serbian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/serbia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/serbia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "turkey",
+      "name": "Türkiye",
+      "prefix": "TUR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Turkey"
+      ],
+      "basins": [
+        "tr-rivers",
+        "tigris-euphrates"
+      ],
+      "defaultBasin": "tr-rivers",
+      "languages": [
+        "English",
+        "Turkish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/turkey/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/turkey/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "iran",
+      "name": "Iran",
+      "prefix": "IRN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Iran"
+      ],
+      "basins": [
+        "ir-rivers",
+        "tigris-euphrates"
+      ],
+      "defaultBasin": "ir-rivers",
+      "languages": [
+        "English",
+        "Persian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/iran/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/iran/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "iraq",
+      "name": "Iraq",
+      "prefix": "IRQ",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Iraq"
+      ],
+      "basins": [
+        "tigris-euphrates"
+      ],
+      "defaultBasin": "tigris-euphrates",
+      "languages": [
+        "English",
+        "Kurdish (Sorani)"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/iraq/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/iraq/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "uzbekistan",
+      "name": "Uzbekistan",
+      "prefix": "UZB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Uzbekistan"
+      ],
+      "basins": [
+        "aral",
+        "uz-rivers"
+      ],
+      "defaultBasin": "uz-rivers",
+      "languages": [
+        "Russian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/uzbekistan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/uzbekistan/archive.json",
+      "region": "North & Central Asia"
+    },
+    {
+      "id": "kyrgyzstan",
+      "name": "Kyrgyzstan",
+      "prefix": "KGZ",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Kyrgyzstan"
+      ],
+      "basins": [
+        "aral",
+        "kg-other"
+      ],
+      "defaultBasin": "kg-other",
+      "languages": [
+        "Kyrgyz",
+        "Russian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/kyrgyzstan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/kyrgyzstan/archive.json",
+      "region": "North & Central Asia"
+    },
+    {
+      "id": "kazakhstan",
+      "name": "Kazakhstan",
+      "prefix": "KAZ",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Kazakhstan"
+      ],
+      "basins": [
+        "aral",
+        "kz-other"
+      ],
+      "defaultBasin": "kz-other",
+      "languages": [
+        "Kazakh",
+        "Russian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/kazakhstan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/kazakhstan/archive.json",
+      "region": "North & Central Asia"
+    },
+    {
+      "id": "azerbaijan",
+      "name": "Azerbaijan",
+      "prefix": "AZE",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Azerbaijan"
+      ],
+      "basins": [
+        "az-rivers"
+      ],
+      "defaultBasin": "az-rivers",
+      "languages": [
+        "English",
+        "Azerbaijani",
+        "Russian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/azerbaijan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/azerbaijan/archive.json",
+      "region": "West Asia"
     },
     {
       "id": "literature",
@@ -2633,6 +3028,127 @@
       "note": "Mae Klong, Bang Pakong, eastern and southern rivers and coasts, and Thailand-wide items. Mekong tributaries are covered by Mekong Sand Watch."
     },
     {
+      "id": "north-sea",
+      "name": "North Sea and neighbouring seas: marine aggregates",
+      "short": "North Sea",
+      "region": "Europe",
+      "countries": [
+        "United Kingdom",
+        "Netherlands",
+        "Belgium",
+        "France",
+        "Germany",
+        "Denmark"
+      ],
+      "covered": [
+        "United Kingdom",
+        "France",
+        "Belgium"
+      ],
+      "pin": [
+        2.6,
+        52.6
+      ],
+      "note": "Sand and gravel dredged from the North Sea, English Channel and neighbouring seas, and beach nourishment."
+    },
+    {
+      "id": "pl-other",
+      "name": "Poland: Oder, other rivers, coast and national scope",
+      "short": "Poland other",
+      "region": "Europe",
+      "countries": [
+        "Poland"
+      ],
+      "covered": [
+        "Poland"
+      ],
+      "pin": [
+        18.0,
+        52.2
+      ],
+      "note": "The Oder and Warta, Baltic coast, and national items."
+    },
+    {
+      "id": "tigris-euphrates",
+      "name": "Tigris and Euphrates",
+      "short": "Tigris & Euphrates",
+      "region": "West Asia",
+      "countries": [
+        "Iraq",
+        "Turkey",
+        "Iran",
+        "Syria"
+      ],
+      "covered": [
+        "Turkey",
+        "Iran",
+        "Iraq"
+      ],
+      "pin": [
+        44.4,
+        33.3
+      ],
+      "note": "Sand and gravel taken from the Tigris, the Euphrates and their tributaries, and Iraq-wide items."
+    },
+    {
+      "id": "aral",
+      "name": "Amu Darya and Syr Darya",
+      "short": "Aral Sea basin",
+      "region": "North & Central Asia",
+      "countries": [
+        "Uzbekistan",
+        "Tajikistan",
+        "Kyrgyzstan",
+        "Kazakhstan",
+        "Turkmenistan",
+        "Afghanistan"
+      ],
+      "covered": [
+        "Uzbekistan",
+        "Kyrgyzstan",
+        "Kazakhstan"
+      ],
+      "pin": [
+        67.0,
+        40.5
+      ],
+      "note": "The Amu Darya, Syr Darya, Naryn, Vakhsh, Zeravshan and their tributaries."
+    },
+    {
+      "id": "kg-other",
+      "name": "Kyrgyzstan: Chu, other rivers and national scope",
+      "short": "Kyrgyzstan",
+      "region": "North & Central Asia",
+      "countries": [
+        "Kyrgyzstan"
+      ],
+      "covered": [
+        "Kyrgyzstan"
+      ],
+      "pin": [
+        74.6,
+        42.9
+      ],
+      "note": "The Chu, Talas and other rivers, Issyk-Kul, and national items."
+    },
+    {
+      "id": "kz-other",
+      "name": "Kazakhstan: other rivers and national scope",
+      "short": "Kazakhstan",
+      "region": "North & Central Asia",
+      "countries": [
+        "Kazakhstan"
+      ],
+      "covered": [
+        "Kazakhstan"
+      ],
+      "pin": [
+        71.4,
+        48.0
+      ],
+      "note": "The Irtysh, Ili, Ural and other rivers, and national items."
+    },
+    {
       "id": "jp-rivers",
       "name": "Japan rivers",
       "short": "Japan",
@@ -2697,7 +3213,8 @@
         "China"
       ],
       "covered": [
-        "Myanmar"
+        "Myanmar",
+        "Thailand"
       ],
       "pin": [
         97.7,
@@ -2770,12 +3287,11 @@
         50.5,
         35.5
       ],
-      "layer": "literature",
       "note": "Rivers of the Lake Urmia, Caspian and Persian Gulf basins."
     },
     {
       "id": "tr-rivers",
-      "name": "Türkiye rivers",
+      "name": "Türkiye: rivers and coasts",
       "short": "Türkiye",
       "region": "West Asia",
       "countries": [
@@ -2788,8 +3304,7 @@
         32.5,
         40.6
       ],
-      "layer": "literature",
-      "note": "Sakarya, Harşit and other Turkish rivers."
+      "note": "Sakarya, Harşit, Black Sea and other rivers, and coastal sand, outside the Tigris and Euphrates."
     },
     {
       "id": "rhone",
@@ -2807,7 +3322,6 @@
         5.0,
         44.9
       ],
-      "layer": "literature",
       "note": "Rhône and its Alpine tributaries (Drôme, Arve, Giffre and others)."
     },
     {
@@ -2825,7 +3339,6 @@
         1.0,
         47.4
       ],
-      "layer": "literature",
       "note": "French sites outside the Rhône system."
     },
     {
@@ -2843,7 +3356,6 @@
         20.1,
         49.6
       ],
-      "layer": "literature",
       "note": "Dunajec, Wisłoka and other Carpathian tributaries of the Vistula."
     },
     {
@@ -2872,7 +3384,6 @@
         21.2,
         45.3
       ],
-      "layer": "literature",
       "note": "Danube tributaries including the Maros/Mureş, Velika Morava, Prahova and Buzău."
     },
     {
@@ -2886,15 +3397,13 @@
         "Belgium"
       ],
       "covered": [
-        "Netherlands",
-        "Germany",
-        "Belgium"
+        "Belgium",
+        "Netherlands"
       ],
       "pin": [
         7.1,
         53.3
       ],
-      "layer": "literature",
       "note": "Ems estuary, lower Rhine and Meuse tributaries such as the Semois."
     },
     {
@@ -3006,8 +3515,8 @@
     },
     {
       "id": "uk-rivers",
-      "name": "United Kingdom: Lough Neagh",
-      "short": "Lough Neagh",
+      "name": "United Kingdom: loughs, rivers and national scope",
+      "short": "UK inland",
       "region": "Europe",
       "countries": [
         "United Kingdom"
@@ -3019,8 +3528,7 @@
         -6.4,
         54.6
       ],
-      "layer": "literature",
-      "note": "Lough Neagh in Northern Ireland, where sand is dredged from the lake bed."
+      "note": "Lough Neagh, river gravels, quarries on floodplains, and UK-wide items."
     },
     {
       "id": "ru-rivers",
@@ -3042,8 +3550,8 @@
     },
     {
       "id": "uz-rivers",
-      "name": "Uzbekistan: Kashkadarya",
-      "short": "Kashkadarya",
+      "name": "Uzbekistan: other rivers and national scope",
+      "short": "Uzbekistan",
       "region": "North & Central Asia",
       "countries": [
         "Uzbekistan"
@@ -3055,13 +3563,12 @@
         66.0,
         38.9
       ],
-      "layer": "literature",
-      "note": "Kashkadarya and Guzardarya rivers in southern Uzbekistan."
+      "note": "Kashkadarya, Chirchik and other rivers, and national items."
     },
     {
       "id": "az-rivers",
-      "name": "Azerbaijan: Goychay",
-      "short": "Goychay",
+      "name": "Azerbaijan: Kura and other rivers",
+      "short": "Azerbaijan",
       "region": "West Asia",
       "countries": [
         "Azerbaijan"
@@ -3073,8 +3580,7 @@
         47.7,
         40.6
       ],
-      "layer": "literature",
-      "note": "Goychay River in central Azerbaijan."
+      "note": "The Kura, Aras, Goychay and other rivers, and the Caspian shore."
     },
     {
       "id": "gm-coast",

@@ -1,0 +1,52 @@
+{
+  "watch": "belgium",
+  "country": "Belgium",
+  "idPrefix": "BEL",
+  "label": "Belgium",
+  "basins": [
+    {
+      "id": "nw-europe",
+      "name": "North-west Europe: Ems, Rhine and Meuse"
+    },
+    {
+      "id": "north-sea",
+      "name": "North Sea and neighbouring seas: marine aggregates"
+    }
+  ],
+  "counties": [
+    "Flanders"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Belgian part of the North Sea",
+    "Maas"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Belgium sand mining",
+    "illegal sand mining Belgium river",
+    "zandwinning Noordzee België",
+    "grindwinning Maas",
+    "extraction de sable mer du Nord Belgique",
+    "extraction de gravier Meuse"
+  ],
+  "historicalSearches": [
+    "Belgium sand mining river",
+    "zandwinning Noordzee België"
+  ],
+  "focusedSearches": [
+    "North-west Europe: Ems, Rhine and Meuse sand mining",
+    "North Sea and neighbouring seas: marine aggregates sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extraction|grindwinning|zandwinning",
+  "scope": "Only include sources substantively about sand and gravel extraction in Belgium. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Marine sand and beaches go to north-sea; Meuse, other inland sites and national items to nw-europe.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "nw-europe"
+}
