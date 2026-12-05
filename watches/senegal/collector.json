@@ -1,0 +1,51 @@
+{
+  "watch": "senegal",
+  "country": "Senegal",
+  "idPrefix": "SEN",
+  "label": "Senegal",
+  "basins": [
+    {
+      "id": "sn-coast",
+      "name": "Senegal: coast, dunes and rivers"
+    }
+  ],
+  "counties": [
+    "Dakar",
+    "Fatick",
+    "Saint-Louis",
+    "Thiès"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Dakar beaches",
+    "Senegalese coast",
+    "coastal zones near Dakar"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Senegal sand mining",
+    "illegal sand mining Senegal river",
+    "extraction de sable marin Sénégal",
+    "pillage du sable des plages",
+    "carrières de sable Dakar",
+    "extraction illégale de sable"
+  ],
+  "historicalSearches": [
+    "Senegal sand mining river",
+    "extraction de sable marin Sénégal"
+  ],
+  "focusedSearches": [
+    "Senegal: coast, dunes and rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|carrières|extraction|pillage",
+  "scope": "Only include sources substantively about sand and gravel extraction in Senegal. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under sn-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "sn-coast"
+}

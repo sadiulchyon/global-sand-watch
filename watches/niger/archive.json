@@ -1,0 +1,78 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-05",
+ "watch": "niger",
+ "records": [
+  {
+   "id": "NER-001",
+   "title": "Ensablement des cours et plans d’eau : Une impérieuse nécessité d’harmoniser les actions de la lutte contre l’érosion avec celles du désensablement des bas-fonds, selon Pr Ambouta Karimou Jean Marie",
+   "titleEn": "Silting of waterways: erosion control must be coordinated with desilting of low-lying land, says Professor Ambouta Karimou Jean Marie",
+   "publisher": "Le Sahel (ONEP)",
+   "authors": "Ali Maman and Ismaël Chékaré",
+   "category": "News",
+   "date": "2022-08-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 août 2022",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Niger"
+   ],
+   "basins": [
+    "niger"
+   ],
+   "counties": [
+    "Niamey"
+   ],
+   "location": "Niamey right bank (Commune 5) and river-kori confluences",
+   "rivers": [
+    "Niger River",
+    "right-bank koris"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Seasonal sand removal permits",
+    "Riverbed lowering",
+    "River silting",
+    "Failed desilting efforts",
+    "Watershed erosion"
+   ],
+   "summary": "In an interview on silting of the Niger, soil scientist Professor Ambouta Karimou Jean Marie says that since about 2017 the Commune 5 of Niamey, on the right bank, has each low-water season (March to May) let tipper truck owners enter the river bed and large seasonal channels (koris) to take building sand in return for taxes. He argues that removing sand there lowers the base level, speeding flows that scour sand upstream and redeposit it where it was taken. The article also recalls a desilting contract for the reach up to Farié, signed with a Russian firm between 2006 and 2008, that ended in termination and scandal, and urges watershed erosion control first.",
+   "hasLocalSummary": false,
+   "limitations": "The permit practice and its hydraulic effects are one researcher account; no volumes, tax rates or municipal response are given. The article is mainly about silting and erosion control. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lesahel.org/ensablement-des-cours-et-plans-deau-une-imperieuse-necessite-dharmoniser-les-actions-de-la-lutte-contre-lerosion-avec-celles-du-desensablement-des-bas-fonds-selon-pr/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-05",
+   "figureQuotes": [
+    "Ensuite depuis environ 2017, la Commune 5 de Niamey (Rive Droite) autorise",
+    "entre 2006 et 2008, un contrat de désensablement"
+   ],
+   "siteType": "river"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Le Sahel (ONEP)",
+   "url": "https://www.lesahel.org/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-05-1",
+   "date": "2026-12-05",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

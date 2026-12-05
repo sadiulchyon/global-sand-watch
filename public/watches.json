@@ -1574,6 +1574,487 @@
       "region": "West Asia"
     },
     {
+      "id": "dr-congo",
+      "name": "DR Congo",
+      "prefix": "COD",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "DR Congo"
+      ],
+      "basins": [
+        "congo"
+      ],
+      "defaultBasin": "congo",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/dr-congo/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/dr-congo/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "namibia",
+      "name": "Namibia",
+      "prefix": "NAM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Namibia"
+      ],
+      "basins": [
+        "na-other"
+      ],
+      "defaultBasin": "na-other",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/namibia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/namibia/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "mozambique",
+      "name": "Mozambique",
+      "prefix": "MOZ",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Mozambique"
+      ],
+      "basins": [
+        "mz-other"
+      ],
+      "defaultBasin": "mz-other",
+      "languages": [
+        "English",
+        "Portuguese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/mozambique/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/mozambique/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "zimbabwe",
+      "name": "Zimbabwe",
+      "prefix": "ZWE",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Zimbabwe"
+      ],
+      "basins": [
+        "zambezi",
+        "zw-other"
+      ],
+      "defaultBasin": "zw-other",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/zimbabwe/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/zimbabwe/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "malawi",
+      "name": "Malawi",
+      "prefix": "MWI",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Malawi"
+      ],
+      "basins": [
+        "zambezi"
+      ],
+      "defaultBasin": "zambezi",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/malawi/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/malawi/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "botswana",
+      "name": "Botswana",
+      "prefix": "BWA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Botswana"
+      ],
+      "basins": [
+        "limpopo",
+        "bw-other"
+      ],
+      "defaultBasin": "bw-other",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/botswana/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/botswana/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "ethiopia",
+      "name": "Ethiopia",
+      "prefix": "ETH",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Ethiopia"
+      ],
+      "basins": [
+        "et-rivers"
+      ],
+      "defaultBasin": "et-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/ethiopia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/ethiopia/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "angola",
+      "name": "Angola",
+      "prefix": "AGO",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Angola"
+      ],
+      "basins": [
+        "ao-other"
+      ],
+      "defaultBasin": "ao-other",
+      "languages": [
+        "Portuguese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/angola/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/angola/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "zambia",
+      "name": "Zambia",
+      "prefix": "ZMB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Zambia"
+      ],
+      "basins": [
+        "zambezi",
+        "zm-other"
+      ],
+      "defaultBasin": "zm-other",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/zambia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/zambia/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "senegal",
+      "name": "Senegal",
+      "prefix": "SEN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Senegal"
+      ],
+      "basins": [
+        "sn-coast"
+      ],
+      "defaultBasin": "sn-coast",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/senegal/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/senegal/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "gambia",
+      "name": "The Gambia",
+      "prefix": "GMB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Gambia"
+      ],
+      "basins": [
+        "gm-coast"
+      ],
+      "defaultBasin": "gm-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/gambia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/gambia/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "sierra-leone",
+      "name": "Sierra Leone",
+      "prefix": "SLE",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Sierra Leone"
+      ],
+      "basins": [
+        "sl-rivers"
+      ],
+      "defaultBasin": "sl-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/sierra-leone/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/sierra-leone/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "liberia",
+      "name": "Liberia",
+      "prefix": "LBR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Liberia"
+      ],
+      "basins": [
+        "lr-coast"
+      ],
+      "defaultBasin": "lr-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/liberia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/liberia/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "guinea",
+      "name": "Guinea",
+      "prefix": "GIN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Guinea"
+      ],
+      "basins": [
+        "niger",
+        "gn-coast"
+      ],
+      "defaultBasin": "gn-coast",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/guinea/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/guinea/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "ivory-coast",
+      "name": "Ivory Coast",
+      "prefix": "CIV",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Ivory Coast"
+      ],
+      "basins": [
+        "ci-coast"
+      ],
+      "defaultBasin": "ci-coast",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/ivory-coast/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/ivory-coast/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "togo",
+      "name": "Togo",
+      "prefix": "TGO",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Togo"
+      ],
+      "basins": [
+        "tg-coast"
+      ],
+      "defaultBasin": "tg-coast",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/togo/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/togo/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "burkina-faso",
+      "name": "Burkina Faso",
+      "prefix": "BFA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Burkina Faso"
+      ],
+      "basins": [
+        "volta",
+        "bf-other"
+      ],
+      "defaultBasin": "bf-other",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/burkina-faso/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/burkina-faso/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "niger",
+      "name": "Niger",
+      "prefix": "NER",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Niger"
+      ],
+      "basins": [
+        "niger"
+      ],
+      "defaultBasin": "niger",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/niger/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/niger/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "mauritania",
+      "name": "Mauritania",
+      "prefix": "MRT",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Mauritania"
+      ],
+      "basins": [
+        "mr-coast"
+      ],
+      "defaultBasin": "mr-coast",
+      "languages": [
+        "Arabic"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/mauritania/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/mauritania/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -2279,7 +2760,8 @@
         "Mali"
       ],
       "covered": [
-        "Ghana"
+        "Ghana",
+        "Burkina Faso"
       ],
       "pin": [
         -0.9,
@@ -2297,17 +2779,20 @@
         "Guinea",
         "Niger",
         "Nigeria",
-        "Benin"
+        "Benin",
+        "Burkina Faso"
       ],
       "covered": [
         "Nigeria",
-        "Mali"
+        "Mali",
+        "Guinea",
+        "Niger"
       ],
       "pin": [
         -7.9,
         12.6
       ],
-      "note": "Niger River, including the Bamako reach."
+      "note": "Niger River and its tributaries."
     },
     {
       "id": "ng-rivers",
@@ -2406,7 +2891,8 @@
         "Mozambique"
       ],
       "covered": [
-        "South Africa"
+        "South Africa",
+        "Botswana"
       ],
       "pin": [
         30.1,
@@ -3149,6 +3635,247 @@
       "note": "The Irtysh, Ili, Ural and other rivers, and national items."
     },
     {
+      "id": "congo",
+      "name": "Congo basin",
+      "short": "Congo",
+      "region": "West & Central Africa",
+      "countries": [
+        "DR Congo",
+        "Congo",
+        "Angola",
+        "Zambia"
+      ],
+      "covered": [
+        "DR Congo"
+      ],
+      "pin": [
+        15.6,
+        -4.3
+      ],
+      "note": "The Congo River and its tributaries, including sand dredging at Kinshasa and Brazzaville."
+    },
+    {
+      "id": "na-other",
+      "name": "Namibia: rivers, coast and national scope",
+      "short": "Namibia",
+      "region": "Southern Africa",
+      "countries": [
+        "Namibia"
+      ],
+      "covered": [
+        "Namibia"
+      ],
+      "pin": [
+        17.1,
+        -22.6
+      ],
+      "note": "Ephemeral riverbeds, northern floodplains, the coast and national items."
+    },
+    {
+      "id": "mz-other",
+      "name": "Mozambique: coast, other rivers and national scope",
+      "short": "Mozambique",
+      "region": "Southern Africa",
+      "countries": [
+        "Mozambique"
+      ],
+      "covered": [
+        "Mozambique"
+      ],
+      "pin": [
+        32.6,
+        -25.9
+      ],
+      "note": "Coastal sand, rivers outside the Zambezi and Limpopo, and national items."
+    },
+    {
+      "id": "zw-other",
+      "name": "Zimbabwe (other rivers and national scope)",
+      "short": "Zimbabwe",
+      "region": "Southern Africa",
+      "countries": [
+        "Zimbabwe"
+      ],
+      "covered": [
+        "Zimbabwe"
+      ],
+      "pin": [
+        30.0,
+        -19.2
+      ],
+      "note": "Sites outside the Zambezi and Limpopo basins, including the Save system, and national items."
+    },
+    {
+      "id": "bw-other",
+      "name": "Botswana (other rivers and national scope)",
+      "short": "Botswana",
+      "region": "Southern Africa",
+      "countries": [
+        "Botswana"
+      ],
+      "covered": [
+        "Botswana"
+      ],
+      "pin": [
+        25.9,
+        -24.6
+      ],
+      "note": "Ephemeral rivers, the Okavango system and national items."
+    },
+    {
+      "id": "ao-other",
+      "name": "Angola: coast, other rivers and national scope",
+      "short": "Angola",
+      "region": "Southern Africa",
+      "countries": [
+        "Angola"
+      ],
+      "covered": [
+        "Angola"
+      ],
+      "pin": [
+        13.2,
+        -8.8
+      ],
+      "note": "Coastal sand, the Bengo, Kwanza and other rivers, and national items."
+    },
+    {
+      "id": "zm-other",
+      "name": "Zambia (national scope)",
+      "short": "Zambia",
+      "region": "Southern Africa",
+      "countries": [
+        "Zambia"
+      ],
+      "covered": [
+        "Zambia"
+      ],
+      "pin": [
+        28.3,
+        -13.4
+      ],
+      "note": "National items and sites outside the named river basins."
+    },
+    {
+      "id": "sn-coast",
+      "name": "Senegal: coast, dunes and rivers",
+      "short": "Senegal",
+      "region": "West & Central Africa",
+      "countries": [
+        "Senegal"
+      ],
+      "covered": [
+        "Senegal"
+      ],
+      "pin": [
+        -16.9,
+        15.0
+      ],
+      "note": "Beach and dune sand on the Senegalese coast, and sand from the Senegal, Casamance and Saloum waters."
+    },
+    {
+      "id": "lr-coast",
+      "name": "Liberia: beaches and rivers",
+      "short": "Liberia",
+      "region": "West & Central Africa",
+      "countries": [
+        "Liberia"
+      ],
+      "covered": [
+        "Liberia"
+      ],
+      "pin": [
+        -10.6,
+        6.3
+      ],
+      "note": "Beach sand around Monrovia and other coastal towns, and river sand."
+    },
+    {
+      "id": "gn-coast",
+      "name": "Guinea: coast and rivers outside the Niger",
+      "short": "Guinea coast",
+      "region": "West & Central Africa",
+      "countries": [
+        "Guinea"
+      ],
+      "covered": [
+        "Guinea"
+      ],
+      "pin": [
+        -13.6,
+        9.7
+      ],
+      "note": "Beaches around Conakry and coastal rivers."
+    },
+    {
+      "id": "ci-coast",
+      "name": "Ivory Coast: lagoons, coast and rivers",
+      "short": "Ivory Coast",
+      "region": "West & Central Africa",
+      "countries": [
+        "Ivory Coast"
+      ],
+      "covered": [
+        "Ivory Coast"
+      ],
+      "pin": [
+        -4.0,
+        5.3
+      ],
+      "note": "Lagoon and sea sand around Abidjan, and the Comoé, Bandama and Sassandra rivers."
+    },
+    {
+      "id": "tg-coast",
+      "name": "Togo: coast, lagoons and rivers outside the Volta",
+      "short": "Togo",
+      "region": "West & Central Africa",
+      "countries": [
+        "Togo"
+      ],
+      "covered": [
+        "Togo"
+      ],
+      "pin": [
+        1.3,
+        6.3
+      ],
+      "note": "Beaches, lagoons, the Zio, Haho and Mono rivers and sand pits near Lomé."
+    },
+    {
+      "id": "bf-other",
+      "name": "Burkina Faso (other rivers and national scope)",
+      "short": "Burkina Faso",
+      "region": "West & Central Africa",
+      "countries": [
+        "Burkina Faso"
+      ],
+      "covered": [
+        "Burkina Faso"
+      ],
+      "pin": [
+        -1.6,
+        12.3
+      ],
+      "note": "Reservoirs, seasonal streams and pits outside the Volta and Niger basins, and national items."
+    },
+    {
+      "id": "mr-coast",
+      "name": "Mauritania: coastal dunes and beaches",
+      "short": "Mauritania",
+      "region": "West & Central Africa",
+      "countries": [
+        "Mauritania"
+      ],
+      "covered": [
+        "Mauritania"
+      ],
+      "pin": [
+        -16.0,
+        18.1
+      ],
+      "note": "Sand taken from the coastal dune barrier and beaches, notably around Nouakchott."
+    },
+    {
       "id": "jp-rivers",
       "name": "Japan rivers",
       "short": "Japan",
@@ -3497,7 +4224,7 @@
     },
     {
       "id": "sl-rivers",
-      "name": "Sierra Leone rivers",
+      "name": "Sierra Leone: rivers, estuaries and beaches",
       "short": "Sierra Leone",
       "region": "West & Central Africa",
       "countries": [
@@ -3510,8 +4237,7 @@
         -13.1,
         8.4
       ],
-      "layer": "literature",
-      "note": "Orugu River and other streams near Freetown."
+      "note": "Beaches of the Freetown peninsula, and rivers and estuaries across Sierra Leone."
     },
     {
       "id": "uk-rivers",
@@ -3597,7 +4323,6 @@
         -16.6,
         13.4
       ],
-      "layer": "literature",
       "note": "Coastal and inland sand mining communities in The Gambia."
     },
     {
@@ -3619,7 +4344,7 @@
     },
     {
       "id": "et-rivers",
-      "name": "Ethiopia: Lake Tana (Blue Nile headwaters)",
+      "name": "Ethiopia rivers and lakes",
       "short": "Ethiopia",
       "region": "East Africa",
       "countries": [
@@ -3629,11 +4354,10 @@
         "Ethiopia"
       ],
       "pin": [
-        37.3,
-        12.0
+        38.7,
+        9.0
       ],
-      "layer": "literature",
-      "note": "Lake Tana and its tributaries."
+      "note": "Rivers and lake shores, including the Lake Tana tributaries, the Awash and the Rift Valley."
     },
     {
       "id": "zambezi",
@@ -3650,13 +4374,14 @@
         "Botswana"
       ],
       "covered": [
-        "Zimbabwe"
+        "Zimbabwe",
+        "Malawi",
+        "Zambia"
       ],
       "pin": [
         30.6,
         -17.6
       ],
-      "layer": "literature",
       "note": "Zambezi tributaries, including the Manyame catchment."
     },
     {

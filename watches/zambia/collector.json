@@ -1,0 +1,53 @@
+{
+  "watch": "zambia",
+  "country": "Zambia",
+  "idPrefix": "ZMB",
+  "label": "Zambia",
+  "basins": [
+    {
+      "id": "zambezi",
+      "name": "Zambezi"
+    },
+    {
+      "id": "zm-other",
+      "name": "Zambia (national scope)"
+    }
+  ],
+  "counties": [
+    "Lusaka",
+    "Southern"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Kafue Flats",
+    "Magoye River",
+    "Ngwezi River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Zambia sand mining",
+    "illegal sand mining Zambia river",
+    "illegal sand mining Zambia",
+    "sand mining Kafue river",
+    "ZEMA sand mining"
+  ],
+  "historicalSearches": [
+    "Zambia sand mining river",
+    "illegal sand mining Zambia"
+  ],
+  "focusedSearches": [
+    "Zambezi sand mining",
+    "Zambia (national scope) sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Zambia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Zambezi, Kafue and Luangwa go to zambezi; Chambeshi, Luapula and other Congo-system rivers to congo; national items to zm-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "zm-other"
+}

@@ -1,0 +1,53 @@
+{
+  "watch": "sierra-leone",
+  "country": "Sierra Leone",
+  "idPrefix": "SLE",
+  "label": "Sierra Leone",
+  "basins": [
+    {
+      "id": "sl-rivers",
+      "name": "Sierra Leone: rivers, estuaries and beaches"
+    }
+  ],
+  "counties": [
+    "Port Loko",
+    "Western Area Rural",
+    "Western Area Urban"
+  ],
+  "adminLabel": "district",
+  "rivers": [
+    "Freetown Peninsula beaches",
+    "Freetown Peninsula coast",
+    "Lumley Beach",
+    "Mahera Beach",
+    "Mahera Coast",
+    "Western Area coastline",
+    "small river at John Obey"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Sierra Leone sand mining",
+    "illegal sand mining Sierra Leone river",
+    "sand mining Sierra Leone",
+    "beach sand mining Freetown",
+    "sand mining Lakka Hamilton"
+  ],
+  "historicalSearches": [
+    "Sierra Leone sand mining river",
+    "sand mining Sierra Leone"
+  ],
+  "focusedSearches": [
+    "Sierra Leone: rivers, estuaries and beaches sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Sierra Leone. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under sl-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "sl-rivers"
+}

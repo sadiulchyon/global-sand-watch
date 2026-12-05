@@ -1,0 +1,52 @@
+{
+  "watch": "gambia",
+  "country": "Gambia",
+  "idPrefix": "GMB",
+  "label": "The Gambia",
+  "basins": [
+    {
+      "id": "gm-coast",
+      "name": "The Gambia: coastal and inland sand sites"
+    }
+  ],
+  "counties": [
+    "West Coast"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Alahein River",
+    "Atlantic Ocean",
+    "Atlantic coast",
+    "Atlantic coast dunes at Kartong",
+    "Gambian coast",
+    "Gambian coastline",
+    "Gunjur beach road area",
+    "southern Gambian coast"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Gambia sand mining",
+    "illegal sand mining Gambia river",
+    "sand mining Gambia",
+    "Faraba Banta sand mining",
+    "illegal sand mining beach Gambia"
+  ],
+  "historicalSearches": [
+    "Gambia sand mining river",
+    "sand mining Gambia"
+  ],
+  "focusedSearches": [
+    "The Gambia: coastal and inland sand sites sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Gambia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under gm-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "gm-coast"
+}

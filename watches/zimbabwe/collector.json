@@ -1,0 +1,52 @@
+{
+  "watch": "zimbabwe",
+  "country": "Zimbabwe",
+  "idPrefix": "ZWE",
+  "label": "Zimbabwe",
+  "basins": [
+    {
+      "id": "zambezi",
+      "name": "Zambezi"
+    },
+    {
+      "id": "zw-other",
+      "name": "Zimbabwe (other rivers and national scope)"
+    }
+  ],
+  "counties": [
+    "Bulawayo",
+    "Harare"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Mukuvisi River",
+    "Save River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Zimbabwe sand mining",
+    "illegal sand mining Zimbabwe river",
+    "illegal sand poaching Zimbabwe",
+    "EMA sand poachers Harare",
+    "sand mining river Zimbabwe"
+  ],
+  "historicalSearches": [
+    "Zimbabwe sand mining river",
+    "illegal sand poaching Zimbabwe"
+  ],
+  "focusedSearches": [
+    "Zambezi sand mining",
+    "Zimbabwe (other rivers and national scope) sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Zimbabwe. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Manyame, Mazowe, Sanyati and other Zambezi tributaries go to zambezi; Limpopo tributaries (Umzingwane, Shashe) to limpopo; Save system and national items to zw-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "zw-other"
+}

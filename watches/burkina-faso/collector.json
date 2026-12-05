@@ -1,0 +1,53 @@
+{
+  "watch": "burkina-faso",
+  "country": "Burkina Faso",
+  "idPrefix": "BFA",
+  "label": "Burkina Faso",
+  "basins": [
+    {
+      "id": "volta",
+      "name": "Volta"
+    },
+    {
+      "id": "bf-other",
+      "name": "Burkina Faso (other rivers and national scope)"
+    }
+  ],
+  "counties": [
+    "Centre-Sud",
+    "Hauts-Bassins",
+    "Plateau-Central"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "rivers of Gon-Boussougou",
+    "seasonal streams and gullies around Zorgho"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Burkina Faso sand mining",
+    "illegal sand mining Burkina Faso river",
+    "extraction de sable Burkina Faso",
+    "prélèvement de sable cours d'eau Ouagadougou",
+    "ensablement extraction sable Mouhoun"
+  ],
+  "historicalSearches": [
+    "Burkina Faso sand mining river",
+    "extraction de sable Burkina Faso"
+  ],
+  "focusedSearches": [
+    "Volta sand mining",
+    "Burkina Faso (other rivers and national scope) sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|ensablement|extraction|prélèvement",
+  "scope": "Only include sources substantively about sand and gravel extraction in Burkina Faso. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under bf-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "bf-other"
+}

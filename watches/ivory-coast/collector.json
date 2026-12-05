@@ -1,0 +1,49 @@
+{
+  "watch": "ivory-coast",
+  "country": "Ivory Coast",
+  "idPrefix": "CIV",
+  "label": "Ivory Coast",
+  "basins": [
+    {
+      "id": "ci-coast",
+      "name": "Ivory Coast: lagoons, coast and rivers"
+    }
+  ],
+  "counties": [
+    "Abidjan",
+    "Montagnes"
+  ],
+  "adminLabel": "district",
+  "rivers": [
+    "Atlantic coast at Port-Bouët",
+    "lagoon, river and maritime public domain",
+    "lagoons of Abidjan",
+    "Ébrié Lagoon"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Ivory Coast sand mining",
+    "illegal sand mining Ivory Coast river",
+    "extraction de sable lagune Ébrié",
+    "exploitation illicite de sable Côte d'Ivoire",
+    "dragage de sable Abidjan"
+  ],
+  "historicalSearches": [
+    "Ivory Coast sand mining river",
+    "extraction de sable lagune Ébrié"
+  ],
+  "focusedSearches": [
+    "Ivory Coast: lagoons, coast and rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|dragage|exploitation|extraction",
+  "scope": "Only include sources substantively about sand and gravel extraction in Ivory Coast. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under ci-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ci-coast"
+}

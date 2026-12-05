@@ -1,0 +1,46 @@
+{
+  "watch": "ethiopia",
+  "country": "Ethiopia",
+  "idPrefix": "ETH",
+  "label": "Ethiopia",
+  "basins": [
+    {
+      "id": "et-rivers",
+      "name": "Ethiopia rivers and lakes"
+    }
+  ],
+  "counties": [
+    "Addis Ababa"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Lake Tana",
+    "Tributary rivers of Lake Tana"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Ethiopia sand mining",
+    "illegal sand mining Ethiopia river",
+    "sand mining Ethiopia river",
+    "sand quarry Ethiopia riverbed",
+    "Lake Tana sand mining"
+  ],
+  "historicalSearches": [
+    "Ethiopia sand mining river",
+    "sand mining Ethiopia river"
+  ],
+  "focusedSearches": [
+    "Ethiopia rivers and lakes sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Ethiopia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under et-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "et-rivers"
+}

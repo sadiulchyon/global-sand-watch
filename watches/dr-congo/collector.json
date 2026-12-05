@@ -1,0 +1,57 @@
+{
+  "watch": "dr-congo",
+  "country": "DR Congo",
+  "idPrefix": "COD",
+  "label": "DR Congo",
+  "basins": [
+    {
+      "id": "congo",
+      "name": "Congo basin"
+    }
+  ],
+  "counties": [
+    "Ituri",
+    "Kinshasa",
+    "North Kivu",
+    "South Kivu"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Kalengeri River",
+    "Kimemi River",
+    "Kisingiri River",
+    "Lake Kivu",
+    "Lake Mai-Ndombe",
+    "Ndjili River",
+    "Rivers and watercourses of Butembo",
+    "Rivers crossing Bunia",
+    "Vihuli River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "DR Congo sand mining",
+    "illegal sand mining DR Congo river",
+    "dragage de sable fleuve Congo Kinshasa",
+    "extraction de sable Kinshasa érosion",
+    "sablonnières Kinshasa",
+    "sand mining Congo River"
+  ],
+  "historicalSearches": [
+    "DR Congo sand mining river",
+    "dragage de sable fleuve Congo Kinshasa"
+  ],
+  "focusedSearches": [
+    "Congo basin sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|dragage|extraction|sablonnières",
+  "scope": "Only include sources substantively about sand and gravel extraction in DR Congo. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under congo.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "congo"
+}

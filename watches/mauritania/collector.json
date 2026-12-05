@@ -1,0 +1,46 @@
+{
+  "watch": "mauritania",
+  "country": "Mauritania",
+  "idPrefix": "MRT",
+  "label": "Mauritania",
+  "basins": [
+    {
+      "id": "mr-coast",
+      "name": "Mauritania: coastal dunes and beaches"
+    }
+  ],
+  "counties": [
+    "Nouakchott"
+  ],
+  "adminLabel": "wilaya",
+  "rivers": [
+    "Atlantic coast at Nouakchott"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Mauritania sand mining",
+    "illegal sand mining Mauritania river",
+    "prélèvement de sable cordon dunaire Nouakchott",
+    "pillage de sable Mauritanie",
+    "سرقة الرمال موريتانيا",
+    "نهب رمال الشاطئ نواكشوط"
+  ],
+  "historicalSearches": [
+    "Mauritania sand mining river",
+    "prélèvement de sable cordon dunaire Nouakchott"
+  ],
+  "focusedSearches": [
+    "Mauritania: coastal dunes and beaches sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|pillage|prélèvement|سرقة|نهب",
+  "scope": "Only include sources substantively about sand and gravel extraction in Mauritania. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under mr-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "mr-coast"
+}

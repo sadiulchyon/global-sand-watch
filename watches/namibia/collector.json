@@ -1,0 +1,46 @@
+{
+  "watch": "namibia",
+  "country": "Namibia",
+  "idPrefix": "NAM",
+  "label": "Namibia",
+  "basins": [
+    {
+      "id": "na-other",
+      "name": "Namibia: rivers, coast and national scope"
+    }
+  ],
+  "counties": [
+    "Ohangwena",
+    "Omusati"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Swakop River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Namibia sand mining",
+    "illegal sand mining Namibia river",
+    "illegal sand mining Namibia",
+    "sand mining riverbed Namibia",
+    "sand mining Ovambo oshanas"
+  ],
+  "historicalSearches": [
+    "Namibia sand mining river",
+    "illegal sand mining Namibia"
+  ],
+  "focusedSearches": [
+    "Namibia: rivers, coast and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Namibia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under na-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "na-other"
+}

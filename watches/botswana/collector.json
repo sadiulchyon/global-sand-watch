@@ -1,0 +1,56 @@
+{
+  "watch": "botswana",
+  "country": "Botswana",
+  "idPrefix": "BWA",
+  "label": "Botswana",
+  "basins": [
+    {
+      "id": "limpopo",
+      "name": "Limpopo"
+    },
+    {
+      "id": "bw-other",
+      "name": "Botswana (other rivers and national scope)"
+    }
+  ],
+  "counties": [
+    "Kgatleng",
+    "Kweneng"
+  ],
+  "adminLabel": "district",
+  "rivers": [
+    "Mahatelo River",
+    "Metsimotlhabe River",
+    "Molopye River",
+    "Mosope River",
+    "Motloutse River",
+    "Shashe River",
+    "Thamalakane River tributaries"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Botswana sand mining",
+    "illegal sand mining Botswana river",
+    "illegal sand mining Botswana",
+    "sand mining river Botswana Gaborone"
+  ],
+  "historicalSearches": [
+    "Botswana sand mining river",
+    "illegal sand mining Botswana"
+  ],
+  "focusedSearches": [
+    "Limpopo sand mining",
+    "Botswana (other rivers and national scope) sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Botswana. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under bw-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "bw-other"
+}
