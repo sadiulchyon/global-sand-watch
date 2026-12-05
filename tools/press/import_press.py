@@ -22,7 +22,8 @@ reg = json.loads(reg_path.read_text())
 BAD_HOSTS = ('archive.ph', 'archive.is', 'archive.today', '12ft.io', 'removepaywall', 'sci-hub', 'libgen', 'annas-archive')
 CATEGORIES = ('News', 'Official', 'Context', 'Opinion', 'Project', 'Research')
 LANG = {'bahasa indonesia': 'Indonesian', 'bahasa': 'Indonesian', 'bahasa malaysia': 'Malay', 'bahasa melayu': 'Malay', 'kiswahili': 'Swahili', 'zulu': 'isiZulu', 'xhosa': 'isiXhosa',
-        'oriya': 'Odia', 'bangla': 'Bengali', 'sinhalese': 'Sinhala'}
+        'oriya': 'Odia', 'bangla': 'Bengali', 'sinhalese': 'Sinhala', 'mandarin': 'Chinese', 'mandarin chinese': 'Chinese', 'chinese (simplified)': 'Chinese', 'chinese (traditional)': 'Chinese',
+        'simplified chinese': 'Chinese', 'traditional chinese': 'Chinese', 'tagalog': 'Filipino', 'português': 'Portuguese', 'español': 'Spanish', 'italiano': 'Italian', 'français': 'French', 'tiếng việt': 'Vietnamese'}
 problems = []
 
 def clean(s): return re.sub(r'\s+', ' ', str(s or '')).strip()
@@ -34,7 +35,7 @@ def canon(u):
     except Exception: return u
 def digits(s): return ''.join(str(unicodedata.digit(ch)) if ch.isdigit() else ch for ch in str(s or ''))   # ०१२ -> 012
 # Calendars whose year differs from the Gregorian year by a fixed offset (the day and month cannot be checked here).
-OTHER_CALENDARS = (('Bikram Sambat', (56, 57)), ('Thai Buddhist', (543,)), ('Solar Hijri', (-621, -622)))
+OTHER_CALENDARS = (('Bikram Sambat', (56, 57)), ('Thai Buddhist', (543,)), ('Solar Hijri', (-621, -622)), ('Minguo', (-1911,)))
 def date_matches(date, quote, url=''):
     """The ISO date must be readable from the quoted page text. Returns (ok, note)."""
     q = digits(quote); y, m, d = date.split('-')

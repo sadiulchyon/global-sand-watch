@@ -4,7 +4,7 @@ Each candidate is checked against c['evidenceUrl'] (or c['url']). Statuses: ok |
 paywall: the page's own metadata says the article is not free to read (schema.org isAccessibleForFree: false),
 so it is left out even when the text is present in the page source.
 """
-import sys, json, re, html, hashlib, subprocess, unicodedata, urllib.request, time
+import sys, json, re, html, hashlib, subprocess, unicodedata, urllib.request, urllib.parse, time
 from pathlib import Path
 args = sys.argv[1:]
 pages = Path(args[args.index('--pages') + 1]); out = Path(args[args.index('--out') + 1]); pages.mkdir(parents=True, exist_ok=True)
@@ -59,6 +59,16 @@ def api_text(raw):
 
 def cache_key(url): return hashlib.sha256(url.encode()).hexdigest()[:16]
 
+def decode(data, ctype):
+    """UTF-8 first; otherwise the charset the server or page declares (GBK, Big5, Thai, Greek and Latin pages)."""
+    try: return data.decode('utf-8')
+    except UnicodeDecodeError: pass
+    m = re.search(r'charset=["\']?\s*([\w-]+)', ctype, re.I) or re.search(r'charset=["\']?\s*([\w-]+)', data[:5000].decode('ascii', 'ignore'), re.I)
+    name = m.group(1).lower() if m else 'utf-8'
+    name = {'gb2312': 'gb18030', 'gbk': 'gb18030', 'big5': 'cp950', 'tis-620': 'cp874', 'windows-874': 'cp874', 'iso-8859-1': 'cp1252'}.get(name, name)
+    try: return data.decode(name, 'ignore')
+    except LookupError: return data.decode('utf-8', 'ignore')
+
 def fetch(url):
     key = cache_key(url)
     for ext in ('.txt',):
@@ -67,7 +77,7 @@ def fetch(url):
     last = None
     for attempt in range(2):
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'text/html,application/pdf,application/json;q=0.9,*/*;q=0.8', 'Accept-Language': 'en'})
+            req = urllib.request.Request(url if url.isascii() else urllib.parse.quote(url, safe=":/?&=#%+,;@!$'()*[]~"), headers={'User-Agent': UA, 'Accept': 'text/html,application/pdf,application/json;q=0.9,*/*;q=0.8', 'Accept-Language': 'en'})
             with urllib.request.urlopen(req, timeout=90) as r:
                 data = r.read(); ctype = r.headers.get('Content-Type', '')
             break
@@ -79,7 +89,7 @@ def fetch(url):
         f = pages / (key + '.pdf'); f.write_bytes(data)
         text = subprocess.run(['swift', SWIFT, str(f)], capture_output=True, timeout=300).stdout.decode('utf8', 'ignore')
     else:
-        raw = data.decode('utf8', 'ignore')
+        raw = decode(data, ctype)
         # JSON APIs: keep the raw text too, so a quote copied from the raw response still matches.
         text = api_text(raw) + ' ' + raw if ('json' in ctype.lower() or raw.lstrip()[:1] in '{[') else html_text(raw)
         free = re.search(r'isAccessibleForFree["\']?\s*[:=]\s*["\']?(false|true)', raw, re.I)
