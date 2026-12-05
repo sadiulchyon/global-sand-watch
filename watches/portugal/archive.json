@@ -628,6 +628,62 @@
     "De acordo com os dados analisados, nos últimos 6 anos"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "PRT-013",
+   "title": "Entre-os-Rios/20 anos. Memória de uma ponte que se desfez e ceifou 59 vidas",
+   "titleEn": "Entre-os-Rios 20 years on: memory of a bridge that came apart and took 59 lives",
+   "publisher": "Rádio Renascença (Lusa)",
+   "authors": "Lusa",
+   "category": "News",
+   "date": "2021-03-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 02 mar, 2021 - 16:14",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Porto",
+    "Aveiro",
+    "Viseu"
+   ],
+   "location": "Castelo de Paiva",
+   "rivers": [
+    "Douro River"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "Bridge collapse",
+    "Official inquiries",
+    "Court acquittal",
+    "Compensation",
+    "Aggregate extraction"
+   ],
+   "summary": "Lusa revisits the Entre-os-Rios disaster of 4 March 2001, when the bridge near Castelo de Paiva fell into the Douro with a coach carrying 53 passengers and three cars with six people; nobody survived and only 23 of the 59 bodies were recovered. Inquiries run by the government and parliament attributed the collapse to a combination of factors, including the extraction of aggregates upstream of Entre-os-Rios. In court, however, nobody was held responsible: in October 2006 the Castelo de Paiva court acquitted four engineers of the former national roads authority and two from a design firm. The state paid 50 thousand euros to each bereaved family, plus further sums to heirs.",
+   "hasLocalSummary": false,
+   "limitations": "Anniversary piece; sand extraction is treated briefly, as one of the factors named by the inquiries. English headline and summary are machine-assisted translations.",
+   "url": "https://rr.pt/noticia/pais/2021/03/02/entre-os-rios20-anos-memoria-de-uma-ponte-que-se-desfez-e-ceifou-59-vidas/228797/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-04",
+   "figureQuotes": [
+    "Naquela noite fria e chuvosa de 4 de março de 2001 uma ponte ruiu perto de Castelo de Paiva",
+    "um autocarro com 53 passageiros e três automóveis, com um total de seis viajantes",
+    "permitiram recuperar apenas 23 dos 59 cadáveres",
+    "incluindo a extração de inertes a montante de Entre-os-Rios",
+    "em outubro de 2006, o Tribunal de Castelo de Paiva determinou a absolvição",
+    "O Estado atribuiu 50 mil euros a cada família enlutada"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -680,9 +736,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Rádio Renascença (Lusa)",
+   "url": "https://rr.pt/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-04-2",
+   "date": "2026-12-04",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-04-1",
    "date": "2026-12-04",

@@ -510,6 +510,53 @@
     "La profundidad de las excavaciones autorizada supera normalmente los 4 metros"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "ESP-011",
+   "title": "Herido un trabajador tras precipitarse de seis metros de altura en una gravera de Barajas de Melo",
+   "titleEn": "Worker injured after six-metre fall at a gravel pit in Barajas de Melo",
+   "publisher": "Europa Press",
+   "authors": "Europa Press Castilla-La Mancha",
+   "category": "News",
+   "date": "2026-09-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30 septiembre 2026 13:15",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Spain"
+   ],
+   "basins": [
+    "es-other"
+   ],
+   "counties": [
+    "Castilla-La Mancha"
+   ],
+   "location": "Gravel pit at kilometre 7 of road M-241, Barajas de Melo, Cuenca",
+   "rivers": [],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "worker injury",
+    "gravel pit safety",
+    "emergency response"
+   ],
+   "summary": "Europa Press reports that a 25-year-old worker was injured after falling from a height of six metres at a gravel pit in Barajas de Melo, in Cuenca province. The site is at kilometre 7 of the M-241 road. Sources at the Castilla-La Mancha 112 emergency service told the agency that the accident happened at about 9.41 in the morning. An emergency doctor treated the injured man, who was taken by mobile intensive care unit to hospital in Cuenca, and the Civil Guard also attended. The brief report does not give the cause of the fall, the seriousness of the injuries or the operator of the pit.",
+   "hasLocalSummary": false,
+   "limitations": "Short agency report based on the emergency service; the article does not link the pit to a river. English headline and summary are machine-assisted translations.",
+   "url": "https://www.europapress.es/castilla-lamancha/noticia-herido-trabajador-precipitarse-seis-metros-altura-gravera-barajas-melo-20260930131542.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-04",
+   "figureQuotes": [
+    "Un trabajador de 25 años edad ha resultado herido este miércoles",
+    "situada en el kilómetro 7 de la carretera M-241",
+    "los hechos han tenido lugar sobre las 9.41 horas",
+    "Emergencias 112 de Castilla-La Mancha, los hechos han tenido lugar"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -605,6 +652,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-04-3",
+   "date": "2026-12-04",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-04-2",
    "date": "2026-12-04",
