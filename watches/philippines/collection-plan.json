@@ -1,0 +1,82 @@
+{
+ "watch": "philippines",
+ "name": "Philippines",
+ "status": "Seed collection: 28 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "PHL",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "English",
+  "Filipino"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "ph-rivers",
+   "name": "Philippines rivers and coasts"
+  }
+ ],
+ "basinAssignment": "File every record under ph-rivers.",
+ "searchTerms": {
+  "English": [
+   "illegal quarrying river",
+   "sand and gravel quarrying",
+   "river dredging Cagayan",
+   "seabed quarrying Manila Bay",
+   "quarry permit province"
+  ],
+  "Filipino": [
+   "ilegal na quarry",
+   "paghuhukay ng buhangin"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Philippine Daily Inquirer",
+   "kind": "News"
+  },
+  {
+   "name": "Rappler",
+   "kind": "News"
+  },
+  {
+   "name": "The Philippine Star",
+   "kind": "News"
+  },
+  {
+   "name": "Manila Bulletin",
+   "kind": "News"
+  },
+  {
+   "name": "GMA News",
+   "kind": "News"
+  },
+  {
+   "name": "Philippine News Agency",
+   "kind": "News"
+  },
+  {
+   "name": "MindaNews",
+   "kind": "News"
+  },
+  {
+   "name": "SunStar",
+   "kind": "News"
+  },
+  {
+   "name": "Mongabay",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}

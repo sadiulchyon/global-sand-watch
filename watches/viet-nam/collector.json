@@ -1,0 +1,109 @@
+{
+  "watch": "viet-nam",
+  "country": "Viet Nam",
+  "idPrefix": "VNM",
+  "label": "Viet Nam (beyond the Mekong)",
+  "basins": [
+    {
+      "id": "red-river",
+      "name": "Red River (Hong–Thai Binh)"
+    },
+    {
+      "id": "vn-other",
+      "name": "Viet Nam: central and southern rivers and coast outside the Mekong"
+    }
+  ],
+  "counties": [
+    "Ba Ria - Vung Tau",
+    "Bac Ninh",
+    "Binh Phuoc",
+    "Binh Thuan",
+    "Da Nang",
+    "Dong Nai",
+    "Gia Lai",
+    "Ha Noi",
+    "Hai Duong",
+    "Hai Phong",
+    "Ho Chi Minh City",
+    "Khanh Hoa",
+    "Lam Dong",
+    "Nghe An",
+    "Phu Tho",
+    "Phu Yen",
+    "Quang Nam",
+    "Quang Ngai",
+    "Quang Ninh",
+    "Quang Tri",
+    "Son La",
+    "Thai Binh",
+    "Thanh Hoa",
+    "Thua Thien Hue",
+    "Tuyen Quang",
+    "Vinh Phuc"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Ba River",
+    "Bac River",
+    "Cai River",
+    "Can Gio sea",
+    "Cau River",
+    "Chay River",
+    "Chu River",
+    "Cu De River",
+    "Da River",
+    "Dong Nai River",
+    "Dong Tranh River",
+    "Gianh River",
+    "Gulf of Tonkin coast off Van Uc estuary",
+    "Huong River",
+    "Kien Giang River",
+    "Kon River",
+    "Lach Tray River",
+    "Lam River",
+    "Lo River",
+    "Long Dai River",
+    "Ma River",
+    "Red River",
+    "Saigon River",
+    "Soai Rap River",
+    "Thach Han River",
+    "Thu Bon River",
+    "Tra Bong River",
+    "Tra Khuc River",
+    "Vu Gia River",
+    "Yen River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Viet Nam sand mining",
+    "illegal sand mining Viet Nam river",
+    "khai thác cát trái phép",
+    "cát tặc",
+    "cát tặc sông Hồng",
+    "đấu giá mỏ cát",
+    "khai thác cát sông Lô",
+    "cát biển",
+    "illegal sand mining Red River",
+    "sand mine auction Hanoi"
+  ],
+  "historicalSearches": [
+    "Viet Nam sand mining river",
+    "khai thác cát trái phép"
+  ],
+  "focusedSearches": [
+    "Red River (Hong–Thai Binh) sand mining",
+    "Viet Nam: central and southern rivers and coast outside the Mekong sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|cát|khai|đấu",
+  "scope": "Only include sources substantively about sand and gravel extraction in Viet Nam. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Red (Hong) and Thai Binh systems with the Da, Lo, Cau and Duong go to red-river; central and southern rivers outside the Mekong Delta, sea sand and national items go to vn-other. Mekong Delta items belong to Mekong Sand Watch.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "vn-other"
+}

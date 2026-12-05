@@ -1,0 +1,95 @@
+{
+ "watch": "viet-nam",
+ "name": "Viet Nam (beyond the Mekong)",
+ "status": "Seed collection: 47 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "VNM",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "Vietnamese",
+  "English"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "red-river",
+   "name": "Red River (Hong–Thai Binh)"
+  },
+  {
+   "id": "vn-other",
+   "name": "Viet Nam: central and southern rivers and coast outside the Mekong"
+  }
+ ],
+ "basinAssignment": "The Red (Hong) and Thai Binh systems with the Da, Lo, Cau and Duong go to red-river; central and southern rivers outside the Mekong Delta, sea sand and national items go to vn-other. Mekong Delta items belong to Mekong Sand Watch.",
+ "searchTerms": {
+  "Vietnamese": [
+   "khai thác cát trái phép",
+   "cát tặc",
+   "cát tặc sông Hồng",
+   "đấu giá mỏ cát",
+   "khai thác cát sông Lô",
+   "cát biển"
+  ],
+  "English": [
+   "illegal sand mining Red River",
+   "sand mine auction Hanoi"
+  ]
+ },
+ "sources": [
+  {
+   "name": "VnExpress",
+   "kind": "News"
+  },
+  {
+   "name": "Tuoi Tre",
+   "kind": "News"
+  },
+  {
+   "name": "Thanh Nien",
+   "kind": "News"
+  },
+  {
+   "name": "Dan Tri",
+   "kind": "News"
+  },
+  {
+   "name": "VietnamPlus",
+   "kind": "News"
+  },
+  {
+   "name": "Lao Dong",
+   "kind": "News"
+  },
+  {
+   "name": "Tien Phong",
+   "kind": "News"
+  },
+  {
+   "name": "Nhan Dan",
+   "kind": "News"
+  },
+  {
+   "name": "Viet Nam News",
+   "kind": "News"
+  },
+  {
+   "name": "VietNamNet",
+   "kind": "News"
+  },
+  {
+   "name": "Mongabay",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}

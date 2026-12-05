@@ -1,0 +1,79 @@
+{
+  "watch": "philippines",
+  "country": "Philippines",
+  "idPrefix": "PHL",
+  "label": "Philippines",
+  "basins": [
+    {
+      "id": "ph-rivers",
+      "name": "Philippines rivers and coasts"
+    }
+  ],
+  "counties": [
+    "Batangas",
+    "Bohol",
+    "Bulacan",
+    "Cagayan",
+    "Cavite",
+    "Cebu",
+    "Davao Oriental",
+    "Davao del Sur",
+    "Ilocos Sur",
+    "Iloilo",
+    "Leyte",
+    "Negros Occidental",
+    "Pampanga",
+    "Pangasinan",
+    "Quezon",
+    "Zambales"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Abra River",
+    "Angat River",
+    "Babuyan Channel",
+    "Banaoang River",
+    "Cagayan River",
+    "Davao River",
+    "Hinulawan River",
+    "Lobo River",
+    "Manaba River",
+    "Manila Bay",
+    "Salug Dongon River",
+    "Santo Tomas River",
+    "Sapangdaku River",
+    "Tamugan River",
+    "Verde Island Passage",
+    "Zambales coast"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Philippines sand mining",
+    "illegal sand mining Philippines river",
+    "illegal quarrying river",
+    "sand and gravel quarrying",
+    "river dredging Cagayan",
+    "seabed quarrying Manila Bay",
+    "quarry permit province",
+    "ilegal na quarry",
+    "paghuhukay ng buhangin"
+  ],
+  "historicalSearches": [
+    "Philippines sand mining river",
+    "illegal quarrying river"
+  ],
+  "focusedSearches": [
+    "Philippines rivers and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|ilegal|paghuhukay",
+  "scope": "Only include sources substantively about sand and gravel extraction in Philippines. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under ph-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ph-rivers"
+}

@@ -452,6 +452,59 @@
       "region": "Southern Africa"
     },
     {
+      "id": "viet-nam",
+      "name": "Viet Nam (beyond the Mekong)",
+      "prefix": "VNM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Viet Nam"
+      ],
+      "basins": [
+        "red-river",
+        "vn-other"
+      ],
+      "defaultBasin": "vn-other",
+      "languages": [
+        "English",
+        "Vietnamese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/viet-nam/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/viet-nam/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
+      "id": "philippines",
+      "name": "Philippines",
+      "prefix": "PHL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Philippines"
+      ],
+      "basins": [
+        "ph-rivers"
+      ],
+      "defaultBasin": "ph-rivers",
+      "languages": [
+        "English",
+        "Filipino"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/philippines/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/philippines/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -1307,6 +1360,58 @@
       "note": "Mvoti, Mdloti, Umzimvubu and other east-coast rivers and estuaries."
     },
     {
+      "id": "ph-rivers",
+      "name": "Philippines rivers and coasts",
+      "short": "Philippines",
+      "region": "Southeast Asia",
+      "countries": [
+        "Philippines"
+      ],
+      "covered": [
+        "Philippines"
+      ],
+      "pin": [
+        121.0,
+        15.5
+      ],
+      "note": "River quarrying and dredging in Luzon (Cagayan, Pampanga, Zambales, Pangasinan), the Visayas and Mindanao, and seabed quarrying for Manila Bay reclamation."
+    },
+    {
+      "id": "red-river",
+      "name": "Red River (Hong–Thai Binh)",
+      "short": "Red River",
+      "region": "Southeast Asia",
+      "countries": [
+        "China",
+        "Viet Nam"
+      ],
+      "covered": [
+        "Viet Nam"
+      ],
+      "pin": [
+        105.9,
+        21.0
+      ],
+      "note": "Red (Hong) and Thai Binh systems, including the Da and Cau tributaries and the delta."
+    },
+    {
+      "id": "vn-other",
+      "name": "Viet Nam: central and southern rivers and coast outside the Mekong",
+      "short": "Viet Nam other",
+      "region": "Southeast Asia",
+      "countries": [
+        "Viet Nam"
+      ],
+      "covered": [
+        "Viet Nam"
+      ],
+      "pin": [
+        107.9,
+        14.6
+      ],
+      "note": "Ma, Ca, Huong, Vu Gia–Thu Bon, Tra Khuc, Ba and Dong Nai–Sai Gon rivers, sea sand, and national items not specific to the Mekong Delta."
+    },
+    {
       "id": "yangtze",
       "name": "Yangtze (Chang Jiang)",
       "short": "Yangtze",
@@ -1431,44 +1536,6 @@
       ],
       "layer": "literature",
       "note": "Studies of Taiwanese rivers such as the Bachang."
-    },
-    {
-      "id": "red-river",
-      "name": "Red River (Hong–Thai Binh)",
-      "short": "Red River",
-      "region": "Southeast Asia",
-      "countries": [
-        "China",
-        "Viet Nam"
-      ],
-      "covered": [
-        "China",
-        "Viet Nam"
-      ],
-      "pin": [
-        105.9,
-        21.0
-      ],
-      "layer": "literature",
-      "note": "Red (Hong) and Thai Binh systems, including the Da and Cau tributaries and the delta."
-    },
-    {
-      "id": "vn-other",
-      "name": "Viet Nam: Dong Nai, Vu Gia–Thu Bon and other rivers",
-      "short": "Viet Nam other",
-      "region": "Southeast Asia",
-      "countries": [
-        "Viet Nam"
-      ],
-      "covered": [
-        "Viet Nam"
-      ],
-      "pin": [
-        107.9,
-        14.6
-      ],
-      "layer": "literature",
-      "note": "Vietnamese rivers outside the Mekong and Red River systems."
     },
     {
       "id": "kh-coastal",

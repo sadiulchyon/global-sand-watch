@@ -4,7 +4,7 @@ Each candidate is checked against c['evidenceUrl'] (or c['url']). Statuses: ok |
 paywall: the page's own metadata says the article is not free to read (schema.org isAccessibleForFree: false),
 so it is left out even when the text is present in the page source.
 """
-import sys, json, re, html, hashlib, subprocess, unicodedata, urllib.request, urllib.parse, time
+import sys, json, re, html, gzip, hashlib, subprocess, unicodedata, urllib.request, urllib.parse, time
 from pathlib import Path
 args = sys.argv[1:]
 pages = Path(args[args.index('--pages') + 1]); out = Path(args[args.index('--out') + 1]); pages.mkdir(parents=True, exist_ok=True)
@@ -85,6 +85,7 @@ def fetch(url):
             last = e; time.sleep(3)
     else:
         raise last
+    if data[:2] == b'\x1f\x8b': data = gzip.decompress(data)   # some servers compress without being asked
     if data[:5] == b'%PDF-' or 'pdf' in ctype.lower():
         f = pages / (key + '.pdf'); f.write_bytes(data)
         text = subprocess.run(['swift', SWIFT, str(f)], capture_output=True, timeout=300).stdout.decode('utf8', 'ignore')
