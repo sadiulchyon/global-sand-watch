@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "watch": "united-states",
  "records": [
   {
@@ -156,60 +156,6 @@
     "wanted a lower annual maximum limit of 132,000 tons"
    ],
    "siteType": "river"
-  },
-  {
-   "id": "USA-004",
-   "title": "Baykeeper sues to limit alleged mining threat to San Francisco Bay's sandy floor",
-   "titleEn": "Baykeeper sues to limit alleged mining threat to San Francisco Bay's sandy floor",
-   "publisher": "Local News Matters (Bay City News)",
-   "authors": "Pete Young, Bay City News",
-   "category": "News",
-   "date": "2026-03-18",
-   "dateKind": "Published",
-   "dateEvidence": "Source page: March 18, 2026",
-   "studyPeriod": "Not specified",
-   "language": "English",
-   "countries": [
-    "United States"
-   ],
-   "basins": [
-    "us-pacific"
-   ],
-   "counties": [
-    "California"
-   ],
-   "location": "San Francisco Bay and Suisun Bay (San Francisco, Marin, Solano and Contra Costa counties)",
-   "rivers": [
-    "San Francisco Bay",
-    "Suisun Bay",
-    "Sacramento-San Joaquin Delta"
-   ],
-   "materials": [
-    "Sand",
-    "Gravel"
-   ],
-   "topics": [
-    "litigation",
-    "state leases",
-    "estuary sand mining",
-    "sediment supply",
-    "concrete aggregate"
-   ],
-   "summary": "San Francisco Baykeeper sued the California State Lands Commission for granting 10-year leases that let Martin Marietta Marine Operations and Lind Marine suction sand from the bay floor for concrete and asphalt. The leases cover about 2,600 submerged acres in San Francisco Bay and 936 acres in Suisun Bay. Baykeeper contends the commission used faulty baseline data to claim mined volumes would fall when the leases in fact allow more sand to be taken. Commission staff say construction sand has come from the bay and delta since the 1930s.",
-   "hasLocalSummary": false,
-   "limitations": "Allegations are Baykeeper's and untested in court; the commission spokesman could not be reached.",
-   "url": "https://localnewsmatters.org/2026/03/18/sf-bay-sand-mining-lawsuit-baykeeper/",
-   "doi": "",
-   "review": "Owner review pending",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-   "collectedAt": "2026-12-04",
-   "figureQuotes": [
-    "authorizing 10-year leases that allow Martin Marietta Marine Operations LLC and Lind Marine LLC",
-    "The leases cover about 2,600 submerged acres in San Francisco Bay",
-    "and 936 acres of Suisun Bay in Solano and Contra Costa counties",
-    "as construction material from the Bay and the Sacramento-San Joaquin Delta estuary since the 1930s"
-   ],
-   "siteType": "estuary"
   },
   {
    "id": "USA-005",
@@ -2247,16 +2193,6 @@
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   },
   {
-   "name": "Local News Matters (Bay City News)",
-   "url": "https://localnewsmatters.org/",
-   "kind": "News",
-   "languages": [
-    "English"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
    "name": "CBS San Francisco (KPIX 5)",
    "url": "https://www.cbsnews.com/",
    "kind": "News",
@@ -2598,6 +2534,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-05-3",
+   "date": "2026-12-05",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 1,
+   "note": "1 records removed: the publisher's robots.txt disallows Claude-User, the agent under which the page was read"
+  },
   {
    "id": "seed-2026-12-04-2",
    "date": "2026-12-04",

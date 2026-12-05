@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "watch": "sri-lanka",
  "records": [
   {
@@ -388,54 +388,6 @@
     "the Mines and Minerals Act No. 33 of 1992 as amended"
    ],
    "siteType": "not stated"
-  },
-  {
-   "id": "LKA-009",
-   "title": "Policeman deployed to implement SC directive killed by sand mining Mafia",
-   "titleEn": "Policeman deployed to implement SC directive killed by sand mining Mafia",
-   "publisher": "The Island",
-   "authors": "Not stated",
-   "category": "News",
-   "date": "2020-11-30",
-   "dateKind": "Published",
-   "dateEvidence": "Source page: 2020-11-30",
-   "studyPeriod": "Not specified",
-   "language": "English",
-   "countries": [
-    "Sri Lanka"
-   ],
-   "basins": [
-    "lk-rivers"
-   ],
-   "counties": [
-    "North Western"
-   ],
-   "location": "Kobaigane police area (Kurunegala); suspect arrested at Nikaweratiya",
-   "rivers": [
-    "Deduru Oya"
-   ],
-   "materials": [
-    "Sand"
-   ],
-   "topics": [
-    "killing of police officer",
-    "illegal sand transport",
-    "Supreme Court directive",
-    "arrest"
-   ],
-   "summary": "A driver carrying a load of illegally mined sand ran over and killed a policeman who signalled him to stop in the Kobaigane police area, according to the police spokesman quoted by The Island. The 32-year-old constable died at the scene. Police said the deployment was part of action ordered by the Supreme Court to prevent illegal sand mining at the Deduru Oya. The truck was later found abandoned in the Kuliyapitiya police area, and a 27-year-old suspect was arrested at Nikaweratiya.",
-   "hasLocalSummary": false,
-   "limitations": "Short police-sourced report; no court outcome. Date from page metadata.",
-   "url": "https://island.lk/policeman-deployed-to-implement-sc-directive-killed-by-sand-mining-mafia/",
-   "doi": "",
-   "review": "Owner review pending",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-   "collectedAt": "2026-12-04",
-   "figureQuotes": [
-    "the 32-year-old victim, PC Ratnayake",
-    "the 27-year old suspect was later arrested at Nikaweratiya"
-   ],
-   "siteType": "river"
   },
   {
    "id": "LKA-010",
@@ -1054,16 +1006,6 @@
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   },
   {
-   "name": "The Island",
-   "url": "https://island.lk/",
-   "kind": "News",
-   "languages": [
-    "English"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
    "name": "International Federation of Journalists (IFJ)",
    "url": "https://ifj.org/",
    "kind": "Context",
@@ -1135,6 +1077,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-05-2",
+   "date": "2026-12-05",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 1,
+   "note": "1 records removed: the publisher's robots.txt disallows Claude-User, the agent under which the page was read"
+  },
   {
    "id": "seed-2026-12-04-1",
    "date": "2026-12-04",

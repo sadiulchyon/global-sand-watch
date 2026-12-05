@@ -1,11 +1,15 @@
 """Verify candidate records: fetch each evidence URL, extract text, check dateQuote and figureQuotes verbatim.
 Usage: python3 -I verify.py candidates.json [more.json ...] --pages DIR --out report.json
-Each candidate is checked against c['evidenceUrl'] (or c['url']). Statuses: ok | quote | unbacked | thin | fetch | paywall.
+Each candidate is checked against c['evidenceUrl'] (or c['url']). Statuses: ok | quote | unbacked | thin | fetch | paywall | robots.
+robots: the publisher's robots.txt disallows the page (or the address it redirects to) for Claude-User, so it is
+not read and is left out (see tools/press/robots.py).
 paywall: the page's own metadata says the article is not free to read (schema.org isAccessibleForFree: false),
 so it is left out even when the text is present in the page source.
 """
 import sys, json, re, html, gzip, hashlib, subprocess, unicodedata, urllib.request, urllib.parse, time
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'press'))
+import robots as R
 args = sys.argv[1:]
 pages = Path(args[args.index('--pages') + 1]); out = Path(args[args.index('--out') + 1]); pages.mkdir(parents=True, exist_ok=True)
 skip = {args[args.index('--pages') + 1], args[args.index('--out') + 1]}
@@ -70,6 +74,22 @@ def decode(data, ctype):
     try: return data.decode(name, 'ignore')
     except LookupError: return data.decode('utf-8', 'ignore')
 
+class Disallowed(Exception): pass
+
+ROBOTS = {}
+def robots_for(url):
+    origin, path = R.split(url)
+    if origin not in ROBOTS: ROBOTS[origin] = R.fetch(origin)[1]
+    g = ROBOTS[origin]
+    return g, path
+
+def closed(url):
+    """Raise Disallowed if robots.txt closes the page to Claude-User; return True if robots.txt could not be read."""
+    g, path = robots_for(url)
+    rule = R.user_rule(g, path) if g else None
+    if rule: raise Disallowed(f'robots.txt "{rule}" group disallows {url}')
+    return g is None
+
 def fetch(url):
     key = cache_key(url)
     for ext in ('.txt',):
@@ -80,8 +100,10 @@ def fetch(url):
         try:
             req = urllib.request.Request(url if url.isascii() else urllib.parse.quote(url, safe=":/?&=#%+,;@!$'()*[]~"), headers={'User-Agent': UA, 'Accept': 'text/html,application/pdf,application/json;q=0.9,*/*;q=0.8', 'Accept-Language': 'en'})
             with urllib.request.urlopen(req, timeout=90) as r:
+                if r.geturl() != req.full_url: closed(r.geturl())
                 data = r.read(); ctype = r.headers.get('Content-Type', '')
             break
+        except Disallowed: raise
         except Exception as e:
             last = e; time.sleep(3)
     else:
@@ -105,6 +127,7 @@ for f in files:
         ev = c.get('evidenceUrl') or c['url']
         entry = {'url': c['url'], 'evidenceUrl': ev, 'file': f}
         try:
+            if any([closed(u) for u in dict.fromkeys([c['url'], ev])]): entry['robotsUnknown'] = True
             t = norm(fetch(ev))
             tight = re.sub(r'\s', '', t)   # raw JSON may be spaced differently from the quote
             missing = [q for q in ([c.get('dateQuote')] if c.get('date') else []) + list(c.get('figureQuotes') or []) if q and norm(q) not in t and not ('":' in q and re.sub(r'\s', '', norm(q)) in tight)]
@@ -116,6 +139,8 @@ for f in files:
             elif missing: entry.update(status='quote', missing=missing[:4])
             elif unbacked: entry.update(status='unbacked', numbers=unbacked[:8])
             else: entry['status'] = 'ok'
+        except Disallowed as e:
+            entry.update(status='robots', rule=str(e)[:200])
         except Exception as e:
             entry.update(status='fetch', error=str(e)[:160])
         counts[entry['status']] = counts.get(entry['status'], 0) + 1

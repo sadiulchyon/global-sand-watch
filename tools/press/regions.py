@@ -4,6 +4,9 @@
 #
 # A basin id may be one the registry already has (a member watch's basin, or a basin of the research layer,
 # which is then shared by press records and studies) or a new one defined in BASINS below.
+#
+# "sources" lists outlets to read. Publishers whose robots.txt closes their pages to Claude-User (verify.py checks
+# every page) are not listed.
 
 IN_STATES = ['Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar', 'Chhattisgarh', 'Goa', 'Gujarat', 'Haryana', 'Himachal Pradesh', 'Jharkhand',
              'Karnataka', 'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Manipur', 'Meghalaya', 'Mizoram', 'Nagaland', 'Odisha', 'Punjab', 'Rajasthan',
@@ -91,7 +94,7 @@ REGIONS = {
     ['gbm', 'indus', 'in-western-ghats', 'in-godavari-krishna', 'in-cauvery-south', 'in-mahanadi-east', 'in-narmada-west', 'irrawaddy', 'in-other'], 'in-other', 'state', IN_STATES,
     rule='File by the named river. Ganga, Yamuna and Brahmaputra systems go to gbm; Punjab, Himachal Pradesh and Jammu and Kashmir rivers to indus; Kerala, coastal Karnataka, Goa and Konkan rivers to in-western-ghats; national items to in-other.',
     languages=['English', 'Hindi', 'Malayalam', 'Tamil', 'Telugu', 'Kannada', 'Marathi', 'Gujarati', 'Odia', 'Bengali', 'Punjabi', 'Assamese'],
-    sources=['The Hindu', 'The Times of India', 'The Indian Express', 'Hindustan Times', 'The Tribune', 'Down To Earth', 'Mongabay-India', 'Scroll', 'The Wire', 'The News Minute', 'Deccan Herald', 'SANDRP', 'LiveLaw', 'Dainik Bhaskar', 'Dainik Jagran', 'Amar Ujala', 'Mathrubhumi', 'Dinamani', 'Eenadu', 'Prajavani', 'Loksatta', 'Anandabazar Patrika'],
+    sources=['The Hindu', 'The Times of India', 'Hindustan Times', 'The Tribune', 'Down To Earth', 'Mongabay-India', 'Scroll', 'The Wire', 'The News Minute', 'Deccan Herald', 'SANDRP', 'LiveLaw', 'Dainik Bhaskar', 'Dainik Jagran', 'Amar Ujala', 'Mathrubhumi', 'Dinamani', 'Eenadu', 'Prajavani', 'Loksatta', 'Anandabazar Patrika'],
     terms={'English': ['illegal sand mining', 'sand mafia', 'sand ghat auction', 'sand reach', 'riverbed mining', 'NGT sand mining'], 'Hindi': ['रेत खनन', 'अवैध बालू खनन', 'बालू माफिया', 'रेत माफिया', 'बजरी माफिया'],
            'Malayalam': ['മണൽ ഖനനം', 'മണൽ കടത്ത്'], 'Tamil': ['மணல் கொள்ளை', 'மணல் குவாரி'], 'Telugu': ['ఇసుక మాఫియా', 'ఇసుక అక్రమ రవాణా'], 'Kannada': ['ಅಕ್ರಮ ಮರಳು', 'ಮರಳು ಗಣಿಗಾರಿಕೆ'],
            'Marathi': ['वाळू उपसा', 'वाळू माफिया'], 'Bengali': ['বালি মাফিয়া', 'বালি পাচার'], 'Punjabi': ['ਨਾਜਾਇਜ਼ ਮਾਈਨਿੰਗ']}),
@@ -100,7 +103,7 @@ REGIONS = {
     sources=['The Kathmandu Post', 'The Himalayan Times', 'myRepublica', 'Nepali Times', 'Onlinekhabar', 'Setopati', 'Kantipur'],
     terms={'English': ['riverbed materials', 'sand mining Nepal', 'crusher industries', 'Chure exploitation'], 'Nepali': ['नदीजन्य पदार्थ', 'बालुवा उत्खनन', 'अवैध उत्खनन', 'क्रसर उद्योग']}),
  'sri-lanka': region('Sri Lanka', 'LKA', 'South Asia', ['lk-rivers'], 'lk-rivers', 'province', ['Central', 'Eastern', 'North Central', 'Northern', 'North Western', 'Sabaragamuwa', 'Southern', 'Uva', 'Western'],
-    languages=['English', 'Sinhala', 'Tamil'], sources=['Daily Mirror', 'The Sunday Times', 'Daily News', 'The Island', 'Daily FT', 'EconomyNext', 'Mongabay'],
+    languages=['English', 'Sinhala', 'Tamil'], sources=['Daily Mirror', 'The Sunday Times', 'Daily News', 'Daily FT', 'EconomyNext', 'Mongabay'],
     terms={'English': ['illegal sand mining Sri Lanka', 'sand transport permit', 'GSMB sand', 'sea sand'], 'Sinhala': ['වැලි ගොඩදැමීම', 'නීති විරෝධී වැලි'], 'Tamil': ['மணல் அகழ்வு', 'சட்டவிரோத மணல்']}),
  'pakistan': region('Pakistan', 'PAK', 'South Asia', ['indus', 'pk-other'], 'indus', 'province',
     ['Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan', 'Islamabad Capital Territory', 'Gilgit-Baltistan', 'Azad Jammu and Kashmir'],
@@ -109,12 +112,12 @@ REGIONS = {
     terms={'English': ['sand and gravel lifting', 'illegal excavation of sand', 'riverbed mining', 'Malir river sand'], 'Urdu': ['ریت بجری', 'غیر قانونی کھدائی']}),
  'indonesia': region('Indonesia', 'IDN', 'Southeast Asia', ['id-rivers', 'id-coast'], 'id-rivers', 'province', ID_PROVINCES,
     rule='Rivers, lakes and volcanic sand go to id-rivers; sea sand, beaches, dunes and small islands go to id-coast.', languages=['Indonesian', 'English'],
-    sources=['Kompas', 'Tempo', 'Detik', 'Antara', 'CNN Indonesia', 'Mongabay Indonesia', 'Betahita', 'The Jakarta Post', 'BBC Indonesia'],
+    sources=['Tempo', 'Detik', 'Antara', 'CNN Indonesia', 'Mongabay Indonesia', 'Betahita', 'The Jakarta Post', 'BBC Indonesia'],
     terms={'Indonesian': ['tambang pasir', 'penambangan pasir ilegal', 'galian C', 'pasir laut', 'ekspor pasir laut'], 'English': ['sand mining Indonesia', 'sea sand export Indonesia']}),
  'malaysia': region('Malaysia', 'MYS', 'Southeast Asia', ['my-rivers', 'my-coast'], 'my-rivers', 'state',
     ['Johor', 'Kedah', 'Kelantan', 'Malacca', 'Negeri Sembilan', 'Pahang', 'Penang', 'Perak', 'Perlis', 'Sabah', 'Sarawak', 'Selangor', 'Terengganu', 'Kuala Lumpur', 'Labuan', 'Putrajaya'],
     rule='Rivers, ponds and inland sites go to my-rivers; sea sand, beaches and export items go to my-coast.', languages=['English', 'Malay'],
-    sources=['The Star', 'Malay Mail', 'Free Malaysia Today', 'New Straits Times', 'Bernama', 'Sinar Harian', 'Berita Harian', 'Harian Metro', 'Borneo Post'],
+    sources=['The Star', 'Malay Mail', 'Free Malaysia Today', 'Bernama', 'Sinar Harian', 'Berita Harian', 'Harian Metro', 'Borneo Post'],
     terms={'English': ['illegal sand mining', 'sand theft', 'sand smuggling', 'sea sand export'], 'Malay': ['perlombongan pasir', 'curi pasir', 'korek pasir', 'eksport pasir laut']}),
  'singapore': region('Singapore', 'SGP', 'Southeast Asia', ['sg-imports'], 'sg-imports', 'area', [], remap={'sea-regional': 'sg-imports'},
     sources=['The Straits Times', 'CNA', 'Today', 'Reuters', 'Mothership'], terms={'English': ['Singapore sand imports', 'sand export ban Singapore', 'land reclamation sand']}),
@@ -132,10 +135,10 @@ REGIONS = {
     languages=['English', 'isiZulu', 'Afrikaans'], sources=['Daily Maverick', 'GroundUp', 'News24', 'IOL', 'Mail & Guardian', 'TimesLIVE', 'SABC News', 'Oxpeckers'],
     terms={'English': ['illegal sand mining', 'sand mining KwaZulu-Natal', 'sand mining permit', 'sand miners']}),
  'uganda': region('Uganda', 'UGA', 'East Africa', ['ug-rivers'], 'ug-rivers', 'district', [],
-    languages=['English', 'Luganda'], sources=['Daily Monitor', 'New Vision', 'The Observer', 'The Independent', 'Nile Post', 'InfoNile'], terms={'English': ['sand mining Lwera', 'sand mining Lake Victoria', 'NEMA sand mining']}),
+    languages=['English', 'Luganda'], sources=['New Vision', 'The Observer', 'The Independent', 'Nile Post'], terms={'English': ['sand mining Lwera', 'sand mining Lake Victoria', 'NEMA sand mining']}),
  'tanzania': region('Tanzania', 'TZA', 'East Africa', ['tz-coastal', 'tz-inland'], 'tz-inland', 'region', [],
     rule='Dar es Salaam, the mainland coast and Zanzibar go to tz-coastal; inland sites and national items go to tz-inland.', languages=['English', 'Swahili'],
-    sources=['The Citizen', 'Daily News', 'IPP Media', 'Mwananchi', 'Nipashe', 'HabariLeo'], terms={'English': ['sand mining Dar es Salaam', 'Zanzibar sand shortage'], 'Swahili': ['uchimbaji wa mchanga', 'wachimbaji mchanga']}),
+    sources=['Daily News', 'IPP Media', 'Nipashe', 'HabariLeo'], terms={'English': ['sand mining Dar es Salaam', 'Zanzibar sand shortage'], 'Swahili': ['uchimbaji wa mchanga', 'wachimbaji mchanga']}),
  # ---- wave 2 ----
  'china': region('China', 'CHN', 'East Asia', ['yangtze', 'pearl', 'huai', 'cn-coast', 'cn-national'], 'cn-national', 'province',
     ['Anhui', 'Beijing', 'Chongqing', 'Fujian', 'Gansu', 'Guangdong', 'Guangxi', 'Guizhou', 'Hainan', 'Hebei', 'Heilongjiang', 'Henan', 'Hubei', 'Hunan', 'Inner Mongolia', 'Jiangsu', 'Jiangxi', 'Jilin',
@@ -152,7 +155,7 @@ REGIONS = {
     languages=['Vietnamese', 'English'], sources=['VnExpress', 'Tuoi Tre', 'Thanh Nien', 'Dan Tri', 'VietnamPlus', 'Lao Dong', 'Tien Phong', 'Nhan Dan', 'Viet Nam News', 'VietNamNet', 'Mongabay'],
     terms={'Vietnamese': ['khai thác cát trái phép', 'cát tặc', 'cát tặc sông Hồng', 'đấu giá mỏ cát', 'khai thác cát sông Lô', 'cát biển'], 'English': ['illegal sand mining Red River', 'sand mine auction Hanoi']}),
  'philippines': region('Philippines', 'PHL', 'Southeast Asia', ['ph-rivers'], 'ph-rivers', 'province', [], languages=['English', 'Filipino'],
-    sources=['Philippine Daily Inquirer', 'Rappler', 'The Philippine Star', 'Manila Bulletin', 'GMA News', 'Philippine News Agency', 'MindaNews', 'SunStar', 'Mongabay'],
+    sources=['Philippine Daily Inquirer', 'The Philippine Star', 'Manila Bulletin', 'GMA News', 'Philippine News Agency', 'MindaNews', 'SunStar', 'Mongabay'],
     terms={'English': ['illegal quarrying river', 'sand and gravel quarrying', 'river dredging Cagayan', 'seabed quarrying Manila Bay', 'quarry permit province'], 'Filipino': ['ilegal na quarry', 'paghuhukay ng buhangin']}),
  'myanmar': region('Myanmar', 'MMR', 'Southeast Asia', ['irrawaddy', 'salween', 'mm-other'], 'mm-other', 'state or region',
     ['Ayeyarwady', 'Bago', 'Chin', 'Kachin', 'Kayah', 'Kayin', 'Magway', 'Mandalay', 'Mon', 'Naypyitaw', 'Rakhine', 'Sagaing', 'Shan', 'Tanintharyi', 'Yangon'], label='Myanmar (beyond the Mekong)',

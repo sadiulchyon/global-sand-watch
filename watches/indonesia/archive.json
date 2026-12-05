@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "watch": "indonesia",
  "records": [
   {
@@ -200,54 +200,6 @@
     "September 2017 menjadi hari yang nahas bagi sebagian penambang pasir di Kali Bebeng"
    ],
    "siteType": "river"
-  },
-  {
-   "id": "IDN-005",
-   "title": "3 Perairan Jadi Lokasi Penambangan Pasir Laut, Walhi: Pemerintah Tak Peduli Desakan",
-   "titleEn": "Three sea areas become sea-sand mining locations; WALHI says government ignored calls",
-   "publisher": "Kompas.com",
-   "authors": "Danur Lambang Pristiandaru",
-   "category": "News",
-   "date": "2024-03-23",
-   "dateKind": "Published",
-   "dateEvidence": "Source page: 23 Maret 2024, 12:00 WIB",
-   "studyPeriod": "Not specified",
-   "language": "Indonesian",
-   "countries": [
-    "Indonesia"
-   ],
-   "basins": [
-    "id-coast"
-   ],
-   "counties": [],
-   "location": "National",
-   "rivers": [
-    "Indonesian coastal waters"
-   ],
-   "materials": [
-    "Sand"
-   ],
-   "topics": [
-    "sea sand exports",
-    "Regulation 26 of 2023",
-    "NGO criticism",
-    "small islands",
-    "climate risk"
-   ],
-   "summary": "Kompas reports that the fisheries ministry (KKP) had begun offering sea-sand extraction in three sea areas to businesses, framing it as cleaning up marine sedimentation under Government Regulation 26 of 2023 and its implementing ministerial rules. WALHI's coastal campaign manager said the move ignored a government legal-reform task force that had urged the regulation be cancelled, and argued that sea-sand mining and export had already caused conflicts and environmental damage. The article recalls that sea-sand use was banned in 2003 to prevent small islands from sinking and because of unresolved maritime boundaries with Singapore, and WALHI warned extraction would worsen climate impacts on coasts.",
-   "hasLocalSummary": false,
-   "limitations": "Mainly WALHI's view; the ministry's position is summarised only briefly and the three sea areas are not named in this article. English headline and summary are machine-assisted translations.",
-   "url": "https://lestari.kompas.com/read/2024/03/23/120000686/3-perairan-jadi-lokasi-penambangan-pasir-laut-walhi--pemerintah-tak-peduli",
-   "doi": "",
-   "review": "Owner review pending",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-   "collectedAt": "2026-12-04",
-   "figureQuotes": [
-    "Peraturan Pemerintah (PP) Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi Laut",
-    "pemanfaatan sedimentasi hasil laut pernah dilarang pada 2003",
-    "Peraturan Menteri Kelautan dan Perikanan Nomor 33 Tahun 2023 dan Keputusan Menteri Kelautan dan Perikanan Nomor 16 Tahun 2024"
-   ],
-   "siteType": "seabed"
   },
   {
    "id": "IDN-006",
@@ -2459,16 +2411,6 @@
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   },
   {
-   "name": "Kompas.com",
-   "url": "https://lestari.kompas.com/",
-   "kind": "News",
-   "languages": [
-    "Indonesian"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
    "name": "Ministry of Foreign Affairs, Singapore",
    "url": "https://www.mfa.gov.sg/",
    "kind": "Official",
@@ -2620,6 +2562,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-05-2",
+   "date": "2026-12-05",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 1,
+   "note": "1 records removed: the publisher's robots.txt disallows Claude-User, the agent under which the page was read"
+  },
   {
    "id": "seed-2026-12-04-1",
    "date": "2026-12-04",

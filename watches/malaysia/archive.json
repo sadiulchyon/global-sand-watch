@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "watch": "malaysia",
  "records": [
   {
@@ -1343,57 +1343,6 @@
    "siteType": "seabed"
   },
   {
-   "id": "MYS-029",
-   "title": "Concerns over booming illegal sea sand trade",
-   "titleEn": "Concerns over booming illegal sea sand trade",
-   "publisher": "New Straits Times",
-   "authors": "Aliza Shah",
-   "category": "News",
-   "date": "2017-11-21",
-   "dateKind": "Published",
-   "dateEvidence": "Source page: By Aliza Shah November 21, 2017 @ 2:30pm",
-   "studyPeriod": "Not specified",
-   "language": "English",
-   "countries": [
-    "Malaysia"
-   ],
-   "basins": [
-    "my-coast"
-   ],
-   "counties": [
-    "Perak",
-    "Penang",
-    "Selangor"
-   ],
-   "location": "Waters off Perak; Penang and Klang ports",
-   "rivers": [
-    "Perak coastal waters"
-   ],
-   "materials": [
-    "Sand"
-   ],
-   "topics": [
-    "sea sand",
-    "smuggling",
-    "false declarations",
-    "federal licences",
-    "task force"
-   ],
-   "summary": "The New Straits Times reports a booming illicit trade in sea sand off Perak, where 10 federal plots were licensed for sand mining. Sources said some licensed companies encroached into state waters within three nautical miles of shore and sent sand to Penang and Klang ports, while smugglers kept stockpiles near ports for illegal export. A maritime enforcement official said miners complained of finding their licensed areas already mined. Other enforcement sources said sand had been exported to a neighbouring country under false destinations or declared as silica. Minister Wan Junaidi said no export permits had been issued for Perak sand and a multi-agency task force would investigate.",
-   "hasLocalSummary": false,
-   "limitations": "Largely based on unnamed enforcement sources; no seizures, companies or volumes are documented.",
-   "url": "https://nst.com.my/amp/news/nation/2017/11/305665/concerns-over-booming-illegal-sea-sand-trade",
-   "doi": "",
-   "review": "Owner review pending",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-   "collectedAt": "2026-12-04",
-   "figureQuotes": [
-    "there were 10 areas under federal jurisdiction approved for sand mining",
-    "waters that come under states' jurisdiction (three nautical miles from the shoreline)"
-   ],
-   "siteType": "seabed"
-  },
-  {
    "id": "MYS-030",
    "title": "Selangor MB says all companies, including GLCS, must pay royalties to mine sand in state",
    "titleEn": "Selangor MB says all companies, including GLCs, must pay royalties to mine sand in state",
@@ -1654,16 +1603,6 @@
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   },
   {
-   "name": "New Straits Times",
-   "url": "https://nst.com.my/",
-   "kind": "News",
-   "languages": [
-    "English"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
    "name": "DredgeWire",
    "url": "https://dredgewire.com/",
    "kind": "News",
@@ -1675,6 +1614,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-05-2",
+   "date": "2026-12-05",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 1,
+   "note": "1 records removed: the publisher's robots.txt disallows Claude-User, the agent under which the page was read"
+  },
   {
    "id": "seed-2026-12-04-1",
    "date": "2026-12-04",

@@ -38,6 +38,11 @@ for (const w of registry.watches) {
       }
     }
     if (hostedArchive.records.length) ok(w.status === 'live', `${w.id}: has records so status should be live`);
+    const removedPath = `watches/${w.id}/removed.json`;
+    if (existsSync(path.join(root, removedPath))) {
+      const gone = JSON.parse(read(removedPath)), ids = new Set(gone.map(x => x.id)), urls = new Set(gone.map(x => x.url));
+      ok(hostedArchive.records.every(r => !ids.has(r.id) && !urls.has(r.url)), `${w.id}: removed records stay removed`);
+    }
   } else if (w.status === 'live') ok(safeUrl(w.archiveUrl) && safeUrl(w.siteUrl), `${w.id}: live watch has archive and site URLs`);
   if (w.collectionPlan) {
     ok(existsSync(path.join(root, w.collectionPlan)), `${w.id}: collection plan file exists`);
@@ -139,6 +144,10 @@ const {titleContainsGoldMining} = await import('../collector/editorial-rules.mjs
 ok(focusedSearch(['a', 'b'], 3) === 'b' && focusedSearch([], 1) === null, 'rotating focus search');
 ok(interleave([['a1', 'a2'], ['b1']]).join() === 'a1,b1,a2', 'interleave search results');
 ok(canonicalUrl('https://example.org/a/?utm_source=x#y') === 'https://example.org/a', 'canonical URLs');
+const {parseRobots, closedBy} = await import('../collector/robots.mjs');
+const rules = parseRobots('User-agent: *\nDisallow: /\n\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nDisallow: /news/\nAllow: /news/open$');
+ok(closedBy(rules, 'https://example.org/news/a') === 'claude-user' && closedBy(rules, 'https://example.org/news/open') === null && closedBy(rules, 'https://example.org/b') === null, 'robots: the Claude-User group applies when present');
+ok(closedBy(parseRobots('\uFEFFUser-agent: *\r\r\nDisallow: /'), 'https://example.org/a') === '*' && closedBy(parseRobots('User-agent: ClaudeBot\nDisallow: /'), 'https://example.org/a') === null && closedBy(parseRobots('User-agent: *\nDisallow: /*.pdf$'), 'https://example.org/x/a.pdf') === '*', 'robots: otherwise the general group applies');
 ok(titleContainsGoldMining('Uchimbaji wa dhahabu Migori') && !titleContainsGoldMining('Sand is the new gold for Makueni youth'), 'gold-mining screen');
 for (const w of registry.watches.filter(w => w.hosted && existsSync(path.join(root, `watches/${w.id}/collector.json`)))) {
   const c = JSON.parse(read(`watches/${w.id}/collector.json`));

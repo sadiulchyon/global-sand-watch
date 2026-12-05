@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "watch": "spain",
  "records": [
   {
@@ -557,6 +557,58 @@
     "Emergencias 112 de Castilla-La Mancha, los hechos han tenido lugar"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "ESP-012",
+   "title": "Sentencia de la Audiencia Nacional, Sala de lo Contencioso-administrativo, recurso 0000285/2017",
+   "titleEn": "National High Court reduces penalty on Córdoba Provincial Council for Guadalquivir aggregate extraction",
+   "publisher": "Audiencia Nacional (copy published by Diputación de Córdoba)",
+   "authors": "Audiencia Nacional, Sala de lo Contencioso-administrativo",
+   "category": "Official",
+   "date": "2019-02-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Madrid, a ocho de febrero de dos mil diecinueve (date written in words on the page; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Spain"
+   ],
+   "basins": [
+    "es-other"
+   ],
+   "counties": [
+    "Andalusia"
+   ],
+   "location": "Puente de Almodóvar, Almodóvar del Río, Córdoba",
+   "rivers": [
+    "Guadalquivir"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "unauthorised extraction",
+    "court ruling",
+    "river authority sanction",
+    "bridge emergency works"
+   ],
+   "summary": "Spain's National High Court partly upheld an appeal by Córdoba Provincial Council against a resolution of 8 August 2016 penalising it for taking aggregates from the Guadalquivir without the river authority's permission, during emergency works on a bridge of road CO-3313 at Almodóvar del Río. The council argued that it had only cleared mixed sediment and disputed the volume. The court held that extraction of just over 4 thousand cubic metres was proven, but accepted a lower unit price for the material. It reclassified the offence as minor, set a fine of about 3.6 thousand euros, and cut damages from about 50 thousand euros to about 5.5 thousand euros.",
+   "hasLocalSummary": false,
+   "limitations": "The judgment was open to appeal in cassation. The text prints the original fine with an apparent typographical error, so it is not repeated here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dipucordoba.es/wp-content/uploads/2020/10/sentenciadelaaudiencianacionalsaladelocontenciosoadministrativoseccionprimera.pdf",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-05",
+   "figureQuotes": [
+    "la resolución de 8 de agosto de 2016 de la Ministra",
+    "de la carretera CO-3313, en su p.k. 1+900",
+    "en un volumen de 4.032 m³, así como el depósito",
+    "imponiendo una sanción de 3.682,56 euros",
+    "los daños y perjuicios causados al dominio público hidráulico en la cantidad de 50.279,4 euros",
+    "4.032 m³ por 1,37 euros, da un valor del daño causado de 5.523,84 euros"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -649,9 +701,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Audiencia Nacional (copy published by Diputación de Córdoba)",
+   "url": "https://www.dipucordoba.es/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-05-4",
+   "date": "2026-12-05",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-04-3",
    "date": "2026-12-04",

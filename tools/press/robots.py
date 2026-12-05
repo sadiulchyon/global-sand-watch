@@ -1,8 +1,12 @@
-"""Report which source pages their publisher's robots.txt disallows for Claude's agents.
+"""robots.txt rules for source pages.
+
+A page may be collected only if the rule that applies to Claude-User allows it (user_rule): the robots.txt group
+naming Claude-User, or the "*" group when there is none. verify.py enforces this. Run as a script for a report.
 
 Usage: python3 -I tools/press/robots.py OUT.json FILE.json [FILE.json ...]
-FILE is a candidate list (agent output) or a watch archive. For every record URL the report says which of the
-named agents are disallowed by a robots.txt group that names them, and whether the general "*" group disallows it.
+FILE is a candidate list (agent output) or a watch archive. For every record URL the report says whether Claude-User
+is disallowed (userRule: the group that does it), which named Claude agents are disallowed by a group naming them,
+and whether the general "*" group disallows it.
 Matching follows RFC 9309: the longest matching rule wins, and allow wins a tie. A robots.txt that cannot be
 read is reported as unknown.
 """
@@ -15,7 +19,7 @@ UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, li
 
 def parse(text):
     groups, agents, rules, in_rules = {}, [], [], False
-    for line in text.splitlines():
+    for line in text.lstrip('\ufeff').splitlines():
         line = line.split('#', 1)[0].strip()
         if ':' not in line: continue
         key, value = (x.strip() for x in line.split(':', 1)); key = key.lower()
@@ -36,6 +40,15 @@ def blocked(rules, path):
         if re.match(rx, path):
             if len(pattern) > best[0] or (len(pattern) == best[0] and allow): best = (len(pattern), allow)
     return not best[1]
+
+def user_rule(groups, path):
+    """Name of the group that disallows this path to Claude-User ("claude-user", or "*" when no group names it), else None."""
+    name = 'claude-user' if 'claude-user' in groups else '*'
+    return name if blocked(groups.get(name, []), path) else None
+
+def split(url):
+    p = urllib.parse.urlsplit(url)
+    return f'{p.scheme}://{p.netloc}', (p.path or '/') + ('?' + p.query if p.query else '')
 
 def fetch(origin):
     try:
@@ -63,12 +76,16 @@ if __name__ == '__main__':
     for f, r in items:
         u = target(r); p = urllib.parse.urlsplit(u); path = (p.path or '/') + ('?' + p.query if p.query else '')
         g = robots[origin(u)]
-        entry = {'file': f, 'url': r['url'], 'host': p.netloc.lower().removeprefix('www.'), 'unknown': g is None, 'agents': [], 'general': False}
+        entry = {'file': f, 'url': r['url'], 'host': p.netloc.lower().removeprefix('www.'), 'unknown': g is None, 'userRule': None, 'agents': [], 'general': False}
         if g:
+            entry['userRule'] = user_rule(g, path)
             entry['agents'] = [a for a in AGENTS if a in g and blocked(g[a], path)]
             entry['general'] = blocked(g.get('*', []), path)
         report.append(entry)
     Path(out).write_text(json.dumps(report, ensure_ascii=False, indent=1))
+    closed = [e for e in report if e['userRule']]
+    print(f"{len(report)} pages; closed to Claude-User (to be left out): {len(closed)}, of which through the \"*\" group: {sum(e['userRule'] == '*' for e in closed)}")
+    for e in closed: print(f"  {e['userRule']:11s} {e['url']}")
     hit = [e for e in report if e['agents']]
     print(f"{len(report)} pages, {len({e['host'] for e in report})} publishers; disallowed for a named Claude agent: {len(hit)} pages from {len({e['host'] for e in hit})} publishers")
     print(f"of which disallowed for claude-user: {sum('claude-user' in e['agents'] for e in hit)}; disallowed by the general group only: {sum(e['general'] and not e['agents'] for e in report)}; robots.txt unreadable: {sum(e['unknown'] for e in report)}")

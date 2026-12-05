@@ -8,10 +8,11 @@
 // with an audit log in watches/<region>/collection-runs/.
 import {titleContainsGoldMining, hasNonEnglishScript} from './editorial-rules.mjs';
 import {focusedSearch, interleave, archiveSourceUrls, canonicalUrl} from './search-plan.mjs';
+import {robotsReason} from './robots.mjs';
 import Anthropic from '@anthropic-ai/sdk';
 import {Readability} from '@mozilla/readability';
 import {parseHTML} from 'linkedom';
-import {readFileSync, writeFileSync, appendFileSync, mkdirSync} from 'node:fs';
+import {readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const env = process.env, region = (env.REGION || 'kenya').replace(/[^a-z-]/g, '');
@@ -85,21 +86,25 @@ async function fallback(url) {
   const data = await (await get('https://api.firecrawl.dev/v2/scrape', {method: 'POST', headers: {Authorization: `Bearer ${env.FIRECRAWL_API_KEY}`, 'Content-Type': 'application/json'}, body: JSON.stringify({url, formats: ['markdown'], onlyMainContent: true})})).json();
   if (!data.success || clean(data.data?.markdown).length < 600) throw Error('Firecrawl body absent or too short'); return {url: data.data.metadata?.sourceURL || url, text: clean(data.data.markdown), title: data.data.metadata?.title || '', provider: 'Firecrawl', metaDate: ''};
 }
-const archivedUrls = archiveSourceUrls(archive.records);
+// Records removed from the archive (tools/press/remove.py) are not collected again, and their ids are not reused.
+const removedPath = new URL('removed.json', dir), removed = existsSync(removedPath) ? JSON.parse(readFileSync(removedPath)) : [];
+const archivedUrls = archiveSourceUrls([...archive.records, ...removed]);
 const seen = new Set(archivedUrls), hitGroups = [];
 for (const plan of planned) { const {query} = plan; try { const found = await tinySearch(plan); output.searches.push({...plan, status: 'searched', count: found.length}); hitGroups.push(found.map(r => ({url: r.url, title: r.title || '', query}))); } catch (e) { output.searches.push({...plan, status: 'failed', error: e.message}); } console.log(`Search ${output.searches.length}/${planned.length}: ${output.searches.at(-1).status}`); await sleep(2200); }
 if (!output.searches.some(s => s.status === 'searched')) throw Error('All TinyFish searches failed; inspect the search service and repository credentials.');
 const hits = interleave(hitGroups);
 const terms = new RegExp(cfg.titleTerms, 'i');
 const candidates = []; for (const hit of hits) { const u = canonicalUrl(hit.url); if (!u || seen.has(u) || !terms.test(hit.title)) continue; seen.add(u); candidates.push({...hit, url: u}); }
-let next = Math.max(0, ...archive.records.map(r => Number(r.id.split('-')[1]) || 0)) + 1, fetchedPages = 0;
+let next = Math.max(0, ...[...archive.records, ...removed].map(r => Number(r.id.split('-')[1]) || 0)) + 1, fetchedPages = 0;
 for (const c of candidates.slice(0, dry ? 8 : 60)) {
   console.log(`Reviewing candidate: ${c.url}`);
   if (output.records.length >= maxRecords || usage.modelCalls >= 64) break;
   try {
+    const closed = await robotsReason(c.url); if (closed) { output.discovery.push({url: c.url, status: 'excluded', reason: closed}); continue; }
     let page; try { page = await tinyFetch(c.url); } catch { try { page = await directRead(c.url); } catch { page = await fallback(c.url); } }
     fetchedPages++;
     const body = page.text.slice(0, 24000), sourceUrl = canonicalUrl(page.url) || c.url;
+    const redirected = sourceUrl === c.url ? null : await robotsReason(sourceUrl); if (redirected) { output.discovery.push({url: sourceUrl, status: 'excluded', reason: redirected}); continue; }
     if (archivedUrls.has(sourceUrl) || output.records.some(r => r.url === sourceUrl)) { output.discovery.push({url: c.url, status: 'duplicate URL'}); continue; }
     let direct; try { direct = page.provider === 'direct' ? page : await directRead(sourceUrl); } catch {}
     const metaDate = direct?.metaDate || '';

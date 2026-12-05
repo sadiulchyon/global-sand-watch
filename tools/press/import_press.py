@@ -7,7 +7,8 @@ WORKDIR/press/reports/*.json  verify.py reports with the same file names; only r
 
 For every country in tools/press/regions.py that has records, this writes or updates the archive, a collector
 config and a collection plan under watches/<id>/, and the watch and basin entries in public/watches.json.
-Existing records are never changed or renumbered; a URL already in a country's archive is skipped.
+Existing records are never changed or renumbered; a URL already in a country's archive is skipped, and so is one listed
+in watches/<id>/removed.json (see remove.py), whose ids are not reused.
 """
 import sys, json, re, datetime, unicodedata, urllib.parse
 from pathlib import Path
@@ -87,11 +88,14 @@ for key, cands in by_region.items():
     for r in arc['records']: r['rivers'] = river_names(r['rivers'])
     seen = {canon(r['url']) for r in arc['records']}
     titles = {(clean(r['titleEn']).lower(), r['date']) for r in arc['records']}
-    n = max([0] + [int(r['id'].split('-')[-1]) for r in arc['records']])
+    removed = json.loads((wdir / 'removed.json').read_text()) if (wdir / 'removed.json').exists() else []
+    gone = {canon(x['url']) for x in removed}
+    n = max([0] + [int(r['id'].split('-')[-1]) for r in arc['records'] + removed])
     admin_ok = {a.lower(): a for a in cfg['admin']}
     new = []
     for fname, c in cands:
         url = clean(c['url']); k = canon(url)
+        if k in gone: problems.append(('removed-earlier', fname, url[:100], '')); continue
         if k in seen: problems.append(('duplicate-url', fname, url[:100], '')); continue
         summary = clean(c.get('summary')); words = len(summary.split())
         if words < 35 or words > 190: problems.append(('summary-length', fname, url[:100], words)); continue

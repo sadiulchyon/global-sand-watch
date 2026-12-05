@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "watch": "italy",
  "records": [
   {
@@ -816,6 +816,63 @@
     "fino a 1 anno per"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "ITA-017",
+   "title": "Cave: in Italia si scava troppo. Guadagni alti ma canoni irrisori",
+   "titleEn": "Quarries: Italy digs too much, with high earnings but tiny fees",
+   "publisher": "greenMe",
+   "authors": "Redazione GreenMe",
+   "category": "Context",
+   "date": "2017-02-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14 Febbraio 2017",
+   "studyPeriod": "Not specified",
+   "language": "Italian",
+   "countries": [
+    "Italy"
+   ],
+   "basins": [
+    "it-rivers"
+   ],
+   "counties": [
+    "Lombardy",
+    "Apulia",
+    "Piedmont",
+    "Veneto",
+    "Emilia-Romagna",
+    "Aosta Valley",
+    "Basilicata",
+    "Sardinia"
+   ],
+   "location": "Italy",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "quarry report",
+    "royalties",
+    "extraction volumes",
+    "regional rules",
+    "recycling"
+   ],
+   "summary": "greenMe reports Legambiente's quarry dossier released in 2017. It counts 53 million cubic metres of sand and gravel extracted in Italy each year. Lombardy leads with about 19 million, followed by Apulia, Piedmont, Veneto and Emilia-Romagna. Nine regions or provinces lacked quarry plans and rules were judged inadequate for protection and restoration. Legambiente says concession fees for sand and gravel average only about 2 percent of the sale price, and that extraction is free in Aosta Valley, Basilicata and Sardinia. It argues for higher fees, restoration of disused sites and a stronger market for recycled aggregates, which it says would employ more people.",
+   "hasLocalSummary": false,
+   "limitations": "Summary of an NGO dossier; river and land sources are not separated. The data year is not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://www.greenme.it/ambiente/rappporto-cave-2017/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-05",
+   "figureQuotes": [
+    "Ogni anno vengono estratti 53 milioni di metri cubi di sabbia e ghiaia",
+    "con 19,5 milioni di metri cubi estratto",
+    "si paga il 2,3% del prezzo di vendita di sabbia e ghiaia",
+    "È quanto emerge dal nuovo rapporto Cave di Legambiente"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -958,9 +1015,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "greenMe",
+   "url": "https://www.greenme.it/",
+   "kind": "Context",
+   "languages": [
+    "Italian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-05-3",
+   "date": "2026-12-05",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-04-2",
    "date": "2026-12-04",

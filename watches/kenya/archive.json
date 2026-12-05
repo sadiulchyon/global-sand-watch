@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-19",
+  "updated": "2026-12-05",
   "watch": "kenya",
   "records": [
     {
@@ -4574,55 +4574,6 @@
       "siteType": "river"
     },
     {
-      "id": "KSW-096",
-      "title": "Tatizo la mto wa kale nchini Kenya. Uharibifu na urejesho wa Mto Kisian.",
-      "titleEn": "The plight of an ancient river in Kenya: degradation and restoration of River Kisian",
-      "publisher": "InfoNile (Kiswahili)",
-      "authors": "Delicate Sive",
-      "category": "News",
-      "date": "2023-01-09",
-      "dateKind": "Published",
-      "dateEvidence": "Source page: 9 Januari 2023",
-      "studyPeriod": "Not specified",
-      "language": "Swahili",
-      "countries": [
-        "Kenya"
-      ],
-      "basins": [
-        "ke-lake-victoria"
-      ],
-      "counties": [
-        "Kisumu"
-      ],
-      "location": "Kisumu County, Kisian village (Kisumu West) and Rota community near Lake Victoria; River Kisian",
-      "rivers": [
-        "Kisian"
-      ],
-      "materials": [
-        "Sand"
-      ],
-      "topics": [
-        "riverbank erosion",
-        "water quality",
-        "fisheries",
-        "night harvesting",
-        "NEMA",
-        "restoration"
-      ],
-      "summary": "InfoNile's Kiswahili edition reports that River Kisian in Kisumu has for years suffered heavy sand harvesting along its banks, alongside rock and clay digging, causing severe erosion and widening of the channel in heavy rain. Residents describe collapsing banks as a death trap for people and livestock, and a resident says the harvesters are jobless neighbours. When NEMA patrols, lorries that carry sand by day switch to working at night. Former NEMA water quality scientist Linet Andiego says heavy sand harvesting has polluted the water and destroyed aquatic life, and catfish fishing has ended. A bridge built in 2013/2014 is close to collapse, while downstream Rota, with stone walls and no sand harvesting, is cited as a model of restoration.",
-      "hasLocalSummary": false,
-      "limitations": "English headline and summary are machine-assisted translations. Feature combining reporting and personal reflection; also covers clay and rock harvesting. An English version of the story was published separately by Science Africa. English translation of the headline awaits native-language review.",
-      "url": "https://infonile.org/sw/2023/01/tatizo-la-mto-wa-kale-nchini-kenya-uharibifu-na-urejesho-wa-mto-kisian",
-      "doi": "",
-      "review": "Owner review pending",
-      "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-      "collectedAt": "2026-11-19",
-      "figureQuotes": [
-        "alijenga daraja mwaka 2013/2014 ili kusaidia jamii kuvuka mto huo"
-      ],
-      "siteType": "riverbank"
-    },
-    {
       "id": "KSW-097",
       "title": "Machakos: Driver Ferrying Sand Slapped with KSh 13.9m Fine for Overloading Truck",
       "titleEn": "Machakos: Driver ferrying sand slapped with KSh 13.9m fine for overloading truck",
@@ -7661,16 +7612,6 @@
       "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
     },
     {
-      "name": "InfoNile (Kiswahili)",
-      "url": "https://infonile.org/",
-      "kind": "News",
-      "languages": [
-        "Swahili"
-      ],
-      "status": "Page read",
-      "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-    },
-    {
       "name": "International Journal of Research and Innovation in Social Science (IJRISS)",
       "url": "https://rsisinternational.org/",
       "kind": "Research",
@@ -7722,6 +7663,14 @@
     }
   ],
   "runs": [
+    {
+      "id": "removal-2026-12-05-3",
+      "date": "2026-12-05",
+      "kind": "Removal",
+      "added": 0,
+      "removed": 1,
+      "note": "1 records removed: the publisher's robots.txt disallows Claude-User, the agent under which the page was read"
+    },
     {
       "id": "seed-2026-11-19-2",
       "date": "2026-11-19",
