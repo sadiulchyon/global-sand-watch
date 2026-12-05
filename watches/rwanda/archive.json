@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-19",
+  "updated": "2026-12-05",
   "watch": "rwanda",
   "records": [
     {
@@ -297,55 +297,6 @@
         "a report from the Auditor General published in May 2018",
         "Rwanda has 915 wetlands, which make up close to 10% of the country",
         "38 wetlands are protected, meaning that no activities, including farming and tourism"
-      ]
-    },
-    {
-      "id": "RSW-007",
-      "title": "High demand to raise cost of construction materials",
-      "titleEn": "High demand to raise cost of construction materials",
-      "publisher": "Rwanda Today (Nation Media Group)",
-      "authors": "Johnson Kanamugire",
-      "category": "News",
-      "date": "2018-08-28",
-      "dateKind": "Published",
-      "dateEvidence": "Source page: Tuesday, August 28, 2018",
-      "studyPeriod": "Not specified",
-      "language": "English",
-      "countries": [
-        "Rwanda"
-      ],
-      "basins": [
-        "rw-national",
-        "rw-nile"
-      ],
-      "counties": [
-        "Rulindo",
-        "Muhanga"
-      ],
-      "location": "National scope; quarry sources in Rulindo and Muhanga districts supplying Kigali",
-      "rivers": [],
-      "materials": [
-        "Sand"
-      ],
-      "topics": [
-        "prices",
-        "construction demand",
-        "district levies",
-        "quarry fees"
-      ],
-      "summary": "Rwanda Today reports that new district user charges on quarry operators pushed up the cost of building materials, including sand. Operators raised prices by Rwf10,000 to Rwf25,000 per truck of bricks, gravel, sand and stones. A truck of sand cost up to Rwf50,000, up from Rwf35,000 the previous year. A builder and quarry operator said charges and licence costs make building 30 per cent more expensive. Rulindo's vice mayor said fees should not affect prices; quarry proceeds make up over 60 per cent of Rulindo's revenues.",
-      "hasLocalSummary": false,
-      "limitations": "Sand is one of several materials; no river or extraction site named. The page shows a subscription prompt but the full text loaded. Page also carries an 'updated on June 06, 2026' stamp.",
-      "url": "https://rwandatoday.africa/rwanda/news/high-demand-to-raise-cost-of-construction-materials-2466974",
-      "doi": "",
-      "review": "Owner review pending",
-      "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-      "collectedAt": "2026-11-19",
-      "figureQuotes": [
-        "Quarry operators increased costs by between Rwf10,000 and Rwf25,000 per truck",
-        "a truck ferrying sand cost up to Rwf50,000 from Rwf35,000 last year",
-        "it costs 30 per cent more to build than it was before",
-        "Rulindo account for over 60 per cent of the district"
       ]
     },
     {
@@ -4811,16 +4762,6 @@
       "note": "Candidate source from the collection plan; no coverage check recorded."
     },
     {
-      "name": "Rwanda Today (Nation Media Group)",
-      "url": "https://rwandatoday.africa/",
-      "kind": "News",
-      "languages": [
-        "English"
-      ],
-      "status": "Page read",
-      "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-    },
-    {
       "name": "UMUSEKE",
       "url": "https://umuseke.rw/",
       "kind": "News",
@@ -4962,6 +4903,14 @@
     }
   ],
   "runs": [
+    {
+      "id": "removal-2026-12-05-3",
+      "date": "2026-12-05",
+      "kind": "Removal",
+      "added": 0,
+      "removed": 1,
+      "note": "1 records removed: the publisher's robots.txt closes the page to Claude-User (its own group, otherwise the general group)"
+    },
     {
       "id": "seed-2026-11-19-2",
       "date": "2026-11-19",

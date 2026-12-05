@@ -1564,61 +1564,6 @@
    "siteType": "beach"
   },
   {
-   "id": "BRA-032",
-   "title": "Ata de audiência de conciliação, processo 95.00.01445-9",
-   "titleEn": "Court hearing in Piauí records sand dredging shifting from the Poti River to the Parnaíba",
-   "publisher": "Justiça Federal, Seção Judiciária do Piauí",
-   "authors": "Not stated",
-   "category": "Official",
-   "date": "2018-05-14",
-   "dateKind": "Published",
-   "dateEvidence": "Source page: Aos quatorze dias do mês de maio do ano de dois mil e dezoite (date written in words on the page; confirmed by hand)",
-   "studyPeriod": "Not specified",
-   "language": "Portuguese",
-   "countries": [
-    "Brazil"
-   ],
-   "basins": [
-    "br-rivers"
-   ],
-   "counties": [
-    "Piauí"
-   ],
-   "location": "Teresina",
-   "rivers": [
-    "Poti River",
-    "Parnaíba River"
-   ],
-   "materials": [
-    "Sand"
-   ],
-   "topics": [
-    "Court conciliation",
-    "River dredges",
-    "Permanent preservation area",
-    "Municipal licensing",
-    "Environmental damage"
-   ],
-   "summary": "At a conciliation hearing in a long-running federal suit over dredging along the banks of the Poti River in Teresina, several defendants said they no longer dredged there, and others were reported dead. The federal environment agency Ibama said dredging was migrating from the Poti to the Parnaíba, where a recent inspection found sand storage boxes inside a permanent preservation area; its last Poti inspection dated to 2006. The municipal environment secretariat, now responsible for licensing under a 2015 council resolution, planned a dredge enforcement operation in 2019 and was given until 13 September 2019 to report on each defendant. The secretariat also noted preservation strips of one hundred metres on the Poti and 200 metres on the Parnaíba, and prosecutors said Parnaíba dredgers would be pursued separately.",
-   "hasLocalSummary": false,
-   "limitations": "Hearing minutes from a scanned document with some text-recognition errors; statements are those of the parties, not findings. Defendants are not named here. English headline and summary are machine-assisted translations.",
-   "url": "https://trf1.jus.br/sjpi/conteudo/files/ATADEPOLTICASPBLICAPROCESSSON95.00.01445-9.pdf",
-   "doi": "",
-   "review": "Owner review pending",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-   "collectedAt": "2026-12-04",
-   "figureQuotes": [
-    "O IBAMA informou que há migração da atividade de dragagem do Rio Poti para o Rio Parnaíba",
-    "verificou a existência de caixas de areia em área de preservação permanente",
-    "última vistoria realizada pelo IBAMA no Rio Poti foi em 2006",
-    "de 20 de maio de 2015 (cujo texto juntou aos autos)",
-    "pretende desenvolver a Operação Dragas Rio Poti 2019",
-    "fixado pela MM. Juíza Federal o prazo até dia 13 de setembro de 2019",
-    "00 metros no Rio Poti e 200 metros no Rio Parnaíba"
-   ],
-   "siteType": "riverbank"
-  },
-  {
    "id": "BRA-033",
    "title": "Após décadas de mineração de areia, Jacuí mostra marcas da exaustão",
    "titleEn": "After decades of sand mining, the Jacuí shows signs of exhaustion",
@@ -2304,16 +2249,6 @@
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   },
   {
-   "name": "Justiça Federal, Seção Judiciária do Piauí",
-   "url": "https://trf1.jus.br/",
-   "kind": "Official",
-   "languages": [
-    "Portuguese"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
    "name": "Sul21",
    "url": "https://sul21.com.br/",
    "kind": "Context",
@@ -2375,6 +2310,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-05-5",
+   "date": "2026-12-05",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 1,
+   "note": "1 records removed: the publisher's robots.txt closes the page to Claude-User (its own group, otherwise the general group)"
+  },
   {
    "id": "seed-2026-12-05-4",
    "date": "2026-12-05",

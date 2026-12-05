@@ -7,7 +7,8 @@ WORKDIR holds the intermediate files made by the other tools in this folder:
   lit/web_*.json + lit/report_web_*.json   web-read candidates and their verify.py reports (optional)
   lit/new_items.json + lit/new_out_*.json  post-review studies from OpenAlex and their summaries (optional)
   lit/cited_items.json + lit/cited_out_*.json  other works cited in the review (lit_cited.py) and their summaries (optional)
-Record ids are kept stable: a URL already in the archive keeps its id; new URLs get the next numbers.
+Record ids are kept stable: a URL already in the archive keeps its id; new URLs get the next numbers. Sources listed in
+watches/literature/removed.json (see tools/press/remove.py) are left out, and their ids are not reused.
 """
 import sys, json, re, glob, html, datetime
 from pathlib import Path
@@ -215,12 +216,15 @@ for w in reg['watches']:
             if r.get('doi'): hosted_urls.add('doi:' + r['doi'].lower())
 prev = json.loads(arc_path.read_text()) if arc_path.exists() else {'records': []}
 prev_by = {canon(r['url']): r for r in prev['records']}
+removed = json.loads((arc_path.parent / 'removed.json').read_text()) if (arc_path.parent / 'removed.json').exists() else []
+gone = {canon(x['url']) for x in removed}
 seen = {}; out = []
 tkey = lambda r: 'title:' + re.sub(r'[^a-z0-9]+', ' ', r['titleEn'].lower()).strip()[:90] + '|' + (r['date'] or '')[:4]
 for r in records:
     k = canon(r['url']); kd = 'doi:' + r['doi'].lower() if r.get('doi') else k
     # the two UNEP reports often cite the same work at different addresses: same title and year is the same source
     if tkey(r) in seen and k not in seen and kd not in seen: seen[k] = seen[kd] = seen[tkey(r)]
+    if k in gone or kd in gone or canon(r.get('evidenceUrl')) in gone: problems.append(('removed-earlier', r['url'])); continue
     if k in hosted_urls or kd in hosted_urls: problems.append(('in-hosted-watch', r['url'])); continue
     if kd in seen or k in seen:
         first = seen.get(kd) or seen.get(k)
@@ -243,7 +247,7 @@ for r in out:
     if r.get('frameworkSource') == 'review table': r['summary'] = re.sub(r"\b([Tt])he table\b", r"\1he review's table", r['summary'])
     if r.get('reported'): r['reported'] = {k: tidy(v) for k, v in r['reported'].items()}
     if r.get('compoundDrivers'): r['compoundDrivers'] = tidy(r['compoundDrivers'])
-n = max([0] + [int(r['id'].split('-')[1]) for r in prev['records']])
+n = max([0] + [int(r['id'].split('-')[1]) for r in prev['records'] + removed])
 for r in out:
     old = prev_by.get(canon(r['url']))
     if old: r['collectedAt'] = old.get('collectedAt', TODAY); rid = old['id']

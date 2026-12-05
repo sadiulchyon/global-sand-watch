@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "watch": "nigeria",
  "records": [
   {
@@ -771,53 +771,6 @@
    "siteType": "mixed"
   },
   {
-   "id": "NGA-017",
-   "title": "Anambra Government Seals Off Illegal Sand Mining Site at River Niger Bridge Head",
-   "titleEn": "Anambra government seals off illegal sand mining site at River Niger Bridge Head",
-   "publisher": "iWitness News",
-   "authors": "Essential Ndubuisi",
-   "category": "News",
-   "date": "2024-06-18",
-   "dateKind": "Updated",
-   "dateEvidence": "Source page: Last updated: June 18, 2024",
-   "studyPeriod": "Not specified",
-   "language": "English",
-   "countries": [
-    "Nigeria"
-   ],
-   "basins": [
-    "niger"
-   ],
-   "counties": [
-    "Anambra"
-   ],
-   "location": "Bridge Head, Onitsha",
-   "rivers": [
-    "River Niger"
-   ],
-   "materials": [
-    "Sand"
-   ],
-   "topics": [
-    "site closure",
-    "state enforcement",
-    "environmental impact assessment",
-    "erosion"
-   ],
-   "summary": "Anambra State's OCHA Brigade shut an illegal sand mining and dredging site at the Onitsha end of the River Niger bridge head as part of a compliance drive against illegal mining and touting. The brigade's managing director said the operators had repeatedly ignored requests for environmental impact assessments and other government documents, leaving the state no option but closure, and urged would-be operators to obtain permits from the relevant agencies. The report states that illegal mining accounts for over 60% of erosion and landslide cases in Anambra State, causing property losses across communities.",
-   "hasLocalSummary": false,
-   "limitations": "The 60% figure is stated without a source. No operators were named or quoted.",
-   "url": "https://iwitness.ng/anambra-government-seals-off-illegal-sand-mining-site-at-river-niger-bridge-head/",
-   "doi": "",
-   "review": "Owner review pending",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-   "collectedAt": "2026-12-04",
-   "figureQuotes": [
-    "Illegal mining activities are responsible for over 60% of erosion and landslide cases in Anambra State"
-   ],
-   "siteType": "riverbank"
-  },
-  {
    "id": "NGA-018",
    "title": "Three alleged illegal sand miners nabbed in Anambra, two tippers impounded",
    "titleEn": "Three alleged illegal sand miners nabbed in Anambra, two tippers impounded",
@@ -1453,16 +1406,6 @@
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   },
   {
-   "name": "iWitness News",
-   "url": "https://iwitness.ng/",
-   "kind": "News",
-   "languages": [
-    "English"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
    "name": "Peoples Gazette",
    "url": "https://gazettengr.com/",
    "kind": "News",
@@ -1544,6 +1487,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-05-2",
+   "date": "2026-12-05",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 1,
+   "note": "1 records removed: the publisher's robots.txt closes the page to Claude-User (its own group, otherwise the general group)"
+  },
   {
    "id": "seed-2026-12-04-1",
    "date": "2026-12-04",
