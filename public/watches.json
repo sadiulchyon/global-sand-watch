@@ -561,6 +561,62 @@
       "region": "East Asia"
     },
     {
+      "id": "united-states",
+      "name": "United States",
+      "prefix": "USA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "United States"
+      ],
+      "basins": [
+        "mississippi",
+        "us-pacific",
+        "us-gulf",
+        "us-east",
+        "us-national"
+      ],
+      "defaultBasin": "us-national",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/united-states/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/united-states/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "prefix": "CAN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Canada"
+      ],
+      "basins": [
+        "fraser",
+        "ca-other"
+      ],
+      "defaultBasin": "ca-other",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/canada/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/canada/archive.json",
+      "region": "Americas"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -1570,6 +1626,125 @@
       "note": "Zhuoshui, Gaoping, Dajia, Bachang and other rivers, gravel supply policy, and sea-sand dredging in the waters around Matsu, Penghu and the Taiwan Bank."
     },
     {
+      "id": "us-east",
+      "name": "United States: Atlantic states and Great Lakes",
+      "short": "US East & Great Lakes",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -80.5,
+        40.5
+      ],
+      "note": "Rivers of the Atlantic seaboard and the Great Lakes states, and lake and dune sand."
+    },
+    {
+      "id": "ca-other",
+      "name": "Canada: other rivers and national scope",
+      "short": "Canada other",
+      "region": "North America",
+      "countries": [
+        "Canada"
+      ],
+      "covered": [
+        "Canada"
+      ],
+      "pin": [
+        -97.0,
+        52.0
+      ],
+      "note": "Rivers outside the Fraser basin, floodplain gravel pits, and Canada-wide items."
+    },
+    {
+      "id": "mississippi",
+      "name": "Mississippi–Missouri–Ohio–Arkansas",
+      "short": "Mississippi",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -91.2,
+        35.0
+      ],
+      "note": "Mississippi system, including the Kansas, Arkansas, Allegheny and Wisconsin tributaries."
+    },
+    {
+      "id": "us-pacific",
+      "name": "United States: Pacific coast rivers",
+      "short": "US Pacific",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -122.0,
+        40.0
+      ],
+      "note": "Rivers of California, Oregon and Washington."
+    },
+    {
+      "id": "us-gulf",
+      "name": "United States: Gulf coast rivers",
+      "short": "US Gulf",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -90.9,
+        30.8
+      ],
+      "note": "Amite, Mobile and Texas rivers draining to the Gulf of Mexico."
+    },
+    {
+      "id": "us-national",
+      "name": "United States (other rivers and national scope)",
+      "short": "US national",
+      "region": "North America",
+      "countries": [
+        "United States"
+      ],
+      "covered": [
+        "United States"
+      ],
+      "pin": [
+        -104.5,
+        39.5
+      ],
+      "note": "Rivers of the interior West (Colorado, Rio Grande and others), Alaska and Hawaii, and US-wide items."
+    },
+    {
+      "id": "fraser",
+      "name": "Fraser",
+      "short": "Fraser",
+      "region": "North America",
+      "countries": [
+        "Canada"
+      ],
+      "covered": [
+        "Canada"
+      ],
+      "pin": [
+        -121.9,
+        49.2
+      ],
+      "note": "Lower Fraser gravel reach, British Columbia."
+    },
+    {
       "id": "jp-rivers",
       "name": "Japan rivers",
       "short": "Japan",
@@ -1908,96 +2083,6 @@
       ],
       "layer": "literature",
       "note": "Ems estuary, lower Rhine and Meuse tributaries such as the Semois."
-    },
-    {
-      "id": "mississippi",
-      "name": "Mississippi–Missouri–Ohio–Arkansas",
-      "short": "Mississippi",
-      "region": "North America",
-      "countries": [
-        "United States"
-      ],
-      "covered": [
-        "United States"
-      ],
-      "pin": [
-        -91.2,
-        35.0
-      ],
-      "layer": "literature",
-      "note": "Mississippi system, including the Kansas, Arkansas, Allegheny and Wisconsin tributaries."
-    },
-    {
-      "id": "us-pacific",
-      "name": "United States: Pacific coast rivers",
-      "short": "US Pacific",
-      "region": "North America",
-      "countries": [
-        "United States"
-      ],
-      "covered": [
-        "United States"
-      ],
-      "pin": [
-        -122.0,
-        40.0
-      ],
-      "layer": "literature",
-      "note": "Rivers of California, Oregon and Washington."
-    },
-    {
-      "id": "us-gulf",
-      "name": "United States: Gulf coast rivers",
-      "short": "US Gulf",
-      "region": "North America",
-      "countries": [
-        "United States"
-      ],
-      "covered": [
-        "United States"
-      ],
-      "pin": [
-        -90.9,
-        30.8
-      ],
-      "layer": "literature",
-      "note": "Amite, Mobile and Texas rivers draining to the Gulf of Mexico."
-    },
-    {
-      "id": "us-national",
-      "name": "United States (national or multi-basin scope)",
-      "short": "US national",
-      "region": "North America",
-      "countries": [
-        "United States"
-      ],
-      "covered": [
-        "United States"
-      ],
-      "pin": [
-        -98.5,
-        39.5
-      ],
-      "layer": "literature",
-      "note": "Studies covering several US rivers."
-    },
-    {
-      "id": "fraser",
-      "name": "Fraser",
-      "short": "Fraser",
-      "region": "North America",
-      "countries": [
-        "Canada"
-      ],
-      "covered": [
-        "Canada"
-      ],
-      "pin": [
-        -121.9,
-        49.2
-      ],
-      "layer": "literature",
-      "note": "Lower Fraser gravel reach, British Columbia."
     },
     {
       "id": "mx-ca-caribbean",

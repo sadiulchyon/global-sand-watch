@@ -1,0 +1,77 @@
+{
+  "watch": "canada",
+  "country": "Canada",
+  "idPrefix": "CAN",
+  "label": "Canada",
+  "basins": [
+    {
+      "id": "fraser",
+      "name": "Fraser"
+    },
+    {
+      "id": "ca-other",
+      "name": "Canada: other rivers and national scope"
+    }
+  ],
+  "counties": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland and Labrador",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Nunavut",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+  ],
+  "adminLabel": "province or territory",
+  "rivers": [
+    "Beaupré Creek",
+    "Big Hill Creek",
+    "Bow River",
+    "Chilliwack River",
+    "Fraser River",
+    "Grand River",
+    "Grande Valley Creek",
+    "Maitland River",
+    "Norrish Creek",
+    "North Raven River",
+    "Prince Edward Island coast",
+    "Saugeen River",
+    "Tignish Run",
+    "Vedder River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Canada sand mining",
+    "illegal sand mining Canada river",
+    "gravel extraction Fraser River",
+    "gravel mining river salmon",
+    "gravel pit floodplain",
+    "extraction de gravier rivière",
+    "sablière rivière"
+  ],
+  "historicalSearches": [
+    "Canada sand mining river",
+    "gravel extraction Fraser River"
+  ],
+  "focusedSearches": [
+    "Fraser sand mining",
+    "Canada: other rivers and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extraction|sablière",
+  "scope": "Only include sources substantively about sand and gravel extraction in Canada. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Fraser and its tributaries go to fraser; everything else and national items go to ca-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ca-other"
+}

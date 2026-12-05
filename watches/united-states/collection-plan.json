@@ -1,0 +1,107 @@
+{
+ "watch": "united-states",
+ "name": "United States",
+ "status": "Seed collection: 42 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "USA",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "English"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "mississippi",
+   "name": "Mississippi–Missouri–Ohio–Arkansas"
+  },
+  {
+   "id": "us-pacific",
+   "name": "United States: Pacific coast rivers"
+  },
+  {
+   "id": "us-gulf",
+   "name": "United States: Gulf coast rivers"
+  },
+  {
+   "id": "us-east",
+   "name": "United States: Atlantic states and Great Lakes"
+  },
+  {
+   "id": "us-national",
+   "name": "United States (other rivers and national scope)"
+  }
+ ],
+ "basinAssignment": "The Mississippi system (Missouri, Kansas, Ohio, Arkansas, Wisconsin and others) goes to mississippi; California, Oregon and Washington rivers and San Francisco Bay to us-pacific; rivers draining to the Gulf from Texas to Florida to us-gulf; Atlantic states and the Great Lakes to us-east; everything else and national items to us-national.",
+ "searchTerms": {
+  "English": [
+   "instream gravel mining",
+   "sand and gravel mine river permit",
+   "sand dredging Kansas River",
+   "sand mining San Jacinto River",
+   "gravel mining Russian River",
+   "sand mining San Francisco Bay",
+   "sand and gravel pit floodplain"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Associated Press",
+   "kind": "News"
+  },
+  {
+   "name": "Los Angeles Times",
+   "kind": "News"
+  },
+  {
+   "name": "The Press Democrat",
+   "kind": "News"
+  },
+  {
+   "name": "Houston Chronicle",
+   "kind": "News"
+  },
+  {
+   "name": "The Texas Tribune",
+   "kind": "News"
+  },
+  {
+   "name": "NOLA.com",
+   "kind": "News"
+  },
+  {
+   "name": "Kansas Reflector",
+   "kind": "News"
+  },
+  {
+   "name": "Lawrence Journal-World",
+   "kind": "News"
+  },
+  {
+   "name": "St. Louis Post-Dispatch",
+   "kind": "News"
+  },
+  {
+   "name": "OPB",
+   "kind": "News"
+  },
+  {
+   "name": "Inside Climate News",
+   "kind": "News"
+  },
+  {
+   "name": "Mongabay",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}
