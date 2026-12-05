@@ -154,7 +154,7 @@ NO_BASIN = {'Cameroon': 'cm-rivers', 'Sierra Leone': 'sl-rivers', 'United Kingdo
 # Country names as drawn on the site's map (Natural Earth names used in public/world-shapes.js).
 MAP_NAMES = {**C, 'United States of America': 'United States', 'US': 'United States', 'UK': 'United Kingdom', 'Türkiye': 'Turkey', 'Turkiye': 'Turkey',
              'Lao People\'s Democratic Republic': 'Lao PDR', 'Russian Federation': 'Russia', 'Republic of Korea': 'South Korea', 'Korea': 'South Korea',
-             'Côte d\'Ivoire': 'Ivory Coast', 'Cote d\'Ivoire': 'Ivory Coast', 'DR Congo': 'Democratic Republic of the Congo', 'The Netherlands': 'Netherlands',
+             'Côte d\'Ivoire': 'Ivory Coast', 'Cote d\'Ivoire': 'Ivory Coast', 'Democratic Republic of the Congo': 'DR Congo', 'The Netherlands': 'Netherlands',
              'Czech Republic': 'Czechia', 'Burma': 'Myanmar'}
 def map_name(c):
     c = ' '.join(str(c).split())
