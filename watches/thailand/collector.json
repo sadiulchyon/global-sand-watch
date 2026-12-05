@@ -1,0 +1,88 @@
+{
+  "watch": "thailand",
+  "country": "Thailand",
+  "idPrefix": "THA",
+  "label": "Thailand (beyond the Mekong)",
+  "basins": [
+    {
+      "id": "chao-phraya",
+      "name": "Chao Phraya"
+    },
+    {
+      "id": "th-other",
+      "name": "Thailand: other rivers, coasts and national scope"
+    }
+  ],
+  "counties": [
+    "Chiang Mai",
+    "Chon Buri",
+    "Chumphon",
+    "Kanchanaburi",
+    "Lampang",
+    "Lamphun",
+    "Nakhon Pathom",
+    "Nakhon Sawan",
+    "Nakhon Si Thammarat",
+    "Nan",
+    "Narathiwat",
+    "Phang Nga",
+    "Phatthalung",
+    "Rayong",
+    "Songkhla",
+    "Surat Thani",
+    "Trang",
+    "Uttaradit"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Chao Phraya",
+    "Khlong Bo-ngo",
+    "Khlong Lamae",
+    "Khlong Pha",
+    "Khlong Plai Wa",
+    "Khlong Tanyong Mat",
+    "Khlong Tha Ruea Ri",
+    "Khlong Thepha",
+    "Khlong Wang Khayaeng",
+    "Lam Phachi",
+    "Nan",
+    "Pattaya coast",
+    "Ping",
+    "Tapi",
+    "Trang River",
+    "Wang",
+    "canal in Khlong Yai subdistrict",
+    "drainage canal toward Kamphaeng Saen"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Thailand sand mining",
+    "illegal sand mining Thailand river",
+    "ดูดทราย",
+    "ลักลอบดูดทราย",
+    "บ่อทราย",
+    "ท่าทราย",
+    "ตลิ่งพัง ดูดทราย",
+    "sand dredging Thailand river",
+    "illegal sand mining Thailand"
+  ],
+  "historicalSearches": [
+    "Thailand sand mining river",
+    "ดูดทราย"
+  ],
+  "focusedSearches": [
+    "Chao Phraya sand mining",
+    "Thailand: other rivers, coasts and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|ดูดทราย|ตลิ่งพัง|ท่าทราย|บ่อทราย|ลักลอบดูดทราย",
+  "scope": "Only include sources substantively about sand and gravel extraction in Thailand. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Chao Phraya with the Ping, Wang, Yom, Nan, Pa Sak and Tha Chin goes to chao-phraya; the Salween and Moei to salween; other rivers, coasts and national items to th-other. The Mekong and its tributaries (Mun, Chi, Kok, Ing, Songkhram) belong to Mekong Sand Watch.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "th-other"
+}

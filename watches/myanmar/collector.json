@@ -1,0 +1,81 @@
+{
+  "watch": "myanmar",
+  "country": "Myanmar",
+  "idPrefix": "MMR",
+  "label": "Myanmar (beyond the Mekong)",
+  "basins": [
+    {
+      "id": "irrawaddy",
+      "name": "Ayeyarwady (Irrawaddy)"
+    },
+    {
+      "id": "salween",
+      "name": "Salween (Thanlwin)"
+    },
+    {
+      "id": "mm-other",
+      "name": "Myanmar: Sittaung, coastal rivers and national scope"
+    }
+  ],
+  "counties": [
+    "Ayeyarwady",
+    "Bago",
+    "Chin",
+    "Kachin",
+    "Kayah",
+    "Kayin",
+    "Magway",
+    "Mandalay",
+    "Mon",
+    "Naypyitaw",
+    "Rakhine",
+    "Sagaing",
+    "Shan",
+    "Tanintharyi",
+    "Yangon"
+  ],
+  "adminLabel": "state or region",
+  "rivers": [
+    "Ayeyarwady",
+    "Ayeyarwady delta mouths",
+    "Bago River",
+    "Kaladan",
+    "Lemyo",
+    "Rakhine coast",
+    "Salween",
+    "Tanintharyi coast near Palauk",
+    "Toe River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Myanmar sand mining",
+    "illegal sand mining Myanmar river",
+    "sand mining Ayeyarwady",
+    "sand dredging Irrawaddy",
+    "sand mining Myanmar river erosion",
+    "sand export Myanmar Singapore",
+    "သဲထုတ်လုပ်ငန်း",
+    "သဲတူး",
+    "သဲစုပ်"
+  ],
+  "historicalSearches": [
+    "Myanmar sand mining river",
+    "sand mining Ayeyarwady"
+  ],
+  "focusedSearches": [
+    "Ayeyarwady (Irrawaddy) sand mining",
+    "Salween (Thanlwin) sand mining",
+    "Myanmar: Sittaung, coastal rivers and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|သဲစုပ်|သဲတူး|သဲထုတ်လုပ်ငန်း",
+  "scope": "Only include sources substantively about sand and gravel extraction in Myanmar. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Ayeyarwady, Chindwin and the delta and Yangon rivers go to irrawaddy; the Salween (Thanlwin) to salween; the Sittaung, coastal rivers and national items to mm-other. Mekong tributaries belong to Mekong Sand Watch.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "mm-other"
+}

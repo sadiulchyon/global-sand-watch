@@ -65,7 +65,8 @@ for f in sorted((work / 'press').glob('*.json')):
     rep = work / 'press/reports' / f.name
     if not rep.exists(): problems.append(('no-report', f.name, '', '')); continue
     status = {x['url']: x['status'] for x in json.loads(rep.read_text())}
-    confirmed = {x['url'] for x in json.loads(rep.read_text()) if x.get('dateConfirmed')}   # set by hand when a page writes the date in words
+    # set by hand when the date check cannot read a page's way of writing the date; a string says how it is written
+    confirmed = {x['url']: x['dateConfirmed'] for x in json.loads(rep.read_text()) if x.get('dateConfirmed')}
     for c in json.loads(f.read_text()):
         url = clean(c.get('url'))
         st = status.get(c.get('url'))
@@ -73,7 +74,7 @@ for f in sorted((work / 'press').glob('*.json')):
         key = R.BY_COUNTRY.get(clean(c.get('country')))
         if not key: problems.append(('unknown-country', f.name, url[:100], c.get('country'))); continue
         if any(h in url for h in BAD_HOSTS) or any(h in clean(c.get('evidenceUrl')) for h in BAD_HOSTS): problems.append(('mirror-host', f.name, url[:100], '')); continue
-        if c.get('url') in confirmed: c = {**c, 'dateConfirmed': True}
+        if c.get('url') in confirmed: c = {**c, 'dateConfirmed': confirmed[c['url']]}
         by_region.setdefault(key, []).append((f.name, c))
 
 basin_defs = {b[0]: b for b in R.BASINS}
@@ -102,7 +103,9 @@ for key, cands in by_region.items():
         date = c.get('date') if re.match(r'^\d{4}-\d{2}-\d{2}$', str(c.get('date'))) else None
         if date and not ('1990-01-01' <= date <= TODAY): problems.append(('date-range', fname, url[:100], date)); continue
         date_ok, date_note = date_matches(date, c.get('dateQuote'), url) if date else (True, '')
-        if date and not date_ok and c.get('dateConfirmed'): date_ok, date_note = True, ' (date written in words on the page; confirmed by hand)'
+        if date and not date_ok and c.get('dateConfirmed'):
+            how = c['dateConfirmed'] if isinstance(c['dateConfirmed'], str) else 'date written in words on the page'
+            date_ok, date_note = True, f' ({how}; confirmed by hand)'
         if not date_ok: problems.append(('date-quote', fname, url[:100], f"{date} vs {clean(c.get('dateQuote'))[:60]}")); continue
         title = clean(c.get('title')); orig = clean(c.get('originalTitle')) or title
         if not title: problems.append(('no-title', fname, url[:100], '')); continue

@@ -1124,6 +1124,61 @@
       "region": "Africa"
     },
     {
+      "id": "myanmar",
+      "name": "Myanmar (beyond the Mekong)",
+      "prefix": "MMR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Myanmar"
+      ],
+      "basins": [
+        "irrawaddy",
+        "salween",
+        "mm-other"
+      ],
+      "defaultBasin": "mm-other",
+      "languages": [
+        "English",
+        "Burmese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/myanmar/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/myanmar/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
+      "id": "thailand",
+      "name": "Thailand (beyond the Mekong)",
+      "prefix": "THA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Thailand"
+      ],
+      "basins": [
+        "chao-phraya",
+        "th-other"
+      ],
+      "defaultBasin": "th-other",
+      "languages": [
+        "English",
+        "Thai"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/thailand/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/thailand/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -1700,7 +1755,8 @@
         "China"
       ],
       "covered": [
-        "India"
+        "India",
+        "Myanmar"
       ],
       "pin": [
         95.4,
@@ -2543,6 +2599,40 @@
       "note": "Sand taken from wadi beds and beaches in northern Algeria."
     },
     {
+      "id": "mm-other",
+      "name": "Myanmar: Sittaung, coastal rivers and national scope",
+      "short": "Myanmar other",
+      "region": "Southeast Asia",
+      "countries": [
+        "Myanmar"
+      ],
+      "covered": [
+        "Myanmar"
+      ],
+      "pin": [
+        96.8,
+        17.9
+      ],
+      "note": "Sittaung, Bago, and the Rakhine and Tanintharyi coastal rivers, and Myanmar-wide items. Mekong tributaries are covered by Mekong Sand Watch."
+    },
+    {
+      "id": "th-other",
+      "name": "Thailand: other rivers, coasts and national scope",
+      "short": "Thailand other",
+      "region": "Southeast Asia",
+      "countries": [
+        "Thailand"
+      ],
+      "covered": [
+        "Thailand"
+      ],
+      "pin": [
+        100.9,
+        13.0
+      ],
+      "note": "Mae Klong, Bang Pakong, eastern and southern rivers and coasts, and Thailand-wide items. Mekong tributaries are covered by Mekong Sand Watch."
+    },
+    {
       "id": "jp-rivers",
       "name": "Japan rivers",
       "short": "Japan",
@@ -2607,14 +2697,12 @@
         "China"
       ],
       "covered": [
-        "Myanmar",
-        "Thailand"
+        "Myanmar"
       ],
       "pin": [
         97.7,
         17.4
       ],
-      "layer": "literature",
       "note": "Salween River, including the Hpa-An reach."
     },
     {
@@ -2632,7 +2720,6 @@
         100.3,
         15.4
       ],
-      "layer": "literature",
       "note": "Chao Phraya and Ping rivers."
     },
     {
