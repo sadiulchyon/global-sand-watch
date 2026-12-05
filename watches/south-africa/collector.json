@@ -1,0 +1,88 @@
+{
+  "watch": "south-africa",
+  "country": "South Africa",
+  "idPrefix": "ZAF",
+  "label": "South Africa",
+  "basins": [
+    {
+      "id": "za-east-coast",
+      "name": "South Africa: KwaZulu-Natal and Eastern Cape rivers"
+    },
+    {
+      "id": "limpopo",
+      "name": "Limpopo"
+    },
+    {
+      "id": "za-other",
+      "name": "South Africa (other rivers and national scope)"
+    }
+  ],
+  "counties": [
+    "Eastern Cape",
+    "Free State",
+    "Gauteng",
+    "KwaZulu-Natal",
+    "Limpopo",
+    "Mpumalanga",
+    "North West",
+    "Northern Cape",
+    "Western Cape"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Amatikulu",
+    "Buffalo",
+    "Illovo",
+    "Limpopo River",
+    "Mbashe River",
+    "Mhlatuze",
+    "Mthatha River",
+    "Ohlanga River",
+    "Umdloti River",
+    "Umfolozi",
+    "Umgeni",
+    "Umhlali River",
+    "Umhlanga River",
+    "Umvoti",
+    "Umzumbe",
+    "Wild Coast beaches and estuaries",
+    "uMdloti",
+    "uMgeni",
+    "uMhlathuze",
+    "uMngeni",
+    "uMngeni River",
+    "uMsunduzi",
+    "uMthwalume",
+    "uMvoti",
+    "uMvoti River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "South Africa sand mining",
+    "illegal sand mining South Africa river",
+    "illegal sand mining",
+    "sand mining KwaZulu-Natal",
+    "sand mining permit",
+    "sand miners"
+  ],
+  "historicalSearches": [
+    "South Africa sand mining river",
+    "illegal sand mining"
+  ],
+  "focusedSearches": [
+    "South Africa: KwaZulu-Natal and Eastern Cape rivers sand mining",
+    "Limpopo sand mining",
+    "South Africa (other rivers and national scope) sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in South Africa. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "KwaZulu-Natal and Eastern Cape rivers and coasts go to za-east-coast; the Limpopo basin to limpopo; everything else and national items to za-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "za-other"
+}

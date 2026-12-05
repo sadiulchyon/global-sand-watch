@@ -373,6 +373,85 @@
       "region": "South Asia"
     },
     {
+      "id": "uganda",
+      "name": "Uganda",
+      "prefix": "UGA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Uganda"
+      ],
+      "basins": [
+        "ug-rivers"
+      ],
+      "defaultBasin": "ug-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/uganda/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/uganda/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "tanzania",
+      "name": "Tanzania",
+      "prefix": "TZA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Tanzania"
+      ],
+      "basins": [
+        "tz-coastal",
+        "tz-inland"
+      ],
+      "defaultBasin": "tz-inland",
+      "languages": [
+        "English",
+        "Swahili"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/tanzania/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/tanzania/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "south-africa",
+      "name": "South Africa",
+      "prefix": "ZAF",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "South Africa"
+      ],
+      "basins": [
+        "za-east-coast",
+        "limpopo",
+        "za-other"
+      ],
+      "defaultBasin": "za-other",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/south-africa/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/south-africa/archive.json",
+      "region": "Southern Africa"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -1121,6 +1200,111 @@
         8.6
       ],
       "note": "Rivers and streams across Nigeria, from Niger State to the Niger Delta."
+    },
+    {
+      "id": "tz-inland",
+      "name": "Tanzania: inland rivers and lakes and national scope",
+      "short": "Tanzania inland",
+      "region": "East Africa",
+      "countries": [
+        "Tanzania"
+      ],
+      "covered": [
+        "Tanzania"
+      ],
+      "pin": [
+        34.9,
+        -6.0
+      ],
+      "note": "Inland regions including Dodoma, Mwanza and Arusha, and national items."
+    },
+    {
+      "id": "za-other",
+      "name": "South Africa (other rivers and national scope)",
+      "short": "South Africa other",
+      "region": "Southern Africa",
+      "countries": [
+        "South Africa"
+      ],
+      "covered": [
+        "South Africa"
+      ],
+      "pin": [
+        24.6,
+        -30.2
+      ],
+      "note": "Vaal and Orange system, Mpumalanga's Inkomati rivers, the Western and Northern Cape, and national items."
+    },
+    {
+      "id": "ug-rivers",
+      "name": "Uganda: Lake Victoria and Nile wetlands",
+      "short": "Uganda",
+      "region": "East Africa",
+      "countries": [
+        "Uganda"
+      ],
+      "covered": [
+        "Uganda"
+      ],
+      "pin": [
+        32.0,
+        0.2
+      ],
+      "note": "Lwera and other wetland and lakeshore sand sites."
+    },
+    {
+      "id": "tz-coastal",
+      "name": "Tanzania: coastal rivers and shores",
+      "short": "Tanzania",
+      "region": "East Africa",
+      "countries": [
+        "Tanzania"
+      ],
+      "covered": [
+        "Tanzania"
+      ],
+      "pin": [
+        39.2,
+        -6.8
+      ],
+      "note": "Dar es Salaam rivers and the mainland and Zanzibar coasts."
+    },
+    {
+      "id": "limpopo",
+      "name": "Limpopo",
+      "short": "Limpopo",
+      "region": "Southern Africa",
+      "countries": [
+        "South Africa",
+        "Zimbabwe",
+        "Botswana",
+        "Mozambique"
+      ],
+      "covered": [
+        "South Africa"
+      ],
+      "pin": [
+        30.1,
+        -22.9
+      ],
+      "note": "Limpopo tributaries in South Africa, including the Nzhelele."
+    },
+    {
+      "id": "za-east-coast",
+      "name": "South Africa: KwaZulu-Natal and Eastern Cape rivers",
+      "short": "South Africa east coast",
+      "region": "Southern Africa",
+      "countries": [
+        "South Africa"
+      ],
+      "covered": [
+        "South Africa"
+      ],
+      "pin": [
+        30.9,
+        -29.6
+      ],
+      "note": "Mvoti, Mdloti, Umzimvubu and other east-coast rivers and estuaries."
     },
     {
       "id": "yangtze",
@@ -1951,81 +2135,6 @@
       ],
       "layer": "literature",
       "note": "Lake Tana and its tributaries."
-    },
-    {
-      "id": "ug-rivers",
-      "name": "Uganda: Lake Victoria and Nile wetlands",
-      "short": "Uganda",
-      "region": "East Africa",
-      "countries": [
-        "Uganda"
-      ],
-      "covered": [
-        "Uganda"
-      ],
-      "pin": [
-        32.0,
-        0.2
-      ],
-      "layer": "literature",
-      "note": "Lwera and other wetland and lakeshore sand sites."
-    },
-    {
-      "id": "tz-coastal",
-      "name": "Tanzania: coastal rivers and shores",
-      "short": "Tanzania",
-      "region": "East Africa",
-      "countries": [
-        "Tanzania"
-      ],
-      "covered": [
-        "Tanzania"
-      ],
-      "pin": [
-        39.2,
-        -6.8
-      ],
-      "layer": "literature",
-      "note": "Dar es Salaam rivers and the mainland and Zanzibar coasts."
-    },
-    {
-      "id": "limpopo",
-      "name": "Limpopo",
-      "short": "Limpopo",
-      "region": "Southern Africa",
-      "countries": [
-        "South Africa",
-        "Zimbabwe",
-        "Botswana",
-        "Mozambique"
-      ],
-      "covered": [
-        "South Africa"
-      ],
-      "pin": [
-        30.1,
-        -22.9
-      ],
-      "layer": "literature",
-      "note": "Limpopo tributaries in South Africa, including the Nzhelele."
-    },
-    {
-      "id": "za-east-coast",
-      "name": "South Africa: KwaZulu-Natal and Eastern Cape rivers",
-      "short": "South Africa east coast",
-      "region": "Southern Africa",
-      "countries": [
-        "South Africa"
-      ],
-      "covered": [
-        "South Africa"
-      ],
-      "pin": [
-        30.9,
-        -29.6
-      ],
-      "layer": "literature",
-      "note": "Mvoti, Mdloti, Umzimvubu and other east-coast rivers and estuaries."
     },
     {
       "id": "zambezi",

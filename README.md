@@ -60,7 +60,7 @@ The research layer shows where river sand and gravel mining has been studied. Th
 
 - `tools/press/regions.py` lists the countries: ID prefix, basins, first-level administrative areas, languages, outlets and search terms. A country uses the research layer's basins where they exist, so studies and press reports on the same river share a basin; India is split into the Ganges–Brahmaputra–Meghna, the Indus, the Western Ghats rivers, Godavari–Krishna, Cauvery and Tamil Nadu, Mahanadi and Odisha, and Narmada and Gujarat.
 - `tools/press/brief.md` is the brief given to each research agent: scope, hard rules (read the article body, quote the date and every figure verbatim, attribute claims, no paywall-bypass sites) and the output shape.
-- Agents write candidate records; `tools/literature/verify.py` re-downloads every page and checks the quoted date and figures; `tools/press/import_press.py` imports the records that pass, checks that the stated date can be read from the quoted page text, and writes the archive, collector config, collection plan and registry entries.
+- Agents write candidate records; `tools/literature/verify.py` re-downloads every page, checks the quoted date and figures, and rejects pages whose own metadata says the article is not free to read; `tools/press/import_press.py` imports the records that pass, checks that the stated date can be read from the quoted page text, and writes the archive, collector config, collection plan and registry entries.
 
 ```sh
 python3 -I tools/literature/verify.py WORKDIR/press/india.json --pages WORKDIR/press/pages --out WORKDIR/press/reports/india.json

@@ -1,0 +1,61 @@
+{
+  "watch": "tanzania",
+  "country": "Tanzania",
+  "idPrefix": "TZA",
+  "label": "Tanzania",
+  "basins": [
+    {
+      "id": "tz-coastal",
+      "name": "Tanzania: coastal rivers and shores"
+    },
+    {
+      "id": "tz-inland",
+      "name": "Tanzania: inland rivers and lakes and national scope"
+    }
+  ],
+  "counties": [
+    "Coast",
+    "Dar es Salaam",
+    "Dodoma",
+    "Kilimanjaro",
+    "Tanga",
+    "Zanzibar"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Ghona River",
+    "Indian Ocean coast",
+    "Mbezi River",
+    "Mpiji River",
+    "Msimbazi River",
+    "Tegeta River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Tanzania sand mining",
+    "illegal sand mining Tanzania river",
+    "sand mining Dar es Salaam",
+    "Zanzibar sand shortage",
+    "uchimbaji wa mchanga",
+    "wachimbaji mchanga"
+  ],
+  "historicalSearches": [
+    "Tanzania sand mining river",
+    "sand mining Dar es Salaam"
+  ],
+  "focusedSearches": [
+    "Tanzania: coastal rivers and shores sand mining",
+    "Tanzania: inland rivers and lakes and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|uchimbaji|wachimbaji",
+  "scope": "Only include sources substantively about sand and gravel extraction in Tanzania. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Dar es Salaam, the mainland coast and Zanzibar go to tz-coastal; inland sites and national items go to tz-inland.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "tz-inland"
+}
