@@ -49,9 +49,9 @@ Re-running the importer on all earlier batches is safe: it skips addresses alrea
 ## Rules that must hold
 
 - **Read the source.** Never use a search snippet as evidence. The publication date and every figure in a summary must be quoted verbatim from the page.
-- **robots.txt.** A page is read only if the rule that applies to `Claude-User` allows it: that agent's own group, otherwise the `*` group. This applies whichever tool is doing the collecting. No second route to a closed page (archive copy, reader, aggregator, mirror).
+- **robots.txt.** A page is read only if the rule that applies to `Claude-User` allows it: that agent's own group, otherwise the `*` group. This applies whichever tool is doing the collecting. No second route to a closed page (archive copy, reader, aggregator, mirror). The one exemption (owner, 5 December 2026) is two public APIs, the PubMed abstract endpoint of NCBI E-utilities and the HAL search API, as coded in `tools/press/robots.py`.
 - **No paywalls.** Pages marked premium, subscriber-only or `isAccessibleForFree: false` are dropped. No bypass or mirror sites.
-- **Search limits.** Stay within the session's web-search allowance; do not query search engines by other routes, and do not use outlets' own search functions unless the owner has approved it.
+- **Search limits.** Stay within the session's web-search allowance; do not query search engines by other routes. An outlet's own search function may be used where its robots.txt allows that search address to `Claude-User` (owner, 5 December 2026).
 - **People.** Attribute allegations. Do not name private individuals accused of crimes unless a court record or conviction names them; redact such names in headlines with […].
 - **Status.** New records are `Owner review pending`. Non-English headlines and summaries are labelled machine-assisted.
 - **Scope.** See the brief. Heavy-mineral, silica and oil sands, hard rock with no river link, and passing mentions are out.

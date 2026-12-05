@@ -1,7 +1,8 @@
 """robots.txt rules for source pages.
 
 A page may be collected only if the rule that applies to Claude-User allows it (user_rule): the robots.txt group
-naming Claude-User, or the "*" group when there is none. verify.py enforces this. Run as a script for a report.
+naming Claude-User, or the "*" group when there is none. verify.py enforces this. The only exceptions are the
+two public APIs listed in EXEMPT. Run as a script for a report.
 
 Usage: python3 -I tools/press/robots.py OUT.json FILE.json [FILE.json ...]
 FILE is a candidate list (agent output) or a watch archive. For every record URL the report says whether Claude-User
@@ -16,6 +17,16 @@ from pathlib import Path
 
 AGENTS = ('claude-user', 'claudebot', 'claude-searchbot', 'claude-web', 'anthropic-ai')
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36'
+
+# Approved by the owner on 2026-12-05: two APIs that their operators publish for programmatic use, although the
+# host's robots.txt closes them to crawlers. Only these exact endpoints; nothing else on either host is exempt.
+# NCBI asks for no more than three requests a second without an API key.
+def exempt(url):
+    """True for the PubMed abstract endpoint of NCBI E-utilities and for the HAL search API."""
+    p = urllib.parse.urlsplit(url)
+    if p.scheme != 'https': return False
+    if p.netloc == 'eutils.ncbi.nlm.nih.gov': return p.path == '/entrez/eutils/efetch.fcgi' and urllib.parse.parse_qs(p.query).get('db') == ['pubmed']
+    return p.netloc == 'api.archives-ouvertes.fr' and p.path == '/search/'
 
 def parse(text):
     groups, agents, rules, in_rules = {}, [], [], False
@@ -77,8 +88,9 @@ if __name__ == '__main__':
         u = target(r); p = urllib.parse.urlsplit(u); path = (p.path or '/') + ('?' + p.query if p.query else '')
         g = robots[origin(u)]
         entry = {'file': f, 'url': r['url'], 'host': p.netloc.lower().removeprefix('www.'), 'unknown': g is None, 'userRule': None, 'agents': [], 'general': False}
+        if exempt(u): entry['exempt'] = True
         if g:
-            entry['userRule'] = user_rule(g, path)
+            entry['userRule'] = None if exempt(u) else user_rule(g, path)
             entry['agents'] = [a for a in AGENTS if a in g and blocked(g[a], path)]
             entry['general'] = blocked(g.get('*', []), path)
         report.append(entry)

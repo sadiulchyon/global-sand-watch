@@ -2,7 +2,7 @@
 Usage: python3 -I verify.py candidates.json [more.json ...] --pages DIR --out report.json
 Each candidate is checked against c['evidenceUrl'] (or c['url']). Statuses: ok | quote | unbacked | thin | fetch | paywall | robots.
 robots: the publisher's robots.txt disallows the page (or the address it redirects to) for Claude-User, so it is
-not read and is left out (see tools/press/robots.py).
+not read and is left out (see tools/press/robots.py, which also names the two public APIs the owner has exempted).
 paywall: the page's own metadata says the article is not free to read (schema.org isAccessibleForFree: false),
 so it is left out even when the text is present in the page source.
 """
@@ -85,6 +85,7 @@ def robots_for(url):
 
 def closed(url):
     """Raise Disallowed if robots.txt closes the page to Claude-User; return True if robots.txt could not be read."""
+    if R.exempt(url): return False
     g, path = robots_for(url)
     rule = R.user_rule(g, path) if g else None
     if rule: raise Disallowed(f'robots.txt "{rule}" group disallows {url}')
@@ -96,6 +97,7 @@ def fetch(url):
         c = pages / (key + ext)
         if c.exists(): return c.read_text(errors='ignore')
     last = None
+    if R.exempt(url): time.sleep(0.5)   # stay well inside the APIs' request limits
     for attempt in range(2):
         try:
             req = urllib.request.Request(url if url.isascii() else urllib.parse.quote(url, safe=":/?&=#%+,;@!$'()*[]~"), headers={'User-Agent': UA, 'Accept': 'text/html,application/pdf,application/json;q=0.9,*/*;q=0.8', 'Accept-Language': 'en'})
