@@ -1,0 +1,73 @@
+{
+  "watch": "ghana",
+  "country": "Ghana",
+  "idPrefix": "GHA",
+  "label": "Ghana",
+  "basins": [
+    {
+      "id": "volta",
+      "name": "Volta"
+    },
+    {
+      "id": "gh-coast",
+      "name": "Ghana: coast and south-western rivers"
+    }
+  ],
+  "counties": [
+    "Ahafo",
+    "Ashanti",
+    "Bono",
+    "Bono East",
+    "Central",
+    "Eastern",
+    "Greater Accra",
+    "North East",
+    "Northern",
+    "Oti",
+    "Savannah",
+    "Upper East",
+    "Upper West",
+    "Volta",
+    "Western",
+    "Western North"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Central Region coast",
+    "Dalun river",
+    "Ghana coast",
+    "Gulf of Guinea coast",
+    "Keta coast",
+    "Ningo seafront",
+    "White Volta",
+    "primary source of the Nsawam water treatment plant"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Ghana sand mining",
+    "illegal sand mining Ghana river",
+    "sand winning",
+    "illegal sand winning",
+    "beach sand winning",
+    "sand winners"
+  ],
+  "historicalSearches": [
+    "Ghana sand mining river",
+    "sand winning"
+  ],
+  "focusedSearches": [
+    "Volta sand mining",
+    "Ghana: coast and south-western rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Ghana. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Volta system and national items go to volta; beaches, lagoons and the south-western and coastal rivers go to gh-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "volta"
+}

@@ -1,0 +1,68 @@
+{
+  "watch": "sri-lanka",
+  "country": "Sri Lanka",
+  "idPrefix": "LKA",
+  "label": "Sri Lanka",
+  "basins": [
+    {
+      "id": "lk-rivers",
+      "name": "Sri Lanka rivers and coast"
+    }
+  ],
+  "counties": [
+    "Central",
+    "Eastern",
+    "North Central",
+    "Northern",
+    "North Western",
+    "Sabaragamuwa",
+    "Southern",
+    "Uva",
+    "Western"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Deduru Oya",
+    "Gal Oya",
+    "Iranamadu River",
+    "Kallaru",
+    "Kalu Ganga",
+    "Kumbukkan Oya",
+    "Maha Oya",
+    "Mahaweli River",
+    "Negombo coast",
+    "Pavadaikkallaru",
+    "Waterway to Thabbowa reservoir"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Sri Lanka sand mining",
+    "illegal sand mining Sri Lanka river",
+    "illegal sand mining Sri Lanka",
+    "sand transport permit",
+    "GSMB sand",
+    "sea sand",
+    "වැලි ගොඩදැමීම",
+    "නීති විරෝධී වැලි",
+    "மணல் அகழ்வு",
+    "சட்டவிரோத மணல்"
+  ],
+  "historicalSearches": [
+    "Sri Lanka sand mining river",
+    "illegal sand mining Sri Lanka"
+  ],
+  "focusedSearches": [
+    "Sri Lanka rivers and coast sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|சட்டவிரோத|மணல்|නීති|වැලි",
+  "scope": "Only include sources substantively about sand and gravel extraction in Sri Lanka. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under lk-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "lk-rivers"
+}

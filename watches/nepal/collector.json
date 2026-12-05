@@ -1,0 +1,92 @@
+{
+  "watch": "nepal",
+  "country": "Nepal",
+  "idPrefix": "NPL",
+  "label": "Nepal",
+  "basins": [
+    {
+      "id": "gbm",
+      "name": "Ganges–Brahmaputra–Meghna"
+    }
+  ],
+  "counties": [
+    "Koshi",
+    "Madhesh",
+    "Bagmati",
+    "Gandaki",
+    "Lumbini",
+    "Karnali",
+    "Sudurpashchim"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Aurahi River",
+    "Babai River",
+    "Bagmati River",
+    "Balan",
+    "Banke river",
+    "Bhotekoshi River",
+    "Biring River",
+    "Bishnumati River",
+    "Damuwa Khola",
+    "Dariyal stream",
+    "Dhobikhola",
+    "Gagan",
+    "Hadiya",
+    "Indrawati",
+    "Indrawati River",
+    "Jawa River",
+    "Jhirhari",
+    "Kaligandaki River",
+    "Karamjekhola",
+    "Khajura Khola",
+    "Khatti",
+    "Lalkhandehi River",
+    "Lamakhola",
+    "Marha River",
+    "Mechi River",
+    "Narayani River",
+    "Ninda",
+    "Ratu River",
+    "Rosi",
+    "Rosi River",
+    "Sharada River",
+    "Sun Kosi",
+    "Sunkoshi River",
+    "Tangting River",
+    "Timai",
+    "Trishuli River",
+    "Trisuli"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Nepal sand mining",
+    "illegal sand mining Nepal river",
+    "riverbed materials",
+    "sand mining Nepal",
+    "crusher industries",
+    "Chure exploitation",
+    "नदीजन्य पदार्थ",
+    "बालुवा उत्खनन",
+    "अवैध उत्खनन",
+    "क्रसर उद्योग"
+  ],
+  "historicalSearches": [
+    "Nepal sand mining river",
+    "riverbed materials"
+  ],
+  "focusedSearches": [
+    "Ganges–Brahmaputra–Meghna sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|अवैध|क्रसर|नदीजन्य|बालुवा",
+  "scope": "Only include sources substantively about sand and gravel extraction in Nepal. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "All of Nepal drains to the Ganges, so every record is filed under gbm.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "gbm"
+}

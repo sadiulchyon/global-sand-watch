@@ -1,0 +1,87 @@
+{
+  "watch": "malaysia",
+  "country": "Malaysia",
+  "idPrefix": "MYS",
+  "label": "Malaysia",
+  "basins": [
+    {
+      "id": "my-rivers",
+      "name": "Malaysia rivers"
+    },
+    {
+      "id": "my-coast",
+      "name": "Malaysia: sea sand and coasts"
+    }
+  ],
+  "counties": [
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Malacca",
+    "Negeri Sembilan",
+    "Pahang",
+    "Penang",
+    "Perak",
+    "Perlis",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Terengganu",
+    "Kuala Lumpur",
+    "Labuan",
+    "Putrajaya"
+  ],
+  "adminLabel": "state",
+  "rivers": [
+    "Baram River",
+    "Malacca coast",
+    "Perak coast",
+    "Perak coastal waters",
+    "Rajang River",
+    "Selangor coastal waters",
+    "Sungai Bernam",
+    "Sungai Kinabatangan",
+    "Sungai Klang",
+    "Sungai Langat",
+    "Sungai Lok Heng-Waha",
+    "Sungai Muda",
+    "Sungai Padang Terap",
+    "Sungai Pahang",
+    "Sungai Perak",
+    "Sungai Rembau",
+    "Sungai Selangor",
+    "Yan coast"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Malaysia sand mining",
+    "illegal sand mining Malaysia river",
+    "illegal sand mining",
+    "sand theft",
+    "sand smuggling",
+    "sea sand export",
+    "perlombongan pasir",
+    "curi pasir",
+    "korek pasir",
+    "eksport pasir laut"
+  ],
+  "historicalSearches": [
+    "Malaysia sand mining river",
+    "illegal sand mining"
+  ],
+  "focusedSearches": [
+    "Malaysia rivers sand mining",
+    "Malaysia: sea sand and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|curi|eksport|korek|perlombongan",
+  "scope": "Only include sources substantively about sand and gravel extraction in Malaysia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Rivers, ponds and inland sites go to my-rivers; sea sand, beaches and export items go to my-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "my-rivers"
+}

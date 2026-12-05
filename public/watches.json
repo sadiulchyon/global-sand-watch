@@ -118,6 +118,261 @@
       "archivePath": "watches/rwanda/archive.json"
     },
     {
+      "id": "india",
+      "name": "India",
+      "prefix": "IND",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "India"
+      ],
+      "basins": [
+        "gbm",
+        "indus",
+        "in-western-ghats",
+        "in-godavari-krishna",
+        "in-cauvery-south",
+        "in-mahanadi-east",
+        "in-narmada-west",
+        "irrawaddy",
+        "in-other"
+      ],
+      "defaultBasin": "in-other",
+      "languages": [
+        "English",
+        "Assamese",
+        "Bengali",
+        "Gujarati",
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Marathi",
+        "Odia",
+        "Punjabi",
+        "Tamil",
+        "Telugu"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/india/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/india/archive.json",
+      "region": "South Asia"
+    },
+    {
+      "id": "indonesia",
+      "name": "Indonesia",
+      "prefix": "IDN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Indonesia"
+      ],
+      "basins": [
+        "id-rivers",
+        "id-coast"
+      ],
+      "defaultBasin": "id-rivers",
+      "languages": [
+        "English",
+        "Indonesian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/indonesia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/indonesia/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
+      "id": "malaysia",
+      "name": "Malaysia",
+      "prefix": "MYS",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Malaysia"
+      ],
+      "basins": [
+        "my-rivers",
+        "my-coast"
+      ],
+      "defaultBasin": "my-rivers",
+      "languages": [
+        "English",
+        "Malay"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/malaysia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/malaysia/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "prefix": "SGP",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Singapore"
+      ],
+      "basins": [
+        "sg-imports"
+      ],
+      "defaultBasin": "sg-imports",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/singapore/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/singapore/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
+      "id": "nigeria",
+      "name": "Nigeria",
+      "prefix": "NGA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Nigeria"
+      ],
+      "basins": [
+        "niger",
+        "ng-lagos-coast",
+        "ng-rivers"
+      ],
+      "defaultBasin": "ng-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/nigeria/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/nigeria/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "ghana",
+      "name": "Ghana",
+      "prefix": "GHA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Ghana"
+      ],
+      "basins": [
+        "volta",
+        "gh-coast"
+      ],
+      "defaultBasin": "volta",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/ghana/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/ghana/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "sri-lanka",
+      "name": "Sri Lanka",
+      "prefix": "LKA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Sri Lanka"
+      ],
+      "basins": [
+        "lk-rivers"
+      ],
+      "defaultBasin": "lk-rivers",
+      "languages": [
+        "English",
+        "Sinhala",
+        "Tamil"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/sri-lanka/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/sri-lanka/archive.json",
+      "region": "South Asia"
+    },
+    {
+      "id": "nepal",
+      "name": "Nepal",
+      "prefix": "NPL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Nepal"
+      ],
+      "basins": [
+        "gbm"
+      ],
+      "defaultBasin": "gbm",
+      "languages": [
+        "English",
+        "Nepali"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/nepal/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/nepal/archive.json",
+      "region": "South Asia"
+    },
+    {
+      "id": "pakistan",
+      "name": "Pakistan",
+      "prefix": "PAK",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Pakistan"
+      ],
+      "basins": [
+        "indus",
+        "pk-other"
+      ],
+      "defaultBasin": "indus",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/pakistan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/pakistan/archive.json",
+      "region": "South Asia"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -222,6 +477,7 @@
         "gr-rivers",
         "huai",
         "id-rivers",
+        "in-narmada-west",
         "in-other",
         "in-western-ghats",
         "indus",
@@ -302,13 +558,15 @@
         "China"
       ],
       "covered": [
-        "Bangladesh"
+        "Bangladesh",
+        "India",
+        "Nepal"
       ],
       "pin": [
         89.5,
         24.4
       ],
-      "note": "Coverage is currently Bangladesh only, the lowest riparian. India, Nepal, Bhutan and the Tibetan upper Brahmaputra have no member watch yet."
+      "note": "Bangladesh is covered by its member watch; India and Nepal by collections hosted here. Bhutan and the Tibetan upper Brahmaputra have no coverage yet."
     },
     {
       "id": "se-bangladesh-hill-rivers",
@@ -510,6 +768,361 @@
       "note": "Rwanda-wide records, such as national policy, licensing and studies, that do not belong to a single basin."
     },
     {
+      "id": "in-godavari-krishna",
+      "name": "India: Godavari, Krishna and rivers of Andhra Pradesh and Telangana",
+      "short": "Godavari & Krishna",
+      "region": "South Asia",
+      "countries": [
+        "India"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        79.6,
+        17.3
+      ],
+      "note": "Godavari, Krishna, Tungabhadra, Bhima and Penna, across Telangana, Andhra Pradesh, inland Maharashtra and northern Karnataka."
+    },
+    {
+      "id": "in-cauvery-south",
+      "name": "India: Cauvery and Tamil Nadu rivers",
+      "short": "Cauvery & Tamil Nadu",
+      "region": "South Asia",
+      "countries": [
+        "India"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        78.7,
+        11.0
+      ],
+      "note": "Cauvery (Kaveri) and Kollidam, Palar, Thenpennai, Vaigai and Thamirabarani, in Tamil Nadu, Puducherry and southern Karnataka."
+    },
+    {
+      "id": "in-mahanadi-east",
+      "name": "India: Mahanadi and rivers of Odisha and Chhattisgarh",
+      "short": "Mahanadi & Odisha",
+      "region": "South Asia",
+      "countries": [
+        "India"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        84.4,
+        20.8
+      ],
+      "note": "Mahanadi, Brahmani, Baitarani, Subarnarekha and Rushikulya, in Odisha, Chhattisgarh and southern Jharkhand."
+    },
+    {
+      "id": "in-narmada-west",
+      "name": "India: Narmada, Tapi and rivers of Gujarat and western Rajasthan",
+      "short": "Narmada & Gujarat",
+      "region": "South Asia",
+      "countries": [
+        "India"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        74.3,
+        22.4
+      ],
+      "note": "Narmada, Tapi, Mahi, Sabarmati and Luni, in southern Madhya Pradesh, Gujarat, northern Maharashtra and western Rajasthan."
+    },
+    {
+      "id": "id-coast",
+      "name": "Indonesia: sea sand, beaches and small islands",
+      "short": "Indonesia coast",
+      "region": "Southeast Asia",
+      "countries": [
+        "Indonesia"
+      ],
+      "covered": [
+        "Indonesia"
+      ],
+      "pin": [
+        104.4,
+        0.9
+      ],
+      "note": "Seabed dredging and sea-sand exports (Riau Islands and elsewhere), beach and coastal sand mining, and reclamation fill."
+    },
+    {
+      "id": "my-coast",
+      "name": "Malaysia: sea sand and coasts",
+      "short": "Malaysia coast",
+      "region": "Southeast Asia",
+      "countries": [
+        "Malaysia"
+      ],
+      "covered": [
+        "Malaysia"
+      ],
+      "pin": [
+        103.6,
+        1.5
+      ],
+      "note": "Seabed and coastal sand dredging and sea-sand exports off Johor, Perak, Selangor, Sarawak and other states."
+    },
+    {
+      "id": "sg-imports",
+      "name": "Singapore: sand imports and reclamation",
+      "short": "Singapore",
+      "region": "Southeast Asia",
+      "countries": [
+        "Singapore"
+      ],
+      "covered": [
+        "Singapore"
+      ],
+      "pin": [
+        103.8,
+        1.3
+      ],
+      "note": "Singapore mines no river sand. Records cover its sand imports, stockpiles, sourcing rules and reclamation works."
+    },
+    {
+      "id": "ng-lagos-coast",
+      "name": "Nigeria: Lagos lagoons and coast",
+      "short": "Lagos lagoons",
+      "region": "West & Central Africa",
+      "countries": [
+        "Nigeria"
+      ],
+      "covered": [
+        "Nigeria"
+      ],
+      "pin": [
+        3.6,
+        6.5
+      ],
+      "note": "Lagos, Lekki and Badagry lagoons and creeks and the adjoining coast, dredged for building sand and land reclamation."
+    },
+    {
+      "id": "gh-coast",
+      "name": "Ghana: coast and south-western rivers",
+      "short": "Ghana coast",
+      "region": "West & Central Africa",
+      "countries": [
+        "Ghana"
+      ],
+      "covered": [
+        "Ghana"
+      ],
+      "pin": [
+        -1.3,
+        5.3
+      ],
+      "note": "Beaches and lagoons of the Ghanaian coast and the Pra, Ankobra, Tano, Densu and Ayensu rivers."
+    },
+    {
+      "id": "pk-other",
+      "name": "Pakistan: Malir, Hub and other rivers outside the Indus system",
+      "short": "Malir & Hub",
+      "region": "South Asia",
+      "countries": [
+        "Pakistan"
+      ],
+      "covered": [
+        "Pakistan"
+      ],
+      "pin": [
+        67.2,
+        25.1
+      ],
+      "note": "Malir and Lyari rivers in Karachi, the Hub and other coastal and Balochistan rivers."
+    },
+    {
+      "id": "irrawaddy",
+      "name": "Ayeyarwady (Irrawaddy)",
+      "short": "Ayeyarwady",
+      "region": "Southeast Asia",
+      "countries": [
+        "Myanmar",
+        "India",
+        "China"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        95.4,
+        19.6
+      ],
+      "note": "Ayeyarwady and Chindwin (incl. the Imphal River in Manipur) and the Yangon-area delta rivers."
+    },
+    {
+      "id": "my-rivers",
+      "name": "Malaysia rivers",
+      "short": "Malaysia rivers",
+      "region": "Southeast Asia",
+      "countries": [
+        "Malaysia"
+      ],
+      "covered": [
+        "Malaysia"
+      ],
+      "pin": [
+        102.0,
+        4.6
+      ],
+      "note": "Rivers and former mining ponds of Peninsular Malaysia (Selangor, Perak, Pahang, Kelantan, Kedah), Sabah and Sarawak."
+    },
+    {
+      "id": "id-rivers",
+      "name": "Indonesia: rivers and volcanic sand",
+      "short": "Indonesia rivers",
+      "region": "Southeast Asia",
+      "countries": [
+        "Indonesia"
+      ],
+      "covered": [
+        "Indonesia"
+      ],
+      "pin": [
+        112.0,
+        -7.6
+      ],
+      "note": "Rivers of Java, Sumatra, Kalimantan, Sulawesi, Bali and the eastern islands, many fed by volcanic sediment from Merapi, Semeru and other volcanoes."
+    },
+    {
+      "id": "indus",
+      "name": "Indus",
+      "short": "Indus",
+      "region": "South Asia",
+      "countries": [
+        "Pakistan",
+        "India",
+        "China",
+        "Afghanistan"
+      ],
+      "covered": [
+        "India",
+        "Pakistan"
+      ],
+      "pin": [
+        72.0,
+        32.5
+      ],
+      "note": "Indus system, including the Jhelum, Chenab, Ravi, Beas, Sutlej, Kabul and Swat."
+    },
+    {
+      "id": "in-western-ghats",
+      "name": "India: west-flowing rivers of the Western Ghats",
+      "short": "Western Ghats",
+      "region": "South Asia",
+      "countries": [
+        "India"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        75.9,
+        11.6
+      ],
+      "note": "Short west-flowing rivers of Kerala, coastal Karnataka, Goa and the Konkan coast of Maharashtra, with their estuaries, creeks and backwaters."
+    },
+    {
+      "id": "in-other",
+      "name": "India (national scope and other rivers)",
+      "short": "India national",
+      "region": "South Asia",
+      "countries": [
+        "India"
+      ],
+      "covered": [
+        "India"
+      ],
+      "pin": [
+        79.2,
+        23.6
+      ],
+      "note": "India-wide policy, court rulings and reporting, and rivers outside the basins listed separately."
+    },
+    {
+      "id": "lk-rivers",
+      "name": "Sri Lanka rivers and coast",
+      "short": "Sri Lanka",
+      "region": "South Asia",
+      "countries": [
+        "Sri Lanka"
+      ],
+      "covered": [
+        "Sri Lanka"
+      ],
+      "pin": [
+        80.6,
+        7.4
+      ],
+      "note": "Kelani, Maha Oya, Deduru Oya, Nilwala, Mahaweli and other rivers, the northern and eastern districts, and offshore sea sand."
+    },
+    {
+      "id": "volta",
+      "name": "Volta",
+      "short": "Volta",
+      "region": "West & Central Africa",
+      "countries": [
+        "Ghana",
+        "Burkina Faso",
+        "Togo",
+        "Benin",
+        "Ivory Coast",
+        "Mali"
+      ],
+      "covered": [
+        "Ghana"
+      ],
+      "pin": [
+        -0.9,
+        9.4
+      ],
+      "note": "Volta Lake and the White and Black Volta."
+    },
+    {
+      "id": "niger",
+      "name": "Niger",
+      "short": "Niger",
+      "region": "West & Central Africa",
+      "countries": [
+        "Mali",
+        "Guinea",
+        "Niger",
+        "Nigeria",
+        "Benin"
+      ],
+      "covered": [
+        "Nigeria"
+      ],
+      "pin": [
+        -7.9,
+        12.6
+      ],
+      "note": "Niger River, including the Bamako reach."
+    },
+    {
+      "id": "ng-rivers",
+      "name": "Nigeria rivers",
+      "short": "Nigeria",
+      "region": "West & Central Africa",
+      "countries": [
+        "Nigeria"
+      ],
+      "covered": [
+        "Nigeria"
+      ],
+      "pin": [
+        7.4,
+        8.6
+      ],
+      "note": "Rivers and streams across Nigeria, from Niger State to the Niger Delta."
+    },
+    {
       "id": "yangtze",
       "name": "Yangtze (Chang Jiang)",
       "short": "Yangtze",
@@ -692,27 +1305,6 @@
       "note": "Estuaries of south-west Cambodia dredged mainly for export sand; outside the Mekong system."
     },
     {
-      "id": "irrawaddy",
-      "name": "Ayeyarwady (Irrawaddy)",
-      "short": "Ayeyarwady",
-      "region": "Southeast Asia",
-      "countries": [
-        "Myanmar",
-        "India",
-        "China"
-      ],
-      "covered": [
-        "Myanmar",
-        "India"
-      ],
-      "pin": [
-        95.4,
-        19.6
-      ],
-      "layer": "literature",
-      "note": "Ayeyarwady and Chindwin (incl. the Imphal River in Manipur) and the Yangon-area delta rivers."
-    },
-    {
       "id": "salween",
       "name": "Salween (Thanlwin)",
       "short": "Salween",
@@ -752,42 +1344,6 @@
       "note": "Chao Phraya and Ping rivers."
     },
     {
-      "id": "my-rivers",
-      "name": "Malaysia rivers",
-      "short": "Malaysia",
-      "region": "Southeast Asia",
-      "countries": [
-        "Malaysia"
-      ],
-      "covered": [
-        "Malaysia"
-      ],
-      "pin": [
-        102.0,
-        4.6
-      ],
-      "layer": "literature",
-      "note": "Rivers and former mining lakes of Peninsular Malaysia (Selangor, Perak, Pahang, Kelantan)."
-    },
-    {
-      "id": "id-rivers",
-      "name": "Indonesia rivers",
-      "short": "Indonesia",
-      "region": "Southeast Asia",
-      "countries": [
-        "Indonesia"
-      ],
-      "covered": [
-        "Indonesia"
-      ],
-      "pin": [
-        112.0,
-        -7.6
-      ],
-      "layer": "literature",
-      "note": "Rivers of Java, Sulawesi, Sumatra and Bali, many fed by volcanic sediment."
-    },
-    {
       "id": "sea-regional",
       "name": "Southeast Asia (regional scope)",
       "short": "SE Asia regional",
@@ -819,82 +1375,6 @@
       ],
       "layer": "literature",
       "note": "Region-wide studies, including the sand trade to Singapore."
-    },
-    {
-      "id": "indus",
-      "name": "Indus",
-      "short": "Indus",
-      "region": "South Asia",
-      "countries": [
-        "Pakistan",
-        "India",
-        "China",
-        "Afghanistan"
-      ],
-      "covered": [
-        "Pakistan",
-        "India"
-      ],
-      "pin": [
-        72.0,
-        32.5
-      ],
-      "layer": "literature",
-      "note": "Indus system, including the Jhelum, Beas and Kabul–Swat tributaries."
-    },
-    {
-      "id": "in-western-ghats",
-      "name": "India: west-flowing rivers of Kerala and coastal Karnataka",
-      "short": "Kerala & Karnataka",
-      "region": "South Asia",
-      "countries": [
-        "India"
-      ],
-      "covered": [
-        "India"
-      ],
-      "pin": [
-        76.4,
-        10.0
-      ],
-      "layer": "literature",
-      "note": "Short Western Ghats rivers, the Vembanad lake catchment and associated estuaries."
-    },
-    {
-      "id": "in-other",
-      "name": "India (other rivers and national scope)",
-      "short": "India other",
-      "region": "South Asia",
-      "countries": [
-        "India"
-      ],
-      "covered": [
-        "India"
-      ],
-      "pin": [
-        78.8,
-        19.5
-      ],
-      "layer": "literature",
-      "note": "Peninsular and Rajasthan rivers, and studies covering several Indian basins or the whole country."
-    },
-    {
-      "id": "lk-rivers",
-      "name": "Sri Lanka rivers",
-      "short": "Sri Lanka",
-      "region": "South Asia",
-      "countries": [
-        "Sri Lanka"
-      ],
-      "covered": [
-        "Sri Lanka"
-      ],
-      "pin": [
-        80.6,
-        7.4
-      ],
-      "layer": "literature",
-      "note": "Kelani, Nilwala, Maha Oya, Deduru Oya, Mahaweli and other Sri Lankan rivers."
     },
     {
       "id": "ir-rivers",
@@ -1255,70 +1735,6 @@
       ],
       "layer": "literature",
       "note": "Studies from rivers across South America."
-    },
-    {
-      "id": "volta",
-      "name": "Volta",
-      "short": "Volta",
-      "region": "West & Central Africa",
-      "countries": [
-        "Ghana",
-        "Burkina Faso",
-        "Togo",
-        "Benin",
-        "Ivory Coast",
-        "Mali"
-      ],
-      "covered": [
-        "Ghana"
-      ],
-      "pin": [
-        -0.9,
-        9.4
-      ],
-      "layer": "literature",
-      "note": "Volta Lake and the White and Black Volta."
-    },
-    {
-      "id": "niger",
-      "name": "Niger",
-      "short": "Niger",
-      "region": "West & Central Africa",
-      "countries": [
-        "Mali",
-        "Guinea",
-        "Niger",
-        "Nigeria",
-        "Benin"
-      ],
-      "covered": [
-        "Mali",
-        "Nigeria"
-      ],
-      "pin": [
-        -7.9,
-        12.6
-      ],
-      "layer": "literature",
-      "note": "Niger River, including the Bamako reach."
-    },
-    {
-      "id": "ng-rivers",
-      "name": "Nigeria rivers",
-      "short": "Nigeria",
-      "region": "West & Central Africa",
-      "countries": [
-        "Nigeria"
-      ],
-      "covered": [
-        "Nigeria"
-      ],
-      "pin": [
-        7.4,
-        8.6
-      ],
-      "layer": "literature",
-      "note": "Rivers and streams across Nigeria, from Niger State to the Niger Delta."
     },
     {
       "id": "bj-rivers",

@@ -1,0 +1,106 @@
+{
+  "watch": "nigeria",
+  "country": "Nigeria",
+  "idPrefix": "NGA",
+  "label": "Nigeria",
+  "basins": [
+    {
+      "id": "niger",
+      "name": "Niger"
+    },
+    {
+      "id": "ng-lagos-coast",
+      "name": "Nigeria: Lagos lagoons and coast"
+    },
+    {
+      "id": "ng-rivers",
+      "name": "Nigeria rivers"
+    }
+  ],
+  "counties": [
+    "Abia",
+    "Adamawa",
+    "Akwa Ibom",
+    "Anambra",
+    "Bauchi",
+    "Bayelsa",
+    "Benue",
+    "Borno",
+    "Cross River",
+    "Delta",
+    "Ebonyi",
+    "Edo",
+    "Ekiti",
+    "Enugu",
+    "Gombe",
+    "Imo",
+    "Jigawa",
+    "Kaduna",
+    "Kano",
+    "Katsina",
+    "Kebbi",
+    "Kogi",
+    "Kwara",
+    "Lagos",
+    "Nasarawa",
+    "Niger",
+    "Ogun",
+    "Ondo",
+    "Osun",
+    "Oyo",
+    "Plateau",
+    "Rivers",
+    "Sokoto",
+    "Taraba",
+    "Yobe",
+    "Zamfara",
+    "Federal Capital Territory"
+  ],
+  "adminLabel": "state",
+  "rivers": [
+    "Abalamabie/Inia-Shiri Creek",
+    "Badagry coast",
+    "Bonny River",
+    "Bonny creeks",
+    "Calabar River",
+    "Delta inland waterways",
+    "Lagos Lagoon",
+    "Lagos shoreline and lagoons",
+    "Lagos waterways",
+    "Obiaja River",
+    "Omambala (Anambra) River",
+    "River Niger",
+    "Tamburawa River",
+    "Tumburawa River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Nigeria sand mining",
+    "illegal sand mining Nigeria river",
+    "illegal dredging",
+    "sand dredging Lagos",
+    "illegal sand mining",
+    "sand filling",
+    "sand miners"
+  ],
+  "historicalSearches": [
+    "Nigeria sand mining river",
+    "illegal dredging"
+  ],
+  "focusedSearches": [
+    "Niger sand mining",
+    "Nigeria: Lagos lagoons and coast sand mining",
+    "Nigeria rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Nigeria. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Niger and Benue go to niger; Lagos, Lekki and Badagry lagoons and the Lagos coast go to ng-lagos-coast; other rivers and national items go to ng-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ng-rivers"
+}

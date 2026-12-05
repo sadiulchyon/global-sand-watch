@@ -1,0 +1,59 @@
+{
+  "watch": "pakistan",
+  "country": "Pakistan",
+  "idPrefix": "PAK",
+  "label": "Pakistan",
+  "basins": [
+    {
+      "id": "indus",
+      "name": "Indus"
+    },
+    {
+      "id": "pk-other",
+      "name": "Pakistan: Malir, Hub and other rivers outside the Indus system"
+    }
+  ],
+  "counties": [
+    "Punjab",
+    "Sindh",
+    "Khyber Pakhtunkhwa",
+    "Balochistan",
+    "Islamabad Capital Territory",
+    "Gilgit-Baltistan",
+    "Azad Jammu and Kashmir"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Malir River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Pakistan sand mining",
+    "illegal sand mining Pakistan river",
+    "sand and gravel lifting",
+    "illegal excavation of sand",
+    "riverbed mining",
+    "Malir river sand",
+    "ریت بجری",
+    "غیر قانونی کھدائی"
+  ],
+  "historicalSearches": [
+    "Pakistan sand mining river",
+    "sand and gravel lifting"
+  ],
+  "focusedSearches": [
+    "Indus sand mining",
+    "Pakistan: Malir, Hub and other rivers outside the Indus system sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|ریت|غیر",
+  "scope": "Only include sources substantively about sand and gravel extraction in Pakistan. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Indus tributaries (Kabul, Swat, Jhelum, Chenab, Ravi, Sutlej, Soan) and national items go to indus; the Malir, Lyari, Hub and other rivers outside the Indus system go to pk-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "indus"
+}

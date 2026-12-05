@@ -1,0 +1,48 @@
+{
+  "watch": "singapore",
+  "country": "Singapore",
+  "idPrefix": "SGP",
+  "label": "Singapore",
+  "basins": [
+    {
+      "id": "sg-imports",
+      "name": "Singapore: sand imports and reclamation"
+    }
+  ],
+  "counties": [],
+  "adminLabel": "area",
+  "rivers": [
+    "Irrawaddy",
+    "Koh Kong coast",
+    "Mekong",
+    "Salween",
+    "Strait of Singapore",
+    "Trapeang Rung River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Singapore sand mining",
+    "illegal sand mining Singapore river",
+    "Singapore sand imports",
+    "sand export ban Singapore",
+    "land reclamation sand"
+  ],
+  "historicalSearches": [
+    "Singapore sand mining river",
+    "Singapore sand imports"
+  ],
+  "focusedSearches": [
+    "Singapore: sand imports and reclamation sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Singapore. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under sg-imports.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "sg-imports"
+}

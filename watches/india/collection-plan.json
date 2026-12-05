@@ -1,0 +1,207 @@
+{
+ "watch": "india",
+ "name": "India",
+ "status": "Seed collection: 147 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "IND",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "English",
+  "Hindi",
+  "Malayalam",
+  "Tamil",
+  "Telugu",
+  "Kannada",
+  "Marathi",
+  "Gujarati",
+  "Odia",
+  "Bengali",
+  "Punjabi",
+  "Assamese"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "gbm",
+   "name": "Ganges–Brahmaputra–Meghna"
+  },
+  {
+   "id": "indus",
+   "name": "Indus"
+  },
+  {
+   "id": "in-western-ghats",
+   "name": "India: west-flowing rivers of the Western Ghats"
+  },
+  {
+   "id": "in-godavari-krishna",
+   "name": "India: Godavari, Krishna and rivers of Andhra Pradesh and Telangana"
+  },
+  {
+   "id": "in-cauvery-south",
+   "name": "India: Cauvery and Tamil Nadu rivers"
+  },
+  {
+   "id": "in-mahanadi-east",
+   "name": "India: Mahanadi and rivers of Odisha and Chhattisgarh"
+  },
+  {
+   "id": "in-narmada-west",
+   "name": "India: Narmada, Tapi and rivers of Gujarat and western Rajasthan"
+  },
+  {
+   "id": "irrawaddy",
+   "name": "Ayeyarwady (Irrawaddy)"
+  },
+  {
+   "id": "in-other",
+   "name": "India (national scope and other rivers)"
+  }
+ ],
+ "basinAssignment": "File by the named river. Ganga, Yamuna and Brahmaputra systems go to gbm; Punjab, Himachal Pradesh and Jammu and Kashmir rivers to indus; Kerala, coastal Karnataka, Goa and Konkan rivers to in-western-ghats; national items to in-other.",
+ "searchTerms": {
+  "English": [
+   "illegal sand mining",
+   "sand mafia",
+   "sand ghat auction",
+   "sand reach",
+   "riverbed mining",
+   "NGT sand mining"
+  ],
+  "Hindi": [
+   "रेत खनन",
+   "अवैध बालू खनन",
+   "बालू माफिया",
+   "रेत माफिया",
+   "बजरी माफिया"
+  ],
+  "Malayalam": [
+   "മണൽ ഖനനം",
+   "മണൽ കടത്ത്"
+  ],
+  "Tamil": [
+   "மணல் கொள்ளை",
+   "மணல் குவாரி"
+  ],
+  "Telugu": [
+   "ఇసుక మాఫియా",
+   "ఇసుక అక్రమ రవాణా"
+  ],
+  "Kannada": [
+   "ಅಕ್ರಮ ಮರಳು",
+   "ಮರಳು ಗಣಿಗಾರಿಕೆ"
+  ],
+  "Marathi": [
+   "वाळू उपसा",
+   "वाळू माफिया"
+  ],
+  "Bengali": [
+   "বালি মাফিয়া",
+   "বালি পাচার"
+  ],
+  "Punjabi": [
+   "ਨਾਜਾਇਜ਼ ਮਾਈਨਿੰਗ"
+  ]
+ },
+ "sources": [
+  {
+   "name": "The Hindu",
+   "kind": "News"
+  },
+  {
+   "name": "The Times of India",
+   "kind": "News"
+  },
+  {
+   "name": "The Indian Express",
+   "kind": "News"
+  },
+  {
+   "name": "Hindustan Times",
+   "kind": "News"
+  },
+  {
+   "name": "The Tribune",
+   "kind": "News"
+  },
+  {
+   "name": "Down To Earth",
+   "kind": "News"
+  },
+  {
+   "name": "Mongabay-India",
+   "kind": "News"
+  },
+  {
+   "name": "Scroll",
+   "kind": "News"
+  },
+  {
+   "name": "The Wire",
+   "kind": "News"
+  },
+  {
+   "name": "The News Minute",
+   "kind": "News"
+  },
+  {
+   "name": "Deccan Herald",
+   "kind": "News"
+  },
+  {
+   "name": "SANDRP",
+   "kind": "News"
+  },
+  {
+   "name": "LiveLaw",
+   "kind": "News"
+  },
+  {
+   "name": "Dainik Bhaskar",
+   "kind": "News"
+  },
+  {
+   "name": "Dainik Jagran",
+   "kind": "News"
+  },
+  {
+   "name": "Amar Ujala",
+   "kind": "News"
+  },
+  {
+   "name": "Mathrubhumi",
+   "kind": "News"
+  },
+  {
+   "name": "Dinamani",
+   "kind": "News"
+  },
+  {
+   "name": "Eenadu",
+   "kind": "News"
+  },
+  {
+   "name": "Prajavani",
+   "kind": "News"
+  },
+  {
+   "name": "Loksatta",
+   "kind": "News"
+  },
+  {
+   "name": "Anandabazar Patrika",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}
