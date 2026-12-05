@@ -1,0 +1,66 @@
+{
+  "watch": "jamaica",
+  "country": "Jamaica",
+  "idPrefix": "JAM",
+  "label": "Jamaica",
+  "basins": [
+    {
+      "id": "jm-rivers",
+      "name": "Jamaica rivers and beaches"
+    }
+  ],
+  "counties": [
+    "Clarendon",
+    "Hanover",
+    "Kingston",
+    "Manchester",
+    "Portland",
+    "St Andrew",
+    "St Ann",
+    "St Catherine",
+    "St Elizabeth",
+    "St James",
+    "St Mary",
+    "St Thomas",
+    "Trelawny",
+    "Westmoreland"
+  ],
+  "adminLabel": "parish",
+  "rivers": [
+    "Great Bay",
+    "Hope River",
+    "Rio Grande",
+    "Rio Minho",
+    "Swift River",
+    "Wag Water River",
+    "Winnifred Beach",
+    "Yallahs River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Jamaica sand mining",
+    "illegal sand mining Jamaica river",
+    "illegal sand mining",
+    "illegal quarrying river",
+    "sand mining Yallahs",
+    "sand stolen beach Coral Spring"
+  ],
+  "historicalSearches": [
+    "Jamaica sand mining river",
+    "illegal sand mining"
+  ],
+  "focusedSearches": [
+    "Jamaica rivers and beaches sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Jamaica. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under jm-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "jm-rivers"
+}

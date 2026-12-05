@@ -1,0 +1,82 @@
+{
+ "watch": "mexico",
+ "name": "Mexico",
+ "status": "Seed collection: 21 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "MEX",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "Spanish",
+  "English"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "mx-rivers",
+   "name": "Mexico rivers and coasts"
+  }
+ ],
+ "basinAssignment": "File every record under mx-rivers.",
+ "searchTerms": {
+  "Spanish": [
+   "extracción de material pétreo río",
+   "saqueo de arena río",
+   "extracción ilegal de arena",
+   "bancos de arena Conagua",
+   "saqueo de material pétreo"
+  ]
+ },
+ "sources": [
+  {
+   "name": "El Universal",
+   "kind": "News"
+  },
+  {
+   "name": "La Jornada",
+   "kind": "News"
+  },
+  {
+   "name": "Milenio",
+   "kind": "News"
+  },
+  {
+   "name": "Reforma",
+   "kind": "News"
+  },
+  {
+   "name": "Proceso",
+   "kind": "News"
+  },
+  {
+   "name": "Animal Político",
+   "kind": "News"
+  },
+  {
+   "name": "El Sol de México",
+   "kind": "News"
+  },
+  {
+   "name": "Mongabay Latam",
+   "kind": "News"
+  },
+  {
+   "name": "Conagua",
+   "kind": "News"
+  },
+  {
+   "name": "Profepa",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}

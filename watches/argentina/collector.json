@@ -1,0 +1,59 @@
+{
+  "watch": "argentina",
+  "country": "Argentina",
+  "idPrefix": "ARG",
+  "label": "Argentina",
+  "basins": [
+    {
+      "id": "ar-rivers",
+      "name": "Argentina rivers"
+    }
+  ],
+  "counties": [
+    "Córdoba",
+    "Entre Ríos",
+    "Mendoza",
+    "Santa Fe",
+    "Tucumán"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Arroyo Los Chañares",
+    "Arroyo Los Pozos",
+    "Río Cruz del Eje",
+    "Río Diamante",
+    "Río Gualeguay",
+    "Río Muerto",
+    "Río Panaholma",
+    "Río Uruguay",
+    "Río Xanaes",
+    "Río de los Sauces"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Argentina sand mining",
+    "illegal sand mining Argentina river",
+    "extracción de áridos río",
+    "extracción ilegal de arena",
+    "areneras río Paraná",
+    "canteras de áridos río"
+  ],
+  "historicalSearches": [
+    "Argentina sand mining river",
+    "extracción de áridos río"
+  ],
+  "focusedSearches": [
+    "Argentina rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|areneras|canteras|extracción",
+  "scope": "Only include sources substantively about sand and gravel extraction in Argentina. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under ar-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ar-rivers"
+}

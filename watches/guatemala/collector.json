@@ -1,0 +1,49 @@
+{
+  "watch": "guatemala",
+  "country": "Guatemala",
+  "idPrefix": "GTM",
+  "label": "Guatemala",
+  "basins": [
+    {
+      "id": "gt-rivers",
+      "name": "Guatemala rivers"
+    }
+  ],
+  "counties": [
+    "Guatemala"
+  ],
+  "adminLabel": "department",
+  "rivers": [
+    "Chinautla river",
+    "Las Vacas river",
+    "Motagua river",
+    "Saljá river",
+    "Tzaljá river"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Guatemala sand mining",
+    "illegal sand mining Guatemala river",
+    "extracción de arena río",
+    "areneras",
+    "extracción ilegal de arena y piedrín"
+  ],
+  "historicalSearches": [
+    "Guatemala sand mining river",
+    "extracción de arena río"
+  ],
+  "focusedSearches": [
+    "Guatemala rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|areneras|extracción",
+  "scope": "Only include sources substantively about sand and gravel extraction in Guatemala. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under gt-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "gt-rivers"
+}

@@ -1,0 +1,61 @@
+{
+  "watch": "peru",
+  "country": "Peru",
+  "idPrefix": "PER",
+  "label": "Peru",
+  "basins": [
+    {
+      "id": "pe-rivers",
+      "name": "Peru rivers"
+    }
+  ],
+  "counties": [
+    "Amazonas",
+    "Cusco",
+    "Junín",
+    "Lima",
+    "Loreto",
+    "Piura",
+    "Puno",
+    "Tacna"
+  ],
+  "adminLabel": "department",
+  "rivers": [
+    "Calvas",
+    "Chillón",
+    "Coata",
+    "Mantaro",
+    "Nanay",
+    "Quebrada San Francisco",
+    "Río Seco",
+    "Utcubamba",
+    "Vilcanota"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Peru sand mining",
+    "illegal sand mining Peru river",
+    "extracción de agregados río",
+    "extracción ilegal de material de acarreo",
+    "extracción ilegal de arena río",
+    "canteras ilegales río"
+  ],
+  "historicalSearches": [
+    "Peru sand mining river",
+    "extracción de agregados río"
+  ],
+  "focusedSearches": [
+    "Peru rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|canteras|extracción",
+  "scope": "Only include sources substantively about sand and gravel extraction in Peru. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under pe-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "pe-rivers"
+}

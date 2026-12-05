@@ -1,0 +1,54 @@
+{
+  "watch": "ecuador",
+  "country": "Ecuador",
+  "idPrefix": "ECU",
+  "label": "Ecuador",
+  "basins": [
+    {
+      "id": "ec-rivers",
+      "name": "Ecuador rivers"
+    }
+  ],
+  "counties": [
+    "Azuay",
+    "Los Ríos",
+    "Manabí",
+    "Napo",
+    "Pastaza"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Playa Los Esteros",
+    "Playa de Puerto Cayo",
+    "Río Arajuno",
+    "Río Napo",
+    "Río Paute",
+    "Río Quevedo"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Ecuador sand mining",
+    "illegal sand mining Ecuador river",
+    "extracción de material pétreo río",
+    "minería de áridos y pétreos",
+    "extracción ilegal de arena"
+  ],
+  "historicalSearches": [
+    "Ecuador sand mining river",
+    "extracción de material pétreo río"
+  ],
+  "focusedSearches": [
+    "Ecuador rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extracción|minería",
+  "scope": "Only include sources substantively about sand and gravel extraction in Ecuador. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under ec-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ec-rivers"
+}

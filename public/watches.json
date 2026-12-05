@@ -769,6 +769,233 @@
       "region": "Europe"
     },
     {
+      "id": "argentina",
+      "name": "Argentina",
+      "prefix": "ARG",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Argentina"
+      ],
+      "basins": [
+        "ar-rivers"
+      ],
+      "defaultBasin": "ar-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/argentina/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/argentina/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "chile",
+      "name": "Chile",
+      "prefix": "CHL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Chile"
+      ],
+      "basins": [
+        "cl-rivers"
+      ],
+      "defaultBasin": "cl-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/chile/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/chile/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "colombia",
+      "name": "Colombia",
+      "prefix": "COL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Colombia"
+      ],
+      "basins": [
+        "co-rivers"
+      ],
+      "defaultBasin": "co-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/colombia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/colombia/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "ecuador",
+      "name": "Ecuador",
+      "prefix": "ECU",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Ecuador"
+      ],
+      "basins": [
+        "ec-rivers"
+      ],
+      "defaultBasin": "ec-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/ecuador/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/ecuador/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "peru",
+      "name": "Peru",
+      "prefix": "PER",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Peru"
+      ],
+      "basins": [
+        "pe-rivers"
+      ],
+      "defaultBasin": "pe-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/peru/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/peru/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "mexico",
+      "name": "Mexico",
+      "prefix": "MEX",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Mexico"
+      ],
+      "basins": [
+        "mx-rivers"
+      ],
+      "defaultBasin": "mx-rivers",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/mexico/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/mexico/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "guatemala",
+      "name": "Guatemala",
+      "prefix": "GTM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Guatemala"
+      ],
+      "basins": [
+        "gt-rivers"
+      ],
+      "defaultBasin": "gt-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/guatemala/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/guatemala/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "costa-rica",
+      "name": "Costa Rica",
+      "prefix": "CRI",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Costa Rica"
+      ],
+      "basins": [
+        "cr-rivers"
+      ],
+      "defaultBasin": "cr-rivers",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/costa-rica/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/costa-rica/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "jamaica",
+      "name": "Jamaica",
+      "prefix": "JAM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Jamaica"
+      ],
+      "basins": [
+        "jm-rivers"
+      ],
+      "defaultBasin": "jm-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/jamaica/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/jamaica/archive.json",
+      "region": "Americas"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -2015,6 +2242,159 @@
         39.4
       ],
       "note": "Douro, Tagus, Mondego and other rivers and their estuaries (\"extração de inertes\"), and coastal sand."
+    },
+    {
+      "id": "ar-rivers",
+      "name": "Argentina rivers",
+      "short": "Argentina",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Argentina"
+      ],
+      "covered": [
+        "Argentina"
+      ],
+      "pin": [
+        -60.3,
+        -32.9
+      ],
+      "note": "Paraná and Uruguay rivers and the Paraná Delta, and the rivers of Córdoba, Mendoza, Patagonia and the north-west."
+    },
+    {
+      "id": "cl-rivers",
+      "name": "Chile rivers",
+      "short": "Chile",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Chile"
+      ],
+      "covered": [
+        "Chile"
+      ],
+      "pin": [
+        -70.9,
+        -33.7
+      ],
+      "note": "Aggregate (\"áridos\") extraction on the Maipo, Aconcagua, Cachapoal, Maule, Ñuble, Biobío and other rivers."
+    },
+    {
+      "id": "co-rivers",
+      "name": "Colombia rivers and coasts",
+      "short": "Colombia",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Colombia"
+      ],
+      "covered": [
+        "Colombia"
+      ],
+      "pin": [
+        -74.8,
+        5.5
+      ],
+      "note": "Riverbed material (\"material de arrastre\") from the Magdalena, Cauca and other rivers, and beach sand."
+    },
+    {
+      "id": "ec-rivers",
+      "name": "Ecuador rivers",
+      "short": "Ecuador",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Ecuador"
+      ],
+      "covered": [
+        "Ecuador"
+      ],
+      "pin": [
+        -78.6,
+        -1.5
+      ],
+      "note": "Stone and sand (\"material pétreo\") extraction from Andean, coastal and Amazonian rivers."
+    },
+    {
+      "id": "pe-rivers",
+      "name": "Peru rivers",
+      "short": "Peru",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Peru"
+      ],
+      "covered": [
+        "Peru"
+      ],
+      "pin": [
+        -76.6,
+        -11.5
+      ],
+      "note": "Aggregate extraction on the Rímac, Chillón, Lurín and other coastal, Andean and Amazonian rivers."
+    },
+    {
+      "id": "mx-rivers",
+      "name": "Mexico rivers and coasts",
+      "short": "Mexico",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Mexico"
+      ],
+      "covered": [
+        "Mexico"
+      ],
+      "pin": [
+        -100.0,
+        20.5
+      ],
+      "note": "Sand and stone (\"material pétreo\") extraction from federal riverbeds, and beach and dune sand."
+    },
+    {
+      "id": "gt-rivers",
+      "name": "Guatemala rivers",
+      "short": "Guatemala",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Guatemala"
+      ],
+      "covered": [
+        "Guatemala"
+      ],
+      "pin": [
+        -90.5,
+        14.9
+      ],
+      "note": "Sand and gravel extraction on the Motagua, Samalá, Villalobos and other rivers."
+    },
+    {
+      "id": "cr-rivers",
+      "name": "Costa Rica rivers",
+      "short": "Costa Rica",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Costa Rica"
+      ],
+      "covered": [
+        "Costa Rica"
+      ],
+      "pin": [
+        -84.1,
+        10.0
+      ],
+      "note": "Riverbed concessions and illegal extraction on the Tárcoles, Reventazón, Térraba, Sixaola and other rivers."
+    },
+    {
+      "id": "jm-rivers",
+      "name": "Jamaica rivers and beaches",
+      "short": "Jamaica",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Jamaica"
+      ],
+      "covered": [
+        "Jamaica"
+      ],
+      "pin": [
+        -77.3,
+        18.1
+      ],
+      "note": "Quarrying on the Yallahs, Rio Minho, Rio Cobre and other rivers, and beach sand theft."
     },
     {
       "id": "jp-rivers",

@@ -1,0 +1,67 @@
+{
+  "watch": "costa-rica",
+  "country": "Costa Rica",
+  "idPrefix": "CRI",
+  "label": "Costa Rica",
+  "basins": [
+    {
+      "id": "cr-rivers",
+      "name": "Costa Rica rivers"
+    }
+  ],
+  "counties": [
+    "Alajuela",
+    "Cartago",
+    "Guanacaste",
+    "Heredia",
+    "Limón",
+    "Puntarenas",
+    "San José"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Abangares river",
+    "Ario river",
+    "Arío river",
+    "Chirripó (Matina) river",
+    "Chirripó (Sucio) river",
+    "Chirripó river",
+    "Guacimal river",
+    "La Estrella river",
+    "Lagarto river",
+    "Reventazón river",
+    "Río Brasil",
+    "Río Frío",
+    "Río Tigre",
+    "Sucio river",
+    "Tempisque river",
+    "Toro Amarillo river"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Costa Rica sand mining",
+    "illegal sand mining Costa Rica river",
+    "extracción de materiales de ríos",
+    "extracción ilegal de material río",
+    "concesión cauce de dominio público",
+    "tajos y quebradores río"
+  ],
+  "historicalSearches": [
+    "Costa Rica sand mining river",
+    "extracción de materiales de ríos"
+  ],
+  "focusedSearches": [
+    "Costa Rica rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|concesión|extracción|tajos",
+  "scope": "Only include sources substantively about sand and gravel extraction in Costa Rica. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under cr-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "cr-rivers"
+}
