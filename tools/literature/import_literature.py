@@ -224,6 +224,13 @@ for r in records:
     if k in hosted_urls or kd in hosted_urls: problems.append(('in-hosted-watch', r['url'])); continue
     if kd in seen or k in seen:
         first = seen.get(kd) or seen.get(k)
+        if r.get('frameworkSource') == 'review table' and first.get('frameworkSource') != 'review table':
+            # the same work is also a coded entry of the review's table: keep the review's coding
+            for f in ('stages', 'domains', 'frameworkSource', 'reported', 'compoundDrivers'):
+                if f in r: first[f] = r[f]
+                else: first.pop(f, None)
+            first['evidenceBase'] = r['evidenceBase'] + [e for e in first['evidenceBase'] if e not in r['evidenceBase']]
+            if r['category'] == 'Research': first['category'] = 'Research'
         for e in r['evidenceBase']:
             if e not in first['evidenceBase']: first['evidenceBase'].append(e)
         continue

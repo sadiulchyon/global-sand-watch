@@ -23458,8 +23458,8 @@
       "doi": "",
       "evidenceUrl": "",
       "evidenceBase": [
-        "UNEP 2019 references",
-        "RoG review table, entry 144"
+        "RoG review table, entry 144",
+        "UNEP 2019 references"
       ],
       "review": "Owner review pending",
       "reviewDetail": "Cited in UNEP 2019 report reference list. An AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import.",
@@ -23468,7 +23468,16 @@
         "15 adverse consequences of sand mining. They include the depletion of groundwater;",
         "In Kerala, there has been a significant increase in sand mining since the",
         "beginning of the 1990s following a boom in the construction"
-      ]
+      ],
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Ecological",
+        "Socio-economic"
+      ],
+      "frameworkSource": "review table"
     },
     {
       "id": "LIT-0440",
@@ -26609,7 +26618,7 @@
         "global material use",
         "governance"
       ],
-      "summary": "This Science perspective by Torres and colleagues argues that sand is, in most regions, a common-pool resource that is hard to regulate and therefore prone to overexploitation. Citing earlier estimates, the authors note that sand and gravel made up the largest share of primary materials used in buildings and transport infrastructure, 79% or 28.6 gigatons a year in 2010, more than fossil fuels or biomass. They state that even where sand mining is regulated it is often accompanied by illegal extraction and trade, and they describe sand scarcity as an emerging issue with sociopolitical, economic and environmental implications.",
+      "summary": "This Science perspective by Torres and colleagues argues that sand is, in most regions, a common-pool resource that is hard to regulate and therefore prone to overexploitation. Citing earlier estimates, the authors note that sand and gravel made up the largest share of primary materials used in buildings and transport infrastructure, 79% or 28.6 gigatons a year in 2010, more than fossil fuels or biomass. They state that regulated sand mining is still often accompanied by illegal extraction and trade, and they describe sand scarcity as an emerging issue with sociopolitical, economic and environmental implications.",
       "hasLocalSummary": false,
       "limitations": "Only the opening paragraph reproduced in a university repository record was read; the piece is a short perspective that cites others' estimates and presents no new data.",
       "url": "https://doi.org/10.1126/science.aao0503",
@@ -27448,7 +27457,7 @@
         "hydraulic jumps",
         "infrastructure damage"
       ],
-      "summary": "Abbasov and Yahyayev examined how sand and gravel extraction and dam construction have deformed the channel of the Goychay River, a high-gradient river in Azerbaijan. They combined satellite images with energy and mass conservation equations. The study reports that excavation pits create hydraulic jumps along the bed that raise the flow's capacity to scour, and that regulated releases carry little sediment, so the water erodes the bed below the dams. The authors link the resulting deepening of the channel to the collapse of bankside buildings and hydraulic structures.",
+      "summary": "Abbasov and Yahyayev examined how sand and gravel extraction and dam construction have deformed the bed of the Goychay, a high-gradient river in Azerbaijan. They combined satellite images with energy and mass conservation equations. The study reports that excavation pits create hydraulic jumps along the bed that raise the flow's capacity to scour, and that regulated releases carry little sediment, so the water erodes the bed below the dams. The authors link the resulting deepening of the channel to the collapse of bankside buildings and hydraulic structures.",
       "hasLocalSummary": false,
       "limitations": "Only the abstract was read; it gives no measured erosion depths, extraction volumes or dates, so the size of the effect cannot be judged from it.",
       "url": "https://doi.org/10.1007/s40899-024-01075-6",
@@ -27606,7 +27615,7 @@
         "estuary",
         "natural variability"
       ],
-      "summary": "Schoellhamer compared the effect of dredging and dredged-material disposal with that of natural estuarine processes on suspended sediment concentration in San Pablo Bay, California. He analysed twelve multi-week periods of mid-depth and near-bottom records taken every 15 min at Point San Pablo, which lies within a tidal excursion of a disposal site, and correlated them with dredging volume and with hydrodynamic and weather variables. The study found that wind-wave resuspension had the largest effect, and that natural processes controlled concentrations at the site even while dredging operations were under way.",
+      "summary": "Schoellhamer compared how strongly dredging and the disposal of dredged material, on one hand, and natural processes in the estuary, on the other, affect suspended sediment concentration in San Pablo Bay, California. He analysed twelve multi-week sets of records from mid-depth and near the bed, taken every 15 min at Point San Pablo, which lies within a tidal excursion of a disposal site, and correlated them with dredging volume and with hydrodynamic and weather variables. The study found that wind-wave resuspension had the largest effect, and that natural processes controlled concentrations at the site even while dredging operations were under way.",
       "hasLocalSummary": false,
       "limitations": "Only the abstract was read; the study concerns navigation dredging and disposal rather than aggregate mining, and it rests on a single monitoring station.",
       "url": "https://doi.org/10.1007/bf02695990",
@@ -27766,7 +27775,7 @@
         "geohazard",
         "sand mining policy"
       ],
-      "summary": "Sinha and co-authors compile the geomorphic effects of unregulated in-channel sand mining documented worldwide, with emphasis on Himalayan rivers, and treat it as an emerging geohazard. They describe channel incision and bed coarsening as the most commonly observed effects, with bank erosion, incision and flooding further downstream. A case study covers the Upper Ganga River between Raiwala and Bhogpur in northern India, mined for gravel and sand for decades, where the authors measure the widths of the channel belt and the active channel and the migration of the centreline on planform maps derived from Landsat images. The chapter closes with a review of India's sand mining policy and recommendations.",
+      "summary": "Sinha and co-authors compile the geomorphic effects of unregulated in-channel sand mining documented worldwide, with emphasis on Himalayan rivers, and treat it as an emerging geohazard. They describe channel incision and bed coarsening as the most commonly observed effects, with bank erosion, incision and flooding further downstream. A case study covers the Raiwala to Bhogpur stretch of the Upper Ganga in northern India, mined for gravel and sand for decades, where the authors measure the widths of the channel belt and the active channel and the migration of the centreline on planform maps derived from Landsat images. The chapter closes with a review of India's sand mining policy and recommendations.",
       "hasLocalSummary": false,
       "limitations": "Only the abstract was read; it gives no measured rates of incision or planform change for the Ganga reach.",
       "url": "https://doi.org/10.1007/978-3-031-95083-4_22",
@@ -27794,7 +27803,7 @@
       "titleEn": "River Sand Mining Modelling and Sustainable Practice: The Kangsabati River, India",
       "publisher": "Springer (Environmental Science and Engineering series)",
       "authors": "Raj Kumar Bhattacharya, Nilanjana Das Chatterjee",
-      "category": "Context",
+      "category": "Research",
       "date": "2021-07-31",
       "dateKind": "Published",
       "datePrecision": "day",
@@ -27836,15 +27845,19 @@
         "Hydrogeomorphic",
         "Ecological"
       ],
-      "frameworkSource": "AI agent coding of the source",
+      "frameworkSource": "review table",
       "evidenceBase": [
-        "RoG review, supporting-information reference list",
-        "RoG review table, entry 125"
+        "RoG review table, entry 125",
+        "RoG review, supporting-information reference list"
       ],
       "review": "Owner review pending",
       "reviewDetail": "Cited in Park et al. (2026), Reviews of Geophysics, doi:10.1029/2024RG000868. An AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import.",
       "collectedAt": "2026-12-04",
-      "figureQuotes": []
+      "figureQuotes": [],
+      "reported": {
+        "amount": "474,926.59 cubic feet of sand mined from 2012-2016",
+        "method": "field surveys, geospatial analysis, hydraulic modeling, and sediment transport theory."
+      }
     },
     {
       "id": "LIT-0528",
@@ -29285,7 +29298,7 @@
         "local perceptions",
         "landscape disturbance"
       ],
-      "summary": "Kuklina and colleagues examined how people in the Arctic city of Nadym, north-west Siberia, have used and perceived sand, combining remote sensing and GIS analysis with field observations and interviews. On satellite images they identified 159 quarries covering about 524 hectares along oil and gas infrastructure, and they report that coarse sand for construction was taken from quarries and from lake bottoms; one interviewee also recalled a dredger extracting sand from the river bottom. The authors describe sand as part of the landscape, a resource and a mediator of urban and infrastructure development.",
+      "summary": "Kuklina and colleagues examined how people in the Arctic city of Nadym, north-west Siberia, have used and perceived sand, combining remote sensing and GIS analysis with field observations and interviews. On satellite images they identified 159 quarries covering about 524 hectares along oil and gas infrastructure, and they report that coarse sand for construction was taken from quarries and from lake bottoms; one interviewee also recalled a dredger extracting sand from the river bottom. The authors distinguish three roles for sand: an element of the landscape, a resource, and a mediator of urban and infrastructure development.",
       "hasLocalSummary": false,
       "limitations": "Extraction described is mainly from land quarries; taking sand from lake and river beds is mentioned only briefly, partly through interviewees' recollections, and no volumes are given.",
       "url": "https://doi.org/10.1007/s13280-023-01868-7",
@@ -29341,7 +29354,7 @@
         "trace elements",
         "ecological indicators"
       ],
-      "summary": "Cabrita tracked suspended particulate matter, turbidity, dissolved trace metals and phytoplankton biomass and composition during a 5-month dredging operation in a contaminated part of the Tagus estuary, Portugal, and tested several phytoplankton metrics as indicators of dredging effects. The study reports that dredging significantly raised sediment resuspension and mobilised trace elements, which altered community structure but not overall biomass. Diversity indices did not register the change, because benthic diatoms lifted into the water column kept species diversity up, whereas the ratios of diatoms to other groups and of benthic to pelagic diatoms worked as reliable indicators.",
+      "summary": "Cabrita tracked suspended particulate matter, turbidity, dissolved trace metals and the biomass and make-up of phytoplankton over a 5-month dredging operation in a contaminated part of the Tagus estuary, Portugal, and tested several phytoplankton metrics as indicators of dredging effects. The study reports that dredging significantly raised sediment resuspension and mobilised trace elements, which altered community structure but not overall biomass. Diversity indices did not register the change, because benthic diatoms lifted into the water column kept species diversity up, whereas the ratios of diatoms to other groups and of benthic to pelagic diatoms worked as reliable indicators.",
       "hasLocalSummary": false,
       "limitations": "Only the abstract was read; it covers one dredging operation at one contaminated site, gives no numerical results, and does not state the purpose or volume of the dredging.",
       "url": "https://doi.org/10.1016/j.envpol.2014.04.001",
@@ -29449,7 +29462,7 @@
         "mining restrictions",
         "sand consumption"
       ],
-      "summary": "Wang and colleagues carried out a material flow analysis of sand in China covering 1995 to 2020. The study estimates that the country's total sand supply rose by about 400% over that period, while the share of natural sand fell from roughly 80% to roughly 21% as manufactured sand took over. In the final decade of the series natural sand supply almost halved, which the authors attribute to strict policies on natural sand mining and to the promotion of manufactured sand. They present the shift as evidence that pressure on natural sand resources can be eased during industrialisation and urbanisation.",
+      "summary": "Wang and colleagues carried out a material flow analysis of sand in China covering 1995 to 2020. The study estimates that the country's total sand supply rose by about 400% over that period, while the share of natural sand fell from roughly 80% to roughly 21% as manufactured sand took over. In the final decade of the series natural sand supply almost halved, which the authors attribute to strict policies on mining natural sand and to official promotion of manufactured sand. They present the shift as evidence that pressure on natural sand resources can be eased during industrialisation and urbanisation.",
       "hasLocalSummary": false,
       "limitations": "Only the abstract was read; the figures are modelled national estimates, and the abstract does not separate river sand from other natural sand or describe data sources.",
       "url": "https://doi.org/10.1038/s41561-024-01501-6",
@@ -29560,7 +29573,7 @@
         "grace",
         "aquifer recharge"
       ],
-      "summary": "Wu and colleagues examined how riverbed sand mining affects groundwater storage and the exchange between surface water and groundwater in the Vietnamese Mekong Delta, combining long-term field observations, remote sensing data and hydrological records. They report declining groundwater storage anomalies and groundwater levels, especially where mining is intense; in unconfined aquifers, levels fell by a mean of 0.03 m/year over 1995–2017, with a maximum of 0.09 m/year in the north-east. The authors interpret mining-driven riverbed incision as deepening channels, reducing aquifer recharge and weakening the hydraulic connection between river and aquifer, and they call for regulating extraction intensity.",
+      "summary": "Wu and colleagues examined how riverbed sand mining affects groundwater storage and the exchange between surface water and groundwater in the Vietnamese Mekong Delta, combining field observations over many years with remote sensing and hydrological records. They report declining groundwater storage anomalies and groundwater levels, especially where mining is intense; in unconfined aquifers, levels fell by a mean of 0.03 m/year over 1995–2017, with a maximum of 0.09 m/year in the north-east. The authors interpret mining-driven riverbed incision as deepening channels, reducing aquifer recharge and weakening the hydraulic connection between river and aquifer, and they call for regulating extraction intensity.",
       "hasLocalSummary": false,
       "limitations": "Only the abstract was read, from a bibliography file compiled from NASA ADS; it does not show how the effect of sand mining was separated from groundwater pumping and other causes of decline.",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.135874",
@@ -29617,7 +29630,7 @@
         "estuary pollution",
         "biodiversity"
       ],
-      "summary": "Balushkina and Golubkov assessed water quality and the diversity of bottom-dwelling animals in the Neva estuary, Russia, using an integrated index based on the structure of zoobenthic communities. They recorded 188 taxa over about two decades of sampling and found the communities dominated by tolerant indicator species typical of polluted waters. Water quality in Neva Bay stayed fairly stable and was classed as polluted, except in 2006 and 2015, which the authors attribute to large-scale dredging works. Species numbers and Shannon diversity in the bay rose over the longer record and stayed higher than in the resort zone of the eastern Gulf of Finland, which they consider more heavily polluted.",
+      "summary": "Balushkina and Golubkov assessed water quality and the diversity of bottom-dwelling animals in the Neva estuary, Russia, using an integrated index based on the structure of zoobenthic communities. They recorded 188 taxa over about two decades of sampling and found the communities dominated by tolerant indicator species typical of polluted waters. Water quality in Neva Bay stayed fairly stable and was classed as polluted, except in 2006 and 2015, which the authors attribute to large-scale dredging works. Species numbers and Shannon diversity in the bay rose over the longer record and stayed higher than in the eastern Gulf of Finland's resort zone, which they consider more heavily polluted.",
       "hasLocalSummary": false,
       "limitations": "Only the abstract was read; dredging appears as the stated cause of two anomalous years rather than as the subject of the study, and its type and scale are not described.",
       "url": "https://doi.org/10.7868/s2073667318020041",
@@ -29892,7 +29905,7 @@
       "date": "2003-01-01",
       "dateKind": "Published",
       "datePrecision": "year",
-      "dateEvidence": "Source page: 2003",
+      "dateEvidence": "Source page: R. J. Batalla (2003) Sediment deficit in rivers caused by dams and instream gravel mining. A",
       "language": "English",
       "countries": [
         "Spain"
@@ -29903,7 +29916,9 @@
       ],
       "location": "North-east Spain: the Ebro River and rivers of the Catalan Coastal Ranges and Eastern Pyrenees",
       "rivers": [
-        "Ebro"
+        "Ebro",
+        "Tordera",
+        "Ribera Salada"
       ],
       "materials": [
         "Gravel",
@@ -29916,12 +29931,12 @@
         "river management",
         "delta regression"
       ],
-      "summary": "Batalla reviews how dams and in-stream gravel mining interrupt the downstream movement of river sediment, using examples from north-east Spain, chiefly the Ebro and rivers of the Catalan Coastal Ranges and Eastern Pyrenees. According to the abstract, the resulting sediment deficit damages river and coastal ecosystems and is also a socio-economic problem, because reservoirs lose storage and infrastructure on rivers and beaches is affected. He calls for long-term monitoring of sediment transfer and, meanwhile, for prohibiting gravel mining in strongly unbalanced rivers, especially below dams, pricing environmental costs into aggregate, using alternative sources such as recycled concrete and reservoir deposits, and passing or returning sediment below dams.",
+      "summary": "Batalla reviews how dams and in-stream gravel mining interrupt downstream sediment transfer, with examples from north-east Spain: the Ebro and rivers of the Catalan Coastal Ranges and Eastern Pyrenees. On the unregulated Tordera, around 5 million tonnes of sand and gravel were extracted in the sixties and seventies until mining was prohibited in 1987, about ten times the river's annual sediment yield, and bridges were undermined by bed incision. At a surveyed section in the Ribera Salada mining zone, maximum incision reached 3.5 m. He recommends prohibiting mining in strongly unbalanced rivers, especially below dams, pricing environmental costs into aggregate, using alternative sources, and passing or returning sediment below reservoirs.",
       "hasLocalSummary": false,
-      "limitations": "Only the abstract was readable; it is a review that gives no figures in the abstract, so the extraction volumes and case-study evidence behind its conclusions could not be checked. The journal page lists the year only in its citation metadata (the visible date is the later online upload).",
+      "limitations": "This is a review built on sparse published data and the author's own case examples; it notes that long-term sediment monitoring programmes are lacking, so extraction volumes and sediment yields are estimates. The full text was read from an archived copy because the journal's original PDF host no longer resolves.",
       "url": "https://recyt.fecyt.es/index.php/CUGEO/article/view/17042",
       "doi": "",
-      "evidenceUrl": "",
+      "evidenceUrl": "https://web.archive.org/web/20251005153638id_/http://tierra.rediris.es/CuaternarioyGeomorfologia/images/vol17(3-4)/cuaternario17(3-4)_07.pdf",
       "stages": [
         "Impacts"
       ],
@@ -29940,7 +29955,11 @@
       "review": "Owner review pending",
       "reviewDetail": "Listed in the literature table of Park et al. (2026), Reviews of Geophysics, doi:10.1029/2024RG000868. An AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import.",
       "collectedAt": "2026-12-04",
-      "figureQuotes": []
+      "figureQuotes": [
+        "(970 km2). There, around 5·106 tonnes of sand",
+        "the sixties and seventies until 1987, when mining",
+        "maximum incision: 3.5 m; section lost: 80 m2; extraction length:"
+      ]
     },
     {
       "id": "LIT-0563",
@@ -30065,6 +30084,121 @@
         "Station 4, which had the most recent in-stream mining (approximately 10 years before sampling),",
         "3 stations with in-stream or adjacent floodplain gravel mining had poorer quality fish communities"
       ]
+    },
+    {
+      "id": "LIT-0565",
+      "title": "Long-term shoreline recession on Eastern Bali coast caused by riverbed mining",
+      "titleEn": "Long-term shoreline recession on eastern Bali coast caused by riverbed mining",
+      "publisher": "Proceedings of the 7th International Conference on Asian and Pacific Coasts (APAC 2013)",
+      "authors": "Toshiro San-nami, Takaaki Uda, Shiho Onaka",
+      "category": "Research",
+      "date": "2013-01-01",
+      "dateKind": "Published",
+      "datePrecision": "year",
+      "dateEvidence": "Source page: \"publication_year\":2013",
+      "language": "English",
+      "countries": [
+        "Indonesia"
+      ],
+      "basins": [
+        "id-rivers"
+      ],
+      "location": "Eastern coast of Bali around the mouths of the Ayung and Unda rivers",
+      "rivers": [
+        "Ayung",
+        "Unda"
+      ],
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "shoreline recession",
+        "riverbed mining",
+        "river-mouth delta",
+        "sediment supply",
+        "remote sensing"
+      ],
+      "summary": "San-nami, Uda and Onaka investigated shoreline change along 30 km of the eastern Bali coast by comparing aerial photographs taken in 1981/82 with a satellite image from 2011, supported by a field visit in November 2011 to examine present coastal conditions and the erosion mechanism. According to the abstract, they conclude that large-scale shoreline recession occurred as river-mouth deltas shrank, owing to a decrease in sediment supply from rivers and to riverbed mining around the mouths of the Ayung and Unda rivers.",
+      "hasLocalSummary": false,
+      "limitations": "Only the abstract, as indexed by OpenAlex, was readable because the repository page that hosted the conference paper no longer resolves. The abstract gives no mined volumes or recession distances, and it attributes erosion to both mining and reduced river sediment supply without separating them.",
+      "url": "https://openalex.org/W2563752987",
+      "doi": "",
+      "evidenceUrl": "https://api.openalex.org/works/W2563752987",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "review table",
+      "compoundDrivers": "coastal protection structures",
+      "evidenceBase": [
+        "RoG review table, entry 164"
+      ],
+      "review": "Owner review pending",
+      "reviewDetail": "Listed in the literature table of Park et al. (2026), Reviews of Geophysics, doi:10.1029/2024RG000868. An AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import.",
+      "collectedAt": "2026-12-04",
+      "figureQuotes": [
+        "The shoreline changes in an area of 30 km length on the eastern Bali coast were investigated",
+        "using aerial photographs taken in 1981/82 and a satellite image taken in 2011."
+      ]
+    },
+    {
+      "id": "LIT-0566",
+      "title": "Channel planform and land cover changes on a mined river floodplain",
+      "titleEn": "Channel planform and land cover changes on a mined river floodplain: Amite River, Louisiana, USA",
+      "publisher": "Applied Geography",
+      "authors": "Joann Mossa, Mark McLean",
+      "category": "Research",
+      "date": "1997-01-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Source page: \"published\":{\"date-parts\":[[1997,1]]}",
+      "language": "English",
+      "countries": [
+        "United States"
+      ],
+      "basins": [
+        "us-gulf"
+      ],
+      "location": "Amite River floodplain, south-eastern Louisiana",
+      "rivers": [
+        "Amite"
+      ],
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "floodplain mining",
+        "channel planform",
+        "land cover change",
+        "historical maps",
+        "gis analysis"
+      ],
+      "summary": "Mossa and McLean examine how sand and gravel mining has altered the floodplain of the Amite River in south-eastern Louisiana. According to the review's table entry, the study uses a geographic information system and analysis of historical maps to document changes in channel planform and in land cover on the mined floodplain, treating extraction as a driver of geomorphic change along the river. The review lists the Amite as a river where sand and gravel extraction was especially intense during the peak years of mining activity. No figures from the paper itself are reported here.",
+      "hasLocalSummary": false,
+      "limitations": "Text of the work was not accessible; summary is based on the review's table entry. The publisher's page is behind a bot challenge and no abstract is deposited with Crossref, so the paper's methods and findings could not be checked.",
+      "url": "https://doi.org/10.1016/S0143-6228(96)00026-4",
+      "doi": "10.1016/S0143-6228(96)00026-4",
+      "evidenceUrl": "https://api.crossref.org/works/10.1016/S0143-6228(96)00026-4",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "review table",
+      "reported": {
+        "amount": ">10 million tons/yr of sand and gravel mined during peak activitiy in the 1980s along the Amite River"
+      },
+      "evidenceBase": [
+        "RoG review table, entry 287"
+      ],
+      "review": "Owner review pending",
+      "reviewDetail": "Listed in the literature table of Park et al. (2026), Reviews of Geophysics, doi:10.1029/2024RG000868. An AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import.",
+      "collectedAt": "2026-12-04",
+      "figureQuotes": []
     }
   ],
   "runs": [
@@ -30122,6 +30256,16 @@
       "date": "2026-12-04",
       "records": 564,
       "added": 14
+    },
+    {
+      "date": "2026-12-04",
+      "records": 566,
+      "added": 2
+    },
+    {
+      "date": "2026-12-04",
+      "records": 566,
+      "added": 0
     }
   ]
 }
