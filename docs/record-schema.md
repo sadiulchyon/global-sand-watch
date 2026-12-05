@@ -31,6 +31,7 @@ Every record in `public/data/archive.json` has this shape. Member watches (Bangl
 | `reviewDetail` | string | How it was reviewed. |
 | `collectedAt` | `YYYY-MM-DD` | When the member watch collected it. |
 | `alsoIn` | string[] | Set by the aggregator when another collection files the same URL or DOI. |
+| `regions` | string[] | Set by the aggregator: world region(s) of the record's basins (South Asia, Southeast Asia, East Asia, West & Central Asia, Africa, Europe, Americas, Oceania). Empty for global-scope records. |
 | `layer` | string | Set by the aggregator: `Watch records` or `Research literature`. |
 | `lists` | string[] | Set by the aggregator from `evidenceBase`: the source lists a research record came from (review literature table, review reference lists, UNEP 2022, UNEP 2019, post-review search). Empty for watch records. |
 | `stages` | string[] | `Drivers`, `Extent`, `Impacts`, `Management`. Kept if the record supplies them with `frameworkSource`; otherwise set by rule. |

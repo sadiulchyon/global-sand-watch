@@ -1,6 +1,8 @@
 """Verify candidate records: fetch each evidence URL, extract text, check dateQuote and figureQuotes verbatim.
 Usage: python3 -I verify.py candidates.json [more.json ...] --pages DIR --out report.json
-Each candidate is checked against c['evidenceUrl'] (or c['url']). Statuses: ok | quote | thin | fetch.
+Each candidate is checked against c['evidenceUrl'] (or c['url']). Statuses: ok | quote | unbacked | thin | fetch | paywall.
+paywall: the page's own metadata says the article is not free to read (schema.org isAccessibleForFree: false),
+so it is left out even when the text is present in the page source.
 """
 import sys, json, re, html, hashlib, subprocess, unicodedata, urllib.request, time
 from pathlib import Path
@@ -55,8 +57,10 @@ def api_text(raw):
         elif x is not None: parts.append(re.sub(r'(?s)<[^>]+>', ' ', str(x)))
     walk(d); return ' '.join(parts)
 
+def cache_key(url): return hashlib.sha256(url.encode()).hexdigest()[:16]
+
 def fetch(url):
-    key = hashlib.sha256(url.encode()).hexdigest()[:16]
+    key = cache_key(url)
     for ext in ('.txt',):
         c = pages / (key + ext)
         if c.exists(): return c.read_text(errors='ignore')
@@ -78,6 +82,8 @@ def fetch(url):
         raw = data.decode('utf8', 'ignore')
         # JSON APIs: keep the raw text too, so a quote copied from the raw response still matches.
         text = api_text(raw) + ' ' + raw if ('json' in ctype.lower() or raw.lstrip()[:1] in '{[') else html_text(raw)
+        free = re.search(r'isAccessibleForFree["\']?\s*[:=]\s*["\']?(false|true)', raw, re.I)
+        if free and free.group(1).lower() == 'false': (pages / (key + '.paywall')).write_text(url)
     (pages / (key + '.txt')).write_text(text)
     return text
 
@@ -93,7 +99,8 @@ for f in files:
             nums = set(re.findall(r'\d[\d,.]*\d|\d', c.get('summary', '')))
             quoted = ' '.join(list(c.get('figureQuotes') or []) + [c.get('dateQuote') or '', c.get('title') or '', c.get('originalTitle') or ''])
             unbacked = sorted(n for n in nums if n.rstrip('.,') not in quoted and n.replace(',', '') not in quoted.replace(',', ''))
-            if len(t) < 400: entry.update(status='thin', chars=len(t))
+            if (pages / (cache_key(ev) + '.paywall')).exists(): entry['status'] = 'paywall'
+            elif len(t) < 400: entry.update(status='thin', chars=len(t))
             elif missing: entry.update(status='quote', missing=missing[:4])
             elif unbacked: entry.update(status='unbacked', numbers=unbacked[:8])
             else: entry['status'] = 'ok'

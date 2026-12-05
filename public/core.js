@@ -12,7 +12,16 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'layer', 'watch', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+
+// World regions used to group collections on the site. Basin regions in the registry are finer (e.g. "East Africa").
+export const WORLD_REGIONS = ['South Asia', 'Southeast Asia', 'East Asia', 'West & Central Asia', 'Africa', 'Europe', 'Americas', 'Oceania'];
+const REGION_GROUPS = {'West Asia': 'West & Central Asia', 'North & Central Asia': 'West & Central Asia', 'East Africa': 'Africa', 'West & Central Africa': 'Africa',
+  'Southern Africa': 'Africa', 'North Africa': 'Africa', 'North America': 'Americas', 'Latin America & Caribbean': 'Americas'};
+export function worldRegion(basinRegion) {
+  const name = REGION_GROUPS[basinRegion] || basinRegion;
+  return WORLD_REGIONS.includes(name) ? name : '';   // "Global" and unknown names have no world region
+}
 
 // UNEP (2022), Sand and Sustainability: 10 strategic recommendations to avert a crisis. Titles shortened;
 // the three levels are the report's own grouping. The matching rules are in scripts/adapters.mjs.
@@ -51,6 +60,7 @@ export function matches(r, f, skip) {
     is('domain', v => (r.domains || []).includes(v)) &&
     is('unep', v => (r.unep || []).includes(Number(v))) &&
     is('list', v => (r.lists || []).includes(v)) &&
+    is('region', v => (r.regions || []).includes(v)) &&
     is('basin', v => r.basins.includes(v)) &&
     is('country', v => r.countries.includes(v)) &&
     is('category', v => r.category === v) &&
@@ -97,7 +107,7 @@ export function csv(rows) {
 
 export const CSV_COLUMNS = [
   ['Global ID', r => r.gid], ['Watch', r => r.watch], ['Watch record ID', r => r.sourceId],
-  ['Basins', r => r.basins.join('; ')], ['Countries', r => r.countries.join('; ')],
+  ['World regions', r => (r.regions || []).join('; ')], ['Basins', r => r.basins.join('; ')], ['Countries', r => r.countries.join('; ')],
   ['Location', r => r.location], ['Counties / districts', r => (r.counties || []).join('; ')], ['Rivers', r => r.rivers.join('; ')],
   ['Title (original)', r => r.title], ['Title (English)', r => r.titleEn],
   ['Publisher', r => r.publisher], ['Category', r => r.category], ['Date', r => r.date || ''],

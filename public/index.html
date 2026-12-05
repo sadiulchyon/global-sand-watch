@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f1e7">
-  <meta name="description" content="One place to search source-backed evidence on river sand extraction: press and official records from watches in Bangladesh, the Mekong, Kenya and Rwanda, and research studies from river basins worldwide.">
+  <meta name="description" content="One place to search source-backed evidence on river sand extraction: press and official records from watches and country collections across Asia and Africa, and research studies from river basins worldwide.">
   <meta property="og:title" content="Global Sand Watch">
   <meta property="og:description" content="Source-backed evidence on river sand extraction, aggregated across basins and countries.">
   <meta property="og:type" content="website">
@@ -35,7 +35,7 @@
       <div class="wrap">
         <p class="eyebrow">A network of river sand watches</p>
         <h1>Sand moves across borders.<br><em>So should the evidence.</em></h1>
-        <p class="lede">Global Sand Watch brings independent national and basin watches together with countries it collects itself, starting with Kenya and Rwanda, and with a worldwide layer of research studies, in one searchable archive. Every record keeps its source link, its review status and its stated limitations.</p>
+        <p class="lede">Global Sand Watch brings independent national and basin watches together with a growing set of countries it collects itself, and with a worldwide layer of research studies, in one searchable archive. Every record keeps its source link, its review status and its stated limitations.</p>
         <form class="hero-search" id="hero-form" role="search">
           <input id="hero-q" type="search" placeholder="Search rivers, places, publishers, journals, topics" aria-label="Search the global archive">
           <button type="submit">Search</button>
@@ -91,10 +91,10 @@
     <section id="basins" class="band alt">
       <div class="wrap">
         <div class="section-head"><div>
-          <h2>Basins and member watches</h2>
-          <p>The Ganges–Brahmaputra–Meghna and the Mekong come from independent member watches. Kenya and Rwanda, the first African countries, are collected and published here by Global Sand Watch itself.</p>
+          <h2>Basins, member watches and hosted countries</h2>
+          <p>Bangladesh and the Mekong come from independent member watches. Every other country is collected and published here by Global Sand Watch itself, starting from the countries that the research literature and UNEP's reports point to. Basins are grouped by world region, busiest first.</p>
         </div></div>
-        <div class="basin-grid" id="basin-grid"></div>
+        <div class="basin-regions" id="basin-grid"></div>
         <h3 class="sub">Research coverage beyond the watches</h3>
         <p class="sub-note">Basins and countries where the research literature documents river sand and gravel mining. Most have no watch following the press and official record yet. Numbers count studies.</p>
         <div class="lit-regions" id="lit-regions"></div>
@@ -108,7 +108,7 @@
           <p>Two published frameworks are used to read the archive: the drivers–extent–impacts–management sequence of the 2026 <a href="https://doi.org/10.1029/2024RG000868"><cite>Reviews of Geophysics</cite> review of river sand and gravel mining</a>, and the ten recommendations of UNEP's 2022 report <a href="https://unepgrid.ch/en/resource/2022SAND"><cite>Sand and Sustainability</cite></a>. Select any figure to open the records behind it.</p>
         </div></div>
         <h3 class="sub first">From drivers to management</h3>
-        <p class="sub-note">Share of each collection's records that touch a stage of the mining system, and each kind of impact. Research studies carry the review's own coding, or an AI agent's coding of the abstract for studies published after the review. Watch records are indexed by rule from their topics and titles, so their shares are indicative.</p>
+        <p class="sub-note">Share of each region's watch records, and of the research layer, that touch a stage of the mining system and each kind of impact. Research studies carry the review's own coding, or an AI agent's coding of the abstract for studies published after the review. Watch records are indexed by rule from their topics and titles, so their shares are indicative.</p>
         <div class="matrix-wrap" id="lens-framework"></div>
         <h3 class="sub">UNEP's ten recommendations</h3>
         <p class="sub-note">Records whose topics or titles bear on each recommendation. This is a keyword index of relevant evidence. It does not assess whether any country follows a recommendation.</p>
@@ -125,12 +125,12 @@
     <section id="compare" class="band alt">
       <div class="wrap">
         <div class="section-head"><div>
-          <h2>Compare what each collection records</h2>
-          <p>Share of each collection's records touching a theme. Themes are derived by rule from member topics and English titles, so a record can carry several. Differences partly reflect each collection's sources and history: watches follow the press and official record, while the research layer holds studies.</p>
+          <h2>Compare what each region records</h2>
+          <p>Share of each region's watch records, and of the research layer, touching a theme. Themes are derived by rule from member topics and English titles, so a record can carry several. Differences partly reflect each collection's sources and history: watches follow the press and official record, while the research layer holds studies.</p>
         </div></div>
         <div class="compare" id="compare-themes"></div>
         <h3 class="sub">Records by source year</h3>
-        <div class="timeline" id="timeline" role="group" aria-label="Records per publication year, by collection"></div>
+        <div class="timeline" id="timeline" role="group" aria-label="Records per publication year, by world region and research layer"></div>
       </div>
     </section>
 
@@ -151,6 +151,7 @@
           <label class="f-search"><span>Search</span><input type="search" name="q" placeholder="e.g. Padma, expressway, Poyang Lake, bathymetry"></label>
           <label><span>Basin</span><select name="basin"></select></label>
           <label><span>Country</span><select name="country"></select></label>
+          <label><span>World region</span><select name="region"></select></label>
           <label><span>Collection</span><select name="watch"></select></label>
           <label><span>Layer</span><select name="layer"></select></label>
           <label><span>Theme</span><select name="theme"></select></label>
@@ -187,11 +188,11 @@
         <h3>The evidence lenses</h3>
         <p>The stage, impact-domain and UNEP-recommendation indices on watch records are keyword rules applied to each record's topics and title, in the same way as themes. They point to relevant evidence and are not judgements about a place or a policy. UNEP recommendation titles are shortened from the 2022 report.</p>
         <h3>Review status is not the same everywhere</h3>
-        <p>Bangladesh Sand Watch publishes only records it has accepted. Mekong Sand Watch publishes pilot and imported records whose summaries and translations still await owner and native-language review. Kenya and Rwanda records are seed or automated records awaiting owner review. The review field on every record shows which applies. Acceptance is approval for inclusion and faithful source representation; it does not independently verify allegations.</p>
+        <p>Bangladesh Sand Watch publishes only records it has accepted. Mekong Sand Watch publishes pilot and imported records whose summaries and translations still await owner and native-language review. Records of the hosted countries (Kenya, Rwanda and the countries added since) are seed or automated records awaiting owner review. The review field on every record shows which applies. Acceptance is approval for inclusion and faithful source representation; it does not independently verify allegations.</p>
         <h3>Reading the counts</h3>
         <ul>
           <li>Counts are of sources, not of mining incidents. Several reports can describe one event; one study can cover many sites.</li>
-          <li>Coverage is uneven. Bangladesh is the only GBM country covered so far, the Mekong collection leans toward Viet Nam, and Kenya and Rwanda start from small seed collections. The research layer follows what has been published in indexed journals, mostly in English, so it favours well-studied rivers. A country with no records may simply not be covered yet.</li>
+          <li>Coverage is uneven. In the Ganges–Brahmaputra–Meghna basin, Bangladesh has a full member watch while India and Nepal start from seed collections; the Mekong collection leans toward Viet Nam; and every hosted country starts from a seed collection of a few dozen sources read by AI agents, weighted toward outlets that can be read without a subscription. The research layer follows what has been published in indexed journals, mostly in English, so it favours well-studied rivers. A country with no records may simply not be covered yet.</li>
           <li>A research study and a news report are different kinds of evidence. Use the Layer filter, or the map's Watches and Research views, to read them separately.</li>
           <li>Themes are a coarse, rule-based index added here. Member topics are kept as written.</li>
           <li>Bangladesh records in the Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali systems are placed in a separate south-eastern basin by their named river. This assignment is a heuristic.</li>

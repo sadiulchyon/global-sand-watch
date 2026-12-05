@@ -5,7 +5,7 @@ import {readFileSync, existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {adapt, riverFacet, themesFor, lensesFor, listsFor, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_RECOMMENDATIONS} from './adapters.mjs';
-import {UNEP, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
+import {UNEP, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = p => readFileSync(path.join(root, p), 'utf8');
@@ -117,6 +117,12 @@ ok(fc.some(([v]) => v === 'mekong'), 'facet counts ignore their own filter');
 ok(csv([['=SUM(1)', 'a"b']]) === '﻿"\'=SUM(1)","a""b"', 'CSV escapes formulas and quotes');
 ok(safeUrl('javascript:alert(1)') === '', 'unsafe URLs rejected');
 ok(filterRecords(recs, {layer: 'Research literature'}).every(r => r.watch === 'literature'), 'layer filter');
+// World regions
+for (const b of registry.basins) ok(b.region === 'Global' || worldRegion(b.region), `${b.id}: region "${b.region}" belongs to a world region`);
+for (const r of recs) ok(Array.isArray(r.regions) && r.regions.every(v => WORLD_REGIONS.includes(v)) && (r.regions.length > 0 || r.basins.every(b => registry.basins.find(x => x.id === b).region === 'Global')), `${r.gid}: world regions follow its basins`);
+ok(worldRegion('East Africa') === 'Africa' && worldRegion('Latin America & Caribbean') === 'Americas' && worldRegion('South Asia') === 'South Asia' && worldRegion('Global') === '', 'basin regions map to world regions');
+ok(filterRecords(recs, {region: 'Africa'}).length > 0 && filterRecords(recs, {region: 'Africa'}).every(r => r.regions.includes('Africa')), 'world region filter');
+ok(filterRecords(recs, {region: 'Africa', layer: 'Watch records'}).every(r => r.layer === 'Watch records'), 'world region and layer filters combine');
 const listNames = SOURCE_LISTS.map(([name]) => name);
 for (const r of recs) ok(Array.isArray(r.lists) && r.lists.every(v => listNames.includes(v)) && (r.watch === 'literature' ? r.lists.length > 0 : r.lists.length === 0), `${r.gid}: source lists`);
 ok(listsFor({evidenceBase: ['RoG review table, entry 12', 'UNEP 2019 references']}).join('|') === `${listNames[0]}|${listNames[3]}`, 'source lists are read from evidenceBase');

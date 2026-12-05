@@ -236,6 +236,8 @@ for r in records:
         continue
     seen[kd] = seen[k] = seen[tkey(r)] = r; out.append(r)
 for r in out:
+    moved = B.refile(r['basins'], r['rivers'], r['countries'])
+    if all(b in basin_ids for b in moved): r['basins'] = moved   # press basins exist only once a country has press records
     r['summary'] = pretty(r['summary'])
     # Agents wrote "the table" for the review's literature table; say which table.
     if r.get('frameworkSource') == 'review table': r['summary'] = re.sub(r"\b([Tt])he table\b", r"\1he review's table", r['summary'])

@@ -10,6 +10,7 @@ Live site: https://sadiulchyon.github.io/global-sand-watch/
 | [Mekong Sand Watch](https://sadiulchyon.github.io/mekong-sand-watch/) | Mekong | Member watch, synced daily |
 | **Kenya** | Athi, Tana, Lake Victoria (KE), Rift Valley, Ewaso Ng'iro North, national | Hosted here: [plan](watches/kenya/collection-plan.json), [data](watches/kenya/archive.json), daily collector |
 | **Rwanda** | Nile and Congo headwaters, national | Hosted here: [plan](watches/rwanda/collection-plan.json), [data](watches/rwanda/archive.json), daily collector |
+| **Other hosted countries** (India, Nepal, Sri Lanka, Pakistan, Indonesia, Malaysia, Singapore, Nigeria, Ghana, South Africa, Uganda, Tanzania, and more as they are added) | Their river basins and coasts; see `public/watches.json` | Hosted here under `watches/<country>/`: seed collections built with [tools/press](tools/press/) |
 | **Research literature** | River basins and countries worldwide | Hosted here: [data](watches/literature/archive.json), built with [tools/literature](tools/literature/) (run by hand, not by a workflow) |
 
 Member watches stay independent: each keeps its own collector, editorial policy, secrets, site and repository, and Global Sand Watch only reads their published `data/archive.json`. Hosted regions live entirely in this repository under `watches/<country>/`.
@@ -36,10 +37,11 @@ node scripts/build-pages.mjs   # static site in _site/
   - a heuristic basin split for Bangladesh: Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali records go to the SE hill-rivers basin, the rest to GBM.
 - Bangladesh records are included only when accepted by that watch. Mekong and Kenya records show their review status (mostly pending owner review) on every record.
 - If a member watch cannot be fetched, its previous records are kept and it is marked stale.
+- Every record gets its world region(s) from its basins (`regions`); the site compares watch records by world region, with the research layer as its own group.
 - The same source filed by two collections (same URL or same DOI) is kept in both and linked with `alsoIn`.
 - It adds three rule-based indices so collections can be compared: themes, the stages and impact domains of the review below, and UNEP's ten recommendations (see [Evidence lenses](#evidence-lenses)).
 
-## Hosted regions (Kenya, Rwanda)
+## Hosted regions (Kenya, Rwanda and the countries added since)
 
 Each hosted region has, under `watches/<id>/`:
 
@@ -51,6 +53,21 @@ Each hosted region has, under `watches/<id>/`:
 Kenya records are filed by the Water Resources Authority basin area of their named river and list the counties they name; Kenya-wide material goes to "Kenya (national scope)".
 
 `collector/collect.mjs` (adapted from the Mekong Sand Watch collector) runs from `.github/workflows/collect.yml` daily at 16:20 UTC, or by hand with `region`, `max_records` and `dry_run`. It searches (TinyFish), reads each original page (TinyFish, direct read, then a capped Firecrawl fallback), has Claude draft a record whose date and figure quotes must appear verbatim in the article, and requires a second Claude review before saving. It needs repository secrets `ANTHROPIC_API_KEY` and `TINYFISH_API_KEY` (`FIRECRAWL_API_KEY` optional); without them it fails safely and saves nothing.
+
+## Press collections for more countries
+
+The research layer shows where river sand and gravel mining has been studied. Those countries are the collection list for press and official records: each one becomes a hosted country.
+
+- `tools/press/regions.py` lists the countries: ID prefix, basins, first-level administrative areas, languages, outlets and search terms. A country uses the research layer's basins where they exist, so studies and press reports on the same river share a basin; India is split into the Ganges–Brahmaputra–Meghna, the Indus, the Western Ghats rivers, Godavari–Krishna, Cauvery and Tamil Nadu, Mahanadi and Odisha, and Narmada and Gujarat.
+- `tools/press/brief.md` is the brief given to each research agent: scope, hard rules (read the article body, quote the date and every figure verbatim, attribute claims, no paywall-bypass sites) and the output shape.
+- Agents write candidate records; `tools/literature/verify.py` re-downloads every page and checks the quoted date and figures; `tools/press/import_press.py` imports the records that pass, checks that the stated date can be read from the quoted page text, and writes the archive, collector config, collection plan and registry entries.
+
+```sh
+python3 -I tools/literature/verify.py WORKDIR/press/india.json --pages WORKDIR/press/pages --out WORKDIR/press/reports/india.json
+python3 -I tools/press/import_press.py . WORKDIR
+```
+
+These are seed collections, run by hand with AI agents. They are weighted toward outlets that can be read without a subscription or a browser, and every record awaits owner review. To put a country on the daily collector, add it to the matrix in `.github/workflows/collect.yml`.
 
 ## Research literature layer
 
@@ -87,7 +104,7 @@ The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `UNEP_RECOMMENDATI
 
 ## Adding a country or watch
 
-- **New country (hosted):** add it and its basins to `public/watches.json` with `hosted: true` and `archivePath`, then create `watches/<id>/` with a plan, collector config and empty archive. Set `status: "live"` once it has records.
+- **New country (hosted):** add it to `tools/press/regions.py` (with any new basins), collect candidate records with the brief in `tools/press/brief.md`, verify them and run `tools/press/import_press.py`. The script creates `watches/<id>/` and the registry entries.
 - **Existing independent watch:** add it with its public `archiveUrl` and an adapter in `scripts/adapters.mjs`.
 
 ## Map data
@@ -96,4 +113,4 @@ The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `UNEP_RECOMMENDATI
 
 ## Limits
 
-Counts are of sources, not mining incidents. A study and a news report are different kinds of evidence, and the research layer favours well-studied rivers and English-language journals. Coverage is uneven: Bangladesh is the only GBM country covered, the Mekong collection leans toward Viet Nam, Kenya (mostly English-language press, with little from the north and north-east) and Rwanda (mostly Kigali Today and Kinyarwanda press) are agent-collected seed archives still awaiting owner review, and countries not yet covered show no records. Acceptance is not independent verification.
+Counts are of sources, not mining incidents. A study and a news report are different kinds of evidence, and the research layer favours well-studied rivers and English-language journals. Coverage is uneven: Bangladesh is the only GBM country covered, the Mekong collection leans toward Viet Nam, Kenya (mostly English-language press, with little from the north and north-east) and Rwanda (mostly Kigali Today and Kinyarwanda press) are agent-collected seed archives still awaiting owner review. The other hosted countries start from a few dozen sources each, which is a small sample of a large press record (India above all), and countries not yet covered show no records. Acceptance is not independent verification.

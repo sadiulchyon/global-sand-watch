@@ -159,3 +159,24 @@ MAP_NAMES = {**C, 'United States of America': 'United States', 'US': 'United Sta
 def map_name(c):
     c = ' '.join(str(c).split())
     return MAP_NAMES.get(c, c)
+
+# Basins added when press collections began (tools/press/regions.py). A study filed under a country's catch-all
+# basin is moved to one of these when every river it names belongs there, so studies and press reports on the
+# same river meet in one basin.
+CATCH_ALL = {'in-other', 'ng-rivers'}
+RIVER_BASIN = {
+ 'Narmada': 'in-narmada-west', 'Tapi': 'in-narmada-west', 'Sabarmati': 'in-narmada-west', 'Mahi': 'in-narmada-west', 'Luni': 'in-narmada-west',
+ 'Godavari': 'in-godavari-krishna', 'Krishna': 'in-godavari-krishna', 'Tungabhadra': 'in-godavari-krishna', 'Bhima': 'in-godavari-krishna', 'Penna': 'in-godavari-krishna',
+ 'Cauvery': 'in-cauvery-south', 'Kaveri': 'in-cauvery-south', 'Kollidam': 'in-cauvery-south', 'Palar': 'in-cauvery-south', 'Vaigai': 'in-cauvery-south', 'Thamirabarani': 'in-cauvery-south',
+ 'Mahanadi': 'in-mahanadi-east', 'Brahmani': 'in-mahanadi-east', 'Baitarani': 'in-mahanadi-east', 'Subarnarekha': 'in-mahanadi-east',
+ 'Langkaih': 'gbm', 'Benue': 'niger', 'Niger': 'niger', 'Omambala': 'niger', 'Anambra': 'niger',
+}
+# Regional groups of the research layer, and the country basins that press collections add inside them.
+REGIONAL = {'sa-rivers', 'mx-ca-caribbean'}
+COUNTRY_BASIN = {'Brazil': 'br-rivers', 'Argentina': 'ar-rivers', 'Chile': 'cl-rivers', 'Colombia': 'co-rivers', 'Ecuador': 'ec-rivers', 'Peru': 'pe-rivers',
+                 'Mexico': 'mx-rivers', 'Guatemala': 'gt-rivers', 'Costa Rica': 'cr-rivers', 'Jamaica': 'jm-rivers'}
+def refile(basins, rivers, countries=()):
+    targets = {RIVER_BASIN.get(r) for r in rivers}
+    if rivers and set(basins) <= CATCH_ALL and len(targets) == 1 and None not in targets: return [targets.pop()]
+    if len(countries) == 1 and basins and set(basins) <= REGIONAL and countries[0] in COUNTRY_BASIN: return [COUNTRY_BASIN[countries[0]]]
+    return basins

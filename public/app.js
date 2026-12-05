@@ -1,11 +1,17 @@
-import {FILTER_KEYS, CSV_COLUMNS, UNEP, csv, dateLabel, facetCounts, filterRecords, ris, safeUrl, sortRecords} from './core.js';
+import {FILTER_KEYS, CSV_COLUMNS, UNEP, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, ris, safeUrl, sortRecords} from './core.js';
 import {WORLD, countryShapes} from './world-shapes.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const fmt = n => new Intl.NumberFormat('en').format(n);
 const PAGE = 40;
-const WATCH_COLORS = {bangladesh: 'var(--c-bd)', mekong: 'var(--c-mk)', kenya: 'var(--c-ke)', rwanda: 'var(--c-rw)', literature: 'var(--c-lit)'};
+// Collections are too many to colour one by one, so watch records take the colour of their world region
+// and the research layer has its own.
+const REGION_COLORS = {'South Asia': 'var(--c-bd)', 'Southeast Asia': 'var(--c-mk)', 'East Asia': 'var(--c-rw)', 'West & Central Asia': 'var(--c-wa)',
+  'Africa': 'var(--c-ke)', 'Europe': 'var(--c-eu)', 'Americas': 'var(--c-am)', 'Oceania': 'var(--c-oc)'};
+const LIT_COLOR = 'var(--c-lit)';
+const groupOf = r => r.layer === 'Research literature' ? 'research' : r.regions?.[0] || '';
+const colorOf = r => REGION_COLORS[groupOf(r)] || LIT_COLOR;
 const VIEWS = {world: [0, 0, WORLD.width, WORLD.height], asia: [], africa: [], europe: []};
 const RESEARCH = 'Research literature', WATCHED = 'Watch records';
 const STAGES = ['Drivers', 'Extent', 'Impacts', 'Management'], DOMAINS = ['Hydrogeomorphic', 'Ecological', 'Socio-economic'];
@@ -27,6 +33,11 @@ async function load() {
   state.basinById = Object.fromEntries(registry.basins.map(b => [b.id, b]));
   state.byGid = new Map(archive.records.map(r => [r.gid, r]));
   state.collections = registry.watches.filter(w => archive.records.some(r => r.watch === w.id));
+  // Groups used wherever collections are compared: watch records by world region, then the research layer.
+  state.groups = WORLD_REGIONS.map(name => ({id: name, name, color: REGION_COLORS[name], filter: {region: name, layer: WATCHED}, records: archive.records.filter(r => groupOf(r) === name)}))
+    .filter(g => g.records.length).sort((a, b) => b.records.length - a.records.length);
+  const research = archive.records.filter(r => r.layer === RESEARCH);
+  if (research.length) state.groups.push({id: 'research', name: 'Research literature', color: LIT_COLOR, filter: {layer: RESEARCH}, records: research});
 }
 const inLayer = (r, layer) => !layer || r.layer === layer;
 const withLayer = f => state.mapLayer ? {...f, layer: state.mapLayer} : f;
@@ -173,20 +184,18 @@ function themeShares(records) {
 }
 
 function renderBasins() {
-  const watched = state.registry.basins.filter(b => !b.layer);
-  $('#basin-grid').innerHTML = watched.map(b => {
-    const all = state.records.filter(r => r.basins.includes(b.id));
-    const recs = all.filter(r => r.layer !== RESEARCH), studies = all.length - recs.length;
+  const SHOWN = 6;
+  const card = (b, recs, studies, hidden) => {
     const watches = state.registry.watches.filter(w => w.basins.includes(b.id) && w.kind !== 'literature');
     const live = recs.length > 0;
     const top = themeShares(recs).slice(0, 3).map(([t]) => `<li>${esc(t)}</li>`).join('');
     const years = recs.map(r => r.date?.slice(0, 4)).filter(Boolean).sort();
     const span = years.length ? `${years[0]}–${years.at(-1)}` : '';
     const missing = b.countries.filter(c => !b.covered.includes(c));
-    const watchLinks = watches.map(w => w.hosted
-      ? `<span class="hosted">Hosted here</span> · <a href="${esc(planUrl(w))}">collection plan</a>`
-      : w.siteUrl ? `<a href="${esc(w.siteUrl)}">${esc(w.name)}</a>` : `<a href="${esc(planUrl(w))}">${esc(w.name)} plan</a>`).join(' · ');
-    return `<article class="basin ${live ? 'is-live' : 'is-planned'}">
+    const members = watches.filter(w => !w.hosted), hosted = watches.filter(w => w.hosted);
+    const watchLinks = [...members.map(w => w.siteUrl ? `<a href="${esc(w.siteUrl)}">${esc(w.name)}</a>` : `<a href="${esc(planUrl(w))}">${esc(w.name)} plan</a>`),
+      ...(hosted.length ? [`<span class="hosted">Hosted here</span> · ${hosted.map(w => `<a href="${esc(planUrl(w))}">${esc(hosted.length > 1 ? w.name + ' plan' : 'collection plan')}</a>`).join(' · ')}`] : [])].join(' · ');
+    return `<article class="basin ${live ? 'is-live' : 'is-planned'}"${hidden ? ' hidden' : ''}>
       <header><span class="chip">${live ? 'Live' : 'In preparation'}</span><span class="region">${esc(b.region)}</span></header>
       <h3>${esc(b.name)}</h3>
       ${live ? `<p class="big"><strong>${fmt(recs.length)}</strong> records <span>${esc(span)}</span></p>` : `<p class="big muted">No records collected yet</p>`}
@@ -196,7 +205,32 @@ function renderBasins() {
       ${studies ? `<p class="studies"><button type="button" class="link" data-open-basin="${esc(b.id)}" data-layer="${RESEARCH}">${fmt(studies)} research ${studies === 1 ? 'study' : 'studies'} on this basin →</button></p>` : ''}
       <footer>${watchLinks}${live ? `<button type="button" class="link" data-open-basin="${esc(b.id)}">Open records →</button>` : ''}</footer>
     </article>`;
+  };
+  // Watched basins, grouped by world region; the busiest basins of each region are shown first.
+  const byRegion = new Map();
+  for (const b of state.registry.basins.filter(b => !b.layer)) {
+    const all = state.records.filter(r => r.basins.includes(b.id));
+    const recs = all.filter(r => r.layer !== RESEARCH);
+    const key = worldRegion(b.region) || b.region;
+    if (!byRegion.has(key)) byRegion.set(key, []);
+    byRegion.get(key).push({b, recs, studies: all.length - recs.length});
+  }
+  const sum = list => new Set(list.flatMap(x => x.recs.map(r => r.gid))).size;   // a record filed under two basins counts once
+  $('#basin-grid').innerHTML = [...byRegion.entries()].sort((a, b) => sum(b[1]) - sum(a[1])).map(([region, list]) => {
+    list.sort((a, b) => b.recs.length - a.recs.length);
+    const countries = new Set(list.flatMap(x => x.b.covered));
+    return `<section class="basin-region">
+      <h3 class="region-head"><i class="dot" style="background:${REGION_COLORS[region] || LIT_COLOR}"></i>${esc(region)} <span>${fmt(sum(list))} records · ${countries.size} ${countries.size === 1 ? 'country' : 'countries'} · ${list.length} basins and regions</span></h3>
+      <div class="basin-grid">${list.map((x, i) => card(x.b, x.recs, x.studies, i >= SHOWN)).join('')}</div>
+      ${list.length > SHOWN ? `<p class="more"><button type="button" class="btn ghost" data-more-basins>Show ${list.length - SHOWN} more in ${esc(region)}</button></p>` : ''}
+    </section>`;
   }).join('');
+  $('#basin-grid').addEventListener('click', e => {
+    const more = e.target.closest('[data-more-basins]');
+    if (!more) return;
+    more.closest('.basin-region').querySelectorAll('.basin[hidden]').forEach(el => { el.hidden = false; });
+    more.parentElement.remove();
+  });
 
   // Basins that appear only in the research literature, grouped by region.
   const regions = new Map();
@@ -222,21 +256,20 @@ function planUrl(w) { return `https://github.com/sadiulchyon/global-sand-watch/b
 
 /* ---------- evidence lenses ---------- */
 function renderLenses() {
-  const cols = state.collections;
-  const recsOf = Object.fromEntries(cols.map(w => [w.id, state.records.filter(r => r.watch === w.id)]));
+  const cols = state.groups;
   const cell = (w, key, value) => {
-    const list = recsOf[w.id];
+    const list = w.records;
     const n = list.filter(r => (r[key === 'stage' ? 'stages' : 'domains'] || []).includes(value)).length;
     const pct = list.length ? n / list.length * 100 : 0;
-    return `<td><button type="button" data-watch="${esc(w.id)}" data-${key}="${esc(value)}" style="--p:${(pct / 100).toFixed(3)}" title="${esc(w.name)}: ${fmt(n)} of ${fmt(list.length)} records" ${n ? '' : 'disabled'}>${pct.toFixed(0)}%</button></td>`;
+    return `<td><button type="button" data-group="${esc(w.id)}" data-${key}="${esc(value)}" style="--p:${(pct / 100).toFixed(3)}" title="${esc(w.name)}: ${fmt(n)} of ${fmt(list.length)} records" ${n ? '' : 'disabled'}>${pct.toFixed(0)}%</button></td>`;
   };
   $('#lens-framework').innerHTML = `<table class="matrix">
-    <thead><tr><th scope="col" rowspan="2">Collection</th><th scope="colgroup" colspan="${STAGES.length}">Stage of the mining system</th><th scope="colgroup" colspan="${DOMAINS.length}" class="gap">Kind of impact</th></tr>
+    <thead><tr><th scope="col" rowspan="2">Records from</th><th scope="colgroup" colspan="${STAGES.length}">Stage of the mining system</th><th scope="colgroup" colspan="${DOMAINS.length}" class="gap">Kind of impact</th></tr>
     <tr>${STAGES.map(v => `<th scope="col">${v}</th>`).join('')}${DOMAINS.map((v, i) => `<th scope="col"${i ? '' : ' class="gap"'}>${v}</th>`).join('')}</tr></thead>
-    <tbody>${cols.map(w => `<tr><th scope="row"><i class="dot" style="background:${WATCH_COLORS[w.id]}"></i>${esc(w.name)} <span>${fmt(recsOf[w.id].length)}</span></th>${STAGES.map(v => cell(w, 'stage', v)).join('')}${DOMAINS.map(v => cell(w, 'domain', v)).join('')}</tr>`).join('')}</tbody></table>`;
+    <tbody>${cols.map(w => `<tr><th scope="row"><i class="dot" style="background:${w.color}"></i>${esc(w.name)} <span>${fmt(w.records.length)}</span></th>${STAGES.map(v => cell(w, 'stage', v)).join('')}${DOMAINS.map(v => cell(w, 'domain', v)).join('')}</tr>`).join('')}</tbody></table>`;
   $('#lens-framework').addEventListener('click', e => {
-    const b = e.target.closest('button[data-watch]');
-    if (b) openFilter({watch: b.dataset.watch, ...(b.dataset.stage ? {stage: b.dataset.stage} : {domain: b.dataset.domain})});
+    const b = e.target.closest('button[data-group]');
+    if (b) openFilter({...state.groups.find(g => g.id === b.dataset.group).filter, ...(b.dataset.stage ? {stage: b.dataset.stage} : {domain: b.dataset.domain})});
   });
 
   const levels = [...new Set(UNEP.map(u => u.level))];
@@ -276,18 +309,14 @@ function renderVolumes(country = '', all = false) {
 
 /* ---------- compare ---------- */
 function renderCompare() {
-  const live = state.collections;
+  const live = state.groups;
   const themes = themeShares(state.records).map(([t]) => t);
-  const perWatch = Object.fromEntries(live.map(w => {
-    const recs = state.records.filter(r => r.watch === w.id);
-    const m = new Map(themeShares(recs));
-    return [w.id, {n: recs.length, m}];
-  }));
-  $('#compare-themes').innerHTML = `<div class="cmp-legend">${live.map(w => `<span><i style="background:${WATCH_COLORS[w.id]}"></i>${esc(w.name)} (${fmt(perWatch[w.id].n)})</span>`).join('')}</div>` +
+  const perWatch = Object.fromEntries(live.map(w => [w.id, {n: w.records.length, m: new Map(themeShares(w.records))}]));
+  $('#compare-themes').innerHTML = `<div class="cmp-legend">${live.map(w => `<span><i style="background:${w.color}"></i>${esc(w.name)} (${fmt(perWatch[w.id].n)})</span>`).join('')}</div>` +
     themes.map(t => `<div class="cmp-row"><button type="button" class="cmp-label link" data-theme="${esc(t)}">${esc(t)}</button><div class="cmp-bars">${live.map(w => {
       const v = perWatch[w.id].m.get(t) || 0;
       const pct = v / perWatch[w.id].n * 100;
-      return `<div class="bar" title="${esc(w.name)}: ${fmt(v)} of ${fmt(perWatch[w.id].n)} records"><i style="width:${pct.toFixed(1)}%;background:${WATCH_COLORS[w.id]}"></i><span>${pct.toFixed(0)}%</span></div>`;
+      return `<div class="bar" title="${esc(w.name)}: ${fmt(v)} of ${fmt(perWatch[w.id].n)} records"><i style="width:${pct.toFixed(1)}%;background:${w.color}"></i><span>${pct.toFixed(0)}%</span></div>`;
     }).join('')}</div></div>`).join('');
   $('#compare-themes').addEventListener('click', e => { const b = e.target.closest('[data-theme]'); if (b) openFilter({theme: b.dataset.theme}); });
 
@@ -298,7 +327,7 @@ function renderCompare() {
     if (!y) continue;
     const key = y < '2000' ? 'early' : y;
     if (!years.has(key)) years.set(key, {});
-    years.get(key)[r.watch] = (years.get(key)[r.watch] || 0) + 1;
+    years.get(key)[groupOf(r)] = (years.get(key)[groupOf(r)] || 0) + 1;
   }
   const ys = [...years.keys()].sort((a, b) => (b === 'early') - (a === 'early') || a.localeCompare(b));
   const max = Math.max(...ys.map(y => Object.values(years.get(y)).reduce((a, b) => a + b, 0)));
@@ -307,7 +336,7 @@ function renderCompare() {
     const total = Object.values(parts).reduce((a, b) => a + b, 0);
     const name = y === 'early' ? 'Before 2000' : y;
     return `<button type="button" class="yr" data-year="${y}" title="${name}: ${fmt(total)} records" aria-label="${name}: ${fmt(total)} records">
-      <span class="stack" style="height:${(total / max * 100).toFixed(1)}%">${live.map(w => parts[w.id] ? `<i style="flex:${parts[w.id]};background:${WATCH_COLORS[w.id]}"></i>` : '').join('')}</span>
+      <span class="stack" style="height:${(total / max * 100).toFixed(1)}%">${live.map(w => parts[w.id] ? `<i style="flex:${parts[w.id]};background:${w.color}"></i>` : '').join('')}</span>
       <span class="yl">${y === 'early' ? '<00' : y.slice(2)}</span></button>`;
   }).join('');
   $('#timeline').addEventListener('click', e => {
@@ -321,6 +350,7 @@ const FACETS = {
   basin: {all: 'All basins', values: r => r.basins, label: v => state.basinById[v]?.name || v},
   country: {all: 'All countries', values: r => r.countries},
   watch: {all: 'All collections', values: r => [r.watch], label: v => state.watchById[v]?.name || v},
+  region: {all: 'All world regions', values: r => r.regions || [], order: WORLD_REGIONS},
   layer: {all: 'Watches and research', values: r => [r.layer]},
   theme: {all: 'All themes', values: r => r.themes},
   stage: {all: 'Any stage', values: r => r.stages || [], order: STAGES},
@@ -365,7 +395,7 @@ function renderResults() {
     const showOriginal = r.titleEn && r.titleEn !== r.title;
     const where = [r.publisher, r.rivers.slice(0, 3).join(', '), (r.counties || []).join(', '), r.countries.join(', ')].filter(Boolean).join(' · ');
     return `<li><button type="button" class="rec" data-gid="${esc(r.gid)}">
-      <span class="meta"><i class="dot" style="background:${WATCH_COLORS[r.watch]}"></i>${esc(w?.name || r.watch)} · ${esc(r.category)} · ${esc(dateLabel(r))}</span>
+      <span class="meta"><i class="dot" style="background:${colorOf(r)}"></i>${esc(w?.name || r.watch)} · ${esc(r.category)} · ${esc(dateLabel(r))}</span>
       <span class="t">${esc(r.titleEn || r.title)}</span>
       ${showOriginal ? `<span class="orig" lang="">${esc(r.title)}</span>` : ''}
       <span class="where">${esc(where)}</span>
@@ -447,7 +477,7 @@ function detail(gid) {
   ].filter(([, v]) => v);
   const also = (r.alsoIn || []).map(g => state.byGid.get(g)).filter(Boolean);
   const more = related(r);
-  $('#d-body').innerHTML = `<p class="meta"><i class="dot" style="background:${WATCH_COLORS[r.watch]}"></i>${esc(r.category)} · ${esc(r.gid)}</p>
+  $('#d-body').innerHTML = `<p class="meta"><i class="dot" style="background:${colorOf(r)}"></i>${esc(r.category)} · ${esc(r.gid)}</p>
     <h2 id="d-title">${esc(r.titleEn || r.title)}</h2>
     ${r.titleEn && r.titleEn !== r.title ? `<p class="orig">${esc(r.title)}</p>` : ''}
     <p class="summary">${esc(r.summary)}</p>

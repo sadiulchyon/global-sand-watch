@@ -13,6 +13,7 @@ import {existsSync, readFileSync, writeFileSync, mkdirSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {adapt} from './adapters.mjs';
+import {worldRegion} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const registry = JSON.parse(readFileSync(path.join(root, 'public/watches.json'), 'utf8'));
@@ -99,6 +100,10 @@ for (const group of bySource.values()) {
 }
 for (const [r, others] of linked) r.alsoIn = [...others].sort();
 const crossWatch = new Set([...linked.keys()].map(r => [r.gid, ...r.alsoIn].sort()[0])).size;
+
+// World region(s) of each record, from the regions of its basins; used to group and filter collections.
+const regionOfBasin = Object.fromEntries(registry.basins.map(b => [b.id, worldRegion(b.region)]));
+for (const r of records) r.regions = [...new Set(r.basins.map(b => regionOfBasin[b]).filter(Boolean))];
 
 records.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid));
 const archive = {
