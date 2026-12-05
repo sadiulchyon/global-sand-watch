@@ -1,0 +1,84 @@
+{
+ "watch": "morocco",
+ "name": "Morocco",
+ "status": "Seed collection: 18 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "MAR",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "French",
+  "Arabic",
+  "English"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "ma-rivers",
+   "name": "Morocco: rivers, dunes and coast"
+  }
+ ],
+ "basinAssignment": "File every record under ma-rivers.",
+ "searchTerms": {
+  "French": [
+   "pillage de sable",
+   "sable des dunes pillage",
+   "carrières de sable",
+   "dragage de sable",
+   "mafia du sable"
+  ],
+  "Arabic": [
+   "نهب الرمال",
+   "مقالع الرمال",
+   "سرقة الرمال"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Le Matin",
+   "kind": "News"
+  },
+  {
+   "name": "L'Economiste",
+   "kind": "News"
+  },
+  {
+   "name": "Médias24",
+   "kind": "News"
+  },
+  {
+   "name": "Le360",
+   "kind": "News"
+  },
+  {
+   "name": "TelQuel",
+   "kind": "News"
+  },
+  {
+   "name": "Hespress",
+   "kind": "News"
+  },
+  {
+   "name": "Yabiladi",
+   "kind": "News"
+  },
+  {
+   "name": "Maghreb Arabe Presse",
+   "kind": "News"
+  },
+  {
+   "name": "Morocco World News",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}

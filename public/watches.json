@@ -996,6 +996,134 @@
       "region": "Americas"
     },
     {
+      "id": "benin",
+      "name": "Benin",
+      "prefix": "BEN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Benin"
+      ],
+      "basins": [
+        "bj-rivers"
+      ],
+      "defaultBasin": "bj-rivers",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/benin/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/benin/archive.json",
+      "region": "Africa"
+    },
+    {
+      "id": "cameroon",
+      "name": "Cameroon",
+      "prefix": "CMR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Cameroon"
+      ],
+      "basins": [
+        "cm-rivers"
+      ],
+      "defaultBasin": "cm-rivers",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/cameroon/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/cameroon/archive.json",
+      "region": "Africa"
+    },
+    {
+      "id": "algeria",
+      "name": "Algeria",
+      "prefix": "DZA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Algeria"
+      ],
+      "basins": [
+        "dz-rivers"
+      ],
+      "defaultBasin": "dz-rivers",
+      "languages": [
+        "Arabic",
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/algeria/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/algeria/archive.json",
+      "region": "Africa"
+    },
+    {
+      "id": "morocco",
+      "name": "Morocco",
+      "prefix": "MAR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Morocco"
+      ],
+      "basins": [
+        "ma-rivers"
+      ],
+      "defaultBasin": "ma-rivers",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/morocco/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/morocco/archive.json",
+      "region": "Africa"
+    },
+    {
+      "id": "mali",
+      "name": "Mali",
+      "prefix": "MLI",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Mali"
+      ],
+      "basins": [
+        "niger"
+      ],
+      "defaultBasin": "niger",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/mali/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-05 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/mali/archive.json",
+      "region": "Africa"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -1721,7 +1849,8 @@
         "Benin"
       ],
       "covered": [
-        "Nigeria"
+        "Nigeria",
+        "Mali"
       ],
       "pin": [
         -7.9,
@@ -2397,6 +2526,23 @@
       "note": "Quarrying on the Yallahs, Rio Minho, Rio Cobre and other rivers, and beach sand theft."
     },
     {
+      "id": "dz-rivers",
+      "name": "Algeria: wadis and coast",
+      "short": "Algeria",
+      "region": "North Africa",
+      "countries": [
+        "Algeria"
+      ],
+      "covered": [
+        "Algeria"
+      ],
+      "pin": [
+        3.3,
+        36.3
+      ],
+      "note": "Sand taken from wadi beds and beaches in northern Algeria."
+    },
+    {
       "id": "jp-rivers",
       "name": "Japan rivers",
       "short": "Japan",
@@ -2721,7 +2867,7 @@
     },
     {
       "id": "bj-rivers",
-      "name": "Benin: Ouémé, Mono and coastal lagoons",
+      "name": "Benin: rivers, lagoons and coast",
       "short": "Benin",
       "region": "West & Central Africa",
       "countries": [
@@ -2734,8 +2880,7 @@
         2.4,
         6.5
       ],
-      "layer": "literature",
-      "note": "Estuaries and lagoons of southern Benin."
+      "note": "Ouémé and Mono rivers, Lake Nokoué and the coastal lagoons, and beach sand."
     },
     {
       "id": "cm-rivers",
@@ -2749,11 +2894,10 @@
         "Cameroon"
       ],
       "pin": [
-        10.2,
-        5.7
+        10.6,
+        4.6
       ],
-      "layer": "literature",
-      "note": "Streams of the Cameroon western highlands and the Wouri estuary."
+      "note": "Sanaga, Wouri, Nyong and Mungo rivers and the streams of the western highlands."
     },
     {
       "id": "sl-rivers",
@@ -2865,7 +3009,7 @@
     },
     {
       "id": "ma-rivers",
-      "name": "Morocco: Sebou",
+      "name": "Morocco: rivers, dunes and coast",
       "short": "Morocco",
       "region": "North Africa",
       "countries": [
@@ -2875,11 +3019,10 @@
         "Morocco"
       ],
       "pin": [
-        -5.5,
-        34.3
+        -6.3,
+        34.0
       ],
-      "layer": "literature",
-      "note": "Sebou River."
+      "note": "Sebou, Oum Er-Rbia and other rivers, coastal dunes and beaches (Kénitra, Larache, Asilah, Safi), and seabed dredging."
     },
     {
       "id": "et-rivers",

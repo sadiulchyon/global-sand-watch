@@ -1,0 +1,61 @@
+{
+  "watch": "cameroon",
+  "country": "Cameroon",
+  "idPrefix": "CMR",
+  "label": "Cameroon",
+  "basins": [
+    {
+      "id": "cm-rivers",
+      "name": "Cameroon rivers"
+    }
+  ],
+  "counties": [
+    "Adamawa",
+    "Centre",
+    "East",
+    "Far North",
+    "Littoral",
+    "North",
+    "Northwest",
+    "South",
+    "Southwest",
+    "West"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Atlantic Ocean",
+    "Kribi coast",
+    "Mbam",
+    "Sanaga",
+    "Wouri"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Cameroon sand mining",
+    "illegal sand mining Cameroon river",
+    "exploitation du sable Sanaga",
+    "extraction de sable Wouri",
+    "carrières de sable",
+    "creuseurs de sable",
+    "sand mining Cameroon",
+    "sand miners Wouri"
+  ],
+  "historicalSearches": [
+    "Cameroon sand mining river",
+    "exploitation du sable Sanaga"
+  ],
+  "focusedSearches": [
+    "Cameroon rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|carrières|creuseurs|exploitation|extraction",
+  "scope": "Only include sources substantively about sand and gravel extraction in Cameroon. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under cm-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "cm-rivers"
+}

@@ -1,0 +1,71 @@
+{
+  "watch": "morocco",
+  "country": "Morocco",
+  "idPrefix": "MAR",
+  "label": "Morocco",
+  "basins": [
+    {
+      "id": "ma-rivers",
+      "name": "Morocco: rivers, dunes and coast"
+    }
+  ],
+  "counties": [
+    "Casablanca-Settat",
+    "Marrakech-Safi",
+    "Oriental",
+    "Tanger-Tétouan"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Atlantic coast at Larache",
+    "Atlantic coast at Mehdia",
+    "Atlantic coast at Mohammedia",
+    "Atlantic coast between Larache and Tangier",
+    "Atlantic coast between Safi and Essaouira",
+    "Atlantic coast between Tangier and Asilah",
+    "Atlantic coast between Tangier and Assilah",
+    "Atlantic coast from Tangier to Casablanca",
+    "Atlantic coast of Kénitra province",
+    "Atlantic coast south of Casablanca",
+    "Mediterranean and Atlantic beaches near Tangier",
+    "Mediterranean coast at Saïdia",
+    "Mehdia beach",
+    "Moroccan coast",
+    "Moroccan coast and beaches",
+    "Moulouya",
+    "Sebou estuary",
+    "coastal dunes",
+    "wadi beds"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Morocco sand mining",
+    "illegal sand mining Morocco river",
+    "pillage de sable",
+    "sable des dunes pillage",
+    "carrières de sable",
+    "dragage de sable",
+    "mafia du sable",
+    "نهب الرمال",
+    "مقالع الرمال",
+    "سرقة الرمال"
+  ],
+  "historicalSearches": [
+    "Morocco sand mining river",
+    "pillage de sable"
+  ],
+  "focusedSearches": [
+    "Morocco: rivers, dunes and coast sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|carrières|dragage|mafia|pillage|sable|سرقة|مقالع|نهب",
+  "scope": "Only include sources substantively about sand and gravel extraction in Morocco. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under ma-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ma-rivers"
+}

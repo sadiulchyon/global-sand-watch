@@ -1,0 +1,65 @@
+{
+  "watch": "algeria",
+  "country": "Algeria",
+  "idPrefix": "DZA",
+  "label": "Algeria",
+  "basins": [
+    {
+      "id": "dz-rivers",
+      "name": "Algeria: wadis and coast"
+    }
+  ],
+  "counties": [
+    "Alger",
+    "Blida",
+    "Boumerdès",
+    "Béjaïa",
+    "Chlef",
+    "Jijel",
+    "Skikda",
+    "Tipaza",
+    "Tizi Ouzou"
+  ],
+  "adminLabel": "wilaya",
+  "rivers": [
+    "Boumerdès beaches",
+    "Boumerdès coast",
+    "Chlef coast",
+    "Club des Pins beach",
+    "Jijel coast",
+    "Oued Cheliff",
+    "Oued Sebaou",
+    "Reghaïa coast",
+    "Soummam",
+    "wadi beds"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Algeria sand mining",
+    "illegal sand mining Algeria river",
+    "pillage de sable oued",
+    "extraction illicite de sable",
+    "pillage du sable des plages",
+    "sablières oued",
+    "نهب الرمال",
+    "سرقة رمال الوديان"
+  ],
+  "historicalSearches": [
+    "Algeria sand mining river",
+    "pillage de sable oued"
+  ],
+  "focusedSearches": [
+    "Algeria: wadis and coast sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extraction|pillage|sablières|سرقة|نهب",
+  "scope": "Only include sources substantively about sand and gravel extraction in Algeria. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under dz-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "dz-rivers"
+}
