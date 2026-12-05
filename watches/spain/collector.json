@@ -1,0 +1,79 @@
+{
+  "watch": "spain",
+  "country": "Spain",
+  "idPrefix": "ESP",
+  "label": "Spain",
+  "basins": [
+    {
+      "id": "ebro",
+      "name": "Ebro"
+    },
+    {
+      "id": "es-other",
+      "name": "Spain: other rivers and coasts"
+    }
+  ],
+  "counties": [
+    "Andalusia",
+    "Aragon",
+    "Asturias",
+    "Balearic Islands",
+    "Basque Country",
+    "Canary Islands",
+    "Cantabria",
+    "Castile and León",
+    "Castilla-La Mancha",
+    "Catalonia",
+    "Extremadura",
+    "Galicia",
+    "La Rioja",
+    "Madrid",
+    "Murcia",
+    "Navarre",
+    "Valencian Community",
+    "Ceuta",
+    "Melilla"
+  ],
+  "adminLabel": "autonomous community",
+  "rivers": [
+    "Aragón Subordán",
+    "Barranco del Horno",
+    "Barranquillo de Cha Silveria",
+    "Barranquillo de Las Arenitas",
+    "Cinca",
+    "Duero",
+    "Llobregat",
+    "Mediterranean coast off Valencia",
+    "Mediterranean coast south of the Llobregat",
+    "Rambla de la Murta"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Spain sand mining",
+    "illegal sand mining Spain river",
+    "extracción de áridos río",
+    "extracción ilegal de áridos",
+    "gravera río",
+    "extracción de grava cauce",
+    "extracción de arena playa"
+  ],
+  "historicalSearches": [
+    "Spain sand mining river",
+    "extracción de áridos río"
+  ],
+  "focusedSearches": [
+    "Ebro sand mining",
+    "Spain: other rivers and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extracción|gravera",
+  "scope": "Only include sources substantively about sand and gravel extraction in Spain. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Ebro and its tributaries go to ebro; everything else and national items go to es-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "es-other"
+}

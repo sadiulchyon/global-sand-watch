@@ -1,0 +1,74 @@
+{
+  "watch": "italy",
+  "country": "Italy",
+  "idPrefix": "ITA",
+  "label": "Italy",
+  "basins": [
+    {
+      "id": "it-rivers",
+      "name": "Italy rivers and coasts"
+    }
+  ],
+  "counties": [
+    "Abruzzo",
+    "Aosta Valley",
+    "Apulia",
+    "Basilicata",
+    "Calabria",
+    "Campania",
+    "Emilia-Romagna",
+    "Friuli Venezia Giulia",
+    "Lazio",
+    "Liguria",
+    "Lombardy",
+    "Marche",
+    "Molise",
+    "Piedmont",
+    "Sardinia",
+    "Sicily",
+    "Trentino-Alto Adige",
+    "Tuscany",
+    "Umbria",
+    "Veneto"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Castel Volturno coast",
+    "Isca beach",
+    "Magra",
+    "Po",
+    "Simeto",
+    "Valanidi",
+    "Vara",
+    "Volturno"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Italy sand mining",
+    "illegal sand mining Italy river",
+    "escavazioni abusive in alveo",
+    "escavazione abusiva di ghiaia fiume",
+    "furto di sabbia fiume Po",
+    "estrazione abusiva di inerti",
+    "cave in alveo",
+    "furto di sabbia spiaggia"
+  ],
+  "historicalSearches": [
+    "Italy sand mining river",
+    "escavazioni abusive in alveo"
+  ],
+  "focusedSearches": [
+    "Italy rivers and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|cave|escavazione|escavazioni|estrazione|furto",
+  "scope": "Only include sources substantively about sand and gravel extraction in Italy. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under it-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "it-rivers"
+}

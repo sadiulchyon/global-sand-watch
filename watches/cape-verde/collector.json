@@ -1,0 +1,57 @@
+{
+  "watch": "cape-verde",
+  "country": "Cape Verde",
+  "idPrefix": "CPV",
+  "label": "Cape Verde",
+  "basins": [
+    {
+      "id": "cv-coast",
+      "name": "Cabo Verde: beaches and stream mouths"
+    }
+  ],
+  "counties": [
+    "Brava",
+    "Fogo",
+    "Maio",
+    "Santiago",
+    "Santo Antão",
+    "São Vicente"
+  ],
+  "adminLabel": "island",
+  "rivers": [
+    "Beaches and stream beds nationwide",
+    "Cape Verde coast",
+    "Fonte Bila beach",
+    "Praia Grande beach",
+    "Ribeira da Barca",
+    "Ribeira da Barca beach",
+    "Santiago beaches and stream beds",
+    "São Vicente beaches"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Cape Verde sand mining",
+    "illegal sand mining Cape Verde river",
+    "apanha de areia",
+    "extração de inertes",
+    "apanha ilegal de areia praia"
+  ],
+  "historicalSearches": [
+    "Cape Verde sand mining river",
+    "apanha de areia"
+  ],
+  "focusedSearches": [
+    "Cabo Verde: beaches and stream mouths sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|apanha|extração",
+  "scope": "Only include sources substantively about sand and gravel extraction in Cape Verde. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under cv-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "cv-coast"
+}

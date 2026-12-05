@@ -1,0 +1,59 @@
+{
+  "watch": "portugal",
+  "country": "Portugal",
+  "idPrefix": "PRT",
+  "label": "Portugal",
+  "basins": [
+    {
+      "id": "pt-estuaries",
+      "name": "Portugal rivers and estuaries"
+    }
+  ],
+  "counties": [
+    "Aveiro",
+    "Braga",
+    "Madeira",
+    "Porto",
+    "Viana do Castelo"
+  ],
+  "adminLabel": "district or region",
+  "rivers": [
+    "Douro River",
+    "Lima River",
+    "Madeira coast",
+    "Madeira seabed",
+    "Madeira streams",
+    "Praia da Tabua",
+    "Ria de Aveiro coast",
+    "Ribeira dos Socorridos",
+    "Vagueira coast"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Portugal sand mining",
+    "illegal sand mining Portugal river",
+    "extração de inertes",
+    "extração ilegal de areia",
+    "extração de areias rio Douro",
+    "Entre-os-Rios extração de areias",
+    "dragagens areia Tejo"
+  ],
+  "historicalSearches": [
+    "Portugal sand mining river",
+    "extração de inertes"
+  ],
+  "focusedSearches": [
+    "Portugal rivers and estuaries sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|Entre\\-os\\-Rios|dragagens|extração",
+  "scope": "Only include sources substantively about sand and gravel extraction in Portugal. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under pt-estuaries.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "pt-estuaries"
+}

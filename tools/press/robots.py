@@ -1,0 +1,74 @@
+"""Report which source pages their publisher's robots.txt disallows for Claude's agents.
+
+Usage: python3 -I tools/press/robots.py OUT.json FILE.json [FILE.json ...]
+FILE is a candidate list (agent output) or a watch archive. For every record URL the report says which of the
+named agents are disallowed by a robots.txt group that names them, and whether the general "*" group disallows it.
+Matching follows RFC 9309: the longest matching rule wins, and allow wins a tie. A robots.txt that cannot be
+read is reported as unknown.
+"""
+import sys, json, re, urllib.request, urllib.parse, gzip
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+AGENTS = ('claude-user', 'claudebot', 'claude-searchbot', 'claude-web', 'anthropic-ai')
+UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36'
+
+def parse(text):
+    groups, agents, rules, in_rules = {}, [], [], False
+    for line in text.splitlines():
+        line = line.split('#', 1)[0].strip()
+        if ':' not in line: continue
+        key, value = (x.strip() for x in line.split(':', 1)); key = key.lower()
+        if key == 'user-agent':
+            if in_rules: agents, rules, in_rules = [], [], False
+            agents.append(value.lower()); groups.setdefault(value.lower(), [])
+        elif key in ('allow', 'disallow') and agents:
+            in_rules = True
+            if value:
+                for a in agents: groups[a].append((key == 'allow', value))
+    return groups
+
+def blocked(rules, path):
+    best = (-1, True)
+    for allow, pattern in rules:
+        rx = re.escape(pattern).replace(r'\*', '.*')
+        if rx.endswith(r'\$'): rx = rx[:-2] + '$'
+        if re.match(rx, path):
+            if len(pattern) > best[0] or (len(pattern) == best[0] and allow): best = (len(pattern), allow)
+    return not best[1]
+
+def fetch(origin):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(origin + '/robots.txt', headers={'User-Agent': UA}), timeout=20) as r:
+            data = r.read(600000)
+        if data[:2] == b'\x1f\x8b': data = gzip.decompress(data)
+        text = data.decode('utf-8', 'ignore')
+        return origin, None if text.lstrip()[:1] == '<' else parse(text)
+    except urllib.error.HTTPError as e:
+        return origin, {} if e.code in (404, 410) else None
+    except Exception:
+        return origin, None
+
+def records(path):
+    d = json.loads(Path(path).read_text())
+    return d['records'] if isinstance(d, dict) else d
+
+if __name__ == '__main__':
+    out, files = sys.argv[1], sys.argv[2:]
+    items = [(f, r) for f in files for r in records(f)]
+    def target(r): return r.get('evidenceUrl') or r['url']
+    def origin(u): p = urllib.parse.urlsplit(u); return f'{p.scheme}://{p.netloc}'
+    with ThreadPoolExecutor(16) as pool: robots = dict(pool.map(fetch, sorted({origin(target(r)) for _, r in items})))
+    report = []
+    for f, r in items:
+        u = target(r); p = urllib.parse.urlsplit(u); path = (p.path or '/') + ('?' + p.query if p.query else '')
+        g = robots[origin(u)]
+        entry = {'file': f, 'url': r['url'], 'host': p.netloc.lower().removeprefix('www.'), 'unknown': g is None, 'agents': [], 'general': False}
+        if g:
+            entry['agents'] = [a for a in AGENTS if a in g and blocked(g[a], path)]
+            entry['general'] = blocked(g.get('*', []), path)
+        report.append(entry)
+    Path(out).write_text(json.dumps(report, ensure_ascii=False, indent=1))
+    hit = [e for e in report if e['agents']]
+    print(f"{len(report)} pages, {len({e['host'] for e in report})} publishers; disallowed for a named Claude agent: {len(hit)} pages from {len({e['host'] for e in hit})} publishers")
+    print(f"of which disallowed for claude-user: {sum('claude-user' in e['agents'] for e in hit)}; disallowed by the general group only: {sum(e['general'] and not e['agents'] for e in report)}; robots.txt unreadable: {sum(e['unknown'] for e in report)}")

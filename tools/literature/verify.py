@@ -25,6 +25,7 @@ def json_text(raw):
     chunks = re.findall(r'(?is)<script[^>]*>(.*?)</script>', raw)
     t = ' '.join(chunks)
     t = re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), t)
+    t = t.encode('utf-16', 'surrogatepass').decode('utf-16', 'replace')   # join escaped surrogate pairs; drop unpaired ones
     t = t.replace('\\n', ' ').replace('\\"', '"').replace('\\/', '/').replace('\\t', ' ')
     return re.sub(r'(?s)<[^>]+>', ' ', t)
 

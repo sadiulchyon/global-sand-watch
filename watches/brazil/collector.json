@@ -1,0 +1,98 @@
+{
+  "watch": "brazil",
+  "country": "Brazil",
+  "idPrefix": "BRA",
+  "label": "Brazil",
+  "basins": [
+    {
+      "id": "br-rivers",
+      "name": "Brazil rivers and coasts"
+    }
+  ],
+  "counties": [
+    "Acre",
+    "Alagoas",
+    "Amapá",
+    "Amazonas",
+    "Bahia",
+    "Ceará",
+    "Distrito Federal",
+    "Espírito Santo",
+    "Goiás",
+    "Maranhão",
+    "Mato Grosso",
+    "Mato Grosso do Sul",
+    "Minas Gerais",
+    "Pará",
+    "Paraíba",
+    "Paraná",
+    "Pernambuco",
+    "Piauí",
+    "Rio de Janeiro",
+    "Rio Grande do Norte",
+    "Rio Grande do Sul",
+    "Rondônia",
+    "Roraima",
+    "Santa Catarina",
+    "São Paulo",
+    "Sergipe",
+    "Tocantins"
+  ],
+  "adminLabel": "state",
+  "rivers": [
+    "Alto Iguaçu protected area",
+    "Canduípe River",
+    "Cascavel stream",
+    "Dourados River",
+    "Dunas do Cavalo Russo",
+    "Guandu River",
+    "Iguaçu River",
+    "Itapecuru River",
+    "Jacuí River",
+    "Lake Guaíba",
+    "Mearim River",
+    "Mogi-Guaçu River",
+    "Munim River",
+    "Paraíba River",
+    "Paraíba do Sul River",
+    "Parnaíba River",
+    "Pomba River",
+    "Poti River",
+    "Praia do Francês",
+    "Preto River",
+    "Santa Clara River",
+    "Tibagi River",
+    "Una River",
+    "Volta Grande reservoir"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Brazil sand mining",
+    "illegal sand mining Brazil river",
+    "extração ilegal de areia",
+    "extração de areia rio",
+    "dragagem de areia",
+    "areal clandestino",
+    "mineração de areia",
+    "draga de areia apreendida",
+    "illegal sand mining Brazil"
+  ],
+  "historicalSearches": [
+    "Brazil sand mining river",
+    "extração ilegal de areia"
+  ],
+  "focusedSearches": [
+    "Brazil rivers and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|areal|draga|dragagem|extração|mineração",
+  "scope": "Only include sources substantively about sand and gravel extraction in Brazil. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under br-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "br-rivers"
+}

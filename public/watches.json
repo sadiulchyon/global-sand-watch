@@ -617,6 +617,158 @@
       "region": "Americas"
     },
     {
+      "id": "brazil",
+      "name": "Brazil",
+      "prefix": "BRA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Brazil"
+      ],
+      "basins": [
+        "br-rivers"
+      ],
+      "defaultBasin": "br-rivers",
+      "languages": [
+        "Portuguese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/brazil/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/brazil/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "cape-verde",
+      "name": "Cape Verde",
+      "prefix": "CPV",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Cape Verde"
+      ],
+      "basins": [
+        "cv-coast"
+      ],
+      "defaultBasin": "cv-coast",
+      "languages": [
+        "Portuguese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/cape-verde/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/cape-verde/archive.json",
+      "region": "Africa"
+    },
+    {
+      "id": "portugal",
+      "name": "Portugal",
+      "prefix": "PRT",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Portugal"
+      ],
+      "basins": [
+        "pt-estuaries"
+      ],
+      "defaultBasin": "pt-estuaries",
+      "languages": [
+        "Portuguese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/portugal/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/portugal/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "italy",
+      "name": "Italy",
+      "prefix": "ITA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Italy"
+      ],
+      "basins": [
+        "it-rivers"
+      ],
+      "defaultBasin": "it-rivers",
+      "languages": [
+        "Italian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/italy/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/italy/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "spain",
+      "name": "Spain",
+      "prefix": "ESP",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Spain"
+      ],
+      "basins": [
+        "ebro",
+        "es-other"
+      ],
+      "defaultBasin": "es-other",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/spain/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/spain/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "greece",
+      "name": "Greece",
+      "prefix": "GRC",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Greece"
+      ],
+      "basins": [
+        "gr-rivers"
+      ],
+      "defaultBasin": "gr-rivers",
+      "languages": [
+        "Greek"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/greece/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/greece/archive.json",
+      "region": "Europe"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -705,6 +857,7 @@
         "au-southeast",
         "az-rivers",
         "bj-rivers",
+        "br-rivers",
         "chao-phraya",
         "cm-rivers",
         "cn-national",
@@ -1745,6 +1898,125 @@
       "note": "Lower Fraser gravel reach, British Columbia."
     },
     {
+      "id": "br-rivers",
+      "name": "Brazil rivers and coasts",
+      "short": "Brazil",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Brazil"
+      ],
+      "covered": [
+        "Brazil"
+      ],
+      "pin": [
+        -47.9,
+        -15.8
+      ],
+      "note": "Sand dredging and pits on the Paraíba do Sul, Jacuí, Tietê, Paraná, Amazon-basin and other rivers, and coastal and dune sand."
+    },
+    {
+      "id": "it-rivers",
+      "name": "Italy rivers and coasts",
+      "short": "Italy",
+      "region": "Europe",
+      "countries": [
+        "Italy"
+      ],
+      "covered": [
+        "Italy"
+      ],
+      "pin": [
+        11.6,
+        45.1
+      ],
+      "note": "Po and its tributaries, the Piave, Brenta and Tagliamento, the Arno and other Apennine rivers, southern rivers, and beach sand."
+    },
+    {
+      "id": "ebro",
+      "name": "Ebro",
+      "short": "Ebro",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -0.4,
+        41.7
+      ],
+      "note": "Ebro and its Pyrenean tributaries."
+    },
+    {
+      "id": "es-other",
+      "name": "Spain: other rivers and coasts",
+      "short": "Spain other",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -3.9,
+        39.6
+      ],
+      "note": "Tagus–Jarama, Duero, Guadalquivir, Miño and Galician rivers, Mediterranean coastal rivers and ephemeral streams, and beach and seabed sand."
+    },
+    {
+      "id": "gr-rivers",
+      "name": "Greece rivers and coasts",
+      "short": "Greece",
+      "region": "Europe",
+      "countries": [
+        "Greece"
+      ],
+      "covered": [
+        "Greece"
+      ],
+      "pin": [
+        22.2,
+        39.5
+      ],
+      "note": "Pinios, Axios, Acheloos and other rivers and torrents, and beach sand."
+    },
+    {
+      "id": "cv-coast",
+      "name": "Cabo Verde: beaches and stream mouths",
+      "short": "Cabo Verde",
+      "region": "West & Central Africa",
+      "countries": [
+        "Cape Verde"
+      ],
+      "covered": [
+        "Cape Verde"
+      ],
+      "pin": [
+        -23.6,
+        15.1
+      ],
+      "note": "Sand harvesting (\"apanha de areia\") on the beaches and stream mouths of Santiago and other islands."
+    },
+    {
+      "id": "pt-estuaries",
+      "name": "Portugal rivers and estuaries",
+      "short": "Portugal",
+      "region": "Europe",
+      "countries": [
+        "Portugal"
+      ],
+      "covered": [
+        "Portugal"
+      ],
+      "pin": [
+        -8.9,
+        39.4
+      ],
+      "note": "Douro, Tagus, Mondego and other rivers and their estuaries (\"extração de inertes\"), and coastal sand."
+    },
+    {
       "id": "jp-rivers",
       "name": "Japan rivers",
       "short": "Japan",
@@ -1944,60 +2216,6 @@
       "note": "French sites outside the Rhône system."
     },
     {
-      "id": "it-rivers",
-      "name": "Italy: Po, north-eastern and Apennine rivers",
-      "short": "Italy",
-      "region": "Europe",
-      "countries": [
-        "Italy"
-      ],
-      "covered": [
-        "Italy"
-      ],
-      "pin": [
-        11.6,
-        45.1
-      ],
-      "layer": "literature",
-      "note": "Po tributaries, the Piave, Brenta and Tagliamento, and the Arno and other Apennine rivers."
-    },
-    {
-      "id": "ebro",
-      "name": "Ebro",
-      "short": "Ebro",
-      "region": "Europe",
-      "countries": [
-        "Spain"
-      ],
-      "covered": [
-        "Spain"
-      ],
-      "pin": [
-        -0.4,
-        41.7
-      ],
-      "layer": "literature",
-      "note": "Ebro and its Pyrenean tributaries."
-    },
-    {
-      "id": "es-other",
-      "name": "Spain: other rivers",
-      "short": "Spain other",
-      "region": "Europe",
-      "countries": [
-        "Spain"
-      ],
-      "covered": [
-        "Spain"
-      ],
-      "pin": [
-        -1.2,
-        39.6
-      ],
-      "layer": "literature",
-      "note": "Mediterranean coastal rivers and ephemeral streams, and the Tagus–Jarama."
-    },
-    {
       "id": "vistula",
       "name": "Vistula (Polish Carpathian rivers)",
       "short": "Vistula",
@@ -2043,24 +2261,6 @@
       ],
       "layer": "literature",
       "note": "Danube tributaries including the Maros/Mureş, Velika Morava, Prahova and Buzău."
-    },
-    {
-      "id": "gr-rivers",
-      "name": "Greece rivers",
-      "short": "Greece",
-      "region": "Europe",
-      "countries": [
-        "Greece"
-      ],
-      "covered": [
-        "Greece"
-      ],
-      "pin": [
-        22.2,
-        39.5
-      ],
-      "layer": "literature",
-      "note": "Pinios and other Greek rivers and torrents."
     },
     {
       "id": "nw-europe",
@@ -2126,7 +2326,6 @@
         "Paraguay"
       ],
       "covered": [
-        "Brazil",
         "Colombia",
         "Argentina",
         "Uruguay",
@@ -2175,24 +2374,6 @@
       ],
       "layer": "literature",
       "note": "Streams of the Cameroon western highlands and the Wouri estuary."
-    },
-    {
-      "id": "cv-coast",
-      "name": "Cabo Verde: Santiago Island",
-      "short": "Cabo Verde",
-      "region": "West & Central Africa",
-      "countries": [
-        "Cape Verde"
-      ],
-      "covered": [
-        "Cape Verde"
-      ],
-      "pin": [
-        -23.6,
-        15.1
-      ],
-      "layer": "literature",
-      "note": "Shore and stream-mouth sand harvesting on Santiago Island."
     },
     {
       "id": "sl-rivers",
@@ -2283,24 +2464,6 @@
       ],
       "layer": "literature",
       "note": "Goychay River in central Azerbaijan."
-    },
-    {
-      "id": "pt-estuaries",
-      "name": "Portugal: Tagus and Mondego estuaries",
-      "short": "Portugal",
-      "region": "Europe",
-      "countries": [
-        "Portugal"
-      ],
-      "covered": [
-        "Portugal"
-      ],
-      "pin": [
-        -8.9,
-        39.4
-      ],
-      "layer": "literature",
-      "note": "Dredged reaches of the Tagus and Mondego estuaries."
     },
     {
       "id": "gm-coast",
