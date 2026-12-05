@@ -1,0 +1,117 @@
+{
+ "watch": "china",
+ "name": "China (beyond the Mekong)",
+ "status": "Seed collection: 47 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "CHN",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "Chinese",
+  "English"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "yangtze",
+   "name": "Yangtze (Chang Jiang)"
+  },
+  {
+   "id": "pearl",
+   "name": "Pearl (Zhujiang)"
+  },
+  {
+   "id": "huai",
+   "name": "Huai (incl. Lake Hongze)"
+  },
+  {
+   "id": "cn-coast",
+   "name": "China: sea sand and coastal waters"
+  },
+  {
+   "id": "cn-national",
+   "name": "China (other rivers and national scope)"
+  }
+ ],
+ "basinAssignment": "The Yangtze with Poyang and Dongting lakes and its tributaries go to yangtze; the Xijiang, Beijiang, Dongjiang and Pearl River Delta to pearl; the Huai and Lake Hongze to huai; sea sand to cn-coast; other rivers and national items to cn-national. Lancang (upper Mekong) items belong to Mekong Sand Watch.",
+ "searchTerms": {
+  "Chinese": [
+   "非法采砂",
+   "盗采江砂",
+   "采砂船",
+   "盗采海砂",
+   "河道采砂管理",
+   "鄱阳湖 采砂",
+   "长江 非法采砂"
+  ],
+  "English": [
+   "illegal sand mining Yangtze",
+   "Poyang Lake sand dredging",
+   "sea sand China illegal dredging"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Xinhua",
+   "kind": "News"
+  },
+  {
+   "name": "People's Daily",
+   "kind": "News"
+  },
+  {
+   "name": "The Paper",
+   "kind": "News"
+  },
+  {
+   "name": "China News Service",
+   "kind": "News"
+  },
+  {
+   "name": "Caixin",
+   "kind": "News"
+  },
+  {
+   "name": "CCTV",
+   "kind": "News"
+  },
+  {
+   "name": "Legal Daily",
+   "kind": "News"
+  },
+  {
+   "name": "Ministry of Water Resources",
+   "kind": "News"
+  },
+  {
+   "name": "Supreme People's Procuratorate",
+   "kind": "News"
+  },
+  {
+   "name": "Sixth Tone",
+   "kind": "News"
+  },
+  {
+   "name": "China Daily",
+   "kind": "News"
+  },
+  {
+   "name": "South China Morning Post",
+   "kind": "News"
+  },
+  {
+   "name": "Dialogue Earth",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}

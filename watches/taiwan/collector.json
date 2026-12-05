@@ -1,0 +1,54 @@
+{
+  "watch": "taiwan",
+  "country": "Taiwan",
+  "idPrefix": "TWN",
+  "label": "Taiwan",
+  "basins": [
+    {
+      "id": "tw-rivers",
+      "name": "Taiwan rivers and coastal waters"
+    }
+  ],
+  "counties": [
+    "Kaohsiung",
+    "Kinmen",
+    "Lienchiang",
+    "Penghu"
+  ],
+  "adminLabel": "county or city",
+  "rivers": [
+    "Matsu coastal waters",
+    "Taiwan Bank",
+    "Taiwan Strait",
+    "not stated"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Taiwan sand mining",
+    "illegal sand mining Taiwan river",
+    "盜採砂石",
+    "河川 砂石 盜採",
+    "抽砂船 馬祖",
+    "盜採海砂",
+    "illegal gravel mining Taiwan",
+    "Chinese sand dredgers Matsu"
+  ],
+  "historicalSearches": [
+    "Taiwan sand mining river",
+    "盜採砂石"
+  ],
+  "focusedSearches": [
+    "Taiwan rivers and coastal waters sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|抽砂船|河川|盜採海砂|盜採砂石",
+  "scope": "Only include sources substantively about sand and gravel extraction in Taiwan. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under tw-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "tw-rivers"
+}

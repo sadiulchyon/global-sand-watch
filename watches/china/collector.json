@@ -1,0 +1,133 @@
+{
+  "watch": "china",
+  "country": "China",
+  "idPrefix": "CHN",
+  "label": "China (beyond the Mekong)",
+  "basins": [
+    {
+      "id": "yangtze",
+      "name": "Yangtze (Chang Jiang)"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl (Zhujiang)"
+    },
+    {
+      "id": "huai",
+      "name": "Huai (incl. Lake Hongze)"
+    },
+    {
+      "id": "cn-coast",
+      "name": "China: sea sand and coastal waters"
+    },
+    {
+      "id": "cn-national",
+      "name": "China (other rivers and national scope)"
+    }
+  ],
+  "counties": [
+    "Anhui",
+    "Beijing",
+    "Chongqing",
+    "Fujian",
+    "Gansu",
+    "Guangdong",
+    "Guangxi",
+    "Guizhou",
+    "Hainan",
+    "Hebei",
+    "Heilongjiang",
+    "Henan",
+    "Hubei",
+    "Hunan",
+    "Inner Mongolia",
+    "Jiangsu",
+    "Jiangxi",
+    "Jilin",
+    "Liaoning",
+    "Ningxia",
+    "Qinghai",
+    "Shaanxi",
+    "Shandong",
+    "Shanghai",
+    "Shanxi",
+    "Sichuan",
+    "Tianjin",
+    "Tibet",
+    "Xinjiang",
+    "Yunnan",
+    "Zhejiang",
+    "Hong Kong",
+    "Macau"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Ba River",
+    "Bei River",
+    "China coastal waters",
+    "Dayan River",
+    "Dongjiakou coastal waters, Qingdao",
+    "Dongting Lake",
+    "Fujian coastal waters",
+    "Han River",
+    "Hongqili waterway",
+    "Huai River",
+    "Hutiaomen waterway",
+    "Jinxi Lake",
+    "Jiuweigang canal",
+    "Lake Hongze",
+    "Li River",
+    "Luoma Lake",
+    "Miluo River",
+    "Min River estuary",
+    "Nandu River",
+    "Pearl River Delta coast",
+    "Poyang Lake",
+    "Qinglan Lake",
+    "Ronggui waterway",
+    "Xiang River",
+    "Yangtze",
+    "Yangtze River",
+    "Yangtze estuary",
+    "Yellow River",
+    "Yuan River",
+    "not stated"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "China sand mining",
+    "illegal sand mining China river",
+    "非法采砂",
+    "盗采江砂",
+    "采砂船",
+    "盗采海砂",
+    "河道采砂管理",
+    "鄱阳湖 采砂",
+    "长江 非法采砂",
+    "illegal sand mining Yangtze",
+    "Poyang Lake sand dredging",
+    "sea sand China illegal dredging"
+  ],
+  "historicalSearches": [
+    "China sand mining river",
+    "非法采砂"
+  ],
+  "focusedSearches": [
+    "Yangtze (Chang Jiang) sand mining",
+    "Pearl (Zhujiang) sand mining",
+    "Huai (incl. Lake Hongze) sand mining",
+    "China: sea sand and coastal waters sand mining",
+    "China (other rivers and national scope) sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|河道采砂管理|盗采江砂|盗采海砂|鄱阳湖|采砂船|长江|非法采砂",
+  "scope": "Only include sources substantively about sand and gravel extraction in China. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Yangtze with Poyang and Dongting lakes and its tributaries go to yangtze; the Xijiang, Beijiang, Dongjiang and Pearl River Delta to pearl; the Huai and Lake Hongze to huai; sea sand to cn-coast; other rivers and national items to cn-national. Lancang (upper Mekong) items belong to Mekong Sand Watch.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "cn-national"
+}

@@ -505,6 +505,62 @@
       "region": "Southeast Asia"
     },
     {
+      "id": "china",
+      "name": "China (beyond the Mekong)",
+      "prefix": "CHN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "China"
+      ],
+      "basins": [
+        "yangtze",
+        "pearl",
+        "huai",
+        "cn-coast",
+        "cn-national"
+      ],
+      "defaultBasin": "cn-national",
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/china/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/china/archive.json",
+      "region": "East Asia"
+    },
+    {
+      "id": "taiwan",
+      "name": "Taiwan",
+      "prefix": "TWN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Taiwan"
+      ],
+      "basins": [
+        "tw-rivers"
+      ],
+      "defaultBasin": "tw-rivers",
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/taiwan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-04 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/taiwan/archive.json",
+      "region": "East Asia"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -1426,7 +1482,6 @@
         115.9,
         29.6
       ],
-      "layer": "literature",
       "note": "Includes Poyang and Dongting lakes, Lake Taihu and the Han, Jialing and Xiang tributaries."
     },
     {
@@ -1444,7 +1499,6 @@
         113.4,
         22.9
       ],
-      "layer": "literature",
       "note": "Xijiang, Beijiang and Dongjiang, the Pearl River Delta and its estuary."
     },
     {
@@ -1462,12 +1516,28 @@
         118.6,
         33.3
       ],
-      "layer": "literature",
       "note": "Huai River system, Lake Hongze and the linked canal reaches in northern Jiangsu."
     },
     {
+      "id": "cn-coast",
+      "name": "China: sea sand and coastal waters",
+      "short": "China coast",
+      "region": "East Asia",
+      "countries": [
+        "China"
+      ],
+      "covered": [
+        "China"
+      ],
+      "pin": [
+        119.8,
+        25.3
+      ],
+      "note": "Sea-sand dredging in the Taiwan Strait, the East and South China Seas and the Bohai, and sea sand used in construction."
+    },
+    {
       "id": "cn-national",
-      "name": "China (national or multi-basin scope)",
+      "name": "China (other rivers and national scope)",
       "short": "China national",
       "region": "East Asia",
       "countries": [
@@ -1480,8 +1550,24 @@
         108.5,
         35.0
       ],
-      "layer": "literature",
-      "note": "Studies covering several Chinese rivers or China as a whole."
+      "note": "Yellow, Songhua, Min, Han (Guangdong) and other rivers, and China-wide law, policy and enforcement. The upper Mekong (Lancang) is covered by Mekong Sand Watch."
+    },
+    {
+      "id": "tw-rivers",
+      "name": "Taiwan rivers and coastal waters",
+      "short": "Taiwan",
+      "region": "East Asia",
+      "countries": [
+        "Taiwan"
+      ],
+      "covered": [
+        "Taiwan"
+      ],
+      "pin": [
+        120.4,
+        23.4
+      ],
+      "note": "Zhuoshui, Gaoping, Dajia, Bachang and other rivers, gravel supply policy, and sea-sand dredging in the waters around Matsu, Penghu and the Taiwan Bank."
     },
     {
       "id": "jp-rivers",
@@ -1518,24 +1604,6 @@
       ],
       "layer": "literature",
       "note": "Studies of Korean rivers such as the Yeongsan."
-    },
-    {
-      "id": "tw-rivers",
-      "name": "Taiwan rivers",
-      "short": "Taiwan",
-      "region": "East Asia",
-      "countries": [
-        "Taiwan"
-      ],
-      "covered": [
-        "Taiwan"
-      ],
-      "pin": [
-        120.4,
-        23.4
-      ],
-      "layer": "literature",
-      "note": "Studies of Taiwanese rivers such as the Bachang."
     },
     {
       "id": "kh-coastal",
