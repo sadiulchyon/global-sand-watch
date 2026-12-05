@@ -125,8 +125,10 @@
       "adapter": "global-v1",
       "kind": "literature",
       "countries": [
+        "Algeria",
         "Argentina",
         "Australia",
+        "Azerbaijan",
         "Bangladesh",
         "Belgium",
         "Benin",
@@ -140,9 +142,12 @@
         "China",
         "Colombia",
         "Costa Rica",
+        "Denmark",
         "Ecuador",
         "Ethiopia",
+        "Fiji",
         "France",
+        "Gambia",
         "Germany",
         "Ghana",
         "Greece",
@@ -151,6 +156,7 @@
         "India",
         "Indonesia",
         "Iran",
+        "Iraq",
         "Italy",
         "Jamaica",
         "Japan",
@@ -163,10 +169,12 @@
         "Myanmar",
         "Nepal",
         "Netherlands",
+        "New Zealand",
         "Nigeria",
         "Pakistan",
         "Philippines",
         "Poland",
+        "Portugal",
         "Republic of Serbia",
         "Romania",
         "Russia",
@@ -177,11 +185,15 @@
         "South Korea",
         "Spain",
         "Sri Lanka",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
         "Taiwan",
         "Tanzania",
         "Thailand",
         "Turkey",
         "Uganda",
+        "United Arab Emirates",
         "United Kingdom",
         "United States",
         "Uruguay",
@@ -192,6 +204,7 @@
       "basins": [
         "africa-regional",
         "au-southeast",
+        "az-rivers",
         "bj-rivers",
         "chao-phraya",
         "cm-rivers",
@@ -205,6 +218,7 @@
         "fraser",
         "gbm",
         "global",
+        "gm-coast",
         "gr-rivers",
         "huai",
         "id-rivers",
@@ -216,6 +230,7 @@
         "it-rivers",
         "jp-rivers",
         "ke-athi",
+        "ke-lake-victoria",
         "ke-national",
         "ke-rift-valley",
         "kh-coastal",
@@ -231,6 +246,7 @@
         "niger",
         "nw-europe",
         "pearl",
+        "pt-estuaries",
         "red-river",
         "rhone",
         "ru-rivers",
@@ -260,6 +276,7 @@
       "languages": [
         "Chinese",
         "English",
+        "French",
         "Indonesian",
         "Russian"
       ],
@@ -789,7 +806,12 @@
         "East Timor"
       ],
       "covered": [
-        "Philippines"
+        "Cambodia",
+        "Indonesia",
+        "Malaysia",
+        "Philippines",
+        "Singapore",
+        "Viet Nam"
       ],
       "pin": [
         108.0,
@@ -1404,7 +1426,7 @@
         56.4
       ],
       "layer": "literature",
-      "note": "Tom River in western Siberia and lowland rivers elsewhere in Russia."
+      "note": "Tom River in western Siberia, the Neva estuary, and sand extraction and river works elsewhere in Russia."
     },
     {
       "id": "uz-rivers",
@@ -1423,6 +1445,60 @@
       ],
       "layer": "literature",
       "note": "Kashkadarya and Guzardarya rivers in southern Uzbekistan."
+    },
+    {
+      "id": "az-rivers",
+      "name": "Azerbaijan: Goychay",
+      "short": "Goychay",
+      "region": "West Asia",
+      "countries": [
+        "Azerbaijan"
+      ],
+      "covered": [
+        "Azerbaijan"
+      ],
+      "pin": [
+        47.7,
+        40.6
+      ],
+      "layer": "literature",
+      "note": "Goychay River in central Azerbaijan."
+    },
+    {
+      "id": "pt-estuaries",
+      "name": "Portugal: Tagus and Mondego estuaries",
+      "short": "Portugal",
+      "region": "Europe",
+      "countries": [
+        "Portugal"
+      ],
+      "covered": [
+        "Portugal"
+      ],
+      "pin": [
+        -8.9,
+        39.4
+      ],
+      "layer": "literature",
+      "note": "Dredged reaches of the Tagus and Mondego estuaries."
+    },
+    {
+      "id": "gm-coast",
+      "name": "The Gambia: coastal and inland sand sites",
+      "short": "The Gambia",
+      "region": "West & Central Africa",
+      "countries": [
+        "Gambia"
+      ],
+      "covered": [
+        "Gambia"
+      ],
+      "pin": [
+        -16.6,
+        13.4
+      ],
+      "layer": "literature",
+      "note": "Coastal and inland sand mining communities in The Gambia."
     },
     {
       "id": "ma-rivers",
@@ -1593,14 +1669,14 @@
     },
     {
       "id": "global",
-      "name": "Global and multi-region scope",
+      "name": "Global, marine and other non-river scope",
       "short": "Global",
       "region": "Global",
       "countries": [],
       "covered": [],
       "pin": null,
       "layer": "literature",
-      "note": "Global reviews, multi-country comparisons, laboratory and modelling studies with no single field site, and work on alternatives to river sand."
+      "note": "Global reviews, multi-country comparisons, laboratory and modelling studies with no single field site, marine and coastal aggregates, and work on alternatives to river sand."
     }
   ]
 }

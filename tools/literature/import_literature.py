@@ -122,7 +122,14 @@ for f in sorted(glob.glob(str(work / 'lit/web_*.json'))):
     status = {x['url']: x['status'] for x in json.loads(rep_file.read_text())} if rep_file.exists() else {}
     for c in json.loads(Path(f).read_text()):
         if status.get(c['url']) != 'ok': problems.append(('unverified', c.get('source'), c['url'][:90], status.get(c['url']))); continue
-        bs = [b for b in c.get('basins') or [] if b in basin_ids] or ['global']
+        bs = [b for b in c.get('basins') or [] if b in basin_ids]
+        if not bs:
+            # The agent found no fitting basin: file a single-country study under that country's group.
+            where = [B.map_name(str(c['noBasin']).split(':')[0])] if c.get('noBasin') else [B.map_name(x) for x in c.get('countries') or []]
+            nb = {B.NO_BASIN.get(x) for x in where}
+            if len(nb) == 1 and None not in nb: bs = list(nb)
+            else: problems.append(('no-basin', c.get('source'), c['title'][:70], where))
+        bs = bs or ['global']
         date = c.get('date') if re.match(r'^\d{4}-\d{2}-\d{2}$', str(c.get('date'))) else None
         cat = (c.get('category') or 'Context').split()[0]
         ev = c.get('evidenceUrl') or c['url']
@@ -209,15 +216,18 @@ for w in reg['watches']:
 prev = json.loads(arc_path.read_text()) if arc_path.exists() else {'records': []}
 prev_by = {canon(r['url']): r for r in prev['records']}
 seen = {}; out = []
+tkey = lambda r: 'title:' + re.sub(r'[^a-z0-9]+', ' ', r['titleEn'].lower()).strip()[:90] + '|' + (r['date'] or '')[:4]
 for r in records:
     k = canon(r['url']); kd = 'doi:' + r['doi'].lower() if r.get('doi') else k
+    # the two UNEP reports often cite the same work at different addresses: same title and year is the same source
+    if tkey(r) in seen and k not in seen and kd not in seen: seen[k] = seen[kd] = seen[tkey(r)]
     if k in hosted_urls or kd in hosted_urls: problems.append(('in-hosted-watch', r['url'])); continue
     if kd in seen or k in seen:
         first = seen.get(kd) or seen.get(k)
         for e in r['evidenceBase']:
             if e not in first['evidenceBase']: first['evidenceBase'].append(e)
         continue
-    seen[kd] = seen[k] = r; out.append(r)
+    seen[kd] = seen[k] = seen[tkey(r)] = r; out.append(r)
 for r in out:
     r['summary'] = pretty(r['summary'])
     # Agents wrote "the table" for the review's literature table; say which table.

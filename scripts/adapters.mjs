@@ -101,6 +101,19 @@ export function lensesFor(record) {
   };
 }
 
+// Where a research record was found, normalised from evidenceBase so the source lists can be filtered.
+export const SOURCE_LISTS = [
+  ['Reviews of Geophysics review: literature table', /^RoG review table/],
+  ['Reviews of Geophysics review: reference lists', /^RoG review(?! table)/],
+  ['UNEP (2022) report bibliography', /^UNEP 2022/],
+  ['UNEP (2019) report references', /^UNEP 2019/],
+  ['Search for studies since 2025', /^OpenAlex/]
+];
+export function listsFor(record) {
+  const bases = record.evidenceBase || [];
+  return SOURCE_LISTS.filter(([, re]) => bases.some(b => re.test(b))).map(([name]) => name);
+}
+
 export function uniq(values) {
   const seen = new Map();
   for (const v of values) {
@@ -215,6 +228,7 @@ export function adapt(archive, watch) {
     adapted.themes = themesFor(adapted.topics, adapted.materials, adapted.titleEn || adapted.title);
     Object.assign(adapted, lensesFor(adapted));
     adapted.layer = watch.kind === 'literature' ? 'Research literature' : 'Watch records';
+    adapted.lists = listsFor(adapted);
     out.push({gid: `${watch.id}:${raw.id}`, watch: watch.id, sourceId: raw.id, ...adapted});
   }
   return {records: out, excluded};

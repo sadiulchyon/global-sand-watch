@@ -76,7 +76,8 @@ def fetch(url):
         text = subprocess.run(['swift', SWIFT, str(f)], capture_output=True, timeout=300).stdout.decode('utf8', 'ignore')
     else:
         raw = data.decode('utf8', 'ignore')
-        text = api_text(raw) if ('json' in ctype.lower() or raw.lstrip()[:1] in '{[') else html_text(raw)
+        # JSON APIs: keep the raw text too, so a quote copied from the raw response still matches.
+        text = api_text(raw) + ' ' + raw if ('json' in ctype.lower() or raw.lstrip()[:1] in '{[') else html_text(raw)
     (pages / (key + '.txt')).write_text(text)
     return text
 
@@ -87,7 +88,8 @@ for f in files:
         entry = {'url': c['url'], 'evidenceUrl': ev, 'file': f}
         try:
             t = norm(fetch(ev))
-            missing = [q for q in ([c.get('dateQuote')] if c.get('date') else []) + list(c.get('figureQuotes') or []) if q and norm(q) not in t]
+            tight = re.sub(r'\s', '', t)   # raw JSON may be spaced differently from the quote
+            missing = [q for q in ([c.get('dateQuote')] if c.get('date') else []) + list(c.get('figureQuotes') or []) if q and norm(q) not in t and not ('":' in q and re.sub(r'\s', '', norm(q)) in tight)]
             nums = set(re.findall(r'\d[\d,.]*\d|\d', c.get('summary', '')))
             quoted = ' '.join(list(c.get('figureQuotes') or []) + [c.get('dateQuote') or '', c.get('title') or '', c.get('originalTitle') or ''])
             unbacked = sorted(n for n in nums if n.rstrip('.,') not in quoted and n.replace(',', '') not in quoted.replace(',', ''))

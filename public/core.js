@@ -12,7 +12,7 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'layer', 'watch', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'unep', 'language', 'river', 'review', 'from', 'to'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
 
 // UNEP (2022), Sand and Sustainability: 10 strategic recommendations to avert a crisis. Titles shortened;
 // the three levels are the report's own grouping. The matching rules are in scripts/adapters.mjs.
@@ -50,6 +50,7 @@ export function matches(r, f, skip) {
     is('stage', v => (r.stages || []).includes(v)) &&
     is('domain', v => (r.domains || []).includes(v)) &&
     is('unep', v => (r.unep || []).includes(Number(v))) &&
+    is('list', v => (r.lists || []).includes(v)) &&
     is('basin', v => r.basins.includes(v)) &&
     is('country', v => r.countries.includes(v)) &&
     is('category', v => r.category === v) &&

@@ -32,6 +32,7 @@ Every record in `public/data/archive.json` has this shape. Member watches (Bangl
 | `collectedAt` | `YYYY-MM-DD` | When the member watch collected it. |
 | `alsoIn` | string[] | Set by the aggregator when another collection files the same URL or DOI. |
 | `layer` | string | Set by the aggregator: `Watch records` or `Research literature`. |
+| `lists` | string[] | Set by the aggregator from `evidenceBase`: the source lists a research record came from (review literature table, review reference lists, UNEP 2022, UNEP 2019, post-review search). Empty for watch records. |
 | `stages` | string[] | `Drivers`, `Extent`, `Impacts`, `Management`. Kept if the record supplies them with `frameworkSource`; otherwise set by rule. |
 | `domains` | string[] | `Hydrogeomorphic`, `Ecological`, `Socio-economic`. Same rule as `stages`. |
 | `frameworkSource` | string | `review table`, `AI agent coding of the abstract`, or `derived` (keyword rules). |
@@ -44,7 +45,7 @@ Research-literature records (`watches/literature/archive.json`) also carry:
 | `datePrecision` | `day`, `month`, `year` | Journal metadata often gives only a month or year. The date is stored as the first day of that period and displayed at its real precision. |
 | `reported` | object | `amount`, `method`, `area`: extraction figures as reported by the study, from the review table or verbatim from the abstract. |
 | `compoundDrivers` | string | Other human pressures the review table notes for the study site. |
-| `evidenceBase` | string[] | Where the source was listed (review table entry, UNEP report, OpenAlex search). |
+| `evidenceBase` | string[] | Where the source was listed (review table entry, review reference list, UNEP report, OpenAlex search). |
 | `evidenceUrl` | string | Page that was read and checked, when it differs from `url`. |
 
 Rules that apply to every watch: keep original titles and dates; never take figures from search snippets; attribute allegations; record a null date rather than invent one; count repeated coverage of one incident as one incident in analysis, not in the archive.

@@ -48,8 +48,11 @@ NEW_BASINS = [
  ('cv-coast', 'Cabo Verde: Santiago Island', 'Cabo Verde', 'West & Central Africa', ['Cape Verde'], [-23.6, 15.1], 'Shore and stream-mouth sand harvesting on Santiago Island.'),
  ('sl-rivers', 'Sierra Leone rivers', 'Sierra Leone', 'West & Central Africa', ['Sierra Leone'], [-13.1, 8.4], 'Orugu River and other streams near Freetown.'),
  ('uk-rivers', 'United Kingdom: Lough Neagh', 'Lough Neagh', 'Europe', ['United Kingdom'], [-6.4, 54.6], 'Lough Neagh in Northern Ireland, where sand is dredged from the lake bed.'),
- ('ru-rivers', 'Russia rivers', 'Russia', 'North & Central Asia', ['Russia'], [85.0, 56.4], 'Tom River in western Siberia and lowland rivers elsewhere in Russia.'),
+ ('ru-rivers', 'Russia rivers', 'Russia', 'North & Central Asia', ['Russia'], [85.0, 56.4], 'Tom River in western Siberia, the Neva estuary, and sand extraction and river works elsewhere in Russia.'),
  ('uz-rivers', 'Uzbekistan: Kashkadarya', 'Kashkadarya', 'North & Central Asia', ['Uzbekistan'], [66.0, 38.9], 'Kashkadarya and Guzardarya rivers in southern Uzbekistan.'),
+ ('az-rivers', 'Azerbaijan: Goychay', 'Goychay', 'West Asia', ['Azerbaijan'], [47.7, 40.6], 'Goychay River in central Azerbaijan.'),
+ ('pt-estuaries', 'Portugal: Tagus and Mondego estuaries', 'Portugal', 'Europe', ['Portugal'], [-8.9, 39.4], 'Dredged reaches of the Tagus and Mondego estuaries.'),
+ ('gm-coast', 'The Gambia: coastal and inland sand sites', 'The Gambia', 'West & Central Africa', ['Gambia'], [-16.6, 13.4], 'Coastal and inland sand mining communities in The Gambia.'),
  ('ma-rivers', 'Morocco: Sebou', 'Morocco', 'North Africa', ['Morocco'], [-5.5, 34.3], 'Sebou River.'),
  ('et-rivers', 'Ethiopia: Lake Tana (Blue Nile headwaters)', 'Ethiopia', 'East Africa', ['Ethiopia'], [37.3, 12.0], 'Lake Tana and its tributaries.'),
  ('ug-rivers', 'Uganda: Lake Victoria and Nile wetlands', 'Uganda', 'East Africa', ['Uganda'], [32.0, 0.2], 'Lwera and other wetland and lakeshore sand sites.'),
@@ -60,7 +63,7 @@ NEW_BASINS = [
  ('africa-regional', 'Africa (continental scope)', 'Africa regional', 'Africa', [], [20.0, 2.0], 'Africa-wide studies.'),
  ('au-southeast', 'South-eastern Australia rivers', 'SE Australia', 'Oceania', ['Australia'], [150.6, -33.6], 'Hawkesbury–Nepean, Hunter and Gippsland rivers.'),
  ('nz-rivers', 'New Zealand rivers', 'New Zealand', 'Oceania', ['New Zealand'], [175.3, -37.8], 'Waikato and other New Zealand rivers.'),
- ('global', 'Global and multi-region scope', 'Global', 'Global', [], None, 'Global reviews, multi-country comparisons, laboratory and modelling studies with no single field site, and work on alternatives to river sand.'),
+ ('global', 'Global, marine and other non-river scope', 'Global', 'Global', [], None, 'Global reviews, multi-country comparisons, laboratory and modelling studies with no single field site, marine and coastal aggregates, and work on alternatives to river sand.'),
 ]
 
 def span(a, b): return list(range(a, b + 1))
@@ -146,7 +149,8 @@ def countries_for(no, cell):
 
 # Post-review studies: agents name a country and river when no vocabulary id fits ("Country: river").
 NO_BASIN = {'Cameroon': 'cm-rivers', 'Sierra Leone': 'sl-rivers', 'United Kingdom': 'uk-rivers', 'Russia': 'ru-rivers', 'Uzbekistan': 'uz-rivers',
-            'Cape Verde': 'cv-coast', 'Cabo Verde': 'cv-coast', 'Chile': 'sa-rivers', 'Ecuador': 'sa-rivers', 'Peru': 'sa-rivers', 'Bolivia': 'sa-rivers', 'Belgium': 'nw-europe', 'Iran': 'ir-rivers'}
+            'Cape Verde': 'cv-coast', 'Cabo Verde': 'cv-coast', 'Chile': 'sa-rivers', 'Ecuador': 'sa-rivers', 'Peru': 'sa-rivers', 'Bolivia': 'sa-rivers', 'Belgium': 'nw-europe', 'Iran': 'ir-rivers',
+            'Azerbaijan': 'az-rivers', 'Portugal': 'pt-estuaries', 'Gambia': 'gm-coast', 'The Gambia': 'gm-coast', 'Kenya': 'ke-national', 'Rwanda': 'rw-national'}
 # Country names as drawn on the site's map (Natural Earth names used in public/world-shapes.js).
 MAP_NAMES = {**C, 'United States of America': 'United States', 'US': 'United States', 'UK': 'United Kingdom', 'Türkiye': 'Turkey', 'Turkiye': 'Turkey',
              'Lao People\'s Democratic Republic': 'Lao PDR', 'Russian Federation': 'Russia', 'Republic of Korea': 'South Korea', 'Korea': 'South Korea',

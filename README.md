@@ -56,14 +56,15 @@ Kenya records are filed by the Water Resources Authority basin area of their nam
 
 `watches/literature/archive.json` holds research studies and reports in the global schema, with a few extra fields (`datePrecision`, `stages`, `domains`, `frameworkSource`, `reported`, `evidenceBase`). They come from three places:
 
-1. the literature table of Park et al. (2026), [River Sand and Gravel Mining: Global Drivers, Impacts, and Pathways for Sustainable Management](https://doi.org/10.1029/2024RG000868), *Reviews of Geophysics* (CC BY). The authors' copy of Supplementary Table S1 (14 June 2025, 336 entries) was used; the published review counts 411 works, so the list here is incomplete;
-2. the reference lists of UNEP's *Sand and Sustainability* reports ([2022](https://unepgrid.ch/en/resource/2022SAND), [2019](https://unepgrid.ch/en/resource/2AD54533));
+1. the literature table of Park et al. (2026), [River Sand and Gravel Mining: Global Drivers, Impacts, and Pathways for Sustainable Management](https://doi.org/10.1029/2024RG000868), *Reviews of Geophysics* (CC BY). The authors' copy of Supplementary Table S1 (14 June 2025, 336 entries) was used. The published review counts 411 works, so sand-mining studies cited in the paper's two reference lists (main text and supporting information) and missing from that copy were added too, without the table's coding. The list may still be incomplete;
+2. the reference lists of UNEP's *Sand and Sustainability* reports ([2022](https://unepgrid.ch/en/resource/2022SAND), [2019](https://unepgrid.ch/en/resource/2AD54533)). These include official documents, industry reports, books and press articles, and cover marine aggregates and sand substitutes as well as rivers;
 3. an [OpenAlex](https://openalex.org/) title-and-abstract search for studies published since the review's January 2025 cut-off.
 
 How a record is made (scripts in [tools/literature](tools/literature/)):
 
 - `lit_resolve.py` matches each table entry to a DOI in Crossref (title similarity checked) and takes the title, journal, authors and publication date from there. Entries with no confirmed DOI are read from their source page by a research agent instead, or left out.
 - `lit_fetch_new.py` and `lit_select_new.py` search OpenAlex, screen for relevance and confirm dates in Crossref.
+- `lit_cited.py` reads the DOIs in the review's reference lists, drops works already held and titles that are not about sand or gravel extraction, and fetches abstracts (Crossref, OpenAlex, Semantic Scholar). Works without an abstract are read from their source page by a research agent.
 - AI agents write each summary from the abstract (and, for reviewed studies, the table entry). `import_literature.py` rejects any summary containing a number that is not in that text. Full papers are not re-read; every record says what its summary is based on.
 - Web-read sources (reports, pages without a DOI) go through `verify.py`, which re-downloads the page and requires the quoted date and every quoted figure to appear in it verbatim.
 - Stage and impact-domain coding and reported extraction figures come from the review's table. For post-review studies an agent codes stage and domain from the abstract, and an extraction figure is kept only if it is a verbatim phrase from the abstract.
@@ -76,6 +77,7 @@ Rebuild with `python3 -I tools/literature/import_literature.py . WORKDIR`, where
 - **Drivers → Extent → Impacts → Management**, and the hydrogeomorphic, ecological and socio-economic impact domains, follow the review above. Research records keep the review's coding (`frameworkSource: "review table"`) or an agent's coding; watch records are indexed by keyword rules (`frameworkSource: "derived"`).
 - **UNEP's ten recommendations** (2022) are matched to records by keyword rules over topics and titles (`unep: [numbers]`). The index points to relevant evidence. It is not an assessment of any country.
 - The site also lists reported extraction volumes with each study's estimation method, and the countries with the most research and no watch.
+- Research records can be filtered by the list they came from (`lists`, read from `evidenceBase`): the review's literature table, its reference lists, either UNEP report, or the post-review search.
 
 The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `UNEP_RECOMMENDATIONS`).
 

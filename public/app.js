@@ -326,6 +326,7 @@ const FACETS = {
   stage: {all: 'Any stage', values: r => r.stages || [], order: STAGES},
   domain: {all: 'Any impact domain', values: r => r.domains || [], order: DOMAINS},
   unep: {all: 'Any recommendation', values: r => (r.unep || []).map(String), order: UNEP.map(u => String(u.n)), label: v => `${v}. ${UNEP[v - 1]?.label || ''}`},
+  list: {all: 'Any source list', values: r => r.lists || []},
   category: {all: 'All types', values: r => [r.category]},
   language: {all: 'All languages', values: r => [r.language]},
   river: {all: 'All rivers', values: r => r.rivers, limit: 150},
