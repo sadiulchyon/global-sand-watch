@@ -283,7 +283,8 @@
       ],
       "defaultBasin": "volta",
       "languages": [
-        "English"
+        "English",
+        "French"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -1459,6 +1460,7 @@
       "defaultBasin": "tigris-euphrates",
       "languages": [
         "English",
+        "Arabic",
         "Kurdish (Sorani)"
       ],
       "archiveUrl": null,
@@ -1485,7 +1487,9 @@
       ],
       "defaultBasin": "uz-rivers",
       "languages": [
-        "Russian"
+        "English",
+        "Russian",
+        "Uzbek"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -1612,6 +1616,7 @@
         "Namibia"
       ],
       "basins": [
+        "zambezi",
         "na-other"
       ],
       "defaultBasin": "na-other",
@@ -1791,6 +1796,7 @@
       ],
       "basins": [
         "zambezi",
+        "congo",
         "zm-other"
       ],
       "defaultBasin": "zm-other",
@@ -2047,7 +2053,8 @@
       ],
       "defaultBasin": "mr-coast",
       "languages": [
-        "Arabic"
+        "Arabic",
+        "French"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -2057,6 +2064,664 @@
       "hosted": true,
       "archivePath": "watches/mauritania/archive.json",
       "region": "West & Central Africa"
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar",
+      "prefix": "MDG",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Madagascar"
+      ],
+      "basins": [
+        "mg-rivers"
+      ],
+      "defaultBasin": "mg-rivers",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/madagascar/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/madagascar/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "lesotho",
+      "name": "Lesotho",
+      "prefix": "LSO",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Lesotho"
+      ],
+      "basins": [
+        "ls-rivers"
+      ],
+      "defaultBasin": "ls-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/lesotho/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/lesotho/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "south-korea",
+      "name": "South Korea",
+      "prefix": "KOR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "South Korea"
+      ],
+      "basins": [
+        "kr-rivers",
+        "kr-coast"
+      ],
+      "defaultBasin": "kr-rivers",
+      "languages": [
+        "English",
+        "Korean"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/south-korea/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/south-korea/archive.json",
+      "region": "East Asia"
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "prefix": "JPN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Japan"
+      ],
+      "basins": [
+        "jp-rivers",
+        "jp-coast"
+      ],
+      "defaultBasin": "jp-rivers",
+      "languages": [
+        "Japanese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/japan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/japan/archive.json",
+      "region": "East Asia"
+    },
+    {
+      "id": "bhutan",
+      "name": "Bhutan",
+      "prefix": "BTN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Bhutan"
+      ],
+      "basins": [
+        "gbm"
+      ],
+      "defaultBasin": "gbm",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/bhutan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/bhutan/archive.json",
+      "region": "South Asia"
+    },
+    {
+      "id": "mongolia",
+      "name": "Mongolia",
+      "prefix": "MNG",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Mongolia"
+      ],
+      "basins": [
+        "mn-rivers"
+      ],
+      "defaultBasin": "mn-rivers",
+      "languages": [
+        "English",
+        "Mongolian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/mongolia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/mongolia/archive.json",
+      "region": "East Asia"
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "prefix": "RUS",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Russia"
+      ],
+      "basins": [
+        "ru-european",
+        "ru-rivers"
+      ],
+      "defaultBasin": "ru-rivers",
+      "languages": [
+        "Russian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/russia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/russia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "prefix": "UKR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Ukraine"
+      ],
+      "basins": [
+        "ua-rivers"
+      ],
+      "defaultBasin": "ua-rivers",
+      "languages": [
+        "English",
+        "Ukrainian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/ukraine/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/ukraine/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "georgia",
+      "name": "Georgia",
+      "prefix": "GEO",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Georgia"
+      ],
+      "basins": [
+        "ge-rivers"
+      ],
+      "defaultBasin": "ge-rivers",
+      "languages": [
+        "Georgian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/georgia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/georgia/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "armenia",
+      "name": "Armenia",
+      "prefix": "ARM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Armenia"
+      ],
+      "basins": [
+        "am-rivers"
+      ],
+      "defaultBasin": "am-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/armenia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/armenia/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "tajikistan",
+      "name": "Tajikistan",
+      "prefix": "TJK",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Tajikistan"
+      ],
+      "basins": [
+        "aral"
+      ],
+      "defaultBasin": "aral",
+      "languages": [
+        "Russian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/tajikistan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/tajikistan/archive.json",
+      "region": "North & Central Asia"
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "prefix": "AUS",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Australia"
+      ],
+      "basins": [
+        "au-southeast",
+        "au-other"
+      ],
+      "defaultBasin": "au-other",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/australia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/australia/archive.json",
+      "region": "Oceania"
+    },
+    {
+      "id": "bolivia",
+      "name": "Bolivia",
+      "prefix": "BOL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Bolivia"
+      ],
+      "basins": [
+        "bo-rivers"
+      ],
+      "defaultBasin": "bo-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/bolivia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/bolivia/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "dominican-republic",
+      "name": "Dominican Republic",
+      "prefix": "DOM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Dominican Republic"
+      ],
+      "basins": [
+        "do-rivers"
+      ],
+      "defaultBasin": "do-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/dominican-republic/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/dominican-republic/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "fiji",
+      "name": "Fiji",
+      "prefix": "FJI",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Fiji"
+      ],
+      "basins": [
+        "fj-rivers"
+      ],
+      "defaultBasin": "fj-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/fiji/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/fiji/archive.json",
+      "region": "Oceania"
+    },
+    {
+      "id": "honduras",
+      "name": "Honduras",
+      "prefix": "HND",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Honduras"
+      ],
+      "basins": [
+        "hn-rivers"
+      ],
+      "defaultBasin": "hn-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/honduras/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/honduras/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "haiti",
+      "name": "Haiti",
+      "prefix": "HTI",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Haiti"
+      ],
+      "basins": [
+        "ht-rivers"
+      ],
+      "defaultBasin": "ht-rivers",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/haiti/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/haiti/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "kiribati",
+      "name": "Kiribati",
+      "prefix": "KIR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Kiribati"
+      ],
+      "basins": [
+        "ki-coast"
+      ],
+      "defaultBasin": "ki-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/kiribati/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/kiribati/archive.json",
+      "region": "Oceania"
+    },
+    {
+      "id": "new-zealand",
+      "name": "New Zealand",
+      "prefix": "NZL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "New Zealand"
+      ],
+      "basins": [
+        "nz-rivers"
+      ],
+      "defaultBasin": "nz-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/new-zealand/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/new-zealand/archive.json",
+      "region": "Oceania"
+    },
+    {
+      "id": "panama",
+      "name": "Panama",
+      "prefix": "PAN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Panama"
+      ],
+      "basins": [
+        "pa-rivers"
+      ],
+      "defaultBasin": "pa-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/panama/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/panama/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "paraguay",
+      "name": "Paraguay",
+      "prefix": "PRY",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Paraguay"
+      ],
+      "basins": [
+        "py-rivers"
+      ],
+      "defaultBasin": "py-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/paraguay/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/paraguay/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "el-salvador",
+      "name": "El Salvador",
+      "prefix": "SLV",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "El Salvador"
+      ],
+      "basins": [
+        "sv-rivers"
+      ],
+      "defaultBasin": "sv-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/el-salvador/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/el-salvador/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "tuvalu",
+      "name": "Tuvalu",
+      "prefix": "TUV",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Tuvalu"
+      ],
+      "basins": [
+        "tv-coast"
+      ],
+      "defaultBasin": "tv-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/tuvalu/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/tuvalu/archive.json",
+      "region": "Oceania"
+    },
+    {
+      "id": "uruguay",
+      "name": "Uruguay",
+      "prefix": "URY",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Uruguay"
+      ],
+      "basins": [
+        "uy-rivers"
+      ],
+      "defaultBasin": "uy-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/uruguay/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/uruguay/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "vanuatu",
+      "name": "Vanuatu",
+      "prefix": "VUT",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Vanuatu"
+      ],
+      "basins": [
+        "vu-coast"
+      ],
+      "defaultBasin": "vu-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/vanuatu/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/vanuatu/archive.json",
+      "region": "Oceania"
+    },
+    {
+      "id": "samoa",
+      "name": "Samoa",
+      "prefix": "WSM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Samoa"
+      ],
+      "basins": [
+        "ws-coast"
+      ],
+      "defaultBasin": "ws-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/samoa/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/samoa/archive.json",
+      "region": "Oceania"
     },
     {
       "id": "literature",
@@ -2247,7 +2912,8 @@
       "covered": [
         "Bangladesh",
         "India",
-        "Nepal"
+        "Nepal",
+        "Bhutan"
       ],
       "pin": [
         89.5,
@@ -3596,7 +4262,8 @@
       "covered": [
         "Uzbekistan",
         "Kyrgyzstan",
-        "Kazakhstan"
+        "Kazakhstan",
+        "Tajikistan"
       ],
       "pin": [
         67.0,
@@ -3650,7 +4317,8 @@
         "Zambia"
       ],
       "covered": [
-        "DR Congo"
+        "DR Congo",
+        "Zambia"
       ],
       "pin": [
         15.6,
@@ -3880,9 +4548,60 @@
       "note": "Sand taken from the coastal dune barrier and beaches, notably around Nouakchott."
     },
     {
+      "id": "mg-rivers",
+      "name": "Madagascar rivers and coasts",
+      "short": "Madagascar",
+      "region": "East Africa",
+      "countries": [
+        "Madagascar"
+      ],
+      "covered": [
+        "Madagascar"
+      ],
+      "pin": [
+        47.5,
+        -18.9
+      ],
+      "note": "Sand taken from the Ikopa and other rivers around Antananarivo, other rivers and beaches."
+    },
+    {
+      "id": "ls-rivers",
+      "name": "Lesotho rivers",
+      "short": "Lesotho",
+      "region": "Southern Africa",
+      "countries": [
+        "Lesotho"
+      ],
+      "covered": [
+        "Lesotho"
+      ],
+      "pin": [
+        28.2,
+        -29.6
+      ],
+      "note": "Sand mining on the Caledon (Mohokare) and other rivers."
+    },
+    {
+      "id": "kr-coast",
+      "name": "South Korea: sea sand",
+      "short": "South Korea sea sand",
+      "region": "East Asia",
+      "countries": [
+        "South Korea"
+      ],
+      "covered": [
+        "South Korea"
+      ],
+      "pin": [
+        127.4,
+        34.0
+      ],
+      "note": "Sea-sand mining in the southern and western EEZ, off Ongjin and Taean, and its effects on fisheries."
+    },
+    {
       "id": "jp-rivers",
-      "name": "Japan rivers",
-      "short": "Japan",
+      "name": "Japan: rivers and national scope",
+      "short": "Japan rivers",
       "region": "East Asia",
       "countries": [
         "Japan"
@@ -3894,13 +4613,12 @@
         136.6,
         36.4
       ],
-      "layer": "literature",
-      "note": "Studies of Japanese gravel-bed rivers such as the Tedori."
+      "note": "Gravel extraction (jari saishu) from rivers, its permits and illegal taking, and Japan-wide policy."
     },
     {
       "id": "kr-rivers",
-      "name": "South Korea rivers",
-      "short": "South Korea",
+      "name": "South Korea: rivers and national scope",
+      "short": "South Korea rivers",
       "region": "East Asia",
       "countries": [
         "South Korea"
@@ -3909,11 +4627,367 @@
         "South Korea"
       ],
       "pin": [
-        126.7,
-        35.0
+        127.8,
+        36.4
       ],
-      "layer": "literature",
-      "note": "Studies of Korean rivers such as the Yeongsan."
+      "note": "River aggregate extraction and sale of dredged river sand (Four Major Rivers and others), and Korea-wide aggregate policy."
+    },
+    {
+      "id": "jp-coast",
+      "name": "Japan: sea sand and coasts",
+      "short": "Japan coast",
+      "region": "East Asia",
+      "countries": [
+        "Japan"
+      ],
+      "covered": [
+        "Japan"
+      ],
+      "pin": [
+        132.9,
+        34.0
+      ],
+      "note": "Sea-sand dredging (umizuna saishu) in the Seto Inland Sea, off Kyushu and elsewhere, and beach sand."
+    },
+    {
+      "id": "mn-rivers",
+      "name": "Mongolia rivers",
+      "short": "Mongolia",
+      "region": "East Asia",
+      "countries": [
+        "Mongolia"
+      ],
+      "covered": [
+        "Mongolia"
+      ],
+      "pin": [
+        106.9,
+        47.9
+      ],
+      "note": "Sand and gravel taken from the Tuul and other rivers, notably around Ulaanbaatar."
+    },
+    {
+      "id": "ru-european",
+      "name": "Russia: Volga, Don and rivers of European Russia",
+      "short": "European Russia",
+      "region": "Europe",
+      "countries": [
+        "Russia"
+      ],
+      "covered": [
+        "Russia"
+      ],
+      "pin": [
+        44.0,
+        53.5
+      ],
+      "note": "The Volga and Kama, the Don, Kuban, Oka, Northern Dvina and other rivers west of the Urals, and the Black Sea, Azov and Baltic shores."
+    },
+    {
+      "id": "ua-rivers",
+      "name": "Ukraine: Dnipro, Desna and other rivers",
+      "short": "Ukraine",
+      "region": "Europe",
+      "countries": [
+        "Ukraine"
+      ],
+      "covered": [
+        "Ukraine"
+      ],
+      "pin": [
+        31.0,
+        49.5
+      ],
+      "note": "The Dnipro and its reservoirs, the Desna, Southern Bug, Dniester and other rivers outside the Danube delta, and the Black Sea coast."
+    },
+    {
+      "id": "ge-rivers",
+      "name": "Georgia: Mtkvari, Rioni and other rivers",
+      "short": "Georgia",
+      "region": "West Asia",
+      "countries": [
+        "Georgia"
+      ],
+      "covered": [
+        "Georgia"
+      ],
+      "pin": [
+        43.8,
+        42.1
+      ],
+      "note": "Inert-material (sand and gravel) extraction from the Mtkvari (Kura), Rioni, Alazani, Aragvi and other rivers, and the Black Sea beaches."
+    },
+    {
+      "id": "am-rivers",
+      "name": "Armenia rivers",
+      "short": "Armenia",
+      "region": "West Asia",
+      "countries": [
+        "Armenia"
+      ],
+      "covered": [
+        "Armenia"
+      ],
+      "pin": [
+        44.8,
+        40.2
+      ],
+      "note": "Sand and gravel taken from the Hrazdan, Arpa, Debed and other rivers, and quarries on their floodplains."
+    },
+    {
+      "id": "au-other",
+      "name": "Australia (other rivers and national scope)",
+      "short": "Australia other",
+      "region": "Oceania",
+      "countries": [
+        "Australia"
+      ],
+      "covered": [
+        "Australia"
+      ],
+      "pin": [
+        134.0,
+        -25.0
+      ],
+      "note": "Rivers and coasts of the Northern Territory, Western Australia, South Australia, Tasmania and northern Queensland, and Australia-wide items."
+    },
+    {
+      "id": "bo-rivers",
+      "name": "Bolivia rivers",
+      "short": "Bolivia",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Bolivia"
+      ],
+      "covered": [
+        "Bolivia"
+      ],
+      "pin": [
+        -65.0,
+        -17.0
+      ],
+      "note": "Aggregate (áridos) extraction from the Piraí, Rocha, Choqueyapu, Guadalquivir (Tarija) and other rivers."
+    },
+    {
+      "id": "do-rivers",
+      "name": "Dominican Republic rivers and coasts",
+      "short": "Dominican Republic",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Dominican Republic"
+      ],
+      "covered": [
+        "Dominican Republic"
+      ],
+      "pin": [
+        -70.3,
+        18.8
+      ],
+      "note": "Aggregate extraction (extracción de agregados) from the Nizao, Yaque del Norte, Haina, Ozama and other rivers, and beach sand."
+    },
+    {
+      "id": "fj-rivers",
+      "name": "Fiji rivers and coasts",
+      "short": "Fiji",
+      "region": "Oceania",
+      "countries": [
+        "Fiji"
+      ],
+      "covered": [
+        "Fiji"
+      ],
+      "pin": [
+        178.1,
+        -17.8
+      ],
+      "note": "River gravel and sand extraction and dredging (Rewa, Ba, Nadi, Sigatoka and others), and beach and foreshore sand."
+    },
+    {
+      "id": "hn-rivers",
+      "name": "Honduras rivers",
+      "short": "Honduras",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Honduras"
+      ],
+      "covered": [
+        "Honduras"
+      ],
+      "pin": [
+        -86.9,
+        14.7
+      ],
+      "note": "Sand and gravel extraction from the Choluteca, Ulúa, Chamelecón and other rivers."
+    },
+    {
+      "id": "ht-rivers",
+      "name": "Haiti rivers and coasts",
+      "short": "Haiti",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Haiti"
+      ],
+      "covered": [
+        "Haiti"
+      ],
+      "pin": [
+        -72.5,
+        18.8
+      ],
+      "note": "Sand taken from rivers, ravines and beaches."
+    },
+    {
+      "id": "ki-coast",
+      "name": "Kiribati: beaches and lagoons",
+      "short": "Kiribati",
+      "region": "Oceania",
+      "countries": [
+        "Kiribati"
+      ],
+      "covered": [
+        "Kiribati"
+      ],
+      "pin": [
+        173.0,
+        1.4
+      ],
+      "note": "Beach mining of sand and gravel and lagoon dredging for aggregate."
+    },
+    {
+      "id": "nz-rivers",
+      "name": "New Zealand rivers and coasts",
+      "short": "New Zealand",
+      "region": "Oceania",
+      "countries": [
+        "New Zealand"
+      ],
+      "covered": [
+        "New Zealand"
+      ],
+      "pin": [
+        172.5,
+        -42.0
+      ],
+      "note": "Gravel extraction from braided rivers and offshore and beach sand mining (Pakiri, Mangawhai). Ironsand mining is out of scope."
+    },
+    {
+      "id": "pa-rivers",
+      "name": "Panama rivers and coasts",
+      "short": "Panama",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Panama"
+      ],
+      "covered": [
+        "Panama"
+      ],
+      "pin": [
+        -80.1,
+        8.6
+      ],
+      "note": "Sand and gravel extraction from rivers and beaches, and sea sand for fill."
+    },
+    {
+      "id": "py-rivers",
+      "name": "Paraguay rivers",
+      "short": "Paraguay",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Paraguay"
+      ],
+      "covered": [
+        "Paraguay"
+      ],
+      "pin": [
+        -57.6,
+        -25.3
+      ],
+      "note": "Sand dredging on the Paraguay and Paraná rivers and other rivers and streams."
+    },
+    {
+      "id": "sv-rivers",
+      "name": "El Salvador rivers and coasts",
+      "short": "El Salvador",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "El Salvador"
+      ],
+      "covered": [
+        "El Salvador"
+      ],
+      "pin": [
+        -89.0,
+        13.8
+      ],
+      "note": "Sand and stone extraction from the Lempa, Acelhuate, Jiboa and other rivers, and beach sand."
+    },
+    {
+      "id": "tv-coast",
+      "name": "Tuvalu: beaches and borrow pits",
+      "short": "Tuvalu",
+      "region": "Oceania",
+      "countries": [
+        "Tuvalu"
+      ],
+      "covered": [
+        "Tuvalu"
+      ],
+      "pin": [
+        179.2,
+        -8.5
+      ],
+      "note": "Beach sand and aggregate, borrow pits and lagoon dredging for fill."
+    },
+    {
+      "id": "uy-rivers",
+      "name": "Uruguay rivers and coast",
+      "short": "Uruguay",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Uruguay"
+      ],
+      "covered": [
+        "Uruguay"
+      ],
+      "pin": [
+        -56.0,
+        -33.5
+      ],
+      "note": "Sand extraction from the Santa Lucía, Uruguay and Río de la Plata waters, and coastal dunes."
+    },
+    {
+      "id": "vu-coast",
+      "name": "Vanuatu: beaches and rivers",
+      "short": "Vanuatu",
+      "region": "Oceania",
+      "countries": [
+        "Vanuatu"
+      ],
+      "covered": [
+        "Vanuatu"
+      ],
+      "pin": [
+        168.3,
+        -17.7
+      ],
+      "note": "Beach sand and river gravel extraction."
+    },
+    {
+      "id": "ws-coast",
+      "name": "Samoa: beaches and rivers",
+      "short": "Samoa",
+      "region": "Oceania",
+      "countries": [
+        "Samoa"
+      ],
+      "covered": [
+        "Samoa"
+      ],
+      "pin": [
+        -172.1,
+        -13.8
+      ],
+      "note": "Beach and river sand and gravel extraction."
     },
     {
       "id": "kh-coastal",
@@ -4262,8 +5336,8 @@
     },
     {
       "id": "ru-rivers",
-      "name": "Russia rivers",
-      "short": "Russia",
+      "name": "Russia: Siberia, the Far East and national scope",
+      "short": "Russia national",
       "region": "North & Central Asia",
       "countries": [
         "Russia"
@@ -4275,8 +5349,7 @@
         85.0,
         56.4
       ],
-      "layer": "literature",
-      "note": "Tom River in western Siberia, the Neva estuary, and sand extraction and river works elsewhere in Russia."
+      "note": "The Ob, Irtysh, Yenisei, Lena, Amur and other rivers east of the Urals, and Russia-wide law and enforcement."
     },
     {
       "id": "uz-rivers",
@@ -4380,7 +5453,8 @@
       "covered": [
         "Zimbabwe",
         "Malawi",
-        "Zambia"
+        "Zambia",
+        "Namibia"
       ],
       "pin": [
         30.6,
@@ -4404,7 +5478,7 @@
     },
     {
       "id": "au-southeast",
-      "name": "South-eastern Australia rivers",
+      "name": "Australia: south-eastern rivers and coasts",
       "short": "SE Australia",
       "region": "Oceania",
       "countries": [
@@ -4417,8 +5491,7 @@
         150.6,
         -33.6
       ],
-      "layer": "literature",
-      "note": "Hawkesbury–Nepean, Hunter and Gippsland rivers."
+      "note": "Rivers, estuaries and beaches of New South Wales, Victoria, the ACT and south-east Queensland."
     },
     {
       "id": "global",

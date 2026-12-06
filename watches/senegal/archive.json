@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "watch": "senegal",
  "records": [
   {
@@ -429,6 +429,463 @@
     "Les victimes, toutes âgées de 12 ans"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "SEN-010",
+   "title": "Exploitation du sable : « Nous avons atteint le niveau d’alerte sur l’utilisation du sable. » (Oumar Sarr, ministre des Mines)",
+   "titleEn": "Sand mining: 'We have reached the alert level on sand use', says Mines Minister Oumar Sarr",
+   "publisher": "Dakaractu",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-04-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2022-04-08T18:24:00+00:00",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar",
+    "Thiès"
+   ],
+   "location": "Workshop at Diamniadio; Tivaouane Peulh and Mbeubeuss cited",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand shortage",
+    "government workshop",
+    "fraudulent extraction",
+    "quarry accidents",
+    "regulation"
+   ],
+   "summary": "At a consultation workshop on sand extraction in the Dakar and Thiès regions held at Diamniadio on 8 April 2022, Senegal's Minister of Mines and Geology warned that sand use had reached an alert level and that supply to building sites and major public works faced serious constraints. His chief of staff recalled that reserves found at Tivaouane Peulh and in Thiès from 2004 were meant to replace beach sand, leading to the closure of the Mbeubeuss coastal sand pit in 2008, but said sand is now scarcer and the state loses much money to fraudulent extraction. Listed problems include land disputes, collapses, truck traffic and lack of protective equipment.",
+   "hasLocalSummary": false,
+   "limitations": "Reports officials' statements at a workshop; no figures on volumes or losses are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Exploitation-du-sable-Nous-avons-atteint-le-niveau-d-alerte-sur-l-utilisation-du-sable-Oumar-Sarr-ministre-des-Mines_a217169.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "lors d’un atelier tenu ce vendredi 8 avril 2022, à Diamniadio",
+    "malgré les jalons posés depuis 2004",
+    "fermeture définitive du sablier du littoral de Mbeubeuss en 2008"
+   ],
+   "siteType": "mixed"
+  },
+  {
+   "id": "SEN-011",
+   "title": "Ndiagne Diop sur l’extraction de sable à Bambilor : « 95% du sable utilisé à Dakar vient de la commune, chaque jour plus de 700 camions sortent de notre collectivité »",
+   "titleEn": "Ndiagne Diop on sand extraction at Bambilor: '95% of the sand used in Dakar comes from the commune; every day more than 700 trucks leave'",
+   "publisher": "Dakaractu",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-12-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Lundi 7 Décembre 2020",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Commune of Bambilor (Rufisque department)",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand quarries",
+    "craters",
+    "truck traffic",
+    "parliamentary debate",
+    "enforcement capacity"
+   ],
+   "summary": "During the National Assembly vote on the mines ministry budget, the member of parliament and mayor of Bambilor denounced sand extraction in his commune, which he said leaves enormous craters. He told the Minister of Geology and Mines that 95% of the sand used in Dakar comes from Bambilor and that more than 700 trucks leave the commune every day, and invited the minister to visit the quarries. According to Dakaractu, the minister blamed a lack of staff.",
+   "hasLocalSummary": false,
+   "limitations": "Short report of a parliamentary exchange; the figures are the mayor's claims and are not independently verified. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Ndiagne-Diop-sur-l-extraction-de-sable-a-Bambilor-95-du-sable-utilise-a-Dakar-vient-de-la-commune-chaque-jour-plus-de_a197099.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SEN-012",
+   "title": "Le président met fin à l'extraction frauduleuse de sable marin et de dunes en façade maritime",
+   "titleEn": "The President orders an end to fraudulent extraction of sea sand and dunes on the coast",
+   "publisher": "Dakaractu",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-01-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jeudi 21 Janvier 2016",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar",
+    "Thiès"
+   ],
+   "location": "Coast of Dakar and the Petite Côte; Mbao forest",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "presidential directive",
+    "sea sand ban",
+    "dune protection",
+    "coastal erosion plan",
+    "Council of Ministers"
+   ],
+   "summary": "In the Council of Ministers, President Macky Sall asked the government to take, without delay, all measures needed to end the fraudulent, large-scale extraction of sea sand and dunes along the coast, and to run awareness campaigns with local authorities on its harmful effects. He also asked the environment minister to protect the casuarina belt, the dune cordon and the Mbao classified forest, and the prime minister to step up the national coastal erosion plan in vulnerable areas of Dakar and the Petite Côte such as Hann, Thiaroye, Rufisque, Bargny and Saly.",
+   "hasLocalSummary": false,
+   "limitations": "Short report of a Council of Ministers communiqué; it gives no detail on enforcement. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Le-president-met-fin-a-l-extraction-frauduleuse-de-sable-marin-et-de-dunes-en-facade-maritime_a104616.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "SEN-013",
+   "title": "Abdou Khadre Mbaye, Dg de Sobamo TP : “ Quand on est dans la carrière de Niague, on ne voit même pas le Lac Rose ; il n’y a ni mer agressée ni filaos coupés ; en attestent les Rapports des Services de l’Etat",
+   "titleEn": "Sobamo TP head: 'From the Niague quarry you cannot even see Lac Rose; no sea is harmed and no casuarinas cut'",
+   "publisher": "Dakaractu (interview from Actusen.com)",
+   "authors": "Actusen",
+   "category": "News",
+   "date": "2016-01-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Dimanche 24 Janvier 2016",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Niague quarry near Lac Rose (Lake Retba)",
+   "rivers": [
+    "Lac Rose"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sea sand quarry",
+    "company response",
+    "local opposition",
+    "environmental reports"
+   ],
+   "summary": "In an interview with Actusen.com republished by Dakaractu, the director of Sobamo TP, which had been authorised to extract sea sand near Lac Rose under a six-month contract, responded to the President's order to end fraudulent sea sand and dune extraction. He welcomed the decision but said his Niague quarry posed no threat: it lies 1 km from the sea, behind two belts of casuarinas, and reports by the environment and mines ministries found no damage. He accused a small group, allegedly backed by a nearby hotelier, of a campaign of lies, and cited jobs and income created during 45 days of operation.",
+   "hasLocalSummary": false,
+   "limitations": "One-sided interview with the company head; the opponents and the official reports he cites are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Abdou-Khadre-Mbaye-Dg-de-Sobamo-TP-Quand-on-est-dans-la-carriere-de-Niague-on-ne-voit-meme-pas-le-Lac-Rose--il-n-y-a_a104755.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "notre site est à 1 kilomètre de la mer",
+    "des 45 jours d’exploitation de la carrière par son entreprise"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "SEN-014",
+   "title": "Éboulement d’une dune à Kolda : Trois garçons meurent ensevelis",
+   "titleEn": "Dune collapse at a sand quarry in Kolda: three boys buried alive",
+   "publisher": "Dakaractu (from EnQuête)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-04-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2017-04-10T08:17:00+00:00",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Kolda"
+   ],
+   "location": "Sand quarry behind the commune of Médina Chérif, Kolda department",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "quarry collapse",
+    "child deaths",
+    "sand dune",
+    "investigation"
+   ],
+   "summary": "Three boys from the same family, aged six to eight, died when a sand dune collapsed at a sand extraction quarry behind the commune of Médina Chérif, Kolda department, the newspaper EnQuête reported. Four boys on holiday had gone to the quarry to hunt rabbits and were hiding behind a dune when it collapsed on them; the fourth escaped and raised the alarm, but villagers arrived too late. Firefighters took the bodies to Kolda regional hospital, and they were buried the same day on the prosecutor's instructions. An investigation was opened.",
+   "hasLocalSummary": false,
+   "limitations": "The article dates the accident to a Sunday 9 March, which does not match its April 2017 publication; the quarry's operator and status are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Eboulement-d-une-dune-a-Kolda-Trois-garcons-meurent-ensevelis_a129598.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SEN-015",
+   "title": "Saré Wallon (Tanakanto) : Un garçon de 12 ans meurt dans une carrière de sable",
+   "titleEn": "Saré Wallon (Tanakanto): a 12-year-old boy dies in a sand quarry",
+   "publisher": "Dakaractu",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-02-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-02-01T21:43:00-01:00",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Kolda"
+   ],
+   "location": "Village sand quarry, Saré Wallon, commune of Tanakanto, Kolda department",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "quarry collapse",
+    "child death",
+    "village sand pit"
+   ],
+   "summary": "A 12-year-old pupil died on Saturday 1 February 2025 in the village sand quarry of Saré Wallon, in the commune of Tanakanto, Kolda department, Dakaractu reports. According to its sources, the boy had gone to fetch sand when a collapse buried and suffocated him. Firefighters went to the site to try to rescue him, but he had already been dead for some time, and his body was taken to the regional hospital. The report does not say who manages the quarry or whether it is authorised.",
+   "hasLocalSummary": false,
+   "limitations": "Brief incident report based on unnamed sources. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Sare-Wallon-Tanakanto-Un-garcon-de-12-ans-meurt-dans-une-carriere-de-sable_a258218.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "un garçon de 12 ans a perdu la vie ce samedi 1er février 2025"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SEN-016",
+   "title": "Les populations de Ten Toubab dans la rue / \"Le gouvernement de Macky Sall nous a trahi\" (Gorgui Diouf)",
+   "titleEn": "Ten Toubab residents take to the streets, demanding among other things regulation of dune sand quarries",
+   "publisher": "Dakaractu",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-06-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2022-06-22T13:39:00+00:00",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Thiès"
+   ],
+   "location": "Ten Toubab and nearby Nguékokh and Tassette",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "community protest",
+    "dune sand quarries",
+    "truck traffic",
+    "dust",
+    "regulation demands"
+   ],
+   "summary": "Residents of Ten Toubab marched to protest what they called injustice, Dakaractu reports. Alongside demands for a paved road and complaints about the water operator, their third grievance was the regulation of dune sand extraction quarries. Their spokesman said lines of trucks start rolling at three in the morning, disturbing residents' sleep, and that dust settles in homes, which he blamed for the deaths of babies. Residents accused the government of making promises at every election and threatened not to vote if their demands were not met.",
+   "hasLocalSummary": false,
+   "limitations": "Sand quarries are one of three grievances; health claims are the spokesman's and are not substantiated in the article. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Les-populations-de-Ten-Toubab-dans-la-rue-Le-gouvernement-de-Macky-Sall-nous-a-trahi-Gorgui-Diouf_a220482.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SEN-017",
+   "title": "Djibo Leyti Kâ annonce la fermeture de deux carrières d’extraction de sable marin",
+   "titleEn": "Djibo Leyti Kâ announces closure of two sea-sand extraction quarries",
+   "publisher": "Dakaractu (APS report)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2011-09-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Vendredi 30 Septembre 2011",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Bande des filaos (casuarina belt), Dakar",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "quarry closure",
+    "classified forest",
+    "coastal protection",
+    "permits without forestry approval",
+    "property developers"
+   ],
+   "summary": "Senegal's environment minister announced during a press visit that two sea-sand quarries on the casuarina belt (bande des filaos) near Dakar would be closed with the mines ministry and kept from reopening. The belt, classified as a protected forest in 1936, stretches along the coast between Dakar and Saint-Louis. He said the extraction was carried out by two property developers who had obtained mining authorisations since 2005 without the knowledge of the forestry service, because the mines ministry issues permits while the forestry service only controls access. He described the belt as Dakar's lock against flooding and the advance of the sea.",
+   "hasLocalSummary": false,
+   "limitations": "Minister's statements relayed from the national news agency; the developers are not named or quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Djibo-Leyti-Ka-annonce-la-fermeture-de-deux-carrieres-d-extraction-de-sable-marin_a3889.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "transformée en forêt classée en 1936",
+    "qui ont acquis des autorisations à l’insu des Eaux et forêts depuis 2005"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "SEN-018",
+   "title": "Code de l'urbanisme/Exploitation des dunes des Niayes : « On est en train de détruire notre environnement. » (Oumar Guèye, MCTDAT)",
+   "titleEn": "Urban planning code and exploitation of Niayes dunes: 'We are destroying our environment' (Oumar Guèye, minister)",
+   "publisher": "Dakaractu",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-11-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jeudi 11 Novembre 2021",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Niayes zone; Sangalkam and Déni Biram Ndao",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dune sand extraction",
+    "truck traffic",
+    "urban planning code",
+    "alternatives to dune sand"
+   ],
+   "summary": "At a workshop on draft urban planning and construction codes, Senegal's minister for local government said the exploitation of dune sand in the Niayes zone was destroying the environment around Sangalkam and Déni Biram Ndao, where dunes were disappearing. He said 1000 trucks a day were using the area and asked how people build in places without dune sand, calling for alternatives. The article says these issues were to be addressed in the revised codes, to be submitted to the National Assembly and expected to take effect in 2022.",
+   "hasLocalSummary": false,
+   "limitations": "Brief report of a minister's remarks; the truck figure is his estimate and no regulatory detail is given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Code-de-l-urbanisme-Exploitation-des-dunes-des-Niayes-On-est-en-train-de-detruire-notre-environnement-Oumar-Gueye_a210812.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "1000 camions par jour squattent cette zone des Niayes",
+    "qui va entrer en vigueur en 2022"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SEN-019",
+   "title": "LAC ROSE : L’affaire de l’autorisation d’extraction de sable est un véritable scandale",
+   "titleEn": "Lac Rose: the sand extraction permit affair is a real scandal",
+   "publisher": "Dakaractu",
+   "authors": "Not stated",
+   "category": "Opinion",
+   "date": "2016-01-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Lundi 18 Janvier 2016",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Lac Rose (Lake Retba)",
+   "rivers": [
+    "Lac Rose"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "extraction permit",
+    "protected site",
+    "retaliation",
+    "arson"
+   ],
+   "summary": "A short commentary calling the authorisation granted to a company to extract sand near Lac Rose a scandal. It says the project threatens the lake and that people who denounced it faced reprisals, citing a local hotel that was set on fire after its managers protested. Citing the daily Libération, it identifies the beneficiary as the owner of a public works company, and asks how the environment minister could sign such an authorisation for a site it describes as protected heritage. The piece ends with an unrelated complaint about families removed from a social benefit list.",
+   "hasLocalSummary": false,
+   "limitations": "Opinionated brief relying on another newspaper; the arson link is asserted, not established, and the minister and company are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/LAC-ROSE-L-affaire-de-l-autorisation-d-extraction-de-sable-est-un-veritable-scandale_a104403.html",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -491,9 +948,46 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Dakaractu (interview from Actusen.com)",
+   "url": "https://www.dakaractu.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Dakaractu (from EnQuête)",
+   "url": "https://www.dakaractu.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Dakaractu (APS report)",
+   "url": "https://www.dakaractu.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-2",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 10,
+   "note": "10 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-05-1",
    "date": "2026-12-05",

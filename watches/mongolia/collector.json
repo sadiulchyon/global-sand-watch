@@ -1,0 +1,43 @@
+{
+  "watch": "mongolia",
+  "country": "Mongolia",
+  "idPrefix": "MNG",
+  "label": "Mongolia",
+  "basins": [
+    {
+      "id": "mn-rivers",
+      "name": "Mongolia rivers"
+    }
+  ],
+  "counties": [
+    "Ulaanbaatar"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Tuul River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Mongolia sand mining",
+    "illegal sand mining Mongolia river",
+    "элс хайрга олборлолт гол"
+  ],
+  "historicalSearches": [
+    "Mongolia sand mining river",
+    "элс хайрга олборлолт гол"
+  ],
+  "focusedSearches": [
+    "Mongolia rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|элс",
+  "scope": "Only include sources substantively about sand and gravel extraction in Mongolia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under mn-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "mn-rivers"
+}

@@ -1,0 +1,85 @@
+{
+  "watch": "russia",
+  "country": "Russia",
+  "idPrefix": "RUS",
+  "label": "Russia",
+  "basins": [
+    {
+      "id": "ru-european",
+      "name": "Russia: Volga, Don and rivers of European Russia"
+    },
+    {
+      "id": "ru-rivers",
+      "name": "Russia: Siberia, the Far East and national scope"
+    }
+  ],
+  "counties": [
+    "Bashkortostan",
+    "Dagestan",
+    "Kabardino-Balkaria",
+    "Krasnodar Krai",
+    "Krasnoyarsk Krai",
+    "Nizhny Novgorod Oblast",
+    "Novosibirsk Oblast",
+    "Omsk Oblast",
+    "Perm Krai",
+    "Sakha (Yakutia)",
+    "Samara Oblast",
+    "Tatarstan",
+    "Tomsk Oblast",
+    "Udmurtia"
+  ],
+  "adminLabel": "federal subject",
+  "rivers": [
+    "Belaya",
+    "Belaya River",
+    "Caspian Sea coast",
+    "Chermasan",
+    "Dzhubga River",
+    "Irtysh",
+    "Kama River",
+    "Kuban River",
+    "Kuibyshev Reservoir",
+    "Lena River",
+    "Malka",
+    "Not stated",
+    "Ob",
+    "Sim",
+    "Sulak River",
+    "Terek River",
+    "Tom",
+    "Ufa",
+    "Volga",
+    "Volga River",
+    "Votkinsk Reservoir",
+    "Yaryk-Su River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Russia sand mining",
+    "illegal sand mining Russia river",
+    "незаконная добыча песка",
+    "добыча песчано-гравийной смеси русло реки",
+    "незаконная добыча ПГС",
+    "добыча песка река ущерб"
+  ],
+  "historicalSearches": [
+    "Russia sand mining river",
+    "незаконная добыча песка"
+  ],
+  "focusedSearches": [
+    "Russia: Volga, Don and rivers of European Russia sand mining",
+    "Russia: Siberia, the Far East and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|добыча|незаконная",
+  "scope": "Only include sources substantively about sand and gravel extraction in Russia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Rivers and coasts west of the Urals go to ru-european; Siberia, the Far East and national items to ru-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ru-rivers"
+}

@@ -1,0 +1,59 @@
+{
+  "watch": "georgia",
+  "country": "Georgia",
+  "idPrefix": "GEO",
+  "label": "Georgia",
+  "basins": [
+    {
+      "id": "ge-rivers",
+      "name": "Georgia: Mtkvari, Rioni and other rivers"
+    }
+  ],
+  "counties": [
+    "Abkhazia",
+    "Adjara",
+    "Guria",
+    "Kakheti",
+    "Kvemo Kartli",
+    "Mtskheta-Mtianeti",
+    "Shida Kartli"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Acharistskali",
+    "Bzyb",
+    "Chorokhi",
+    "Duruji",
+    "Kodori",
+    "Ksani",
+    "Machakhela",
+    "Mtkvari",
+    "Shroma",
+    "Supsa"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Georgia sand mining",
+    "illegal sand mining Georgia river",
+    "ინერტული მასალის უკანონო მოპოვება",
+    "ქვიშა-ხრეშის მოპოვება მდინარე"
+  ],
+  "historicalSearches": [
+    "Georgia sand mining river",
+    "ინერტული მასალის უკანონო მოპოვება"
+  ],
+  "focusedSearches": [
+    "Georgia: Mtkvari, Rioni and other rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|ინერტული|ქვიშა\\-ხრეშის",
+  "scope": "Only include sources substantively about sand and gravel extraction in Georgia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under ge-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ge-rivers"
+}

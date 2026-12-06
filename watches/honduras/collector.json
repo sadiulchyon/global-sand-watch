@@ -1,0 +1,54 @@
+{
+  "watch": "honduras",
+  "country": "Honduras",
+  "idPrefix": "HND",
+  "label": "Honduras",
+  "basins": [
+    {
+      "id": "hn-rivers",
+      "name": "Honduras rivers"
+    }
+  ],
+  "counties": [
+    "Atlántida",
+    "Comayagua",
+    "Cortés",
+    "Yoro"
+  ],
+  "adminLabel": "department",
+  "rivers": [
+    "Bonito River",
+    "Cangrejal River",
+    "Chamelecón River",
+    "Guaymón River",
+    "Humuya River",
+    "Papaloteca River",
+    "Perla River",
+    "Selguapa River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Honduras sand mining",
+    "illegal sand mining Honduras river",
+    "extracción de arena río Honduras",
+    "extracción de material selecto"
+  ],
+  "historicalSearches": [
+    "Honduras sand mining river",
+    "extracción de arena río Honduras"
+  ],
+  "focusedSearches": [
+    "Honduras rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extracción",
+  "scope": "Only include sources substantively about sand and gravel extraction in Honduras. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under hn-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "hn-rivers"
+}

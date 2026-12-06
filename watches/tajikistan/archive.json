@@ -1,0 +1,128 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-06",
+ "watch": "tajikistan",
+ "records": [
+  {
+   "id": "TJK-001",
+   "title": "Почему Река Душанбинка не стала главной достопримечательностью столицы?",
+   "titleEn": "Why has the Dushanbinka River not become the capital's main attraction?",
+   "publisher": "Vecherka (Vecherniy Dushanbe)",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2025-10-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16 октября, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Tajikistan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Dushanbe"
+   ],
+   "location": "Dushanbe",
+   "rivers": [
+    "Dushanbinka"
+   ],
+   "materials": [
+    "Sand",
+    "Crushed stone"
+   ],
+   "topics": [
+    "Riverbed extraction",
+    "Falling water level",
+    "Urban river",
+    "Flood damage",
+    "Environmental committee"
+   ],
+   "summary": "This Vecherka feature on the shrinking Dushanbinka (Varzob) river in Tajikistan's capital includes a section on extraction of sand and crushed stone along the river, which residents say is active and which an activist says is breaking the river's natural flow and relief. A staff member of the Committee for Environmental Protection quoted in the piece recommends partly stopping extraction of these inert materials from the Dushanbe riverbed to preserve its ecosystem. He says extraction has lowered the water level in places by 5 to 6 metres, harming the ecosystem, and that during floods the river washes out channels and banks and damages nearby houses, bridges and other structures. The rest of the article deals with litter, embankments and the river's role in the city's climate.",
+   "hasLocalSummary": false,
+   "limitations": "A general feature; extraction is one section. Operators, volumes and permits are not described. The Dushanbinka drains via the Kafirnigan to the Amu Darya (aral basin). English headline and summary are machine-assisted translations.",
+   "url": "https://vecherka.tj/archives/70994",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "уровень воды в некоторых местах снизился до 5–6 метров"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "TJK-002",
+   "title": "Бесхозная достопримечательность",
+   "titleEn": "An ownerless landmark: the Dushanbinka River",
+   "publisher": "Vecherka (Vecherniy Dushanbe)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2012-01-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19 января, 2012",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Tajikistan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Dushanbe"
+   ],
+   "location": "Dushanbe",
+   "rivers": [
+    "Dushanbinka"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand",
+    "Crushed stone"
+   ],
+   "topics": [
+    "Permits",
+    "Riverbed damage",
+    "Municipal regulation",
+    "Bank protection spending"
+   ],
+   "summary": "Vecherka reports that no city or national body takes responsibility for the Dushanbinka river running through Tajikistan's capital, which it says is turning into a rubbish dump. One official interviewed by the paper said city authorities had allowed several organisations to extract gravel, sand and crushed stone from the river, but that instead of putting the channel in order they were vandalising it and doing only harm; he said a resolution was being prepared to regulate their work or stop their activity in the riverbed altogether. City officials also told the paper that money had been spent on bank protection in recent years, giving figures for 2009 to 2011.",
+   "hasLocalSummary": false,
+   "limitations": "The official making the extraction claims is not clearly identified in the passage, and the organisations are not named; whether the resolution was adopted is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://vecherka.tj/archives/1924",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "столичные чиновники разрешили нескольким организациям вести на реке добычу гравия, песка и щебня",
+    "В 2009 году на берегоукрепительные работы было затрачено 7 млн. 291 тыс. 498 сомони",
+    "в 2011 году – 9 млн. 293 тыс."
+   ],
+   "siteType": "river"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Vecherka (Vecherniy Dushanbe)",
+   "url": "https://vecherka.tj/",
+   "kind": "Context",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-06-1",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

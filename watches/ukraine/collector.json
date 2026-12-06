@@ -1,0 +1,51 @@
+{
+  "watch": "ukraine",
+  "country": "Ukraine",
+  "idPrefix": "UKR",
+  "label": "Ukraine",
+  "basins": [
+    {
+      "id": "ua-rivers",
+      "name": "Ukraine: Dnipro, Desna and other rivers"
+    }
+  ],
+  "counties": [
+    "Cherkasy Oblast",
+    "Kyiv",
+    "Kyiv Oblast"
+  ],
+  "adminLabel": "oblast",
+  "rivers": [
+    "Desna River",
+    "Dnipro",
+    "Dnipro River",
+    "Konyk River",
+    "Kremenchuk Reservoir"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Ukraine sand mining",
+    "illegal sand mining Ukraine river",
+    "незаконний видобуток піску",
+    "видобуток піску Дніпро",
+    "піщаний кар’єр річка"
+  ],
+  "historicalSearches": [
+    "Ukraine sand mining river",
+    "незаконний видобуток піску"
+  ],
+  "focusedSearches": [
+    "Ukraine: Dnipro, Desna and other rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|видобуток|незаконний|піщаний",
+  "scope": "Only include sources substantively about sand and gravel extraction in Ukraine. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Danube and its delta go to danube; everything else to ua-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ua-rivers"
+}

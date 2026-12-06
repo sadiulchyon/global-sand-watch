@@ -1,0 +1,58 @@
+{
+  "watch": "australia",
+  "country": "Australia",
+  "idPrefix": "AUS",
+  "label": "Australia",
+  "basins": [
+    {
+      "id": "au-southeast",
+      "name": "Australia: south-eastern rivers and coasts"
+    },
+    {
+      "id": "au-other",
+      "name": "Australia (other rivers and national scope)"
+    }
+  ],
+  "counties": [
+    "New South Wales",
+    "Queensland",
+    "Tasmania",
+    "Victoria"
+  ],
+  "adminLabel": "state or territory",
+  "rivers": [
+    "Boobyalla sand dunes",
+    "Brisbane River",
+    "Castlereagh River",
+    "Minnamurra River",
+    "Wivenhoe Lake"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Australia sand mining",
+    "illegal sand mining Australia river",
+    "illegal sand mining Australia",
+    "river sand extraction NSW",
+    "sand mining Queensland river",
+    "sand quarry river Victoria"
+  ],
+  "historicalSearches": [
+    "Australia sand mining river",
+    "illegal sand mining Australia"
+  ],
+  "focusedSearches": [
+    "Australia: south-eastern rivers and coasts sand mining",
+    "Australia (other rivers and national scope) sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Australia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "New South Wales, Victoria, the ACT and south-east Queensland go to au-southeast; everything else and national items to au-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "au-other"
+}

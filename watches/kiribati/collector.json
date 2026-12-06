@@ -1,0 +1,45 @@
+{
+  "watch": "kiribati",
+  "country": "Kiribati",
+  "idPrefix": "KIR",
+  "label": "Kiribati",
+  "basins": [
+    {
+      "id": "ki-coast",
+      "name": "Kiribati: beaches and lagoons"
+    }
+  ],
+  "counties": [
+    "Gilbert Islands"
+  ],
+  "adminLabel": "island group",
+  "rivers": [
+    "South Tarawa coast",
+    "South Tarawa lagoon"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Kiribati sand mining",
+    "illegal sand mining Kiribati river",
+    "beach mining Kiribati",
+    "aggregate Kiribati lagoon"
+  ],
+  "historicalSearches": [
+    "Kiribati sand mining river",
+    "beach mining Kiribati"
+  ],
+  "focusedSearches": [
+    "Kiribati: beaches and lagoons sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Kiribati. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under ki-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ki-coast"
+}

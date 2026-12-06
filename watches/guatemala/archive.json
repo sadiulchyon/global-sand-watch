@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "watch": "guatemala",
  "records": [
   {
@@ -1018,6 +1018,97 @@
     "traslada la resolución al Ministerio de Energía y Minas para que supervise el cumplimiento"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "GTM-021",
+   "title": "Gobierno de Guatemala prohíbe la explotación en un tramo del río Samalá cercano al IRTRA",
+   "titleEn": "Guatemalan government prohibits mining in a stretch of the Samalá River near IRTRA",
+   "publisher": "Infobae",
+   "authors": "Sayda Galicia",
+   "category": "News",
+   "date": "2026-06-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 Jun, 2026 08:12 a. m. EST",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Guatemala"
+   ],
+   "basins": [
+    "gt-rivers"
+   ],
+   "counties": [],
+   "location": "Samalá riverbed beside the IRTRA recreational centre",
+   "rivers": [
+    "Samalá River"
+   ],
+   "materials": [
+    "Rock",
+    "Aggregate"
+   ],
+   "topics": [
+    "extraction ban",
+    "flood risk",
+    "mining licence",
+    "Ministry of Energy and Mines"
+   ],
+   "summary": "Guatemala's General Directorate of Mining banned mining operations in a stretch of the Samalá riverbed next to the IRTRA recreational facilities, through Acuerdo DGM 01-2026 published in the official gazette. The decision followed a request by the holder of an extraction licence to expand its polygon there; a technical study found that removing rocks from the channel raises the river level and increases flood risk downstream, noting the river can carry boulders of up to two metres in floods. The ban, covering an area defined by 22 coordinate points, applies indefinitely while the risk persists, and the state disclaims liability for structures built in the riverbed without hydraulic advice.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the published ministerial agreement as reported by Infobae; the department is not named in the article and no extraction volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.infobae.com/guatemala/2026/06/23/gobierno-de-guatemala-prohibe-la-explotacion-en-un-tramo-del-rio-samala-cercano-al-irtra/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "La restricción quedó formalizada en el Acuerdo DGM 01-2026",
+    "un polígono definido por 22 puntos de coordenadas UTM"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "GTM-022",
+   "title": "Se acuerda establecer proceso de revisión de licencias para extracción de materiales de construcción",
+   "titleEn": "Agreement to set up a review process for licences to extract construction materials",
+   "publisher": "Diario de Centro América",
+   "authors": "Eddy Castillo",
+   "category": "News",
+   "date": "2024-08-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20 agosto, 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Guatemala"
+   ],
+   "basins": [
+    "gt-rivers"
+   ],
+   "counties": [],
+   "location": "National (Congress hearing, Guatemala City)",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "extraction licences",
+    "permit delays",
+    "Ministry of Energy and Mines",
+    "small producers"
+   ],
+   "summary": "At a hearing in Guatemala's Congress called by deputies of the Cabal bloc, the Ministry of Energy and Mines agreed to review jointly with applicants each pending file for non-metallic mineral exploitation licences. Small businesses that extract and distribute sand and crushed gravel had complained that their applications were delayed or stalled. The vice-minister of mining acknowledged that the ministry's slowness in issuing these authorisations was a problem going back years, and said the joint review would identify which issues could be fixed at once and which needed deeper change. Deputies planned a follow-up hearing the next month.",
+   "hasLocalSummary": false,
+   "limitations": "Published by the state-owned official gazette's news site; it does not say whether the licences concern riverbeds or hillside pits, and gives no numbers of pending files. English headline and summary are machine-assisted translations.",
+   "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/se-acuerda-establecer-proceso-de-revision-de-licencias-para-extraccion-de-materiales-de-construccion/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "representantes de pequeñas empresas que se dedican a la extracción y distribución de arena y piedrín"
+   ],
+   "siteType": "not stated"
   }
  ],
  "sources": [
@@ -1100,9 +1191,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario de Centro América",
+   "url": "https://dca.gob.gt/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-3",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-05-2",
    "date": "2026-12-05",

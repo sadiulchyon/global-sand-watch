@@ -1,0 +1,72 @@
+{
+  "watch": "new-zealand",
+  "country": "New Zealand",
+  "idPrefix": "NZL",
+  "label": "New Zealand",
+  "basins": [
+    {
+      "id": "nz-rivers",
+      "name": "New Zealand rivers and coasts"
+    }
+  ],
+  "counties": [
+    "Auckland",
+    "Canterbury",
+    "Hawke's Bay",
+    "Marlborough",
+    "Northland",
+    "Wellington",
+    "West Coast"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Bream Bay",
+    "Granite Creek",
+    "Grey River",
+    "Hokitika River",
+    "Little Whanganui River",
+    "Mangawhai Harbour",
+    "Mangawhai coast",
+    "Mangawhai-Pakiri embayment",
+    "Mokihinui River",
+    "Neils Beach",
+    "Ngaruroro River",
+    "Pakiri Beach",
+    "Pakiri coast",
+    "Pākiri coast",
+    "Taramakau River",
+    "Tauanui River",
+    "Turanganui River",
+    "Waihopai River",
+    "Waimakariri River",
+    "Waimangaroa River",
+    "Wairau River",
+    "Ōpārara River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "New Zealand sand mining",
+    "illegal sand mining New Zealand river",
+    "sand mining Pakiri",
+    "gravel extraction river Canterbury",
+    "gravel extraction consent river"
+  ],
+  "historicalSearches": [
+    "New Zealand sand mining river",
+    "sand mining Pakiri"
+  ],
+  "focusedSearches": [
+    "New Zealand rivers and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in New Zealand. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under nz-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "nz-rivers"
+}

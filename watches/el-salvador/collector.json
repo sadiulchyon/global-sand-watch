@@ -1,0 +1,54 @@
+{
+  "watch": "el-salvador",
+  "country": "El Salvador",
+  "idPrefix": "SLV",
+  "label": "El Salvador",
+  "basins": [
+    {
+      "id": "sv-rivers",
+      "name": "El Salvador rivers and coasts"
+    }
+  ],
+  "counties": [
+    "Cuscatlán",
+    "La Libertad",
+    "La Paz",
+    "San Miguel",
+    "San Salvador",
+    "San Vicente",
+    "Santa Ana"
+  ],
+  "adminLabel": "department",
+  "rivers": [
+    "Jiboa River",
+    "Las Cañas River",
+    "Lempa River",
+    "Rio Grande de San Miguel",
+    "Rio Las Lagrimas",
+    "Shalapán River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "El Salvador sand mining",
+    "illegal sand mining El Salvador river",
+    "extracción de arena río El Salvador"
+  ],
+  "historicalSearches": [
+    "El Salvador sand mining river",
+    "extracción de arena río El Salvador"
+  ],
+  "focusedSearches": [
+    "El Salvador rivers and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extracción",
+  "scope": "Only include sources substantively about sand and gravel extraction in El Salvador. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under sv-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "sv-rivers"
+}

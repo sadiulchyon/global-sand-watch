@@ -5,16 +5,27 @@
   "label": "Namibia",
   "basins": [
     {
+      "id": "zambezi",
+      "name": "Zambezi"
+    },
+    {
       "id": "na-other",
       "name": "Namibia: rivers, coast and national scope"
     }
   ],
   "counties": [
+    "Erongo",
+    "Hardap",
+    "Kavango East",
+    "Khomas",
     "Ohangwena",
-    "Omusati"
+    "Omusati",
+    "Oshana",
+    "Oshikoto"
   ],
   "adminLabel": "region",
   "rivers": [
+    "Fish River",
     "Swakop River"
   ],
   "categories": [
@@ -35,6 +46,7 @@
     "illegal sand mining Namibia"
   ],
   "focusedSearches": [
+    "Zambezi sand mining",
     "Namibia: rivers, coast and national scope sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate",

@@ -1,0 +1,66 @@
+{
+  "watch": "south-korea",
+  "country": "South Korea",
+  "idPrefix": "KOR",
+  "label": "South Korea",
+  "basins": [
+    {
+      "id": "kr-rivers",
+      "name": "South Korea: rivers and national scope"
+    },
+    {
+      "id": "kr-coast",
+      "name": "South Korea: sea sand"
+    }
+  ],
+  "counties": [
+    "Busan",
+    "Gwangju",
+    "Gyeonggi",
+    "Incheon",
+    "North Jeolla",
+    "South Chungcheong",
+    "South Gyeongsang",
+    "Ulsan"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Anseong Stream",
+    "Geum River",
+    "Nakdong River",
+    "South Han River",
+    "South Sea",
+    "South Sea EEZ",
+    "West Sea EEZ",
+    "Yellow Sea",
+    "Yellow Sea (West Sea) EEZ",
+    "Yeongsan River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "South Korea sand mining",
+    "illegal sand mining South Korea river",
+    "바닷모래 채취",
+    "골재 채취",
+    "불법 골재 채취 하천"
+  ],
+  "historicalSearches": [
+    "South Korea sand mining river",
+    "바닷모래 채취"
+  ],
+  "focusedSearches": [
+    "South Korea: rivers and national scope sand mining",
+    "South Korea: sea sand sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|골재|바닷모래|불법",
+  "scope": "Only include sources substantively about sand and gravel extraction in South Korea. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Sea sand items go to kr-coast; rivers and national items to kr-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "kr-rivers"
+}

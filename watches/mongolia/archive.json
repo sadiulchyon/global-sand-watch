@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-06",
+ "watch": "mongolia",
+ "records": [
+  {
+   "id": "MNG-001",
+   "title": "Cameras installed along sections of the Tuul River",
+   "titleEn": "Cameras installed along sections of the Tuul River to deter illegal gravel mining and pollution",
+   "publisher": "News.MN",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2014-11-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published on: 2014.11.03",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Mongolia"
+   ],
+   "basins": [
+    "mn-rivers"
+   ],
+   "counties": [
+    "Ulaanbaatar"
+   ],
+   "location": "Tuul River through Ulaanbaatar",
+   "rivers": [
+    "Tuul River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "surveillance",
+    "illegal gravel mining",
+    "river pollution",
+    "basin management"
+   ],
+   "summary": "The Tuul River Basin Authority installed cameras along stretches of the Tuul River in Ulaanbaatar, saying they would help control water pollution and deter people and companies from illegally mining gravel in the river basin, dumping rubbish and discharging wastewater. The authority also planned a study of the basin's water resources. The report notes that the river has become increasingly polluted, partly because the city's overloaded treatment plants pump wastewater straight into it, with contamination continuing downstream into Tuv province.",
+   "hasLocalSummary": false,
+   "limitations": "Very short report based on the basin authority; it gives no figures on illegal gravel mining or evidence that the cameras worked. English source.",
+   "url": "https://news.mn/en/194029/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "MNG-002",
+   "title": "ЭЗБХ: Түгээмэл тархацтай ашигт малтмалын тухай хуульд өөрчлөлт оруулах тухай төслийг дэмжив",
+   "titleEn": "Economic Standing Committee backs taking up a bill to amend the Law on Common Minerals",
+   "publisher": "News.MN",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-12-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-12-16T12:17:57+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Mongolian",
+   "countries": [
+    "Mongolia"
+   ],
+   "basins": [
+    "mn-rivers"
+   ],
+   "counties": [
+    "Ulaanbaatar"
+   ],
+   "location": "Ulaanbaatar; Tuul River basin",
+   "rivers": [
+    "Tuul River"
+   ],
+   "materials": [
+    "Gravel",
+    "Crushed stone"
+   ],
+   "topics": [
+    "legislation",
+    "permits",
+    "water protection zones",
+    "Tuul River",
+    "environmental harm"
+   ],
+   "summary": "Mongolia's parliamentary Economic Standing Committee voted to take up a bill amending the Law on Common Minerals, the law that governs sand and gravel, submitted by an MP in July 2025. Presenting it, the sponsor said all gravel and crushed stone used for Ulaanbaatar's buildings and roads is mined within the capital, much of it from the Tuul River basin, which seriously harms residents' right to a healthy and safe environment, with damage growing every year. A 2021 amendment barred exploration licences within 1 km of settlements and green zones but left water-protection areas unregulated. The bill would bar exploration and mining permits in water-fund areas, phase out existing operations, require impact assessments after complaints and allow licences to be revoked. 13 of 20 members present, or 65 percent, backed it.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the sponsor's presentation from a parliamentary press release; no extraction volumes are given and the bill had not been passed. English headline and summary are machine-assisted translations.",
+   "url": "https://news.mn/r/2839773/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "Ж.Алдаржавхлангийн 2025 оны 07 дугаар сарын 04-ний өдөр өргөн мэдүүлсэн",
+    "хайрга, дайргыг 100 хувь нийслэлийн нутаг дэвсгэрээс олборлож байгаа талаар дурдав",
+    "Туул голын сав газраас хайргыг ихээр олборлож байгаа гээд",
+    "17.4 дэх хэсэгт 2021 оны нэмэлт оруулж Суурьшлын болон ногоон бүсээс 1 км дотор",
+    "20 гишүүний 13 нь буюу 65 хувийн саналаар дэмжив"
+   ],
+   "siteType": "river"
+  }
+ ],
+ "sources": [
+  {
+   "name": "News.MN",
+   "url": "https://news.mn/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-06-1",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

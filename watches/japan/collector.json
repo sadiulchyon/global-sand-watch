@@ -1,0 +1,62 @@
+{
+  "watch": "japan",
+  "country": "Japan",
+  "idPrefix": "JPN",
+  "label": "Japan",
+  "basins": [
+    {
+      "id": "jp-rivers",
+      "name": "Japan: rivers and national scope"
+    },
+    {
+      "id": "jp-coast",
+      "name": "Japan: sea sand and coasts"
+    }
+  ],
+  "counties": [
+    "Ehime",
+    "Hiroshima",
+    "Kagawa",
+    "Okayama",
+    "Okinawa",
+    "Wakayama"
+  ],
+  "adminLabel": "prefecture",
+  "rivers": [
+    "Arida River",
+    "Hidaka River",
+    "Hiki River",
+    "Koza River",
+    "Kumano River",
+    "Okinawa coastal waters",
+    "Seto Inland Sea",
+    "Tonda River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Japan sand mining",
+    "illegal sand mining Japan river",
+    "砂利採取",
+    "違法 砂利採取 河川",
+    "海砂採取"
+  ],
+  "historicalSearches": [
+    "Japan sand mining river",
+    "砂利採取"
+  ],
+  "focusedSearches": [
+    "Japan: rivers and national scope sand mining",
+    "Japan: sea sand and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|海砂採取|砂利採取|違法",
+  "scope": "Only include sources substantively about sand and gravel extraction in Japan. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Sea sand and beach items go to jp-coast; rivers and national items to jp-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "jp-rivers"
+}

@@ -1,0 +1,54 @@
+{
+  "watch": "bhutan",
+  "country": "Bhutan",
+  "idPrefix": "BTN",
+  "label": "Bhutan",
+  "basins": [
+    {
+      "id": "gbm",
+      "name": "Ganges–Brahmaputra–Meghna"
+    }
+  ],
+  "counties": [
+    "Chhukha",
+    "Dagana",
+    "Pema Gatshel",
+    "Samtse",
+    "Sarpang",
+    "Thimphu",
+    "Wangdue Phodrang"
+  ],
+  "adminLabel": "dzongkhag",
+  "rivers": [
+    "Amochhu",
+    "Demri stream",
+    "Mao River",
+    "Shetikhari stream"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Bhutan sand mining",
+    "illegal sand mining Bhutan river",
+    "sand mining Bhutan river",
+    "sand export Bhutan",
+    "riverbed mining Bhutan"
+  ],
+  "historicalSearches": [
+    "Bhutan sand mining river",
+    "sand mining Bhutan river"
+  ],
+  "focusedSearches": [
+    "Ganges–Brahmaputra–Meghna sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Bhutan. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "All of Bhutan drains to the Brahmaputra, so every record is filed under gbm.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "gbm"
+}

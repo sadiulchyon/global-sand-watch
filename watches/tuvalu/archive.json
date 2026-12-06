@@ -1,0 +1,120 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-06",
+ "watch": "tuvalu",
+ "records": [
+  {
+   "id": "TUV-001",
+   "title": "Tuvalu PM looks to Japan for help with 'artificial island' plan",
+   "titleEn": "Tuvalu PM looks to Japan for help with 'artificial island' plan",
+   "publisher": "RNZ Pacific",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-10-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 October 2019, 4:23pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Tuvalu"
+   ],
+   "basins": [
+    "tv-coast"
+   ],
+   "counties": [],
+   "location": "Funafuti lagoon (southern shallows)",
+   "rivers": [
+    "Funafuti lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "land reclamation",
+    "lagoon dredging",
+    "sea-level rise",
+    "foreign financing"
+   ],
+   "summary": "Tuvalu's new prime minister told Kyodo News that the country was seeking Japanese help to build an artificial island from land reclaimed in the lagoon of Funafuti, the main atoll. The plan, first proposed by the local council of elders, would dredge sand from the lagoon to create a new land mass in shallow water in Funafuti's far south. He said the reclaimed area could cover about 16 square kilometres and cost as much as $US280 million, and that Tuvalu hoped for financial support from Japan and other countries; no construction date had been set.",
+   "hasLocalSummary": false,
+   "limitations": "A proposal at an early stage, reported via a Japanese outlet; no environmental assessment, dredging volumes or contractor are described.",
+   "url": "https://www.rnz.co.nz/news/pacific/401756/tuvalu-pm-looks-to-japan-for-help-with-artificial-island-plan",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "the reclaimed area could be about 16 square kilometres in size",
+    "the project could cost as much as $US280 million"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "TUV-002",
+   "title": "Tuvalu's borrow pits finally filled in",
+   "titleEn": "Tuvalu's borrow pits finally filled in",
+   "publisher": "RNZ Pacific",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-03-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21 March 2016, 7:37am",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Tuvalu"
+   ],
+   "basins": [
+    "tv-coast"
+   ],
+   "counties": [],
+   "location": "Funafuti",
+   "rivers": [
+    "Funafuti lagoon"
+   ],
+   "materials": [
+    "Sand",
+    "Coral"
+   ],
+   "topics": [
+    "lagoon sand dredging",
+    "land rehabilitation",
+    "borrow pits",
+    "donor funding"
+   ],
+   "summary": "Funafuti, Tuvalu's main island, gained about eight percent more usable land after a project filled the borrow pits dug by the United States military in the 1940s, when coral was excavated to build an airfield. The pits had since filled with rubbish and stagnant water. New Zealand's new High Commissioner said the project, funded by New Zealand and the European Union, pumped sand from the lagoon onto a barge to fill the pits, and that they were filled slightly higher than before to allow for king tides and rising seas.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on the donor's account; it gives no dredging volumes or information on effects in the lagoon.",
+   "url": "https://www.rnz.co.nz/news/pacific/299471/tuvalu%27s-borrow-pits-finally-filled-in",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "were created by the United States military which used the coral to build an airfield on the atoll in the 1940s"
+   ],
+   "siteType": "seabed"
+  }
+ ],
+ "sources": [
+  {
+   "name": "RNZ Pacific",
+   "url": "https://www.rnz.co.nz/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-06-1",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

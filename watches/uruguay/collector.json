@@ -1,0 +1,45 @@
+{
+  "watch": "uruguay",
+  "country": "Uruguay",
+  "idPrefix": "URY",
+  "label": "Uruguay",
+  "basins": [
+    {
+      "id": "uy-rivers",
+      "name": "Uruguay rivers and coast"
+    }
+  ],
+  "counties": [
+    "Canelones"
+  ],
+  "adminLabel": "department",
+  "rivers": [
+    "Arroyo Vejigas",
+    "Santa Lucía River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Uruguay sand mining",
+    "illegal sand mining Uruguay river",
+    "extracción de arena Uruguay",
+    "areneras río Santa Lucía"
+  ],
+  "historicalSearches": [
+    "Uruguay sand mining river",
+    "extracción de arena Uruguay"
+  ],
+  "focusedSearches": [
+    "Uruguay rivers and coast sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|areneras|extracción",
+  "scope": "Only include sources substantively about sand and gravel extraction in Uruguay. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under uy-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "uy-rivers"
+}

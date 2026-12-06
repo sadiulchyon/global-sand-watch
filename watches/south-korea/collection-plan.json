@@ -1,0 +1,68 @@
+{
+ "watch": "south-korea",
+ "name": "South Korea",
+ "status": "Seed collection: 18 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "KOR",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "Korean",
+  "English"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "kr-rivers",
+   "name": "South Korea: rivers and national scope"
+  },
+  {
+   "id": "kr-coast",
+   "name": "South Korea: sea sand"
+  }
+ ],
+ "basinAssignment": "Sea sand items go to kr-coast; rivers and national items to kr-rivers.",
+ "searchTerms": {
+  "Korean": [
+   "바닷모래 채취",
+   "골재 채취",
+   "불법 골재 채취 하천"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Yonhap",
+   "kind": "News"
+  },
+  {
+   "name": "The Hankyoreh",
+   "kind": "News"
+  },
+  {
+   "name": "Korea JoongAng Daily",
+   "kind": "News"
+  },
+  {
+   "name": "The Korea Herald",
+   "kind": "News"
+  },
+  {
+   "name": "Busan Ilbo",
+   "kind": "News"
+  },
+  {
+   "name": "Ministry of Oceans and Fisheries",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}

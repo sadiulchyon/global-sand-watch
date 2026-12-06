@@ -1,0 +1,60 @@
+{
+ "watch": "australia",
+ "name": "Australia",
+ "status": "Seed collection: 11 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "AUS",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "English"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "au-southeast",
+   "name": "Australia: south-eastern rivers and coasts"
+  },
+  {
+   "id": "au-other",
+   "name": "Australia (other rivers and national scope)"
+  }
+ ],
+ "basinAssignment": "New South Wales, Victoria, the ACT and south-east Queensland go to au-southeast; everything else and national items to au-other.",
+ "searchTerms": {
+  "English": [
+   "illegal sand mining Australia",
+   "river sand extraction NSW",
+   "sand mining Queensland river",
+   "sand quarry river Victoria"
+  ]
+ },
+ "sources": [
+  {
+   "name": "ABC News",
+   "kind": "News"
+  },
+  {
+   "name": "The Guardian Australia",
+   "kind": "News"
+  },
+  {
+   "name": "state environment agencies",
+   "kind": "News"
+  },
+  {
+   "name": "regional newspapers",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Owner review of the seed records.",
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
+}

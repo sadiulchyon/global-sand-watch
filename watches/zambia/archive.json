@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "watch": "zambia",
  "records": [
   {
@@ -101,6 +101,52 @@
     "Relocate River bank sand mining hot spots to new sand mining sites"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "ZMB-003",
+   "title": "Mulwanda orders halt to sand mining at Kashikishi lakefront to protect tourism potential",
+   "titleEn": "Mulwanda orders halt to sand mining at Kashikishi lakefront to protect tourism potential",
+   "publisher": "Zambia Monitor",
+   "authors": "Augustine Sichula",
+   "category": "News",
+   "date": "2026-12-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-12-03T12:30:58+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Zambia"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Luapula"
+   ],
+   "location": "Kashikishi lakefront, Nchelenge District",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "lakeshore sand mining",
+    "ministerial order",
+    "tourism",
+    "council agreement",
+    "foreign investor"
+   ],
+   "summary": "Zambia Monitor reports that Luapula Province Minister Lesley Mulwanda ordered an immediate halt to sand mining on the beaches of the proposed Kashikishi lakefront tourism site in Nchelenge District after a site inspection. He linked the activity to a temporary arrangement between Nchelenge Town Council and a Chinese investor and said the beaches could not be marketed to tourists while their sand was being mined and taken away. The council secretary said the council had approved a one-year arrangement letting the investor use idle council infrastructure, due to expire around February or March 2027; the minister said it must not compromise tourism plans for the site.",
+   "hasLocalSummary": false,
+   "limitations": "The volume mined, the investor's identity and whether the order was obeyed are not reported. The lake is not named in the article; Kashikishi lies on Lake Mweru. Date taken from the page's published-time metadata.",
+   "url": "https://www.zambiamonitor.com/mulwanda-orders-halt-to-sand-mining-at-kashikishi-lakefront-to-protect-tourism-potential/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "the agreement was expected to expire around February or March 2027"
+   ],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -123,9 +169,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Zambia Monitor",
+   "url": "https://www.zambiamonitor.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-2",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-05-1",
    "date": "2026-12-05",

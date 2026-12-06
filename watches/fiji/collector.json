@@ -1,0 +1,51 @@
+{
+  "watch": "fiji",
+  "country": "Fiji",
+  "idPrefix": "FJI",
+  "label": "Fiji",
+  "basins": [
+    {
+      "id": "fj-rivers",
+      "name": "Fiji rivers and coasts"
+    }
+  ],
+  "counties": [
+    "Central",
+    "Central Division",
+    "Northern Division",
+    "Western"
+  ],
+  "adminLabel": "division",
+  "rivers": [
+    "Navua River",
+    "Raiwaqa River",
+    "Sigatoka coast",
+    "Waimanu River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Fiji sand mining",
+    "illegal sand mining Fiji river",
+    "river gravel extraction Fiji",
+    "dredging Fiji river sand",
+    "sand mining Fiji"
+  ],
+  "historicalSearches": [
+    "Fiji sand mining river",
+    "river gravel extraction Fiji"
+  ],
+  "focusedSearches": [
+    "Fiji rivers and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Fiji. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under fj-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "fj-rivers"
+}
