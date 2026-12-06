@@ -178,6 +178,11 @@ function selection(sel, layer) {
     <button type="button" class="x" aria-label="Clear the selection">×</button>`;
 }
 const HINT = '<p class="sc-hint">Select a country or a river basin on the map to see what the archive holds for it.</p>';
+// On a small screen the card under the map can be out of sight when something is selected.
+function bringIntoView(el) {
+  const b = el.getBoundingClientRect();
+  if (b.bottom > innerHeight - 8) el.scrollIntoView({behavior: REDUCED ? 'auto' : 'smooth', block: 'end'});
+}
 
 function basinCard(b, recs, studies, hidden) {
   const watches = state.registry.watches.filter(w => w.basins.includes(b.id) && w.kind !== 'literature');
@@ -243,6 +248,7 @@ function basinsHtml() {
   </section>`;
 }
 
+const SHORT_VIEW = {asia: 'S & SE Asia'};   // phone labels
 function mapPage(params) {
   let layer = [WATCHED, RESEARCH].includes(params.layer) ? params.layer : '';
   let mview = VIEWS[params.view] ? params.view : 'world';
@@ -253,9 +259,10 @@ function mapPage(params) {
     <header class="page-head split"><div><p class="eyebrow">Map</p><h1>Where the evidence comes from</h1></div>
       <div class="map-controls">
         <div class="seg" role="group" aria-label="Evidence shown on the map">${[['', 'All evidence'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']].map(([v, t]) => `<button type="button" data-layer="${v}">${t}</button>`).join('')}</div>
-        <div class="seg" role="group" aria-label="Map view">${VIEW_NAMES.map(([v, t]) => `<button type="button" data-view="${v}">${t}</button>`).join('')}</div>
+        <div class="seg" role="group" aria-label="Map view">${VIEW_NAMES.map(([v, t]) => `<button type="button" data-view="${v}"${SHORT_VIEW[v] ? ` aria-label="${esc(t)}"><span class="wide">${esc(t)}</span><span class="narrow">${esc(SHORT_VIEW[v])}</span>` : `>${esc(t)}`}</button>`).join('')}</div>
       </div></header>
     <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div></figure>
+    <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
     <p class="legend"></p>
     <p class="map-note">Boundaries: Natural Earth 1:110m (public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>
     <aside class="sel-card" aria-live="polite"></aside>
@@ -268,8 +275,9 @@ function mapPage(params) {
     view.querySelectorAll('[data-layer]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.layer === layer)));
     view.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === mview)));
     map = countryMap($('.the-map', view), {records: state.records, basins: state.registry.basins}, {layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel,
-      onPick: s => { sel = s; card.innerHTML = s ? selection(s, layer) : HINT; remember(); }});
+      onPick: s => { sel = s; card.innerHTML = s ? selection(s, layer) : HINT; remember(); if (s) bringIntoView(card); }});
     card.innerHTML = sel ? selection(sel, layer) : HINT;
+    $('.swipe', view).hidden = mview !== 'world';   /* shown on phones only, where the world map scrolls sideways */
     $('.legend', view).innerHTML = map.steps.map((s, i) => `<span><i style="background:${SHADES[i]}"></i>${fmt(s)}${i === map.steps.length - 1 ? '+' : s === map.steps[i + 1] - 1 ? '' : '–' + fmt(map.steps[i + 1] - 1)}</span>`).join('') +
       (layer === RESEARCH ? '' : '<span><i class="dot watched"></i>watched basin</span>') + (layer === WATCHED ? '' : '<span><i class="dot lit"></i>research only</span>');
     remember();
@@ -317,7 +325,7 @@ function archivePage(params) {
     <header class="page-head"><p class="eyebrow">Archive</p><h1>Search the evidence</h1><p class="arch-count" id="result-count" aria-live="polite"></p></header>
     <form class="filters" id="filters" role="search">
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-        <input name="q" type="search" placeholder="Search rivers, places, publishers, journals, topics" aria-label="Search the archive" value="${esc(f.q)}"><button type="submit">Search</button></div>
+        <input name="q" type="search" placeholder="Rivers, places, publishers, topics" aria-label="Search the archive" value="${esc(f.q)}"><button type="submit">Search</button></div>
       <div class="arch-bar">
         <div class="seg" role="group" aria-label="Evidence">${LAYERS.map(([v, t]) => `<button type="button" data-layer="${esc(v)}">${t}</button>`).join('')}</div>
         ${MAIN.map(k => `<label class="pick"><span class="sr">${FACETS[k].label}</span><select name="${k}"></select></label>`).join('')}
@@ -329,10 +337,10 @@ function archivePage(params) {
       </div>
     </form>
     <div class="arch-tools">
-      <label class="sort">Sort <select id="sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="title">Title</option></select></label>
+      <label class="sort"><span class="wide">Sort</span> <select id="sort" aria-label="Sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="title">Title</option></select></label>
       <span class="grow"></span>
-      <button type="button" class="btn-line" id="export">Download CSV</button>
-      <button type="button" class="btn-line" id="export-ris" title="Reference-manager file (RIS) of the records in view">References (RIS)</button>
+      <button type="button" class="btn-line" id="export" aria-label="Download CSV"><span class="wide">Download </span>CSV</button>
+      <button type="button" class="btn-line" id="export-ris" title="Reference-manager file (RIS) of the records in view" aria-label="References (RIS)"><span class="wide">References (</span>RIS<span class="wide">)</span></button>
     </div>
     <ol class="results" id="results"></ol>
     <p class="center"><button type="button" class="more" id="more" hidden>Show more</button></p>
@@ -476,7 +484,7 @@ function insightsPage() {
     const detail = groups.filter(g => parts[g.name]).map(g => `${g.name} ${fmt(parts[g.name])}`).join(', ');
     return `<a class="yr" href="${href('/archive', y === 'early' ? {to: '1999'} : {from: y, to: y})}" title="${esc(`${name}: ${fmt(total)} records. ${detail}`)}" aria-label="${esc(`${name}: ${fmt(total)} records`)}">
       <span class="stack" style="height:${(total / max * 100).toFixed(1)}%">${groups.map(g => parts[g.name] ? `<i style="flex:${parts[g.name]};--c:${g.color}"></i>` : '').join('')}</span>
-      <span class="yl">${y === 'early' ? '<00' : y.slice(2)}</span></a>`;
+      <span class="yl${y === 'early' || (y % 5 === 0 && y !== '2000') ? ' k' : ''}">${y === 'early' ? '&lt;00' : y.slice(2)}</span></a>`;
   }).join('')}</div>`;
 
   view.innerHTML = `<section class="insights wrap">
@@ -485,6 +493,7 @@ function insightsPage() {
     <nav class="subnav" aria-label="On this page">${SECTIONS.map(([id, t]) => `<a href="#/insights/${id}" data-jump="${id}">${t}</a>`).join('')}</nav>
     <section class="block" id="framework" data-reveal><h2>From drivers to management</h2>
       <p class="sec-note">Share of each region's watch records, and of the research layer, that touch a stage of the mining system and each kind of impact. Research studies carry the review's own coding, or an AI agent's coding of the abstract for studies published after the review. Watch records are indexed by rule from their topics and titles, so their shares are indicative.</p>
+      <p class="swipe">Swipe the table sideways to see every column.</p>
       <div id="lens-framework">${matrix}</div></section>
     <section class="block" id="unep" data-reveal><h2>UNEP's ten recommendations</h2>
       <p class="sec-note">Records whose topics or titles bear on each recommendation. This is a keyword index of relevant evidence. It does not assess whether any country follows a recommendation.</p>
@@ -523,8 +532,8 @@ function volumes(country = '', all = false) {
   host.innerHTML = `<label class="vol-bar">Country <select id="vol-country"><option value="">All (${fmt(rows.length)} studies)</option>${countries.map(c => `<option${c === country ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
     <div class="table-wrap"><table class="volumes"><thead><tr><th scope="col">Where</th><th scope="col">Reported extraction</th><th scope="col">How it was estimated</th><th scope="col">Study</th></tr></thead>
     <tbody>${shown.map(r => `<tr><td>${esc(r.countries.join(', ') || 'Several regions')}${r.rivers.length ? `<span>${esc(r.rivers.slice(0, 3).join(', '))}</span>` : ''}</td>
-      <td>${esc(clip(r.reported.amount, 230))}</td><td>${esc(clip(r.reported.method || 'Not recorded', 150))}</td>
-      <td><button type="button" class="link" data-gid="${esc(r.gid)}">${who(r)}</button></td></tr>`).join('')}</tbody></table></div>
+      <td data-label="Reported extraction">${esc(clip(r.reported.amount, 230))}</td><td data-label="How it was estimated">${esc(clip(r.reported.method || 'Not recorded', 150))}</td>
+      <td data-label="Study"><button type="button" class="link" data-gid="${esc(r.gid)}">${who(r)}</button></td></tr>`).join('')}</tbody></table></div>
     ${shown.length < list.length ? `<p class="center"><button type="button" class="more" id="vol-all">Show all ${fmt(list.length)}</button></p>` : ''}`;
   $('#vol-country', host).addEventListener('change', e => volumes(e.target.value));
   $('#vol-all', host)?.addEventListener('click', () => volumes(country, true));
