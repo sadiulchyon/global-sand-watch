@@ -1,0 +1,81 @@
+// World map: countries shaded by the number of records that name them, a dot for every river basin.
+// Hovering shows a country's or basin's counts; selecting one keeps it highlighted.
+import {WORLD, countryShapes} from './world-shapes.js';
+import {esc, fmt, RESEARCH, REDUCED} from './util.js';
+
+export const LEVELS = {all: [1, 25, 100, 300, 1000], research: [1, 5, 15, 30, 50]};
+export const SHADES = ['#2b3426', '#4c4b36', '#72674a', '#9b875f', '#c8aa78'];   // same steps as .cmap path.l1 to .l5
+
+const project = (lon, lat) => [(lon + 180) * WORLD.k, (WORLD.lat0 - lat) * WORLD.k];
+function box(lon0, lat1, lon1, lat0) { const [x0, y0] = project(lon0, lat1), [x1, y1] = project(lon1, lat0); return [x0, y0, x1 - x0, y1 - y0]; }
+export const VIEWS = {world: [0, 0, WORLD.width, WORLD.height], asia: box(62, 40, 122, 2), africa: box(22, 9, 48, -10), europe: box(-12, 60, 32, 35)};
+export const VIEW_NAMES = [['world', 'World'], ['asia', 'South & Southeast Asia'], ['africa', 'East Africa'], ['europe', 'Europe']];
+const startX = p => +(/M\s*(-?[\d.]+)/.exec(p)?.[1] || 0);
+
+export function tally(records, layer = '') {
+  const country = new Map(), basin = new Map(), rCountry = new Map(), rBasin = new Map(), bump = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+  for (const r of records) {
+    if (layer && r.layer !== layer) continue;
+    const research = r.layer === RESEARCH;
+    for (const c of r.countries) { bump(country, c); if (research) bump(rCountry, c); }
+    for (const b of r.basins) { bump(basin, b); if (research) bump(rBasin, b); }
+  }
+  return {country, basin, rCountry, rBasin};
+}
+
+export function countryMap(host, {records, basins}, {layer = '', view = 'world', intro = false, tip = null, selected = null, onPick = null, keys = true} = {}) {
+  const t = tally(records, layer);
+  const steps = layer === RESEARCH ? LEVELS.research : LEVELS.all;
+  const level = n => n ? steps.filter(s => n >= s).length : 0;
+  // Research-only basins are drawn first, so the watched basins sit on top of them.
+  const pins = basins.filter(b => b.pin && (t.basin.get(b.id) || (!b.layer && layer !== RESEARCH))).sort((a, b) => (b.layer ? 1 : 0) - (a.layer ? 1 : 0));
+  const busiest = new Set(pins.filter(b => !b.layer).sort((a, b) => (t.basin.get(b.id) || 0) - (t.basin.get(a.id) || 0)).slice(0, 8).map(b => b.id));
+  const vb = VIEWS[view] || VIEWS.world, zoom = Math.pow(vb[2] / WORLD.width, .7);   // pins keep a similar size on screen when zoomed in
+  const tab = keys ? ' tabindex="0"' : '';
+  host.innerHTML = `<svg class="cmap${intro && !REDUCED ? ' intro' : ''}" data-view="${esc(view)}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map: countries shaded by the number of records that name them, with a dot for each river basin">
+    <g class="lands">${Object.entries(countryShapes).map(([name, p]) => {
+      const n = t.country.get(name) || 0;
+      return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${t.rCountry.get(name) || 0}" style="--x:${(startX(p) / WORLD.width).toFixed(3)}"${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
+    }).join('')}</g>
+    <g class="pins">${pins.map(b => {
+      const [x, y] = project(...b.pin), n = t.basin.get(b.id) || 0;
+      const r = (!n ? 2.6 : b.layer ? 1.6 + Math.sqrt(n) / 3 : 3 + Math.sqrt(n) / 7) * zoom;
+      return `<g class="pin${b.layer ? ' lit' : ''}${n ? '' : ' planned'}" data-kind="basin" data-id="${esc(b.id)}" data-name="${esc(b.name)}" data-n="${n}" data-r="${t.rBasin.get(b.id) || 0}" style="--x:${(x / WORLD.width).toFixed(3)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"${tab} role="button" aria-label="${esc(b.name)}: ${n ? `${fmt(n)} records` : 'watch in preparation'}">${busiest.has(b.id) ? `<circle class="ring" r="${r.toFixed(2)}"/>` : ''}<circle class="core" r="${r.toFixed(2)}"/></g>`;
+    }).join('')}</g>
+  </svg>`;
+  const svg = host.querySelector('svg');
+  if (svg.classList.contains('intro')) setTimeout(() => svg.classList.remove('intro'), 2600);   // a later re-ordering must not replay the fade
+  const target = el => el?.closest?.('.pin, path.has');
+  const label = el => el.dataset.kind === 'country' ? el.dataset.id : el.dataset.name;
+  const pick = el => {
+    svg.querySelectorAll('.sel').forEach(x => x.classList.remove('sel'));
+    if (el) { el.classList.add('sel'); el.parentNode.append(el); }   // drawn last, so its outline shows
+    onPick?.(el ? {kind: el.dataset.kind, id: el.dataset.id, name: label(el)} : null);
+  };
+  if (tip) {
+    const show = (el, x, y) => {
+      const n = +el.dataset.n, r = +el.dataset.r;
+      const what = !n ? 'Watch in preparation' : layer ? `${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : 'records'}` : `${fmt(n)} records${r ? ` · ${fmt(r)} research` : ''}`;
+      tip.innerHTML = `<strong>${esc(label(el))}</strong>${what}`;
+      const frame = tip.parentElement.getBoundingClientRect();
+      tip.style.left = `${x - frame.left}px`; tip.style.top = `${y - frame.top}px`; tip.hidden = false;
+    };
+    svg.addEventListener('pointermove', e => { const el = target(e.target); if (el) show(el, e.clientX, e.clientY); else tip.hidden = true; });
+    svg.addEventListener('pointerleave', () => { tip.hidden = true; });
+    svg.addEventListener('focusin', e => { const el = target(e.target); if (!el) return; const b = el.getBoundingClientRect(); show(el, b.left + b.width / 2, b.top); });
+    svg.addEventListener('focusout', () => { tip.hidden = true; });
+  }
+  const choose = el => { if (el && !el.classList.contains('planned')) pick(el.classList.contains('sel') ? null : el); };
+  svg.addEventListener('click', e => choose(target(e.target)));
+  svg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(target(e.target)); } });
+  if (selected) {
+    const el = svg.querySelector(`[data-kind="${selected.kind}"][data-id="${CSS.escape(selected.id)}"]`);
+    if (el) { el.classList.add('sel'); el.parentNode.append(el); }
+  }
+  // On a phone the world map is wider than the screen and scrolls sideways: start on the selection, or on Africa and Asia.
+  if (host.scrollWidth > host.clientWidth + 4) {
+    const el = svg.querySelector('.sel'), b = el?.getBoundingClientRect(), frame = host.getBoundingClientRect();
+    host.scrollLeft = (b ? b.left - frame.left + b.width / 2 : host.scrollWidth * .62) - host.clientWidth / 2;
+  }
+  return {steps, clear: () => pick(null)};
+}

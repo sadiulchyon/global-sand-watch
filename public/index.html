@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f1e7">
-  <meta name="description" content="One place to search source-backed evidence on river sand extraction: press and official records from watches and country collections across Asia and Africa, and research studies from river basins worldwide.">
+  <meta name="theme-color" content="#051311">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="One place to search source-backed evidence on river sand and gravel mining: press reports, official records and research studies from river basins worldwide, searchable by basin and country.">
   <meta property="og:title" content="Global Sand Watch">
   <meta property="og:description" content="Source-backed evidence on river sand extraction, aggregated across basins and countries.">
   <meta property="og:type" content="website">
@@ -12,172 +13,65 @@
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
-  <a class="skip" href="#archive">Skip to archive</a>
-  <header class="masthead">
-    <a class="brand" href="#top"><img src="assets/mark.svg" width="30" height="30" alt=""><span>Global <strong>Sand Watch</strong></span></a>
-    <nav aria-label="Main">
-      <a href="#map">Map</a>
-      <a href="#basins">Basins</a>
-      <a href="#lenses">Lenses</a>
-      <a href="#compare">Compare</a>
-      <a href="#archive">Archive</a>
-      <a href="#method">Method</a>
-    </nav>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="#/" aria-label="Global Sand Watch, home">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#e7c38a" stroke-opacity=".3"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#e7c38a" stroke-opacity=".6"/><circle cx="16" cy="16" r="4.5" fill="#e7c38a"/></svg>
+        <span>Global Sand Watch</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#/map" data-nav="map">Map</a>
+        <a href="#/archive" data-nav="archive">Archive</a>
+        <a href="#/insights" data-nav="insights">Insights</a>
+        <a href="#/method" data-nav="method">Method</a>
+      </nav>
+      <a class="btn-glow" href="data/archive.json">Open data</a>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">A network of river sand watches</p>
-        <h1>Sand moves across borders.<br><em>So should the evidence.</em></h1>
-        <p class="lede">Global Sand Watch brings independent national and basin watches together with a growing set of countries it collects itself, and with a worldwide layer of research studies, in one searchable archive. Every record keeps its source link, its review status and its stated limitations.</p>
-        <form class="hero-search" id="hero-form" role="search">
-          <input id="hero-q" type="search" placeholder="Search rivers, places, publishers, journals, topics" aria-label="Search the global archive">
-          <button type="submit">Search</button>
-        </form>
-        <dl class="stats" id="stats" aria-live="polite">
-          <div><dt>Records</dt><dd id="s-records">—</dd></div>
-          <div><dt>Research studies</dt><dd id="s-research">—</dd></div>
-          <div><dt>Basins and regions</dt><dd id="s-basins">—</dd></div>
-          <div><dt>Countries</dt><dd id="s-countries">—</dd></div>
-          <div><dt>Source languages</dt><dd id="s-languages">—</dd></div>
-        </dl>
-        <p class="synced" id="synced"></p>
+  <main id="view" tabindex="-1"><p class="loading wrap">Loading the archive…</p></main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p class="foot-mark" aria-hidden="true">Global Sand Watch</p>
+      <div class="foot-in">
+        <p>A public, source-backed archive of evidence on river and coastal sand and gravel extraction. Records belong to their member watches and original publishers.</p>
+        <ul>
+          <li><a href="#/archive">Archive</a></li>
+          <li><a href="#/method">Method and limits</a></li>
+          <li><a href="data/archive.json">Open data (JSON)</a></li>
+          <li><a href="https://github.com/sadiulchyon/global-sand-watch">Repository</a></li>
+        </ul>
       </div>
-    </section>
+    </div>
+  </footer>
 
-    <div id="load-error" class="load-error wrap" role="alert" hidden><strong>The archive could not be loaded.</strong> Reload the page; if it persists, check <code>data/archive.json</code>.</div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="detail" aria-labelledby="d-title">
+    <form method="dialog" class="d-close"><button aria-label="Close">×</button></form>
+    <div id="d-body"></div>
+  </dialog>
 
-    <section id="map" class="band">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2>Where the evidence comes from</h2>
-            <p>Countries are shaded by the number of records that name them. Large dark pins mark basins followed by a watch; small pins mark basins and countries that appear only in the research literature. Select a pin or a country to open its records.</p>
-          </div>
-          <div class="map-controls">
-            <div class="seg" role="group" aria-label="Evidence shown on the map">
-              <button type="button" data-map-layer="" aria-pressed="true">All evidence</button>
-              <button type="button" data-map-layer="Watch records" aria-pressed="false">Watches</button>
-              <button type="button" data-map-layer="Research literature" aria-pressed="false">Research</button>
-            </div>
-            <div class="seg" role="group" aria-label="Map view">
-              <button type="button" data-map-view="world" aria-pressed="true">World</button>
-              <button type="button" data-map-view="asia" aria-pressed="false">South &amp; Southeast Asia</button>
-              <button type="button" data-map-view="africa" aria-pressed="false">East Africa</button>
-              <button type="button" data-map-view="europe" aria-pressed="false">Europe</button>
-            </div>
-          </div>
-        </div>
-        <figure class="map-figure">
-          <svg id="world" role="img" aria-labelledby="map-title map-desc" preserveAspectRatio="xMidYMid meet">
-            <title id="map-title">World map of Global Sand Watch coverage</title>
-            <desc id="map-desc">Countries shaded by record counts, with pins for watched river basins and for basins that appear in the research literature.</desc>
-          </svg>
-          <div class="map-tip" id="map-tip" hidden></div>
-          <figcaption>
-            <span class="legend" id="legend"></span>
-            <span>Boundaries: Natural Earth 1:110m (public domain). Pins are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="basins" class="band alt">
-      <div class="wrap">
-        <div class="section-head"><div>
-          <h2>Basins, member watches and hosted countries</h2>
-          <p>Bangladesh and the Mekong come from independent member watches. Every other country is collected and published here by Global Sand Watch itself, starting from the countries that the research literature and UNEP's reports point to. Basins are grouped by world region, busiest first.</p>
-        </div></div>
-        <div class="basin-regions" id="basin-grid"></div>
-        <h3 class="sub">Research coverage beyond the watches</h3>
-        <p class="sub-note">Basins and countries where the research literature documents river sand and gravel mining. Most have no watch following the press and official record yet. Numbers count studies.</p>
-        <div class="lit-regions" id="lit-regions"></div>
-      </div>
-    </section>
-
-    <section id="lenses" class="band">
-      <div class="wrap">
-        <div class="section-head"><div>
-          <h2>Evidence lenses</h2>
-          <p>Two published frameworks are used to read the archive: the drivers–extent–impacts–management sequence of the 2026 <a href="https://doi.org/10.1029/2024RG000868"><cite>Reviews of Geophysics</cite> review of river sand and gravel mining</a>, and the ten recommendations of UNEP's 2022 report <a href="https://unepgrid.ch/en/resource/2022SAND"><cite>Sand and Sustainability</cite></a>. Select any figure to open the records behind it.</p>
-        </div></div>
-        <h3 class="sub first">From drivers to management</h3>
-        <p class="sub-note">Share of each region's watch records, and of the research layer, that touch a stage of the mining system and each kind of impact. Research studies carry the review's own coding, or an AI agent's coding of the abstract for studies published after the review. Watch records are indexed by rule from their topics and titles, so their shares are indicative.</p>
-        <div class="matrix-wrap" id="lens-framework"></div>
-        <h3 class="sub">UNEP's ten recommendations</h3>
-        <p class="sub-note">Records whose topics or titles bear on each recommendation. This is a keyword index of relevant evidence. It does not assess whether any country follows a recommendation.</p>
-        <div class="unep" id="lens-unep"></div>
-        <h3 class="sub">Reported extraction volumes</h3>
-        <p class="sub-note">Extraction figures as reported by individual studies, with the method each used. Periods, units, materials and methods differ, so the figures should not be added up or ranked. Select a study for its summary and source.</p>
-        <div id="lens-volumes"></div>
-        <h3 class="sub">Researched, but not yet watched</h3>
-        <p class="sub-note">Countries with the most research studies and no watch collecting press and official records. These are candidates for the next watches.</p>
-        <div class="gaps" id="lens-gaps"></div>
-      </div>
-    </section>
-
-    <section id="compare" class="band alt">
-      <div class="wrap">
-        <div class="section-head"><div>
-          <h2>Compare what each region records</h2>
-          <p>Share of each region's watch records, and of the research layer, touching a theme. Themes are derived by rule from member topics and English titles, so a record can carry several. Differences partly reflect each collection's sources and history: watches follow the press and official record, while the research layer holds studies.</p>
-        </div></div>
-        <div class="compare" id="compare-themes"></div>
-        <h3 class="sub">Records by source year</h3>
-        <div class="timeline" id="timeline" role="group" aria-label="Records per publication year, by world region and research layer"></div>
-      </div>
-    </section>
-
-    <section id="archive" class="band">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2>Archive</h2>
-            <p id="result-count" aria-live="polite">Loading…</p>
-          </div>
-          <div class="head-actions">
-            <label class="sort">Sort <select id="sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="title">Title</option></select></label>
-            <button type="button" class="btn" id="export">Download CSV</button>
-            <button type="button" class="btn ghost" id="export-ris" title="Reference-manager file (RIS) of the records in view">References (RIS)</button>
-          </div>
-        </div>
-        <form class="filters" id="filters">
-          <label class="f-search"><span>Search</span><input type="search" name="q" placeholder="e.g. Padma, expressway, Poyang Lake, bathymetry"></label>
-          <label><span>Basin</span><select name="basin"></select></label>
-          <label><span>Country</span><select name="country"></select></label>
-          <label><span>World region</span><select name="region"></select></label>
-          <label><span>Collection</span><select name="watch"></select></label>
-          <label><span>Layer</span><select name="layer"></select></label>
-          <label><span>Theme</span><select name="theme"></select></label>
-          <label><span>Stage</span><select name="stage"></select></label>
-          <label><span>Impact domain</span><select name="domain"></select></label>
-          <label><span>UNEP recommendation</span><select name="unep"></select></label>
-          <label><span>Research source list</span><select name="list"></select></label>
-          <label><span>Type</span><select name="category"></select></label>
-          <label><span>Language</span><select name="language"></select></label>
-          <label><span>River</span><select name="river"></select></label>
-          <label><span>Review</span><select name="review"></select></label>
-          <label class="f-year"><span>From</span><select name="from"></select></label>
-          <label class="f-year"><span>To</span><select name="to"></select></label>
-          <button type="reset" class="btn ghost">Clear</button>
-        </form>
-        <ol class="results" id="results"></ol>
-        <div class="more"><button type="button" class="btn" id="more" hidden>Show more</button></div>
-      </div>
-    </section>
-
-    <section id="method" class="band alt">
-      <div class="wrap prose">
-        <h2>Method and limits</h2>
-        <h3>How aggregation works</h3>
+  <template id="tpl-method">
+    <section class="method wrap">
+      <header class="page-head"><p class="eyebrow">Method</p><h1>Method and limits</h1>
+        <p class="lede">How the records are collected and reviewed, and what the counts can and cannot tell you.</p></header>
+      <ul class="brief">
+        <li>Every record links to its original source and shows its review status and stated limitations.</li>
+        <li>Records come from independent member watches, from countries collected here, and from the research literature.</li>
+        <li>Counts are of sources, not of mining events, and coverage is uneven between countries.</li>
+        <li>Themes, stages, impact domains and UNEP recommendations are indexes that point to evidence. They are not judgements about a place or a policy.</li>
+      </ul>
+      <div class="prose">
+        <h2>How aggregation works</h2>
         <p>Records come from three kinds of source. <strong>Member watches</strong> (Bangladesh and Mekong) run their own collection, editorial policy and public archive; once a day Global Sand Watch reads each one's published <code>archive.json</code>, maps it to a shared record shape and copies summaries, dates, figures and review decisions unchanged. If a member watch is unreachable, its previous records are kept and it is marked stale. <strong>Hosted regions</strong> (Kenya, then Rwanda) are collected here: a daily collector searches local publishers, reads each article, checks the quoted date and figures against the article text, and a second model pass reviews the draft before it is saved. The <strong>research literature</strong> layer is described below.</p>
-        <h3>The research literature layer</h3>
+        <h2>The research literature layer</h2>
         <p>Studies come from three places: the literature table of Park et al. (2026), <a href="https://doi.org/10.1029/2024RG000868">River Sand and Gravel Mining: Global Drivers, Impacts, and Pathways for Sustainable Management</a> (<cite>Reviews of Geophysics</cite>, CC BY); the reference lists of UNEP's <a href="https://unepgrid.ch/en/resource/2022SAND">2022</a> and <a href="https://unepgrid.ch/en/resource/2AD54533">2019</a> <cite>Sand and Sustainability</cite> reports; and an <a href="https://openalex.org/">OpenAlex</a> search for studies published since the review's January 2025 cut-off. Titles, journals, authors and dates come from Crossref. A date known only to the month or year is shown that way. Sources cited by the UNEP reports include official documents, industry reports, books and some press as well as studies, and cover marine aggregates and substitutes for river sand; each keeps its own type.</p>
         <ul>
           <li>Summaries were written by AI agents from each study's abstract and, for reviewed studies, the review's table entry. Every number in a summary was checked against that text. The full papers were not re-read, and each record says what its summary is based on.</li>
@@ -185,34 +79,24 @@
           <li>Studies are filed under a river basin where the literature is dense and under a country group elsewhere. Global, laboratory and multi-region work has no map pin.</li>
           <li>All research records await owner review. A study filed by both a watch and the research layer is kept in both and cross-linked.</li>
         </ul>
-        <h3>The evidence lenses</h3>
+        <h2>The evidence lenses</h2>
         <p>The stage, impact-domain and UNEP-recommendation indices on watch records are keyword rules applied to each record's topics and title, in the same way as themes. They point to relevant evidence and are not judgements about a place or a policy. UNEP recommendation titles are shortened from the 2022 report.</p>
-        <h3>Review status is not the same everywhere</h3>
+        <h2>Review status is not the same everywhere</h2>
         <p>Bangladesh Sand Watch publishes only records it has accepted. Mekong Sand Watch publishes pilot and imported records whose summaries and translations still await owner and native-language review. Records of the hosted countries (Kenya, Rwanda and the countries added since) are seed or automated records awaiting owner review. The review field on every record shows which applies. Acceptance is approval for inclusion and faithful source representation; it does not independently verify allegations.</p>
-        <h3>Reading the counts</h3>
+        <h2>Reading the counts</h2>
         <ul>
           <li>Counts are of sources, not of mining incidents. Several reports can describe one event; one study can cover many sites.</li>
           <li>Coverage is uneven. In the Ganges–Brahmaputra–Meghna basin, Bangladesh has a full member watch while India and Nepal start from seed collections; the Mekong collection leans toward Viet Nam; and every hosted country starts from a seed collection of a few dozen sources read by AI agents, weighted toward outlets that can be read without a subscription. The research layer follows what has been published in indexed journals, mostly in English, so it favours well-studied rivers. A country with no records may simply not be covered yet.</li>
-          <li>A research study and a news report are different kinds of evidence. Use the Layer filter, or the map's Watches and Research views, to read them separately.</li>
+          <li>A research study and a news report are different kinds of evidence. Use the archive's evidence switch, or the map's Press &amp; official and Research views, to read them separately.</li>
           <li>Themes are a coarse, rule-based index added here. Member topics are kept as written.</li>
           <li>Bangladesh records in the Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali systems are placed in a separate south-eastern basin by their named river. This assignment is a heuristic.</li>
+          <li>Map boundaries: Natural Earth 1:110m (public domain). Basin dots are approximate basin positions, not extraction sites.</li>
         </ul>
-        <h3>Joining the network</h3>
+        <h2>Joining the network</h2>
         <p>An existing independent watch can join by publishing a static <code>archive.json</code>; it is added to <code>watches.json</code> with an adapter. A new country is added as a hosted region: a collection plan, a collector configuration and an archive file under <code>watches/&lt;country&gt;/</code>, written directly in the shared record shape.</p>
         <p class="sources" id="member-links"></p>
       </div>
     </section>
-  </main>
-
-  <footer class="foot"><div class="wrap">
-    <span>Global Sand Watch · records belong to their member watches and original publishers.</span>
-    <a href="https://github.com/sadiulchyon/global-sand-watch">Repository</a>
-  </div></footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-  <dialog id="detail" aria-labelledby="d-title">
-    <form method="dialog" class="d-close"><button aria-label="Close">×</button></form>
-    <div id="d-body"></div>
-  </dialog>
+  </template>
 </body>
 </html>
