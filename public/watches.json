@@ -496,6 +496,7 @@
       "defaultBasin": "ph-rivers",
       "languages": [
         "English",
+        "Cebuano",
         "Filipino"
       ],
       "archiveUrl": null,
@@ -2724,6 +2725,1018 @@
       "region": "Oceania"
     },
     {
+      "id": "gabon",
+      "name": "Gabon",
+      "prefix": "GAB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Gabon"
+      ],
+      "basins": [
+        "ga-coast"
+      ],
+      "defaultBasin": "ga-coast",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/gabon/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/gabon/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "chad",
+      "name": "Chad",
+      "prefix": "TCD",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Chad"
+      ],
+      "basins": [
+        "td-rivers"
+      ],
+      "defaultBasin": "td-rivers",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/chad/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/chad/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "central-african-republic",
+      "name": "Central African Republic",
+      "prefix": "CAF",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Central African Republic"
+      ],
+      "basins": [
+        "cf-rivers"
+      ],
+      "defaultBasin": "cf-rivers",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/central-african-republic/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/central-african-republic/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "burundi",
+      "name": "Burundi",
+      "prefix": "BDI",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Burundi"
+      ],
+      "basins": [
+        "bi-rivers"
+      ],
+      "defaultBasin": "bi-rivers",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/burundi/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/burundi/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "congo-brazzaville",
+      "name": "Republic of the Congo",
+      "prefix": "COG",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Congo"
+      ],
+      "basins": [
+        "congo"
+      ],
+      "defaultBasin": "congo",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/congo-brazzaville/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/congo-brazzaville/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "somaliland",
+      "name": "Somaliland",
+      "prefix": "SML",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Somaliland"
+      ],
+      "basins": [
+        "horn-africa"
+      ],
+      "defaultBasin": "horn-africa",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/somaliland/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/somaliland/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "djibouti",
+      "name": "Djibouti",
+      "prefix": "DJI",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Djibouti"
+      ],
+      "basins": [
+        "horn-africa"
+      ],
+      "defaultBasin": "horn-africa",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/djibouti/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/djibouti/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "mauritius",
+      "name": "Mauritius",
+      "prefix": "MUS",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Mauritius"
+      ],
+      "basins": [
+        "wio-islands"
+      ],
+      "defaultBasin": "wio-islands",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/mauritius/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/mauritius/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "seychelles",
+      "name": "Seychelles",
+      "prefix": "SYC",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Seychelles"
+      ],
+      "basins": [
+        "wio-islands"
+      ],
+      "defaultBasin": "wio-islands",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/seychelles/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/seychelles/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "afghanistan",
+      "name": "Afghanistan",
+      "prefix": "AFG",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Afghanistan"
+      ],
+      "basins": [
+        "af-rivers"
+      ],
+      "defaultBasin": "af-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/afghanistan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/afghanistan/archive.json",
+      "region": "South Asia"
+    },
+    {
+      "id": "north-korea",
+      "name": "North Korea",
+      "prefix": "PRK",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "North Korea"
+      ],
+      "basins": [
+        "kp-coast"
+      ],
+      "defaultBasin": "kp-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/north-korea/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/north-korea/archive.json",
+      "region": "East Asia"
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "prefix": "MDV",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Maldives"
+      ],
+      "basins": [
+        "mv-coast"
+      ],
+      "defaultBasin": "mv-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/maldives/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/maldives/archive.json",
+      "region": "South Asia"
+    },
+    {
+      "id": "timor-leste",
+      "name": "Timor-Leste",
+      "prefix": "TLS",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "East Timor"
+      ],
+      "basins": [
+        "tl-rivers"
+      ],
+      "defaultBasin": "tl-rivers",
+      "languages": [
+        "Tetum"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/timor-leste/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/timor-leste/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
+      "id": "montenegro",
+      "name": "Montenegro",
+      "prefix": "MNE",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Montenegro"
+      ],
+      "basins": [
+        "me-rivers",
+        "danube"
+      ],
+      "defaultBasin": "me-rivers",
+      "languages": [
+        "Montenegrin"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/montenegro/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/montenegro/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "bosnia",
+      "name": "Bosnia and Herzegovina",
+      "prefix": "BIH",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Bosnia and Herzegovina"
+      ],
+      "basins": [
+        "danube"
+      ],
+      "defaultBasin": "danube",
+      "languages": [
+        "Bosnian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/bosnia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/bosnia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "albania",
+      "name": "Albania",
+      "prefix": "ALB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Albania"
+      ],
+      "basins": [
+        "al-rivers"
+      ],
+      "defaultBasin": "al-rivers",
+      "languages": [
+        "English",
+        "Albanian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/albania/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/albania/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "croatia",
+      "name": "Croatia",
+      "prefix": "HRV",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Croatia"
+      ],
+      "basins": [
+        "danube",
+        "hr-coast"
+      ],
+      "defaultBasin": "hr-coast",
+      "languages": [
+        "English",
+        "Croatian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/croatia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/croatia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "north-macedonia",
+      "name": "North Macedonia",
+      "prefix": "MKD",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "North Macedonia"
+      ],
+      "basins": [
+        "mk-rivers"
+      ],
+      "defaultBasin": "mk-rivers",
+      "languages": [
+        "Macedonian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/north-macedonia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/north-macedonia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "kosovo",
+      "name": "Kosovo",
+      "prefix": "XKX",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Kosovo"
+      ],
+      "basins": [
+        "xk-rivers"
+      ],
+      "defaultBasin": "xk-rivers",
+      "languages": [
+        "English",
+        "Albanian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/kosovo/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/kosovo/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "prefix": "DEU",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Germany"
+      ],
+      "basins": [
+        "nw-europe",
+        "danube",
+        "north-sea",
+        "de-other"
+      ],
+      "defaultBasin": "de-other",
+      "languages": [
+        "German"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/germany/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/germany/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "bulgaria",
+      "name": "Bulgaria",
+      "prefix": "BGR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Bulgaria"
+      ],
+      "basins": [
+        "danube",
+        "bg-other"
+      ],
+      "defaultBasin": "bg-other",
+      "languages": [
+        "Bulgarian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/bulgaria/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/bulgaria/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "guyana",
+      "name": "Guyana",
+      "prefix": "GUY",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Guyana"
+      ],
+      "basins": [
+        "guianas"
+      ],
+      "defaultBasin": "guianas",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/guyana/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/guyana/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "suriname",
+      "name": "Suriname",
+      "prefix": "SUR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Suriname"
+      ],
+      "basins": [
+        "guianas"
+      ],
+      "defaultBasin": "guianas",
+      "languages": [
+        "Dutch"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/suriname/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/suriname/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "trinidad-and-tobago",
+      "name": "Trinidad and Tobago",
+      "prefix": "TTO",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Trinidad and Tobago"
+      ],
+      "basins": [
+        "tt-coast"
+      ],
+      "defaultBasin": "tt-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/trinidad-and-tobago/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/trinidad-and-tobago/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "grenada",
+      "name": "Grenada",
+      "prefix": "GRD",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Grenada"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/grenada/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/grenada/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "saint-vincent",
+      "name": "Saint Vincent and the Grenadines",
+      "prefix": "VCT",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Saint Vincent and the Grenadines"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/saint-vincent/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/saint-vincent/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "saint-lucia",
+      "name": "Saint Lucia",
+      "prefix": "LCA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Saint Lucia"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/saint-lucia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/saint-lucia/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "barbados",
+      "name": "Barbados",
+      "prefix": "BRB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Barbados"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/barbados/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/barbados/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "saint-kitts-and-nevis",
+      "name": "Saint Kitts and Nevis",
+      "prefix": "KNA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Saint Kitts and Nevis"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/saint-kitts-and-nevis/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/saint-kitts-and-nevis/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "belize",
+      "name": "Belize",
+      "prefix": "BLZ",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Belize"
+      ],
+      "basins": [
+        "bz-rivers"
+      ],
+      "defaultBasin": "bz-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/belize/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/belize/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "prefix": "CUB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Cuba"
+      ],
+      "basins": [
+        "cu-coast"
+      ],
+      "defaultBasin": "cu-coast",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/cuba/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/cuba/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "dominica",
+      "name": "Dominica",
+      "prefix": "DMA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Dominica"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/dominica/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/dominica/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "south-sudan",
+      "name": "South Sudan",
+      "prefix": "SSD",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "South Sudan"
+      ],
+      "basins": [
+        "nile"
+      ],
+      "defaultBasin": "nile",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/south-sudan/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/south-sudan/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "bahrain",
+      "name": "Bahrain",
+      "prefix": "BHR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Bahrain"
+      ],
+      "basins": [
+        "arabia"
+      ],
+      "defaultBasin": "arabia",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/bahrain/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/bahrain/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "uae",
+      "name": "United Arab Emirates",
+      "prefix": "ARE",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "basins": [
+        "arabia"
+      ],
+      "defaultBasin": "arabia",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/uae/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/uae/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "prefix": "SAU",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "basins": [
+        "arabia"
+      ],
+      "defaultBasin": "arabia",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/saudi-arabia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/saudi-arabia/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "kuwait",
+      "name": "Kuwait",
+      "prefix": "KWT",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Kuwait"
+      ],
+      "basins": [
+        "arabia"
+      ],
+      "defaultBasin": "arabia",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/kuwait/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/kuwait/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "oman",
+      "name": "Oman",
+      "prefix": "OMN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Oman"
+      ],
+      "basins": [
+        "arabia"
+      ],
+      "defaultBasin": "arabia",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/oman/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/oman/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "lebanon",
+      "name": "Lebanon",
+      "prefix": "LBN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Lebanon"
+      ],
+      "basins": [
+        "levant"
+      ],
+      "defaultBasin": "levant",
+      "languages": [
+        "Arabic"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/lebanon/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/lebanon/archive.json",
+      "region": "West Asia"
+    },
+    {
+      "id": "qatar",
+      "name": "Qatar",
+      "prefix": "QAT",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Qatar"
+      ],
+      "basins": [
+        "arabia"
+      ],
+      "defaultBasin": "arabia",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/qatar/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+      "hosted": true,
+      "archivePath": "watches/qatar/archive.json",
+      "region": "West Asia"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -4199,7 +5212,8 @@
       "covered": [
         "United Kingdom",
         "France",
-        "Belgium"
+        "Belgium",
+        "Germany"
       ],
       "pin": [
         2.6,
@@ -4318,7 +5332,8 @@
       ],
       "covered": [
         "DR Congo",
-        "Zambia"
+        "Zambia",
+        "Congo"
       ],
       "pin": [
         15.6,
@@ -4990,6 +6005,467 @@
       "note": "Beach and river sand and gravel extraction."
     },
     {
+      "id": "ga-coast",
+      "name": "Gabon rivers and coast",
+      "short": "Gabon",
+      "region": "West & Central Africa",
+      "countries": [
+        "Gabon"
+      ],
+      "covered": [
+        "Gabon"
+      ],
+      "pin": [
+        9.5,
+        0.4
+      ],
+      "note": "Sand taken from the Komo estuary, rivers and beaches around Libreville and Port-Gentil."
+    },
+    {
+      "id": "td-rivers",
+      "name": "Chad rivers and Lake Chad",
+      "short": "Chad",
+      "region": "West & Central Africa",
+      "countries": [
+        "Chad"
+      ],
+      "covered": [
+        "Chad"
+      ],
+      "pin": [
+        15.0,
+        12.1
+      ],
+      "note": "Sand taken from the Chari and Logone rivers and around N'Djamena."
+    },
+    {
+      "id": "cf-rivers",
+      "name": "Central African Republic rivers",
+      "short": "Central African Republic",
+      "region": "West & Central Africa",
+      "countries": [
+        "Central African Republic"
+      ],
+      "covered": [
+        "Central African Republic"
+      ],
+      "pin": [
+        18.6,
+        4.4
+      ],
+      "note": "Sand taken from the Ubangi and other rivers around Bangui."
+    },
+    {
+      "id": "bi-rivers",
+      "name": "Burundi rivers and Lake Tanganyika",
+      "short": "Burundi",
+      "region": "East Africa",
+      "countries": [
+        "Burundi"
+      ],
+      "covered": [
+        "Burundi"
+      ],
+      "pin": [
+        29.4,
+        -3.4
+      ],
+      "note": "Sand taken from the Ntahangwa, Mutimbuzi and other rivers and the Lake Tanganyika shore around Bujumbura."
+    },
+    {
+      "id": "horn-africa",
+      "name": "Horn of Africa: Somalia, Djibouti and Eritrea",
+      "short": "Horn of Africa",
+      "region": "East Africa",
+      "countries": [
+        "Somalia",
+        "Somaliland",
+        "Djibouti",
+        "Eritrea"
+      ],
+      "covered": [
+        "Somaliland",
+        "Djibouti"
+      ],
+      "pin": [
+        45.3,
+        5.5
+      ],
+      "note": "Beach and dune sand and wadi gravel along the Somali, Djiboutian and Eritrean coasts."
+    },
+    {
+      "id": "wio-islands",
+      "name": "Western Indian Ocean islands: beaches and lagoons",
+      "short": "Indian Ocean islands",
+      "region": "East Africa",
+      "countries": [
+        "Comoros",
+        "Mauritius",
+        "Seychelles"
+      ],
+      "covered": [
+        "Mauritius",
+        "Seychelles"
+      ],
+      "pin": [
+        55.5,
+        -12.0
+      ],
+      "note": "Beach and lagoon sand mining on the Comoros, Mauritius and Seychelles."
+    },
+    {
+      "id": "af-rivers",
+      "name": "Afghanistan rivers",
+      "short": "Afghanistan",
+      "region": "South Asia",
+      "countries": [
+        "Afghanistan"
+      ],
+      "covered": [
+        "Afghanistan"
+      ],
+      "pin": [
+        69.2,
+        34.5
+      ],
+      "note": "Sand and gravel taken from the Kabul, Helmand and other rivers; the Amu Darya tributaries go to the Aral Sea basin."
+    },
+    {
+      "id": "kp-coast",
+      "name": "North Korea: rivers, coast and sand exports",
+      "short": "North Korea",
+      "region": "East Asia",
+      "countries": [
+        "North Korea"
+      ],
+      "covered": [
+        "North Korea"
+      ],
+      "pin": [
+        125.7,
+        39.0
+      ],
+      "note": "River and sea sand extraction and sand exports, including those under UN sanctions."
+    },
+    {
+      "id": "mv-coast",
+      "name": "Maldives: reefs, lagoons and reclamation",
+      "short": "Maldives",
+      "region": "South Asia",
+      "countries": [
+        "Maldives"
+      ],
+      "covered": [
+        "Maldives"
+      ],
+      "pin": [
+        73.5,
+        4.2
+      ],
+      "note": "Sand dredged from lagoons and reefs for reclamation and construction, and beach sand mining."
+    },
+    {
+      "id": "tl-rivers",
+      "name": "Timor-Leste rivers and coast",
+      "short": "Timor-Leste",
+      "region": "Southeast Asia",
+      "countries": [
+        "East Timor"
+      ],
+      "covered": [
+        "East Timor"
+      ],
+      "pin": [
+        125.7,
+        -8.7
+      ],
+      "note": "Sand and gravel taken from rivers and beaches."
+    },
+    {
+      "id": "me-rivers",
+      "name": "Montenegro: Morača, Zeta and coastal rivers",
+      "short": "Montenegro",
+      "region": "Europe",
+      "countries": [
+        "Montenegro"
+      ],
+      "covered": [
+        "Montenegro"
+      ],
+      "pin": [
+        19.3,
+        42.5
+      ],
+      "note": "Gravel and sand taken from the Morača, Zeta, Cijevna and Bojana and the coast; the Lim and Tara drain to the Danube."
+    },
+    {
+      "id": "al-rivers",
+      "name": "Albania rivers and coast",
+      "short": "Albania",
+      "region": "Europe",
+      "countries": [
+        "Albania"
+      ],
+      "covered": [
+        "Albania"
+      ],
+      "pin": [
+        20.0,
+        41.0
+      ],
+      "note": "Gravel and sand taken from the Vjosa, Shkumbin, Mat, Drin, Erzen and other rivers, and coastal sand."
+    },
+    {
+      "id": "hr-coast",
+      "name": "Croatia: Adriatic rivers and coast",
+      "short": "Croatia coast",
+      "region": "Europe",
+      "countries": [
+        "Croatia"
+      ],
+      "covered": [
+        "Croatia"
+      ],
+      "pin": [
+        16.0,
+        43.5
+      ],
+      "note": "The Neretva delta, Cetina, Krka and other Adriatic rivers, and beach and seabed sand; the Drava and Sava go to the Danube."
+    },
+    {
+      "id": "mk-rivers",
+      "name": "North Macedonia: Vardar and other rivers",
+      "short": "North Macedonia",
+      "region": "Europe",
+      "countries": [
+        "North Macedonia"
+      ],
+      "covered": [
+        "North Macedonia"
+      ],
+      "pin": [
+        21.7,
+        41.6
+      ],
+      "note": "Sand and gravel taken from the Vardar, Treska, Bregalnica, Crna and other rivers."
+    },
+    {
+      "id": "xk-rivers",
+      "name": "Kosovo rivers",
+      "short": "Kosovo",
+      "region": "Europe",
+      "countries": [
+        "Kosovo"
+      ],
+      "covered": [
+        "Kosovo"
+      ],
+      "pin": [
+        20.9,
+        42.6
+      ],
+      "note": "Gravel and sand taken from the Drini i Bardhë, Ibar, Sitnica, Lepenc and other rivers."
+    },
+    {
+      "id": "de-other",
+      "name": "Germany: Elbe, Weser, Oder and national scope",
+      "short": "Germany other",
+      "region": "Europe",
+      "countries": [
+        "Germany"
+      ],
+      "covered": [
+        "Germany"
+      ],
+      "pin": [
+        10.4,
+        51.2
+      ],
+      "note": "Gravel and sand pits on the Elbe, Weser, Ems and Oder floodplains, and Germany-wide items; the Rhine goes to north-west Europe and the Danube to its own basin."
+    },
+    {
+      "id": "bg-other",
+      "name": "Bulgaria: Struma, Maritsa, Black Sea coast and national scope",
+      "short": "Bulgaria",
+      "region": "Europe",
+      "countries": [
+        "Bulgaria"
+      ],
+      "covered": [
+        "Bulgaria"
+      ],
+      "pin": [
+        25.0,
+        42.4
+      ],
+      "note": "The Struma, Maritsa, Mesta and Tundzha, Black Sea beaches and dunes, and national items; the Iskar, Yantra and other Danube tributaries go to the Danube."
+    },
+    {
+      "id": "guianas",
+      "name": "Guyana and Suriname: rivers and coast",
+      "short": "Guianas",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Guyana",
+        "Suriname"
+      ],
+      "covered": [
+        "Guyana",
+        "Suriname"
+      ],
+      "pin": [
+        -57.0,
+        5.5
+      ],
+      "note": "White-sand and river sand mining, and coastal sand, in Guyana and Suriname."
+    },
+    {
+      "id": "tt-coast",
+      "name": "Trinidad and Tobago: rivers and beaches",
+      "short": "Trinidad & Tobago",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Trinidad and Tobago"
+      ],
+      "covered": [
+        "Trinidad and Tobago"
+      ],
+      "pin": [
+        -61.3,
+        10.5
+      ],
+      "note": "Sand and gravel quarrying on rivers and beaches."
+    },
+    {
+      "id": "caribbean-small",
+      "name": "Smaller Caribbean islands: beaches and rivers",
+      "short": "Small Caribbean islands",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "The Bahamas",
+        "Barbados",
+        "Grenada",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Dominica",
+        "Antigua and Barbuda",
+        "Saint Kitts and Nevis"
+      ],
+      "covered": [
+        "Grenada",
+        "Saint Vincent and the Grenadines",
+        "Saint Lucia",
+        "Barbados",
+        "Saint Kitts and Nevis",
+        "Dominica"
+      ],
+      "pin": [
+        -61.5,
+        14.0
+      ],
+      "note": "Beach sand mining, river sand and gravel on the smaller islands."
+    },
+    {
+      "id": "bz-rivers",
+      "name": "Belize rivers and coast",
+      "short": "Belize",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Belize"
+      ],
+      "covered": [
+        "Belize"
+      ],
+      "pin": [
+        -88.7,
+        17.2
+      ],
+      "note": "Sand and gravel taken from the Belize, Macal and other rivers and from cayes and the seabed."
+    },
+    {
+      "id": "cu-coast",
+      "name": "Cuba: beaches and rivers",
+      "short": "Cuba",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Cuba"
+      ],
+      "covered": [
+        "Cuba"
+      ],
+      "pin": [
+        -79.5,
+        21.8
+      ],
+      "note": "Sand taken from beaches, dunes and rivers."
+    },
+    {
+      "id": "nile",
+      "name": "Nile",
+      "short": "Nile",
+      "region": "North Africa",
+      "countries": [
+        "Egypt",
+        "Sudan",
+        "South Sudan"
+      ],
+      "covered": [
+        "South Sudan"
+      ],
+      "pin": [
+        31.2,
+        26.5
+      ],
+      "note": "Sand and gravel dredged from the Nile, its banks and islands in Egypt, Sudan and South Sudan, and the Nile Delta coast."
+    },
+    {
+      "id": "arabia",
+      "name": "Arabian Peninsula: sea sand, reclamation and wadis",
+      "short": "Arabian Peninsula",
+      "region": "West Asia",
+      "countries": [
+        "Saudi Arabia",
+        "United Arab Emirates",
+        "Oman",
+        "Yemen",
+        "Kuwait",
+        "Qatar",
+        "Bahrain"
+      ],
+      "covered": [
+        "Bahrain",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Kuwait",
+        "Oman",
+        "Qatar"
+      ],
+      "pin": [
+        50.0,
+        24.5
+      ],
+      "note": "Sea-sand dredging and reclamation in the Gulf and Red Sea, sand imports, beach sand and wadi gravel."
+    },
+    {
+      "id": "levant",
+      "name": "Levant: Jordan, Lebanon and Syria",
+      "short": "Levant",
+      "region": "West Asia",
+      "countries": [
+        "Jordan",
+        "Lebanon",
+        "Syria"
+      ],
+      "covered": [
+        "Lebanon"
+      ],
+      "pin": [
+        36.0,
+        33.5
+      ],
+      "note": "Sand taken from beaches, wadis and rivers (Orontes, Litani, Jordan) and sand quarries."
+    },
+    {
       "id": "kh-coastal",
       "name": "Cambodia: Koh Kong coastal estuaries",
       "short": "Koh Kong",
@@ -5183,7 +6659,10 @@
       "covered": [
         "Hungary",
         "Romania",
-        "Republic of Serbia"
+        "Republic of Serbia",
+        "Croatia",
+        "Germany",
+        "Bulgaria"
       ],
       "pin": [
         21.2,
@@ -5203,7 +6682,8 @@
       ],
       "covered": [
         "Belgium",
-        "Netherlands"
+        "Netherlands",
+        "Germany"
       ],
       "pin": [
         7.1,

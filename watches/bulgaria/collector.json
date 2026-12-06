@@ -1,0 +1,47 @@
+{
+  "watch": "bulgaria",
+  "country": "Bulgaria",
+  "idPrefix": "BGR",
+  "label": "Bulgaria",
+  "basins": [
+    {
+      "id": "danube",
+      "name": "Danube"
+    },
+    {
+      "id": "bg-other",
+      "name": "Bulgaria: Struma, Maritsa, Black Sea coast and national scope"
+    }
+  ],
+  "counties": [],
+  "adminLabel": "province",
+  "rivers": [
+    "Danube"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Bulgaria sand mining",
+    "illegal sand mining Bulgaria river",
+    "добив на пясък река",
+    "незаконен добив на инертни материали"
+  ],
+  "historicalSearches": [
+    "Bulgaria sand mining river",
+    "добив на пясък река"
+  ],
+  "focusedSearches": [
+    "Danube sand mining",
+    "Bulgaria: Struma, Maritsa, Black Sea coast and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|добив|незаконен",
+  "scope": "Only include sources substantively about sand and gravel extraction in Bulgaria. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Danube and its tributaries (Iskar, Vit, Osam, Yantra, Ogosta, Lom) go to danube; everything else to bg-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "bg-other"
+}

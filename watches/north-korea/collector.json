@@ -1,0 +1,50 @@
+{
+  "watch": "north-korea",
+  "country": "North Korea",
+  "idPrefix": "PRK",
+  "label": "North Korea",
+  "basins": [
+    {
+      "id": "kp-coast",
+      "name": "North Korea: rivers, coast and sand exports"
+    }
+  ],
+  "counties": [
+    "North Pyongan",
+    "Pyongyang",
+    "South Hamgyong",
+    "South Hwanghae"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Chongchon River",
+    "Haeju Bay",
+    "Taedong River",
+    "Yalu River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "North Korea sand mining",
+    "illegal sand mining North Korea river",
+    "North Korea sand exports sanctions",
+    "North Korea sand dredging"
+  ],
+  "historicalSearches": [
+    "North Korea sand mining river",
+    "North Korea sand exports sanctions"
+  ],
+  "focusedSearches": [
+    "North Korea: rivers, coast and sand exports sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in North Korea. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under kp-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "kp-coast"
+}

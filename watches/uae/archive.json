@@ -1,0 +1,141 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-06",
+ "watch": "uae",
+ "records": [
+  {
+   "id": "ARE-001",
+   "title": "How Dubai's reclaimed islands are becoming luxury havens",
+   "titleEn": "How Dubai's reclaimed islands are becoming luxury havens",
+   "publisher": "The National",
+   "authors": "Nick Webster",
+   "category": "Context",
+   "date": "2024-11-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: November 22, 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Dubai",
+    "Abu Dhabi",
+    "Umm Al Quwain",
+    "Ras Al Khaimah"
+   ],
+   "location": "Pearl Jumeirah, Palm Jumeirah, The World, Siniya Island, Marjan Island",
+   "rivers": [
+    "Persian Gulf"
+   ],
+   "materials": [
+    "Sand",
+    "Rock"
+   ],
+   "topics": [
+    "land reclamation",
+    "sea sand dredging",
+    "coastal property",
+    "artificial reefs",
+    "ecosystem concerns"
+   ],
+   "summary": "The National describes how demand for beachfront villas is driving new reclaimed islands along the UAE coast. Citing UAE University research, it says an additional 119 square kilometres of land was reclaimed in the UAE between 2000 and 2021, including 35 square kilometres in Abu Dhabi and 68 in Dubai. Building Pearl Jumeirah reportedly involved ten million square metres of dredging and reclamation. The article explains that sea sand is dredged by cutter suction dredgers and sprayed from hopper dredgers to build up land, then stabilised by vibro-compaction. It notes scrutiny of a development in Umm Al Quwain amid mangroves and seagrass, and says more than 4,331 artificial reefs have been installed since 2014 to offset construction damage.",
+   "hasLocalSummary": false,
+   "limitations": "Property-market feature; dredged sand volumes and borrow areas are not given, and environmental effects are mentioned only briefly.",
+   "url": "https://www.thenationalnews.com/news/uae/2024/11/22/dubai-reclaimed-islands/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "an additional 119 square kilometres of land was reclaimed in the UAE from 2000 to 2021",
+    "In Abu Dhabi, 35 square kilometres was reclaimed, while Dubai reclaimed 68 square kilometres",
+    "Ten million square metres of dredging and reclamation is reported to been involved in building the Pearl",
+    "Huge amounts of sea sand is dredged and deposited along the coastline",
+    "Since 2014, more than 4,331 artificial reefs have been installed in the UAE"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "ARE-002",
+   "title": "Concern over dirty sand on Dubai's beaches",
+   "titleEn": "Concern over dirty sand on Dubai's beaches",
+   "publisher": "Gulf News",
+   "authors": "Ashfaq Ahmed",
+   "category": "News",
+   "date": "2005-07-20",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Last updated: July 20, 2005 | 01:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Dubai"
+   ],
+   "location": "Jumeirah public beach, Dubai; Jebel Ali",
+   "rivers": [
+    "Persian Gulf"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal dredging",
+    "beach pollution",
+    "beach nourishment",
+    "sand sourcing"
+   ],
+   "summary": "Beach-goers complained of greyish, polluted sand on Dubai's Jumeirah public beach. The environment director of the Emirates Diving Association blamed dredging at construction sites along the Dubai coast, saying dredgers reach layers of grey or black polluted sand that is then pumped onto the beach, along with sludge from the same works, and warned that dredging had made the seabed near the shore unpredictable for swimmers. The head of Dubai Municipality's coastal management section said a beach nourishment project was bringing quality sand from Jebel Ali and would spread some 300,000 cubic metres on Jumeirah beach, and acknowledged that sand in the open beach area was partly contaminated because of coastal development.",
+   "hasLocalSummary": false,
+   "limitations": "Short news report from 2005 based on two interviewees; it does not identify the dredging projects or test results for the sand.",
+   "url": "https://gulfnews.com/uae/environment/concern-over-dirty-sand-on-dubais-beaches-1.294656",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "We will spread some 300,000 cubic metres of sand on Jumeirah beach"
+   ],
+   "siteType": "beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The National",
+   "url": "https://www.thenationalnews.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gulf News",
+   "url": "https://gulfnews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-06-1",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

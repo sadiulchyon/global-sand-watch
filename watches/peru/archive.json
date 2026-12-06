@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "watch": "peru",
  "records": [
   {
@@ -1382,6 +1382,159 @@
     "encontraron e inmovilizaron a más de 6 cargadores frontales"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "PER-029",
+   "title": "Aucayacu: Extractores de agregados de río operan sin autorización",
+   "titleEn": "Aucayacu: river aggregate extractors operate without authorisation",
+   "publisher": "Página3",
+   "authors": "Emer Arangüez",
+   "category": "News",
+   "date": "2022-05-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 mayo, 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Huánuco"
+   ],
+   "location": "Aucayacu, José Crespo y Castillo district",
+   "rivers": [
+    "Huallaga River",
+    "Aucayacu River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "informal extraction",
+    "enforcement",
+    "water authority",
+    "municipal oversight"
+   ],
+   "summary": "Officials of the José Crespo y Castillo district municipality and the Tingo María local water authority (ALA) agreed at a meeting in Aucayacu to run joint operations, with the environmental prosecutor and police, against informal extractors of aggregate material from the beds of the Huallaga and Aucayacu rivers, the Huánuco newspaper reports. The municipality's public services manager said at least ten companies were extracting river aggregate in the district and that none held authorisation from either the water authority or the municipality. He warned that machinery or vehicles caught in the act would be confiscated until operators regularised their paperwork and paid fines to the water authority and the municipality.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on statements by a municipal official; the number of companies is his estimate and no operation results are reported. English headline and summary are machine-assisted translations.",
+   "url": "https://pagina3.pe/provincias/aucayacu-extractores-de-agregados-de-rio-operan-sin-autorizacion/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "En el distrito hay, por lo menos, diez empresas extractoras de material agregado del río",
+    "prevenir las extracciones informales o ilegal de material agregado de los cauces de los ríos Huallaga y Aucayacu"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PER-030",
+   "title": "Sullana: fiscalía intervino zona donde se realizaban actividades de minería ilegal en Bellavista",
+   "titleEn": "Sullana: prosecutors raid site of illegal mining in Bellavista",
+   "publisher": "Ministerio Público Fiscalía de la Nación",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-01-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 de enero de 2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Piura"
+   ],
+   "location": "Montenegro sector, Bellavista district, Sullana",
+   "rivers": [
+    "Chira River"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "illegal non-metallic mining",
+    "prosecutor raid",
+    "seizure",
+    "forest damage"
+   ],
+   "summary": "Peru's Public Ministry reports that the specialised environmental prosecutor's office (FEMA) in Sullana, supported by Piura's environmental police, raided a stretch of the Chira River near the Montenegro sector of Bellavista district where sand was being extracted as aggregate without authorisation. Officers found a front loader and a metal screen used for the work, along with dump trucks whose drivers fled when the authorities arrived. The vehicles and the loader were seized. Prosecutors also recorded that carob trees had been uprooted as a result of the activity, and opened an investigation for illegal mining and for crimes against forests.",
+   "hasLocalSummary": false,
+   "limitations": "Prosecutors' press note; the operators are not identified and no volumes or court outcome are reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gob.pe/institucion/mpfn/noticias/326343-sullana-fiscalia-intervino-zona-donde-se-realizaban-actividades-de-mineria-ilegal-en-bellavista",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "una intervención por minería ilegal no metálica en el río Chira, cerca al sector de Montenegro",
+    "extracción de material de agregados (arena) sin tener autorización del ente correspondiente"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PER-031",
+   "title": "Ordenanza Municipal que determina la autorización y regula el procedimiento de extracción de materiales de construcción en los álveos y cauces de los ríos, quebradas y canteras en la jurisdicción del distrito de Bambamarca",
+   "titleEn": "Municipal ordinance setting the authorisation and procedure for extracting construction materials from riverbeds, ravines and quarries in Bambamarca district",
+   "publisher": "El Peruano (official gazette), for the Provincial Municipality of Hualgayoc",
+   "authors": "Municipalidad Provincial de Hualgayoc",
+   "category": "Official",
+   "date": "2022-03-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Fecha de publicación: 24/03/2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Cajamarca"
+   ],
+   "location": "Bambamarca district, Hualgayoc province",
+   "rivers": [
+    "Rivers and ravines of Bambamarca district"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Boulders",
+    "Silt",
+    "Clay"
+   ],
+   "topics": [
+    "municipal ordinance",
+    "extraction permits",
+    "extraction fee",
+    "fines",
+    "environmental conditions"
+   ],
+   "summary": "Published in Peru's official gazette, this ordinance of the Hualgayoc provincial council, adopted on 6 de setiembre de 2021, regulates permits for taking construction materials such as sand, pebbles and boulders from riverbeds, ravines and quarries in Bambamarca district, Cajamarca. Applicants must state volumes, sites and machinery, and the council says it will map and estimate yearly the material deposited in river channels. The fee is set at 0.0455 % of the tax unit per cubic metre, with a guarantee of 10% of the estimated monthly payment. Refuelling and machine maintenance in the channel are banned within fifty metres of the bank, and fines scale with the tax unit and the volume extracted.",
+   "hasLocalSummary": false,
+   "limitations": "Regulatory text only; it does not show how much extraction occurs or how the rules are enforced, and no river is named individually. English headline and summary are machine-assisted translations.",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2050569-1",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "ORDENANZA MUNICIPAL Nº 014-2021-MPH-BCA Bambamarca, 6 de setiembre de 2021",
+    "equivalente al 0.0455 % del valor de una UIT vigente al año fiscal por m3 del material a extraer",
+    "equivalente al 10% del estimado del pago por concepto de extracción mensual",
+    "Deben ser a una distancia mayor a cincuenta (50) metros de la ribera del río"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1524,9 +1677,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministerio Público Fiscalía de la Nación",
+   "url": "https://www.gob.pe/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Peruano (official gazette), for the Provincial Municipality of Hualgayoc",
+   "url": "https://busquedas.elperuano.pe/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-3",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-05-2",
    "date": "2026-12-05",

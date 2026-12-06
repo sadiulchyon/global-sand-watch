@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "watch": "ecuador",
  "records": [
   {
@@ -1120,6 +1120,61 @@
     "En esta zona hay 10 concesiones, pero solo dos empresas estaban laborando"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ECU-023",
+   "title": "La Segunda Ordenanza Sustitutiva para Regular, Autorizar y Controlar la Explotación de Materiales Áridos y Pétreos que se encuentran en los lechos de los ríos y canteras existentes en la jurisdicción del cantón Echeandía",
+   "titleEn": "Second substitute ordinance to regulate, authorise and control the extraction of aggregates from riverbeds and quarries in Echeandía canton",
+   "publisher": "Gobierno Autónomo Descentralizado Municipal del Cantón Echeandía",
+   "authors": "Municipal Council of Echeandía",
+   "category": "Official",
+   "date": "2025-07-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Echeandía, 30 de julio del 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Bolívar"
+   ],
+   "location": "Echeandía canton",
+   "rivers": [
+    "Riverbeds of Echeandía canton"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Aggregates"
+   ],
+   "topics": [
+    "municipal ordinance",
+    "illegal extraction",
+    "artisanal and small-scale permits",
+    "fines",
+    "production limits"
+   ],
+   "summary": "The council of Echeandía canton in Bolívar province approved this replacement ordinance on taking aggregates from riverbeds and quarries after debates on 25 de junio y 23 de julio del 2025. Its statement of reasons says the canton needs firmer control because illegal extraction has increased and puts residents at risk. The text caps artisanal output at 30 cubic metres a day for alluvial material and small-scale construction mining at 800 cubic metres in alluvial terraces, allows only one artisanal permit per person and bans dumping waste into rivers. Fines are tied to the basic wage, starting at 25% of one wage and reaching ten wages for some breaches.",
+   "hasLocalSummary": false,
+   "limitations": "Regulatory text; it gives no data on the scale of illegal extraction it cites and names no individual river. English headline and summary are machine-assisted translations.",
+   "url": "https://www.echeandia.gob.ec/wp-content/uploads/2025/08/LA-SEGUNDA-ORDENANZA-SUSTITUTIVA-PARA-REGULAR-AUTORIZAR-Y-CONTROLAR-LA-EXPLOTACION-DE-MATERIALES-ARIDOS-Y-PETREOS.pdf",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "sesiones de carácter ordinaria celebradas el 25 de junio y 23 de julio del 2025",
+    "en vista del incremento de explotación ilegal y anti que pone en riesgo la seguridad de los ciudadanos",
+    "hasta 30 metros cúbicos por día para minería de aluviales o materiales no consolidados",
+    "hasta 800 metros cúbicos en terrazas aluviales",
+    "Primera vez 25% de un SBUV",
+    "será sancionada con una multa equivalente a diez (10) SBU"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1252,9 +1307,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gobierno Autónomo Descentralizado Municipal del Cantón Echeandía",
+   "url": "https://www.echeandia.gob.ec/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-3",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-05-2",
    "date": "2026-12-05",

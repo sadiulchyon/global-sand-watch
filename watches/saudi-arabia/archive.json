@@ -1,0 +1,138 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-06",
+ "watch": "saudi-arabia",
+ "records": [
+  {
+   "id": "SAU-001",
+   "title": "لصوص الرمال والمناهل",
+   "titleEn": "Sand and soil thieves",
+   "publisher": "Okaz",
+   "authors": "Ibrahim Al-Alawi",
+   "category": "Context",
+   "date": "2025-07-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4 يوليو 2025 - 05:58",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Medina Province"
+   ],
+   "location": "Various regions of Saudi Arabia; Medina region",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Soil"
+   ],
+   "topics": [
+    "illegal sand extraction",
+    "environmental security forces",
+    "fines",
+    "deep pits and accidents",
+    "permits under the Environment Law"
+   ],
+   "summary": "An Okaz feature on 'sand thieves' describes how unlicensed operators strip sand and soil from open land, often before dawn, and sell it to building sites and nurseries, leaving deep pits that have caused fatal falls among campers and desert visitors. It reports that 43 environmental-law violators were caught in one week across the Kingdom, including 11 foreign residents accused of exploiting sediment sites, and that the Special Forces for Environmental Security arrested ten residents for exploiting sediments in the Medina region and seized machinery used to dig sand. Officials say soil-damage offences carry fines of up to 10 million riyals. A lawyer explains that the Environment Law requires a permit to extract sand, gravel or clay and that violators must pay compensation within 60 days.",
+   "hasLocalSummary": false,
+   "limitations": "Feature combining enforcement statements, an expert and a lawyer; sites are mostly desert and wadi land, not named rivers or coasts, and no volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.okaz.com.sa/specialized-corners/na/2203092",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "تم ضبط 43 مخالفاً لنظام البيئة خلال أسبوع في مناطق مختلفة من المملكة",
+    "بينهم 11 مقيماً من جنسيات مختلفة",
+    "ضبطت 10 مقيمين مخالفين لنظام البيئة لاستغلالهم الرواسب في منطقة المدينة المنورة",
+    "غرامة تصل إلى 10 ملايين ريال",
+    "خلال فترة 60 يوماً من تاريخ إبلاغه بها"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SAU-002",
+   "title": "New $5 million fines for polluting Saudi waters",
+   "titleEn": "New $5 million fines for polluting Saudi waters",
+   "publisher": "Arab News",
+   "authors": "Arab News",
+   "category": "News",
+   "date": "2021-09-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Arab News September 5, 2021 00:35",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [],
+   "location": "Saudi coastal and marine waters (national)",
+   "rivers": [
+    "Red Sea coast",
+    "Arabian Gulf coast"
+   ],
+   "materials": [
+    "Sand",
+    "Pebbles",
+    "Marine sediment"
+   ],
+   "topics": [
+    "marine regulations",
+    "beach sand removal ban",
+    "dredging permits",
+    "fines"
+   ],
+   "summary": "Arab News reports a new list of marine and coastal violations in Saudi Arabia, with fines of up to SR20 million for polluters. Among the rules, removing rocks, pebbles, beach sand and marine sediment is banned, and filling, dredging, beach reclamation, building or removing breakwaters and seawalls, and excavation in coastal areas require a permit from the National Center for Environmental Compliance. A spokesperson for the centre said the rules follow ministerial decisions to protect the marine and coastal environment and reflect treaties the Kingdom has approved.",
+   "hasLocalSummary": false,
+   "limitations": "Describes regulations; it does not say which fines apply to sand removal, nor give enforcement cases or volumes.",
+   "url": "https://www.arabnews.com/saudi-arabia/new-5-million-fines-for-polluting-saudi-waters-1923011",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "fines of up to SR20 million",
+    "The new rules ban the removal of rocks, pebbles, beach sand and marine sediment"
+   ],
+   "siteType": "mixed"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Okaz",
+   "url": "https://www.okaz.com.sa/",
+   "kind": "Context",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Arab News",
+   "url": "https://www.arabnews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-06-1",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

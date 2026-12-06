@@ -1,0 +1,54 @@
+{
+  "watch": "kosovo",
+  "country": "Kosovo",
+  "idPrefix": "XKX",
+  "label": "Kosovo",
+  "basins": [
+    {
+      "id": "xk-rivers",
+      "name": "Kosovo rivers"
+    }
+  ],
+  "counties": [
+    "Gjakova",
+    "Gjilan",
+    "Mitrovica",
+    "Peja",
+    "Prizren"
+  ],
+  "adminLabel": "district",
+  "rivers": [
+    "Desivojca",
+    "Drini i Bardhë",
+    "Erenik",
+    "Ibër",
+    "Krivareka",
+    "Lumbardhi i Pejës",
+    "Morava e Binçës"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Kosovo sand mining",
+    "illegal sand mining Kosovo river",
+    "shfrytëzim i zhavorrit lumi",
+    "gërmimi i zhavorrit Drini i Bardhë"
+  ],
+  "historicalSearches": [
+    "Kosovo sand mining river",
+    "shfrytëzim i zhavorrit lumi"
+  ],
+  "focusedSearches": [
+    "Kosovo rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|gërmimi|shfrytëzim",
+  "scope": "Only include sources substantively about sand and gravel extraction in Kosovo. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under xk-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "xk-rivers"
+}

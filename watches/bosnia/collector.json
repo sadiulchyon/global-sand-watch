@@ -1,0 +1,46 @@
+{
+  "watch": "bosnia",
+  "country": "Bosnia and Herzegovina",
+  "idPrefix": "BIH",
+  "label": "Bosnia and Herzegovina",
+  "basins": [
+    {
+      "id": "danube",
+      "name": "Danube"
+    }
+  ],
+  "counties": [
+    "Republika Srpska"
+  ],
+  "adminLabel": "entity or canton",
+  "rivers": [
+    "Bosna",
+    "Drina",
+    "Vrbas"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Bosnia and Herzegovina sand mining",
+    "illegal sand mining Bosnia and Herzegovina river",
+    "nelegalna eksploatacija šljunka",
+    "vađenje šljunka rijeka"
+  ],
+  "historicalSearches": [
+    "Bosnia and Herzegovina sand mining river",
+    "nelegalna eksploatacija šljunka"
+  ],
+  "focusedSearches": [
+    "Danube sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|nelegalna|vađenje",
+  "scope": "Only include sources substantively about sand and gravel extraction in Bosnia and Herzegovina. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Neretva and Trebišnjica go to ba-adriatic; everything else (the Sava, Drina, Bosna, Vrbas, Una and Sana) to danube.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "danube"
+}

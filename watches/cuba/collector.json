@@ -1,0 +1,47 @@
+{
+  "watch": "cuba",
+  "country": "Cuba",
+  "idPrefix": "CUB",
+  "label": "Cuba",
+  "basins": [
+    {
+      "id": "cu-coast",
+      "name": "Cuba: beaches and rivers"
+    }
+  ],
+  "counties": [
+    "Guantánamo",
+    "Matanzas"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Macaguaní River",
+    "Miel River",
+    "Varadero beach"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Cuba sand mining",
+    "illegal sand mining Cuba river",
+    "extracción ilegal de arena Cuba",
+    "robo de arena playa"
+  ],
+  "historicalSearches": [
+    "Cuba sand mining river",
+    "extracción ilegal de arena Cuba"
+  ],
+  "focusedSearches": [
+    "Cuba: beaches and rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extracción|robo",
+  "scope": "Only include sources substantively about sand and gravel extraction in Cuba. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under cu-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "cu-coast"
+}

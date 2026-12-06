@@ -1,0 +1,47 @@
+{
+  "watch": "uae",
+  "country": "United Arab Emirates",
+  "idPrefix": "ARE",
+  "label": "United Arab Emirates",
+  "basins": [
+    {
+      "id": "arabia",
+      "name": "Arabian Peninsula: sea sand, reclamation and wadis"
+    }
+  ],
+  "counties": [
+    "Abu Dhabi",
+    "Dubai",
+    "Ras Al Khaimah",
+    "Umm Al Quwain"
+  ],
+  "adminLabel": "emirate",
+  "rivers": [
+    "Persian Gulf"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "United Arab Emirates sand mining",
+    "illegal sand mining United Arab Emirates river",
+    "sand dredging UAE reclamation",
+    "sand import UAE construction"
+  ],
+  "historicalSearches": [
+    "United Arab Emirates sand mining river",
+    "sand dredging UAE reclamation"
+  ],
+  "focusedSearches": [
+    "Arabian Peninsula: sea sand, reclamation and wadis sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in United Arab Emirates. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under arabia.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "arabia"
+}

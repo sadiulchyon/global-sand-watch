@@ -1,0 +1,45 @@
+{
+  "watch": "timor-leste",
+  "country": "East Timor",
+  "idPrefix": "TLS",
+  "label": "Timor-Leste",
+  "basins": [
+    {
+      "id": "tl-rivers",
+      "name": "Timor-Leste rivers and coast"
+    }
+  ],
+  "counties": [
+    "Dili"
+  ],
+  "adminLabel": "municipality",
+  "rivers": [
+    "Comoro River",
+    "Kasnafar River",
+    "Tibar Bay"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "East Timor sand mining",
+    "illegal sand mining East Timor river",
+    "extração de areia Timor-Leste rio"
+  ],
+  "historicalSearches": [
+    "East Timor sand mining river",
+    "extração de areia Timor-Leste rio"
+  ],
+  "focusedSearches": [
+    "Timor-Leste rivers and coast sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extração",
+  "scope": "Only include sources substantively about sand and gravel extraction in East Timor. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under tl-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "tl-rivers"
+}

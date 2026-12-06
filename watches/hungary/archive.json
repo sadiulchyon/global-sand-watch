@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "watch": "hungary",
  "records": [
   {
@@ -256,6 +256,351 @@
     "a talajvízszint csökkenése gondokat okozhat a terület mentén fekvő lakóingatlanok vízellátásában"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "HUN-006",
+   "title": "Nincs homok",
+   "titleEn": "No sand",
+   "publisher": "Telex",
+   "authors": "Sarkadi Zsolt",
+   "category": "Context",
+   "date": "2022-07-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2022-07-04T11:12:28.000Z",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [],
+   "location": "National; examples at Délegyháza (Danube deposits) and Nyékládháza (Sajó alluvial fan)",
+   "rivers": [
+    "Danube",
+    "Sajó"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "riverbed incision",
+    "dredging history",
+    "groundwater",
+    "aggregate supply",
+    "global sand crisis"
+   ],
+   "summary": "A Telex explainer sets Hungary within the global sand shortage. An expert says Hungary produces roughly 40-50 million tonnes of sandy gravel and stone a year, almost all from old alluvial deposits such as the Danube's near Délegyháza, because riverbed mining has stopped in Hungary. Before the First World War gravel came mainly from riverbeds, and the first gravel elevator began work on the Danube in the 1880s. A WWF Hungary expert says riverbed incision is now perhaps the most serious problem facing Hungarian rivers: the main Danube branch was dredged heavily in the late twentieth century, upstream dams trap sediment, and at low water the incised rivers draw down bank-filtered wells that supply drinking water to 4 million people.",
+   "hasLocalSummary": false,
+   "limitations": "Explainer; the production figure is an expert's estimate and includes crushed stone. Much of the article concerns other countries. English headline and summary are machine-assisted translations.",
+   "url": "https://telex.hu/gazdasag/2022/07/04/elfogy-a-homok-folyok-homokbanyaszat",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "jelenleg nagyjából évi 40-50 millió tonna homokos kavicsot és követ termel ki Magyarország",
+    "aztán az 1880-as években munkába állt a Dunán az első, kavicsbányászatra használt elevátor, a Theseus",
+    "pedig ezekből a kutakból 4 millió ember iszik Magyarországon",
+    "ma pedig már egyáltalán nem végeznek ilyen tevékenységet Magyarországon"
+   ],
+   "siteType": "mixed"
+  },
+  {
+   "id": "HUN-007",
+   "title": "Egy folyó nem csak víz",
+   "titleEn": "A river is not just water",
+   "publisher": "Telex (with Transtelex)",
+   "authors": "Fehér János",
+   "category": "Context",
+   "date": "2025-01-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-01-17T14:04:56.000Z",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Szabolcs-Szatmár-Bereg"
+   ],
+   "location": "Lower Hungarian section of the Szamos; Hungarian section of the Maros",
+   "rivers": [
+    "Szamos",
+    "Maros",
+    "Tisza"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "transboundary impacts",
+    "sediment deficit",
+    "fish populations",
+    "international water law",
+    "illegal extraction"
+   ],
+   "summary": "The third part of a Telex and Transtelex series examines how often illegal sand and gravel extraction on the Romanian section of the Szamos (Someș) may be felt downstream in Hungary. A fish survey commissioned by Transtelex showed that the ecological state of the roughly fifty-kilometre lower Hungarian section of the Szamos has deteriorated over recent decades; sparse sampling means extraction upstream cannot be named as the main cause, but it may contribute. A Szeged geographer says the effect of Romanian mines is noticeable on the Hungarian Maros as a sediment deficit and an armoured bed. A water-law expert explains that international agreements cover water sharing but not how much sediment must be let through, and that Hungary would have to prove irreversible harm.",
+   "hasLocalSummary": false,
+   "limitations": "The extraction itself takes place in Romania; the downstream link to Hungary is presented as likely but not proven by the scientists quoted. The county is inferred from the Szamos's Hungarian course. English headline and summary are machine-assisted translations.",
+   "url": "https://telex.hu/techtud/2025/01/17/szamos-hordalekgazdalkodas-jogorvoslat-kavicsbanya-hatarfolyo",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "A Szamos romániai szakaszán zajló, sokszor illegális homok- és kavicskitermelés jó eséllyel Magyarországon is érezteti a hatását.",
+    "a Szamos alsó, körülbelül ötven kilométeres magyarországi szakaszának ökológiai állapota leromlott az utóbbi néhány évtizedben"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "HUN-008",
+   "title": "A kormányhivatal visszavonta a pilismaróti bánya engedélyét",
+   "titleEn": "The government office withdrew the permit for the Pilismarót mine",
+   "publisher": "444",
+   "authors": "Herczeg Márk",
+   "category": "News",
+   "date": "2020-08-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2020. augusztus 25. 21:51",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Komárom-Esztergom"
+   ],
+   "location": "Pilismarót, Danube Bend",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "permit withdrawn",
+    "community opposition",
+    "forest loss",
+    "local politics"
+   ],
+   "summary": "The Komárom-Esztergom county government office withdrew the permit for a gravel mine planned at Pilismarót, the news site reports citing HVG, because the works would take up forest on a large scale and the mine could be allowed only with matching new forest planting. Extraction was to begin on a 122-hectare area on the bank of the Danube with the municipality's support; the mayor had declared the affected plots a priority development area and changed the local plans. Residents learned of the project only at a public meeting, and the scandal led the whole municipal council to step down.",
+   "hasLocalSummary": false,
+   "limitations": "Short report relaying HVG; it gives no planned extraction volume. English headline and summary are machine-assisted translations.",
+   "url": "https://444.hu/2020/08/25/a-kormanyhivatal-visszavonta-a-pilismaroti-banya-engedelyet",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "A terv az volt, hogy a 122 hektáros Duna-parti területen indul kitermelés önkormányzati támogatással."
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "HUN-009",
+   "title": "Pert indított a dunaharaszti önkormányzat a kormányhivatal ellen, mert engedélyt adtak a kavicsbánya bővítésére",
+   "titleEn": "Dunaharaszti council sues the government office for permitting a gravel mine expansion",
+   "publisher": "444",
+   "authors": "Fődi Kitti",
+   "category": "News",
+   "date": "2021-08-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2021. augusztus 19. 21:34",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Pest"
+   ],
+   "location": "Dunaharaszti, beside the Danube-Tisza canal bed",
+   "rivers": [
+    "Danube-Tisza canal"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "lawsuit",
+    "pit expansion",
+    "groundwater",
+    "local planning"
+   ],
+   "summary": "The Dunaharaszti municipality has sued the Pest County Government Office for allowing the expansion of a gravel and sand mine it opposed on environmental grounds. The permit would let Duna-Dráva Cement Kft. enlarge its 'Dunaharaszti IV – gravel, sand' mine from 45 to 129 hectares. According to a water-management expert opinion, the mines seriously affect groundwater and farmland, and the mayor says the expansion breaches local building rules, which ban mining within 50 metres of the shoreline of the Danube-Tisza canal bed.",
+   "hasLocalSummary": false,
+   "limitations": "Short item relaying a local news site and Telex; the pit is a dry-land or groundwater pit in the Danube lowland, not riverbed extraction, and the company's view is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://444.hu/2021/08/19/pert-inditott-a-dunaharaszti-onkormanyzat-a-kormanyhivatal-ellen-mert-engedelyt-adtak-a-kavicsbanya-bovitesere",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "a „Dunaharaszti IV. – kavics, homok” bányáját bővíthetné 45 hektárról 129 hektárra",
+    "a Duna-Tisza-csatorna medrének partvonalától 50-50 méteren belül nem lehet bányászati tevékenységet folytatni"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "HUN-010",
+   "title": "Megduplázza a kitermelést Tiborcz üzlettársának bányája Kiskunlacházánál, eltűnik a föld, lesz helyette tó",
+   "titleEn": "Mine of Tiborcz's business partner near Kiskunlacháza to double extraction; the land will disappear and a lake will take its place",
+   "publisher": "Telex (citing Népszava)",
+   "authors": "Barnóczki Brigitta",
+   "category": "News",
+   "date": "2024-08-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2024-08-05T07:12:46.000Z",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Pest"
+   ],
+   "location": "Kiskunlacháza, near Délegyháza",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "permit modification",
+    "pit lake",
+    "extraction increase",
+    "lawsuit",
+    "politically connected business"
+   ],
+   "summary": "Lacházi Kavicsbánya Kft., a company of the developer Balázs Attila, has asked the government office to let it extract 1 million cubic metres of material a year from its mine near Kiskunlacháza instead of the 500 thousand allowed so far, Telex reports citing Népszava. The application says the landscape will be rearranged and a large new lake system created; the company argues doubling output is in the public interest and that a valuable wetland will replace the destroyed ground. In total the company would extract 23,8 million cubic metres of gravel. The mayor of neighbouring Délegyháza protested when the permit was issued, and an environmental association sued over it.",
+   "hasLocalSummary": false,
+   "limitations": "Relays Népszava's reading of the application; the source does not name a river (the pit works old alluvial deposits in the Danube lowland, filed under the Danube tag by assumption). Follows earlier coverage of the same mine already in the archive. English headline and summary are machine-assisted translations.",
+   "url": "https://telex.hu/gazdasag/2024/08/05/kavicsbanya-kitermeles-kiskunlachaza-balazs-attila-lachazi-kavicsbanya-kft",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "amiben kéri, hogy az eddigi 500 ezer köbméter helyett 1 millió köbméter „haszonanyagot” termelhessenek ki évente a Kiskunlacháza melletti bányából",
+    "A Népszava szerint a területről összesen 23,8 millió köbméter kavicsot termelne ki a cég"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "HUN-011",
+   "title": "Népszavazáson dőlt el, hogy nem nyílhat kavicsbánya a Tolna megyei Madocsán",
+   "titleEn": "Referendum decides that no gravel pit may open at Madocsa in Tolna county",
+   "publisher": "444.hu (MTI)",
+   "authors": "Horváth Bence",
+   "category": "News",
+   "date": "2018-06-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2018. június 10. 20:19",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Tolna"
+   ],
+   "location": "Madocsa",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "referendum",
+    "community resistance",
+    "planning ban",
+    "gravel pit"
+   ],
+   "summary": "Voters in Madocsa, Tolna county, rejected by a large majority a sand and gravel pit near the village. According to the local election office, 1207 of the 1571 eligible voters took part; 1179 voted against allowing a pit in the municipality, and 1156 backed asking the council to ban opencast sand and gravel mining plots in its zoning plan. The referendum was initiated with the signatures of 1140 residents after many opposed a plan by a Szekszárd company to open a pit on forty hectares at the village edge with a capacity of one million tonnes a year.",
+   "hasLocalSummary": false,
+   "limitations": "Short agency report; it does not name a river, although Madocsa lies by the Danube, and the basin is assumed from the national tag. A later 444 report (December 2018) says the pit may go ahead regardless. English headline and summary are machine-assisted translations.",
+   "url": "https://444.hu/2018/06/10/nepszavazason-dolt-el-hogy-nem-nyilhat-kavicsbanya-a-tolna-megyei-madocsan",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "az 1571 szavazásra jogosult közül 1207-en vettek részt a népszavazáson",
+    "az első kérdésre 1179-en nemmel, 23-an igennel szavaztak",
+    "a második kérdésre az 1199 érvényesen voksoló közül 1156-an igennel",
+    "A népszavazási kezdeményezést 1140 madocsai választópolgár támogatta aláírásával"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "HUN-012",
+   "title": "Hiába mondtak rá nemet a népszavazáson, lesz kavicsbánya Madocsán",
+   "titleEn": "Despite the no vote in the referendum, Madocsa will get a gravel pit",
+   "publisher": "444.hu",
+   "authors": "Boros Juli",
+   "category": "News",
+   "date": "2018-12-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2018. december 22. 11:11",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Tolna"
+   ],
+   "location": "Danube bank near Madocsa, close to the residential area",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "environmental permit",
+    "referendum overridden",
+    "nuclear plant construction demand",
+    "political connections"
+   ],
+   "summary": "The gravel pit planned on the Danube bank near Madocsa, close to homes, received its environmental permit three days before Christmas, the news site reports, citing hvg.hu, even though 93 percent of local voters had rejected it in a June referendum. According to the outlet, the company's owners do well in public procurement, local governing-party politicians backed the project, the gravel would probably have been bought for the expansion of the Paks nuclear power plant, and a company executive had threatened state expropriation. Residents reacted on Facebook that this is what a local referendum is worth in Hungary today.",
+   "hasLocalSummary": false,
+   "limitations": "Short follow-up relaying hvg.hu; the permitting authority and the company are not quoted, and the Paks link is described as probable. English headline and summary are machine-assisted translations.",
+   "url": "https://444.hu/2018/12/22/hiaba-mondtak-ra-nemet-a-nepszavazason-lesz-kavicsbanya-madocsan",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "a Tolna megyei település melletti Duna-parton, a lakóövezet közelében akart kavicsbányát nyitni egy cég",
+    "egy népszavazás, melyen a helyiek 93 százaléka szavazott a bánya ellen",
+    "karácsony előtt három nappal mégis megkapta a környezetvédelmi engedélyt a bánya"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -288,9 +633,66 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Telex",
+   "url": "https://telex.hu/",
+   "kind": "Context",
+   "languages": [
+    "Hungarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Telex (with Transtelex)",
+   "url": "https://telex.hu/",
+   "kind": "Context",
+   "languages": [
+    "Hungarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "444",
+   "url": "https://444.hu/",
+   "kind": "News",
+   "languages": [
+    "Hungarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Telex (citing Népszava)",
+   "url": "https://telex.hu/",
+   "kind": "News",
+   "languages": [
+    "Hungarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "444.hu (MTI)",
+   "url": "https://444.hu/",
+   "kind": "News",
+   "languages": [
+    "Hungarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-2",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 7,
+   "note": "7 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-05-1",
    "date": "2026-12-05",

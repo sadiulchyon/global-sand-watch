@@ -1,0 +1,49 @@
+{
+  "watch": "central-african-republic",
+  "country": "Central African Republic",
+  "idPrefix": "CAF",
+  "label": "Central African Republic",
+  "basins": [
+    {
+      "id": "cf-rivers",
+      "name": "Central African Republic rivers"
+    }
+  ],
+  "counties": [
+    "Bangui",
+    "Haute-Kotto",
+    "Ombella-M'Poko"
+  ],
+  "adminLabel": "prefecture",
+  "rivers": [
+    "Kotto",
+    "M'Poko",
+    "Mpoko River",
+    "Ubangi",
+    "Ubangi River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Central African Republic sand mining",
+    "illegal sand mining Central African Republic river",
+    "extraction de sable Bangui Oubangui"
+  ],
+  "historicalSearches": [
+    "Central African Republic sand mining river",
+    "extraction de sable Bangui Oubangui"
+  ],
+  "focusedSearches": [
+    "Central African Republic rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extraction",
+  "scope": "Only include sources substantively about sand and gravel extraction in Central African Republic. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under cf-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "cf-rivers"
+}

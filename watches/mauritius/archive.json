@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-06",
+ "watch": "mauritius",
+ "records": [
+  {
+   "id": "MUS-001",
+   "title": "Beaches Rehabilitation: MOI Began Studying Several Sites",
+   "titleEn": "Beaches rehabilitation: MOI began studying several sites for offshore sand",
+   "publisher": "business.mega.mu (text by Le Matinal)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2013-09-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: September 29, 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Mauritius"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Mauritius"
+   ],
+   "location": "Trou aux Biches, Mon Choisy, Albion and Flic-en-Flac",
+   "rivers": [
+    "Mauritius lagoons and reefs"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "offshore sand",
+    "beach nourishment",
+    "coastal erosion",
+    "lagoon sand ban",
+    "JICA project"
+   ],
+   "summary": "The Mauritius Oceanography Institute (MOI) is surveying sand deposits lying 10 to 15 metres deep outside the reefs to see whether they could be pumped ashore to rehabilitate eroding beaches, starting with Trou aux Biches, Mon Choisy and Albion, after a preliminary study found sand accumulated outside the reef south of Flic-en-Flac. A MOI scientist said storms and cyclones push lagoon sand out through the passes. The work is linked to a coastal protection capacity project supported by the Japan International Cooperation Agency, whose preliminary report proposes using these deposits against erosion. The article recalls that sand extraction in the lagoons, which contributed to coastal erosion, was banned, and that seabed flora and fauna in affected areas are recovering slowly.",
+   "hasLocalSummary": false,
+   "limitations": "Reprint of a Le Matinal article in rough English; it dates the lagoon sand ban to October 2011, whereas other sources give October 2001, so the date is left out of the summary. Planned volumes are not given.",
+   "url": "https://business.mega.mu/2013/09/29/beaches-rehabilitation-moi-began-studying-several-sites/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "the volume of sand that lies between 10 and 15 meters deep off the lagoons",
+    "The extraction of sand in the lagoon that has contributed to problems such as coastal erosion, was banned in October 2011"
+   ],
+   "siteType": "seabed"
+  }
+ ],
+ "sources": [
+  {
+   "name": "business.mega.mu (text by Le Matinal)",
+   "url": "https://business.mega.mu/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-06-1",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

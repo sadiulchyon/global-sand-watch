@@ -1,0 +1,43 @@
+{
+  "watch": "south-sudan",
+  "country": "South Sudan",
+  "idPrefix": "SSD",
+  "label": "South Sudan",
+  "basins": [
+    {
+      "id": "nile",
+      "name": "Nile"
+    }
+  ],
+  "counties": [
+    "Eastern Equatoria"
+  ],
+  "adminLabel": "state",
+  "rivers": [
+    "River (unnamed)"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "South Sudan sand mining",
+    "illegal sand mining South Sudan river",
+    "sand mining South Sudan Juba"
+  ],
+  "historicalSearches": [
+    "South Sudan sand mining river",
+    "sand mining South Sudan Juba"
+  ],
+  "focusedSearches": [
+    "Nile sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in South Sudan. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under nile.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "nile"
+}

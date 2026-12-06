@@ -1,0 +1,65 @@
+{
+  "watch": "germany",
+  "country": "Germany",
+  "idPrefix": "DEU",
+  "label": "Germany",
+  "basins": [
+    {
+      "id": "nw-europe",
+      "name": "North-west Europe: Ems, Rhine and Meuse"
+    },
+    {
+      "id": "danube",
+      "name": "Danube"
+    },
+    {
+      "id": "north-sea",
+      "name": "North Sea and neighbouring seas: marine aggregates"
+    },
+    {
+      "id": "de-other",
+      "name": "Germany: Elbe, Weser, Oder and national scope"
+    }
+  ],
+  "counties": [
+    "Bavaria",
+    "North Rhine-Westphalia",
+    "Saxony",
+    "Schleswig-Holstein"
+  ],
+  "adminLabel": "state",
+  "rivers": [
+    "Danube",
+    "Erft",
+    "Rhine"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Germany sand mining",
+    "illegal sand mining Germany river",
+    "Kiesabbau Rhein",
+    "Sandabbau Fluss",
+    "Kiesgrube Auwald"
+  ],
+  "historicalSearches": [
+    "Germany sand mining river",
+    "Kiesabbau Rhein"
+  ],
+  "focusedSearches": [
+    "North-west Europe: Ems, Rhine and Meuse sand mining",
+    "Danube sand mining",
+    "North Sea and neighbouring seas: marine aggregates sand mining",
+    "Germany: Elbe, Weser, Oder and national scope sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|Kiesabbau|Kiesgrube|Sandabbau",
+  "scope": "Only include sources substantively about sand and gravel extraction in Germany. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "The Rhine and its floodplain go to nw-europe; the Danube and its tributaries to danube; North Sea and Baltic marine sand to north-sea; everything else to de-other.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "de-other"
+}

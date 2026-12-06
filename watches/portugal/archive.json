@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "watch": "portugal",
  "records": [
   {
@@ -1346,6 +1346,106 @@
    "collectedAt": "2026-12-05",
    "figureQuotes": [],
    "siteType": "not stated"
+  },
+  {
+   "id": "PRT-028",
+   "title": "Vagos: Ex-diretor da Escola Profissional da Agricultura absolvido no processo das areias",
+   "titleEn": "Vagos: former director of the agricultural vocational school acquitted in the sand case",
+   "publisher": "Notícias de Aveiro",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-06-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 de Junho, 2022 , 13:28",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Aveiro"
+   ],
+   "location": "Agricultural vocational school grounds, Gafanha da Boa Hora, Vagos",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "court ruling",
+    "acquittal",
+    "public procurement",
+    "unlicensed extraction",
+    "school land"
+   ],
+   "summary": "The Aveiro court acquitted a former director of the agricultural vocational school in Vagos of abuse of power, economic participation in business and malfeasance linked to alleged sand extraction on the school's land in Gafanha da Boa Hora. Prosecutors had alleged that in 2014 and 2015 he contracted a company to remove sand without licensing or public-procurement rules, causing losses estimated at 270 thousand euros, and that some sand was swapped for cheaper material. Relying on an expert report from the University of Aveiro, the court found it unproven that he knew his acts harmed the school or received any benefit, or that the sand moved exceeded the agreement with the company.",
+   "hasLocalSummary": false,
+   "limitations": "Reports a first-instance verdict; whether it was appealed is not stated. The site is a land extraction on the coastal sand plain near the Ria de Aveiro; the basin tag is the national one. English headline and summary are machine-assisted translations.",
+   "url": "https://www.noticiasdeaveiro.pt/vagos-ex-diretor-da-escola-profissional-da-agricultura-absolvido-no-processo-das-areias/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "a exploração de inertes teria causado prejuízos financeiros à instituição estimados em 270 mil euros",
+    "relacionados com a extração e remoção de massas inertes do interior da escola no período compreendido entre 2014 e 2015"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "PRT-029",
+   "title": "Coimbra tem 5 milhões para retirar 700.000 m3 de areia do Mondego",
+   "titleEn": "Coimbra has 5 million to remove 700,000 m3 of sand from the Mondego",
+   "publisher": "Notícias de Coimbra",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-07-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22-07-2016",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Coimbra"
+   ],
+   "location": "Reservoir of the Açude-Ponte weir, Coimbra",
+   "rivers": [
+    "Mondego"
+   ],
+   "materials": [
+    "Sand",
+    "Sediment"
+   ],
+   "topics": [
+    "desilting",
+    "public tender",
+    "sediment reuse",
+    "EU funding",
+    "bank stabilisation"
+   ],
+   "summary": "Coimbra's municipal executive was to vote on a public tender to desilt the reservoir of the Açude-Ponte weir on the Mondego, worth 4,2 million euros plus VAT over two years, with a total cost of 4,6 million including supervision, 85% funded by the EU-backed POSEUR programme. The extraction of sand and sediment aims to return the riverbed to its 1985 level, the year the weir was built, by dredging 700.000 m3 of sand along 3,5 km. The sand is to be reused first to rebuild the banks and in stretches of the river short of sediment. The city and the Portuguese Environment Agency also agreed on stabilising the right bank.",
+   "hasLocalSummary": false,
+   "limitations": "Describes a planned desilting project, not commercial extraction; the sand is to be reused as fill for banks and deficit stretches. The Mondego at Coimbra is above its estuary; the national basin tag is used. English headline and summary are machine-assisted translations.",
+   "url": "https://www.noticiasdecoimbra.pt/coimbra-5-milhoes-retirar-700-000-m3-areia-do-mondego/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "Desassoreamento da Albufeira do Açude-Ponte de Coimbra”, no valor de 4,2 M€ (+IVA)",
+    "esta obra tem um custo total de 4,6 M€ (+IVA)",
+    "serão financiados, em 15%, pela CMC e, em 85%, pelo Programa Operacional Sustentabilidade",
+    "repor o leito do rio semelhante ao nível de 1985",
+    "será dragado um volume de 700.000 m3 de areia, numa extensão de 3,5 km"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1448,9 +1548,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Notícias de Aveiro",
+   "url": "https://www.noticiasdeaveiro.pt/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Notícias de Coimbra",
+   "url": "https://www.noticiasdecoimbra.pt/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-4",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-05-3",
    "date": "2026-12-05",

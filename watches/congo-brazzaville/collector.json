@@ -1,0 +1,46 @@
+{
+  "watch": "congo-brazzaville",
+  "country": "Congo",
+  "idPrefix": "COG",
+  "label": "Republic of the Congo",
+  "basins": [
+    {
+      "id": "congo",
+      "name": "Congo basin"
+    }
+  ],
+  "counties": [
+    "Brazzaville",
+    "Pointe-Noire"
+  ],
+  "adminLabel": "department",
+  "rivers": [
+    "Congo",
+    "Congo River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Congo sand mining",
+    "illegal sand mining Congo river",
+    "exploitation de sable Brazzaville",
+    "carrière de sable fleuve Congo"
+  ],
+  "historicalSearches": [
+    "Congo sand mining river",
+    "exploitation de sable Brazzaville"
+  ],
+  "focusedSearches": [
+    "Congo basin sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|carrière|exploitation",
+  "scope": "Only include sources substantively about sand and gravel extraction in Congo. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under congo.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "congo"
+}

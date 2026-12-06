@@ -1,0 +1,52 @@
+{
+  "watch": "north-macedonia",
+  "country": "North Macedonia",
+  "idPrefix": "MKD",
+  "label": "North Macedonia",
+  "basins": [
+    {
+      "id": "mk-rivers",
+      "name": "North Macedonia: Vardar and other rivers"
+    }
+  ],
+  "counties": [
+    "East Region",
+    "Northeast Region",
+    "Polog Region",
+    "Skopje Region",
+    "Southwest Region",
+    "Vardar Region"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Bregalnica",
+    "Lake Ohrid",
+    "Pčinja",
+    "Vardar"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "North Macedonia sand mining",
+    "illegal sand mining North Macedonia river",
+    "ископ песок река",
+    "нелегален ископ на песок"
+  ],
+  "historicalSearches": [
+    "North Macedonia sand mining river",
+    "ископ песок река"
+  ],
+  "focusedSearches": [
+    "North Macedonia: Vardar and other rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|ископ|нелегален",
+  "scope": "Only include sources substantively about sand and gravel extraction in North Macedonia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under mk-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "mk-rivers"
+}

@@ -1,0 +1,41 @@
+{
+  "watch": "saint-lucia",
+  "country": "Saint Lucia",
+  "idPrefix": "LCA",
+  "label": "Saint Lucia",
+  "basins": [
+    {
+      "id": "caribbean-small",
+      "name": "Smaller Caribbean islands: beaches and rivers"
+    }
+  ],
+  "counties": [],
+  "adminLabel": "district",
+  "rivers": [
+    "Northeast coast"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Saint Lucia sand mining",
+    "illegal sand mining Saint Lucia river",
+    "sand mining Saint Lucia"
+  ],
+  "historicalSearches": [
+    "Saint Lucia sand mining river",
+    "sand mining Saint Lucia"
+  ],
+  "focusedSearches": [
+    "Smaller Caribbean islands: beaches and rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Saint Lucia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under caribbean-small.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "caribbean-small"
+}
