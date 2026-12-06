@@ -1,6 +1,5 @@
 import {FILTER_KEYS, CSV_COLUMNS, UNEP, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, ris, safeUrl, sortRecords} from './core.js';
 import {countryMap, SHADES, VIEWS, VIEW_NAMES} from './map.js';
-import {riverStory, STEPS} from './story.js';
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -86,72 +85,41 @@ const place = r => [r.rivers.slice(0, 2).join(', '), r.countries.slice(0, 2).joi
 function home() {
   const r = state.records, size = f => new Set(r.flatMap(f)).size;
   const figures = [[r.length, 'records with sources'], [size(x => x.countries), 'countries'], [size(x => x.basins), 'basins and regions'], [size(x => x.language ? [x.language] : []), 'source languages']];
-  const members = state.collections.filter(w => !w.hosted).length, hosted = state.collections.filter(w => w.hosted && w.kind !== 'literature').length;
-  const stale = state.archive.watches.filter(w => w.stale).map(w => state.watchById[w.id]?.name);
-  const shared = state.archive.crossWatchDuplicates, updated = dateLabel({date: state.archive.updated});
-  const try3 = suggestions(5);
+  const stale = state.archive.watches.filter(w => w.stale).map(w => state.watchById[w.id]?.name).filter(Boolean);
+  const updated = dateLabel({date: state.archive.updated});
+  const ways = [
+    ['/map', 'Map', 'Where the evidence comes from, by country and river basin.'],
+    ['/archive', 'Archive', `Search and filter ${fmt(r.length)} records, and export them as CSV or references.`],
+    ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.']
+  ];
   view.innerHTML = `
     <section class="hero">
       <div class="hero-map"></div><div class="tip" hidden></div>
       <div class="hero-in wrap">
-        <p class="kicker"><span class="pulse-dot"></span>Live archive · updated ${esc(updated)}</p>
+        <p class="kicker"><span class="live-dot"></span>Live archive · updated ${esc(updated)}</p>
         <h1>Sand moves across borders.<span>So should the evidence.</span></h1>
         <p class="lede">A public archive of press reports, official records and research on sand and gravel mining, searchable by river basin and country. Every record links to its source.</p>
         <form class="search" role="search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
           <input name="q" type="search" placeholder="Search a river, place, publisher or topic" aria-label="Search the archive"><button>Search</button></form>
-        <p class="try">Try ${try3.map(v => `<a href="${href('/archive', {q: v})}">${esc(v)}</a>`).join('')}</p>
+        <p class="try">Try ${suggestions(3).map(v => `<a href="${href('/archive', {q: v})}">${esc(v)}</a>`).join('')}</p>
       </div>
       <div class="hero-foot wrap">
         <dl class="ticker">${figures.map(([n, t]) => `<div><dt>${t}</dt><dd data-count="${n}">${fmt(n)}</dd></div>`).join('')}</dl>
-        <p class="synced">${fmt(r.filter(x => x.category === 'Research').length)} of the records are research studies. ${members} member watches, ${hosted} hosted countries and the research literature, updated ${esc(updated)}.${shared ? ` ${fmt(shared)} sources are filed by more than one collection and counted in each.` : ''}${stale.length ? ` Stale: ${esc(stale.join(', '))}.` : ''}</p>
+        ${stale.length ? `<p class="synced">${esc(stale.join(', '))} could not be reached at the last sync; earlier records are shown.</p>` : ''}
       </div>
     </section>
-    <section class="story wrap">
-      <div class="sec-head" data-reveal><div><p class="eyebrow">Why it matters</p><h2>How a river loses its sand</h2></div><button type="button" class="replay" hidden>↻ Replay</button></div>
-      <div class="story-stage" data-reveal></div>
-      <ol class="story-steps" data-reveal>${STEPS.map((st, i) => `<li><button type="button" data-step="${i}"><span class="n">0${i + 1}</span><strong>${st.title}</strong><span class="txt">${esc(st.text)}</span></button></li>`).join('')}</ol>
-    </section>
-    <section class="ways wrap">
-      <div class="sec-head" data-reveal><div><p class="eyebrow">Explore</p><h2>Ways into the evidence</h2></div></div>
-      <div class="bento">
-        <a class="tile t-map" href="#/map" data-reveal><span class="tile-k">Map</span><h3>Where the evidence comes from</h3>
-          <p>Countries shaded by the records that name them, and a dot for every river basin. Select one to see what the archive holds.</p><span class="go">Open the map →</span>
-          <span class="ripples" aria-hidden="true"><i></i><i></i><i></i><b></b></span></a>
-        <a class="tile t-arch" href="#/archive" data-reveal><span class="tile-k">Archive</span><h3>Search ${fmt(r.length)} records</h3>
-          <p>Press, official documents and research, with filters for basin, country, river, stage, impact, language, review status and years, and CSV or reference export.</p><span class="go">Search the archive →</span>
-          <span class="mini" aria-hidden="true">${try3.slice(0, 3).map(v => `<i>${esc(v)}</i>`).join('')}</span></a>
-        <a class="tile t-ins" href="#/insights" data-reveal><span class="tile-k">Insights</span><h3>What the evidence shows</h3>
-          <span class="flow" aria-hidden="true"><span>Drivers</span>→<span>Extent</span>→<span>Impacts</span>→<span>Management</span></span><span class="go">See insights →</span></a>
-        <a class="tile t-meth" href="#/method" data-reveal><span class="tile-k">Method</span><h3>How the archive is built</h3><p>Sources, review status and limits.</p><span class="go">Read the method →</span></a>
-      </div>
-    </section>
+    <nav class="ways wrap" aria-label="Ways into the evidence">
+      <ul class="ways-list">${ways.map(([path, name, text]) => `<li data-reveal><a href="#${path}"><span class="w-name">${name}<span class="w-go" aria-hidden="true">→</span></span><span class="w-text">${esc(text)}</span></a></li>`).join('')}</ul>
+    </nav>
     <section class="latest wrap">
-      <div class="sec-head" data-reveal><div><p class="eyebrow">Latest</p><h2>Latest from the rivers</h2></div><a class="text-link" href="#/archive">All records →</a></div>
-      <ol class="cards">${latest(4).map(x => `<li data-reveal><button type="button" data-gid="${esc(x.gid)}">
-        <span class="where">${esc(place(x))}</span><span class="t">${esc(x.titleEn || x.title)}</span>
-        <span class="foot-row"><time datetime="${esc(x.date)}">${esc(dateLabel(x))}</time><span class="pill">${esc(x.category)}</span></span></button></li>`).join('')}</ol>
+      <div class="sec-head" data-reveal><h2 class="h-sub">Latest from the rivers</h2><a class="text-link" href="#/archive">All records →</a></div>
+      <ol class="latest-list" data-reveal>${latest(4).map(x => `<li><button type="button" data-gid="${esc(x.gid)}">
+        <time datetime="${esc(x.date)}">${esc(dateLabel(x))}</time><span class="t">${esc(x.titleEn || x.title)}</span><span class="where">${esc(place(x))}</span></button></li>`).join('')}</ol>
     </section>`;
   countryMap($('.hero-map', view), {records: r, basins: state.registry.basins}, {intro: true, keys: false, tip: $('.hero > .tip', view),
     onPick: sel => { if (sel) location.hash = href('/map', {[sel.kind]: sel.id}); }});
   countUp(view.querySelectorAll('.ticker [data-count]'), 900);
   $('.hero form', view).addEventListener('submit', e => { e.preventDefault(); location.hash = href('/archive', {q: e.target.q.value.trim()}); });
-  view.querySelectorAll('.tile').forEach(t => t.addEventListener('pointermove', e => {
-    const b = t.getBoundingClientRect();
-    t.style.setProperty('--mx', `${e.clientX - b.left}px`); t.style.setProperty('--my', `${e.clientY - b.top}px`);
-  }));
-
-  // The river animation plays once when it comes into view; its steps can be selected to jump.
-  const stage = $('.story-stage', view), stepButtons = [...view.querySelectorAll('[data-step]')], replay = $('.replay', view);
-  const story = riverStory(stage, {onStep(active, progress, end) {
-    stepButtons.forEach((b, i) => { b.classList.toggle('on', i === active); b.style.setProperty('--p', progress[i].toFixed(3)); });
-    replay.hidden = !end;
-  }});
-  let io;
-  if (REDUCED) story.seek(16);
-  else { io = new IntersectionObserver(([e]) => e.isIntersecting ? story.play() : story.pause(), {threshold: .45}); io.observe(stage); }
-  stepButtons.forEach((b, i) => b.addEventListener('click', () => { story.seek(STEPS[i].at + .01); if (!REDUCED) story.play(); }));
-  replay.addEventListener('click', () => story.replay());
-  return () => { story.pause(); io?.disconnect(); };
 }
 
 /* ---------- map ---------- */
@@ -544,6 +512,8 @@ function methodPage() {
   view.replaceChildren($('#tpl-method').content.cloneNode(true));
   const members = state.registry.watches.filter(w => !w.hosted), hosted = state.registry.watches.filter(w => w.hosted && w.kind !== 'literature');
   const lit = state.registry.watches.find(w => w.kind === 'literature');
+  const r = state.records, shared = state.archive.crossWatchDuplicates;
+  $('#live-counts', view).textContent = `The archive holds ${fmt(r.length)} records, ${fmt(r.filter(x => x.category === 'Research').length)} of them research studies, from ${members.length} member watches, ${hosted.length} hosted countries and the research literature. It was last updated on ${dateLabel({date: state.archive.updated})}.${shared ? ` ${fmt(shared)} sources are filed by more than one collection and counted in each.` : ''}`;
   $('#member-links', view).innerHTML = 'Member watches: ' + members.map(w => `<a href="${esc(w.siteUrl)}">${esc(w.name)}</a> (<a href="${esc(w.repositoryUrl)}">repository</a>)`).join(' · ') +
     '<br>Hosted here: ' + hosted.map(w => `${esc(w.name)} (<a href="${esc(planUrl(w))}">collection plan</a>, <a href="${REPO}/blob/main/${esc(w.archivePath)}">data</a>)`).join(' · ') +
     (lit ? ` · ${esc(lit.name)} (<a href="${REPO}/blob/main/${esc(lit.archivePath)}">data</a>, <a href="${REPO}/tree/main/tools/literature">tools</a>)` : '') +

@@ -159,7 +159,7 @@ const html = read('public/index.html');
 const page = html + read('public/app.js');   // the views are drawn by app.js
 for (const id of ['lit-regions', 'lens-framework', 'lens-unep', 'lens-volumes', 'lens-gaps', 'export-ris', 'toast', 'detail', 'tpl-method']) ok(page.includes(`id="${id}"`), `page has #${id}`);
 for (const ref of ['styles.css', 'app.js', 'assets/mark.svg']) ok(html.includes(ref) && existsSync(path.join(root, 'public', ref)), `asset ${ref}`);
-for (const mod of ['core.js', 'map.js', 'story.js', 'util.js']) ok(existsSync(path.join(root, 'public', mod)), `module ${mod}`);
+for (const mod of ['core.js', 'map.js', 'util.js']) ok(existsSync(path.join(root, 'public', mod)), `module ${mod}`);
 ok(existsSync(path.join(root, 'public/world-shapes.js')), 'world shapes built');
 
 console.log(`${checks} checks passed · ${recs.length} records · ${archive.watches.filter(w => w.records).length} contributing watches`);

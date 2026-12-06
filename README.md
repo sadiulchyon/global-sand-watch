@@ -28,7 +28,7 @@ node scripts/build-pages.mjs   # static site in _site/
 
 `node scripts/sync.mjs --from DIR` reads member archives from `DIR/<watch-id>.json` instead of fetching. Hosted regions are always read from `watches/<id>/archive.json`.
 
-The site (`public/`) is a single page with five views, each with its own address: home (`#/`), map (`#/map?basin=mekong`), archive (`#/archive?q=padma&sort=oldest`, every filter in the address), insights (`#/insights`) and method (`#/method`). Any view opens a record with `record=<global ID>`. Addresses of the earlier one-page site (`?q=…`, `?record=…`, `#method` and the like) still open the right view. `app.js` draws the views, `map.js` the world map, `story.js` the river animation, and `core.js` holds the filtering and export helpers shared with `scripts/check.mjs`.
+The site (`public/`) is a single page with five views, each with its own address: home (`#/`), map (`#/map?basin=mekong`), archive (`#/archive?q=padma&sort=oldest`, every filter in the address), insights (`#/insights`) and method (`#/method`). Any view opens a record with `record=<global ID>`. Addresses of the earlier one-page site (`?q=…`, `?record=…`, `#method` and the like) still open the right view. `app.js` draws the views, `map.js` the world map, and `core.js` holds the filtering and export helpers shared with `scripts/check.mjs`.
 
 ## How it works
 
