@@ -48,6 +48,17 @@ node scripts/serve.mjs
 
 Re-running the importer on all earlier batches is safe: it skips addresses already held or listed in `removed.json`, and never renumbers.
 
+## Adding policy files
+
+The goal (owner, 7 December 2026) is a comparative, comprehensive account of how countries govern sand extraction: laws, rules, management guidelines, monitoring and enforcement. `WORKDIR/policy/` holds candidates, `pages/` and `reports/`.
+
+1. Follow `tools/policy/brief.md`; write `policy/countries/<watch id>.json`.
+2. `python3 -I tools/policy/check.py`
+3. For each country: `python3 -I tools/policy/to_candidates.py policy/countries/X.json WORKDIR/policy/X.json`, then `python3 -I tools/literature/verify.py WORKDIR/policy/X.json --pages WORKDIR/policy/pages --out WORKDIR/policy/reports/X.json` (create `reports/` first). Every source must be `ok`.
+4. Commit only the country files (and fixes to `tools/policy/`).
+
+Coverage so far (pilot, 7 December 2026): Bangladesh (national Act as amended in 2023; Rules not read) and India (national frame; state rules not read). Lessons from the pilot are at the end of the brief.
+
 ## Rules that must hold
 
 - **Read the source.** Never use a search snippet as evidence. The publication date and every figure in a summary must be quoted verbatim from the page.

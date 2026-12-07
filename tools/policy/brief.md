@@ -40,3 +40,13 @@ Read the newest consolidated text. If a provision was amended, cite the amending
 ## Report back
 
 For each country: cells documented, partial, none and unknown; sources used and their status; sources you could not read and why; and the gaps you would close next.
+
+## Lessons from the pilot (Bangladesh, India; 7 December 2026)
+
+- Cite one page that holds the whole text. On bdlaws, use `act-print-<id>.html`: the section pages are served as UTF-16 without a byte-order mark, which `verify.py` misreads. bdlaws has no robots.txt (it answers a 404 page with status 200), which the checker reports as `robotsUnknown`; that is allowed.
+- Bangladesh government PDFs are often in legacy Bijoy font encoding (Latin gibberish instead of Bengali). Their text cannot be quoted; look for a Unicode copy (bdlaws, the Bangladesh Gazette at dpp.gov.bd) or record the gap.
+- Indian Kanoon is behind a Cloudflare challenge. The InforMEA judicial portal (`judicialportal.informea.org`, linked from UNEP LEAP case pages) has Supreme Court orders. MoEFCC guidelines and office memoranda are on `environmentclearance.nic.in/writereaddata/`. The Indian Bureau of Mines (`ibm.gov.in`) has the consolidated MMDR Act.
+- Copy quotes from the downloaded text, not from memory, and keep them clear of footnote markers such as `1 [` and of page breaks. Check them locally before running `verify.py` (`.literature-work/bin/build_policy.py` does this).
+- Keep years out of summaries and points unless the year appears in a quote of that cell; write "the 2023 amendment" as "the amendment".
+- Search the archive first: official records often point to the newest rules (the Bangladesh Rules of 2025 were found that way).
+
