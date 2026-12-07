@@ -187,6 +187,10 @@ select option { background: var(--bg-2); color: var(--text); }
 .basin-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 14px; }
 .basin { display: flex; flex-direction: column; gap: 9px; padding: 22px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); }
 .basin.planned { background: none; border-style: dashed; }
+.basin:has(.open) { position: relative; cursor: pointer; transition: border-color .2s, background .2s; }
+.basin:has(.open):hover { border-color: rgba(231, 195, 138, .35); background: rgba(255, 255, 255, .035); }
+.basin .open::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }   /* whole card opens the records */
+.basin .studies a { position: relative; z-index: 1; }
 .basin header { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; color: var(--dim); }
 .basin .chip { font-weight: 600; padding: 1px 9px; border-radius: 999px; background: rgba(94, 211, 195, .12); color: var(--cyan); }
 .basin.planned .chip { background: rgba(231, 195, 138, .12); color: var(--sand); }
