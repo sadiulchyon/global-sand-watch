@@ -1,0 +1,711 @@
+{
+ "schemaVersion": 1,
+ "country": "Nigeria",
+ "watch": "nigeria",
+ "scope": "Federal frame only: Nigerian Minerals and Mining Act 2007, National Inland Waterways Authority Act and NIWA permit guidelines, Environmental Impact Assessment Act, NESREA Quarrying and Blasting Operations Regulations 2013 and Coastal and Marine Area Protection Regulations 2011, the 2024 royalty schedule, Mining Cadastre Office requirements, and NIWA's account of the 2024 Supreme Court judgment. Lagos State and other state laws were not covered (no open official text found). The Minerals and Mining Regulations 2011 were not read.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "NGA-P01",
+   "title": "Nigerian Minerals and Mining Act, 2007",
+   "issuer": "National Assembly of the Federal Republic of Nigeria (text from the Laws of Nigeria database, PLAC)",
+   "docType": "Statute",
+   "number": "Act No. 20 of 2007 (shown on the page as 2007 No. 50)",
+   "jurisdiction": "National",
+   "date": "2007-03-29",
+   "dateKind": "commencement",
+   "dateQuote": "29 th March, 2007",
+   "status": "In force",
+   "url": "https://placng.org/lawsofnigeria/print.php?sn=418",
+   "language": "English"
+  },
+  {
+   "sid": "NGA-P02",
+   "title": "National Inland Waterways Authority Act (Cap. N47, Laws of the Federation of Nigeria 2004)",
+   "issuer": "Federal Military Government / National Assembly (FAOLEX copy)",
+   "docType": "Statute",
+   "number": "1997 No. 13",
+   "jurisdiction": "National",
+   "date": "1996-01-01",
+   "dateKind": "commencement",
+   "dateQuote": "1st January, 1996",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/nig61961.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "NGA-P03",
+   "title": "Environmental Impact Assessment Act (Cap. E12, Laws of the Federation of Nigeria)",
+   "issuer": "Federal Government of Nigeria (copy hosted by NESREA)",
+   "docType": "Statute",
+   "number": "1992 No. 86",
+   "jurisdiction": "National",
+   "date": "1992-12-10",
+   "dateKind": "commencement",
+   "dateQuote": "10th December, 1992",
+   "status": "In force",
+   "url": "https://nesrea.gov.ng/wp-content/uploads/2025/09/EIA-ACT.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "NGA-P04",
+   "title": "National Environmental (Quarrying and Blasting Operations) Regulations, 2013",
+   "issuer": "Minister of Environment under the NESREA (Establishment) Act 2007 (Official Gazette; FAOLEX copy)",
+   "docType": "Rules",
+   "number": "S.I. No. 33 of 2013",
+   "jurisdiction": "National",
+   "date": "2013-10-30",
+   "dateKind": "gazette publication",
+   "dateQuote": "30th October, 2013",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/NIG208283.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "NGA-P05",
+   "title": "National Environmental (Coastal and Marine Area Protection) Regulations, 2011",
+   "issuer": "Minister of Environment under the NESREA (Establishment) Act 2007 (Official Gazette; FAOLEX copy)",
+   "docType": "Rules",
+   "number": "S.I. No. 18 of 2011",
+   "jurisdiction": "National",
+   "date": "2011-05-13",
+   "dateKind": "gazette publication",
+   "dateQuote": "13th May, 2011",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/nig195012.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "NGA-P06",
+   "title": "General guidelines on application and procedure relating to the NIWA tariff structure (Report of the Committee on the Review of NIWA Tariff)",
+   "issuer": "National Inland Waterways Authority (NIWA)",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://niwa.gov.ng/wp-content/uploads/2026/07/NIWA-Tariff-Amendment-2017-Latest.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "NGA-P07",
+   "title": "New rates regime of the Ministry of Solid Minerals Development, including reviewed royalty rates for minerals produced in Nigeria",
+   "issuer": "Ministry of Solid Minerals Development",
+   "docType": "Order",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2024-07-04",
+   "dateKind": "effective date",
+   "dateQuote": "EFFECTIVE DATE: 4TH JULY, 2024",
+   "status": "In force",
+   "url": "https://msmd.gov.ng/wp-content/uploads/2024/07/NEW-ROYALTY-RATES-4TH-JULY-2024-MSMD.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "NGA-P08",
+   "title": "Application requirements for exploration licence and leases",
+   "issuer": "Nigeria Mining Cadastre Office",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://miningcadastre.gov.ng/img/documents/1760622703_doc.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "NGA-P09",
+   "title": "Supreme Court affirms NIWA's exclusive control of nation's inland waterways (NIWA statement on the judgment in NIWA v. Lagos State Waterways Authority)",
+   "issuer": "National Inland Waterways Authority (NIWA)",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2024-01-07",
+   "dateKind": "publication (page shows 01/07/2024, read as month/day)",
+   "dateQuote": "01/07/2024",
+   "status": "In force",
+   "url": "https://niwa.gov.ng/supreme-court-affirms-niwas-exclusive-control-of-nations-inland-waterways/",
+   "language": "English"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "All mineral resources on land, in rivers, streams and watercourses, territorial waters and the Exclusive Economic Zone are vested in the Federal Government under the Nigerian Minerals and Mining Act. Sand and gravel are \"quarriable minerals\", and any quarrying operation, expressly including sand dredging in navigable waterways or elsewhere for industrial use, needs a lease or licence from the Minister, notwithstanding the National Inland Waterways Authority (NIWA) Act. Dredging only to improve navigation is excluded if the sand is not sold, and local inhabitants may take sand for personal use under local custom. Separately, the NIWA Act bars any person, including a State, from taking sand, gravel or stone from a declared waterway without NIWA consent, and gives NIWA power to grant sand-dredging permits; the Supreme Court has held, as NIWA reports it, that control of inland waterways belongs exclusively to the Federal Government. Two federal regimes (mining title and waterway permit) therefore overlap for river sand.",
+   "provisions": [
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 1(1)",
+     "quote": "The entire property in and control of all mineral resources in, under or upon any land in Nigeria, its contiguous continental shelf and all rivers, streams and watercourses throughout Nigeria",
+     "point": "Vests all mineral resources, including those in rivers and watercourses, in the Federal Government."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 75",
+     "quote": "fuller's earth, gypsum, marble, limestone, mica, pipe clay, slate, sand, stone, laterite, gravel, etc. which may also be lawfully extracted under Mining Leases.",
+     "point": "Classifies sand and gravel as quarriable minerals under the quarrying Part of the Act."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 76(1)",
+     "quote": "any quarriable mineral from a quarry including sand dredging in the navigable",
+     "point": "Brings sand dredging in navigable waterways within quarrying operations."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 76(1)",
+     "quote": "or elsewhere, for industrial use (in this Part referred to as a \"quarrying operation\") shall be conducted under a lease or licence granted by the Minister under this Act.",
+     "point": "Requires a ministerial lease or licence for any quarrying operation for industrial use."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 76(1)",
+     "quote": "for under an enactment and in particular, sections 9 (1), 29 (1), 10, 11, 12 and 13 of the National Inland Waterway Authority Act",
+     "point": "States that the mining lease requirement applies notwithstanding consents under the NIWA Act."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 76(4)",
+     "quote": "excludes sand dredging for the improvement of navigability of waterways, in so far as the sand dredged is not sold or used for",
+     "point": "Excludes navigation dredging where the sand is not sold."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 99(1)",
+     "quote": "nothing in this Chapter shall be deemed to apply in relation to the extraction of sand, clay, laterite and stone for personal use by the local inhabitants of an area in accordance with the local custom",
+     "point": "Exempts customary personal-use sand extraction by local inhabitants."
+    },
+    {
+     "sid": "NGA-P02",
+     "pinpoint": "Section 13(2)",
+     "quote": "(a) obstruct a declared waterway, take sand, gravel or stone from any declared waterway; or",
+     "point": "Bars anyone, including a State, from taking sand or gravel from a declared waterway without NIWA consent."
+    },
+    {
+     "sid": "NGA-P02",
+     "pinpoint": "Section 13(2)",
+     "quote": "without the written consent, approval or permission of the Authority.",
+     "point": "Makes NIWA written consent the condition for activities in declared waterways."
+    },
+    {
+     "sid": "NGA-P09",
+     "pinpoint": "Paragraph 1",
+     "quote": "the control of activities on the nation's inland waterways, including levying and licensing operators in the sector, belongs exclusively to the Federal Government.",
+     "point": "NIWA reports the Supreme Court held that licensing on inland waterways is exclusively federal."
+    }
+   ],
+   "gaps": [
+    "The Constitution (Exclusive Legislative List: mines and minerals; navigation) was not read.",
+    "The Nigerian Minerals and Mining Regulations 2011 were not found in an open official copy.",
+    "State laws (Lagos State Waterways Authority Law 2008, Lagos waterfront and sand-dealing laws) were not found in an official open copy; the Lagos State government sites timed out or render text only with JavaScript.",
+    "Whether the Nigeria Tax Act 2025 amended the Mining Act (reported for the royalty section) was not checked.",
+    "The full Supreme Court judgments (January 2024 NIWA v. LASWA; a May 2026 Lagos suit on sections 12-13 of the NIWA Act reported in the press) were not read."
+   ]
+  },
+  "licensing": {
+   "status": "partial",
+   "summary": "The Mining Cadastre Office is the sole agency administering mineral titles, and competing applications are ranked first come, first served. A quarry lease may not exceed 5 square kilometres and runs for five years unless renewed. Applicants pay a processing fee of N600,000.00 for a quarry lease (paid online through Remita), and must file a pre-feasibility study, a survey plan and a consent letter signed by landowners or occupiers. Sand dredging in waterways also needs a NIWA permit: applications go to the NIWA Area Manager at least 30 days before work starts, a bill is settled before the permit is issued, and renewals are due within 90 days of expiry. No electronic transit-pass system for sand was found.",
+   "provisions": [
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 5(4)",
+     "quote": "as the sole agency responsible for the administration of mineral titles.",
+     "point": "Makes the Mining Cadastre Office the single titling agency."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 9(2)",
+     "quote": "The criteria of first come, first served, as evidenced by registration with the",
+     "point": "Allocates titles by first come, first served."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 77",
+     "quote": "not be granted in respect of any area of land exceeding 5 square kilometres; and",
+     "point": "Caps a quarry lease at 5 square kilometres."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 77",
+     "quote": "five years; or any lesser period for which the lease has been granted, from the date of the grant of the lease",
+     "point": "Sets the quarry lease term at five years."
+    },
+    {
+     "sid": "NGA-P08",
+     "pinpoint": "Requirements list",
+     "quote": "Processing Fee — N500,000.00 for EL/100CU, N600,000.00 for QL/2CU & N300,000.00 for SSML/2CU payable to Nigeria Mining Cadastre Office through ‘www.remita.net’",
+     "point": "Sets the quarry lease processing fee, payable online."
+    },
+    {
+     "sid": "NGA-P08",
+     "pinpoint": "Requirements list",
+     "quote": "Consent Letter signed by landowners/occupiers, attached with affidavit from a High Court.",
+     "point": "Requires landowner or occupier consent for a title application."
+    },
+    {
+     "sid": "NGA-P02",
+     "pinpoint": "Section 9(i)",
+     "quote": "grant permit and licences for sand dredging, pipeline construction, dredging of",
+     "point": "Gives NIWA power to grant sand-dredging permits."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Application procedure 1.3",
+     "quote": "All applications shall be submitted at least 30 days to the commencement of the work.",
+     "point": "Requires NIWA permit applications at least 30 days before work."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Item 3.0",
+     "quote": "Upon approval of an application, a bill shall be raised for settlement prior to the issuance of Authority’s permit.",
+     "point": "Permits are issued only after the bill is paid."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Item 5.1",
+     "quote": "Renewal applications must be made within 90 days from the date of expiration.",
+     "point": "Sets the renewal window for NIWA permits."
+    }
+   ],
+   "gaps": [
+    "No transit-pass or electronic tracking of sand haulage found.",
+    "The Mining Regulations 2011 (quarry lease procedure) not read.",
+    "State permits (for example the Lagos operations permit for sand dealing and dredging) not read from official text.",
+    "The NIWA guideline is undated; the file name says 2017."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "NIWA's dredging conditions limit sand winning to a depth not exceeding 5m at any spot, spread evenly over the borrow pit, and require restrictive and channel buoys. Under the Mining Act no title covers land within fifty metres of a railway or of listed public sites (the Act names Government or public buildings, reservoirs, dams and public roads), a quarry lease may not alter flow so as to obstruct navigation, and explosives may not be used for customary sand extraction. The quarrying regulations bar quarrying, haulage and processing in listed ecologically sensitive areas, which include river banks, estuaries and lake shorelines, unless at least a thousand metres away. In the Coastal Regulation Zone, beach and coastal sand may not be used for construction, and dredging is barred around areas known to harbour endangered aquatic species. Using the 100 metres of waterfront land along either bank without NIWA consent is an offence. No seasonal bans were found.",
+   "provisions": [
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Dredging, condition 2.5.2",
+     "quote": "Sand winning shall be evenly spread over the borrow pit to a depth not exceeding 5m at any spot.",
+     "point": "Limits dredging depth to 5m at any spot."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Dredging, condition 2.5.3",
+     "quote": "Restrictive and channel buoys must be in place to guide other navigating vessels.",
+     "point": "Requires buoys around dredging sites."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 3(1)(c)",
+     "quote": "situated within fifty metres of a railway, or which is the site of, or within fifty metres of, any",
+     "point": "Excludes land within fifty metres of a railway and of listed public sites."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 78(5)",
+     "quote": "alteration in the flow of water in any navigable water as would obstruct or interfere with or is likely to obstruct or interfere with the free and safe passage of any vessel",
+     "point": "Bars quarry lessees from altering flow in ways that obstruct navigation."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 99(2)",
+     "quote": "No explosive shall be used for the extraction of any of the minerals referred to in subsection (1) of this section.",
+     "point": "Bans explosives in customary sand extraction."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Regulation 10",
+     "quote": "Quarrying, blasting, haulage, crushing and processing operations shall not be carried out in areas prescribed in Schedule III as Ecologically Sensitive Areas (ESAs)",
+     "point": "Bars quarrying in listed ecologically sensitive areas."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Schedule III",
+     "quote": "7. Wetlands of National Importance. 8. River Banks. 9. Estuaries (Sparsely vegetated-beach/Spit).",
+     "point": "Lists river banks, wetlands and estuaries as ecologically sensitive areas."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Section 2 (definitions)",
+     "quote": "\"quarry operation\" means the operations and work carried out in the course of rock exploitation or any form of activities for the extraction of mineral resources for construction",
+     "point": "Defines quarry operations broadly enough to cover extraction of construction materials."
+    },
+    {
+     "sid": "NGA-P05",
+     "pinpoint": "Regulation 9 (CRZ guidelines)",
+     "quote": "sands from the beaches and coastal waters shall not be used for construction and other purpose",
+     "point": "Bars use of beach and coastal sand for construction in the Coastal Regulation Zone."
+    },
+    {
+     "sid": "NGA-P05",
+     "pinpoint": "Regulation 9 (CRZ guidelines)",
+     "quote": "dredging and underwater blasting in and around designated area known to harbour endangered aquatic species shall not be permitted",
+     "point": "Bars dredging near habitats of endangered aquatic species."
+    },
+    {
+     "sid": "NGA-P02",
+     "pinpoint": "Section 23(1)(a)",
+     "quote": "uses the area of land along the waterfront measured 100 metres perpendicular from the edge of both banks;",
+     "point": "Makes use of the 100 metre waterfront strip without consent an offence."
+    }
+   ],
+   "gaps": [
+    "No volume caps or seasonal bans found.",
+    "Whether the quarrying regulations' sensitive-area buffer is applied to river sand dredging (rather than rock quarries) is not stated in the text.",
+    "Federal bans near bridges (for example on the River Niger and around Lagos bridges, reported in the archive) were not read from an official order."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "The EIA Act's mandatory study list includes sand dredging involving an area of 50 hectares or more, coastal reclamation of 50 hectares or more, and quarrying of aggregate within 3 kilometres of residential, commercial or industrial areas; no government body may authorise a listed project until the Agency decides. Every quarry lease holder must submit, before operations, an EIA statement approved by the Federal Ministry of Environment and an Environmental Protection and Rehabilitation Program. The quarrying regulations require an EIA for all new quarries and an environmental audit of existing quarries every three (3) years. NIWA requires an EIA and survey for every dredging location, repeated every 18 months, with pre-dredge and post-dredge survey drawings. No replenishment or sediment-budget study requirement was found.",
+   "provisions": [
+    {
+     "sid": "NGA-P03",
+     "pinpoint": "Schedule, item 11(c)",
+     "quote": "(c) sand dredging involving an area of 50 hectares or more.",
+     "point": "Puts sand dredging of 50 hectares or more on the mandatory study list."
+    },
+    {
+     "sid": "NGA-P03",
+     "pinpoint": "Schedule, item 4",
+     "quote": "Coastal reclamation involving an area of 50 hectares or more.",
+     "point": "Puts large coastal reclamation on the mandatory study list."
+    },
+    {
+     "sid": "NGA-P03",
+     "pinpoint": "Schedule, item 14",
+     "quote": "Proposed quarrying of aggregate, limestone, silica, quartzite, sandstone, marble and decorative building stone within 3 kilometres",
+     "point": "Lists aggregate quarrying near settled areas for mandatory study."
+    },
+    {
+     "sid": "NGA-P03",
+     "pinpoint": "Section 12(1)",
+     "quote": "no Federal, State or local government or any of their authority or agency shall exercise any power or perform any duty or functions that would permit the project to be carried out",
+     "point": "Bars any authority from permitting a listed project before the EIA decision."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 119",
+     "quote": "an environmental impact assessment statement approved by the Federal Ministry of the Environment in respect of the exploration or mining operations to be conducted within the Mineral Title Area; and",
+     "point": "Requires quarry lease holders to file an approved EIA statement."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 119",
+     "quote": "an Environmental Protection and Rehabilitation Program containing such details as may be provided for in the environmental regulations",
+     "point": "Requires a rehabilitation programme with the EIA."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Regulation 4",
+     "quote": "Environmental Impact Assessment (ElA) shall be conducted for all new quarries before the commencement of operations",
+     "point": "Requires EIA for all new quarries."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Regulation 4(2)",
+     "quote": "Environmental Audit (EA) shall be conducted on all existing quarries every three (3) years.",
+     "point": "Requires environmental audits of existing quarries every three years."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Dredging, condition 2.5.1",
+     "quote": "An Environmental Impact Assessment and Survey is a prerequisite for all locations of activity and shall be repeated at the end of every 18 months.",
+     "point": "NIWA requires EIA and survey per dredging site, renewed every 18 months."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Dredging, item 2.2",
+     "quote": "Two (2) copies of Pre-dredge Survey drawings of the channel and the adjoining land.",
+     "point": "Requires pre-dredge surveys with the application."
+    }
+   ],
+   "gaps": [
+    "No replenishment, sediment-budget or district survey requirement found.",
+    "Whether the newer EIA framework (if any replaced Cap. E12) changes the list was not checked."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "The Mines Inspectorate Department supervises operations and carries out inspections, and the Mines Environmental Compliance Department monitors and periodically audits environmental obligations. NIWA officers have free access to dredging sites at all times, dredgers pay monitoring fees scaled by volume, and post-dredge surveys are done with NIWA surveyors. NESREA is to compile an inventory of quarries and mines for compliance monitoring. No rules on GPS, CCTV, drones, satellite monitoring or publication of monitoring data were found.",
+   "provisions": [
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 17(f)",
+     "quote": "carry out investigations and inspections necessary to ensure that all conditions relating to mineral titles and the requirements of this Act are complied with;",
+     "point": "Gives the Mines Inspectorate inspection powers."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 18(c)",
+     "quote": "periodically audit the environmental requirements and obligations established pursuant to this Act",
+     "point": "Requires periodic environmental audits by the Mines Environmental Compliance Department."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Item 4.0",
+     "quote": "Officers of the Authority shall have free access to the site of any activity at all times to ensure compliance.",
+     "point": "Gives NIWA officers site access at all times."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Dredging, item 2.3",
+     "quote": "Two (2) copies of Post Survey drawing done in conjunction with Authority’s Surveyors and to be carried out immediately on completion of the dredging works.",
+     "point": "Requires a post-dredge survey with NIWA surveyors."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Regulation 5(1)",
+     "quote": "compile an inventory of all quarries and mines for the purpose of environmental compliance monitoring.",
+     "point": "Requires NESREA to build an inventory of quarries and mines."
+    }
+   ],
+   "gaps": [
+    "No GPS, CCTV or satellite monitoring rules found; no published monitoring data found.",
+    "An archive record reports CCTV on the Second Niger Bridge with a sand-mining ban, but no official text was read."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Quarrying otherwise than under the Mining Act, or removing or possessing minerals contrary to it, is a criminal offence tried by the Federal High Court. A titleholder convicted faces revocation, a fine of not less than N20,000,000 and imprisonment of not less than five years, plus N20,000 a day for a continuing offence. Ministry officers may arrest without warrant and seize tools, vehicles and illegally won minerals, which are forfeited on conviction. Under the NIWA Act, taking sand, gravel or stone from waterways without consent carries a fine not exceeding N50,000 or six months' imprisonment, payment of 100 per cent of the market price of the sand (or its forfeiture), and N200,000 for a body corporate. Breach of the quarrying regulations carries a fine of not less than one million naira or up to two years' imprisonment for individuals, and not less than ten million naira for companies.",
+   "provisions": [
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 131",
+     "quote": "conducts exploration or mines minerals or carries out quarrying operations otherwise than in accordance with the provisions of the Act;",
+     "point": "Makes unauthorised quarrying an offence."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 133",
+     "quote": "to a fine not less than N 20,000,000; and imprisonment of not less five years",
+     "point": "Sets the minimum fine and prison term for titleholders."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 133",
+     "quote": "fine of N 20,000 in respect of each day during which the offence continues.",
+     "point": "Adds a daily fine for continuing offences."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 146(1)",
+     "quote": "(a) any tool, implement, or vehicles used in committing the offence; and (b) any mineral won illegally.",
+     "point": "Allows seizure of equipment, vehicles and illegally won minerals."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 146(2)",
+     "quote": "forfeit the seized items to the Federal Government.",
+     "point": "Forfeits seized items on conviction."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 142",
+     "quote": "An offence under this Act and the Regulations made under it shall be tried by the",
+     "point": "Assigns mining offences to the Federal High Court."
+    },
+    {
+     "sid": "NGA-P02",
+     "pinpoint": "Section 23(1)(c)",
+     "quote": "takes sand, gravel or stone from the waterways either by manual, hydraulic or mechanical means;",
+     "point": "Makes unauthorised sand taking from waterways an offence."
+    },
+    {
+     "sid": "NGA-P02",
+     "pinpoint": "Section 23(2)",
+     "quote": "on conviction to a fine not exceeding #50,000 or to imprisonment for a period of six months",
+     "point": "Sets the individual penalty under the NIWA Act."
+    },
+    {
+     "sid": "NGA-P02",
+     "pinpoint": "Section 23(3)",
+     "quote": "100 per cent of the prevailing market price of the sand dredged, or forfeit the sand dredged",
+     "point": "Adds payment of the sand's market value or forfeiture."
+    },
+    {
+     "sid": "NGA-P02",
+     "pinpoint": "Section 23(4)",
+     "quote": "it shall be liable upon conviction to a tine of #200,000",
+     "point": "Sets the corporate fine under the NIWA Act."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Regulation 42(1)",
+     "quote": "liable to a fine of not less than One Million Naira (Nl,000,000.00) or imprisonment for a term not exceeding two years",
+     "point": "Sets the individual penalty under the quarrying regulations."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Regulation 42(2)",
+     "quote": "Where an offence is committed by a Body Corporate, it shall upon conviction, be liable to a fine not less than Ten Million Naira",
+     "point": "Sets the corporate penalty under the quarrying regulations."
+    }
+   ],
+   "gaps": [
+    "Section 133 names mineral titleholders; the penalty for unlicensed persons under section 131 was not separately found.",
+    "NIWA Act fines are in pre-1997 amounts; whether they were updated was not checked.",
+    "State penalties (for example Lagos) not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "NIWA reports that the Supreme Court upheld its exclusive control of inland waterways against the Lagos State Waterways Authority, affirming a Federal High Court judgment and reversing the Court of Appeal; the respondents included the Dredgers Association of Nigeria. Archive records show the dispute continuing in practice (dredgers alleging double levies in Lagos), a court order restraining sand-winning at sites in Delta State, arrests and seizures of dredging machines and tippers by the Civil Defence Corps in Anambra, state stop-work orders, sealing and bans (Lagos, Ogun, Delta, Abia, Imo), and federal restrictions on sand mining near bridges.",
+   "provisions": [
+    {
+     "sid": "NGA-P09",
+     "pinpoint": "Paragraph 4",
+     "quote": "Respondents to the appeal were the Lagos State Waterways, the state’s Commissioner for Waterfront Infrastructure Development",
+     "point": "The appeal was against Lagos State waterways bodies."
+    },
+    {
+     "sid": "NGA-P09",
+     "pinpoint": "Paragraph 9",
+     "quote": "The Supreme Court affirmed the judgment delivered on March 28, 2014, by Justice John Tsoho of the Federal High Court in Lagos",
+     "point": "The Supreme Court restored the Federal High Court judgment for NIWA."
+    },
+    {
+     "sid": "NGA-P09",
+     "pinpoint": "Paragraph 6",
+     "quote": "NIWA is the only agency saddled with the responsibility to levy, impose, and charge rates of utilization along the declared waters",
+     "point": "NIWA reports the court held only NIWA may levy charges on declared waterways."
+    }
+   ],
+   "records": [
+    "nigeria:NGA-021",
+    "nigeria:NGA-019",
+    "nigeria:NGA-049",
+    "nigeria:NGA-003",
+    "nigeria:NGA-018",
+    "nigeria:NGA-072",
+    "nigeria:NGA-040",
+    "nigeria:NGA-051",
+    "nigeria:NGA-034",
+    "nigeria:NGA-013",
+    "nigeria:NGA-004",
+    "nigeria:NGA-039",
+    "nigeria:NGA-085",
+    "nigeria:NGA-033",
+    "nigeria:NGA-086",
+    "nigeria:NGA-029"
+   ],
+   "gaps": [
+    "No prosecution or conviction statistics, audit reports or NESREA enforcement reports were found.",
+    "The judgments themselves were not read; only NIWA's account."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Minerals won are liable to royalty as set by regulation. Since the ministry's rates took effect, sand pays royalty at 5 per cent ad valorem on an approved market value of 2,000 naira a tonne, that is 100 naira a tonne; silica sand is listed separately. NIWA charges, per cubic metre of sand dredged, 500.00 naira for mechanical and 150.00 naira for manual dredging, and land reclamation fees of N1000 per m2. Mineral exporters must declare the State of origin on customs entry; no export ban or quota on sand was found.",
+   "provisions": [
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 33(1)",
+     "quote": "Any mineral obtained in the course of exploration or mining operations shall be liable to pay royalty as prescribed in the regulations made under this Act.",
+     "point": "Makes minerals subject to royalty."
+    },
+    {
+     "sid": "NGA-P07",
+     "pinpoint": "Royalty table, item 56",
+     "quote": "56 SAND 5 2,000/T 100/T",
+     "point": "Sets the sand royalty at 5 per cent of 2,000 naira a tonne, 100 naira a tonne."
+    },
+    {
+     "sid": "NGA-P07",
+     "pinpoint": "Royalty table, item 59",
+     "quote": "59 SILICA SAND 5 4,000/T 200/T",
+     "point": "Lists silica sand separately."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Dredging, dues 3.1",
+     "quote": "Quantity Dredged Fee/m3 500.00 150.00",
+     "point": "Sets NIWA fees per cubic metre dredged (mechanical, manual)."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Reclamation, B.3",
+     "quote": "Dues, Rates and Charges including land reclamation fees of N1000 per m2",
+     "point": "Sets NIWA reclamation fees."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 143(1)(a)",
+     "quote": "before the mineral is entered for export declared on the appropriate customs entry from the State from which the mineral was extracted",
+     "point": "Requires exporters to declare the State of origin."
+    }
+   ],
+   "gaps": [
+    "Reported amendment of the royalty section by the Nigeria Tax Act 2025 not checked.",
+    "State haulage levies and fees (reported in archive records) not read from official text.",
+    "No import rules found."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "A quarry lease holder must conclude a Community Development Agreement with the host community before development, covering jobs, infrastructure, small enterprises and environmental management; it is reviewed every 5 years, and if no agreement is reached the matter goes to the Minister. The agreement must set up consultative and monitoring arrangements through which the community takes part. Title applicants file a landowner or occupier consent letter. Local inhabitants may extract sand for personal use under local custom. Before an EIA decision the public and interested groups must be given the chance to comment. NIWA dredging must not disrupt the socio-economic life of project and neighbouring communities. Quarry operators must pay compensation for ecological destruction.",
+   "provisions": [
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 116(1)",
+     "quote": "Lease or Quarry Lease shall prior to the commencement of any",
+     "point": "Applies the duty to quarry lease holders before development starts."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 116(1)",
+     "quote": "tions are to be conducted an agreement referred to as a Community Development",
+     "point": "Requires a Community Development Agreement with the host community."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 116(5)",
+     "quote": "The Community Development Agreement shall be subject to review every 5 years",
+     "point": "Requires review of the agreement every 5 years."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 116(4)",
+     "quote": "the matter shall be referred to the Minister for resolution.",
+     "point": "Sends failed negotiations to the Minister."
+    },
+    {
+     "sid": "NGA-P01",
+     "pinpoint": "Section 117",
+     "quote": "means by which the community may participate in the planning, implementation",
+     "point": "Provides for community participation and monitoring."
+    },
+    {
+     "sid": "NGA-P03",
+     "pinpoint": "Section 7",
+     "quote": "the Agency shall give opportunity to government agencies, members of the public, experts in any relevant discipline and interested groups to make comments",
+     "point": "Opens EIAs to public comment."
+    },
+    {
+     "sid": "NGA-P06",
+     "pinpoint": "Dredging, condition 2.5.4",
+     "quote": "Operations shall not constitute disturbances to traffic on the waterways or disruption of the socio-economic life of the project community and the neighbouring communities.",
+     "point": "Bars dredging that disrupts community livelihoods."
+    },
+    {
+     "sid": "NGA-P04",
+     "pinpoint": "Regulation 9",
+     "quote": "It shall be the duty of quarry operators to pay compensation for ecological destruction",
+     "point": "Requires compensation for ecological damage."
+    }
+   ],
+   "gaps": [
+    "No programme for manual (artisanal) sand miners or their livelihoods found.",
+    "No dedicated grievance mechanism beyond referral to the Minister and EIA comments found."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No federal policy on manufactured sand, recycled aggregates or other substitutes was found; the construction-sector regulations read do not address it."
+   ]
+  }
+ }
+}

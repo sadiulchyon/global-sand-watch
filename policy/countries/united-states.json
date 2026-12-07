@@ -1,0 +1,861 @@
+{
+ "schemaVersion": 1,
+ "country": "United States",
+ "watch": "united-states",
+ "scope": "Federal frame: Rivers and Harbors Act of 1899 sections 10 and 12, Clean Water Act sections 404 and 309, Army Corps of Engineers regulations (33 CFR parts 320, 322 and 323), the Outer Continental Shelf Lands Act section 8(k) with BOEM rules (30 CFR parts 581 and 583), the Materials Act of 1947 with BLM mineral materials rules (43 CFR part 3600), and NEPA section 102. States: California (Surface Mining and Reclamation Act and its regulations in the Department of Conservation January 2022 compilation, the Coastal Act as compiled in 2026, and the State Lands Commission environmental impact report on the San Francisco Bay and Delta sand leases) and Oregon (ORS chapter 196 removal-fill law and ORS chapter 274 submerged lands, 2025 edition). Federal statute texts were read from the Legal Information Institute because uscode.house.gov returned errors to the checker; California statute pages on leginfo.legislature.ca.gov, State Lands Commission meeting items and BCDC pages refused automated requests (HTTP 403), so California law was read from agency compilations. Washington and other states, Oregon administrative rules, California Fish and Game Code section 1602 and the State Lands Commission lease terms are not covered.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "USA-P01",
+   "title": "Clean Water Act section 404: Permits for dredged or fill material (33 U.S.C. 1344)",
+   "issuer": "Congress (text from the LII / Legal Information Institute, Cornell Law School)",
+   "docType": "Statute",
+   "number": "33 U.S.C. 1344",
+   "jurisdiction": "National",
+   "date": "1987-02-04",
+   "dateKind": "latest amendment",
+   "dateQuote": "Pub. L. 100–4, title III, § 313(d) , Feb. 4, 1987",
+   "status": "In force",
+   "url": "https://www.law.cornell.edu/uscode/text/33/1344",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P02",
+   "title": "Clean Water Act section 309: Federal enforcement (33 U.S.C. 1319)",
+   "issuer": "Congress (text from the LII / Legal Information Institute, Cornell Law School)",
+   "docType": "Statute",
+   "number": "33 U.S.C. 1319",
+   "jurisdiction": "National",
+   "date": "2019-01-14",
+   "dateKind": "latest amendment",
+   "dateQuote": "Pub. L. 115–436, § 3(b) , Jan. 14, 2019",
+   "status": "In force",
+   "url": "https://www.law.cornell.edu/uscode/text/33/1319",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P03",
+   "title": "Rivers and Harbors Act of 1899, section 10: Obstruction of navigable waters; excavation and fill (33 U.S.C. 403)",
+   "issuer": "Congress (text from the LII / Legal Information Institute, Cornell Law School)",
+   "docType": "Statute",
+   "number": "33 U.S.C. 403",
+   "jurisdiction": "National",
+   "date": "1899-03-03",
+   "dateKind": "enactment",
+   "dateQuote": "Mar. 3, 1899, ch. 425, § 10, 30 Stat. 1151",
+   "status": "In force",
+   "url": "https://www.law.cornell.edu/uscode/text/33/403",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P04",
+   "title": "Rivers and Harbors Act of 1899, section 12: Penalties (33 U.S.C. 406)",
+   "issuer": "Congress (text from the LII / Legal Information Institute, Cornell Law School)",
+   "docType": "Statute",
+   "number": "33 U.S.C. 406",
+   "jurisdiction": "National",
+   "date": "1899-03-03",
+   "dateKind": "enactment",
+   "dateQuote": "Mar. 3, 1899, ch. 425, § 12, 30 Stat. 1151",
+   "status": "In force",
+   "url": "https://www.law.cornell.edu/uscode/text/33/406",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P05",
+   "title": "33 CFR Part 320: General regulatory policies (U.S. Army Corps of Engineers)",
+   "issuer": "U.S. Army Corps of Engineers (text from the Electronic Code of Federal Regulations (eCFR))",
+   "docType": "Rules",
+   "number": "33 CFR Part 320",
+   "jurisdiction": "National",
+   "date": "1986-11-13",
+   "dateKind": "publication of source rule",
+   "dateQuote": "51 FR 41220 , Nov. 13, 1986, unless otherwise noted.",
+   "status": "In force",
+   "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-320",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P06",
+   "title": "33 CFR Part 322: Permits for structures or work in or affecting navigable waters of the United States",
+   "issuer": "U.S. Army Corps of Engineers (text from the Electronic Code of Federal Regulations (eCFR))",
+   "docType": "Rules",
+   "number": "33 CFR Part 322",
+   "jurisdiction": "National",
+   "date": "1986-11-13",
+   "dateKind": "publication of source rule",
+   "dateQuote": "51 FR 41228 , Nov. 13, 1986, unless otherwise noted.",
+   "status": "In force",
+   "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-322",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P07",
+   "title": "33 CFR Part 323: Permits for discharges of dredged or fill material into waters of the United States",
+   "issuer": "U.S. Army Corps of Engineers (text from the Electronic Code of Federal Regulations (eCFR))",
+   "docType": "Rules",
+   "number": "33 CFR Part 323",
+   "jurisdiction": "National",
+   "date": "1986-11-13",
+   "dateKind": "publication of source rule",
+   "dateQuote": "51 FR 41232 , Nov. 13, 1986, unless otherwise noted.",
+   "status": "In force",
+   "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-323",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P08",
+   "title": "Outer Continental Shelf Lands Act section 8: Leases, easements and rights-of-way, including subsection (k) on sand, gravel and shell resources (43 U.S.C. 1337)",
+   "issuer": "Congress (text from the LII / Legal Information Institute, Cornell Law School)",
+   "docType": "Statute",
+   "number": "43 U.S.C. 1337",
+   "jurisdiction": "National",
+   "date": "1994-10-31",
+   "dateKind": "amendment adding subsection (k)(2)",
+   "dateQuote": "Pub. L. 103–426, § 1(a) , Oct. 31, 1994",
+   "status": "In force",
+   "url": "https://www.law.cornell.edu/uscode/text/43/1337",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P09",
+   "title": "30 CFR Part 583: Negotiated noncompetitive agreements for the use of Outer Continental Shelf sand, gravel and/or shell resources",
+   "issuer": "Bureau of Ocean Energy Management (text from the Electronic Code of Federal Regulations (eCFR))",
+   "docType": "Rules",
+   "number": "30 CFR Part 583",
+   "jurisdiction": "National",
+   "date": "2017-10-03",
+   "dateKind": "publication of source rule",
+   "dateQuote": "82 FR 45973 , Oct. 3, 2017, unless otherwise noted.",
+   "status": "In force",
+   "url": "https://www.ecfr.gov/current/title-30/chapter-V/subchapter-B/part-583",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P10",
+   "title": "30 CFR Part 581: Leasing of minerals other than oil, gas and sulphur in the Outer Continental Shelf",
+   "issuer": "Bureau of Ocean Energy Management (text from the Electronic Code of Federal Regulations (eCFR))",
+   "docType": "Rules",
+   "number": "30 CFR Part 581",
+   "jurisdiction": "National",
+   "date": "2011-10-18",
+   "dateKind": "publication of source rule",
+   "dateQuote": "76 FR 64623 , Oct. 18, 2011, unless otherwise noted.",
+   "status": "In force",
+   "url": "https://www.ecfr.gov/current/title-30/chapter-V/subchapter-B/part-581",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P11",
+   "title": "Materials Act of 1947: Disposal of materials on public lands (30 U.S.C. 601)",
+   "issuer": "Congress (text from the LII / Legal Information Institute, Cornell Law School)",
+   "docType": "Statute",
+   "number": "30 U.S.C. 601",
+   "jurisdiction": "National",
+   "date": "1955-07-23",
+   "dateKind": "latest amendment",
+   "dateQuote": "July 23, 1955, ch. 375, § 1, 69 Stat. 367",
+   "status": "In force",
+   "url": "https://www.law.cornell.edu/uscode/text/30/601",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P12",
+   "title": "43 CFR Part 3600: Mineral materials disposal (Bureau of Land Management)",
+   "issuer": "Bureau of Land Management (text from the Electronic Code of Federal Regulations (eCFR))",
+   "docType": "Rules",
+   "number": "43 CFR Part 3600",
+   "jurisdiction": "National",
+   "date": "2001-11-23",
+   "dateKind": "publication of source rule",
+   "dateQuote": "66 FR 58901 , Nov. 23, 2001, unless otherwise noted.",
+   "status": "In force",
+   "url": "https://www.ecfr.gov/current/title-43/subtitle-B/chapter-II/subchapter-C/part-3600",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P13",
+   "title": "National Environmental Policy Act section 102 (42 U.S.C. 4332)",
+   "issuer": "Congress (text from the LII / Legal Information Institute, Cornell Law School)",
+   "docType": "Statute",
+   "number": "42 U.S.C. 4332",
+   "jurisdiction": "National",
+   "date": "2023-06-03",
+   "dateKind": "latest amendment",
+   "dateQuote": "Pub. L. 118–5, div. C, title III, § 321(a) , June 3, 2023",
+   "status": "In force",
+   "url": "https://www.law.cornell.edu/uscode/text/42/4332",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P14",
+   "title": "Marine Minerals Program (programme page)",
+   "issuer": "Bureau of Ocean Energy Management",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.boem.gov/marine-minerals",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P15",
+   "title": "Mine Reclamation Statutes and Regulations (Surface Mining and Reclamation Act of 1975, Public Resources Code 2710 et seq., and California Code of Regulations Title 14), January 2022 compilation",
+   "issuer": "California Department of Conservation, Division of Mine Reclamation",
+   "docType": "Rules",
+   "number": "DMR-SR",
+   "jurisdiction": "California",
+   "date": "2022-01",
+   "dateKind": "compilation date",
+   "dateQuote": "DMR-SR JANUARY 2022",
+   "status": "In force",
+   "url": "https://www.conservation.ca.gov:443/index/Documents/DMR-SR-1%20Web%20Copy.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P16",
+   "title": "California Coastal Act (Public Resources Code Division 20), 2026 compilation",
+   "issuer": "California Coastal Commission",
+   "docType": "Statute",
+   "number": "Public Resources Code 30000 et seq.",
+   "jurisdiction": "California",
+   "date": "2026",
+   "dateKind": "compilation year",
+   "dateQuote": "CALIFORNIA COASTAL ACT (2026)",
+   "status": "In force",
+   "url": "https://www.coastal.ca.gov/coastact.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P17",
+   "title": "San Francisco Bay and Delta Sand Mining Project, Revised Draft Environmental Impact Report: Executive Summary",
+   "issuer": "California State Lands Commission",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "California",
+   "date": "2011-11",
+   "dateKind": "publication",
+   "dateQuote": "San Francisco Bay and Delta Sand Mining ES-1 November 2011",
+   "status": "Unknown",
+   "url": "https://www.slc.ca.gov/wp-content/uploads/sites/355/2012/10/00_exec-sum.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P18",
+   "title": "Oregon Revised Statutes chapter 196: State waters and ocean resources; wetlands; removal and fill (2025 edition)",
+   "issuer": "Oregon Legislative Assembly (Legislative Counsel)",
+   "docType": "Statute",
+   "number": "ORS chapter 196",
+   "jurisdiction": "Oregon",
+   "date": "2025",
+   "dateKind": "edition",
+   "dateQuote": "2025 EDITION",
+   "status": "In force",
+   "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors196.html",
+   "language": "English"
+  },
+  {
+   "sid": "USA-P19",
+   "title": "Oregon Revised Statutes chapter 274: Submerged and submersible lands (2025 edition)",
+   "issuer": "Oregon Legislative Assembly (Legislative Counsel)",
+   "docType": "Statute",
+   "number": "ORS chapter 274",
+   "jurisdiction": "Oregon",
+   "date": "2025",
+   "dateKind": "edition",
+   "dateQuote": "2025 EDITION",
+   "status": "In force",
+   "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors274.html",
+   "language": "English"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "There is no single federal sand law; ownership follows the land. In rivers and coastal waters, federal control rests on the Rivers and Harbors Act, which forbids excavating or filling any navigable water without Army Corps of Engineers authorisation, and on the Clean Water Act, under which the Corps permits discharges of dredged or fill material. Sand, gravel and shell on the federal Outer Continental Shelf are managed by the Interior Department (Bureau of Ocean Energy Management) under the Outer Continental Shelf Lands Act. On federal public lands, common sand and gravel are \"mineral materials\" sold or given in free use under the Materials Act. States own the beds of navigable waters: Oregon vests title to them in the state and treats sand and gravel as \"material\" on submerged lands, and the California State Lands Commission holds title to tidelands, submerged lands and navigable beds in trust. California regulates all surface mining, including streambed skimming, through the Surface Mining and Reclamation Act; Oregon requires a Department of State Lands permit to remove material from the beds or banks of any state waters.",
+   "provisions": [
+    {
+     "sid": "USA-P03",
+     "pinpoint": "33 U.S.C. 403",
+     "quote": "it shall not be lawful to excavate or fill, or in any manner to alter or modify the course, location, condition, or capacity of, any port, roadstead, haven, harbor, canal, lake",
+     "point": "Prohibits excavation or fill in navigable waters without federal authorisation."
+    },
+    {
+     "sid": "USA-P03",
+     "pinpoint": "33 U.S.C. 403",
+     "quote": "unless the work has been recommended by the Chief of Engineers and authorized by the Secretary of the Army prior to beginning the same.",
+     "point": "Requires Army Corps recommendation and Army authorisation before such work begins."
+    },
+    {
+     "sid": "USA-P01",
+     "pinpoint": "33 U.S.C. 1344(a)",
+     "quote": "The Secretary may issue permits, after notice and opportunity for public hearings for the discharge of dredged or fill material into the navigable waters at specified disposal sites.",
+     "point": "Creates the federal permit for dredged or fill material."
+    },
+    {
+     "sid": "USA-P01",
+     "pinpoint": "33 U.S.C. 1344(d)",
+     "quote": "as used in this section means the Secretary of the Army, acting through the Chief of Engineers.",
+     "point": "Places dredged-or-fill permitting with the Army Corps of Engineers."
+    },
+    {
+     "sid": "USA-P08",
+     "pinpoint": "43 U.S.C. 1337(k)(2)(A)",
+     "quote": "the Secretary may negotiate with any person an agreement for the use of Outer Continental Shelf sand, gravel and shell resources",
+     "point": "Gives the Interior Secretary authority over offshore federal sand, gravel and shell."
+    },
+    {
+     "sid": "USA-P11",
+     "pinpoint": "30 U.S.C. 601",
+     "quote": "may dispose of mineral materials (including but not limited to common varieties of the following: sand, stone, gravel, pumice, pumicite, cinders, and clay)",
+     "point": "Classes common sand and gravel on federal public lands as disposable mineral materials."
+    },
+    {
+     "sid": "USA-P19",
+     "pinpoint": "ORS 274.005(6)",
+     "quote": "includes gravel, rock, sand and silt, but does not include hard minerals",
+     "point": "Defines sand and gravel as \"material\" under Oregon's submerged lands law."
+    },
+    {
+     "sid": "USA-P19",
+     "pinpoint": "ORS 274.025(1)",
+     "quote": "The title to the submersible and submerged lands of all navigable streams and lakes in this state",
+     "point": "Vests title to the beds of navigable streams and lakes in Oregon."
+    },
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.810(1)(a)",
+     "quote": "a person may not remove any material from the beds or banks of any waters of this state or fill any waters of this state without a permit issued under authority of the Director of the Department of State Lands",
+     "point": "Requires an Oregon permit for removal of material from state waters."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Pub. Res. Code 2770(a)",
+     "quote": "a person shall not conduct surface mining operations unless a permit is obtained from, a reclamation plan has been submitted to and approved by, and financial assurances for reclamation have been approved by the lead agency",
+     "point": "Requires a permit, reclamation plan and financial assurance for any surface mining in California."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Code Regs. tit. 14, 3501",
+     "quote": "borrow pitting, streambed skimming, segregation and stockpiling of mined materials (and recovery of same) are deemed to be surface mining operations",
+     "point": "Brings streambed skimming within California's surface mining law."
+    },
+    {
+     "sid": "USA-P17",
+     "pinpoint": "Executive Summary, ES-1",
+     "quote": "The CSLC holds title to and manages tidelands and submerged lands and beds of navigable waterways for the benefit of all people of the State",
+     "point": "States that the State Lands Commission holds title to tidelands and submerged lands in trust."
+    }
+   ],
+   "gaps": [
+    "Washington and other river-mining states were not covered.",
+    "The Corps regulatory definition of \"waters of the United States\" (33 CFR part 328) and its recent changes were not read."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Federal authorisation is layered. The Army Corps issues individual permits under the Clean Water Act and the Rivers and Harbors Act (the latter covers any dredging or excavation in navigable waters), and may issue general permits by state, region or nation for activities with minimal effects. Offshore, the Interior Secretary may lease non-energy minerals by competitive bidding to the highest cash bonus, or negotiate noncompetitive agreements for sand used in shore protection, beach or wetland restoration or federally funded construction; such agreements normally last no more than five years. On federal public lands, the Bureau of Land Management sells sand and gravel by competitive bidding, with contract terms of at most 10 years, or without bidding for sales up to 200,000 cubic yards where competition is impracticable. In California, a city or county acting as lead agency issues the surface mining permit; the State Lands Commission leases sovereign lands for sand dredging (San Francisco Bay leases run for 10-year terms), and work in the coastal zone, including mining, dredging and extraction, needs a coastal development permit. In Oregon, the Department of State Lands issues removal-fill permits and leases or licenses state-owned stream beds for removal of material after competitive bidding. No electronic permit or transport-pass system was found.",
+   "provisions": [
+    {
+     "sid": "USA-P01",
+     "pinpoint": "33 U.S.C. 1344(e)(1)",
+     "quote": "issue general permits on a State, regional, or nationwide basis for any category of activities involving discharges of dredged or fill material",
+     "point": "Allows general permits for categories of activity with minimal effects."
+    },
+    {
+     "sid": "USA-P06",
+     "pinpoint": "33 CFR 322.2(c)",
+     "quote": "The term work shall include, without limitation, any dredging or disposal of dredged material, excavation, filling, or other modification of a navigable water of the United States.",
+     "point": "Defines Rivers and Harbors Act \"work\" to include dredging and excavation."
+    },
+    {
+     "sid": "USA-P08",
+     "pinpoint": "43 U.S.C. 1337(k)(1)",
+     "quote": "The Secretary is authorized to grant to the qualified persons offering the highest cash bonuses on a basis of competitive bidding leases of any mineral other than oil, gas, and sulphur",
+     "point": "Allows competitive offshore leases for minerals such as sand."
+    },
+    {
+     "sid": "USA-P08",
+     "pinpoint": "43 U.S.C. 1337(k)(2)(A)(i)",
+     "quote": "for use in a program of, or project for, shore protection, beach restoration, or coastal wetlands restoration undertaken by a Federal, State , or local government agency",
+     "point": "Allows negotiated offshore sand agreements for shore and wetland restoration."
+    },
+    {
+     "sid": "USA-P09",
+     "pinpoint": "30 CFR 583.335(b)",
+     "quote": "Absent extraordinary circumstances, no agreement will be for a term longer than five years from its effective date.",
+     "point": "Limits negotiated offshore sand agreements to five years."
+    },
+    {
+     "sid": "USA-P14",
+     "pinpoint": "Programme page",
+     "quote": "MMP issues leases for sand, gravel, and/or shell resources from federal waters.",
+     "point": "States that the Marine Minerals Program issues offshore sand leases."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3602.41",
+     "quote": "BLM will make sales only after inviting competitive bids through publication and posting",
+     "point": "Makes competitive bidding the default for federal mineral materials sales."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3602.46",
+     "quote": "BLM will not issue a competitive contract for the sale of mineral materials for a term exceeding 10 years.",
+     "point": "Caps competitive sales contracts at 10 years."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3602.31(a)",
+     "quote": "mineral materials not greater than 200,000 cubic yards (or weight equivalent) in any individual sale",
+     "point": "Allows noncompetitive sales of up to 200,000 cubic yards."
+    },
+    {
+     "sid": "USA-P17",
+     "pinpoint": "Executive Summary, ES-3",
+     "quote": "The CSLC is considering granting new 10-year leases to continue mining sand within the lease areas",
+     "point": "Shows that San Francisco Bay sand leases run for 10-year terms."
+    },
+    {
+     "sid": "USA-P16",
+     "pinpoint": "Cal. Pub. Res. Code 30106",
+     "quote": "grading, removing, dredging, mining, or extraction of any materials",
+     "point": "Defines mining and extraction as \"development\" under the Coastal Act."
+    },
+    {
+     "sid": "USA-P16",
+     "pinpoint": "Cal. Pub. Res. Code 30600(a)",
+     "quote": "wishing to perform or undertake any development in the coastal zone, other than a facility subject to Section 25500, shall obtain a coastal development permit.",
+     "point": "Requires a coastal development permit for development, including mining."
+    },
+    {
+     "sid": "USA-P19",
+     "pinpoint": "ORS 274.530(1)",
+     "quote": "after notice of competitive bidding, and following such competitive bidding, lease or license submersible and submerged lands of navigable streams owned by the State of Oregon for the purpose of removing material therefrom",
+     "point": "Has Oregon lease stream beds for material removal by competitive bidding."
+    }
+   ],
+   "gaps": [
+    "How the Corps uses nationwide or regional general permits for in-stream gravel mining was not read.",
+    "Oregon Department of State Lands rules (OAR chapter 141) were not read; the online rules database returned no text.",
+    "The current status and terms of the San Francisco Bay leases after 2022 were not confirmed."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "Federal law sets few physical limits. Corps rules exclude \"incidental fallback\" from the definition of a discharge of dredged material, which limits Clean Water Act control over some excavation; the Rivers and Harbors Act still covers excavation in navigable waters. The Bureau of Land Management will not dispose of mineral materials from wilderness areas, national parks and monuments, Indian lands or areas its land use plans exclude, and limits noncompetitive sales to one buyer to 300,000 cubic yards in a state in a year. California's mining rules require extraction from river channels to be regulated to control channel degradation that undermines bridges, exposes pipelines, destroys spawning habitat and riparian vegetation and lowers groundwater; channel changes must be evaluated annually; in-stream mining must not trap fish. Mining proposed in a 100-year floodplain within one mile of a state highway bridge must be referred to the state transport department. The Coastal Act allows dredging of coastal waters for mineral extraction, including beach sand, but not in environmentally sensitive areas. Oregon's removal-fill permit applies to removal of more than 50 cubic yards a year, and to any removal in essential salmon habitat. No numeric depth or distance limits were found.",
+   "provisions": [
+    {
+     "sid": "USA-P07",
+     "pinpoint": "33 CFR 323.2(d)(1)",
+     "quote": "the term discharge of dredged material means any addition of dredged material into, including redeposit of dredged material other than incidential fallback within, the waters of the United States.",
+     "point": "Excludes incidental fallback from regulated discharges of dredged material."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3601.12(a)",
+     "quote": "BLM will not dispose of mineral materials from wilderness areas or other areas where it is expressly prohibited by law. This includes national parks and monuments.",
+     "point": "Bars federal sand and gravel sales in wilderness areas, parks and monuments."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3602.31(c)",
+     "quote": "BLM will not approve multiple noncompetitive sales that exceed a total of 300,000 cubic yards (or weight equivalent) made in any one State for the benefit of any one purchaser",
+     "point": "Limits noncompetitive sales to one buyer to 300,000 cubic yards in a state each year."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Code Regs. tit. 14, 3710(c)",
+     "quote": "Extraction of sand and gravel from river channels shall be regulated to control channel degredation in order to prevent undermining of bridge supports, exposure of pipelines or other structures buried within the channel, loss of spawning habitat, lowering of ground water levels",
+     "point": "Requires river sand extraction to be controlled to prevent channel degradation."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Code Regs. tit. 14, 3710(d)",
+     "quote": "in-stream mining activities shall not cause fish to become entrapped in pools or in off-",
+     "point": "Bars in-stream mining that traps fish in pools or pits."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Pub. Res. Code 2770.5",
+     "quote": "Whenever surface mining operations are proposed in the 100-year flood plain for any stream",
+     "point": "Triggers special review for mining in a 100-year floodplain."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Pub. Res. Code 2770.5",
+     "quote": "within one mile, upstream or downstream, of any state highway bridge",
+     "point": "Applies the review to mining within one mile of a state highway bridge."
+    },
+    {
+     "sid": "USA-P16",
+     "pinpoint": "Cal. Pub. Res. Code 30233(a)(5)",
+     "quote": "Mineral extraction, including sand for restoring beaches, except in environmentally sensitive areas.",
+     "point": "Allows dredging for mineral extraction except in environmentally sensitive areas."
+    },
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.800(13)(a)",
+     "quote": "The taking of more than 50 cubic yards or the equivalent weight in tons of material in any waters of this state in any calendar year",
+     "point": "Sets the 50 cubic yard threshold for an Oregon removal permit."
+    },
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.810(1)(b)",
+     "quote": "if any removal or fill activity is proposed in essential indigenous anadromous salmonid habitat, except for those activities customarily associated with agriculture, a permit is required.",
+     "point": "Requires a permit for any removal in essential salmon habitat."
+    }
+   ],
+   "gaps": [
+    "No federal or Oregon numeric limits on depth, distance from bridges or banks, or seasonal work windows were read; Oregon in-water work windows and Department of State Lands rules were not read.",
+    "Corps regulatory guidance on in-stream mining and incidental fallback was not read."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Federal agencies must prepare a detailed environmental statement for major federal actions significantly affecting the human environment, which covers Corps permits, offshore sand agreements and land sales. The Corps decides permits through a \"public interest review\" that weighs probable and cumulative impacts, including shore erosion and accretion, mineral needs, fish and wildlife and flood hazards, and must deny a dredged-or-fill permit that fails the Environmental Protection Agency guidelines. The Bureau of Ocean Energy Management evaluates offshore sand projects under the Outer Continental Shelf Lands Act, the National Environmental Policy Act, the Endangered Species Act and other laws before agreeing. The Bureau of Land Management will not sell mineral materials if the damage to public lands would exceed the public benefit. In California, the State Lands Commission prepared an environmental impact report under the California Environmental Quality Act before deciding on the San Francisco Bay sand leases, and mining rules require annual cross-sections or aerial photographs with extraction records to set extraction locations and rates. Oregon's director must weigh public need, alternatives, alternative sites and mitigation before issuing a removal permit.",
+   "provisions": [
+    {
+     "sid": "USA-P13",
+     "pinpoint": "42 U.S.C. 4332(2)(C)",
+     "quote": "major Federal actions significantly affecting the quality of the human environment, a detailed statement by the responsible official on",
+     "point": "Requires an environmental statement for major federal actions."
+    },
+    {
+     "sid": "USA-P05",
+     "pinpoint": "33 CFR 320.4(a)(1)",
+     "quote": "The decision whether to issue a permit will be based on an evaluation of the probable impacts, including cumulative impacts, of the proposed activity and its intended use on the public interest.",
+     "point": "Bases Corps permits on a review of probable and cumulative impacts."
+    },
+    {
+     "sid": "USA-P05",
+     "pinpoint": "33 CFR 320.4(a)(1)",
+     "quote": "For activities involving 404 discharges, a permit will be denied if the discharge that would be authorized by such permit would not comply with the Environmental Protection Agency's 404(b)(1) guidelines.",
+     "point": "Requires denial of dredged-or-fill permits that fail the EPA guidelines."
+    },
+    {
+     "sid": "USA-P09",
+     "pinpoint": "30 CFR 583.310(c)",
+     "quote": "the National Environmental Policy Act (NEPA) ( 42 U.S.C. 4321 et seq. ), the ESA ( 16 U.S.C. 1531 et seq. ), the MMPA",
+     "point": "Requires environmental review of offshore sand projects under NEPA and other laws."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3601.11",
+     "quote": "BLM will not dispose of mineral materials if we determine that the aggregate damage to public lands and resources would exceed the public benefits",
+     "point": "Bars federal land sales whose damage exceeds their benefit."
+    },
+    {
+     "sid": "USA-P17",
+     "pinpoint": "Executive Summary, ES-1",
+     "quote": "The California State Lands Commission (CSLC) has prepared this Environmental Impact Report (EIR) for the proposed San Francisco Bay and Delta Sand Mining Project",
+     "point": "Shows an environmental impact report was prepared for the Bay sand leases."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Code Regs. tit. 14, 3710(c)",
+     "quote": "shall be evaluated annually using records of annual extraction quantities and benchmarked annual cross sections and/or sequential aerial photographs to determine appropriate extraction locations and rates.",
+     "point": "Requires annual channel surveys to set in-stream extraction locations and rates."
+    },
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.825(3)(c)-(d)",
+     "quote": "The availability of alternatives to the project for which the fill or removal is proposed. (d) The availability of alternative sites for the proposed fill or removal.",
+     "point": "Makes Oregon weigh alternatives and alternative sites before issuing a removal permit."
+    }
+   ],
+   "gaps": [
+    "California Environmental Quality Act text and Oregon or federal sediment-budget requirements were not read.",
+    "EPA 404(b)(1) guidelines (40 CFR part 230) were not read."
+   ]
+  },
+  "monitoring": {
+   "status": "documented",
+   "summary": "Monitoring relies on reporting, inspection and surveys rather than electronic tracking. Bureau of Land Management buyers must report removals at least once a year, may be required to carry out pre-operation, annual and post-operation volumetric surveys, and must let inspectors examine weight tickets and truck logs. California mine operators must file an annual report with the state, lead agencies must inspect each surface mine at intervals of no more than 12 months, and in-stream operations must evaluate channel changes annually. Oregon stream-bed lessees must report each month the amount of material taken. Offshore sand agreements set reporting requirements case by case. No GPS, satellite or public dashboard requirements were found.",
+   "provisions": [
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3602.29(a)",
+     "quote": "You must submit at least one report per contract year of the amount of mineral materials you have mined or removed",
+     "point": "Requires at least annual production reports on federal sales."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3602.29(c)",
+     "quote": "BLM may require you to conduct pre-operation, annual, and post-operation volumetric surveys of the mine site.",
+     "point": "Allows required volumetric surveys of federal mine sites."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3601.51(d)",
+     "quote": "To examine weight tickets, truck logs, and other records that BLM finds necessary to verify production",
+     "point": "Lets inspectors check weight tickets and truck logs."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Pub. Res. Code 2207(a)",
+     "quote": "The owner or the operator of a mining operation within the state shall forward to the supervisor annually",
+     "point": "Requires California mine operators to report annually to the state."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Pub. Res. Code 2774(b)(1)",
+     "quote": "The lead agency shall cause surface mining operations to be inspected in intervals of no more than 12 months",
+     "point": "Requires inspections at least every 12 months."
+    },
+    {
+     "sid": "USA-P19",
+     "pinpoint": "ORS 274.560(1)",
+     "quote": "The lessee in all such contracts shall report monthly to the department the amount of material taken under the contract",
+     "point": "Requires monthly reports of material taken from Oregon stream beds."
+    },
+    {
+     "sid": "USA-P09",
+     "pinpoint": "30 CFR 583.320(e)",
+     "quote": "The terms and conditions of the agreement, including any reporting requirements, environmental mitigations, and operating parameters",
+     "point": "Sets reporting and operating terms in each offshore sand agreement."
+    }
+   ],
+   "gaps": [
+    "Whether Corps permits for in-stream mining carry standard monitoring conditions was not read.",
+    "Whether any of these reports are published was not checked."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Violating the Rivers and Harbors Act ban on unauthorised excavation is a misdemeanor, punishable by a fine of $500 to $2,500, up to one year in prison, or both, and unlawful structures can be removed by injunction. Under the Clean Water Act, violating a dredged-or-fill permit condition carries a civil penalty of up to $25,000 per day for each violation, and negligent violations of such permits are crimes punishable by $2,500 to $25,000 per day, up to 1 year in prison, or both, rising to $50,000 per day and 2 years for repeat convictions. These statutory amounts are as written in the code and are adjusted for inflation by regulation (not read). Taking federal mineral materials without a sale or permit is unauthorised use, which makes the taker liable for damages and open to prosecution. California can impose administrative penalties of up to $5,000 per day on mine operators who ignore orders or fail to file annual reports. In Oregon, violating the removal-fill law can bring a civil penalty of up to $10,000 per day, and removal without a permit is a misdemeanor.",
+   "provisions": [
+    {
+     "sid": "USA-P04",
+     "pinpoint": "33 U.S.C. 406",
+     "quote": "shall be deemed guilty of a misdemeanor, and on conviction thereof shall be punished by a fine not exceeding $2,500 nor less than $500, or by imprisonment (in the case of a natural person) not exceeding one year",
+     "point": "Makes Rivers and Harbors Act violations a misdemeanor with fines and up to one year in prison."
+    },
+    {
+     "sid": "USA-P01",
+     "pinpoint": "33 U.S.C. 1344(s)(4)",
+     "quote": "shall be subject to a civil penalty not to exceed $25,000 per day for each violation.",
+     "point": "Sets a civil penalty of up to $25,000 a day for dredged-or-fill permit violations."
+    },
+    {
+     "sid": "USA-P02",
+     "pinpoint": "33 U.S.C. 1319(c)(1)",
+     "quote": "shall be punished by a fine of not less than $2,500 nor more than $25,000 per day of violation, or by imprisonment for not more than 1 year, or by both.",
+     "point": "Sets criminal fines and prison for negligent violations, including of dredged-or-fill permits."
+    },
+    {
+     "sid": "USA-P02",
+     "pinpoint": "33 U.S.C. 1319(c)(1)",
+     "quote": "punishment shall be by a fine of not more than $50,000 per day of violation, or by imprisonment of not more than 2 years, or by both.",
+     "point": "Raises penalties for repeat convictions."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3601.71(a)",
+     "quote": "you must not extract, sever, or remove mineral materials from public lands under the jurisdiction of the Department of the Interior, unless BLM or another Federal agency with jurisdiction authorizes the removal by sale or permit.",
+     "point": "Defines unauthorised removal of federal sand and gravel."
+    },
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3601.72",
+     "quote": "Unauthorized users are liable for damages to the United States, and are subject to prosecution for such unlawful acts",
+     "point": "Makes unauthorised users liable for damages and prosecution."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Pub. Res. Code 2774.1(c)",
+     "quote": "an administrative penalty of not more than five thousand dollars ($5,000) per day",
+     "point": "Allows California administrative penalties of up to $5,000 a day."
+    },
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.890",
+     "quote": "civil penalty in an amount to be determined by the Director of the Department of State Lands of not more than $10,000 per day of violation.",
+     "point": "Allows Oregon civil penalties of up to $10,000 a day."
+    },
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.990",
+     "quote": "Penalties for unpermitted removal from or filling of waters. Violation of ORS 196.810 is a misdemeanor.",
+     "point": "Makes removal without an Oregon permit a misdemeanor."
+    }
+   ],
+   "gaps": [
+    "Current inflation-adjusted Clean Water Act and Rivers and Harbors Act penalty amounts (33 CFR 326.6 and 40 CFR part 19) were not read.",
+    "The BLM trespass penalties in 43 CFR subpart 9239 were not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The laws give regulators inspection, order and referral powers: Oregon's Department of State Lands may investigate, enter property and issue orders against unpermitted removal; California lead agencies or the state may serve notices of violation and orders to comply on mines found out of compliance; offshore sand agreements may be terminated or referred to other agencies for enforcement. Archive records show federal Clean Water Act settlements with sand and gravel operators on the Truckee, Cuyama and Connecticut rivers, Oregon's fines over the unrestored Ross Island gravel pits in the Willamette, the agreed closure of California's last coastal sand mine at Marina under the Coastal Commission, court rulings on San Francisco Bay sand leases, a court settlement limiting Russian River gravel extraction, Texas fines and citations against sand mines on the San Jacinto, a New York shutdown order, and a Puerto Rico Supreme Court halt to beach sand extraction. No national statistics on sand enforcement were found.",
+   "provisions": [
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.860(1)",
+     "quote": "material is being removed from or filling is occurring in any of the waters of this state without a permit issued under ORS 196.825",
+     "point": "Triggers Oregon enforcement powers against unpermitted removal."
+    },
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.860(1)(b)",
+     "quote": "For the purpose of investigating conditions relating to the removal or filling, through the employees or the duly authorized representatives of the Department of State Lands, enter at reasonable times upon any private or public property.",
+     "point": "Lets Oregon staff enter property to investigate removal."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Pub. Res. Code 2774.1(a)(1)",
+     "quote": "that a surface mining operation is not in compliance with this chapter, the lead agency or the supervisor may issue a notice of that violation to the operator",
+     "point": "Allows California notices of violation to mine operators."
+    },
+    {
+     "sid": "USA-P09",
+     "pinpoint": "30 CFR 583.330(a)",
+     "quote": "may result in the termination of the agreement, a referral to an appropriate Federal or State agency for enforcement, or both.",
+     "point": "Allows termination or referral for breach of an offshore sand agreement."
+    }
+   ],
+   "records": [
+    "united-states:USA-108",
+    "united-states:USA-105",
+    "united-states:USA-052",
+    "united-states:USA-106",
+    "united-states:USA-026",
+    "united-states:USA-025",
+    "united-states:USA-027",
+    "united-states:USA-209",
+    "united-states:USA-005",
+    "united-states:USA-002",
+    "united-states:USA-163",
+    "united-states:USA-170",
+    "united-states:USA-344",
+    "united-states:USA-278",
+    "united-states:USA-010"
+   ],
+   "gaps": [
+    "Corps enforcement data (33 CFR part 326) and EPA enforcement databases were not read.",
+    "No official counts of sand mining violations by state were found."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Federal mineral materials must be sold at no less than fair market value, set by appraisal; government bodies and non-profits may take them free for non-commercial use. Competitive offshore leases carry royalties set in the leasing notice; for negotiated offshore sand agreements the Secretary may charge a fee based on value and public interest, but none may be charged to a federal, state or local government agency. Oregon leases stream-bed material only at a price per cubic yard or ton, not for a lump sum, charges royalties on other removals, and exempts material taken for flood control, channel improvement, habitat or public beaches. No export bans, quotas or import rules were found.",
+   "provisions": [
+    {
+     "sid": "USA-P12",
+     "pinpoint": "43 CFR 3602.13(a)",
+     "quote": "BLM will not sell mineral materials at less than fair market value. BLM determines fair market value by appraisal.",
+     "point": "Requires fair market value, set by appraisal, for federal sales."
+    },
+    {
+     "sid": "USA-P11",
+     "pinpoint": "30 U.S.C. 601",
+     "quote": "to take and remove, without charge, materials and resources subject to this subchapter, for use other than for commercial or industrial purposes or resale.",
+     "point": "Allows free use of federal materials by public and non-profit bodies."
+    },
+    {
+     "sid": "USA-P08",
+     "pinpoint": "43 U.S.C. 1337(k)(2)(B)",
+     "quote": "No fee shall be assessed directly or indirectly under this subparagraph against a Federal, State, or local government agency.",
+     "point": "Exempts government agencies from fees for offshore sand."
+    },
+    {
+     "sid": "USA-P08",
+     "pinpoint": "43 U.S.C. 1337(k)(2)(B)",
+     "quote": "the Secretary may assess a fee based on an assessment of the value of the resources and the public interest served",
+     "point": "Allows a value-based fee for other negotiated offshore sand use."
+    },
+    {
+     "sid": "USA-P10",
+     "pinpoint": "30 CFR 581.26(f)",
+     "quote": "Royalty shall be computed at the rate specified in the leasing notice, and paid in value unless the Secretary elects to have the royalty delivered in kind.",
+     "point": "Sets offshore lease royalties through the leasing notice."
+    },
+    {
+     "sid": "USA-P19",
+     "pinpoint": "ORS 274.530(1)",
+     "quote": "No lease shall be made for a lump sum but only on a basis of the price per cubic yard or ton for the material removed.",
+     "point": "Prices Oregon stream-bed leases per cubic yard or ton."
+    },
+    {
+     "sid": "USA-P19",
+     "pinpoint": "ORS 274.550(5)",
+     "quote": "royalties in an amount established by the department must be paid to the department.",
+     "point": "Requires royalties on non-exempt Oregon removals."
+    }
+   ],
+   "gaps": [
+    "California State Lands Commission royalty terms for the Bay sand leases were not read.",
+    "No trade rules for sand and gravel were looked for at federal level."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Clean Water Act dredged-or-fill permits are issued after notice and opportunity for public hearings. Offshore sand projects must be coordinated with federal, state and local governments and any affected tribes or Alaska Native Corporations. California requires local mining ordinances to provide at least one public hearing, and the Coastal Act declares the public's right to participate fully in coastal decisions. Oregon may hear objections to removal-fill orders and weighs public uses of waters. No provisions on livelihoods of small-scale or manual miners were found; this kind of mining is not a feature of the federal or state laws read.",
+   "provisions": [
+    {
+     "sid": "USA-P01",
+     "pinpoint": "33 U.S.C. 1344(a)",
+     "quote": "The Secretary may issue permits, after notice and opportunity for public hearings",
+     "point": "Requires public notice and hearing opportunity for dredged-or-fill permits."
+    },
+    {
+     "sid": "USA-P09",
+     "pinpoint": "30 CFR 583.310(b)",
+     "quote": "BOEM will coordinate with relevant Federal agencies, State, and local governments and any potentially affected federally recognized Indian tribes or Alaska Native Corporations",
+     "point": "Requires coordination with governments and affected tribes on offshore sand."
+    },
+    {
+     "sid": "USA-P15",
+     "pinpoint": "Cal. Pub. Res. Code 2774(a)",
+     "quote": "The ordinances shall establish procedures requiring at least one public hearing",
+     "point": "Requires at least one public hearing on California mining permits."
+    },
+    {
+     "sid": "USA-P16",
+     "pinpoint": "Cal. Pub. Res. Code 30006",
+     "quote": "the public has a right to fully participate in decisions affecting coastal planning, conservation and development",
+     "point": "Declares a public right to take part in coastal decisions."
+    },
+    {
+     "sid": "USA-P18",
+     "pinpoint": "ORS 196.825(1)(b)",
+     "quote": "unreasonably interfere with the paramount policy of this state to preserve the use of its waters for navigation, fishing and public recreation.",
+     "point": "Makes Oregon permits protect public use of waters for fishing and recreation."
+    }
+   ],
+   "gaps": [
+    "Tribal consultation rules for Corps permits and Oregon permits were not read."
+   ]
+  },
+  "alternatives": {
+   "status": "partial",
+   "summary": "No federal, California or Oregon provision read promotes manufactured sand or recycled aggregate as substitutes for river or marine sand. What exists concerns reuse of sediment: the Coastal Act says dredge spoils suitable for beach replenishment should go to beaches or longshore currents, and that sediment removed from flood control works may be placed on the shoreline; Oregon waives royalties on stream material used to maintain public beaches.",
+   "provisions": [
+    {
+     "sid": "USA-P16",
+     "pinpoint": "Cal. Pub. Res. Code 30233(b)",
+     "quote": "Dredge spoils suitable for beach replenishment should be transported for these purposes to appropriate beaches or into suitable longshore current systems.",
+     "point": "Directs suitable dredge spoils to beach replenishment."
+    },
+    {
+     "sid": "USA-P16",
+     "pinpoint": "Cal. Pub. Res. Code 30233(d)",
+     "quote": "the material removed from these facilities may be placed at appropriate points on the shoreline",
+     "point": "Allows sediment from flood control works to be returned to the shoreline."
+    },
+    {
+     "sid": "USA-P19",
+     "pinpoint": "ORS 274.550(1)(d)",
+     "quote": "Used for the maintenance of public beaches; or",
+     "point": "Exempts material used to maintain public beaches from royalties."
+    }
+   ],
+   "gaps": [
+    "Federal and state procurement rules on recycled aggregate (for example state transport department specifications) were not read."
+   ]
+  }
+ }
+}
