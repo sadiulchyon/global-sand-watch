@@ -1,10 +1,10 @@
 # Global record schema (global-v1)
 
-Every record in `public/data/archive.json` has this shape. Member watches (Bangladesh, Mekong) are mapped into it by adapters in `scripts/adapters.mjs`. Hosted regions (Kenya, Rwanda) and the research-literature layer store their records directly in this shape in `watches/<id>/archive.json` as `{"schemaVersion": 1, "updated": "YYYY-MM-DD", "records": [...], "sources": [...], "runs": [...]}`.
+Every record in `public/data/archive.json` has this shape. Every collection (countries, the Bangladesh and Mekong collections, and the research-literature layer) stores its records directly in this shape in `watches/<id>/archive.json` as `{"schemaVersion": 1, "updated": "YYYY-MM-DD", "records": [...], "sources": [...], "runs": [...]}`.
 
 | Field | Type | Notes |
 |---|---|---|
-| `gid` | string | Set by the aggregator: `<watch>:<sourceId>`. Not needed in member archives. |
+| `gid` | string | Set by the aggregator: `<watch>:<sourceId>`. Not stored in `watches/<id>/archive.json`. |
 | `watch` | string | Set by the aggregator. |
 | `sourceId` / `id` | string | Record ID within its watch or region, stable forever (`BSW-…`, `MSW-…`, `KSW-…`, `RSW-…`, `LIT-…`). Hosted archives use `id`. |
 | `title` | string | Headline in the original language, as published. |
@@ -24,12 +24,12 @@ Every record in `public/data/archive.json` has this shape. Member watches (Bangl
 | `topics` | string[] | The watch's own topic labels. |
 | `themes` | string[] | Set by the aggregator from `topics`, `materials` and the English title. |
 | `summary` | string | English summary following the Bangladesh Sand Watch editorial policy (place, figures, attribution). |
-| `hasLocalSummary` | boolean | A local-language summary exists on the member site. |
+| `hasLocalSummary` | boolean | Legacy field; always false for records kept here. |
 | `limitations` | string | Source limits, allegations, translation status, assumptions. |
 | `url`, `doi` | string | Original source link; DOI without the `https://doi.org/` prefix. |
-| `review` | string | `Accepted by member watch`, `Member review pending`, or for hosted regions `Owner review pending` / `Accepted`. |
+| `review` | string | `Owner review pending` or `Accepted`. |
 | `reviewDetail` | string | How it was reviewed. |
-| `collectedAt` | `YYYY-MM-DD` | When the member watch collected it. |
+| `collectedAt` | `YYYY-MM-DD` | When the record was collected. |
 | `alsoIn` | string[] | Set by the aggregator when another collection files the same URL or DOI. |
 | `regions` | string[] | Set by the aggregator: world region(s) of the record's basins (South Asia, Southeast Asia, East Asia, West & Central Asia, Africa, Europe, Americas, Oceania). Empty for global-scope records. |
 | `layer` | string | Set by the aggregator: `Watch records` or `Research literature`. |

@@ -1,13 +1,12 @@
-// Pull every live member watch's public archive and rebuild public/data/archive.json.
+// Rebuild public/data/archive.json from the archives kept in this repository.
 //
-//   node scripts/sync.mjs                 fetch from each watch's archiveUrl
-//   node scripts/sync.mjs --from DIR      read DIR/<watch-id>.json for member watches (offline / testing)
+//   node scripts/sync.mjs
 //
-// Hosted regions and layers (watches with archivePath: Kenya, Rwanda, the research literature) are always
-// read from this repository.
+// Every watch (countries, basins and the research literature) is read from its archivePath under watches/.
+// Nothing is fetched from other sites.
 //
-// If one watch cannot be fetched or parsed, its records from the previous global archive
-// are kept and the watch is marked stale, so a single outage never empties the archive.
+// If one archive cannot be parsed, its records from the previous global archive
+// are kept and the watch is marked stale, so a single bad file never empties the archive.
 import {createHash} from 'node:crypto';
 import {existsSync, readFileSync, writeFileSync, mkdirSync} from 'node:fs';
 import path from 'node:path';
@@ -18,25 +17,12 @@ import {worldRegion} from '../public/core.js';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const registry = JSON.parse(readFileSync(path.join(root, 'public/watches.json'), 'utf8'));
 const outFile = path.join(root, 'public/data/archive.json');
-const fromIndex = process.argv.indexOf('--from');
-const fromDir = fromIndex > -1 ? path.resolve(process.argv[fromIndex + 1]) : null;
 const previous = existsSync(outFile) ? JSON.parse(readFileSync(outFile, 'utf8')) : {records: [], watches: []};
 
-async function load(watch) {
-  if (watch.archivePath) {
-    // Hosted region: its archive lives in this repository.
-    const file = path.join(root, watch.archivePath);
-    return {body: readFileSync(file), origin: watch.archivePath};
-  }
-  if (fromDir) {
-    const file = path.join(fromDir, `${watch.id}.json`);
-    const body = readFileSync(file);
-    return {body, origin: file};
-  }
-  const url = `${watch.archiveUrl}?t=${Date.now()}`;
-  const response = await fetch(url, {headers: {'User-Agent': 'global-sand-watch-sync', Accept: 'application/json'}});
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  return {body: Buffer.from(await response.arrayBuffer()), origin: watch.archiveUrl};
+function load(watch) {
+  if (!watch.archivePath) throw new Error('no archivePath');
+  const file = path.join(root, watch.archivePath);
+  return {body: readFileSync(file), origin: watch.archivePath};
 }
 
 function canonicalUrl(value) {
@@ -54,10 +40,9 @@ const records = [];
 const watchStatus = [];
 for (const watch of registry.watches) {
   const base = {id: watch.id, status: watch.status, records: 0};
-  const hosted = Boolean(watch.archivePath);
-  if (!hosted && (watch.status !== 'live' || !watch.archiveUrl)) { watchStatus.push(base); continue; }
+  if (!watch.archivePath) { watchStatus.push(base); continue; }
   try {
-    const {body, origin} = await load(watch);
+    const {body, origin} = load(watch);
     const archive = JSON.parse(body.toString('utf8'));
     const {records: adapted, excluded} = adapt(archive, watch);
     records.push(...adapted);

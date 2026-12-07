@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "note": "Registry of watches and river basins. Member watches (Bangladesh, Mekong) are independent archives with their own collector, policy and site; Global Sand Watch reads their published archive.json and never edits their records. Hosted regions (Kenya, Rwanda, and later others) are collected, reviewed and published by Global Sand Watch itself from watches/<id>/archive.json.",
+  "note": "Registry of watches and river basins. Every watch is hosted: Global Sand Watch collects, reviews and publishes it from watches/<id>/archive.json. Bangladesh and Mekong records were copied in on 7 December 2026 and are kept here from then on.",
   "watches": [
     {
       "id": "bangladesh",
-      "name": "Bangladesh Sand Watch",
+      "name": "Bangladesh",
       "prefix": "BSW",
       "status": "live",
-      "adapter": "bangladesh-v1",
+      "adapter": "global-v1",
       "countries": [
         "Bangladesh"
       ],
@@ -20,20 +20,19 @@
         "Bangla",
         "English"
       ],
-      "archiveUrl": "https://sadiulchyon.github.io/bangladesh-sand-watch/data/archive.json",
-      "siteUrl": "https://sadiulchyon.github.io/bangladesh-sand-watch/",
-      "repositoryUrl": "https://github.com/sadiulchyon/bangladesh-sand-watch",
-      "includeDecisions": [
-        "Accept"
-      ],
-      "collection": "Daily GitHub Actions collector with source-body reading and second-pass model editorial review (since 11 Nov 2026); earlier scheduled-chat and manual batches."
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collection": "Hosted by Global Sand Watch. 1044 records copied into this repository on 7 December 2026; the archive no longer reads from any other site.",
+      "hosted": true,
+      "archivePath": "watches/bangladesh/archive.json"
     },
     {
       "id": "mekong",
-      "name": "Mekong Sand Watch",
+      "name": "Mekong",
       "prefix": "MSW",
       "status": "live",
-      "adapter": "mekong-v1",
+      "adapter": "global-v1",
       "countries": [
         "China",
         "Myanmar",
@@ -54,10 +53,12 @@
         "Thai",
         "Chinese"
       ],
-      "archiveUrl": "https://sadiulchyon.github.io/mekong-sand-watch/data/archive.json",
-      "siteUrl": "https://sadiulchyon.github.io/mekong-sand-watch/",
-      "repositoryUrl": "https://github.com/sadiulchyon/mekong-sand-watch",
-      "collection": "Daily GitHub Actions collector in five languages plus reviewed manual import batches. Many imported summaries and translations still await owner and native-language review."
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collection": "Hosted by Global Sand Watch. 1366 records copied into this repository on 7 December 2026; the archive no longer reads from any other site. Many Mekong summaries and translations await owner and native-language review.",
+      "hosted": true,
+      "archivePath": "watches/mekong/archive.json"
     },
     {
       "id": "kenya",
@@ -3932,7 +3933,7 @@
         89.5,
         24.4
       ],
-      "note": "Bangladesh is covered by its member watch; India and Nepal by collections hosted here. Bhutan and the Tibetan upper Brahmaputra have no coverage yet."
+      "note": "Bangladesh, India and Nepal are covered by collections hosted here. Bhutan and the Tibetan upper Brahmaputra have no coverage yet."
     },
     {
       "id": "se-bangladesh-hill-rivers",

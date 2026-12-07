@@ -1,44 +1,41 @@
 # Global Sand Watch
 
-One searchable archive of source-backed evidence on river sand extraction, by river basin and country. It combines independent member watches, countries that Global Sand Watch collects itself, and a worldwide layer of research studies.
+One searchable archive of source-backed evidence on river sand extraction, by river basin and country. Every record is kept in this repository: country and basin collections that Global Sand Watch builds itself, and a worldwide layer of research studies.
 
 Live site: https://sadiulchyon.github.io/global-sand-watch/
 
 | Source | Basin(s) | How it gets here |
 |---|---|---|
-| [Bangladesh Sand Watch](https://sadiulchyon.github.io/bangladesh-sand-watch/) | Ganges–Brahmaputra–Meghna; SE Bangladesh hill rivers | Member watch, synced daily |
-| [Mekong Sand Watch](https://sadiulchyon.github.io/mekong-sand-watch/) | Mekong | Member watch, synced daily |
+| **Bangladesh** | Ganges–Brahmaputra–Meghna; SE Bangladesh hill rivers | Hosted here: [data](watches/bangladesh/archive.json) (copied in on 7 December 2026) |
+| **Mekong** | Mekong | Hosted here: [data](watches/mekong/archive.json) (copied in on 7 December 2026) |
 | **Kenya** | Athi, Tana, Lake Victoria (KE), Rift Valley, Ewaso Ng'iro North, national | Hosted here: [plan](watches/kenya/collection-plan.json), [data](watches/kenya/archive.json), daily collector |
 | **Rwanda** | Nile and Congo headwaters, national | Hosted here: [plan](watches/rwanda/collection-plan.json), [data](watches/rwanda/archive.json), daily collector |
-| **Other hosted countries** (India, China, Viet Nam, the Philippines, Indonesia, Malaysia, Singapore, Taiwan, Nepal, Sri Lanka, Pakistan, the United States, Canada, Brazil, Italy, Spain, Portugal, Greece, Nigeria, Ghana, South Africa, Uganda, Tanzania, Cabo Verde, Argentina, Chile, Colombia, Ecuador, Peru, Mexico, Guatemala, Costa Rica, Jamaica, Morocco, Algeria, Mali, Benin, Cameroon, Myanmar, Thailand, and more as they are added) | Their river basins and coasts; see `public/watches.json`. Where a member watch covers part of a country (China, Viet Nam, Myanmar, Thailand), the hosted collection covers the rest | Hosted here under `watches/<country>/`: seed collections built with [tools/press](tools/press/) |
+| **Other hosted countries** (India, China, Viet Nam, the Philippines, Indonesia, Malaysia, Singapore, Taiwan, Nepal, Sri Lanka, Pakistan, the United States, Canada, Brazil, Italy, Spain, Portugal, Greece, Nigeria, Ghana, South Africa, Uganda, Tanzania, Cabo Verde, Argentina, Chile, Colombia, Ecuador, Peru, Mexico, Guatemala, Costa Rica, Jamaica, Morocco, Algeria, Mali, Benin, Cameroon, Myanmar, Thailand, and more as they are added) | Their river basins and coasts; see `public/watches.json`. Where the Mekong collection covers part of a country (China, Viet Nam, Myanmar, Thailand), the country collection covers the rest | Hosted here under `watches/<country>/`: seed collections built with [tools/press](tools/press/) |
 | **Research literature** | River basins and countries worldwide | Hosted here: [data](watches/literature/archive.json), built with [tools/literature](tools/literature/) (run by hand, not by a workflow) |
 
-Member watches stay independent: each keeps its own collector, editorial policy, secrets, site and repository, and Global Sand Watch only reads their published `data/archive.json`. Hosted regions live entirely in this repository under `watches/<country>/`.
+Global Sand Watch reads nothing from other sites. Every collection lives in this repository under `watches/<id>/`.
 
 ## Run locally
 
 Node 22+; the site needs no packages.
 
 ```sh
-node scripts/sync.mjs     # member archives + hosted regions -> public/data/archive.json
+node scripts/sync.mjs     # watches/*/archive.json -> public/data/archive.json
 node scripts/check.mjs    # validate registry, archives, adapters, collector helpers
 node scripts/serve.mjs    # http://127.0.0.1:4173/
 node scripts/build-pages.mjs   # static site in _site/
 ```
-
-`node scripts/sync.mjs --from DIR` reads member archives from `DIR/<watch-id>.json` instead of fetching. Hosted regions are always read from `watches/<id>/archive.json`.
 
 The site (`public/`) is a single page with five views, each with its own address: home (`#/`), map (`#/map?basin=mekong`), archive (`#/archive?q=padma&sort=oldest`, every filter in the address), insights (`#/insights`) and method (`#/method`). Any view opens a record with `record=<global ID>`. Addresses of the earlier one-page site (`?q=…`, `?record=…`, `#method` and the like) still open the right view. `app.js` draws the views, `map.js` the world map, and `core.js` holds the filtering and export helpers shared with `scripts/check.mjs`.
 
 ## How it works
 
 - `public/watches.json` is the registry of watches, hosted regions and basins (countries, coverage, map pins, notes).
-- `scripts/adapters.mjs` maps each member watch's schema to the [global record schema](docs/record-schema.md). Summaries, dates, figures and review decisions are copied unchanged. It also adds:
+- `scripts/adapters.mjs` normalises each archive to the [global record schema](docs/record-schema.md). Summaries, dates, figures and review decisions are copied unchanged. It also adds:
   - river-name normalisation for facets (e.g. `Padma River` → `Padma`, `sông Hậu` → `Hau / Bassac`);
   - a small, rule-based **theme** index (12 themes) so basins can be compared;
-  - a heuristic basin split for Bangladesh: Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali records go to the SE hill-rivers basin, the rest to GBM.
-- Bangladesh records are included only when accepted by that watch. Mekong and Kenya records show their review status (mostly pending owner review) on every record.
-- If a member watch cannot be fetched, its previous records are kept and it is marked stale.
+- Bangladesh records are all accepted. Mekong and the other countries' records show their review status (mostly pending owner review) on every record. Bangladesh records in the Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali systems are filed under the SE hill-rivers basin.
+- If an archive cannot be parsed, its previous records are kept and it is marked stale.
 - Every record gets its world region(s) from its basins (`regions`); the site compares watch records by world region, with the research layer as its own group.
 - The same source filed by two collections (same URL or same DOI) is kept in both and linked with `alsoIn`.
 - It adds three rule-based indices so collections can be compared: themes, the stages and impact domains of the review below, and UNEP's ten recommendations (see [Evidence lenses](#evidence-lenses)).
@@ -102,12 +99,11 @@ The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `UNEP_RECOMMENDATI
 
 ## Deployment
 
-`.github/workflows/pages.yml` runs daily at 17:30 UTC (after the Bangladesh 14:40, Mekong 15:40 and Kenya 16:20 collectors), on manual dispatch, and on push. Every run syncs, checks, commits changed data, builds and deploys to GitHub Pages. Settings → Pages → Source is set to **GitHub Actions**.
+`.github/workflows/pages.yml` runs on push and on manual dispatch. Every run rebuilds the archive from this repository, checks it, builds and deploys to GitHub Pages. Settings → Pages → Source is set to **GitHub Actions**.
 
-## Adding a country or watch
+## Adding a country
 
 - **New country (hosted):** add it to `tools/press/regions.py` (with any new basins), collect candidate records with the brief in `tools/press/brief.md`, verify them and run `tools/press/import_press.py`. The script creates `watches/<id>/` and the registry entries.
-- **Existing independent watch:** add it with its public `archiveUrl` and an adapter in `scripts/adapters.mjs`.
 
 ## Map data
 

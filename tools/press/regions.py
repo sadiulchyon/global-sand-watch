@@ -2,7 +2,7 @@
 # One entry per country; import_press.py turns an entry into watches/<id>/ (plan, collector config, archive)
 # and into the registry (public/watches.json). Kenya and Rwanda were set up by hand before this file existed.
 #
-# A basin id may be one the registry already has (a member watch's basin, or a basin of the research layer,
+# A basin id may be one the registry already has (for example gbm or mekong, or a basin of the research layer,
 # which is then shared by press records and studies) or a new one defined in BASINS below.
 #
 # "sources" lists outlets to read. Publishers whose robots.txt closes their pages to Claude-User (verify.py checks
@@ -171,7 +171,7 @@ BASINS = [
 
 # Text added to an existing registry basin's note once a hosted country reports on it.
 BASIN_NOTES = {
- 'gbm': 'Bangladesh is covered by its member watch; India and Nepal by collections hosted here. Bhutan and the Tibetan upper Brahmaputra have no coverage yet.',
+ 'gbm': 'Bangladesh, India and Nepal are covered by collections hosted here. Bhutan and the Tibetan upper Brahmaputra have no coverage yet.',
 }
 
 SCOPE = ('Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, '
@@ -180,7 +180,7 @@ SCOPE = ('Extraction of sand and gravel for construction, fill or land reclamati
          'and navigation dredging whose sand is not sold or used.')
 
 def region(name, prefix, world, basins, national, admin_label, admin=(), remap=None, rule='', languages=('English',), sources=(), terms=None, label=None):
-    # label: the collection's display name when a member watch already covers part of the country
+    # label: the collection's display name when another collection (such as Mekong) already covers part of the country
     return dict(name=name, label=label or name, prefix=prefix, world=world, basins=list(basins), national=national, adminLabel=admin_label, admin=list(admin),
                 remap=remap or {}, basinRule=rule, languages=list(languages), sources=list(sources), terms=terms or {})
 

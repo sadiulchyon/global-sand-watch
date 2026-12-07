@@ -1,5 +1,5 @@
 // Pure helpers shared by the browser app and scripts/check.mjs.
-// Search normalisation, filtering, sorting and CSV escaping follow the member watches' utilities.
+// Search normalisation, filtering, sorting and CSV escaping.
 
 export function normalize(value) {
   return String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase()
@@ -114,7 +114,7 @@ export const CSV_COLUMNS = [
   ['Date precision', r => r.date ? r.datePrecision || 'day' : ''], ['Date kind', r => r.dateKind], ['Language', r => r.language], ['Themes (derived)', r => r.themes.join('; ')],
   ['Stages', r => (r.stages || []).join('; ')], ['Impact domains', r => (r.domains || []).join('; ')], ['Stage and domain coding', r => r.frameworkSource || ''],
   ['UNEP recommendations (derived)', r => (r.unep || []).join('; ')], ['Reported extraction', r => r.reported?.amount || ''], ['Listed in', r => (r.evidenceBase || []).join('; ')],
-  ['Topics (member)', r => r.topics.join('; ')], ['Materials', r => r.materials.join('; ')],
+  ['Topics', r => r.topics.join('; ')], ['Materials', r => r.materials.join('; ')],
   ['English summary', r => r.summary], ['Limitations', r => r.limitations],
   ['Review status', r => r.review], ['URL', r => r.url], ['DOI', r => r.doi]
 ];

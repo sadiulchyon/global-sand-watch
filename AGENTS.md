@@ -10,7 +10,7 @@ Three kinds of source feed it:
 
 | Kind | Where it lives | How it changes |
 |---|---|---|
-| Member watches (Bangladesh, Mekong) | their own repositories; only their published `data/archive.json` is read | daily sync |
+| Bangladesh and Mekong | `watches/bangladesh/`, `watches/mekong/` (copied in on 7 December 2026; nothing is read from other sites) | by hand, like hosted countries |
 | Hosted countries (Kenya, Rwanda and 40 others) | `watches/<country>/` in this repository | seed collections run by hand with AI agents; a daily collector exists for some |
 | Research literature | `watches/literature/` | rebuilt by hand with `tools/literature/` |
 
@@ -60,8 +60,8 @@ Re-running the importer on all earlier batches is safe: it skips addresses alrea
 
 ## Repository habits
 
-- Hosted countries live inside this repository. Do not create separate per-country repositories or sites, and do not change the member watches' repositories from work here.
-- Pull before importing or auditing. A daily bot commits `Sync member watches`, and more than one person or agent may push.
+- Every collection lives inside this repository. Do not create separate per-country repositories or sites. Global Sand Watch is independent of the separate Bangladesh and Mekong Sand Watch repositories: do not read from them or change them from work here (owner, 7 December 2026).
+- Pull before importing or auditing. More than one person or agent may push.
 - If a rebase conflicts only in `public/data/archive.json`, take either side, run sync and check, and commit the rebuilt file.
 - Pushing to `main` deploys. Confirm the live `data/archive.json` record count afterwards.
 - Never commit credentials, personal data or local notes.

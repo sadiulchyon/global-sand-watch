@@ -1,16 +1,9 @@
-// Adapters convert each member watch's published archive into the shared global record shape.
-// They only reshape and label fields. Summaries, dates, figures and editorial decisions are
-// copied from the member archive unchanged; nothing is re-written or re-verified here.
+// The adapter normalises each archive kept in this repository into the shared global record shape.
+// It only reshapes and labels fields. Summaries, dates, figures and editorial decisions are
+// copied unchanged; nothing is re-written or re-verified here.
 
 export const CATEGORIES = ['News', 'Research', 'Official', 'Opinion', 'Project', 'Context'];
 
-const BD_CATEGORY = {
-  News: 'News', Research: 'Research', Editorial: 'Opinion', Context: 'Context',
-  Lease: 'Official', Law: 'Official', Rules: 'Official', Project: 'Project'
-};
-
-// Rivers of the Chittagong hills and coast that reach the Bay of Bengal outside the GBM system.
-const SE_BD_RIVERS = /\b(karnaphuli|karnafuli|halda|sangu|matamuhuri|bakkhali|naf|maheshkhali|kutubdia)\b/i;
 const NOT_A_RIVER = /^(no (specific )?river|national|multiple rivers|not (stated|named)|none|n\/a|unspecified)/i;
 
 export function splitList(value) {
@@ -133,70 +126,7 @@ function isoDate(value) {
   return /^\d{4}-\d{2}-\d{2}$/.test(String(value ?? '')) ? value : null;
 }
 
-function bangladesh(record, watch) {
-  const riversRaw = splitList(record.river);
-  const rivers = uniq(riversRaw.map(riverFacet).filter(Boolean));
-  const basin = rivers.some(r => SE_BD_RIVERS.test(r)) ? 'se-bangladesh-hill-rivers' : watch.defaultBasin;
-  const limitations = [record.flag, record.notes].filter(Boolean).join(' ');
-  return {
-    title: record.title,
-    titleEn: record.titleEn || (record.language === 'English' ? record.title : ''),
-    publisher: record.source || '',
-    authors: '',
-    category: BD_CATEGORY[record.type] || 'Context',
-    categoryOriginal: record.type,
-    date: isoDate(record.date),
-    dateKind: record.dateKind || '',
-    dateEvidence: record.evidence || '',
-    language: record.language || '',
-    countries: ['Bangladesh'],
-    basins: [basin],
-    location: record.district || '',
-    rivers,
-    materials: uniq(splitList(record.material).map(topicName)),
-    topics: uniq(splitList(record.topics).map(topicName)),
-    summary: record.en || '',
-    hasLocalSummary: Boolean(record.bn),
-    limitations,
-    url: record.url || '',
-    doi: record.documentId && /^10\./.test(record.documentId) ? record.documentId : '',
-    review: record.decision === 'Accept' ? 'Accepted by member watch' : (record.decision || 'Pending'),
-    reviewDetail: record.auto ? `Automated collection (${record.collector || 'collector'}) with second-pass editorial review` : 'Owner-accepted record',
-    collectedAt: record.collectedAt ? String(record.collectedAt).slice(0, 10) : ''
-  };
-}
-
-function mekong(record, watch) {
-  const reviewPending = /pending|awaiting/i.test(record.editorialStatus || '');
-  return {
-    title: record.originalTitle || record.title,
-    titleEn: record.title,
-    publisher: record.publisher || '',
-    authors: record.authors || '',
-    category: CATEGORIES.includes(record.category) ? record.category : 'Context',
-    categoryOriginal: record.category,
-    date: isoDate(record.date),
-    dateKind: record.dateKind || '',
-    dateEvidence: record.dateEvidence || '',
-    language: record.language || '',
-    countries: splitList(record.countries),
-    basins: [watch.defaultBasin],
-    location: record.location || '',
-    rivers: uniq(splitList(record.rivers).map(riverFacet).filter(Boolean)),
-    materials: ['Sand'],
-    topics: uniq(splitList(record.topics).map(topicName)),
-    summary: record.summary || '',
-    hasLocalSummary: false,
-    limitations: record.limitations || '',
-    url: record.url || '',
-    doi: record.doi || '',
-    review: reviewPending ? 'Member review pending' : 'Accepted by member watch',
-    reviewDetail: record.editorialStatus || '',
-    collectedAt: record.retrievedAt || ''
-  };
-}
-
-// Hosted regions (Kenya, Rwanda) and the research-literature layer are written directly in the global schema;
+// Every archive (countries, basins and the research-literature layer) is written directly in the global schema;
 // this only normalises lists.
 function globalV1(record, watch) {
   const {id, decision, figureQuotes, ...rest} = record;
@@ -212,7 +142,7 @@ function globalV1(record, watch) {
   };
 }
 
-const ADAPTERS = {'bangladesh-v1': bangladesh, 'mekong-v1': mekong, 'global-v1': globalV1};
+const ADAPTERS = {'global-v1': globalV1};
 
 export function adapt(archive, watch) {
   const fn = ADAPTERS[watch.adapter];

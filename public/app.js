@@ -128,7 +128,8 @@ function themeShares(records) {
   for (const r of records) for (const t of r.themes) counts.set(t, (counts.get(t) || 0) + 1);
   return [...counts.entries()].sort((a, b) => b[1] - a[1]);
 }
-const planUrl = w => `${REPO}/blob/main/${w.collectionPlan}`;
+const planUrl = w => `${REPO}/blob/main/${w.collectionPlan || w.archivePath}`;
+const planLabel = w => w.collectionPlan ? 'collection plan' : 'data';
 
 // What the archive holds for a selected country or basin.
 function selection(sel, layer) {
@@ -158,9 +159,8 @@ function basinCard(b, recs, studies, hidden) {
   const top = themeShares(recs).slice(0, 3).map(([t]) => `<li>${esc(t)}</li>`).join('');
   const years = recs.map(r => r.date?.slice(0, 4)).filter(Boolean).sort();
   const missing = b.countries.filter(c => !b.covered.includes(c));
-  const members = watches.filter(w => !w.hosted), hosted = watches.filter(w => w.hosted);
-  const links = [...members.map(w => w.siteUrl ? `<a href="${esc(w.siteUrl)}">${esc(w.name)}</a>` : `<a href="${esc(planUrl(w))}">${esc(w.name)} plan</a>`),
-    ...(hosted.length ? [`<span class="hosted">Hosted here</span> · ${hosted.map(w => `<a href="${esc(planUrl(w))}">${esc(hosted.length > 1 ? w.name + ' plan' : 'collection plan')}</a>`).join(' · ')}`] : [])].join(' · ');
+  const hosted = watches.filter(w => w.hosted);
+  const links = hosted.length ? `<span class="hosted">Hosted here</span> · ${hosted.map(w => `<a href="${esc(planUrl(w))}">${esc(hosted.length > 1 ? `${w.name} ${planLabel(w) === 'data' ? 'data' : 'plan'}` : planLabel(w))}</a>`).join(' · ')}` : '';
   return `<article class="basin${live ? '' : ' planned'}"${hidden ? ' hidden' : ''}>
     <header><span class="chip">${live ? 'Live' : 'In preparation'}</span><span class="region">${esc(b.region)}</span></header>
     <h4>${esc(b.name)}</h4>
@@ -207,8 +207,8 @@ function basinsHtml() {
       <ul>${list.sort((a, b) => b[1] - a[1]).map(([b, n]) => `<li><a href="${href('/archive', {basin: b.id})}" title="${esc(b.note)}">${esc(b.name)}</a><span>${fmt(n)}</span></li>`).join('')}</ul>
     </section>`).join('');
   return `<section class="basins wrap" id="basins">
-    <div class="sec-head" data-reveal><div><p class="eyebrow">Basins</p><h2>Basins, member watches and hosted countries</h2>
-      <p class="sec-note">Bangladesh and the Mekong come from independent member watches. Every other country is collected and published here by Global Sand Watch itself, starting from the countries that the research literature and UNEP's reports point to. Basins are grouped by world region, busiest first.</p></div></div>
+    <div class="sec-head" data-reveal><div><p class="eyebrow">Basins</p><h2>Basins and countries</h2>
+      <p class="sec-note">Every country and basin is collected and published here by Global Sand Watch, starting from the countries that the research literature and UNEP's reports point to. Basins are grouped by world region, busiest first.</p></div></div>
     <div id="basin-grid">${regions}</div>
     <div class="sec-head sub" data-reveal><div><h3 class="h-sub">Research coverage beyond the watches</h3>
       <p class="sec-note">Basins and countries where the research literature documents river sand and gravel mining. Most have no watch following the press and official record yet. Numbers count studies.</p></div></div>
@@ -351,7 +351,7 @@ function archivePage(params) {
         <span class="rec-place">${esc(where)}</span>
         ${r.layer === RESEARCH && r.stages?.length ? `<span class="tags">${r.stages.map(t => `<i>${esc(t)}</i>`).join('')}${(r.domains || []).map(t => `<i class="dom">${esc(t)}</i>`).join('')}</span>` : ''}
         <span class="rec-sum">${esc(clip(r.summary, 240))}</span>
-        ${r.review !== 'Accepted by member watch' ? `<span class="flag">${esc(r.review)}</span>` : ''}
+        ${r.review !== 'Accepted' ? `<span class="flag">${esc(r.review)}</span>` : ''}
       </button></li>`;
     }).join('') || '<li class="empty">No records match. Try clearing a filter.</li>';
     $('#more', view).hidden = list.length <= shown;
@@ -473,7 +473,7 @@ function insightsPage() {
       <p class="sec-note">Countries with the most research studies and no watch collecting press and official records. These are candidates for the next watches.</p>
       <div class="gaps" id="lens-gaps">${gapHtml}</div></section>
     <section class="block" id="compare" data-reveal><h2>Compare what each region records</h2>
-      <p class="sec-note">Share of each region's watch records, and of the research layer, touching a theme. Themes are derived by rule from member topics and English titles, so a record can carry several. Differences partly reflect each collection's sources and history: watches follow the press and official record, while the research layer holds studies.</p>
+      <p class="sec-note">Share of each region's watch records, and of the research layer, touching a theme. Themes are derived by rule from record topics and English titles, so a record can carry several. Differences partly reflect each collection's sources and history: watches follow the press and official record, while the research layer holds studies.</p>
       <div class="compare" id="compare-themes">${compare}</div></section>
     <section class="block" id="timeline" data-reveal><h2>Records by source year</h2>
       <p class="sec-note">Every record with a known date, by the year its source was published. Select a year to open its records.</p>
@@ -510,12 +510,11 @@ function volumes(country = '', all = false) {
 /* ---------- method ---------- */
 function methodPage() {
   view.replaceChildren($('#tpl-method').content.cloneNode(true));
-  const members = state.registry.watches.filter(w => !w.hosted), hosted = state.registry.watches.filter(w => w.hosted && w.kind !== 'literature');
+  const hosted = state.registry.watches.filter(w => w.hosted && w.kind !== 'literature');
   const lit = state.registry.watches.find(w => w.kind === 'literature');
   const r = state.records, shared = state.archive.crossWatchDuplicates;
-  $('#live-counts', view).textContent = `The archive holds ${fmt(r.length)} records, ${fmt(r.filter(x => x.category === 'Research').length)} of them research studies, from ${members.length} member watches, ${hosted.length} hosted countries and the research literature. It was last updated on ${dateLabel({date: state.archive.updated})}.${shared ? ` ${fmt(shared)} sources are filed by more than one collection and counted in each.` : ''}`;
-  $('#member-links', view).innerHTML = 'Member watches: ' + members.map(w => `<a href="${esc(w.siteUrl)}">${esc(w.name)}</a> (<a href="${esc(w.repositoryUrl)}">repository</a>)`).join(' · ') +
-    '<br>Hosted here: ' + hosted.map(w => `${esc(w.name)} (<a href="${esc(planUrl(w))}">collection plan</a>, <a href="${REPO}/blob/main/${esc(w.archivePath)}">data</a>)`).join(' · ') +
+  $('#live-counts', view).textContent = `The archive holds ${fmt(r.length)} records, ${fmt(r.filter(x => x.category === 'Research').length)} of them research studies, from ${hosted.length} country and basin collections and the research literature. It was last updated on ${dateLabel({date: state.archive.updated})}.${shared ? ` ${fmt(shared)} sources are filed by more than one collection and counted in each.` : ''}`;
+  $('#collection-links', view).innerHTML = 'Collections: ' + hosted.map(w => `${esc(w.name)} (${w.collectionPlan ? `<a href="${esc(planUrl(w))}">collection plan</a>, ` : ''}<a href="${REPO}/blob/main/${esc(w.archivePath)}">data</a>)`).join(' · ') +
     (lit ? ` · ${esc(lit.name)} (<a href="${REPO}/blob/main/${esc(lit.archivePath)}">data</a>, <a href="${REPO}/tree/main/tools/literature">tools</a>)` : '') +
     '<br>Open data: <a href="data/archive.json">archive.json</a> holds every record shown here.';
 }
@@ -546,7 +545,7 @@ function detail(gid) {
   const url = safeUrl(r.url);
   const coding = r.frameworkSource === 'derived' ? 'indexed by rule' : r.frameworkSource === 'review table' ? 'coded in the review table' : r.frameworkSource;
   const rows = [
-    ['Collected by', w?.hosted ? `Global Sand Watch (${esc(w.name)}) · record ${esc(r.sourceId)}` : w?.siteUrl ? `<a href="${esc(w.siteUrl)}">${esc(w.name)}</a> · record ${esc(r.sourceId)}` : esc(r.watch)],
+    ['Collected by', w ? `Global Sand Watch (${esc(w.name)}) · record ${esc(r.sourceId)}` : esc(r.watch)],
     ['Listed in', esc((r.evidenceBase || []).join('; '))],
     ['Counties / districts', esc((r.counties || []).join(', '))],
     [r.category === 'Research' ? 'Journal / publisher' : 'Publisher', esc([r.publisher, r.authors].filter(Boolean).join(' — '))],
@@ -567,7 +566,7 @@ function detail(gid) {
     ['Impact domain', r.domains?.length ? `${esc(r.domains.join(', '))} <span class="how">(${esc(coding)})</span>` : ''],
     ['UNEP recommendations', r.unep?.length ? `${r.unep.map(n => `${n}. ${esc(UNEP[n - 1].label)}`).join('; ')} <span class="how">(indexed by rule)</span>` : ''],
     ['Themes (derived)', esc(r.themes.join(', '))],
-    [r.layer === RESEARCH ? 'Topics' : 'Member topics', esc(r.topics.join(', '))],
+    ['Topics', esc(r.topics.join(', '))],
     ['Review', esc([r.review, r.reviewDetail].filter(Boolean).join(' — '))],
     ['DOI', r.doi ? `<a href="https://doi.org/${esc(encodeURI(r.doi))}">${esc(r.doi)}</a>` : '']
   ].filter(([, v]) => v);
@@ -577,7 +576,6 @@ function detail(gid) {
     <h2 id="d-title">${esc(r.titleEn || r.title)}</h2>
     ${r.titleEn && r.titleEn !== r.title ? `<p class="orig">${esc(r.title)}</p>` : ''}
     <p class="summary">${esc(r.summary)}</p>
-    ${r.hasLocalSummary ? `<p class="hint">A ${esc(r.language === 'English' ? 'Bangla' : r.language)} summary is available on the member watch.</p>` : ''}
     ${r.limitations ? `<div class="limits"><strong>Limitations</strong><p>${esc(r.limitations)}</p></div>` : ''}
     <p class="d-actions">${url ? `<a class="btn-glow" href="${esc(url)}" rel="noopener noreferrer" target="_blank">Read the original source ↗</a>` : '<span class="hint">No original link recorded.</span>'}
       <button type="button" class="btn-line" id="copy-link">Copy link to this record</button></p>

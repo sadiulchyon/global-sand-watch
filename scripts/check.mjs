@@ -26,9 +26,9 @@ for (const w of registry.watches) {
     const hostedArchive = JSON.parse(read(w.archivePath));
     ok(hostedArchive.schemaVersion === 1 && Array.isArray(hostedArchive.records), `${w.id}: hosted archive shape`);
     for (const r of hostedArchive.records) {
-      ok(new RegExp(`^${w.prefix}-\\d{3,}$`).test(r.id), `${w.id}: record id ${r.id}`);
+      ok(new RegExp(`^${w.prefix}-(\\d{3,}|[0-9a-f]{16})$`).test(r.id), `${w.id}: record id ${r.id}`);
       ok(r.countries.every(c => w.countries.includes(c)) && r.basins.every(b => w.basins.includes(b)), `${r.id}: country and basin belong to ${w.id}`);
-      ok(r.date === null ? /unverified/i.test(r.dateKind) : /\S/.test(r.dateEvidence), `${r.id}: date has evidence or is marked unverified`);
+      ok(r.date === null ? /\S/.test(r.dateKind) : /\S/.test(r.dateEvidence), `${r.id}: date has evidence, or says why there is none`);
       ok(typeof r.review === 'string' && r.review && typeof r.summary === 'string' && r.summary.length > 40, `${r.id}: review and summary`);
       if (w.kind === 'literature') {
         ok(Array.isArray(r.evidenceBase) && r.evidenceBase.length, `${r.id}: says where the source was listed`);
@@ -43,7 +43,8 @@ for (const w of registry.watches) {
       const gone = JSON.parse(read(removedPath)), ids = new Set(gone.map(x => x.id)), urls = new Set(gone.map(x => x.url));
       ok(hostedArchive.records.every(r => !ids.has(r.id) && !urls.has(r.url)), `${w.id}: removed records stay removed`);
     }
-  } else if (w.status === 'live') ok(safeUrl(w.archiveUrl) && safeUrl(w.siteUrl), `${w.id}: live watch has archive and site URLs`);
+  } else ok(w.status !== 'live', `${w.id}: a live watch has an archive in this repository`);
+  ok(!w.archiveUrl && !w.siteUrl && !w.repositoryUrl, `${w.id}: reads nothing from other sites`);
   if (w.collectionPlan) {
     ok(existsSync(path.join(root, w.collectionPlan)), `${w.id}: collection plan file exists`);
     const plan = JSON.parse(read(w.collectionPlan));
@@ -83,21 +84,10 @@ for (const w of archive.watches) {
 }
 
 // Adapters on fixtures
-const bdWatch = registry.watches.find(w => w.id === 'bangladesh');
-const bd = adapt({records: [
-  {id: 'BSW-1', type: 'Lease', source: 'X', title: 'বালু', titleEn: 'Sand', date: '2026-01-02', district: 'Chattogram', river: 'Halda River; Karnaphuli', material: 'Sand; soil', topics: 'Lease; illegal extraction', language: 'Bangla', en: 'E', bn: 'B', url: 'https://example.org/a', decision: 'Accept'},
-  {id: 'BSW-2', type: 'News', source: 'Y', title: 'T', date: '', river: 'No river named', material: 'Stone', topics: '', language: 'English', en: 'E', url: 'https://example.org/b', decision: 'Reject'}
-]}, bdWatch);
-ok(bd.records.length === 1 && bd.excluded === 1, 'Bangladesh adapter keeps accepted records only');
-ok(bd.records[0].category === 'Official' && bd.records[0].basins[0] === 'se-bangladesh-hill-rivers', 'Bangladesh lease and SE basin mapping');
-ok(bd.records[0].rivers.join() === 'Halda,Karnaphuli', 'river names are normalised and split');
-ok(bd.records[0].themes.includes('Leasing & licensing') && bd.records[0].themes.includes('Illegal extraction'), 'themes derived');
-const reviewed = adapt({records: [{id: 'BSW-3', type: 'News', title: 'T', river: '', decision: 'Pending'}], reviews: {'BSW-3': {decision: 'Accept'}}}, bdWatch);
-ok(reviewed.records.length === 1, 'shared review decisions override record decisions');
-const mk = adapt({records: [{id: 'MSW-1', title: 'Eng', originalTitle: 'Orig', category: 'News', date: null, countries: ['Viet Nam'], rivers: ['sông Hậu', 'Mekong River'], topics: ['riverbank erosion'], summary: 'S', editorialStatus: 'Pilot — awaiting owner review', url: 'https://example.org/c'}]}, registry.watches.find(w => w.id === 'mekong'));
-ok(mk.records[0].title === 'Orig' && mk.records[0].titleEn === 'Eng', 'Mekong titles: original and English');
-ok(mk.records[0].rivers.join() === 'Hau / Bassac,Mekong', 'Mekong river aliases merge');
-ok(mk.records[0].review === 'Member review pending', 'Mekong pending review is preserved');
+const kept = adapt({records: [{id: 'BSW-001', title: 'T', countries: 'Bangladesh', basins: ['se-bangladesh-hill-rivers'], rivers: 'Halda River; Karnaphuli', materials: 'sand; soil', topics: ['illegal extraction'], date: '2026-01-02', summary: 'S', review: 'Accepted'}]}, registry.watches.find(w => w.id === 'bangladesh'));
+ok(kept.records[0].gid === 'bangladesh:BSW-001' && kept.records[0].basins[0] === 'se-bangladesh-hill-rivers' && kept.records[0].review === 'Accepted', 'global adapter keeps ids, basins and review');
+ok(kept.records[0].rivers.join() === 'Halda,Karnaphuli' && kept.records[0].materials.join() === 'Sand,Soil', 'river and material lists are normalised and split');
+ok(kept.records[0].themes.includes('Illegal extraction'), 'themes derived');
 ok(riverFacet('Not named') === '' && riverFacet('Padma River') === 'Padma', 'river facet cleanup');
 ok(!themesFor('Erosion threatens the river').includes('Violence & intimidation'), 'threatens is not violence');
 ok(!themesFor('Benthic community structure').includes('Livelihoods & community conflict') && themesFor('Community protests dredging').includes('Livelihoods & community conflict'), 'a benthic community is not a human one');
