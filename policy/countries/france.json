@@ -1,0 +1,810 @@
+{
+ "schemaVersion": 1,
+ "country": "France",
+ "watch": "france",
+ "scope": "National law for metropolitan France: Environment Code (Books I, II and V, legislative and regulatory parts), the ICPE nomenclature heading for quarries, the quarry order of 22 September 1994 and the 2017 annual survey order, and the 2025 marine aggregates decree. Also one façade marine aggregates plan (North Atlantic-Western Channel), the ministry quarries page, one DREAL presentation (Centre-Val de Loire) and one parliamentary answer. Legal texts were read as consolidated on INERIS AIDA, because Legifrance refused automated requests (HTTP 403, robots.txt unreadable). The Mining Code itself, regional quarry schemes other than Centre-Val de Loire, water plans (SDAGE) and overseas territories are not covered.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "FRA-P01",
+   "title": "Environment Code, Book V (Prevention of pollution, risks and nuisances), legislative part: consolidated text",
+   "originalTitle": "Code de l'environnement, Livre V : Prévention des pollutions, des risques et des nuisances (Partie législative)",
+   "issuer": "Parliament; INERIS AIDA (consolidated text published by INERIS for the Ministry of Ecological Transition)",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://aida.ineris.fr/reglementation/livre-v-prevention-pollutions-risques-nuisances-partie-legislative",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P02",
+   "title": "Environment Code, Book I (Common provisions), legislative part: consolidated text",
+   "originalTitle": "Code de l'environnement, Livre I : Dispositions communes (Partie législative)",
+   "issuer": "Parliament; INERIS AIDA (consolidated text published by INERIS for the Ministry of Ecological Transition)",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://aida.ineris.fr/reglementation/livre-i-dispositions-communes-partie-legislative",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P03",
+   "title": "Environment Code, Book I (Common provisions), regulatory part: consolidated text (including the annex to article R. 122-2 on environmental assessment)",
+   "originalTitle": "Code de l'environnement, Livre I : Dispositions communes (Partie réglementaire)",
+   "issuer": "Government (decrees); INERIS AIDA (consolidated text published by INERIS for the Ministry of Ecological Transition)",
+   "docType": "Rules",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://aida.ineris.fr/reglementation/livre-i-dispositions-communes-partie-reglementaire",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P04",
+   "title": "Environment Code, Book V, Title I (Classified installations), regulatory part: consolidated text (including articles R. 515-1 ff. on quarry schemes)",
+   "originalTitle": "Code de l'environnement, Livre V, Titre I : Installations Classées pour la Protection de l'Environnement (partie réglementaire)",
+   "issuer": "Government (decrees); INERIS AIDA (consolidated text published by INERIS for the Ministry of Ecological Transition)",
+   "docType": "Rules",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://aida.ineris.fr/reglementation/livre-v-prevention-pollutions-risques-nuisances-titre-i-installations-classees",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P06",
+   "title": "Nomenclature of classified installations, heading 2510: quarrying or other extraction of materials",
+   "originalTitle": "2510. Exploitation de carrière ou autre extraction de matériaux (rubrique de la nomenclature des installations classées)",
+   "issuer": "Government (nomenclature annexed to article R. 511-9 of the Environment Code); INERIS AIDA (consolidated text published by INERIS for the Ministry of Ecological Transition)",
+   "docType": "Rules",
+   "number": "Rubrique 2510",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://aida.ineris.fr/reglementation/2510-exploitation-carriere-autre-extraction-materiaux",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P07",
+   "title": "Ministerial order of 22 September 1994 on quarry operations (consolidated, as last amended by the order of 18 June 2026)",
+   "originalTitle": "Arrêté du 22 septembre 1994 relatif aux exploitations de carrières",
+   "issuer": "Minister of the Environment; INERIS AIDA (consolidated text published by INERIS for the Ministry of Ecological Transition)",
+   "docType": "Rules",
+   "number": "NOR : ENVP9430348A",
+   "jurisdiction": "National",
+   "date": "1994-10-22",
+   "dateKind": "published in the Journal officiel",
+   "dateQuote": "JO n° 246 du 22 octobre 1994",
+   "status": "Amended",
+   "url": "https://aida.ineris.fr/reglementation/arrete-220994-relatif-exploitations-carrieres",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P08",
+   "title": "Ministerial order of 7 July 2017 on the electronic annual survey of quarry activity",
+   "originalTitle": "Arrêté du 07/07/17 portant dématérialisation de l'enquête annuelle sur l'activité des exploitations de carrières",
+   "issuer": "Ministers of Ecological Transition and of Economy; INERIS AIDA (consolidated text published by INERIS for the Ministry of Ecological Transition)",
+   "docType": "Rules",
+   "number": "NOR : TREP1632396A",
+   "jurisdiction": "National",
+   "date": "2017-09-01",
+   "dateKind": "published in the Journal officiel",
+   "dateQuote": "JO n° 204 du 1er septembre 2017",
+   "status": "In force",
+   "url": "https://aida.ineris.fr/reglementation/arrete-070717-portant-dematerialisation-lenquete-annuelle-lactivite-exploitations",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P09",
+   "title": "Decree No. 2025-854 of 27 August 2025 on the exploration and extraction of marine aggregates in the seabed of the public maritime domain, the exclusive economic zone and the continental shelf",
+   "originalTitle": "Décret n° 2025-854 du 27/08/25 relatif à la recherche et à l'exploitation de granulats marins dans les fonds marins du domaine public, de la zone économique exclusive et dans le sol et le sous-sol du plateau continental",
+   "issuer": "President of the Republic (decree in Council of State); INERIS AIDA (consolidated text published by INERIS for the Ministry of Ecological Transition)",
+   "docType": "Rules",
+   "number": "Décret n° 2025-854; NOR : TECL2502617D",
+   "jurisdiction": "National",
+   "date": "2025-08-28",
+   "dateKind": "published in the Journal officiel",
+   "dateQuote": "JO n° 199 du 28 août 2025",
+   "status": "In force",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2025-854-270825-relatif-a-recherche-a-lexploitation-granulats-marins",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P10",
+   "title": "North Atlantic-Western Channel maritime façade strategy, Annex 9: marine aggregates orientation and management document (DOGGM), version after consultations",
+   "originalTitle": "Stratégie de façade maritime, Document stratégique de la façade Nord Atlantique - Manche Ouest, Annexe 9 : document d'orientation et de gestion des granulats marins (DOGGM)",
+   "issuer": "Interregional Directorate of the Sea, North Atlantic-Western Channel (DIRM NAMO)",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "North Atlantic-Western Channel façade (Brittany, Pays de la Loire)",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/IMG/pdf/annexe_9_202511_vpost_consultations_vdef_cle7c63f3.pdf",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P11",
+   "title": "Ministry of Ecological Transition: public policy page on quarries",
+   "originalTitle": "Carrières",
+   "issuer": "Ministère de la Transition écologique",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2016-11-24",
+   "dateKind": "published (updated 4 April 2018)",
+   "dateQuote": "Publié le 24 novembre 2016",
+   "status": "Unknown",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/carrieres",
+   "language": "French"
+  },
+  {
+   "sid": "FRA-P12",
+   "title": "DREAL Centre-Val de Loire: Regional Materials Observatory presentation (objective of reducing aggregate extraction in the major bed)",
+   "originalTitle": "Observatoire Régional des Matériaux",
+   "issuer": "Direction régionale de l'Environnement, de l'Aménagement et du Logement (DREAL) Centre-Val de Loire",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "Centre-Val de Loire",
+   "date": "2025-03-27",
+   "dateKind": "meeting date on the slides",
+   "dateQuote": "27 MARS 2025",
+   "status": "Unknown",
+   "url": "https://www.centre-val-de-loire.developpement-durable.gouv.fr/IMG/pdf/presentation_orm_2025.pdf",
+   "language": "French",
+   "recordId": "france:FRA-008"
+  },
+  {
+   "sid": "FRA-P13",
+   "title": "National Assembly written question No. 97036 on sea-sand extraction, with the government's answer",
+   "originalTitle": "Question écrite n° 97036",
+   "issuer": "Assemblée nationale; answer by the Ministry of Environment, Energy and the Sea",
+   "docType": "Report",
+   "number": "Question écrite n° 97036 (14th legislature)",
+   "jurisdiction": "National",
+   "date": "2016-09-27",
+   "dateKind": "answer published in the Journal officiel",
+   "dateQuote": "27 septembre 2016",
+   "status": "Unknown",
+   "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE97036.pdf",
+   "language": "French",
+   "recordId": "france:FRA-004"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "partial",
+   "summary": "Land-based quarries, including alluvial sand and gravel pits, are classified installations for environmental protection (ICPE) under Book V, Title I of the Environment Code. The Code applies that title to quarries as defined in the Mining Code, and the ICPE nomenclature lists quarrying under heading 2510, with ordinary quarries in the authorisation regime; the ministry notes that quarries have been under ICPE law since the 1993 quarries act. Marine aggregates are \"quarry substances\" under the Mining Code, but at sea they are subject to the legal regime of mines, under a dedicated decree that replaced the earlier marine extraction decree. Who owns sand on land and on the seabed was not established from a text read.",
+   "provisions": [
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 511-1, last paragraph",
+     "quote": "Les dispositions du présent titre sont également applicables aux exploitations de carrières au sens « des articles L. 100-2 et L. 311-1 du code minier",
+     "translation": "The provisions of this title also apply to quarry operations within the meaning of articles L. 100-2 and L. 311-1 of the Mining Code (machine-assisted)",
+     "point": "Brings quarries, as defined by the Mining Code, under the classified-installations regime."
+    },
+    {
+     "sid": "FRA-P06",
+     "pinpoint": "Heading 2510, item 1",
+     "quote": "Carrière ou autre extraction de matériaux (exploitation de). 1. Exploitation de carrières, à l'exception de celles visées au 5 et 6. (A - 3)",
+     "translation": "Quarry or other extraction of materials (operation of). 1. Operation of quarries, except those referred to in 5 and 6. (A - 3) (machine-assisted)",
+     "point": "Lists quarrying in the ICPE nomenclature, with ordinary quarries under authorisation (A)."
+    },
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 512-1",
+     "quote": "Sont soumises à autorisation les installations qui présentent de graves dangers ou inconvénients pour les intérêts mentionnés à l'article L. 511-1",
+     "translation": "Installations that present serious dangers or drawbacks for the interests mentioned in article L. 511-1 are subject to authorisation (machine-assisted)",
+     "point": "Sets the authorisation regime that applies to quarries."
+    },
+    {
+     "sid": "FRA-P11",
+     "pinpoint": "Section on regulation",
+     "quote": "Depuis la loi n° 93-3 du 4 janvier 1993 relative aux carrières, ces exploitations relèvent de la législation des installations classées pour la protection de l’environnement (ICPE) et ont été inscrites dans la nomenclature des installations classées sous la rubrique 2510",
+     "translation": "Since Law No. 93-3 of 4 January 1993 on quarries, these operations fall under the legislation on classified installations for environmental protection (ICPE) and have been entered in the nomenclature under heading 2510 (machine-assisted)",
+     "point": "Explains that quarries were moved under ICPE law by the 1993 quarries act."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 1",
+     "quote": "Les granulats marins sont, au regard du code minier , des substances de carrière. Les activités relatives à cette catégorie de substances sont soumises, lorsqu'elles sont conduites dans ces espaces maritimes, au régime légal des mines, sous réserve des dispositions qui leur sont propres.",
+     "translation": "Marine aggregates are, under the Mining Code, quarry substances. Activities relating to this category of substances are subject, when conducted in these maritime areas, to the legal regime of mines, subject to their own specific provisions. (machine-assisted)",
+     "point": "Classes marine aggregates as quarry substances but places offshore extraction under the mining regime."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 2, 1°",
+     "quote": "Constituent des petites exploitations terrestres de produits de carrière prolongées en mer les exploitations dont la superficie totale n'excède pas 3 000 mètres carrés et dont les quantités extraites n'excèdent pas 100 000 tonnes par an.",
+     "translation": "Small land quarry operations extended into the sea are those whose total area does not exceed 3,000 square metres and whose extracted quantities do not exceed 100,000 tonnes a year. (machine-assisted)",
+     "point": "Leaves small land quarries that extend into the sea under the classified-installations regime rather than the marine decree."
+    }
+   ],
+   "gaps": [
+    "Ownership of sand and gravel on private land, riverbeds of non-domanial rivers and the seabed was not read in a primary text.",
+    "The Mining Code articles defining quarry substances (L. 100-2, L. 311-1) were not read: Legifrance refused automated requests and only a Legifrance export of the Mining Code (2022) was found elsewhere, so it was not used."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Quarries under authorisation need an \"environmental authorisation\" issued by the prefect under the procedure of Book I, Title VIII of the Environment Code. An authorisation or registration of a quarry may not exceed thirty years and is renewable; the authorising order must state the maximum annual tonnage, the area and cadastral references, the duration, and the extraction and rehabilitation methods, and quarries may start only after financial guarantees are constituted. Authorisations must be compatible with the regional quarry scheme. For marine aggregates, the minister in charge of mines at sea receives applications electronically and grants exploration permits by order and concessions by decree; a concurrent application may be filed within forty-five days of a call for competition published in the Journal officiel, and the minister chooses on technical and financial capacity and the quality of studies. A temporary occupation authorisation for the public maritime domain is granted by the prefect with the binding opinion of the maritime prefect. No transit-pass system was found.",
+   "provisions": [
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 512-1",
+     "quote": "L'autorisation, dénommée autorisation environnementale, est délivrée dans les conditions prévues au chapitre unique du titre VIII du livre Ier",
+     "translation": "The authorisation, called environmental authorisation, is issued under the conditions laid down in the single chapter of Title VIII of Book I (machine-assisted)",
+     "point": "Makes the quarry authorisation a single environmental authorisation."
+    },
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 515-1",
+     "quote": "La durée de validité de l’autorisation administrative prévue à l’article L. 512-1 ou de l’enregistrement prévu à l’article L. 512-7 des exploitations de carrières ne peut excéder trente ans.",
+     "translation": "The validity of the administrative authorisation under article L. 512-1 or the registration under article L. 512-7 of quarry operations may not exceed thirty years. (machine-assisted)",
+     "point": "Caps quarry authorisations at thirty years."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 3.1",
+     "quote": "les tonnages maximaux annuels à extraire et/ou à traiter ; - les mesures pour prévenir les pollutions et nuisances inhérentes à l'exploitation des installations",
+     "translation": "the maximum annual tonnages to be extracted and/or processed; the measures to prevent pollution and nuisances inherent in operating the installations (machine-assisted)",
+     "point": "Requires the authorising order to fix maximum annual tonnages and anti-pollution measures."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 3.1",
+     "quote": "les modalités d'extraction et de remise en état du site (les plans de phasage des travaux et de remise en état du site sont annexés à l'arrêté d'autorisation)",
+     "translation": "the methods of extraction and rehabilitation of the site (phasing plans for the works and site rehabilitation are annexed to the authorising order) (machine-assisted)",
+     "point": "Requires extraction and rehabilitation phasing plans in each authorisation."
+    },
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 516-1",
+     "quote": "La mise en activité, tant après l'autorisation initiale qu'après une autorisation de changement d'exploitant, des installations « mentionnées aux articles L. 229-32 et L. 515-36 », des carrières et des installations de stockage de déchets est subordonnée à la constitution de garanties financières.",
+     "translation": "Starting operation, after the initial authorisation or after an authorisation for a change of operator, of the installations mentioned in articles L. 229-32 and L. 515-36, quarries and waste storage installations is conditional on the constitution of financial guarantees. (machine-assisted)",
+     "point": "Makes financial guarantees a precondition for operating a quarry."
+    },
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 515-3, II",
+     "quote": "Les autorisations et enregistrements d'exploitations de carrières délivrés en application « du titre VIII du livre Ier et » du présent titre doivent être compatibles avec ce schéma.",
+     "translation": "Authorisations and registrations of quarry operations issued under Title VIII of Book I and this title must be compatible with this scheme. (machine-assisted)",
+     "point": "Requires every quarry authorisation to be compatible with the regional quarry scheme."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 5",
+     "quote": "La demande de titre est adressée au ministre chargé des mines en mer par voie électronique",
+     "translation": "The title application is sent to the minister in charge of mines at sea electronically (machine-assisted)",
+     "point": "Sends marine aggregate title applications to the minister electronically."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 21, 3°",
+     "quote": "Le délai dans lequel peut être déposée une demande concurrente. Ce délai est, à peine d'irrecevabilité de la demande concurrente, de quarante-cinq jours à compter de la publication au Journal officiel de la République française de l'avis de mise en concurrence.",
+     "translation": "The period within which a competing application may be filed. This period is, on pain of inadmissibility of the competing application, forty-five days from publication in the Journal officiel of the notice of competition. (machine-assisted)",
+     "point": "Opens a forty-five-day window for competing applications after a published call."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 22, 1°",
+     "quote": "Le ministre chargé des mines en mer choisit la demande qu'il retient à l'issue de la procédure de sélection en se fondant sur : 1° Les capacités techniques et financières démontrées par chacun des demandeurs",
+     "translation": "The minister in charge of mines at sea chooses the application retained at the end of the selection procedure on the basis of: 1° the technical and financial capacities shown by each applicant (machine-assisted)",
+     "point": "Sets selection criteria among competing marine aggregate applicants."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 40",
+     "quote": "Le décret accordant la concession précise le nom du titulaire, la durée de sa validité, la définition du périmètre et la superficie de la concession, les substances concédées et les communes concernées.",
+     "translation": "The decree granting the concession specifies the holder, its period of validity, the perimeter and area of the concession, the substances conceded and the communes concerned. (machine-assisted)",
+     "point": "Grants marine aggregate concessions by decree with a fixed area and duration."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 68",
+     "quote": "L'autorisation d'occupation temporaire du domaine public maritime lorsque la demande porte sur des fonds marins situés hors de la circonscription d'un grand port maritime ou fluvio-maritime est accordée ou refusée par le préfet chargé de l'instruction, après avis conforme du préfet maritime.",
+     "translation": "The temporary occupation authorisation of the public maritime domain, where the application concerns seabed outside the area of a major seaport, is granted or refused by the prefect in charge of the procedure, after the binding opinion of the maritime prefect. (machine-assisted)",
+     "point": "Requires a separate domanial occupation authorisation for seabed extraction."
+    }
+   ],
+   "gaps": [
+    "The Mining Code provisions on concession duration (L. 133-7) and the environmental authorisation procedure for quarries (R. 181-1 ff.) were not quoted.",
+    "Declaration-regime quarries (heading 2510, items 5 and 6) and their order of 26 December 2006 were not read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "documented",
+   "summary": "The quarry order bans extraction in the minor bed (lit mineur) of rivers and in water bodies crossed by rivers; extraction needed for maintenance or river works counts as dredging. In the major bed, quarries must not risk shifting the minor bed, obstruct surface flow or worsen floods, and aggregate quarries are banned in the river's mobility space, assessed over at least 5 kilometres. The authorising order fixes a minimum distance from the minor bed, which may not be less than 50 metres for rivers with a minor bed at least 7,50 metres wide and 10 metres for others; it also fixes the maximum extraction thickness and minimum depth levels. Pumping the water table for alluvial extraction is banned unless expressly authorised, and pit edges stay at least 10 metres from the authorised perimeter. Offshore, only loose sediment lying more than one metre above bedrock may be exploited. The Atlantic façade plan notes that on-board screening is prohibited in France and that the three-mile coastal band needs preserving. Regionally, the Centre-Val de Loire quarry scheme provides for a 4 % annual decrease in alluvial extraction in the major bed.",
+   "provisions": [
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 11.2, I",
+     "quote": "Les extractions de matériaux dans le lit mineur des cours d'eau et dans les plans d'eau traversés par des cours d'eau sont interdites.",
+     "translation": "Extraction of materials in the minor bed of rivers and in water bodies crossed by rivers is prohibited. (machine-assisted)",
+     "point": "Bans sand and gravel extraction in river channels."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 11.2, I",
+     "quote": "Si des extractions sont nécessaires à l'entretien dûment justifié ou à l'aménagement d'un cours d'eau ou d'un plan d'eau, elles sont alors considérées comme un dragage.",
+     "translation": "If extraction is necessary for duly justified maintenance or development of a river or water body, it is then considered dredging. (machine-assisted)",
+     "point": "Treats justified maintenance removals as dredging rather than quarrying."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 11.2, II",
+     "quote": "Les exploitations de carrières en nappe alluviale dans le lit majeur ne doivent pas créer de risque de déplacement du lit mineur, faire obstacle à l'écoulement des eaux superficielles ou aggraver les inondations. Les exploitations de carrières de granulats sont interdites dans l'espace de mobilité du cours d'eau.",
+     "translation": "Quarries in the alluvial water table in the major bed must not create a risk of shifting the minor bed, obstruct surface water flow or worsen flooding. Aggregate quarries are prohibited in the river's mobility space. (machine-assisted)",
+     "point": "Limits floodplain quarries and bans them in the river mobility corridor."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 11.2, II",
+     "quote": "sur une longueur minimale totale de 5 kilomètres.",
+     "translation": "over a minimum total length of 5 kilometres. (machine-assisted)",
+     "point": "Requires the mobility space to be assessed over at least 5 kilometres of river."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 11.2, II",
+     "quote": "Elle ne peut être inférieure à 50 mètres vis-à-vis des cours d'eau ayant un lit mineur d'au moins 7,50 mètres de largeur. Elle ne peut être inférieure à 10 mètres vis-à-vis des autres cours d'eau.",
+     "translation": "It may not be less than 50 metres from rivers with a minor bed at least 7.50 metres wide. It may not be less than 10 metres from other rivers. (machine-assisted)",
+     "point": "Sets minimum setbacks of pits from river channels."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 11.1",
+     "quote": "L'arrêté d'autorisation fixe l'épaisseur d'extraction « maximale » et les cotes minimales NGF d'extraction.",
+     "translation": "The authorising order fixes the maximum extraction thickness and the minimum NGF extraction levels. (machine-assisted)",
+     "point": "Requires each authorisation to cap extraction depth."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 11.3",
+     "quote": "Le pompage de la nappe phréatique pour le décapage, l'exploitation et la remise en état des gisements de matériaux alluvionnaires est interdit, sauf autorisation expresse accordée par l'arrête d'autorisation après que l'étude d'impact en a montré la nécessité.",
+     "translation": "Pumping the water table for stripping, working and rehabilitating alluvial deposits is prohibited, except with express permission in the authorising order after the impact study has shown it to be necessary. (machine-assisted)",
+     "point": "Bans dewatering of alluvial pits unless expressly authorised."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 14.1",
+     "quote": "Les bords des excavations des carrières à ciel ouvert sont tenus à distance horizontale d'au moins 10 mètres des limites du périmètre sur lequel porte l'autorisation",
+     "translation": "The edges of open-pit quarry excavations are kept at a horizontal distance of at least 10 metres from the limits of the authorised perimeter (machine-assisted)",
+     "point": "Sets a minimum setback from the authorised perimeter."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 1",
+     "quote": "n'est exploitable que le volume correspondant au volume estimé des sédiments meubles situés à plus d'un mètre du substrat rocheux des fonds marins.",
+     "translation": "only the volume corresponding to the estimated volume of loose sediment lying more than one metre above the rocky substrate of the seabed may be exploited. (machine-assisted)",
+     "point": "Requires a layer of sediment to be left above seabed bedrock."
+    },
+    {
+     "sid": "FRA-P10",
+     "pinpoint": "Part on pressures, C2",
+     "quote": "un criblage est pratiqué à bord des dragues alors qu’en France c’est une technique interdite.",
+     "translation": "screening is carried out on board the dredgers, whereas in France it is a prohibited technique. (machine-assisted)",
+     "point": "Records that on-board screening of marine aggregates is prohibited in France."
+    },
+    {
+     "sid": "FRA-P10",
+     "pinpoint": "Part on pressures",
+     "quote": "Ainsi, la bande côtière dite des « trois milles » qui renferme toutes les baies et les estuaires, possède les milieux les plus variés",
+     "translation": "Thus, the so-called three-mile coastal band, which contains all bays and estuaries, has the most varied habitats (machine-assisted)",
+     "point": "Identifies the three-mile coastal band as an area to preserve from extraction."
+    },
+    {
+     "sid": "FRA-P12",
+     "pinpoint": "Slide 6",
+     "quote": "Le SRC prévoit une diminution annuelle de 4 % des extractions de granulats alluvionnaires en lit majeur.",
+     "translation": "The regional quarry scheme provides for an annual decrease of 4 % in extraction of alluvial aggregates in the major bed. (machine-assisted)",
+     "point": "Sets a regional decreasing quota for floodplain aggregate extraction in Centre-Val de Loire."
+    }
+   ],
+   "gaps": [
+    "Seasonal restrictions are set concession by concession (the façade plan lists some); no general seasonal rule was found.",
+    "Rules on dredging and river maintenance under the water-law nomenclature (article R. 214-1) were not read.",
+    "Other regional quarry schemes and water plans (SDAGE) with floodplain quotas were not read."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Quarries under authorisation (heading 2510) and their extensions of 25 ha or more always require environmental assessment; smaller extensions are screened case by case. Opening marine mineral extraction works in the public maritime domain, the exclusive economic zone and the continental shelf is also listed. The impact study must assess the river's mobility space. For marine aggregates the impact study of the works application doubles as the environmental part of the title application, and the file must show compatibility with the façade marine aggregate management documents. Regional quarry schemes must inventory land, marine and secondary mineral resources and look twelve years ahead. No sediment-budget or replenishment study requirement was found as such.",
+   "provisions": [
+    {
+     "sid": "FRA-P03",
+     "pinpoint": "Annex to art. R. 122-2, category 1 c)",
+     "quote": "Carrières soumises à autorisation mentionnées par la rubrique 2510 de la nomenclature des installations classées pour la protection de l'environnement et leurs extensions supérieures ou égales à 25 ha.",
+     "translation": "Quarries subject to authorisation under heading 2510 of the nomenclature of classified installations and their extensions of 25 ha or more. (machine-assisted)",
+     "point": "Requires systematic environmental assessment of authorised quarries and large extensions."
+    },
+    {
+     "sid": "FRA-P03",
+     "pinpoint": "Annex to art. R. 122-2, category 1 c) (case by case)",
+     "quote": "Extensions inférieures à 25 ha des carrières soumises à autorisation mentionnées par la rubrique 2510 de la nomenclature des ICPE",
+     "translation": "Extensions of less than 25 ha of quarries subject to authorisation under heading 2510 of the ICPE nomenclature (machine-assisted)",
+     "point": "Screens smaller quarry extensions case by case."
+    },
+    {
+     "sid": "FRA-P03",
+     "pinpoint": "Annex to art. R. 122-2, category 25",
+     "quote": "Extraction de minéraux par dragage marin : ouverture de travaux d'exploitation concernant les substances minérales ou fossiles contenues dans les fonds marins du domaine public, de la zone économique exclusive et du plateau continental.",
+     "translation": "Extraction of minerals by marine dredging: opening of extraction works for mineral or fossil substances in the seabed of the public domain, the exclusive economic zone and the continental shelf. (machine-assisted)",
+     "point": "Lists offshore mineral extraction works among projects subject to environmental assessment."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 11.2, II",
+     "quote": "L'espace de mobilité est évalué par l'étude d'impact en tenant compte de la connaissance de l'évolution historique du cours d'eau",
+     "translation": "The mobility space is assessed by the impact study taking into account knowledge of the historical evolution of the river (machine-assisted)",
+     "point": "Requires the impact study to map the river mobility space from its history."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 6",
+     "quote": "L'étude d'impact réalisée dans le cadre de l'évaluation environnementale prévue au chapitre II du titre II du livre Ier du code de l'environnement, et jointe à la demande d'autorisation environnementale de travaux miniers, vaut alors partie environnementale du mémoire environnemental",
+     "translation": "The impact study carried out for the environmental assessment under Book I of the Environment Code, attached to the environmental authorisation application for mining works, then serves as the environmental part of the environmental memorandum (machine-assisted)",
+     "point": "Links the marine title application to the works impact study."
+    },
+    {
+     "sid": "FRA-P03",
+     "pinpoint": "Art. D. 181-15-3 bis, 5°",
+     "quote": "pour les projets portant sur des granulats marins, avec les plans mentionnés à l'article L. 219-5-1 de ce code contenus dans le document stratégique de façade et appelés “ documents d'orientation relatifs à la gestion durable des granulats marins ”",
+     "translation": "for projects concerning marine aggregates, with the plans mentioned in article L. 219-5-1 of this code contained in the façade strategic document and called \"orientation documents for the sustainable management of marine aggregates\" (machine-assisted)",
+     "point": "Requires marine aggregate projects to show compatibility with the façade aggregate plans."
+    },
+    {
+     "sid": "FRA-P04",
+     "pinpoint": "Art. R. 515-2, I, 2° d)",
+     "quote": "Un inventaire des ressources minérales primaires d’origine marine utilisées dans la région et de leurs usages",
+     "translation": "An inventory of primary mineral resources of marine origin used in the region and their uses (machine-assisted)",
+     "point": "Requires quarry schemes to account for marine aggregates used in the region."
+    },
+    {
+     "sid": "FRA-P04",
+     "pinpoint": "Art. R. 515-2, I, 3°",
+     "quote": "Une réflexion prospective à douze ans portant sur : « a) Les besoins régionaux en ressources minérales",
+     "translation": "A twelve-year forward-looking assessment covering: a) regional needs for mineral resources (machine-assisted)",
+     "point": "Requires a twelve-year needs projection in each regional quarry scheme."
+    }
+   ],
+   "gaps": [
+    "No requirement for sediment-budget or replenishment studies before river extraction was found; river-channel extraction is banned instead.",
+    "Content of the impact study for quarries (article R. 122-5) was not quoted."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "Each open-pit quarry keeps a plan showing the authorised perimeter, the pit edges, levels and rehabilitated areas, updated at least once a year. Operators of authorised quarries file an electronic annual survey of production, environmental and health and safety data, which feeds the regional quarry schemes. Environment Code inspectors have access to sites and installations. Offshore, a follow-up commission with state services, environmental associations, sea users and elected officials is set up for each marine title; at the end of works the operator files georeferenced bathymetric and morpho-sedimentary plans and a report on volumes extracted and landed, vessel tracking and environmental monitoring. The Atlantic façade plan sets annual indicators comparing extracted volumes with authorised capacity, and the Centre-Val de Loire observatory tracks authorised tonnage against a decreasing regional index each year. Whether survey data are published was not established.",
+   "provisions": [
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 15",
+     "quote": "les limites du périmètre sur lequel porte le droit d'exploiter ainsi que de ses abords, dans un rayon de 50 mètres",
+     "translation": "the limits of the perimeter covered by the right to operate and its surroundings within a radius of 50 metres (machine-assisted)",
+     "point": "Requires the quarry plan to show the perimeter and its surroundings."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 15",
+     "quote": "les zones remises en état ; - la position des ouvrages visés à l'article 14-1 ci-dessus et, s'il y a lieu, leur périmètre de protection institué en vertu de réglementations spéciales. Ce plan est mis à jour au moins une fois par an.",
+     "translation": "the rehabilitated areas; the position of the structures referred to in article 14-1 and, where relevant, their protection perimeter under special regulations. This plan is updated at least once a year. (machine-assisted)",
+     "point": "Requires the quarry plan to be updated at least yearly."
+    },
+    {
+     "sid": "FRA-P08",
+     "pinpoint": "Notice",
+     "quote": "Cette enquête permet de collecter, de manière dématérialisée, les données de production sur les matériaux extraits, les données environnementales ainsi que les données en matière de santé et sécurité au travail.",
+     "translation": "This survey makes it possible to collect, electronically, production data on extracted materials, environmental data and occupational health and safety data. (machine-assisted)",
+     "point": "Creates an electronic annual survey of quarry production and environmental data."
+    },
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 171-1, I",
+     "quote": "Les fonctionnaires et agents chargés des contrôles prévus à l'article L. 170-1 ont accès :",
+     "translation": "Officials and agents responsible for the inspections provided for in article L. 170-1 have access: (machine-assisted)",
+     "point": "Gives environmental inspectors access to sites."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 4",
+     "quote": "des représentants des administrations de l'Etat concernées comprenant au moins un représentant du service chargé de la police des mines en mer, des associations de protection de l'environnement littoral et marin, des usagers de la mer et du littoral",
+     "translation": "representatives of the state administrations concerned, including at least one representative of the service responsible for policing mines at sea, coastal and marine environmental protection associations, sea and coastal users (machine-assisted)",
+     "point": "Sets up a multi-stakeholder follow-up commission for each marine title."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 96, 2°",
+     "quote": "comprenant un bilan des volumes extraits et débarqués, un bilan du suivi des navires, la description de l'évolution de la qualité du gisement, un bilan des suivis environnementaux biologique",
+     "translation": "including a review of volumes extracted and landed, a review of vessel tracking, a description of the change in deposit quality, a review of biological environmental monitoring (machine-assisted)",
+     "point": "Requires a closing report on extracted volumes, vessel tracking and environmental monitoring."
+    },
+    {
+     "sid": "FRA-P10",
+     "pinpoint": "Part 6, indicators",
+     "quote": "Indicateur 1 : correspondance entre le volume total de granulats marins de nature siliceuse effectivement extrait et les capacités autorisées des concessions en vigueur",
+     "translation": "Indicator 1: correspondence between the total volume of siliceous marine aggregates actually extracted and the authorised capacities of the concessions in force (machine-assisted)",
+     "point": "Sets an annual indicator comparing extracted and authorised marine volumes."
+    },
+    {
+     "sid": "FRA-P12",
+     "pinpoint": "Slide 7",
+     "quote": "IGA évalué une fois par an au 1er janvier",
+     "translation": "IGA evaluated once a year on 1 January (machine-assisted)",
+     "point": "Tracks the regional authorised-tonnage index every year."
+    }
+   ],
+   "gaps": [
+    "No rule on GPS or AIS tracking of extraction vessels was read; the decree only requires a review of vessel tracking at closure.",
+    "Publication of annual survey and GEREP data was not checked.",
+    "Inspection frequency and inspection results for quarries were not found."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Operating a classified installation, including a quarry, without the required authorisation or registration is a criminal offence punished by one year's imprisonment and a EUR 75 000 fine. Operating in breach of a refusal, withdrawal, suspension or closure measure, or of a formal notice, is punished by two years' imprisonment and a EUR 100 000 fine, and the same penalty applies to failure to rehabilitate a site as prescribed. Separately, the administration can order an unauthorised operator to regularise within at most one year and suspend activity, then order closure and site restoration. For breaches of prescriptions it can require a deposit, carry out works at the operator's expense, suspend operations, and impose an administrative fine of up to EUR 45 000 and a daily penalty of up to EUR 4 500.",
+   "provisions": [
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 173-1, I",
+     "quote": "Est puni d'un an d'emprisonnement et de 75 000 euros d'amende le fait, sans l'autorisation, l'enregistrement, l'agrément, l'homologation ou la certification mentionnés aux articles L. 214-3 , L. 512-1 , L. 512-7",
+     "translation": "It is punishable by one year's imprisonment and a fine of 75,000 euros, without the authorisation, registration, approval, homologation or certification mentioned in articles L. 214-3, L. 512-1, L. 512-7 (machine-assisted)",
+     "point": "Criminalises operating a quarry without authorisation or registration."
+    },
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 173-1, II",
+     "quote": "Est puni de deux ans d'emprisonnement et de 100 000 euros d'amende le fait d'exploiter une installation ou un ouvrage, d'exercer une activité ou de réaliser des travaux mentionnés aux articles cités au premier alinéa, en violation :",
+     "translation": "It is punishable by two years' imprisonment and a fine of 100,000 euros to operate an installation or structure, carry out an activity or works mentioned in the articles cited in the first paragraph, in breach of: (machine-assisted)",
+     "point": "Sets heavier penalties for operating in breach of refusals, suspensions or notices."
+    },
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 173-1, III",
+     "quote": "le fait, après la cessation d'activités d'une opération, d'une installation ou d'un ouvrage, de ne pas se conformer aux obligations de remise en état",
+     "translation": "failing, after an operation, installation or structure has ceased activity, to comply with the rehabilitation obligations (machine-assisted)",
+     "point": "Penalises failure to rehabilitate a site after closure."
+    },
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 171-7, I",
+     "quote": "l'autorité administrative compétente met l'intéressé en demeure de régulariser sa situation dans un délai qu'elle détermine, et qui ne peut excéder une durée d'un an.",
+     "translation": "the competent administrative authority gives the person formal notice to regularise their situation within a period it sets, which may not exceed one year. (machine-assisted)",
+     "point": "Lets the prefect order an unauthorised operator to regularise."
+    },
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 171-7, II",
+     "quote": "l'autorité administrative ordonne la fermeture ou la suppression des installations ou ouvrages",
+     "translation": "the administrative authority orders the closure or removal of the installations or structures (machine-assisted)",
+     "point": "Requires closure of unauthorised installations that are not regularised."
+    },
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 171-8, II, 4°",
+     "quote": "Ordonner le paiement d'une amende administrative au plus égale à « 45 000 € », recouvrée comme en matière de créances de l'Etat étrangères à l'impôt et au domaine, et une astreinte journalière au plus égale à « 4 500 € »",
+     "translation": "Order payment of an administrative fine of up to EUR 45,000, recovered as non-tax state debts, and a daily penalty of up to EUR 4,500 (machine-assisted)",
+     "point": "Allows administrative fines and daily penalties for breaches of prescriptions."
+    },
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 171-8, II, 3°",
+     "quote": "Suspendre le fonctionnement des installations ou ouvrages, l'utilisation des objets et dispositifs, la réalisation des travaux",
+     "translation": "Suspend the operation of installations or structures, the use of objects and devices, the carrying out of works (machine-assisted)",
+     "point": "Allows suspension of operations after an unheeded formal notice."
+    }
+   ],
+   "gaps": [
+    "Mining Code penalties for unauthorised marine extraction were not read.",
+    "Seizure of vehicles or vessels was not found in the texts read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The government told Parliament that marine aggregate authorisations carry special prescriptions from the prefect and are checked throughout operation by the mines police in the regional environment directorates (DREAL), and that the prefect can go as far as stopping extraction completely. In Centre-Val de Loire, the DREAL reports that the Orléans administrative court annulled, at the request of a quarry operators' group, the water-plan provision that applied the 4 % yearly cut in floodplain extraction, while the reduction objective stays in force. Archive records show a court of appeal annulling a gravel-pit authorisation near the gave d'Oloron, a Conseil d'Etat ruling upholding the Lannion bay shell-sand concession, the suspension and government inspection of that extraction, and environmental authority opinions on marine and floodplain projects. No national statistics on quarry inspections or sanctions were found.",
+   "provisions": [
+    {
+     "sid": "FRA-P13",
+     "pinpoint": "Answer",
+     "quote": "Elles sont encadrées par des prescriptions spéciales édictées par le préfet et contrôlées ensuite, tout au long de l'exploitation, par les agents en charge de la police des mines en DREAL.",
+     "translation": "They are governed by special prescriptions issued by the prefect and then checked, throughout operation, by the agents in charge of the mines police in the DREAL. (machine-assisted)",
+     "point": "States that DREAL mines-police agents check marine extraction throughout operation."
+    },
+    {
+     "sid": "FRA-P13",
+     "pinpoint": "Answer",
+     "quote": "Le préfet dispose à cet égard des pouvoirs de police lui permettant, si les intérêts à protéger sont menacés, de prendre des mesures supplémentaires d'encadrement des travaux, pouvant aller jusqu'à l'arrêt total de l'exploitation.",
+     "translation": "The prefect has police powers allowing him, if the interests to be protected are threatened, to take additional measures governing the works, up to a complete halt of operations. (machine-assisted)",
+     "point": "Describes the prefect's power to halt marine extraction."
+    },
+    {
+     "sid": "FRA-P12",
+     "pinpoint": "Slide 5",
+     "quote": "disposition 1F-2 annulée par le tribunal administratif d’Orléans le 16 décembre 2024 suite à la demande du Groupement des carriers de la Loire.",
+     "translation": "provision 1F-2 annulled by the Orléans administrative court on 16 December 2024 following an application by the Loire quarry operators' group. (machine-assisted)",
+     "point": "Records a court annulment of the floodplain-extraction reduction formula in the Loire-Bretagne water plan."
+    },
+    {
+     "sid": "FRA-P12",
+     "pinpoint": "Slide 5",
+     "quote": "La réduction des extractions de granulats alluvionnaires en lit majeur doit demeurer un objectif constant, tout en garantissant l’approvisionnement durable des marchés.",
+     "translation": "Reducing extraction of alluvial aggregates in the major bed must remain a constant objective, while guaranteeing sustainable market supply. (machine-assisted)",
+     "point": "Keeps the reduction objective after the annulment."
+    }
+   ],
+   "records": [
+    "france:FRA-007",
+    "france:FRA-003",
+    "france:FRA-002",
+    "france:FRA-008",
+    "france:FRA-013",
+    "france:FRA-012",
+    "france:FRA-009",
+    "france:FRA-004"
+   ],
+   "gaps": [
+    "No national figures on quarry inspections, formal notices, administrative fines or prosecutions were found.",
+    "No court judgment was read directly; court outcomes come from archive records and the DREAL presentation."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "For marine aggregates, a ministerial order sets a domanial fee for occupying the public maritime domain: for concessions, a minimum and maximum tariff by quantity and nature of the substances extracted, and for exploration permits a tariff per hectare; the local public finance directorate fixes the amount for each application. Applicants must also show they have paid the mining fees on marine aggregate extraction over the previous two years. For land quarries, the general tax on polluting activities (TGAP) on extracted materials, is noted as abolished in the nomenclature entry for quarries. No export ban, quota or import rule for sand was found.",
+   "provisions": [
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 69",
+     "quote": "Pour les concessions, cet arrêté fixe le tarif minimal et maximal de la redevance, applicable en fonction des quantités et de la nature des substances extraites.",
+     "translation": "For concessions, this order sets the minimum and maximum tariff of the fee, applied according to the quantities and nature of the substances extracted. (machine-assisted)",
+     "point": "Sets a quantity-based domanial fee for marine aggregate concessions."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 69",
+     "quote": "Pour les permis exclusifs de recherches et les autorisations de prospection préalables, il fixe le tarif par hectare compris dans le périmètre du permis ou de l'autorisation.",
+     "translation": "For exclusive exploration permits and prior prospecting authorisations, it sets the tariff per hectare within the perimeter of the permit or authorisation. (machine-assisted)",
+     "point": "Sets a per-hectare fee for marine exploration."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 32, 2°",
+     "quote": "Du respect par le demandeur, sur les deux années précédant la demande, de son obligation de paiement des redevances minières applicables à l'activité d'extraction de granulats marins.",
+     "translation": "Compliance by the applicant, over the two years preceding the application, with its obligation to pay the mining fees applicable to marine aggregate extraction. (machine-assisted)",
+     "point": "Makes payment of mining fees a test of financial capacity."
+    },
+    {
+     "sid": "FRA-P06",
+     "pinpoint": "Notes to heading 2510",
+     "quote": "TGAP : Décret n° 2009-1573 du 16 décembre 2009 Supprimée par l'article 18",
+     "translation": "TGAP: Decree No. 2009-1573 of 16 December 2009. Abolished by article 18 (machine-assisted)",
+     "point": "Notes that the TGAP on extracted materials was abolished."
+    }
+   ],
+   "gaps": [
+    "The amount of the marine domanial fee and the mining fee on marine aggregates (Mining Code L. 132-15-1 and decree of 12 January 2017) were not read.",
+    "The preventive archaeology fee and local taxes on quarries were not read.",
+    "No rule on sand exports or imports was found."
+   ]
+  },
+  "communities": {
+   "status": "documented",
+   "summary": "Applications for environmental authorisation go to a public consultation led by a commissioner appointed by the administrative court, normally lasting three months, with the impact study and authorities' opinions made public. Quarry operators must post signs at site entrances giving the authorisation and where the rehabilitation plan can be consulted. Regional quarry schemes are drawn up with a steering committee that includes environmental associations and farm organisations, and are made available to the public. Offshore, each marine title has a follow-up commission that organises local consultation and includes associations, sea users and elected officials. No provision on manual or artisanal extraction was found.",
+   "provisions": [
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 181-10-1, II",
+     "quote": "La consultation mentionnée au second alinéa du I du présent article a pour objet d'assurer l'information et la participation du public ainsi que la prise en compte des intérêts des tiers lors de l'élaboration de la décision.",
+     "translation": "The consultation mentioned in the second paragraph of I of this article aims to ensure public information and participation and that third-party interests are taken into account when the decision is prepared. (machine-assisted)",
+     "point": "Requires public consultation on environmental authorisation applications."
+    },
+    {
+     "sid": "FRA-P02",
+     "pinpoint": "Art. L. 181-10-1, II",
+     "quote": "La durée de la consultation est de trois mois ou, lorsque l'avis de l'autorité environnementale est requis, d'un mois de plus que le délai imparti à celle-ci pour rendre son avis.",
+     "translation": "The consultation lasts three months or, when the environmental authority's opinion is required, one month longer than the time allowed for that opinion. (machine-assisted)",
+     "point": "Sets the length of the public consultation."
+    },
+    {
+     "sid": "FRA-P07",
+     "pinpoint": "Art. 4",
+     "quote": "mettre en place sur chacune des voies d'accès au chantier des panneaux indiquant en caractères apparents son identité, la référence de l'autorisation, l'objet des travaux",
+     "translation": "set up on each access road to the site signs showing in visible characters its identity, the reference of the authorisation, the purpose of the works (machine-assisted)",
+     "point": "Requires public signs at quarry entrances."
+    },
+    {
+     "sid": "FRA-P04",
+     "pinpoint": "Art. R. 515-4",
+     "quote": "des représentants d’associations de protection de l’environnement mentionnés au deuxième alinéa de l’ article R. 141-1 et des représentants des organisations agricoles ou sylvicoles.",
+     "translation": "representatives of environmental protection associations mentioned in the second paragraph of article R. 141-1 and representatives of agricultural or forestry organisations. (machine-assisted)",
+     "point": "Includes associations and farm organisations in drafting regional quarry schemes."
+    },
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 515-3, II",
+     "quote": "Le schéma régional des carrières est mis à disposition du public en application de l'article L. 122-8 du présent code.",
+     "translation": "The regional quarry scheme is made available to the public under article L. 122-8 of this code. (machine-assisted)",
+     "point": "Opens regional quarry schemes to public participation."
+    },
+    {
+     "sid": "FRA-P09",
+     "pinpoint": "Art. 3, 1°",
+     "quote": "Organise la concertation locale prévue à l'article L. 123-10 du code minier",
+     "translation": "Organises the local consultation provided for in article L. 123-10 of the Mining Code (machine-assisted)",
+     "point": "Gives the marine follow-up commission the task of local consultation."
+    }
+   ],
+   "gaps": [
+    "No specific grievance route for people affected by quarries was found beyond public consultation and courts.",
+    "Fisheries compensation or agreements for marine extraction are mentioned in the façade plan only as options, not as rules."
+   ]
+  },
+  "alternatives": {
+   "status": "documented",
+   "summary": "The Environment Code requires regional quarry schemes to take account of marine and recycled resources and to favour local supply, rational and sparing use of resources and recycling, and the regulations require each scheme to inventory secondary mineral resources and set measures for recycling construction waste into secondary resources. The Code's waste policy set a target of recovering 70 % of building and public works waste as material. The ministry states that recycled and artificial aggregates are about 6 % of national aggregate production. The Atlantic façade plan says recycled resources are not yet a good substitute for siliceous and shell marine sand.",
+   "provisions": [
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 515-3, I",
+     "quote": "Il prend en compte l'intérêt économique national et régional, les ressources, y compris marines et issues du recyclage",
+     "translation": "It takes into account national and regional economic interest and resources, including marine and recycled resources (machine-assisted)",
+     "point": "Requires quarry schemes to account for recycled resources."
+    },
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 515-3, I",
+     "quote": "tout en favorisant les approvisionnements de proximité, une utilisation rationnelle et économe des ressources et le recyclage.",
+     "translation": "while favouring local supply, rational and economical use of resources and recycling. (machine-assisted)",
+     "point": "Directs quarry schemes to favour sparing use and recycling."
+    },
+    {
+     "sid": "FRA-P04",
+     "pinpoint": "Art. R. 515-2, II, 5° b)",
+     "quote": "A l’atteinte des objectifs des plans de prévention et de gestion des déchets prévus à l’ article L. 541-11 , en termes de recyclage et de valorisation des déchets permettant la production de ressources minérales secondaires",
+     "translation": "To achieving the objectives of the waste prevention and management plans under article L. 541-11, in terms of recycling and recovery of waste to produce secondary mineral resources (machine-assisted)",
+     "point": "Requires quarry schemes to set measures for producing secondary aggregates from waste."
+    },
+    {
+     "sid": "FRA-P01",
+     "pinpoint": "Art. L. 541-1, 6°",
+     "quote": "Valoriser sous forme de matière 70 % des déchets du secteur du bâtiment et des travaux publics en 2020",
+     "translation": "Recover as material 70 % of waste from the building and public works sector in 2020 (machine-assisted)",
+     "point": "Sets a material-recovery target for construction waste."
+    },
+    {
+     "sid": "FRA-P11",
+     "pinpoint": "Section on aggregates",
+     "quote": "les granulats de recyclage et artificiels, bétons recyclés, laitiers de hauts fourneaux qui représentent environ 6 % de la production nationale de granulats.",
+     "translation": "recycled and artificial aggregates, recycled concrete, blast-furnace slag, which represent about 6 % of national aggregate production. (machine-assisted)",
+     "point": "Gives the share of recycled and artificial aggregates in national production."
+    },
+    {
+     "sid": "FRA-P10",
+     "pinpoint": "Part on secondary resources",
+     "quote": "Les ressources issues du recyclage sont peu substituables actuellement en termes de qualité et de performance aux ressources naturelles de sables siliceux et coquilliers.",
+     "translation": "Resources from recycling are currently poorly substitutable, in terms of quality and performance, for natural siliceous and shell sand resources. (machine-assisted)",
+     "point": "Notes the limits of recycled materials as a substitute for marine sand."
+    }
+   ],
+   "gaps": [
+    "No binding national target for recycled or manufactured sand in concrete was found.",
+    "The national strategy for sustainable management of land and marine aggregates was not read."
+   ]
+  }
+ }
+}
