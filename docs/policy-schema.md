@@ -33,6 +33,8 @@ One entry per legal or official document.
 | `recordId` | The archive record for the same document, if there is one. |
 | `host` | Only when the text is read from a non-government host because no government copy is open (owner, 7 December 2026: allowed, labelled): who hosts it and why, starting "NGO-hosted copy:". |
 
+A source that is removed is listed in the country file's `retiredSids` (`{sid, reason}`) so its ID is never reused.
+
 ## Cells
 
 One entry per dimension. Every dimension of the framework must be present.

@@ -17,6 +17,9 @@ for f in sorted((repo / 'policy/countries').glob('*.json')):
     if d.get('schemaVersion') != 1: err(f, 'schemaVersion must be 1')
     if d.get('watch') and d['watch'] not in watches: err(f, f"unknown watch {d['watch']}")
     sids = {}
+    for r in d.get('retiredSids', []):
+        if r.get('sid') in seen_sids: err(f, f"duplicate sid {r.get('sid')}")
+        seen_sids.add(r.get('sid'))
     for s in d.get('sources', []):
         sid = s.get('sid', '')
         if not re.fullmatch(r'[A-Z]{3}-P\d{2,3}', sid): err(f, f'bad sid {sid!r}')

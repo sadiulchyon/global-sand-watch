@@ -186,22 +186,6 @@
    "language": "Spanish"
   },
   {
-   "sid": "CHL-P13",
-   "title": "Comptroller General, Metropolitan Regional Office: final audit report No. 240 of 2022 on the Municipality of Colina and aggregate extraction",
-   "originalTitle": "Informe Final N° 240, de 2022, Municipalidad de Colina",
-   "issuer": "Contraloría General de la República (published on the government transparency portal)",
-   "docType": "Audit",
-   "number": "Informe Final N° 240/2022",
-   "jurisdiction": "Colina commune (Santiago Metropolitan Region)",
-   "date": "2022-09-06",
-   "dateKind": "publication",
-   "dateQuote": "06 DE SEPTIEMBRE DE 2022",
-   "status": "Unknown",
-   "url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/FIRMADO_INFORME+FINAL+N+240_DE+2022_MUNICIPALIDAD+DE+COLINA.pdf/6ef056f6-7909-4e14-8f9d-26a64d226399",
-   "language": "Spanish",
-   "recordId": "chile:CHL-013"
-  },
-  {
    "sid": "CHL-P14",
    "title": "Superintendency of the Environment: aggregates inspection strategy in central and southern Chile",
    "originalTitle": "SMA despliega Estrategia de Fiscalización de Áridos en la zona centro y sur de Chile",
@@ -770,7 +754,7 @@
   },
   "enforcement": {
    "status": "documented",
-   "summary": "Official records show enforcement through the environmental regulator, the comptroller and the courts. The SMA describes aggregates as a priority sector with many operations outside the environmental system and many complaints, and runs an inspection strategy with other agencies including the tax service and the public prosecutor. In one case it stopped all extraction at a Cachapoal riverbank operation with tribunal approval and later fined the company two thousand three hundred and seventy-nine annual tax units (UTA) for, among other things, extracting more than one and a half million cubic metres without environmental approval. A comptroller audit of the Colina municipality found operators extracting and processing aggregates without municipal permits or inspection and ordered the municipality to stop them and open a disciplinary procedure. The Supreme Court upheld a protection action by a Mapuche community and ordered the SMA to investigate mechanised extraction from the Cautín River. Archive records add SMA charges, fines and orders to enter the SEIA, comptroller audits, arrests and stoppages, and community litigation.",
+   "summary": "Official records show enforcement through the environmental regulator and the courts. The SMA describes aggregates as a priority sector with many operations outside the environmental system and many complaints, and runs an inspection strategy with other agencies including the tax service and the public prosecutor. In one case it stopped all extraction at a Cachapoal riverbank operation with tribunal approval and later fined the company two thousand three hundred and seventy-nine annual tax units (UTA) for, among other things, extracting more than one and a half million cubic metres without environmental approval. The Supreme Court upheld a protection action by a Mapuche community and ordered the SMA to investigate mechanised extraction from the Cautín River. Archive records add SMA charges, fines and orders to enter the SEIA, comptroller audits, arrests and stoppages, and community litigation.",
    "provisions": [
     {
      "sid": "CHL-P14",
@@ -808,20 +792,6 @@
      "point": "Shows an interim stoppage."
     },
     {
-     "sid": "CHL-P13",
-     "pinpoint": "Executive summary",
-     "quote": "faenas que no están siendo fiscalizadas por la Dirección de Obras Municipales de Colina y no cuentan con el permiso municipal respectivo.",
-     "translation": "works that are not being inspected by the Colina Municipal Works Directorate and do not have the respective municipal permit. (machine-assisted)",
-     "point": "Finds unpermitted, uninspected operations."
-    },
-    {
-     "sid": "CHL-P13",
-     "pinpoint": "Executive summary",
-     "quote": "ese municipio deberá incoar un procedimiento disciplinario tendiente a determinar las eventuales responsabilidades administrativas de los funcionarios involucrados",
-     "translation": "that municipality must open a disciplinary procedure to determine any administrative liability of the officials involved (machine-assisted)",
-     "point": "Orders a disciplinary procedure against officials."
-    },
-    {
      "sid": "CHL-P16",
      "pinpoint": "Body",
      "quote": "La Corte Suprema acogió un recurso de protección deducido por la comunidad indígena Mapuche Venancio Huenulao Epu y le ordenó a la Superintendencia del Medioambiente (SMA) investigar la eventual afectación",
@@ -853,7 +823,7 @@
    ],
    "gaps": [
     "No national statistics on DGA fines or stoppages for aggregate extraction were found.",
-    "The Comptroller's own site (contraloria.cl) is closed by robots.txt; the audit was read from the government transparency portal.",
+    "Comptroller (Contraloría) audits were not used: contraloria.cl is closed by robots.txt, and copies on other sites are not used for closed pages.",
     "Full texts of Supreme Court rulings were not read (court PDFs on pjud.cl extract with broken accents)."
    ]
   },
@@ -1013,5 +983,11 @@
     "Whether the standards have been adapted is unknown."
    ]
   }
- }
+ },
+ "retiredSids": [
+  {
+   "sid": "CHL-P13",
+   "reason": "Dropped 2026-12-07 (owner decision): read from a copy on another government site because the original host is closed by robots.txt; no second route to a closed page."
+  }
+ ]
 }
