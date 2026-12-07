@@ -1,0 +1,734 @@
+{
+ "schemaVersion": 1,
+ "country": "Indonesia",
+ "watch": "indonesia",
+ "scope": "National law only: the Mining Law as amended by Law No. 3 of 2020, Government Regulation No. 96 of 2021, Presidential Regulation No. 55 of 2022 (delegation to provinces), Government Regulation No. 26 of 2023 on sea sedimentation, the Ministry of Trade export prohibition list (2024 and 2026 amendments), the regional tax law (Law No. 1 of 2022), the coastal law (Law No. 27 of 2007) and the river regulation (GR No. 38 of 2011). Not read: the fourth Mining Law amendment (Law No. 2 of 2025), later amendments to GR 96/2021 and GR 26/2023, marine ministry implementing regulations, the Supreme Court decision itself, AMDAL thresholds (garbled copy), and provincial regulations. peraturan.bpk.go.id answered 403 and peraturan.go.id and jdih.setkab.go.id could not be reached.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "IDN-P01",
+   "title": "Law No. 3 of 2020 amending Law No. 4 of 2009 on Mineral and Coal Mining",
+   "originalTitle": "Undang-Undang Republik Indonesia Nomor 3 Tahun 2020 tentang Perubahan atas Undang-Undang Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara",
+   "issuer": "President and House of Representatives of Indonesia (copy published by the Ministry of Energy and Mineral Resources legal database, JDIH ESDM)",
+   "docType": "Amendment",
+   "number": "Law No. 3 of 2020",
+   "jurisdiction": "National",
+   "date": "2020-06-10",
+   "dateKind": "enactment (the date is quoted from the text layer of the scanned official copy, which reads the letter O for the digit 0)",
+   "dateQuote": "Disahkan di Jakarta pada tanggal 10 Juni 2O2O",
+   "status": "Amended",
+   "url": "https://jdih.esdm.go.id/common/dokumen-external/UU%20No.%203%20Thn%202020.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P02",
+   "title": "Government Regulation No. 96 of 2021 on the Implementation of Mineral and Coal Mining Business Activities",
+   "originalTitle": "Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2021 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara",
+   "issuer": "President of Indonesia (copy on the JDIH of the Coordinating Ministry for Infrastructure)",
+   "docType": "Rules",
+   "number": "Government Regulation No. 96 of 2021",
+   "jurisdiction": "National",
+   "date": "2021-09-09",
+   "dateKind": "enactment (the date is quoted from the text layer of the scanned official copy, which reads the letter O for the digit 0 and l for 1)",
+   "dateQuote": "Ditetapkan di Jakarta pada tanggal 9 September 2O2l",
+   "status": "Amended",
+   "url": "https://jdih.kemenkoinfra.go.id/dokumen/file/pp/2021/pp-no.-96-tahun-2021.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P03",
+   "title": "Presidential Regulation No. 55 of 2022 on the Delegation of Business Licensing in Mineral and Coal Mining",
+   "originalTitle": "Peraturan Presiden Republik Indonesia Nomor 55 Tahun 2022 tentang Pendelegasian Pemberian Perizinan Berusaha di Bidang Pertambangan Mineral dan Batubara",
+   "issuer": "President of Indonesia (copy on the JDIH of the City of Surabaya)",
+   "docType": "Rules",
+   "number": "Presidential Regulation No. 55 of 2022",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://jdih.surabaya.go.id/uploads/peraturan/2022perpres3578055.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P04",
+   "title": "Government Regulation No. 26 of 2023 on the Management of Sedimentation Products at Sea",
+   "originalTitle": "Peraturan Pemerintah Republik Indonesia Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi di Laut",
+   "issuer": "President of Indonesia (copy on the JDIH of the Coordinating Ministry for Infrastructure)",
+   "docType": "Rules",
+   "number": "Government Regulation No. 26 of 2023",
+   "jurisdiction": "National",
+   "date": "2023-05-15",
+   "dateKind": "enactment",
+   "dateQuote": "Ditetapkan di Jakarta pada tanggal 15 Mei 2023",
+   "status": "Amended",
+   "url": "https://jdih.kemenkoinfra.go.id/dokumen/file/pp/2023/pp-nomor-26-tahun-2023.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P05",
+   "title": "Ministry of Marine Affairs and Fisheries: statement of urgency for amending Ministerial Regulation No. 33 of 2023 (implementing Government Regulation No. 26 of 2023), following Supreme Court decision No. 5 P/HUM/2025",
+   "originalTitle": "Naskah Urgensi Perubahan atas Peraturan Menteri Kelautan dan Perikanan Nomor 33 Tahun 2023 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi di Laut",
+   "issuer": "Directorate General of Marine Management, Ministry of Marine Affairs and Fisheries",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://jdih.kkp.go.id/peraturan/naskah/2026permenkp006_kt.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P06",
+   "title": "Minister of Trade Regulation No. 30 of 2026, fifth amendment to Regulation No. 22 of 2023 on Goods Prohibited for Export",
+   "originalTitle": "Peraturan Menteri Perdagangan Republik Indonesia Nomor 30 Tahun 2026 tentang Perubahan Kelima atas Peraturan Menteri Perdagangan Nomor 22 Tahun 2023 tentang Barang yang Dilarang untuk Diekspor",
+   "issuer": "Minister of Trade (JDIH of the Ministry of Trade)",
+   "docType": "Amendment",
+   "number": "Minister of Trade Regulation No. 30 of 2026",
+   "jurisdiction": "National",
+   "date": "2026-11-24",
+   "dateKind": "enactment (date of promulgation not shown on the copy)",
+   "dateQuote": "Ditetapkan di Jakarta pada tanggal 24 November 2026",
+   "status": "Unknown",
+   "url": "https://jdih.kemendag.go.id/uploads/peraturan/2026/1796181368_5534a332d52c18dc9baa.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P07",
+   "title": "Minister of Trade Regulation No. 20 of 2024, second amendment to Regulation No. 22 of 2023 on Goods Prohibited for Export",
+   "originalTitle": "Peraturan Menteri Perdagangan Nomor 20 Tahun 2024 tentang Perubahan Kedua atas Peraturan Menteri Perdagangan Nomor 22 Tahun 2023 tentang Barang yang Dilarang untuk Diekspor",
+   "issuer": "Minister of Trade (JDIH of the Ministry of Trade)",
+   "docType": "Amendment",
+   "number": "Minister of Trade Regulation No. 20 of 2024",
+   "jurisdiction": "National",
+   "date": "2024-08-26",
+   "dateKind": "enactment",
+   "dateQuote": "Ditetapkan di Jakarta pada tanggal 26 Agustus 2024",
+   "status": "Amended",
+   "url": "https://jdih.kemendag.go.id/uploads/peraturan/2024/1785664445_80e4663686f18b41.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P08",
+   "title": "Law No. 1 of 2022 on Financial Relations between the Central Government and Regional Governments (regional taxes)",
+   "originalTitle": "Undang-Undang Republik Indonesia Nomor 1 Tahun 2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah",
+   "issuer": "President and House of Representatives of Indonesia (copy on the JDIH of the Ministry of Finance)",
+   "docType": "Statute",
+   "number": "Law No. 1 of 2022",
+   "jurisdiction": "National",
+   "date": "2022-01-05",
+   "dateKind": "promulgation (the text layer of the scanned copy runs the month and year together)",
+   "dateQuote": "Diundangkan di Jakarta pada tanggal 5 Januari2022",
+   "status": "In force",
+   "url": "https://jdih.kemenkeu.go.id/api/download/770ecf1d-664b-48a1-88f4-8849b8ca7258/1TAHUN2022UU.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P09",
+   "title": "Law No. 27 of 2007 on the Management of Coastal Areas and Small Islands",
+   "originalTitle": "Undang-Undang Republik Indonesia Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil",
+   "issuer": "President and House of Representatives of Indonesia (copy on the JDIH of the Ministry of Finance)",
+   "docType": "Statute",
+   "number": "Law No. 27 of 2007",
+   "jurisdiction": "National",
+   "date": "2007-07-17",
+   "dateKind": "enactment",
+   "dateQuote": "pada tanggal 17 Juli 2007",
+   "status": "Amended",
+   "url": "https://jdih.kemenkeu.go.id/api/download/fullText/2007/27TAHUN2007UU.pdf",
+   "language": "Indonesian"
+  },
+  {
+   "sid": "IDN-P10",
+   "title": "Government Regulation No. 38 of 2011 on Rivers",
+   "originalTitle": "Peraturan Pemerintah Republik Indonesia Nomor 38 Tahun 2011 tentang Sungai",
+   "issuer": "President of Indonesia (copy on the site of the Kutai Barat Regency housing and settlements office)",
+   "docType": "Rules",
+   "number": "Government Regulation No. 38 of 2011",
+   "jurisdiction": "National",
+   "date": "2011-07-27",
+   "dateKind": "enactment",
+   "dateQuote": "pada tanggal 27 Juli 2011",
+   "status": "Unknown",
+   "url": "https://disperkimtan.kutaibaratkab.go.id/admin/dashboard/production/pusat/regulasi-pemerintah/file/PP%20No%2038%20Thn%202011%20sungai.pdf",
+   "language": "Indonesian"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Land and river sand and gravel fall under the Mineral and Coal Mining Law, as amended by the amending law. Minerals are controlled by the State, and mining business is carried out under business licensing from the central government; powers that the old law gave to regional governments are now read as central powers unless the law says otherwise. The implementing government regulation on mining business classes sea sand, fill sand, river gravel, natural sandy gravel (sirtu) and ordinary sand without economically significant metal or non-metal minerals as \"rock\" (batuan), and the amended law creates a special Rock Mining Permit (SIPB) for certain rock types. Sand taken while clearing sea sediment is governed separately by Government Regulation No. 26 of 2023 under the marine affairs minister. According to the marine ministry, the Supreme Court (decision No. 5 P/HUM/2025) found three paragraphs of that regulation, on extracting and selling sea sand under a mining sales permit, contrary to the Marine Law, and the regulation was then amended.",
+   "provisions": [
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Preamble, consideration (a)",
+     "quote": "peran penting dan memenuhi hajat hidup orang banyak dikuasai oleh Negara untuk menunjang pembangunan nasional yang berkelanjutan",
+     "translation": "[minerals and coal, which] play an important role and meet the needs of many people, are controlled by the State to support sustainable national development (machine-assisted)",
+     "point": "States that mineral resources are controlled by the State."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(26), new Article 35(1)",
+     "quote": "Usaha Pertambangan dilaksanakan berdasarkan Perizinan Berusaha dari Pemerintah Pusat.",
+     "translation": "Mining business is carried out on the basis of Business Licensing from the Central Government. (machine-assisted)",
+     "point": "Places mining licensing with the central government."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(1), Article 1 point 13a",
+     "quote": "adalah izin yang diberikan untuk melaksanakan kegiatan Usaha Pertambangan batuan jenis tertentu atau untuk keperluan tertentu",
+     "translation": "is a permit granted to carry out mining business for certain types of rock or for certain purposes (machine-assisted)",
+     "point": "Defines the Rock Mining Permit (SIPB)."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(119), new Article 169C(g)",
+     "quote": "Undang-Undang lain yang mengatur tentang kewenangan Pemerintah Daerah di bidang Pertambangan Mineral dan Batubara wajib dimaknai sebagai kewenangan Pemerintah Pusat kecuali ditentukan lain dalam Undang-Undang ini.",
+     "translation": "[all regional government powers in Law No. 4 of 2009 and] other laws governing regional government powers in mineral and coal mining must be read as powers of the Central Government unless otherwise provided in this Law. (machine-assisted)",
+     "point": "Transfers regional mining powers to the central government."
+    },
+    {
+     "sid": "IDN-P02",
+     "pinpoint": "Article 2(1)(d)",
+     "quote": "kerikil sungai ayak tanpa pasir, krisoprase, kristal kuarsa, leusit, marmer, obsidian, onik, opal, pasir laut, pasir urug, pasir pasang, perlit",
+     "translation": "sieved river gravel without sand, chrysoprase, rock crystal, leucite, marble, obsidian, onyx, opal, sea sand, fill sand, building sand, perlite (machine-assisted)",
+     "point": "Lists sea sand, fill sand and river gravel among rock (batuan) commodities."
+    },
+    {
+     "sid": "IDN-P02",
+     "pinpoint": "Article 2(1)(d)",
+     "quote": "dan pasir yang tidak mengandung unsur Mineral logam atau unsur Mineral bukan logam dalam jumlah yang berarti ditinjau dari segi ekonomi Pertambangan",
+     "translation": "and sand that does not contain metallic or non-metallic mineral elements in amounts significant for mining economics (machine-assisted)",
+     "point": "Classes ordinary sand as rock unless it holds economically significant minerals."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 9(1)",
+     "quote": "Hasil Sedimentasi di Laut yang dapat dimanfaatkan berupa: a. pasir laut; dan/atau b. material sedimen lain berupa lumpur.",
+     "translation": "Sedimentation products at sea that may be used are: a. sea sand; and/or b. other sediment material in the form of mud. (machine-assisted)",
+     "point": "Brings sea sand from sediment clearing under the sea-sedimentation regulation."
+    },
+    {
+     "sid": "IDN-P05",
+     "pinpoint": "Chapter 1",
+     "quote": "Mahkamah Agung berdasarkan Putusan Nomor 5 P/HUM/2025 menyatakan bahwa Pasal 10 ayat (2), ayat (3), dan ayat (4) Peraturan Pemerintah Nomor 26 Tahun 2023",
+     "translation": "the Supreme Court, by Decision No. 5 P/HUM/2025, declared that Article 10 paragraphs (2), (3) and (4) of Government Regulation No. 26 of 2023 [conflict with Article 56 of Law No. 32 of 2014 on Marine Affairs] (machine-assisted)",
+     "point": "Records the Supreme Court ruling against the sea sand extraction and sales provisions."
+    }
+   ],
+   "gaps": [
+    "Later amendments not read: Law No. 2 of 2025 (fourth amendment of the Mining Law), the Job Creation Law changes, Government Regulations No. 25 of 2024 and No. 39 of 2025 amending GR 96/2021, and GR No. 31 of 2025 amending GR 26/2023 (no open official copy found).",
+    "The Supreme Court decision itself was not read; it is cited through the marine ministry document."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "A Rock Mining Permit (SIPB) is issued by the Minister on application by regional or village enterprises, domestic private companies, cooperatives or sole proprietorships that meet administrative, technical, environmental and financial requirements; it covers loose materials such as fill sand, building sand, river gravel, sirtu and sea sand, and an SIPB area may be at most 50 hectares. Larger rock-mining areas (WIUP) are obtained by applying for an area, not by auction, and a rock-mining production permit runs at most 5 years with two guaranteed extensions of 5 years each. Administrative requirements are processed electronically. A presidential regulation delegates the SIPB, and domestic-investment mining permits for rock within one province or at sea up to 12 nautical miles, to provincial governments. Sea sand from sediment clearing needs a Sea Sand Utilisation Permit from the marine affairs minister, applied for after the minister announces priority locations and volumes. No transit-pass system was found.",
+   "provisions": [
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(64), new Article 86A(4)",
+     "quote": "SIPB sebagaimana dimaksud pada ayat (1) diberikan oleh Menteri berdasarkan permohonan dari badan usaha milik daerah/badan usaha milik desa, Badan Usaha swasta dalam rangka penanaman modal dalam negeri, koperasi, atau perusahaan perseorangan",
+     "translation": "The SIPB referred to in paragraph (1) is granted by the Minister on application from regional/village-owned enterprises, private business entities under domestic investment, cooperatives or sole proprietorships (machine-assisted)",
+     "point": "Sets who may apply for an SIPB and who grants it."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(64), new Article 86C",
+     "quote": "Pemegang SIPB dapat diberikan wilayah paling luas 50 (lima puluh) hektare.",
+     "translation": "An SIPB holder may be granted an area of at most 50 (fifty) hectares. (machine-assisted)",
+     "point": "Caps an SIPB area at 50 hectares."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(39), Article 47(d)",
+     "quote": "untuk Pertambangan batuan paling lama 5 (lima) tahun dan dijamin memperoleh perpanjangan 2 (dua) kali masing-masing 5 (lima) tahun",
+     "translation": "for rock mining at most 5 (five) years, with a guaranteed extension 2 (two) times of 5 (five) years each (machine-assisted)",
+     "point": "Sets the production term for rock-mining permits at 5 years, extendable twice by 5 years."
+    },
+    {
+     "sid": "IDN-P02",
+     "pinpoint": "Article 17(4)",
+     "quote": "WIUP batuan sebagaimana dimaksud pada ayat (1) huruf d, huruf e, dan huruf f diperoleh dengan cara mengajukan permohonan wilayah.",
+     "translation": "[non-metal mineral, certain non-metal mineral and] rock WIUPs referred to in paragraph (1) letters d, e and f are obtained by applying for the area. (machine-assisted)",
+     "point": "Allocates rock-mining areas by application rather than auction."
+    },
+    {
+     "sid": "IDN-P02",
+     "pinpoint": "Article 129(4)",
+     "quote": "sungai ayak tanpa pasir, pasir urug, pasir pasang, kerikil berpasir alami (sirtu), tanah, pasir laut, tanah merah (laterit), tanah liat, dan batu gamping.",
+     "translation": "[river gravel,] sieved river gravel without sand, fill sand, building sand, natural sandy gravel (sirtu), soil, sea sand, red earth (laterite), clay and limestone. (machine-assisted)",
+     "point": "Lists the loose materials that may be mined under an SIPB."
+    },
+    {
+     "sid": "IDN-P02",
+     "pinpoint": "Article 131(3)",
+     "quote": "dilaksanakan terintegrasi secara elektronik sesuai dengan ketentuan peraturan",
+     "translation": "[administrative requirements] are processed in an integrated electronic manner in accordance with the regulations (machine-assisted)",
+     "point": "Requires SIPB administrative requirements to be handled electronically."
+    },
+    {
+     "sid": "IDN-P03",
+     "pinpoint": "Article 2(3)(c)-(d)",
+     "quote": "IUP dalam rangka penanaman modal dalam negeri untuk komoditas batuan dengan ketentuan: 1. berada dalam 1 (satu) daerah provinsi; atau 2. wilayah laut sampai dengan 12 (dua belas) mil laut; d. SIPB;",
+     "translation": "mining business permits under domestic investment for rock commodities, provided they are: 1. within 1 (one) province; or 2. in sea areas up to 12 (twelve) nautical miles; d. SIPB; (machine-assisted)",
+     "point": "Delegates rock-mining permits within one province or 12 nautical miles, and SIPBs, to provinces."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 10(1)",
+     "quote": "Pemanfaatan Hasil Sedimentasi di Laut sebagaimana dimaksud dalam Pasal 9 wajib memiliki Izin Pemanfaatan Pasir Laut.",
+     "translation": "[A business actor who will clear sea sedimentation and carry out] utilisation of sedimentation products at sea as referred to in Article 9 must hold a Sea Sand Utilisation Permit. (machine-assisted)",
+     "point": "Requires a Sea Sand Utilisation Permit for sea sediment clearing and use."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 16(1)",
+     "quote": "Menteri mengumumkan sebaran lokasi prioritas dan volume Hasil Sedimentasi di Laut",
+     "translation": "The Minister announces the distribution of priority locations and the volume of sedimentation products at sea (machine-assisted)",
+     "point": "Starts the sea sand permit process with a public announcement of priority sites."
+    }
+   ],
+   "gaps": [
+    "Ministerial regulations on SIPB procedure and the provincial implementation were not read.",
+    "Whether any transport documents or e-permits track sand haulage was not found.",
+    "The SIPB term in GR 96/2021 Article 133 could not be quoted cleanly from the scanned copy."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "In rivers, mining commodities (sediment, sand, gravel and stones carried by the flow) may be taken only from rivers whose beds are rising, as a way of keeping the channel's dimensions, and any activity in the river space, including taking mining commodities, needs a permit. SIPB holders may not use explosives or transfer the permit, and applicants must state that they will not use explosives. Sea sediment management is excluded from port working areas and special terminals, mining permit areas, shipping lanes and core zones of conservation areas; clearing must use suction vessels that are environmentally friendly, with Indonesian-flagged vessels preferred. The coastal law prohibits sand mining where it causes technical, ecological, social or cultural damage or pollution or harms nearby communities. No numeric depth, volume, distance or seasonal limits were found in the texts read.",
+   "provisions": [
+    {
+     "sid": "IDN-P10",
+     "pinpoint": "Article 21(2)-(3)",
+     "quote": "dilakukan melalui pengaturan pengambilan komoditas tambang di sungai. (3) Pengambilan komoditas tambang di sungai sebagaimana dimaksud pada ayat (2) hanya dapat dilakukan pada sungai yang mengalami kenaikan dasar sungai.",
+     "translation": "[keeping the river channel dimensions] is done by regulating the taking of mining commodities in rivers. (3) Taking mining commodities in rivers as referred to in paragraph (2) may only be done in rivers whose beds are rising. (machine-assisted)",
+     "point": "Limits river sand and gravel extraction to rivers with rising beds."
+    },
+    {
+     "sid": "IDN-P10",
+     "pinpoint": "Elucidation of Article 21(2)",
+     "quote": "adalah bahan galian di sungai berupa sedimen, pasir, kerikil, dan batu yang dapat terbawa aliran sungai.",
+     "translation": "is excavated material in rivers in the form of sediment, sand, gravel and stone that can be carried by the river flow. (machine-assisted)",
+     "point": "Defines river mining commodities as sediment, sand, gravel and stone."
+    },
+    {
+     "sid": "IDN-P10",
+     "pinpoint": "Article 57(1)",
+     "quote": "Setiap orang yang akan melakukan kegiatan pada ruang sungai wajib memperoleh izin.",
+     "translation": "Every person who will carry out an activity in the river space must obtain a permit. (machine-assisted)",
+     "point": "Requires a permit for activities in the river space."
+    },
+    {
+     "sid": "IDN-P10",
+     "pinpoint": "Article 57(2)(i)-(j)",
+     "quote": "pembuangan air limbah ke sungai; pengambilan komoditas tambang di sungai; dan",
+     "translation": "discharging wastewater into rivers; taking mining commodities in rivers; and (machine-assisted)",
+     "point": "Lists taking mining commodities among river activities that need a permit."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(64), new Article 86G",
+     "quote": "Pemegang SIPB dilarang: a. memindahtangankan SIPB kepada pihak lain; atau b. menggunakan bahan peledak dalam pelaksanaan kegiatan Penambangan;",
+     "translation": "SIPB holders are prohibited from: a. transferring the SIPB to another party; or b. using explosives in mining activities; (machine-assisted)",
+     "point": "Bans transfer of SIPBs and the use of explosives."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 3(1)",
+     "quote": "dikecualikan pada: a. daerah lingkungan kerja, daerah lingkungan kepentingan pelabuhan, dan terminal khusus; b. wilayah izin usaha pertambangan; c. alur pelayaran; dan",
+     "translation": "[management of sedimentation products at sea] is excluded in: a. port working areas, port interest areas and special terminals; b. mining business permit areas; c. shipping lanes; and [d. core zones of conservation areas] (machine-assisted)",
+     "point": "Keeps sea sediment extraction out of ports, mining permit areas and shipping lanes."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 7(2)-(3)",
+     "quote": "Hasil Sedimentasi di Laut sebagaimana dimaksud pada ayat (1) berupa kapal isap.",
+     "translation": "[The means used to clear] sedimentation products at sea as referred to in paragraph (1) are suction vessels. (machine-assisted)",
+     "point": "Requires suction vessels for sea sediment clearing."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 7(2)",
+     "quote": "harus memenuhi kriteria paling sedikit: a. tidak mengancam kepunahan biota laut;",
+     "translation": "[environmentally friendly means] must meet at least these criteria: a. not threatening the extinction of marine biota; (machine-assisted)",
+     "point": "Sets environmental criteria for dredging vessels."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 8(1)",
+     "quote": "Kapal isap sebagaimana dimaksud dalam Pasal 7 ayat (3) diutamakan kapal berbendera Indonesia.",
+     "translation": "Suction vessels as referred to in Article 7(3) are preferably Indonesian-flagged vessels. (machine-assisted)",
+     "point": "Prefers Indonesian-flagged dredgers."
+    },
+    {
+     "sid": "IDN-P09",
+     "pinpoint": "Article 35(i)",
+     "quote": "melakukan penambangan pasir pada wilayah yang apabila secara teknis, ekologis, sosial, dan/atau budaya menimbulkan kerusakan lingkungan dan/atau pencemaran lingkungan dan/atau merugikan Masyarakat sekitarnya;",
+     "translation": "carrying out sand mining in an area where, technically, ecologically, socially and/or culturally, it causes environmental damage and/or pollution and/or harms the surrounding community; (machine-assisted)",
+     "point": "Prohibits damaging sand mining in coastal areas and small islands."
+    }
+   ],
+   "gaps": [
+    "No depth, distance-from-structure, volume or seasonal limits found; ministerial rules on river sand mining (Ministry of Public Works) and good mining practice (ESDM) were not read.",
+    "Status of GR 38/2011 under the Water Resources Law of 2019 not confirmed."
+   ]
+  },
+  "assessment": {
+   "status": "partial",
+   "summary": "An SIPB holder may start mining once it has a mining planning document, made up of a technical document with at least reserve information and a mining plan, and an environmental document; applicants also sign a statement committing to environmental protection law. For sea sand, clearing must follow a planning document drawn up by a study team of ministries, the hydrographic agency, regional government and universities, covering priority locations, mineral types and volumes, forecast environmental impacts and a rehabilitation plan. The thresholds at which sand mining needs a full environmental impact assessment (AMDAL) were not quoted.",
+   "provisions": [
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(64), new Article 86A(7)",
+     "quote": "Pemegang SIPB dapat langsung melakukan Penambangan setelah memiliki dokumen perencanaan Penambangan.",
+     "translation": "An SIPB holder may directly carry out mining after having a mining planning document. (machine-assisted)",
+     "point": "Allows mining once a planning document exists."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(64), new Article 86A(8)",
+     "quote": "dokumen teknis yang memuat paling sedikit informasi cadangan dan rencana Penambangan; dan b. dokumen lingkungan hidup.",
+     "translation": "[a.] a technical document containing at least reserve information and the mining plan; and b. an environmental document. (machine-assisted)",
+     "point": "Requires an environmental document as part of the SIPB planning document."
+    },
+    {
+     "sid": "IDN-P02",
+     "pinpoint": "Article 131(5)",
+     "quote": "berupa surat pernyataan kesanggupan untuk mematuhi ketentuan peraturan perundang-undangan di bidang perlindungan dan pengelolaan lingkungan hidup.",
+     "translation": "[the environmental requirement] takes the form of a statement of commitment to comply with the laws on environmental protection and management. (machine-assisted)",
+     "point": "Makes an environmental compliance statement an SIPB requirement."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 5(3)",
+     "quote": "memuat: a. sebaran lokasi prioritas, jenis mineral, dan volume Hasil Sedimentasi di Laut; b. prakiraan dampak sedimentasi terhadap lingkungan;",
+     "translation": "[the planning document] contains: a. the distribution of priority locations, mineral types and volume of sedimentation products at sea; b. a forecast of the environmental impacts of sedimentation; (machine-assisted)",
+     "point": "Requires a planning document with volumes and impact forecasts before sea sand clearing."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 5(6)",
+     "quote": "e. instansi yang membidangi hidrografi dan oseanografi; f. pemerintah daerah; g. perguruan tinggi; dan",
+     "translation": "e. the agency responsible for hydrography and oceanography; f. regional government; g. universities; and (machine-assisted)",
+     "point": "Includes hydrographers, regional government and universities on the study team."
+    }
+   ],
+   "gaps": [
+    "AMDAL and UKL-UPL thresholds for rock mining and sea sand dredging (Minister of Environment and Forestry Regulation No. 4 of 2021) were read, but the table text is garbled in the copy and not quoted.",
+    "No requirement for replenishment or sediment-budget studies for river sand found."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "The Minister supervises all mining permit holders, including SIPB holders, through mine inspectors and mining supervisory officials; supervision is periodic and its results are to be reported to the public. SIPB holders report on their activities to the Minister. Where licensing is delegated, provincial inspectors and supervisors report to the governor, who must follow up violations with guidance or administrative sanctions. Sea sand permit holders report every 3 months on location, volume, vessels and destination; suction vessels may carry a ministry monitoring officer; and compliance is supervised at least 2 times a year. No GPS, satellite or weighbridge requirements were found.",
+   "provisions": [
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(100), Article 140",
+     "quote": "Menteri melakukan pengawasan atas pelaksanaan kegiatan Usaha Pertambangan yang dilakukan oleh pemegang IUP,",
+     "translation": "The Minister supervises the conduct of mining business activities by holders of IUPs, [IUPKs, IPRs, SIPBs and other permits] (machine-assisted)",
+     "point": "Makes the Minister responsible for supervising permit holders, SIPB holders included."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(101), Article 141(6)",
+     "quote": "dilakukan secara berkala dan laporan hasil pengawasannya disampaikan kepada publik sesuai dengan ketentuan peraturan perundang-undangan.",
+     "translation": "[supervision] is carried out periodically and reports of its results are conveyed to the public in accordance with the regulations. (machine-assisted)",
+     "point": "Requires periodic supervision with public reporting."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(64), new Article 86F(c)",
+     "quote": "menyampaikan laporan pelaksanaan kegiatan SIPB kepada Menteri.",
+     "translation": "submit reports on the implementation of SIPB activities to the Minister. (machine-assisted)",
+     "point": "Obliges SIPB holders to report their activities."
+    },
+    {
+     "sid": "IDN-P03",
+     "pinpoint": "Article 2(8)",
+     "quote": "Inspektur tambang dan pejabat pengawas Pertambangan sebagaimana dimaksud pada ayat (7) wajib melaporkan hasil pengawasan kepada gubernur.",
+     "translation": "Mine inspectors and mining supervisory officials as referred to in paragraph (7) must report the results of supervision to the governor. (machine-assisted)",
+     "point": "Has provincial inspectors report to the governor on delegated permits."
+    },
+    {
+     "sid": "IDN-P03",
+     "pinpoint": "Article 2(9)",
+     "quote": "gubernur wajib menindaklanjuti dalam bentuk: a. pembinaan; atau b. pemberian sanksi administratif.",
+     "translation": "the governor must follow up in the form of: a. guidance; or b. administrative sanctions. (machine-assisted)",
+     "point": "Requires governors to act on violations found."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 21(1)",
+     "quote": "wajib menyampaikan laporan kegiatan kepada Menteri setiap 3 (tiga) bulan sejak Pelaku Usaha memulai kegiatan",
+     "translation": "[a holder of a Sea Sand Utilisation Permit] must submit activity reports to the Minister every 3 (three) months from when the business actor starts activities (machine-assisted)",
+     "point": "Requires quarterly reports from sea sand permit holders."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 8(3)",
+     "quote": "Kapal isap yang digunakan sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat disertai Petugas Pemantau.",
+     "translation": "Suction vessels used as referred to in paragraphs (1) and (2) may be accompanied by a Monitoring Officer. (machine-assisted)",
+     "point": "Allows ministry monitors on board dredgers."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 22(2)",
+     "quote": "dilakukan secara berkala paling sedikit 2 (dua) kali dalam 1 (satu) tahun atau sewaktu-waktu sesuai kebutuhan.",
+     "translation": "[supervision] is carried out periodically at least 2 (two) times in 1 (one) year or at any time as needed. (machine-assisted)",
+     "point": "Sets supervision of sea sand permits at least twice a year."
+    }
+   ],
+   "gaps": [
+    "No requirement found for vessel tracking, satellite or drone monitoring, or weighbridges.",
+    "Whether supervision reports are actually published was not checked."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Mining without a permit is a criminal offence punishable by up to 5 years in prison and a fine of up to one hundred billion rupiah. The same penalty applies to anyone who stores, processes, transports or sells minerals that do not come from a permit holder. Courts may add confiscation of the goods used and the profits made, and payment of costs caused by the offence. Permit holders, SIPB holders included, face administrative sanctions: written warnings, fines, temporary suspension and revocation. Under the coastal law, intentional sand mining in prohibited coastal areas carries 2 to 10 years in prison and a fine of Rp2.000.000.000,00 to Rp10.000.000.000,00. Sea sand clearing without a utilisation permit draws administrative sanctions, including an order to stop.",
+   "provisions": [
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(110), Article 158",
+     "quote": "Setiap orang yang melakukan Penambangan tanpa izin sebagaimana dimaksud dalam Pasal 35 dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak",
+     "translation": "Every person who carries out mining without a permit as referred to in Article 35 is punished with imprisonment of at most 5 (five) years and a fine of at most [one hundred billion rupiah] (machine-assisted)",
+     "point": "Makes unlicensed mining a crime punishable by up to 5 years in prison."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(113), Article 161",
+     "quote": "Pengangkutan, Penjualan Mineral dan/atau Batubara yang tidak berasal dari pemegang IUP, IUPK, IPR, SIPB atau izin",
+     "translation": "[Every person who stores, uses, processes,] transports or sells minerals and/or coal that do not come from holders of an IUP, IUPK, IPR, SIPB or permit [is punished likewise] (machine-assisted)",
+     "point": "Criminalises trading and transporting minerals from unlicensed sources."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(116), Article 164",
+     "quote": "kepada pelaku tindak pidana dapat dikenai pidana tambahan berupa: a. perampasan barang yang digunakan dalam melakukan tindak pidana;",
+     "translation": "offenders may be given additional penalties in the form of: a. confiscation of goods used in committing the offence; (machine-assisted)",
+     "point": "Allows confiscation of equipment used in mining offences."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(106), Article 151(2)",
+     "quote": "Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa: a. peringatan tertulis; b. denda; c. penghentian sementara sebagian atau seluruh kegiatan Eksplorasi atau Operasi Produksi;",
+     "translation": "Administrative sanctions as referred to in paragraph (1) are: a. written warnings; b. fines; c. temporary suspension of part or all exploration or production activities; (machine-assisted)",
+     "point": "Sets administrative sanctions for permit holders."
+    },
+    {
+     "sid": "IDN-P09",
+     "pinpoint": "Article 73(1)",
+     "quote": "Dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit Rp2.000.000.000,00 (dua miliar rupiah) dan paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah)",
+     "translation": "Punished with imprisonment of at least 2 (two) and at most 10 (ten) years and a fine of at least Rp2,000,000,000.00 (two billion rupiah) and at most Rp10,000,000,000.00 (ten billion rupiah) (machine-assisted)",
+     "point": "Sets 2 to 10 years and fines for listed coastal offences."
+    },
+    {
+     "sid": "IDN-P09",
+     "pinpoint": "Article 73(1)(d)",
+     "quote": "melakukan penambangan pasir sebagaimana dimaksud dalam Pasal 35 huruf i.",
+     "translation": "carrying out sand mining as referred to in Article 35 letter i. (machine-assisted)",
+     "point": "Applies those penalties to prohibited coastal sand mining."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 23(2)",
+     "quote": "Sanksi administratif sebagaimana dimaksud pada ayat (1) terdiri atas: a. peringatan tertulis;",
+     "translation": "Administrative sanctions as referred to in paragraph (1) consist of: a. written warnings; [b. temporary suspension; c. revocation of the permit; d. stopping of activities; and/or e. administrative fines] (machine-assisted)",
+     "point": "Sets administrative sanctions for sea sand permit breaches."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 27",
+     "quote": "Sanksi administratif berupa penghentian kegiatan sebagaimana dimaksud dalam Pasal 23 ayat (2) huruf d dikenai apabila Pelaku Usaha tidak melaksanakan kewajiban",
+     "translation": "The administrative sanction of stopping activities as referred to in Article 23(2)(d) is imposed if the business actor does not carry out the obligation [to hold a Sea Sand Utilisation Permit] (machine-assisted)",
+     "point": "Orders a stop to sea sand clearing without a permit."
+    }
+   ],
+   "gaps": [
+    "The fine figure in Article 158 is given in words here because the scanned text layer garbles the digits.",
+    "Fine schedules for administrative sanctions (government and ministerial regulations) not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "Archive records show police and prosecutors charging unlicensed sand miners under the Mining Law, from village heads to suction-pump operators, with equipment seized; the marine ministry stopping unlicensed sea sand dredging off small islands; and repeated raids on illegal river mining on the Progo, Jeneberang and other rivers. The marine ministry records that the Supreme Court annulled the sea sand extraction and sales provisions of Government Regulation No. 26 of 2023. No official statistics on prosecutions or seizures were found.",
+   "provisions": [
+    {
+     "sid": "IDN-P05",
+     "pinpoint": "Chapter 3",
+     "quote": "Putusan Mahkamah Agung Nomor 5 P/HUM/2025 mengenai Pengujian PP Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi di Laut telah membatalkan Pasal 10 ayat (2), ayat (3), dan ayat (4)",
+     "translation": "Supreme Court Decision No. 5 P/HUM/2025 on the review of GR No. 26 of 2023 on the Management of Sedimentation Products at Sea annulled Article 10 paragraphs (2), (3) and (4) (machine-assisted)",
+     "point": "Records a court ruling that struck down the sea sand sales provisions."
+    }
+   ],
+   "records": [
+    "indonesia:IDN-082",
+    "indonesia:IDN-088",
+    "indonesia:IDN-049",
+    "indonesia:IDN-075",
+    "indonesia:IDN-085",
+    "indonesia:IDN-012",
+    "indonesia:IDN-032",
+    "indonesia:IDN-070",
+    "indonesia:IDN-024",
+    "indonesia:IDN-074",
+    "indonesia:IDN-037",
+    "indonesia:IDN-017",
+    "indonesia:IDN-081",
+    "indonesia:IDN-031",
+    "indonesia:IDN-073",
+    "indonesia:IDN-089"
+   ],
+   "gaps": [
+    "No official enforcement statistics (police, ESDM inspectorate, BPK audits) found; the BPK audit on sea sand export supervision was found in search but not read.",
+    "The Supreme Court decision text was not read directly."
+   ]
+  },
+  "trade_revenue": {
+   "status": "documented",
+   "summary": "Indonesia prohibits the export of \"other natural sand\" (HS ex 2505.90.00) and raw silica and quartz sand under the mining section of its export prohibition list. For sand from clearing sea sedimentation, the newest amendment (enacted in November, in force 30 days after promulgation; promulgation date not shown) prohibits export of such sand other than sand that meets specifications set by the marine affairs minister. The earlier text prohibited export of sea-sediment sand with D50 grain size below 0,25 mm or above 2,0 mm, or with listed shell or metal contents. The sea-sedimentation regulation allows sea sand export only once domestic needs are met, with an export licence from the trade minister issued on the marine minister's recommendation and subject to export duty; permit holders pay non-tax state revenue (PNBP). On land, the regional tax on non-metal minerals and rock (Pajak MBLB) covers sand and gravel, based on volume times a benchmark price, at a rate of at most twenty per cent set by regional regulation, with a provincial surcharge (opsen); SIPB holders own the rock they produce once they pay regional tax.",
+   "provisions": [
+    {
+     "sid": "IDN-P06",
+     "pinpoint": "Annex, IV Mining, items 183-184",
+     "quote": "183. ex 2505.10.00 Pasir silika dan pasir kuarsa yang belum mengalami proses pengolahan (raw) 184. ex 2505.90.00 Pasir alam lainnya",
+     "translation": "183. ex 2505.10.00 Silica sand and quartz sand that have not been processed (raw) 184. ex 2505.90.00 Other natural sand (machine-assisted)",
+     "point": "Keeps raw silica sand and other natural sand on the export prohibition list."
+    },
+    {
+     "sid": "IDN-P06",
+     "pinpoint": "Annex, VII Sea sedimentation products, item 401",
+     "quote": "Selain pasir hasil sedimentasi di laut yang mengacu pada spesifikasi pasir laut hasil sedimentasi di laut yang ditetapkan menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan.",
+     "translation": "Other than sea-sedimentation sand that conforms to the specifications for sea sand from sedimentation set by the minister responsible for marine affairs and fisheries. (machine-assisted)",
+     "point": "Prohibits export of sea-sediment sand that does not meet marine ministry specifications."
+    },
+    {
+     "sid": "IDN-P06",
+     "pinpoint": "Article II",
+     "quote": "Peraturan Menteri ini mulai berlaku setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan.",
+     "translation": "This Ministerial Regulation comes into force 30 (thirty) days after the date of promulgation. (machine-assisted)",
+     "point": "Brings the change into force 30 days after promulgation."
+    },
+    {
+     "sid": "IDN-P07",
+     "pinpoint": "Annex, VII Sea sedimentation products, item 404",
+     "quote": "Pasir alam yang berasal dari pembersihan hasil sedimentasi di laut yang memiliki ukuran butiran D50 < 0,25 mm atau D50 > 2,0 mm",
+     "translation": "Natural sand from clearing sea sedimentation with a grain size D50 < 0.25 mm or D50 > 2.0 mm [or listed shell and metal contents] (machine-assisted)",
+     "point": "Earlier prohibited export of sea-sediment sand with D50 below 0,25 mm or above 2,0 mm."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 9(2)(d)",
+     "quote": "ekspor sepanjang kebutuhan dalam negeri terpenuhi dan sesuai dengan ketentuan peraturan perundang-undangan.",
+     "translation": "export, as long as domestic needs are met and in accordance with the regulations. (machine-assisted)",
+     "point": "Allows sea sand export only after domestic needs are met."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 15(4)",
+     "quote": "diterbitkan setelah mendapatkan rekomendasi dari Menteri dan dikenakan bea keluar sesuai dengan ketentuan peraturan perundang-undangan.",
+     "translation": "[the export business licence] is issued after a recommendation from the Minister and is subject to export duty in accordance with the regulations. (machine-assisted)",
+     "point": "Requires a marine ministry recommendation and export duty for sea sand exports."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 20(1)",
+     "quote": "wajib membayar PNBP sesuai dengan ketentuan peraturan perundang-undangan di bidang kelautan dan perikanan.",
+     "translation": "[permit holders] must pay non-tax state revenue (PNBP) in accordance with marine and fisheries regulations. (machine-assisted)",
+     "point": "Charges sea sand permit holders non-tax state revenue."
+    },
+    {
+     "sid": "IDN-P08",
+     "pinpoint": "Article 71(1)(u)-(x)",
+     "quote": "u. obsidian; v. oker; w. pasir dan kerikil; x. pasir kuarsa;",
+     "translation": "u. obsidian; v. ochre; w. sand and gravel; x. quartz sand; (machine-assisted)",
+     "point": "Includes sand and gravel in the regional MBLB tax base."
+    },
+    {
+     "sid": "IDN-P08",
+     "pinpoint": "Article 73(2)",
+     "quote": "Nilai jual sebagaimana dimaksud pada ayat (1) dihitung berdasarkan perkalian volume/tonase pengambilan MBLB dengan harga patokan tiap-tiap jenis MBLB.",
+     "translation": "The sale value referred to in paragraph (1) is calculated by multiplying the volume/tonnage extracted by the benchmark price of each type of MBLB. (machine-assisted)",
+     "point": "Bases the tax on volume times a benchmark price."
+    },
+    {
+     "sid": "IDN-P08",
+     "pinpoint": "Article 74(1)",
+     "quote": "Tarif Pajak MBLB ditetapkan paling tinggi sebesar",
+     "translation": "The MBLB tax rate is set at most at [twenty per cent, as the words that follow in the text state] (machine-assisted)",
+     "point": "Caps the MBLB tax rate (at twenty per cent in words)."
+    },
+    {
+     "sid": "IDN-P08",
+     "pinpoint": "Article 1 point 59",
+     "quote": "Opsen Pajak MBLB adalah Opsen yang dikenakan oleh provinsi atas pokok Pajak MBLB",
+     "translation": "the MBLB tax surcharge is a surcharge imposed by the province on the principal MBLB tax (machine-assisted)",
+     "point": "Lets provinces add a surcharge on the MBLB tax."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(64), new Article 86E(b)",
+     "quote": "memiliki batuan jenis tertentu atau untuk keperluan tertentu yang telah diproduksi setelah membayar pajak daerah sesuai dengan ketentuan peraturan perundang-undangan",
+     "translation": "to own the rock of certain types or for certain purposes that has been produced after paying regional tax in accordance with the regulations (machine-assisted)",
+     "point": "Gives SIPB holders ownership of rock produced once regional tax is paid."
+    }
+   ],
+   "gaps": [
+    "How the trade rule relates to the Supreme Court ruling was not established; the marine ministry specifications for exportable sea sand were not read.",
+    "PNBP rates for sea sand (GR 85/2021) and export duty rates were not read.",
+    "No import rules found."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "People directly harmed by mining may claim fair compensation for faults in mining operations and sue in court over losses from mining that breaks the rules. Supervision of sea sand permits is meant to protect, among other things, the socio-economic interests of communities, and the coastal law bans sand mining that harms nearby communities. The Mining Law provides a People's Mining Permit (IPR) for small, low-investment mining in designated people's mining areas. No consultation procedure or dedicated grievance route for sand mining was found.",
+   "provisions": [
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(105), Article 145(1)(a)",
+     "quote": "Masyarakat yang terkena dampak negatif langsung dari kegiatan Usaha Pertambangan berhak: a. memperoleh ganti rugi yang layak akibat kesalahan dalam pengusahaan kegiatan Pertambangan",
+     "translation": "Communities directly and negatively affected by mining business are entitled to: a. obtain fair compensation for faults in conducting mining activities (machine-assisted)",
+     "point": "Gives affected communities a right to compensation."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(105), Article 145(1)(b)",
+     "quote": "mengajukan gugatan melalui pengadilan terhadap kerugian akibat pengusahaan Pertambangan yang menyalahi ketentuan.",
+     "translation": "to file a lawsuit in court for losses from mining operations that violate the rules. (machine-assisted)",
+     "point": "Gives affected communities a right to sue."
+    },
+    {
+     "sid": "IDN-P01",
+     "pinpoint": "Article I(1), Article 1 point 10",
+     "quote": "adalah izin untuk melaksanakan Usaha Pertambangan dalam wilayah pertambangan rakyat dengan luas wilayah dan investasi terbatas.",
+     "translation": "[A People's Mining Permit (IPR)] is a permit to carry out mining business in a people's mining area with limited area and investment. (machine-assisted)",
+     "point": "Provides a small-scale permit route for community miners."
+    },
+    {
+     "sid": "IDN-P04",
+     "pinpoint": "Article 22(1)",
+     "quote": "dilakukan dalam rangka menjaga daya dukung ekosistem pesisir dan laut, keterpeliharaan ekosistem pesisir dan laut, fungsi alur, dan kepentingan sosial ekonomi masyarakat.",
+     "translation": "[supervision] is carried out to maintain the carrying capacity of coastal and marine ecosystems, their upkeep, channel functions and the socio-economic interests of communities. (machine-assisted)",
+     "point": "Names community socio-economic interests as an aim of sea sand supervision."
+    }
+   ],
+   "gaps": [
+    "No public consultation or hearing requirement for SIPB or sea sand permits found in the texts read.",
+    "Provincial rules on community sand mining not read."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No policy on manufactured sand, recycled aggregates or other substitutes found or read."
+   ]
+  }
+ }
+}

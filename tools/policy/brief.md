@@ -49,4 +49,4 @@ For each country: cells documented, partial, none and unknown; sources used and 
 - Copy quotes from the downloaded text, not from memory, and keep them clear of footnote markers such as `1 [` and of page breaks. Check them locally before running `verify.py` (`.literature-work/bin/build_policy.py` does this).
 - Keep years out of summaries and points unless the year appears in a quote of that cell; write "the 2023 amendment" as "the amendment".
 - Search the archive first: official records often point to the newest rules (the Bangladesh Rules of 2025 were found that way).
-
+- Never query a search engine, or a site's own search, from the shell or a browser unless `tools/press/robots.py` first confirms that the search address is open to `Claude-User`; record every such use in the report. (Batch 1, 7 December 2026, broke this once on the gov.cn site search.)

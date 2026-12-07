@@ -1,0 +1,907 @@
+{
+ "schemaVersion": 1,
+ "country": "Sri Lanka",
+ "watch": "sri-lanka",
+ "scope": "National law and policy. Read: the Mines and Minerals Act No. 33 of 1992 and the Amendment Act No. 66 of 2009; amendments to the Mining (Licensing) Regulations of 2016, 2019, 2021 and 2023 and GSMB licensing documents (artisanal licence requirements, transport licence form); the Removal of Sand Regulations No. 1 of 2007 for protected areas; the Coast Conservation Act No. 57 of 1981 and the Amendment Act No. 49 of 2011; the Coastal Zone and Coastal Resource Management Plan 2018; the National Environmental Act prescribed-projects list (as given by the CEA); the National Policy on Sand as a Resource for the Construction Industry; the National Mineral Policy 2026; the GSMB Annual Report 2022 and the Sri Lanka Land Development Corporation Annual Report 2021 (both with Auditor General observations). English is an official language; the English texts of the Acts are official, but the Sinhala text prevails in case of inconsistency. Not read: the principal Mining (Licensing) Regulations 1993 (image scan only), GSMB Industry Circular 01/2026 and the Sinhala construction-minerals manual (unreadable scan and legacy-font text), the December 2019 Cabinet decision and GSMB circular on transport permits, Auditor General reports (site timed out), court judgments, and lawnet.gov.lk (certificate does not match the host) and documents.gov.lk (old gazette links return 404 or fail TLS).",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "LKA-P01",
+   "title": "Mines and Minerals Act, No. 33 of 1992 (official English text; FAOLEX copy, OCR of the printed Act)",
+   "issuer": "Parliament of Sri Lanka",
+   "docType": "Statute",
+   "number": "Act No. 33 of 1992",
+   "jurisdiction": "National",
+   "date": "1992-07-28",
+   "dateKind": "date of the Act (certification)",
+   "dateQuote": "28th July , 1992",
+   "status": "Amended",
+   "url": "https://faolex.fao.org/docs/pdf/srl91267.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P02",
+   "title": "Mines and Minerals (Amendment) Act, No. 66 of 2009 (official English text, published by the Geological Survey and Mines Bureau)",
+   "issuer": "Parliament of Sri Lanka",
+   "docType": "Amendment",
+   "number": "Act No. 66 of 2009",
+   "jurisdiction": "National",
+   "date": "2009-11-17",
+   "dateKind": "certification",
+   "dateQuote": "Certified on 17th November, 2009",
+   "status": "In force",
+   "url": "https://www.gsmb.gov.lk/images/content/acts_regulations/66-2009_English_Act.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P03",
+   "title": "Mining (Licensing) Regulations amendment: definitions of building materials and industrial minerals (Gazette Extraordinary No. 1954/35)",
+   "issuer": "President of Sri Lanka, under section 64 of the Mines and Minerals Act (copy published by the Geological Survey and Mines Bureau)",
+   "docType": "Gazette notice",
+   "number": "Gazette Extraordinary No. 1954/35",
+   "jurisdiction": "National",
+   "date": "2016-02-19",
+   "dateKind": "gazette date",
+   "dateQuote": "No. 1954/35 - FRIDAY, FEBRUARY 19, 2016",
+   "status": "In force",
+   "url": "https://www.gsmb.gov.lk/images/content/acts_regulations/Regulations/eng/20160219_No_1954-35_E.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P04",
+   "title": "Mining (Licensing) Regulations amendment: industrial mining licence categories and fees (Gazette Extraordinary No. 2130/45)",
+   "issuer": "President of Sri Lanka, under section 64 of the Mines and Minerals Act (copy published by the Geological Survey and Mines Bureau)",
+   "docType": "Gazette notice",
+   "number": "Gazette Extraordinary No. 2130/45",
+   "jurisdiction": "National",
+   "date": "2019-07-04",
+   "dateKind": "gazette date",
+   "dateQuote": "No. 2130/45 – THURSDAY JULY, 04, 2019",
+   "status": "Amended",
+   "url": "https://www.gsmb.gov.lk/images/content/acts_regulations/Regulations/eng/20190704_No_2130-45_E.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P05",
+   "title": "Mining (Licensing) Regulations amendment: licence validity (Gazette Extraordinary No. 2249/15)",
+   "issuer": "Minister of Environment, under section 64 of the Mines and Minerals Act (copy published by the Geological Survey and Mines Bureau)",
+   "docType": "Gazette notice",
+   "number": "Gazette Extraordinary No. 2249/15",
+   "jurisdiction": "National",
+   "date": "2021-10-13",
+   "dateKind": "gazette date",
+   "dateQuote": "No. 2249/15 - WEDNESDAY, OCTOBER 13, 2021",
+   "status": "In force",
+   "url": "https://www.gsmb.gov.lk/images/content/acts_regulations/Regulations/eng/20211013_No_2249-15_E.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P06",
+   "title": "Mining (Licensing) Regulations amendment: royalties, records and fees (Gazette Extraordinary No. 2313/37)",
+   "issuer": "Minister of Environment, under section 64 of the Mines and Minerals Act (copy published by the Geological Survey and Mines Bureau)",
+   "docType": "Gazette notice",
+   "number": "Gazette Extraordinary No. 2313/37",
+   "jurisdiction": "National",
+   "date": "2023-01-04",
+   "dateKind": "gazette date",
+   "dateQuote": "No. 2313/37 - wednesday, JANUARY 04, 2023",
+   "status": "In force",
+   "url": "https://www.gsmb.gov.lk/images/content/acts_regulations/Regulations/eng/20230104_No_2313-37_E.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P07",
+   "title": "Artisanal Mining Licence (A/B): documents to be submitted and clearances to be obtained (bilingual Sinhala and English notice)",
+   "issuer": "Geological Survey and Mines Bureau",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.gsmb.gov.lk/images/content/AL_A__B_Categories.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P08",
+   "title": "Form 7: Transport Licence for Minerals, application (Mining (Licensing) Regulations, regulation 9)",
+   "issuer": "Geological Survey and Mines Bureau",
+   "docType": "Guideline",
+   "number": "Form 7",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.gsmb.gov.lk/images/license/TPL/Transport_Application_Form_7_E.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P09",
+   "title": "Removal of Sand Regulations, No. 1 of 2007, under the Fauna and Flora Protection Ordinance (Gazette Extraordinary No. 1481/22; FAOLEX copy)",
+   "issuer": "Minister of Environment",
+   "docType": "Rules",
+   "number": "Regulations No. 1 of 2007; Gazette Extraordinary No. 1481/22",
+   "jurisdiction": "National",
+   "date": "2007-01-23",
+   "dateKind": "gazette date",
+   "dateQuote": "No. 1481/22 – TUESDAY, JANUARY 23, 2007",
+   "status": "Unknown",
+   "url": "https://faolex.fao.org/docs/pdf/srl134392.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P10",
+   "title": "Coast Conservation Act, No. 57 of 1981 (original text; official English text; FAOLEX copy, OCR of the printed Act)",
+   "issuer": "Parliament of Sri Lanka",
+   "docType": "Statute",
+   "number": "Act No. 57 of 1981",
+   "jurisdiction": "National",
+   "date": "1981-09-09",
+   "dateKind": "certification",
+   "dateQuote": "Certified on 9th September, 1981",
+   "status": "Amended",
+   "url": "https://faolex.fao.org/docs/pdf/srl5289original.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P11",
+   "title": "Coast Conservation (Amendment) Act, No. 49 of 2011 (renames the Act the Coast Conservation and Coastal Resource Management Act; official English text; FAOLEX copy)",
+   "issuer": "Parliament of Sri Lanka",
+   "docType": "Amendment",
+   "number": "Act No. 49 of 2011",
+   "jurisdiction": "National",
+   "date": "2011-11-30",
+   "dateKind": "certification",
+   "dateQuote": "Certified on 30th November, 2011",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/srl5289.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P12",
+   "title": "Sri Lanka Coastal Zone and Coastal Resource Management Plan 2018 (Gazette Extraordinary No. 2072/58; FAOLEX copy)",
+   "issuer": "Coast Conservation and Coastal Resource Management Department; approved by the Cabinet of Ministers",
+   "docType": "Gazette notice",
+   "number": "Gazette Extraordinary No. 2072/58",
+   "jurisdiction": "National",
+   "date": "2018-05-25",
+   "dateKind": "gazette date",
+   "dateQuote": "No. 2072/58 - friday, May 25, 2018",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/srl183110.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P13",
+   "title": "Prescribed projects requiring IEE or EIA under the National Environmental Act (Gazettes 772/22, 859/14 and 1104/22), as listed by the Central Environmental Authority",
+   "issuer": "Central Environmental Authority",
+   "docType": "Order",
+   "number": "Gazette Extraordinary No. 772/22, as amended",
+   "jurisdiction": "National",
+   "date": "1993-06-24",
+   "dateKind": "date of the principal gazette, as stated on the page",
+   "dateQuote": "Gazette Extra Ordinary No. 772/22 dated 24.06.1993",
+   "status": "In force",
+   "url": "https://www.cea.lk/web/faq?id=95",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P14",
+   "title": "National Policy on Sand as a Resource for the Construction Industry (FAOLEX copy; FAOLEX dates the text 26 May 2015, the document itself shows no date)",
+   "issuer": "Ministry of Environment and Natural Resources",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://faolex.fao.org/docs/pdf/srl215539.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P15",
+   "title": "National Mineral Policy 2026",
+   "issuer": "Ministry of Industry and Entrepreneurship Development (published by the Geological Survey and Mines Bureau)",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2026-06-01",
+   "dateKind": "effective date",
+   "dateQuote": "The policy is effective from 01.06.2026",
+   "status": "In force",
+   "url": "https://www.gsmb.gov.lk/images/content/acts_regulations/policy/National_Mineral_Policy_-_English.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P16",
+   "title": "Geological Survey and Mines Bureau, Annual Report 2022 (paper presented to Parliament; includes the Auditor General's observations and the Bureau's replies)",
+   "issuer": "Geological Survey and Mines Bureau",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2022",
+   "dateKind": "reporting year",
+   "dateQuote": "Annual Report 2022",
+   "status": "In force",
+   "url": "https://www.parliament.lk/uploads/documents/paperspresented/1738928437031852.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "LKA-P17",
+   "title": "Sri Lanka Land Development Corporation, Annual Report 2021 (paper presented to Parliament; includes the Auditor General's report)",
+   "issuer": "Sri Lanka Land Development Corporation",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2021",
+   "dateKind": "reporting year",
+   "dateQuote": "Annual Report 2021",
+   "status": "In force",
+   "url": "https://www.parliament.lk/uploads/documents/paperspresented/1758694318068907.pdf",
+   "language": "English"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "The Mines and Minerals Act vests the ownership of minerals in the Republic, whoever owns the soil, and requires a licence from the Geological Survey and Mines Bureau (GSMB) to explore for, mine, transport, process, store, trade in or export any mineral. Regulations under the Act class sand and gravel used in construction as building materials, while silica sand and the heavy-mineral sands (ilmenite, zircon, rutile, monazite) are industrial minerals. Landowners need no licence to mine and transport building minerals from their own land only when these are for a building for their own use. Along the coast, the Coast Conservation and Coastal Resource Management Act vests the coastal zone in the Republic and treats the removal of sand as a development activity that needs a permit. The national sand policy restates that sand is a mineral and the property of the state. The Acts are published in Sinhala, Tamil and English; the English texts are official, but the Sinhala text prevails in case of inconsistency.",
+   "provisions": [
+    {
+     "sid": "LKA-P01",
+     "pinpoint": "Section 26(1)",
+     "quote": "the ownership of minerals is hereby vested in the Republic, notwithstanding any right of ownership or otherwise which any person may have to the soil on, in or, under which minerals are found or situated.",
+     "point": "Vests ownership of all minerals in the Republic regardless of who owns the land."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 10(1) (amending section 28(1) of the principal Act)",
+     "quote": "No person shall explore for, mine, transport, process, store, trade in",
+     "point": "Makes every stage from mining to storage and trade subject to a GSMB licence."
+    },
+    {
+     "sid": "LKA-P01",
+     "pinpoint": "Section 28(1)",
+     "quote": "No person shall explore for, mine, transport, process, trade in or export any minerals except under the authority of, or otherwise than in accordance with, a licence issued in that behalf under the provisions of this Act",
+     "point": "Requires a licence under the Act for mining, transport and trade of any mineral."
+    },
+    {
+     "sid": "LKA-P03",
+     "pinpoint": "Regulation 42 (substituted definitions)",
+     "quote": "\"building materials\" include sand, gravel, soil, laterite, dolomite used for construction industry, shale, rock aggregates and clays which are used for production of brick and tile",
+     "point": "Classifies construction sand and gravel as building materials."
+    },
+    {
+     "sid": "LKA-P03",
+     "pinpoint": "Regulation 42 (substituted definitions)",
+     "quote": "\"industrial minerals\" mean ilmenite, zircon, rutile, monazite, coral, shells beds, graphite, ball clay, ceramic",
+     "point": "Places heavy-mineral sands in a separate industrial-minerals class."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 10(3) (amending section 28(4))",
+     "quote": "if such mineral is used for the construction of a building for the personal use of such owner, occupant or holder.",
+     "point": "Limits the landowner exemption to building minerals used for the owner's own building."
+    },
+    {
+     "sid": "LKA-P10",
+     "pinpoint": "Section 2",
+     "quote": "The administration, control, custody and management of the Coastal Zone are hereby vested in the Republic.",
+     "point": "Vests administration of the coastal zone in the Republic."
+    },
+    {
+     "sid": "LKA-P10",
+     "pinpoint": "Section 42 (definition of development activity)",
+     "quote": "the removal of sand, coral, shells, natural vegetation, seagrass or other substances, dredging and filling,",
+     "point": "Treats removal of sand and dredging in the coastal zone as development activity."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Section 1",
+     "quote": "Sand is a mineral as defined in the Mines and Minerals Act No. 33 of 1992, and is the property of the state.",
+     "point": "The national sand policy restates that sand is a state-owned mineral."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 35",
+     "quote": "In the event of any inconsistency between the Sinhala and Tamil texts of this Act, the Sinhala text shall",
+     "point": "The Sinhala text prevails over other language texts."
+    }
+   ],
+   "gaps": [
+    "A consolidated official text of the Mines and Minerals Act was not found on a government site; the 1992 Act and the 2009 amendment were read separately.",
+    "The principal Mining (Licensing) Regulations, No. 1 of 1993 (Gazette 794/23) are published by the GSMB only as an image scan without text; only later amendments were read."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "The GSMB issues licences for exploration, mining, transport, trade, storage and export of minerals. River sand is normally mined under an artisanal mining licence, which covers manual work without machinery; larger operations use industrial mining licences in four categories set by production volume, area, depth and permitted machinery, including dredgers for the two largest categories. Artisanal licences are valid for one to three years depending on available reserves. Applications for river sand need clearances from the Central Environmental Authority and the Irrigation Department. A separate transport licence is issued against a mining or trading licence and records the quantity carried and whether royalty was paid. Within the coastal zone the GSMB may not issue a licence without the prior consent of the Director-General of Coast Conservation. The national sand policy envisages district and national committees that recommend river locations and approve licences, and transport licences only for holders of mining licences.",
+   "provisions": [
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 7 (amending section 13(2)(d))",
+     "quote": "to issue licences for— (i) explorations consequent to the receipt of an application or by the advertising and calling for Expressions of Interest:",
+     "point": "Empowers the GSMB to issue exploration and other licences."
+    },
+    {
+     "sid": "LKA-P07",
+     "pinpoint": "Clearances after submission",
+     "quote": "After Submission of application and other relevant documents to the Bureau to be obtained Recommendations",
+     "point": "Requires recommendations from other agencies after filing; for river sand the notice lists the CEA and the Irrigation Department."
+    },
+    {
+     "sid": "LKA-P07",
+     "pinpoint": "Documents to be submitted",
+     "quote": "Printed or non- printed Mine Rehabilitation Plan (for other minerals except river sand)",
+     "point": "River sand applications are exempt from the mine rehabilitation plan required for other minerals."
+    },
+    {
+     "sid": "LKA-P05",
+     "pinpoint": "Paragraph (1) (amending regulation 3(6))",
+     "quote": "be valid for a minimum period of one year and a maximum period of three years based on available mineral reserves",
+     "point": "Sets licence validity at one to three years based on reserves."
+    },
+    {
+     "sid": "LKA-P04",
+     "pinpoint": "Paragraph (1) (substituted regulation 5, category B)",
+     "quote": "the machinery permitted to be used by the Bureau shall be dredgers, jack hammers, compressors, rock breakers, front-end loaders, excavators and backhoe loaders;",
+     "point": "Industrial mining licences of category B may permit dredgers and excavators."
+    },
+    {
+     "sid": "LKA-P04",
+     "pinpoint": "Paragraph (1) (substituted regulation 5, category B)",
+     "quote": "the production volume shall not exceed two thousand (2000) cubes per month;",
+     "point": "Caps category B industrial licences at 2000 cubes a month."
+    },
+    {
+     "sid": "LKA-P08",
+     "pinpoint": "Form 7, items 3 and 9",
+     "quote": "No of the Mining License which relates to the transportation of minerals:",
+     "point": "A transport licence application must cite the related mining licence."
+    },
+    {
+     "sid": "LKA-P08",
+     "pinpoint": "Form 7, item 9",
+     "quote": "Whether royalty is paid or not:",
+     "point": "The transport licence records whether royalty has been paid."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 18 (new section 22A(1))",
+     "quote": "the Director-General of the Geological Survey and Mines Bureau shall not issue, in relation to an area lying within the Coastal Zone, a permit under the provisions of this Act, without having obtained the prior consent of the Director-General",
+     "point": "Requires coastal department consent before GSMB licences in the coastal zone."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 4.2.2",
+     "quote": "The National Committee will take steps to issue mining licenses for the locations recommended for mining with the approval of the district committees established at district level.",
+     "point": "The sand policy routes licensing through district and national sand committees."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 4.7",
+     "quote": "Transport licenses can be issued to a person who has obtained a mining license and the license will be limited to transport of sand to a site specified by the Geological Survey and Mines Bureau",
+     "point": "The sand policy ties transport licences to a mining licence and a specified destination."
+    }
+   ],
+   "gaps": [
+    "The status of the Cabinet decision of December 2019 that suspended sand transport permits, and of the GSMB circular that followed, is known only from press records (see enforcement); the circular itself was not read.",
+    "GSMB Industry Circular 01/2026 and the Sinhala manual on excavation, transport and trade of construction minerals were downloaded but are an image scan and legacy-font text that cannot be quoted.",
+    "Whether licences or transport permits are issued electronically was not found in the texts read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "Without the approval of the relevant ministers, the GSMB may not license mining within prescribed distances of railways, roads and other public works, or of lakes, rivers, streams and tanks, nor on the foreshore or sea-bed, in the coastal zone, in Mahaweli special areas or in reserved forests. The national sand policy declares that all mechanized sand mining in riverbeds and within 60 metres of the banks of major rivers will be prohibited, bans shore-sand mining except dredging for public infrastructure, and calls for no-mining zones around bridges, water intakes and roads and for sand to be stored more than 10 m from the riverbank. In protected areas listed under the Removal of Sand Regulations, sand may be mined only by hand with baskets, between 7 a.m. and 5 p.m., and carried in vehicles of 1 1/2 cubes. The coastal zone plan calls for guidelines on quotas, timing and area limits for river and estuary mining.",
+   "provisions": [
+    {
+     "sid": "LKA-P01",
+     "pinpoint": "Section 30(1)(b)",
+     "quote": "any land within such distance of a railway track, aerodrome, road, thoroughfare, power line or other public work or public building as may be prescribed",
+     "point": "Restricts licensing near railways, roads and public works within prescribed distances."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 12(2) (amending section 30(1)(c))",
+     "quote": "distance of a lake, river, stream or a tank",
+     "point": "Extends the distance restriction to rivers."
+    },
+    {
+     "sid": "LKA-P01",
+     "pinpoint": "Section 30(1)(f)",
+     "quote": "the foreshore or sea-bed within the meaning of the Crown Lands Ordinance (Chapter 454) without the approval of the",
+     "point": "Requires ministerial approval for licences on the foreshore or sea-bed."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 12(3) (new section 30(1)(h)-(i))",
+     "quote": "any land falling within the coastal zone within the meaning of the Coast Conservation Act, No. 57 of 1981, without the approval of the Minister and the Minister in charge of the subject of Coast Conservation;",
+     "point": "Requires coast conservation ministerial approval for licences in the coastal zone."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 3.1.1",
+     "quote": "all mechanized sand mining, both machine driven or manually operated, in the riverbed and within 60 metres from the banks of major rivers will be prohibited with immediate effect.",
+     "point": "The sand policy prohibits mechanized river sand mining in and within 60 metres of major riverbeds."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 3.1.1",
+     "quote": "the mining of shore sand except for dredging for public infrastructure facilities will be prohibited altogether",
+     "point": "The sand policy bans shore-sand mining except public infrastructure dredging."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 3.2.3",
+     "quote": "The GSMB will develop and enforce guidelines to establish No-mining zones so as to safeguard bridges, water intakes, roads, public amenities, etc.",
+     "point": "The sand policy calls for GSMB no-mining zones around infrastructure."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 4.7",
+     "quote": "Sand should not be stored within 10 m from the riverbank.",
+     "point": "The sand policy bars stockpiles within 10 m of the riverbank."
+    },
+    {
+     "sid": "LKA-P09",
+     "pinpoint": "Schedule IV, condition 2",
+     "quote": "No machinery whatsoever shall be used in the mining of sand. All sand shall be mined by hand and shall be extracted using baskets.",
+     "point": "In listed protected areas, sand may be mined only by hand."
+    },
+    {
+     "sid": "LKA-P09",
+     "pinpoint": "Schedule IV, condition 1",
+     "quote": "all mining activity shall on the specified dates be carried out only between 7 a.m. in the morning and 5 p.m. in the evening.",
+     "point": "Limits mining hours in listed protected areas."
+    },
+    {
+     "sid": "LKA-P09",
+     "pinpoint": "Schedule IV, condition 8",
+     "quote": "The removal of sand from the authorised storage palce shall be done only by the use of vehicles equipped to hold only a capacity of 1 1/2 cubes.",
+     "point": "Limits vehicle size for removing sand from protected areas."
+    },
+    {
+     "sid": "LKA-P12",
+     "pinpoint": "Strategy 3.1.1",
+     "quote": "regulate sand mining in rivers and estuaries by means of guidelines specifying quotas, time and area",
+     "point": "The coastal plan calls for river and estuary quotas and time and area limits."
+    }
+   ],
+   "gaps": [
+    "The prescribed distances under section 30 are set in the 1993 Mining (Licensing) Regulations, which are only available as an image scan.",
+    "Licence conditions for river sand (depth, volume, permitted hours) were not found in a readable official text.",
+    "Whether the sand policy ban on mechanized river mining has been put into regulations is not known."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Under the National Environmental Act, an IEE or EIA is required for all offshore mining and mineral extraction, inland surface mining over 10 hectares and mining deeper than 25 meters, and for any listed project of any size within 60 meters of the bank of a public stream wider than 25 meters or in other sensitive areas. In the coastal zone the Director-General of Coast Conservation may require an initial environmental examination or an EIA for a permit, and an EIA must be opened to public comment for thirty days. Licence holders must follow the standards of the National Environmental Act and restore the land. The sand policy commits the GSMB to survey sand resources and publish extractable amounts for each river, and the GSMB reports river sand surveys as a prerequisite for licensing. The coastal plan calls for sustainable limits and site-specific sand budgets.",
+   "provisions": [
+    {
+     "sid": "LKA-P13",
+     "pinpoint": "Schedule, Part I, item 6",
+     "quote": "All off shore mining and mineral extractions.",
+     "point": "Requires IEE/EIA for all offshore mining."
+    },
+    {
+     "sid": "LKA-P13",
+     "pinpoint": "Schedule, Part I, item 6",
+     "quote": "Inland surface mining of cumulative areas exceeding 10 hectares",
+     "point": "Requires IEE/EIA for inland surface mining over 10 hectares."
+    },
+    {
+     "sid": "LKA-P13",
+     "pinpoint": "Schedule, Part I, item 6",
+     "quote": "Inland deep mining and mineral extraction involving a depth exceeding 25 meters",
+     "point": "Requires IEE/EIA for mining deeper than 25 meters."
+    },
+    {
+     "sid": "LKA-P13",
+     "pinpoint": "Schedule, Part III, item 2",
+     "quote": "60 meters from the bank of a public stream as defined in the Crown Lands Ordinance (Chapter 454) and having a width of more than 25 meters at any point if its course.",
+     "point": "Brings projects of any size near the banks of larger streams under IEE/EIA."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 12 (substituted section 16(1))",
+     "quote": "the Director-General may require the applicant to furnish an initial environmental examination report or an environmental impact assessment report relating to the development activity",
+     "point": "Lets the coastal department require an IEE or EIA for coastal permits."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 12 (new section 16(2D))",
+     "quote": "provide an opportunity for the public to submit comments in respect of the same within thirty days of the date of such Notification.",
+     "point": "Opens coastal EIAs to thirty days of public comment."
+    },
+    {
+     "sid": "LKA-P01",
+     "pinpoint": "Section 61(1)",
+     "quote": "the holder of the licence shall restore and rehabilitate the land on which such exploration or mining had been carried out",
+     "point": "Requires licence holders to restore and rehabilitate mined land."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 4.2.1",
+     "quote": "Geological Survey and Mines Bureau will survey the sand resources and cause to be published the information on the amount of sand that can be extracted from each river along with the defined environmental safeguards.",
+     "point": "The sand policy requires published river-by-river extractable volumes."
+    },
+    {
+     "sid": "LKA-P16",
+     "pinpoint": "Construction Material Surveys",
+     "quote": "sand surveys in the major rivers as a pre-requite for licensing procedure.",
+     "point": "The GSMB reports river sand surveys as a prerequisite for licensing."
+    },
+    {
+     "sid": "LKA-P12",
+     "pinpoint": "Policy 3.1, proposed action 5",
+     "quote": "Define sustainable limits and site specific sand budgets (using established sediment budgets)",
+     "point": "The coastal plan calls for site-specific sand budgets."
+    }
+   ],
+   "gaps": [
+    "Whether river sand licences below the National Environmental Act thresholds undergo any formal environmental review beyond CEA and Irrigation clearances is not stated in the texts read.",
+    "The sand policy proposed lowering the EIA threshold for terrestrial sand mining; whether this was done is not known."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "Authorized GSMB officers may enter and inspect mine sites, and stop and inspect any vehicle or vessel suspected of carrying minerals in breach of the Act. Police may stop vehicles and vessels carrying sand in the coastal zone and inspect storage sites. Licensees must keep books recording quantities extracted, and the GSMB says its geological reports for inland sand include drone images of the site. The sand policy calls for monthly transport plans, road checkpoints on major sand routes, GSMB flying squads and regular impact studies. The national mineral policy promises an institutional monitoring system. No GPS tracking of vessels or trucks, and no published monitoring data, were found.",
+   "provisions": [
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 20 (new section 46A(c))",
+     "quote": "stop, enter and inspect any vehicle or vessel in which authorized officer has reason to believe that any minerals are being transported or exported",
+     "point": "Lets GSMB officers stop and inspect vehicles and vessels."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 30 (substituted section 31E(1))",
+     "quote": "stop and examine any vehicle, vessel, boat or craft transporting or suspected of transporting sand or sea shells",
+     "point": "Lets police stop vehicles and boats carrying sand in coastal matters."
+    },
+    {
+     "sid": "LKA-P06",
+     "pinpoint": "Paragraph (4) (substituted regulation 32)",
+     "quote": "the quantities of material extracted with a chronological record of all mineral extraction activity;",
+     "point": "Requires licensees to keep a chronological record of quantities extracted."
+    },
+    {
+     "sid": "LKA-P16",
+     "pinpoint": "Bureau's reply to audit, 2.2.2(iii)",
+     "quote": "since an image taken by a drone is also included in the reports, the data of the mining site is accurately recorded through it",
+     "point": "The GSMB uses drone images in site reports."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 4.8",
+     "quote": "those who transport sand should produce their monthly sand-transportation plan.",
+     "point": "The sand policy calls for monthly transport plans."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 4.9",
+     "quote": "Road barriers for checking the licenses for the transport of sand will be established on major sand transport routes, with the assistance of the police.",
+     "point": "The sand policy calls for checkpoints on sand routes."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 6.3",
+     "quote": "the GSMB will establish law enforcement units (Flying squads) where appropriate.",
+     "point": "The sand policy calls for GSMB flying squads."
+    },
+    {
+     "sid": "LKA-P15",
+     "pinpoint": "Annexure 1, thrust table",
+     "quote": "A suitable institutional monitoring system will be developed to continually evaluate the current status of the mineral resources",
+     "point": "The national mineral policy promises a monitoring system for mineral resources."
+    }
+   ],
+   "gaps": [
+    "No GPS, CCTV or weighbridge requirement was found.",
+    "No regularly published monitoring data on sand extraction was found."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Mining, storing, transporting or trading minerals without a licence is a criminal offence tried summarily by a Magistrate, with a fine of fifty thousand to five hundred thousand rupees; a second offence carries a fine of one hundred and fifty thousand to two million rupees or up to two years in prison. Police may seize minerals, machinery and equipment without a warrant, the Magistrate may order them forfeited to the State, and every offence under the Act is cognizable. The court may also order the offender to restore the land. Under the coastal law, unpermitted development activity carries a fine of five thousand to twenty-five thousand rupees or up to one year in prison for a first offence, and more for repeat offences; anyone carrying or storing sand must prove it was obtained lawfully.",
+   "provisions": [
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 30(2) (amending section 63(1))",
+     "quote": "a fine not less than fifty thousand rupees and not exceeding five hundred thousand rupees and in the case of a second or subsequent offence, to a fine not less than one hundred and fifty thousand rupees",
+     "point": "Sets fines for unlicensed mining and transport."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 30(2) (amending section 63(1))",
+     "quote": "and not exceeding two million rupees or to imprisonment for a term not exceeding two years",
+     "point": "Allows up to two years in prison for repeat offences."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 31 (new section 63A(1))",
+     "quote": "may, with or without a warrant, seize any mined mineral quantity of mineral which has been mined, or any machinery, equipment or material used in or in connection with, the commission of that offence.",
+     "point": "Lets police seize minerals and machinery."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 31 (new section 63B(2))",
+     "quote": "shall vest absolutely in the State upon the making of such order.",
+     "point": "Forfeited minerals and machinery vest in the State."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 31 (new section 63C)",
+     "quote": "every offence under this Act shall be deemed to be a cognizable offence",
+     "point": "Makes all offences under the Act cognizable."
+    },
+    {
+     "sid": "LKA-P02",
+     "pinpoint": "Section 30(3) (new section 63(1A))",
+     "quote": "order such person to restore or rehabilitate such land to the state it was in, prior to the commencement of such exploration or mining operation.",
+     "point": "Lets the court order restoration of illegally mined land."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 25 (substituted section 28(1)(a))",
+     "quote": "in the case of a first offence, to a fine of not less than five thousand rupees and not more than twenty-five thousand rupees,",
+     "point": "Sets first-offence fines for unpermitted coastal activity."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 25 (substituted section 28(1)(a))",
+     "quote": "or to imprisonment of either description for a term not exceeding one year, or to both such fine and imprisonment;",
+     "point": "Allows up to one year in prison for a first coastal offence."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 30 (substituted section 31E(2))",
+     "quote": "The onus of proving that such sand or sea shells were obtained lawfully shall be on the person transporting or storing",
+     "point": "Puts the burden of proof on those carrying or storing sand."
+    }
+   ],
+   "gaps": [
+    "Penalties under the Removal of Sand Regulations and the Fauna and Flora Protection Ordinance were not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The GSMB reported for one year 75 raids and investigations against an expected 140, 355 complaints handled, and Rs. 820,000 collected in fines against an expected 5,000,000. Replying to the Auditor General, it said special licences for removing sand and other materials without commercial mining purpose had been misused on a large scale and their issue was limited. The Auditor General found that the Sri Lanka Land Development Corporation had mined sea sand worth Rs.351.13 million from reclaimed land it had sold, to make up for its own stock shortage. Archive records show the Cabinet suspending sand transport permits, a surge in illegal mining, the Court of Appeal ruling that permits remain mandatory, a parliamentary committee citing large royalty losses from one sand project, and permit cancellations and joint raids on the Mahaweli and Gal Oya.",
+   "provisions": [
+    {
+     "sid": "LKA-P16",
+     "pinpoint": "Enforcement Unit performance table",
+     "quote": "Expected No of 140 Raids and Investigations 75 Raids and Investigation",
+     "point": "The enforcement unit carried out 75 of an expected 140 raids and investigations."
+    },
+    {
+     "sid": "LKA-P16",
+     "pinpoint": "Enforcement Unit performance table",
+     "quote": "Expected No of 300 Complaints 355 Complaints",
+     "point": "The enforcement unit handled 355 complaints."
+    },
+    {
+     "sid": "LKA-P16",
+     "pinpoint": "Enforcement Unit performance table",
+     "quote": "Expected Fine 5,000,000 Rs. 820,000.00",
+     "point": "Fines collected through raids were Rs. 820,000 against an expected 5,000,000."
+    },
+    {
+     "sid": "LKA-P16",
+     "pinpoint": "Bureau's reply to audit, (j)",
+     "quote": "once it was reported that a large number of irregularities were being committed using these special licences , the Bureau has decided to limit the issuance of these licences.",
+     "point": "The GSMB limited special licences after widespread irregularities."
+    },
+    {
+     "sid": "LKA-P17",
+     "pinpoint": "Auditor General's report, 2.2.4(a)",
+     "quote": "sea sand worth Rs.351.13 million was mined and removed from a land in Muthurajawela area, which had been reclaimed with sand and sold to the Ceylon Electricity Board by the Corporation",
+     "point": "The auditor found sea sand mined from reclaimed land already sold."
+    }
+   ],
+   "records": [
+    "sri-lanka:LKA-006",
+    "sri-lanka:LKA-033",
+    "sri-lanka:LKA-005",
+    "sri-lanka:LKA-007",
+    "sri-lanka:LKA-050",
+    "sri-lanka:LKA-002",
+    "sri-lanka:LKA-034",
+    "sri-lanka:LKA-037",
+    "sri-lanka:LKA-039",
+    "sri-lanka:LKA-001",
+    "sri-lanka:LKA-053",
+    "sri-lanka:LKA-031",
+    "sri-lanka:LKA-036"
+   ],
+   "gaps": [
+    "The Court of Appeal order of July 2020 on sand transport permits and the 2005 Supreme Court ban on Deduru Oya mining were not found as primary texts.",
+    "Auditor General reports on the GSMB (auditorgeneral.gov.lk, naosl.gov.lk) timed out and could not be read; only the audit observations reproduced in the annual reports were used.",
+    "No national prosecution or seizure statistics for sand specifically were found."
+   ]
+  },
+  "trade_revenue": {
+   "status": "documented",
+   "summary": "Royalty on building materials, including sand, is a fixed unit rate set each year by the GSMB and published in the Gazette, and licensees pay an advance royalty before a licence is issued; late quarterly payments draw a fine of twenty per cent. Artisanal licences cost Rs. 5000 per hectare a year for category A and Rs. 2000 for category B, and offshore sea sand registration is half the mining licence fee. The national sand policy states that the export of inland sand for commercial purposes will continue to be prohibited and earmarks 10% of royalties for an environmental restoration fund. Under the coastal law, fines go to a Coastal Protection Reward Fund. In listed protected areas, royalty on sand goes to the Wild Life Preservation Fund.",
+   "provisions": [
+    {
+     "sid": "LKA-P06",
+     "pinpoint": "Paragraph (5) (substituted regulation 33(4))",
+     "quote": "Building Materials Fixed unit rate annually determined by the Bureau",
+     "point": "Sets royalty on building materials as a fixed annual unit rate."
+    },
+    {
+     "sid": "LKA-P06",
+     "pinpoint": "Paragraph (5) (substituted regulation 33(6))",
+     "quote": "The Unit or Market values determined by the Bureau shall be published in the Gazette each year.",
+     "point": "Requires the unit rates to be gazetted each year."
+    },
+    {
+     "sid": "LKA-P06",
+     "pinpoint": "Paragraph (5) (substituted regulation 33(2)(c))",
+     "quote": "such Payments shall be subjected to a fine, equivalent to twenty per cent of the royalty payable,",
+     "point": "Fines late royalty payments twenty per cent."
+    },
+    {
+     "sid": "LKA-P06",
+     "pinpoint": "Paragraph (5) (substituted regulation 33(2)(a))",
+     "quote": "shall, prior to the issue of such license make an \"Advance Royalty Payment\" determined by the Bureau",
+     "point": "Requires advance royalty before a licence is issued."
+    },
+    {
+     "sid": "LKA-P04",
+     "pinpoint": "Paragraph (3) (regulation 35(1))",
+     "quote": "Category \"A\"…………………….. Rs. 5000/- per ha per year; Category \"B\"……………………… Rs. 2000/-per ha per year.",
+     "point": "Sets artisanal licence fees per hectare."
+    },
+    {
+     "sid": "LKA-P06",
+     "pinpoint": "Paragraph (6) (substituted regulation 35(1))",
+     "quote": "Registration for Offshore sea sand is 50% of the registration fee of Mining License fee.",
+     "point": "Halves the registration fee for offshore sea sand."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 2.2.7",
+     "quote": "The export of inland sand for any commercial purposes will continue to be prohibited.",
+     "point": "The sand policy keeps the ban on commercial export of inland sand."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 4.18",
+     "quote": "This fund will receive money credited as a percentage (10%) from royalties or charges at the time of issuance of permits",
+     "point": "The sand policy earmarks a share of royalties for environmental restoration."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 31 (amending section 31F(1))",
+     "quote": "to which shall be credited all fines recovered under this Act and all sums of money realized by the disposal of articles forfeited",
+     "point": "Credits coastal fines and forfeitures to a reward fund."
+    },
+    {
+     "sid": "LKA-P09",
+     "pinpoint": "Regulation 6",
+     "quote": "The royalty so charged shall be paid into the Wild Life Preservation Fund",
+     "point": "Royalty on sand from protected areas goes to the wildlife fund."
+    }
+   ],
+   "gaps": [
+    "The gazetted annual unit royalty rate for sand was not found.",
+    "The legal instrument behind the export ban on inland sand was not read; the policy statement only says the ban will continue.",
+    "The 2023 fee table also prices transport licences, but its columns are scrambled in the extracted text, so the fee is not quoted."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "The national sand policy recognizes non-mechanized river sand mining as an important source of livelihoods, promises support for community-based organisations and co-operatives of existing miners, gives riverfront landowners preference, and gives priority to alternative skills and livelihoods for those affected by the shift away from river sand. It calls for participatory and transparent decisions on where sand is extracted, how much and how sites are restored. The coastal zone plan proposes coordinated efforts to provide alternative employment for displaced river sand miners, and the coastal law opens coastal EIAs to public comment. The GSMB enforcement unit reports handling public complaints. No formal grievance route specific to sand mining was found.",
+   "provisions": [
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 3.2.2",
+     "quote": "Community-based organisations and co-operatives whose membership comprises existing river sand extractors will be promoted.",
+     "point": "The sand policy promotes co-operatives of existing river sand miners."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 3.2.2",
+     "quote": "Riverfront land-owners will be given preference for sand extraction",
+     "point": "Gives riverfront landowners preference."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 4.12",
+     "quote": "Priority will be given to the development of alternate skills and livelihoods among those adversely affected by this transition.",
+     "point": "Promises alternative livelihoods for affected miners."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 2.2.7",
+     "quote": "participatory, transparent, predictable and accountable decision-making processes, especially in relation to the locations from which sand is to be extracted",
+     "point": "Calls for participatory decisions on extraction sites."
+    },
+    {
+     "sid": "LKA-P12",
+     "pinpoint": "Policy 3.2, proposed action 5",
+     "quote": "Coordinate inter-agency efforts to provide alternative employment for displaced river sand miners.",
+     "point": "The coastal plan proposes alternative employment for displaced miners."
+    },
+    {
+     "sid": "LKA-P11",
+     "pinpoint": "Section 12 (new section 16(2D))",
+     "quote": "provide an opportunity for the public to submit comments in respect of the same within thirty days of the date of such Notification.",
+     "point": "Coastal EIAs are open to public comment."
+    }
+   ],
+   "gaps": [
+    "No statutory consultation requirement for river sand licences was found.",
+    "No grievance mechanism specific to sand mining was found; the GSMB complaint channels were not read as a primary text."
+   ]
+  },
+  "alternatives": {
+   "status": "documented",
+   "summary": "The national sand policy aims at a transition to alternatives, naming manufactured sand, offshore sand and sand from reservoir beds, encourages major projects to use alternate sands and sand-saving methods, and promotes recycling and reuse of construction materials. It treats offshore sand as the best long-term source and plans incentives for an offshore-sand industry. The coastal zone plan likewise promotes offshore sand and asks government bodies to use it in public construction. The Sri Lanka Land Development Corporation pumps and washes offshore sand and sells it as a certified fine aggregate. The national mineral policy encourages recycling of mineral wastes. No quantified targets were found.",
+   "provisions": [
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 2.1.2(b)",
+     "quote": "for the development of sustainable alternatives, including manufactured and offshore sand, and sand extracted from reservoir beds.",
+     "point": "Names manufactured sand, offshore sand and reservoir sand as alternatives."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 3.4.1",
+     "quote": "Offshore sand, in effect a renewable resource, offers the best long-term solution to meet the national demand for construction aggregate.",
+     "point": "Treats offshore sand as the main long-term source."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 3.4.2",
+     "quote": "Encouragement will be given for major construction projects to optimise the use of sand and use alternate sands wherever possible",
+     "point": "Encourages alternate sands in major projects."
+    },
+    {
+     "sid": "LKA-P14",
+     "pinpoint": "Paragraph 2.2.6",
+     "quote": "together with the recycling and reuse of construction materials are seen as the keys to reducing consumption",
+     "point": "Promotes recycling of construction materials."
+    },
+    {
+     "sid": "LKA-P12",
+     "pinpoint": "Strategy 3.2.2",
+     "quote": "Promote the use of sand from offshore sources as an alternative to river sand.",
+     "point": "The coastal plan promotes offshore sand."
+    },
+    {
+     "sid": "LKA-P12",
+     "pinpoint": "Policy 3.2, proposed action 6",
+     "quote": "encourage government entities for the usage of offshore sand for public sector constructions.",
+     "point": "Asks government bodies to use offshore sand."
+    },
+    {
+     "sid": "LKA-P17",
+     "pinpoint": "Planning and Business Development Division",
+     "quote": "Off-shore sand is considered as the most eco-friendly feasible alternative for river sand",
+     "point": "The state corporation markets offshore sand as the main alternative."
+    },
+    {
+     "sid": "LKA-P17",
+     "pinpoint": "Planning and Business Development Division",
+     "quote": "complying with the specification issued by Sri Lanka Standard Institution (SLSI) for fine aggregates for concrete and mortar",
+     "point": "Its washed offshore sand meets the national fine-aggregate standard."
+    },
+    {
+     "sid": "LKA-P15",
+     "pinpoint": "Annexure 1, thrust table",
+     "quote": "Recycling of mineral wastes is encouraged as a key conservation technique",
+     "point": "The mineral policy encourages recycling of mineral wastes."
+    }
+   ],
+   "gaps": [
+    "No quantified targets for manufactured or recycled sand were found.",
+    "Public procurement rules requiring offshore or manufactured sand were not found."
+   ]
+  }
+ }
+}
