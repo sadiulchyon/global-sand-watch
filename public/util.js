@@ -5,7 +5,7 @@ export const clip = (text, n) => text.length > n ? text.slice(0, n).replace(/\s\
 export const RESEARCH = 'Research literature', WATCHED = 'Watch records';
 export const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Pages live in the address after "#": #/map?basin=mekong, #/archive?q=padma&sort=oldest.
+// Pages live in the address after "#": #/archive?basin=mekong, #/archive?q=padma&sort=oldest.
 export function href(path, params = {}) {
   const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v !== '' && v != null)).toString();
   return `#${path}${qs ? '?' + qs : ''}`;

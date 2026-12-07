@@ -88,13 +88,12 @@ function home() {
   const stale = state.archive.watches.filter(w => w.stale).map(w => state.watchById[w.id]?.name).filter(Boolean);
   const updated = dateLabel({date: state.archive.updated});
   const ways = [
-    ['/map', 'Map', 'Where the evidence comes from, by country and river basin.'],
-    ['/archive', 'Archive', `Search and filter ${fmt(r.length)} records, and export them as CSV or references.`],
-    ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.']
+    ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them, and export them as CSV or references.`],
+    ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.'],
+    ['/method', 'Method', 'How records are collected and checked, and what the counts can and cannot tell you.']
   ];
   view.innerHTML = `
     <section class="hero">
-      <div class="hero-map"></div><div class="tip" hidden></div>
       <div class="hero-in wrap">
         <p class="kicker"><span class="live-dot"></span>Live archive · updated ${esc(updated)}</p>
         <h1>Follow the sand.<span>Find the evidence.</span></h1>
@@ -103,11 +102,16 @@ function home() {
           <input name="q" type="search" placeholder="Search a river, place, publisher or topic" aria-label="Search the archive"><button>Search</button></form>
         <p class="try">Try ${suggestions(3).map(v => `<a href="${href('/archive', {q: v})}">${esc(v)}</a>`).join('')}</p>
       </div>
-      <div class="hero-foot wrap">
-        <dl class="ticker">${figures.map(([n, t]) => `<div><dt>${t}</dt><dd data-count="${n}">${fmt(n)}</dd></div>`).join('')}</dl>
-        ${stale.length ? `<p class="synced">${esc(stale.join(', '))} could not be reached at the last sync; earlier records are shown.</p>` : ''}
-      </div>
     </section>
+    <section class="field" aria-label="Photos and videos from the field" hidden>
+      <div class="wrap field-head"><h2 class="h-sub">From the field</h2>
+        <div class="field-nav"><button type="button" class="fbtn" data-dir="-1" aria-label="Previous">←</button><button type="button" class="fbtn" data-dir="1" aria-label="Next">→</button></div></div>
+      <ul class="field-track" tabindex="0"></ul>
+    </section>
+    <div class="hero-foot wrap">
+      <dl class="ticker">${figures.map(([n, t]) => `<div><dt>${t}</dt><dd data-count="${n}">${fmt(n)}</dd></div>`).join('')}</dl>
+      ${stale.length ? `<p class="synced">${esc(stale.join(', '))} could not be read at the last build; earlier records are shown.</p>` : ''}
+    </div>
     <nav class="ways wrap" aria-label="Ways into the evidence">
       <ul class="ways-list">${ways.map(([path, name, text]) => `<li data-reveal><a href="#${path}"><span class="w-name">${name}<span class="w-go" aria-hidden="true">→</span></span><span class="w-text">${esc(text)}</span></a></li>`).join('')}</ul>
     </nav>
@@ -116,13 +120,33 @@ function home() {
       <ol class="latest-list" data-reveal>${latest(4).map(x => `<li><button type="button" data-gid="${esc(x.gid)}">
         <time datetime="${esc(x.date)}">${esc(dateLabel(x))}</time><span class="t">${esc(x.titleEn || x.title)}</span><span class="where">${esc(place(x))}</span></button></li>`).join('')}</ol>
     </section>`;
-  countryMap($('.hero-map', view), {records: r, basins: state.registry.basins}, {intro: true, keys: false, tip: $('.hero > .tip', view),
-    onPick: sel => { if (sel) location.hash = href('/map', {[sel.kind]: sel.id}); }});
   countUp(view.querySelectorAll('.ticker [data-count]'), 900);
   $('.hero form', view).addEventListener('submit', e => { e.preventDefault(); location.hash = href('/archive', {q: e.target.q.value.trim()}); });
+  fieldStrip($('.field', view));
 }
 
-/* ---------- map ---------- */
+// A sideways strip of openly licensed photos and videos from the field (public/media.json), each with its credit.
+async function fieldStrip(section) {
+  let items = [];
+  try { items = await (await fetch('media.json', {cache: 'no-cache'})).json(); } catch { return; }
+  if (!Array.isArray(items) || !items.length || !section.isConnected) return;
+  const track = $('.field-track', section);
+  track.innerHTML = items.map(m => {
+    const media = m.type === 'video'
+      ? `<video controls preload="none" playsinline${m.poster ? ` poster="${esc(m.poster)}"` : ''} src="${esc(m.src)}" aria-label="${esc(m.caption)}"></video>`
+      : `<img src="${esc(m.src)}" alt="${esc(m.caption)}" loading="lazy" decoding="async"${m.width ? ` width="${+m.width}" height="${+m.height}"` : ''}>`;
+    const credit = [m.credit ? `${m.type === 'video' ? 'Video' : 'Photo'}: ${esc(m.credit)}` : '', m.license ? (m.licenseUrl ? `<a href="${esc(m.licenseUrl)}" rel="noopener noreferrer license" target="_blank">${esc(m.license)}</a>` : esc(m.license)) : '',
+      m.pageUrl ? `<a href="${esc(m.pageUrl)}" rel="noopener noreferrer" target="_blank">source</a>` : ''].filter(Boolean).join(' · ');
+    return `<li class="fcard"><figure>${media}<figcaption><span class="fc-place">${esc([m.place, m.date?.slice(0, 4)].filter(Boolean).join(' · '))}</span><span class="fc-cap">${esc(m.caption)}</span><span class="fc-credit">${credit}</span></figcaption></figure></li>`;
+  }).join('');
+  section.hidden = false;
+  section.addEventListener('click', e => {
+    const b = e.target.closest('.fbtn');
+    if (b) track.scrollBy({left: +b.dataset.dir * Math.max(track.clientWidth * .8, 280), behavior: REDUCED ? 'auto' : 'smooth'});
+  });
+}
+
+/* ---------- basins ---------- */
 function themeShares(records) {
   const counts = new Map();
   for (const r of records) for (const t of r.themes) counts.set(t, (counts.get(t) || 0) + 1);
@@ -130,28 +154,6 @@ function themeShares(records) {
 }
 const planUrl = w => `${REPO}/blob/main/${w.collectionPlan || w.archivePath}`;
 const planLabel = w => w.collectionPlan ? 'collection plan' : 'data';
-
-// What the archive holds for a selected country or basin.
-function selection(sel, layer) {
-  const recs = state.records.filter(r => (!layer || r.layer === layer) && (sel.kind === 'country' ? r.countries.includes(sel.id) : r.basins.includes(sel.id)));
-  const studies = recs.filter(r => r.layer === RESEARCH).length;
-  const rivers = new Map();
-  for (const r of recs) for (const v of r.rivers) if (!/[\/]|coast|ocean|sea\b|lake|delta/i.test(v)) rivers.set(v, (rivers.get(v) || 0) + 1);
-  const top = [...rivers].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([v]) => v);
-  const years = recs.map(r => r.date?.slice(0, 4)).filter(Boolean).sort();
-  const b = sel.kind === 'basin' ? state.basinById[sel.id] : null;
-  return `<div class="sc-name"><p class="k">${b ? `${esc(b.region)} · river basin` : 'Country'}</p><h2>${esc(sel.name)}</h2></div>
-    <p class="nums">${layer !== RESEARCH ? `<span><b>${fmt(recs.length - studies)}</b> press &amp; official</span>` : ''}${layer !== WATCHED ? `<span><b>${fmt(studies)}</b> research</span>` : ''}</p>
-    <div class="sc-more">${top.length ? `<p>Rivers most named: ${top.map(esc).join(', ')}</p>` : ''}${years.length ? `<p>Sources from ${years[0]} to ${years.at(-1)}</p>` : ''}</div>
-    <a class="btn-glow" href="${href('/archive', {[sel.kind]: sel.id, layer})}">Open ${fmt(recs.length)} records →</a>
-    <button type="button" class="x" aria-label="Clear the selection">×</button>`;
-}
-const HINT = '<p class="sc-hint">Select a country or a river basin on the map to see what the archive holds for it.</p>';
-// On a small screen the card under the map can be out of sight when something is selected.
-function bringIntoView(el) {
-  const b = el.getBoundingClientRect();
-  if (b.bottom > innerHeight - 8) el.scrollIntoView({behavior: REDUCED ? 'auto' : 'smooth', block: 'end'});
-}
 
 function basinCard(b, recs, studies, hidden) {
   const watches = state.registry.watches.filter(w => w.basins.includes(b.id) && w.kind !== 'literature');
@@ -217,52 +219,6 @@ function basinsHtml() {
 }
 
 const SHORT_VIEW = {asia: 'S & SE Asia'};   // phone labels
-function mapPage(params) {
-  let layer = [WATCHED, RESEARCH].includes(params.layer) ? params.layer : '';
-  let mview = VIEWS[params.view] ? params.view : 'world';
-  const named = (kind, id) => kind === 'basin' ? state.basinById[id]?.name : id;
-  let sel = params.basin && state.basinById[params.basin] ? {kind: 'basin', id: params.basin} : params.country ? {kind: 'country', id: params.country} : null;
-  if (sel) sel.name = named(sel.kind, sel.id);
-  view.innerHTML = `<section class="mapv wrap">
-    <header class="page-head split"><div><p class="eyebrow">Map</p><h1>Where the evidence comes from</h1></div>
-      <div class="map-controls">
-        <div class="seg" role="group" aria-label="Evidence shown on the map">${[['', 'All evidence'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']].map(([v, t]) => `<button type="button" data-layer="${v}">${t}</button>`).join('')}</div>
-        <div class="seg" role="group" aria-label="Map view">${VIEW_NAMES.map(([v, t]) => `<button type="button" data-view="${v}"${SHORT_VIEW[v] ? ` aria-label="${esc(t)}"><span class="wide">${esc(t)}</span><span class="narrow">${esc(SHORT_VIEW[v])}</span>` : `>${esc(t)}`}</button>`).join('')}</div>
-      </div></header>
-    <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div></figure>
-    <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
-    <p class="legend"></p>
-    <p class="map-note">Boundaries: Natural Earth 1:110m (public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>
-    <aside class="sel-card" aria-live="polite"></aside>
-  </section>
-  ${basinsHtml()}`;
-  const card = $('.sel-card', view);
-  let map;
-  const remember = () => history.replaceState(null, '', href('/map', {layer, view: mview === 'world' ? '' : mview, ...(sel ? {[sel.kind]: sel.id} : {})}));
-  const draw = (intro = false) => {
-    view.querySelectorAll('[data-layer]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.layer === layer)));
-    view.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === mview)));
-    map = countryMap($('.the-map', view), {records: state.records, basins: state.registry.basins}, {layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel,
-      onPick: s => { sel = s; card.innerHTML = s ? selection(s, layer) : HINT; remember(); if (s) bringIntoView(card); }});
-    card.innerHTML = sel ? selection(sel, layer) : HINT;
-    $('.swipe', view).hidden = mview !== 'world';   /* shown on phones only, where the world map scrolls sideways */
-    $('.legend', view).innerHTML = map.steps.map((s, i) => `<span><i style="background:${SHADES[i]}"></i>${fmt(s)}${i === map.steps.length - 1 ? '+' : s === map.steps[i + 1] - 1 ? '' : '–' + fmt(map.steps[i + 1] - 1)}</span>`).join('') +
-      (layer === RESEARCH ? '' : '<span><i class="dot watched"></i>watched basin</span>') + (layer === WATCHED ? '' : '<span><i class="dot lit"></i>research only</span>');
-    remember();
-  };
-  draw(true);
-  // Listeners go on this page's own sections: the #view element outlives them.
-  $('.mapv', view).addEventListener('click', e => {
-    const l = e.target.closest('[data-layer]'), v = e.target.closest('[data-view]');
-    if (l) { layer = l.dataset.layer; draw(); }
-    if (v) { mview = v.dataset.view; draw(); }
-    if (e.target.closest('.sel-card .x')) map.clear();
-  });
-  $('#basins', view).addEventListener('click', e => {
-    const more = e.target.closest('[data-more-basins]');
-    if (more) { more.closest('.basin-region').querySelectorAll('.basin[hidden]').forEach(el => { el.hidden = false; }); more.parentElement.remove(); }
-  });
-}
 
 /* ---------- archive ---------- */
 const FACETS = {
@@ -287,15 +243,26 @@ let current = [];   // the records in view, for export
 function archivePage(params) {
   const f = Object.fromEntries(FILTER_KEYS.map(k => [k, params[k] || '']));
   let sort = ['oldest', 'title'].includes(params.sort) ? params.sort : 'newest', shown = PAGE;
+  let mview = VIEWS[params.view] ? params.view : 'world';
   const open = EXTRA.some(k => f[k]);
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
   view.innerHTML = `<section class="archive wrap">
-    <header class="page-head"><p class="eyebrow">Archive</p><h1>Search the evidence</h1><p class="arch-count" id="result-count" aria-live="polite"></p></header>
+    <header class="page-head split"><div><p class="eyebrow">Archive</p><h1>Explore the evidence</h1></div>
+      <div class="map-controls">
+        <div class="seg" role="group" aria-label="Evidence">${LAYERS.map(([v, t]) => `<button type="button" data-layer="${esc(v)}">${t === 'All' ? 'All evidence' : t}</button>`).join('')}</div>
+        <div class="seg" role="group" aria-label="Map view">${VIEW_NAMES.map(([v, t]) => `<button type="button" data-view="${v}"${SHORT_VIEW[v] ? ` aria-label="${esc(t)}"><span class="wide">${esc(t)}</span><span class="narrow">${esc(SHORT_VIEW[v])}</span>` : `>${esc(t)}`}</button>`).join('')}</div>
+      </div></header>
+    <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div></figure>
+    <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
+    <p class="legend"></p>
+    <p class="map-note">Select a country or a river basin to filter the records below; select it again to clear. Boundaries: Natural Earth 1:110m (public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>
     <form class="filters" id="filters" role="search">
+      <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-        <input name="q" type="search" placeholder="Rivers, places, publishers, topics" aria-label="Search the archive" value="${esc(f.q)}"><button type="submit">Search</button></div>
+        <input name="q" type="search" placeholder="Rivers, places, publishers, topics" aria-label="Search the archive" value="${esc(f.q)}">
+        <label class="sort-in"><span class="sr">Sort</span><select id="sort" aria-label="Sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+        <button type="submit">Search</button></div>
       <div class="arch-bar">
-        <div class="seg" role="group" aria-label="Evidence">${LAYERS.map(([v, t]) => `<button type="button" data-layer="${esc(v)}">${t}</button>`).join('')}</div>
         ${MAIN.map(k => `<label class="pick"><span class="sr">${FACETS[k].label}</span><select name="${k}"></select></label>`).join('')}
         <button type="button" class="toggle" aria-expanded="${open}" aria-controls="more-filters">More filters <b></b></button>
         <button type="reset" class="clear">Clear all</button>
@@ -305,14 +272,14 @@ function archivePage(params) {
       </div>
     </form>
     <div class="arch-tools">
-      <label class="sort"><span class="wide">Sort</span> <select id="sort" aria-label="Sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="title">Title</option></select></label>
       <span class="grow"></span>
       <button type="button" class="btn-line" id="export" aria-label="Download CSV"><span class="wide">Download </span>CSV</button>
       <button type="button" class="btn-line" id="export-ris" title="Reference-manager file (RIS) of the records in view" aria-label="References (RIS)"><span class="wide">References (</span>RIS<span class="wide">)</span></button>
     </div>
     <ol class="results" id="results"></ol>
     <p class="center"><button type="button" class="more" id="more" hidden>Show more</button></p>
-  </section>`;
+  </section>
+  ${basinsHtml()}`;
   const form = $('#filters', view);
   $('#sort', view).value = sort;
 
@@ -334,6 +301,7 @@ function archivePage(params) {
       sel.closest('label').classList.toggle('on', Boolean(f[key]));
     }
     view.querySelectorAll('.archive [data-layer]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.layer === f.layer)));
+    view.querySelectorAll('.archive [data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === mview)));
     const extra = EXTRA.filter(k => f[k]).length;
     $('.toggle b', view).textContent = extra ? `(${extra})` : '';
   };
@@ -358,26 +326,47 @@ function archivePage(params) {
     $('#more', view).textContent = `Show more (${fmt(list.length - shown)} remaining)`;
     $('#export', view).disabled = $('#export-ris', view).disabled = !list.length;
   };
+  // The map shades what the other filters leave; a country or basin filter shows as the selection.
+  let intro = true;
+  const drawMap = () => {
+    const sel = f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
+    const map = countryMap($('.the-map', view), {records: filterRecords(state.records, {...f, basin: '', country: '', layer: ''}), basins: state.registry.basins},
+      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel,
+        onPick: s => { f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
+    intro = false;
+    $('.swipe', view).hidden = mview !== 'world';   /* shown on phones only, where the world map scrolls sideways */
+    $('.legend', view).innerHTML = map.steps.map((s, i) => `<span><i style="background:${SHADES[i]}"></i>${fmt(s)}${i === map.steps.length - 1 ? '+' : s === map.steps[i + 1] - 1 ? '' : '–' + fmt(map.steps[i + 1] - 1)}</span>`).join('') +
+      (f.layer === RESEARCH ? '' : '<span><i class="dot watched"></i>watched basin</span>') + (f.layer === WATCHED ? '' : '<span><i class="dot lit"></i>research only</span>');
+  };
   const update = () => {
     shown = PAGE;
     current = sortRecords(filterRecords(state.records, f), sort);
+    drawMap();
     drawFilters();
     drawResults();
-    history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort}));
+    history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort, view: mview === 'world' ? '' : mview}));
   };
 
   let timer;
   form.addEventListener('input', e => {
     const el = e.target;
+    if (el.id === 'sort') return;
     if (!el.name || !(el.name in f)) return;
     clearTimeout(timer);
     timer = setTimeout(() => { f[el.name] = el.value.trim(); update(); }, el.name === 'q' ? 220 : 0);
   });
   form.addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); f.q = form.elements.q.value.trim(); update(); });
   form.addEventListener('reset', e => { e.preventDefault(); for (const k of FILTER_KEYS) f[k] = ''; form.elements.q.value = ''; update(); });
+  $('.map-controls', view).addEventListener('click', e => {
+    const l = e.target.closest('[data-layer]'), v = e.target.closest('[data-view]');
+    if (l) { f.layer = l.dataset.layer; update(); }
+    if (v) { mview = v.dataset.view; update(); }
+  });
+  $('#basins', view).addEventListener('click', e => {
+    const more = e.target.closest('[data-more-basins]');
+    if (more) { more.closest('.basin-region').querySelectorAll('.basin[hidden]').forEach(el => { el.hidden = false; }); more.parentElement.remove(); }
+  });
   form.addEventListener('click', e => {
-    const b = e.target.closest('[data-layer]');
-    if (b) { f.layer = b.dataset.layer; update(); }
     const t = e.target.closest('.toggle');
     if (t) { const more = $('#more-filters', view); more.hidden = !more.hidden; t.setAttribute('aria-expanded', String(!more.hidden)); }
   });
@@ -551,7 +540,7 @@ function detail(gid) {
     [r.category === 'Research' ? 'Journal / publisher' : 'Publisher', esc([r.publisher, r.authors].filter(Boolean).join(' — '))],
     ['Date', `${esc(dateLabel(r))}${r.dateKind ? ` (${esc(r.dateKind)})` : ''}`],
     ['Date evidence', esc(r.dateEvidence)],
-    ['Basin', r.basins.map(b => `<a href="${href('/map', {basin: b})}">${esc(state.basinById[b]?.name || b)}</a>`).join(', ')],
+    ['Basin', r.basins.map(b => `<a href="${href('/archive', {basin: b})}">${esc(state.basinById[b]?.name || b)}</a>`).join(', ')],
     ['Countries', esc(r.countries.join(', '))],
     ['Location', esc(r.location)],
     ['Site type', esc(r.siteType || '')],
@@ -597,13 +586,16 @@ function toast(text) {
 }
 
 /* ---------- pages and addresses ---------- */
-const PAGES = {'': [home, ''], map: [mapPage, 'Map'], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], method: [methodPage, 'Method and limits']};
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], method: [methodPage, 'Method and limits']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
-const OLD_ANCHORS = {top: '/', map: '/map', basins: '/map/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/method'};
+const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/method'};
 function upgradeAddress() {
   const q = new URLSearchParams(location.search);
   if ([...q.keys()].some(k => FILTER_KEYS.includes(k) || k === 'record' || k === 'sort')) {
     history.replaceState(null, '', `${location.pathname}#/archive?${q}`);
+  } else if (/^#\/map(\/|\?|$)/.test(location.hash)) {
+    // The map now heads the archive page; its filters (basin, country, layer, view) carry over.
+    history.replaceState(null, '', location.pathname + location.search + location.hash.replace(/^#\/map(\/basins)?/, (m, b) => b ? '#/archive/basins' : '#/archive'));
   } else if (OLD_ANCHORS[location.hash.slice(1)]) {
     history.replaceState(null, '', `${location.pathname}${location.search}#${OLD_ANCHORS[location.hash.slice(1)]}`);
   }
