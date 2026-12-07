@@ -1,0 +1,396 @@
+{
+ "schemaVersion": 1,
+ "country": "Bangladesh",
+ "watch": "bangladesh",
+ "scope": "National law only: the Balumahal and Soil Management Act 2010 as amended in 2023 (consolidated text on bdlaws). The Balumahal and Soil Management Rules (2011, replaced in November 2025) and the Environment Conservation Rules are not yet covered.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "BGD-P01",
+   "title": "Balumahal and Soil Management Act, 2010 (consolidated, as amended to 2023)",
+   "originalTitle": "বালুমহাল ও মাটি ব্যবস্থাপনা আইন, ২০১০",
+   "issuer": "Parliament of Bangladesh (text published by the Legislative and Parliamentary Affairs Division)",
+   "docType": "Statute",
+   "number": "Act No. 62 of 2010",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Amended",
+   "url": "https://bdlaws.minlaw.gov.bd/act-print-1066.html",
+   "language": "Bengali",
+   "recordId": "bangladesh:BSW-014"
+  },
+  {
+   "sid": "BGD-P02",
+   "title": "Balumahal and Soil Management (Amendment) Act, 2023",
+   "originalTitle": "বালুমহাল ও মাটি ব্যবস্থাপনা (সংশোধন) আইন, ২০২৩",
+   "issuer": "Parliament of Bangladesh (text published by the Legislative and Parliamentary Affairs Division)",
+   "docType": "Amendment",
+   "number": "Act No. 35 of 2023",
+   "jurisdiction": "National",
+   "date": "2023-09-18",
+   "dateKind": "enactment (date shown on the official text)",
+   "dateQuote": "১৮ সেপ্টেম্বর, ২০২৩",
+   "status": "In force",
+   "url": "https://bdlaws.minlaw.gov.bd/act-print-1453.html",
+   "language": "Bengali",
+   "recordId": "bangladesh:BSW-015"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "The Balumahal and Soil Management Act governs sand and soil extraction. A balumahal is a government-owned open area, tea-garden stream or riverbed holding extractable sand or soil that the Deputy Commissioner declares as such. Sand under the Act excludes mineral (heavy-mineral) sand and silica sand. The Ministry of Land is the single authority for leasing and marketing, and the Act overrides other laws on balumahal management. A later amending Act rewrote several sections; the consolidated text is cited.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 2(7) (substituted 2023)",
+     "quote": "অর্থ পরিবেশ অক্ষুণ্ন রাখিয়া আহরণযোগ্য বা উত্তোলনযোগ্য বালু বা মাটি সংরক্ষিত রহিয়াছে এইরূপ কোনো সরকারি মালিকানাধীন উন্মুক্ত স্থান, চা বাগানের ছড়া বা নদীর তলদেশ যাহা এই আইনের অধীন জেলা প্রশাসক কর্তৃক বালুমহাল হিসাবে ঘোষিত",
+     "translation": "means any government-owned open place, tea-garden stream or riverbed holding sand or soil that can be extracted while keeping the environment intact, declared a balumahal by the Deputy Commissioner under this Act (machine-assisted)",
+     "point": "Defines a balumahal as a government-owned site or riverbed declared by the Deputy Commissioner."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 2(6)",
+     "quote": "অর্থ খনিজ বালু ও সিলিকা বালু ব্যতীত অন্যান্য সকল প্রকার বালু",
+     "translation": "means all kinds of sand other than mineral sand and silica sand (machine-assisted)",
+     "point": "Excludes heavy-mineral sand and silica sand from the Act."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 6(1)",
+     "quote": "উক্ত বিপণনের জন্য একক কর্তৃপক্ষ হইবে ভূমি মন্ত্রণালয়",
+     "translation": "the Ministry of Land shall be the single authority for such marketing (machine-assisted)",
+     "point": "Makes the Ministry of Land the single authority for leasing and marketing sand and soil."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 3",
+     "quote": "যাহা কিছুই থাকুক না কেন, এই আইনের বিধানাবলী প্রাধান্য পাইবে",
+     "translation": "whatever may be contained [in other laws], the provisions of this Act shall prevail (machine-assisted)",
+     "point": "Gives the Act precedence over other laws on balumahal management."
+    },
+    {
+     "sid": "BGD-P02",
+     "pinpoint": "Long title",
+     "quote": "বালুমহাল ও মাটি ব্যবস্থাপনা আইন, ২০১০ এর সংশোধনকল্পে প্রণীত আইন",
+     "translation": "An Act made to amend the Balumahal and Soil Management Act, 2010 (machine-assisted)",
+     "point": "The 2023 Act amends the 2010 Act; its changes are folded into the consolidated text."
+    }
+   ],
+   "gaps": [
+    "Ownership of riverbeds outside declared balumahals is not stated in the Act; the State Acquisition and Tenancy Act and land laws were not read."
+   ]
+  },
+  "licensing": {
+   "status": "partial",
+   "summary": "Deputy Commissioners lease balumahals by open tender, open only to persons enlisted with the district administration, after the Divisional Commissioner approves the declaration. A lease runs for 1 year, from 1 Baishakh to 30 Chaitra of the Bengali calendar. The government may direct that leasing be done online. Whether there is an electronic permit or transit-pass system is not known.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(1)",
+     "quote": "সকল বালুমহাল, বিধি দ্বারা নির্ধারিত পদ্ধতিতে, উম্মুক্ত দরপত্রের মাধ্যমে ইজারা প্রদান করিতে হইবে",
+     "translation": "All balumahals shall be leased through open tender in the manner prescribed by rules (machine-assisted)",
+     "point": "Requires every balumahal to be leased by open tender."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(4)",
+     "quote": "উম্মুক্ত দরপত্রে জেলা প্রশাসনের নিকট এই আইনের অধীন তালিকাভুক্ত কোন ব্যক্তি বা প্রতিষ্ঠান ব্যতীত অন্য কেহ অংশগ্রহণ করিতে পারিবেন না",
+     "translation": "no one other than a person or organisation enlisted with the district administration under this Act may take part in the open tender (machine-assisted)",
+     "point": "Limits tenders to bidders enlisted with the district administration."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 13 (substituted 2023)",
+     "quote": "বালুমহাল ইজারা প্রদানের মেয়াদ হইবে ১ (এক) বৎসর (প্রতি বঙ্গাব্দের ১ বৈশাখ হইতে ৩০ চৈত্র পর্যন্ত)",
+     "translation": "The term of a balumahal lease shall be 1 (one) year (from 1 Baishakh to 30 Chaitra of each Bengali year) (machine-assisted)",
+     "point": "Sets the lease term at 1 year, from 1 Baishakh to 30 Chaitra."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 9(5)",
+     "quote": "উপ-ধারা (৪) এর অধীন বিভাগীয় কমিশনারের অনুমোদন লাভ করিলে জেলা প্রশাসক",
+     "translation": "on obtaining the approval of the Divisional Commissioner under sub-section (4), the Deputy Commissioner [shall declare the balumahal] (machine-assisted)",
+     "point": "The Deputy Commissioner declares a balumahal only after the Divisional Commissioner approves it."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(8)(b)-(c) (added 2023)",
+     "quote": "অনলাইন পদ্ধতিতে ইজারা কার্যক্রম সম্পাদনকরণ; (গ) সরকারি বিভিন্ন সংস্থার সরকারি কার্যক্রম বা উন্নয়ন প্রকল্পে উত্তোলিত বালু দরপত্র প্রক্রিয়ায় বিক্রয়করণ",
+     "translation": "carrying out leasing online; (c) selling, by tender, sand extracted in government work or development projects of government agencies (machine-assisted)",
+     "point": "Lets the government direct online leasing and the tendered sale of sand dredged by public projects."
+    }
+   ],
+   "gaps": [
+    "Procedure, enlistment terms and any transit pass are set by the Balumahal and Soil Management Rules (replaced in 2025), which were not read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "Extraction for sale is banned in ecologically critical areas, within at least 1 km of bridges, culverts, dams, embankments, roads, forests, railways and other important structures or homes, where dredging causes bank erosion, and where it harms navigable channels. Groundwater-level sand may not be pumped or dredged. Riverbed dredging must use dredgers that cut the bed to a uniform level; bulkhead and conventional bolgate dredgers are banned. Sand may not be taken from fertile farmland or for commercial purposes from private land. Depth, volume and seasonal limits are not in the Act.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 4(b) (substituted 2023)",
+     "quote": "সেতু, কালভার্ট, ড্যাম, ব্যারেজ, বাঁধ, সড়ক, মহাসড়ক, বন, রেললাইন ও অন্যান্য গুরুত্বপূর্ণ সরকারি ও বেসরকারি স্থাপনা হয় অথবা আবাসিক এলাকা হইতে সর্বনিম্ন ১ (এক) কিলোমিটার বা সংশ্লিষ্ট কর্তৃপক্ষ কর্তৃক নির্ধারিত সীমানার মধ্যে হয়",
+     "translation": "is within at least 1 (one) kilometre, or the limit set by the authority concerned, of a bridge, culvert, dam, barrage, embankment, road, highway, forest, railway or other important public or private structure or residential area (machine-assisted)",
+     "point": "Bans extraction for sale within at least 1 km of key structures and homes."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 4(a)",
+     "quote": "উহা পরিবেশ সংরক্ষণ আইন, ১৯৯৫ (১৯৯৫ সনের ১ নং আইন) এর অধীন প্রতিবেশগত সংকটাপন্ন এলাকা হিসাবে ঘোষিত হয়",
+     "translation": "it is declared an ecologically critical area under the Environment Conservation Act, 1995 (Act No. 1 of 1995) (machine-assisted)",
+     "point": "Bans extraction for sale in declared ecologically critical areas."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 4(h)",
+     "quote": "বালু বা মাটি উত্তোলনের কারণে বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ (বিআইডব্লিউটিএ) কর্তৃক নির্ধারিত নৌ-পথের নাব্যতা ক্ষতিগ্রস্ত হয়",
+     "translation": "the navigability of a waterway designated by the Bangladesh Inland Water Transport Authority (BIWTA) is harmed by sand or soil extraction (machine-assisted)",
+     "point": "Bans extraction that harms designated navigation channels."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 5(1)",
+     "quote": "পাম্প বা ড্রেজিং বা অন্য কোন মাধ্যমে ভূ-গর্ভস্থ বালু বা মাটি উত্তোলন করা যাইবে না",
+     "translation": "Underground sand or soil shall not be extracted by pump, dredging or any other means (machine-assisted)",
+     "point": "Bans pumping or dredging of sand from below ground."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 5(2)",
+     "quote": "সুইং করিয়া নদীর তলদেশ সুষম স্তরে (River Bed Uniform Level) খনন করা যায় এইরূপ ড্রেজার ব্যবহার করতঃ বিধি দ্বারা নির্ধারিত পদ্ধতিতে ড্রেজিং কার্যক্রম পরিচালনা করিতে হইবে",
+     "translation": "dredging shall be carried out in the manner prescribed by rules using dredgers that can swing and cut the riverbed to a uniform level (River Bed Uniform Level) (machine-assisted)",
+     "point": "Requires riverbed dredging to keep the bed at a uniform level."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 5(3)",
+     "quote": "উপ-ধারা (২) এর অধীন ড্রেজিং কার্যক্রমে বাল্কহেড বা প্রচলিত বলগেট ড্রেজার ব্যবহার করা যাইবে না",
+     "translation": "Bulkheads or conventional bolgate dredgers shall not be used in dredging under sub-section (2) (machine-assisted)",
+     "point": "Bans bulkhead and bolgate dredgers."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 7A (inserted 2023)",
+     "quote": "কোনো ব্যক্তি মালিকানাধীন জমি হইতে বালু বা মাটি উত্তোলন করা যাইবে না, যদি- (ক) উহা উর্বর কৃষি জমি হয়; (খ) বাণিজ্যিক উদ্দেশ্যে হয়;",
+     "translation": "Sand or soil shall not be extracted from privately owned land if (a) it is fertile agricultural land; (b) it is for a commercial purpose; (machine-assisted)",
+     "point": "Restricts extraction from private land, including fertile farmland and commercial extraction."
+    }
+   ],
+   "gaps": [
+    "Depth, volume and seasonal limits, if any, would be in the Rules, which were not read."
+   ]
+  },
+  "assessment": {
+   "status": "partial",
+   "summary": "Before a balumahal is declared, the Deputy Commissioner must obtain a hydrographic survey from BIWTA (or the Water Development Board or another agency) and the opinion of the authorities concerned on harm to the environment, landslides, river courses, public structures and homes. The government may direct hydrographic surveys before and after each lease and digital surveys during it. Whether an environmental impact assessment or clearance is required is not stated in the Act.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 9(1)(b) (substituted 2023)",
+     "quote": "বিআইডব্লিউটিএ এর মাধ্যমে হাইড্রোগ্রাফিক জরিপ পরিচালনাপূর্বক স্বয়ংসম্পূর্ণ প্রতিবেদন গ্রহণ করিবেন",
+     "translation": "shall obtain a complete report after a hydrographic survey by BIWTA (machine-assisted)",
+     "point": "Requires a hydrographic survey report before a balumahal is proposed."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 9(2)",
+     "quote": "জেলা প্রশাসক পরিবেশ, পাহাড় ধ্বস, ভূমি ধ্বস অথবা নদী বা খালের পানির স্রোতের গতিপথ পরিবর্তন",
+     "translation": "the Deputy Commissioner [shall take the opinion of the authority concerned on whether there will be harm to] the environment, hill slides, landslides or changes in the course of river or canal flow (machine-assisted)",
+     "point": "Requires the opinion of relevant authorities on environmental and river-course harm before a balumahal is proposed."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 9(2)",
+     "quote": "আবাসিক এলাকার কোনো ক্ষতি হইবে কিনা সেই বিষয়ে সংশ্লিষ্ট কর্তৃপক্ষের মতামত গ্রহণ করিবেন",
+     "translation": "shall take the opinion of the authority concerned on whether residential areas will be harmed (machine-assisted)",
+     "point": "Extends the required opinion to harm to residential areas."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(8)(f) (added 2023)",
+     "quote": "বালুমহালের ইজারায় পূর্ববর্তী ও পরবর্তী হাইড্রোগ্রাফিক জরিপ ও ইজারা মেয়াদের মধ্যে ডিজিটাল জরিপ সংক্রান্ত কার্যক্রম পরিচালনা বাবদ প্রয়োজনীয় সরকারি ব্যয়",
+     "translation": "the government cost of carrying out hydrographic surveys before and after the lease of a balumahal and digital surveys during the lease term (machine-assisted)",
+     "point": "Lets the government direct pre- and post-lease hydrographic surveys and weigh their cost when deciding on a balumahal."
+    }
+   ],
+   "gaps": [
+    "Environment Conservation Rules (EIA categories for dredging and sand extraction) not read.",
+    "No replenishment or sediment-budget requirement found in the Act."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "The government may direct that the quantity a lessee extracts be monitored by buying satellite data, installing CCTV cameras, or digital surveys by a government-approved firm every 6 months, and that boundaries and sand quantities be fixed and stated in the lease notice and contract. Whether these directions have been issued, and whether data are published, is not known.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(8)(e) (added 2023)",
+     "quote": "ইজারাগ্রহীতা কর্তৃক বালু উত্তোলনের পরিমাণ মনিটরিং করিবার নিমিত্ত স্যাটেলাইট ডাটা ক্রয়পূর্বক বালুর পরিমাণ নির্ধারণ বা কার্যক্রম নিয়ন্ত্রণের জন্য সিসি ক্যামেরা স্থাপন বা ৬ (ছয়) মাস অন্তর সরকার অনুমোদিত জরিপ প্রতিষ্ঠান কর্তৃক ডিজিটাল জরিপ করিবার ব্যবস্থাকরণ",
+     "translation": "arranging, to monitor the quantity of sand extracted by the lessee, the purchase of satellite data to determine the quantity, the installation of CC cameras to control operations, or digital surveys every 6 (six) months by a government-approved survey firm (machine-assisted)",
+     "point": "Lets the government require satellite, CCTV or 6-monthly digital-survey monitoring of extraction."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(8)(d) (added 2023)",
+     "quote": "বালুমহালের সীমানা চৌহদ্দি ও বালুর পরিমাণ নির্ণয় এবং ইজারা বিজ্ঞপ্তি ও চুক্তিতে উহা উল্লেখকরণ",
+     "translation": "determining the boundaries of the balumahal and the quantity of sand, and stating them in the lease notice and contract (machine-assisted)",
+     "point": "Lets the government require boundaries and sand volumes to be fixed in lease notices and contracts."
+    }
+   ],
+   "gaps": [
+    "Government directions under section 10(8) were not found or read.",
+    "Publication of monitoring data unknown."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Extracting sand or soil in breach of the Act or without permission is a criminal offence punishable by up to 2 years in prison or a fine of 50 thousand to 10 lakh taka, or both, and, since the amendment, the dredgers, vehicles and equipment used are forfeited to the government. Offences are tried by executive magistrates in mobile courts or by judicial magistrates, and are bailable, cognizable and compoundable.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 15(1)",
+     "quote": "অনূর্ধ্ব ২(দুই) বৎসর কারাদন্ড বা সর্বনিম্ন ৫০(পঞ্চাশ) হাজার টাকা হইতে ১০ (দশ) লক্ষ টাকা পর্যন্ত অর্থদন্ড বা উভয় দন্ডে দন্ডিত হইবেন",
+     "translation": "shall be punished with imprisonment of up to 2 (two) years or a fine from at least 50 (fifty) thousand taka up to 10 (ten) lakh taka, or both (machine-assisted)",
+     "point": "Sets the penalty at up to 2 years in prison or a fine of 50 thousand to 10 lakh taka, or both."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 15(1) (words added 2023)",
+     "quote": "এবং উক্ত অপরাধে ব্যবহৃত ড্রেজার, বালু বা মাটিবাহী যানবাহন বা সংশ্লিষ্ট সামগ্রী সরকারের অনুকূলে বাজেয়াপ্ত হইবে",
+     "translation": "and the dredger, sand- or soil-carrying vehicle or related equipment used in the offence shall be forfeited to the government (machine-assisted)",
+     "point": "Forfeits dredgers, vehicles and equipment used in the offence."
+    },
+    {
+     "sid": "BGD-P02",
+     "pinpoint": "Section 10",
+     "quote": "এবং উক্ত অপরাধে ব্যবহৃত ড্রেজার, বালু বা মাটিবাহী যানবাহন বা সংশ্লিষ্ট সামগ্রী সরকারের অনুকূলে বাজেয়াপ্ত হইবে",
+     "translation": "and the dredger, sand- or soil-carrying vehicle or related equipment used in the offence shall be forfeited to the government (machine-assisted)",
+     "point": "The 2023 amendment added forfeiture of equipment to the penalty section."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 15(2)",
+     "quote": "এই আইনের অধীন অপরাধ নির্বাহী ম্যাজিস্ট্রেট কর্তৃক ভ্রাম্যমান আদালত বা বিচারিক ম্যাজিস্ট্রেট আদালতে বিচার হইবে",
+     "translation": "Offences under this Act shall be tried by an executive magistrate in a mobile court or in a judicial magistrate court (machine-assisted)",
+     "point": "Sends offences to mobile courts or judicial magistrates."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 15(4)",
+     "quote": "এই আইনের অধীন অপরাধ জামিনযোগ্য (Bailable), আমলযোগ্য (Cognizable) ও আপোষযোগ্য (Compoundable) হইবে",
+     "translation": "Offences under this Act shall be bailable, cognizable and compoundable (machine-assisted)",
+     "point": "Makes offences bailable, cognizable and compoundable."
+    }
+   ],
+   "gaps": []
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The Act sends offences to executive magistrates in mobile courts, and archive records show mobile courts fining operators, jailing workers and seizing dredgers and bulkheads on the Meghna, Brahmaputra and other rivers, and district orders forming committees against illegal extraction. No national statistics or audit of enforcement were read.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 15(2)",
+     "quote": "এই আইনের অধীন অপরাধ নির্বাহী ম্যাজিস্ট্রেট কর্তৃক ভ্রাম্যমান আদালত বা বিচারিক ম্যাজিস্ট্রেট আদালতে বিচার হইবে",
+     "translation": "Offences under this Act shall be tried by an executive magistrate in a mobile court or in a judicial magistrate court (machine-assisted)",
+     "point": "Mobile courts run by executive magistrates are the main enforcement route."
+    }
+   ],
+   "records": [
+    "bangladesh:BSW-484bb2c34e7ae8d0",
+    "bangladesh:BSW-02e3fd7c97d56834",
+    "bangladesh:BSW-93ddd961bf542a54",
+    "bangladesh:BSW-f6e1bc9cdb180cd4",
+    "bangladesh:BSW-a7f8ac58b0659831",
+    "bangladesh:BSW-e8f8be97ac516a24",
+    "bangladesh:BSW-aca1aa7aabdc23fe",
+    "bangladesh:BSW-fae42e674aa95811",
+    "bangladesh:BSW-5e7bb31941d65043"
+   ],
+   "gaps": [
+    "No official national figures on prosecutions, fines or seizures; no audit report read."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Sand or soil may be exported only under the export policy order and with the prior approval of the authority. The government sets a lease value stated in the tender notice; the lessee must pay the full lease value with income tax and VAT before taking possession. Where a balumahal cannot be leased, the state collects revenue by extracting and selling the sand directly (khas collection). Royalty rates or fee schedules are not in the Act.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 8(1)",
+     "quote": "সরকার কর্তৃক সময় সময়, প্রণীত রপ্তানি নীতি আদেশের বিধান অনুসরণ ও কর্তৃপক্ষের পূর্বানুমোদন গ্রহণক্রমে বাংলাদেশ হইতে বালু বা মাটি বিদেশে রপ্তানি করা যাইবে",
+     "translation": "Sand or soil may be exported from Bangladesh in accordance with the export policy order made by the government from time to time and with the prior approval of the authority (machine-assisted)",
+     "point": "Allows exports only under the export policy order and with prior approval."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(7) (substituted 2023)",
+     "quote": "ইজারা মূল্যের সম্পূর্ণ অর্থ এবং ইজারা মূল্যের উপর সরকার নির্ধারিত আয়কর ও মূল্য সংযোজন করসহ সকল সরকারি দাবি আদায় সম্পাদন করিবার পর সংশ্লিষ্ট ইজারাগ্রহীতাকে বালুমহালের দখল হস্তান্তর করিতে হইবে",
+     "translation": "Possession of the balumahal shall be handed to the lessee after the full lease value and all government dues, including income tax and value added tax on the lease value as fixed by the government, are collected (machine-assisted)",
+     "point": "Requires full payment of lease value, income tax and VAT before possession."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(8)(g) (added 2023)",
+     "quote": "বালুমহালের সরকারি ইজারা মূল্য নির্ধারণ ও উহা ইজারা বিজ্ঞপ্তিতে উল্লেখকরণ",
+     "translation": "fixing the government lease value of the balumahal and stating it in the lease notice (machine-assisted)",
+     "point": "Lets the government fix a reserve lease value stated in the notice."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 11 (substituted 2023)",
+     "quote": "উক্ত ইজারা বহির্ভূত বালুমহাল হইতে সরকারি রাজস্ব আদায়ের উদ্দেশ্যে, বিধি দ্বারা নির্ধারিত পদ্ধতিতে, খাস আদায়ের মাধ্যমে বালু বা মাটি উত্তোলন, পরিবহণ, বিক্রয় ও সরবরাহ করা যাইবে",
+     "translation": "for collecting government revenue from that unleased balumahal, sand or soil may be extracted, transported, sold and supplied through khas (direct state) collection in the manner prescribed by rules (machine-assisted)",
+     "point": "Provides for direct state collection of revenue from unleased balumahals."
+    }
+   ],
+   "gaps": [
+    "Export policy order and any import rules not read.",
+    "Rates and fees are in the Rules, not read."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "A person aggrieved by the declaration or abolition of a balumahal may file an objection with the government, whose decision is final. The government may set a method for assessing damage from illegal or excess extraction (river erosion, houses, structures, trees, crops, ecology) and recovering compensation from the lessee's security deposit. Lessees may not stockpile sand on public roads, playgrounds, parks or other people's land without permission. No consultation requirement or provision for manual miners was found.",
+   "provisions": [
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 9(7)",
+     "quote": "এই ধারার অধীন বালুমহাল ঘোষণা বা বিলুপ্তির আদেশের বিরুদ্ধে সংক্ষুব্ধ ব্যক্তি সরকারের নিকট আপত্তি উপস্থাপনপূর্বক দরখাস্ত দাখিল করিতে পারিবেন",
+     "translation": "A person aggrieved by an order declaring or abolishing a balumahal under this section may file an application raising an objection with the government (machine-assisted)",
+     "point": "Gives aggrieved persons an objection route against a balumahal declaration."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 10(8)(h) (added 2023)",
+     "quote": "অবৈধ বা অতিরিক্ত বালু উত্তোলনের ফলে নদী ভাঙ্গনের সৃষ্টি হইলে বা ঘর-বাড়ি, স্থাপনা, গাছ বা ফসল বিনষ্ট হইলে বা পরিবেশ, প্রতিবেশ বা জীববৈচিত্র্যের ক্ষতি সাধিত হইলে, অনুরূপ ক্ষতির পরিমাণ নির্ণয় এবং ইজারাগ্রহীতার জামানত হইতে ক্ষতিপূরণ আদায় পদ্ধতি নির্ধারণের ব্যবস্থাকরণ",
+     "translation": "if illegal or excess sand extraction causes river erosion or destroys houses, structures, trees or crops or harms the environment, ecology or biodiversity, arranging to assess the damage and to set a method for recovering compensation from the lessee's security deposit (machine-assisted)",
+     "point": "Lets the government set a compensation route for damage from illegal or excess extraction."
+    },
+    {
+     "sid": "BGD-P01",
+     "pinpoint": "Section 7B(a) (inserted 2023)",
+     "quote": "উত্তোলিত বালু বা মাটি কোনোক্রমেই সর্বসাধারণের ব্যবহার্য রাস্তা বা রাস্তা সংলগ্ন স্থান, খেলার মাঠ, পার্ক বা উন্মুক্ত স্থানে স্তুপ আকারে রাখিয়া স্বাভাবিক চলাচলে বিঘ্ন ও জনদুর্ভোগ সৃষ্টি করিতে পারিবেন না",
+     "translation": "may in no case stockpile extracted sand or soil on public roads or roadside land, playgrounds, parks or open spaces so as to obstruct movement and cause public hardship (machine-assisted)",
+     "point": "Bars lessees from stockpiling sand where it obstructs the public."
+    }
+   ],
+   "gaps": [
+    "No public consultation, benefit-sharing or manual-miner provision found in the Act; Rules not read."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No policy on manufactured sand, recycled aggregates or substitutes was found or read."
+   ]
+  }
+ }
+}
