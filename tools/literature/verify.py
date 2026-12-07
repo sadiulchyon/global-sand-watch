@@ -69,7 +69,7 @@ def decode(data, ctype):
     try: return data.decode('utf-8')
     except UnicodeDecodeError: pass
     m = re.search(r'charset=["\']?\s*([\w-]+)', ctype, re.I) or re.search(r'charset=["\']?\s*([\w-]+)', data[:5000].decode('ascii', 'ignore'), re.I)
-    name = m.group(1).lower() if m else 'utf-8'
+    name = m.group(1).lower() if m else 'cp1252'   # undeclared and not UTF-8: browsers assume windows-1252 (planalto.gov.br)
     name = {'gb2312': 'gb18030', 'gbk': 'gb18030', 'big5': 'cp950', 'tis-620': 'cp874', 'windows-874': 'cp874', 'iso-8859-1': 'cp1252'}.get(name, name)
     try: return data.decode(name, 'ignore')
     except LookupError: return data.decode('utf-8', 'ignore')
