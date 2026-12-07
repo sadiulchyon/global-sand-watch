@@ -1,0 +1,678 @@
+{
+ "schemaVersion": 1,
+ "country": "The Gambia",
+ "watch": "gambia",
+ "scope": "National law. Read: the Mines and Quarries Act, 2005 (National Assembly copy; identical to FAOLEX gam208792); the National Environment Management Act, 1994 and the Environmental Impact Assessment Regulations, 2014 (FAOLEX copies); the National Environment Management Bill, 2026 (National Assembly; at third reading on the bill tracker, not shown as assented; cited as draft); the Ministry of Petroleum and Energy Strategic Plan 2021-2025 (Government policy repository), its Mining and Quarrying and licensing web pages and a 2023 Department of Geology press release on sand prices; two National Assembly Finance and Public Accounts Committee reports on Auditor General findings; a State House media advisory on the Faraba inquiry. Not found or not readable: gazetted quarrying or royalty regulations (the Quarry Regulations 2024 were reported validated, not gazetted), the Integrated Coastal Zone Management Bill, 2025, official texts of coastal sand mining bans, the Faraba Banta Commission report and White Paper, and court judgments. The data.gov.gm PDFs of the Mines and Quarries Act and the Restricted Minerals Regulations 2018 are scans without a text layer; the Restricted Minerals Regulations concern heavy-mineral sands and are out of scope. English is the official language; no translations.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "GMB-P01",
+   "title": "Mines and Quarries Act, 2005",
+   "issuer": "President and National Assembly of The Gambia (copy published by the National Assembly)",
+   "docType": "Statute",
+   "number": "Act No. 7 of 2005",
+   "jurisdiction": "National",
+   "date": "2005-07",
+   "dateKind": "assent (the day is left blank on the published copy)",
+   "dateQuote": "day of July, 2005",
+   "status": "In force",
+   "url": "https://assembly.gm/documents/306/download",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P02",
+   "title": "National Environment Management Act, 1994",
+   "issuer": "Parliament of The Gambia (FAOLEX copy)",
+   "docType": "Statute",
+   "number": "Act No. 13 of 1994",
+   "jurisdiction": "National",
+   "date": "1994-05-27",
+   "dateKind": "date printed beneath the enacting formula",
+   "dateQuote": "27th May, 1994",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/gam6275A.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P03",
+   "title": "Environmental Impact Assessment Regulations, 2014",
+   "issuer": "National Environment Management Council (FAOLEX copy)",
+   "docType": "Rules",
+   "jurisdiction": "National",
+   "date": "2014",
+   "dateKind": "year in the citation",
+   "dateQuote": "ENVIRONMENTAL IMPACT ASSESSMENT REGULATIONS, 2014",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/gam177743.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P04",
+   "title": "National Environment Management Bill, 2026",
+   "issuer": "Minister for Environment, Climate Change and Natural Resources (bill before the National Assembly)",
+   "docType": "Statute",
+   "jurisdiction": "National",
+   "date": "2026",
+   "dateKind": "year in the short title of the bill",
+   "dateQuote": "NATIONAL ENVIRONMENT MANAGEMENT BILL, 2026",
+   "status": "Draft",
+   "url": "https://assembly.gm/bills/480/download/1",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P05",
+   "title": "Ministry of Petroleum and Energy Strategic Plan 2021-2025",
+   "issuer": "Ministry of Petroleum and Energy (Government policy repository)",
+   "docType": "Report",
+   "jurisdiction": "National",
+   "date": "2021",
+   "dateKind": "first year of the plan period",
+   "dateQuote": "Strategic Plan 2021-2025",
+   "status": "In force",
+   "url": "https://policies.gov.gm/media/document/final-mope-strategic-plan-2021-20256a6768b5eaa58.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P06",
+   "title": "Mining and Quarrying (Geology section web page)",
+   "issuer": "Ministry of Petroleum and Energy",
+   "docType": "Guideline",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://mope.gov.gm/mining-and-quarrying",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P07",
+   "title": "Licensee and Licensing Process: mining and quarrying (web page, with the list of licence holders for 2019)",
+   "issuer": "Ministry of Petroleum and Energy",
+   "docType": "Guideline",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://mope.gov.gm/licensee-and-licensing-practices-37",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P08",
+   "title": "Press release: Geology Department clarifies confusion over price of construction sand across the country",
+   "issuer": "Department of Geology, Ministry of Petroleum and Energy",
+   "docType": "Report",
+   "jurisdiction": "National",
+   "date": "2023-05-18",
+   "dateKind": "date of the press release",
+   "dateQuote": "18 TH MAY, 2023",
+   "status": "Unknown",
+   "url": "https://mope.gov.gm/press-releases",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P09",
+   "title": "Report of the Finance and Public Accounts Committee on the Auditor General's reports on the Government accounts for 2021 to 2024 and selected public institutions",
+   "issuer": "National Assembly, Standing Committee on Finance and Public Accounts (FPAC)",
+   "docType": "Audit",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://assembly.gm/documents/32/download",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P10",
+   "title": "Report of the Finance and Public Accounts Committee covering the 2020 audited accounts of the Government of The Gambia",
+   "issuer": "National Assembly, Standing Committee on Finance and Public Accounts (FPAC)",
+   "docType": "Audit",
+   "jurisdiction": "National",
+   "date": "2025-06",
+   "dateKind": "month on the cover",
+   "dateQuote": "JUNE 2025",
+   "status": "Unknown",
+   "url": "https://assembly.gm/documents/250/download",
+   "language": "English"
+  },
+  {
+   "sid": "GMB-P11",
+   "title": "Media advisory: a Presidential Inquiry into the Faraba incident commissioned",
+   "issuer": "Office of the President (State House)",
+   "docType": "Order",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://archive.statehouse.gm/node/521",
+   "language": "English"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "The Mines and Quarries Act is the governing law. Ownership and control of all minerals, and of all rivers, streams and watercourses, stay with the State, as do minerals under the seabed of the continental shelf; the Act extends to the territorial sea. Sand and gravel are \"building materials\", and title to them can be obtained only through a quarrying operation authorised under the Act. The Geological Department (Department of Geology, under the Ministry of Petroleum and Energy) supervises and regulates all mining and quarrying. Nothing in the Act or in a mineral right exempts anyone from the National Environment Management Act, which remains the environmental law in force. A National Environment Management Bill that would repeal that Act was before the National Assembly when this file was written.",
+   "provisions": [
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 4(1)",
+     "quote": "all rivers, streams and watercourses throughout The Gambia, that were declared to reside in the State before the commencement of this Act",
+     "point": "Keeps ownership and control of minerals and of all rivers, streams and watercourses with the State."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 4(2)",
+     "quote": "the entire property in and control of all minerals, in, under or on the sea-bed and subsoil of the continental shelf of The Gambia resides in the State",
+     "point": "Vests minerals on and under the continental-shelf seabed in the State."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 2(1)",
+     "quote": "This Act extends to the land beneath the territorial sea, and the seabed and subsoil of the continental shelf of The Gambia.",
+     "point": "Extends the Act offshore, so marine sand is covered."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 3(1), definition of \"building material\"",
+     "quote": "means any form of rock, stone, gravel, sand, clay, volcanic ash or cinder, sandstone, laterite, cockleshell, limestone or other mineral intended for use in the construction of a building, road, dam, airport or similar work",
+     "point": "Classifies construction sand and gravel as building materials."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 6(3)",
+     "quote": "Title to minerals that are building materials may be obtained as a result of a quarrying operation authorised under this Act.",
+     "point": "Makes an authorised quarrying operation the only route to title in sand and gravel."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 113",
+     "quote": "Nothing in this Act or in a mineral right granted under this Act exempts or is to be interpreted as exempting a person from",
+     "point": "Keeps quarry operators subject to the National Environment Management Act."
+    },
+    {
+     "sid": "GMB-P05",
+     "pinpoint": "Section 2.1.3.3 (Mandate of the Geological Department)",
+     "quote": "The mandate of the Department also is to serve as the government agency responsible for supervising, monitoring and regulating all mining and quarrying operations in the country.",
+     "point": "Names the Geological Department as the regulator of all quarrying, sand included."
+    },
+    {
+     "sid": "GMB-P04",
+     "pinpoint": "Clause 178(1) (bill, not in force)",
+     "quote": "The National Environment Management Act is repealed.",
+     "point": "If enacted, the Bill would repeal the current environment Act; it is cited only as pending law."
+    }
+   ],
+   "gaps": [
+    "The commencement order for the Mines and Quarries Act (section 1(2)) was not read; the Act is treated as in force because the Ministry's strategic plan says sand mining is conducted under it.",
+    "Whether the National Environment Management Bill, 2026 has been assented to is not known; the National Assembly bill tracker showed it at third reading (read 7 December 2026).",
+    "The Gambia Integrated Coastal Zone Management Bill, 2025 was not found in readable form."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Two kinds of authority cover sand and gravel: a quarrying permit for small-scale temporary quarrying, and a quarrying licence for a large-scale public or private quarry. Applications go to the Chief Geologist, who may grant, limit or refuse them, and may refuse in the public interest when enough authorities are in force for an area. A permit lasts up to one year and a licence up to four years, each renewable by periods of the same length. A permit is non-exclusive; a licence gives exclusive rights over its area. The Ministry lists the quarrying steps as reconnaissance, application, landowner consent, environmental impact assessment and grant. After violent conflicts the Minister created a Special Mining Advisory Committee that reviews applications before the Director's recommendation is endorsed. No auction, tender or electronic permit system was found.",
+   "provisions": [
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 65(1)",
+     "quote": "A quarrying permit is required to carry out small scale temporary quarrying activities.",
+     "point": "Requires a quarrying permit for small-scale temporary quarrying."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 65(2)",
+     "quote": "A quarrying licence is required to operate a large scale public or private quarry.",
+     "point": "Requires a quarrying licence for large-scale quarries."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 69(1)(b)",
+     "quote": "grant the authority sought but place limits on the area or building materials, or both to which it applies; or",
+     "point": "Lets the Chief Geologist grant an authority with limits on area or materials."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 69(4)",
+     "quote": "The Chief Geologist may refuse to grant an authority on the grounds that he or she is satisfied that it is in the public interest that no more authorities of that type should be in force",
+     "point": "Allows refusal when no more authorities should be in force for public-interest reasons."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 73",
+     "quote": "A quarrying permit may be granted for an initial period not exceeding one year. (2) A quarrying licence may be granted for an initial period not exceeding four years.",
+     "point": "Sets the initial terms of permits and licences."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 74(2)",
+     "quote": "The Chief Geologist may extend the period of validity of a quarrying licence by periods each not exceeding four years.",
+     "point": "Allows licence renewals of up to four years at a time."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 80(1)",
+     "quote": "A quarrying licence gives its holder the exclusive right to carry on quarrying operations in the area specified in the licence",
+     "point": "Gives licence holders exclusive rights over their area; permits are not exclusive."
+    },
+    {
+     "sid": "GMB-P07",
+     "pinpoint": "Quarrying licensing process",
+     "quote": "If a Licensing process is to be undertaken in quarrying, below are stages involved; Step 1 : Reconnaissance Phase; Step 2 : Application for Quarry License; Step 3 : Submission Of Land Owner's Consent; Step 4 : Environmental Impact Assessment; and Step 5: Grant of a Quarrying License.",
+     "point": "Sets out the Ministry's quarrying licence steps, including landowner consent and an EIA."
+    },
+    {
+     "sid": "GMB-P05",
+     "pinpoint": "Section 2.1.3.3",
+     "quote": "the Minister instructed the creation of a Special Mining Advisory Committee whose main responsibility is to review the entire licence application process before the committee endorses the recommendations of the Director for a licence application to be granted.",
+     "point": "Adds a ministerial advisory committee review before licences are granted."
+    }
+   ],
+   "gaps": [
+    "No tender, auction or electronic permit or transit-pass system was found.",
+    "The Quarry Regulations 2024 were reported as validated by the Geological Department but no gazetted text was found."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "No statutory depth, volume, distance or seasonal limits for sand extraction were found. The Act works through licence conditions: each authority names its area and materials, and conditions may protect the environment and the safety of operations, and may outlast the licence. Rights must be exercised so as not to harm landowners or occupiers. The environment Act bars anyone from excavating or otherwise disturbing the coastal zone, rivers and wetlands unless allowed by law or in writing by the National Environment Agency, and lets the National Environment Management Council make rules on harvesting coastal sand and restoring the sites and declare protected zones. On cancelling a licence the Chief Geologist may require the site to be made safe and rehabilitated.",
+   "provisions": [
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 71(2)",
+     "quote": "protect the State's mineral interests; (b) protect the environment of The Gambia; and (c) ensure the safety of the operations authorised by the authority",
+     "point": "Allows licence conditions to protect the environment and operational safety."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 72(2)(b)-(d)",
+     "quote": "the area in respect of which it is granted, which may be illustrated by a plan; (c) the building material or building materials in respect of which it is granted; and (d) its period of validity.",
+     "point": "Requires each authority to state its area, materials and term."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 81(1)(b)",
+     "quote": "so as not to affect injuriously the interest of an owner or occupier of the land over which the right extends.",
+     "point": "Requires rights to be exercised without harming landowners or occupiers."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 78(4)",
+     "quote": "do so on terms that require the holder of the licence to undertake work required to make a quarrying area safe and to rehabilitate the environment.",
+     "point": "Allows rehabilitation to be required when a licence is cancelled."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 30(1)",
+     "quote": "Unless expressly allowed to do so under any law or by the Agency in writing, no person may in relation to the coastal zone, rivers and any other wetlands;",
+     "point": "Bars unauthorised works in the coastal zone, rivers and wetlands."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 30(1)(b)",
+     "quote": "(b) excavate, drill, tunnel or otherwise disturb;",
+     "point": "Lists excavation among the barred activities."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 30(2)(d)",
+     "quote": "the harvesting of the minerals of the coastal zone including sand, clay, shells and the restoration of the mineral sites;",
+     "point": "Empowers rules on coastal sand harvesting and site restoration."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 30(3)",
+     "quote": "The Council may declare protected zones in any area of the coastal zone, river, or wetland and exclude or restrict human activities",
+     "point": "Allows protected zones that exclude or restrict activities."
+    }
+   ],
+   "gaps": [
+    "No regulations made under section 30(2)(d) of the environment Act on coastal sand harvesting were found.",
+    "No official text of village-level coastal sand mining bans (Kartong, Sanyang, Tanji) was found.",
+    "No rules on dredging, depth, distance from structures or seasonal closures were found."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Mining, including quarrying and open-cast extraction of aggregates, sand, gravel and laterite, is listed in Part A of the Schedule to the environment Act. A developer of a listed project must submit a project brief, and the National Environment Agency may require a full environmental impact study. No licence or permit under any law may be granted for a listed project until these steps are complied with, and the Regulations require licensing authorities to see a certificate of environmental approval before issuing a licence. No requirement for replenishment, sediment-budget or district survey studies was found.",
+   "provisions": [
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Schedule, Part A, item 7",
+     "quote": "Mining, including quarrying and open-cast extraction of: (a) Precious metals. (b) Diamonds. (c) Metalliferous ores. (d) Coal. (e) Phosphates. (f) Limestone and dolomite. (g) Stone and slate. (h) Aggregates, sand, gravel and laterite.",
+     "point": "Lists sand and gravel extraction among projects considered for EIA."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 22(1)",
+     "quote": "A developer of a project provided for under Part A of the Schedule shall be required to submit a project brief to the Agency stating.",
+     "point": "Requires a project brief for listed projects."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 22(6)",
+     "quote": "No licence or permit required under any law shall be granted to any person desiring to develop a project specific in Part A of the Schedule unless he complies with this section and sections 23 and 24.",
+     "point": "Bars licences for listed projects until the EIA steps are completed."
+    },
+    {
+     "sid": "GMB-P03",
+     "pinpoint": "Regulation 3(3)",
+     "quote": "the licensing authority under any law in force in The Gambia, shall require the production of a certificate of environmental approval before issuing a license for any project identified in accordance with",
+     "point": "Requires licensing authorities to see an environmental approval certificate first."
+    },
+    {
+     "sid": "GMB-P03",
+     "pinpoint": "Regulation 4(1)",
+     "quote": "An Environmental Impact Assessment is required of projects listed in Part A of the Schedule to the Act.",
+     "point": "Requires an EIA for every listed project."
+    }
+   ],
+   "gaps": [
+    "No replenishment, sediment-budget or district survey requirement was found.",
+    "The Regulations' Schedules (project classes A, B and C) were not checked for how sand quarries are classed."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "The Chief Geologist or an authorised officer may enter quarries at any time to inspect them and check compliance, and officers of the Geological Unit, police, customs officers and Badge Messengers may stop vehicles or vessels carrying minerals on roads and inland waterways. Under the environment Act, developers must carry out an initial environmental audit and the National Environment Agency must audit projects periodically. The Ministry's own strategic plan says past and current mining has gone without adequate monitoring and that staff capacity to enforce the Act is limited. No use of GPS, drones, satellite imagery or published monitoring data was found. A bill before the National Assembly would require a survey estimating annual sand removal from the coast.",
+   "provisions": [
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 86(1)",
+     "quote": "The Chief Geologist or an authorised officer may enter premises at any time for all or any of the purposes specified in subsection (3).",
+     "point": "Gives inspectors a right of entry to quarry sites."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 86(3)(c)",
+     "quote": "ascertain if the conditions of a mineral right and the requirements of this Act are being complied with;",
+     "point": "Allows inspections to check licence compliance."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 107(1)",
+     "quote": "may stop a vehicle or vessel engaged in transporting or moving minerals on any road or inland waterway for the purpose of inspection of the minerals.",
+     "point": "Allows roadside and river checks on minerals in transit."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 25(3)",
+     "quote": "The Agency shall carry out a periodic audit of each project to ensure that the predictions made in the environmental impact assessment are compiled with",
+     "point": "Requires periodic environmental audits of approved projects."
+    },
+    {
+     "sid": "GMB-P05",
+     "pinpoint": "Section 2.1.3.4",
+     "quote": "The largely unregulated mining activities and the current ones without adequate monitoring have left eyesores in many parts of the country.",
+     "point": "The Ministry acknowledges inadequate monitoring of mining."
+    },
+    {
+     "sid": "GMB-P05",
+     "pinpoint": "Section 2.1.3.4",
+     "quote": "Limited human resources capacity to enforce provisions of the Mines and Quarries Act throughout the country",
+     "point": "The Ministry acknowledges limited enforcement capacity."
+    },
+    {
+     "sid": "GMB-P04",
+     "pinpoint": "Clause 59(2)(e) (bill, not in force)",
+     "quote": "provide an estimate of the quantities of sand, coral seashells and other minerals and related matter being removed from the coastal zone on an annual basis;",
+     "point": "The pending Bill would require an estimate of annual coastal sand removal."
+    }
+   ],
+   "gaps": [
+    "No GPS, vessel tracking, drone, satellite or weighbridge monitoring was found.",
+    "No published register of quarry licences beyond the Ministry's 2019 list of holders was found."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Quarrying without a mineral right is a criminal offence: an individual faces a fine of not less than one hundred thousand dalasis, up to three years in prison, or both; any other offender a fine of not less than five hundred thousand dalasis. Minerals obtained without authority remain State property and may be reclaimed from whoever holds them. Officers may arrest suspects without a warrant in some cases and seize minerals and equipment; with a magistrate's order, seized beach sand may be put back on the beach at the offender's expense. Under the environment Act, failing to submit a project brief or an environmental impact statement carries a fine of up to one hundred and sixty thousand dalasis or up to five years in prison for a natural person, and up to fifty thousand dalasis for a body corporate.",
+   "provisions": [
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 5(2)(a)",
+     "quote": "in the case of an individual, to a fine of not less than one hundred thousand dalasis or imprisonment for a term not exceeding three years, or to both the fine and imprisonment;",
+     "point": "Sets the penalty for individuals who quarry without authority."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 5(2)(b)",
+     "quote": "in any other case, to a fine of not less than five hundred thousand dalasis.",
+     "point": "Sets the minimum fine for companies and other offenders."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 5(3)",
+     "quote": "A mineral obtained otherwise than as authorised by this Act remains the property of the State and may be reclaimed by the State from any person for the time being in possession of it.",
+     "point": "Lets the State reclaim illegally extracted sand."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 108(1)",
+     "quote": "may seize a mineral reasonably suspected of having been unlawfully obtained and an instrument or a thing reasonably suspected of having been used in the commission of an offence under this Act.",
+     "point": "Allows seizure of illegal sand and equipment."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 109(c)",
+     "quote": "in the case of beach sand, re-deposit the sand at the beach at the expense of the offender; or",
+     "point": "Allows seized beach sand to be returned to the beach at the offender's cost."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 107(2)",
+     "quote": "may arrest, without a warrant, a person who may be reasonably suspected of having committed an offence under this Act",
+     "point": "Allows warrantless arrest in defined circumstances."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 53(2)(a)",
+     "quote": "in the case of a natural person, to a fine of not more than one hundred and sixty thousand dalasis or to a term of imprisonment of not more than five years; and",
+     "point": "Sets the penalty for individuals who skip the EIA steps."
+    },
+    {
+     "sid": "GMB-P02",
+     "pinpoint": "Section 53(2)(b)",
+     "quote": "in the case of a body corporate, to a fine of not more than fifty thousand",
+     "point": "Sets the maximum EIA fine for companies."
+    }
+   ],
+   "gaps": [
+    "No separate offence for transporting illegally mined sand was found beyond the seizure and stop-and-inspect powers."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "Official records show weak control. The Ministry's strategic plan reports widespread illegal sand mining, miners who never apply for permits where the Geological Department has no resident staff, and credible reports of collusion between contractors and village heads (Alkalos). National Assembly public accounts reports found that the Department of Geology applied sand royalty rates with no evidence of formal approval, kept no cash book for sand and quarry licence fees and royalties, could not show that D950,000 in licence fees was paid, and had a gap of D3,276,409 between receipts and deposits. They also found that the National Environment Agency issued no public invitations to comment on EIAs during the period reviewed. After the fatal Faraba Banta clash over sand mining, the President set up an inquiry. Press records in the archive cover police operations, arrests and the inquiry's aftermath.",
+   "provisions": [
+    {
+     "sid": "GMB-P05",
+     "pinpoint": "Section 2.1.3.4",
+     "quote": "In other cases, some sand miners have not even bothered to apply for quarrying licence/permits due mainly to the absence of a staff from the Geological Department who are permanently resident in the particular region.",
+     "point": "Reports unlicensed sand mining where the regulator has no regional presence."
+    },
+    {
+     "sid": "GMB-P05",
+     "pinpoint": "Section 2.1.3.4",
+     "quote": "There are also credible reports of connivance between mining contractors and Alkalos in avoiding or not following due legal process to obtain a valid mining permit.",
+     "point": "Reports collusion between contractors and village heads."
+    },
+    {
+     "sid": "GMB-P09",
+     "pinpoint": "2023-2024 management letter issues, Department of Geology",
+     "quote": "The Committee observed that the department applied varying royalty rates for sand mining activities without documented evidence of formal approval for these rates.",
+     "point": "Finds sand royalty rates applied without approval."
+    },
+    {
+     "sid": "GMB-P09",
+     "pinpoint": "Unaccounted licence fee, Department of Geology",
+     "quote": "A review of files revealed that the expected amount from the issuance of these licenses' totals D950,000; however, there was no evidence provided by Geology that these amounts were paid",
+     "point": "Finds D950,000 in gravel and sand licence fees not shown as paid."
+    },
+    {
+     "sid": "GMB-P09",
+     "pinpoint": "National Environment Agency 2021-2024",
+     "quote": "for projects necessitating Environmental Impact Assessments (EIAs), no invitations for public comments were issued via newspapers or radio stations during the review period.",
+     "point": "Finds EIA public-comment steps were skipped."
+    },
+    {
+     "sid": "GMB-P10",
+     "pinpoint": "Section 3.8.3.10",
+     "quote": "the Department of Geology did not maintain a Cash Book to record the GTR receipts issued out, and collections made in respect of license fees and royalties on both sand mining operations and stone quarries during the period.",
+     "point": "Finds no cash book for sand licence fees and royalties."
+    },
+    {
+     "sid": "GMB-P10",
+     "pinpoint": "Department of Geology revenue",
+     "quote": "revealed a cumulative difference of D3,276,409 in respect of collections from the Department of Geology.",
+     "point": "Finds D3,276,409 unreconciled between receipts and deposits."
+    },
+    {
+     "sid": "GMB-P11",
+     "pinpoint": "Media advisory",
+     "quote": "His Excellency, President Adama Barrow has commissioned with immediate effect a Presidential Inquiry to independently look into the circumstances that led to the death of civilians in Faraba Bantang.",
+     "point": "Shows the presidential inquiry set up after the Faraba Banta sand mining clash."
+    }
+   ],
+   "records": [
+    "gambia:GMB-009",
+    "gambia:GMB-019",
+    "gambia:GMB-001",
+    "gambia:GMB-028",
+    "gambia:GMB-030",
+    "gambia:GMB-029",
+    "gambia:GMB-036",
+    "gambia:GMB-034",
+    "gambia:GMB-020",
+    "gambia:GMB-004"
+   ],
+   "gaps": [
+    "The Faraba Banta Commission report and Government White Paper were not found on an official site in readable form.",
+    "No court judgment was read; a private prosecution in Kartong under section 5(2) was reported in the press but not read from a court record.",
+    "The Auditor General's own management letters were not read; findings are cited through the National Assembly committee reports."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Permit and licence holders may use or sell sand only subject to paying royalties, and fees and royalties due under the Act are debts recoverable in court. The Act lets regulations set fees and royalties, but no royalty schedule was found, and the National Assembly's accounts committee found the rates applied had no documented approval. The Department of Geology said the government-agreed price of dredged sand at the Denton Bridge site was D475 per cubic metre including royalties, and the price at the inland quarries at Marakissa and Giboro was fixed at D220 per cubic metre. The Ministry describes its construction-sand policy as liberalised and open to all. No export ban or import rule for construction sand was found.",
+   "provisions": [
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 79(1)",
+     "quote": "A quarrying permit gives its holder, subject to the payment of royalties, the right to",
+     "point": "Makes the right to quarry subject to royalties."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 112",
+     "quote": "A fee, royalty or other charge due to the State under this Act is a debt due to the State and may be sued for accordingly.",
+     "point": "Makes unpaid royalties a recoverable debt."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 115(3)",
+     "quote": "for fees, royalties and other charges payable by virtue of this Act; (b) for the way in which a fee, royalty or other charge is to be calculated;",
+     "point": "Lets regulations set fees and royalties."
+    },
+    {
+     "sid": "GMB-P08",
+     "pinpoint": "Press release",
+     "quote": "The Gambia Governments agreed cost of construction sand on site for the dredged sand at the Denton Bridge is D475 per cubic meter factoring payment of royalties to Government, cost of productions, etc.",
+     "point": "States the agreed site price of dredged sand, including royalties."
+    },
+    {
+     "sid": "GMB-P08",
+     "pinpoint": "Press release",
+     "quote": "At the inland sand quarries in Marakissa and Giboro, the price is fixed at D220 per cubic meter.",
+     "point": "States the fixed price at inland quarries."
+    },
+    {
+     "sid": "GMB-P08",
+     "pinpoint": "Press release",
+     "quote": "the Petroleum Ministrys policy on construction-sand is anchored on liberalization principles of free competition, open to all individuals and companies.",
+     "point": "Describes construction-sand policy as liberalised."
+    },
+    {
+     "sid": "GMB-P09",
+     "pinpoint": "Department of Geology",
+     "quote": "The Committee noted a lack of evidence for approval of royalty rates, resulting in inconsistent rates being applied.",
+     "point": "Finds no approved royalty tariff."
+    }
+   ],
+   "gaps": [
+    "No gazetted royalty or fee schedule for sand and gravel was found.",
+    "No rule on exports or imports of construction sand was found (the heavy-mineral sand export contract is out of scope)."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Holders of mineral rights must pay landowners and lawful occupiers fair and reasonable compensation for disturbance and damage to crops, trees, buildings and works, and disputes over the amount go to the Chief Geologist. The Ministry lists landowner consent as a quarrying licence step. In the EIA process, developers must invite written public comments through a national newspaper and radio station, and the Agency may ask for a public hearing. The Ministry's strategic plan says the law does not clearly define consultation with local stakeholders before and during mining, and a parliamentary committee found that EIA public-comment invitations were not issued. No provision for manual sand miners or a dedicated grievance route was found.",
+   "provisions": [
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 85(2)",
+     "quote": "the holder of the mineral right by virtue of which the operations were carried out shall pay the lawful occupier fair and reasonable compensation in respect of the disturbance or damage.",
+     "point": "Requires compensation for disturbance and damage."
+    },
+    {
+     "sid": "GMB-P01",
+     "pinpoint": "Section 85(4)",
+     "quote": "Where the amount of compensation to be paid is disputed, either party may refer the matter to the Chief Geologist who shall deal with the matter in accordance with this Act.",
+     "point": "Sends compensation disputes to the Chief Geologist."
+    },
+    {
+     "sid": "GMB-P03",
+     "pinpoint": "Regulation 20(1)",
+     "quote": "invite the general public to make written comments on the draft environmental impact statement.",
+     "point": "Requires a public comment period on the draft EIS."
+    },
+    {
+     "sid": "GMB-P03",
+     "pinpoint": "Regulation 20(2)",
+     "quote": "be made in a newspaper and a radio station having a national circulation and coverage respectively",
+     "point": "Requires the invitation to run in national newspaper and radio."
+    },
+    {
+     "sid": "GMB-P03",
+     "pinpoint": "Regulation 22(1)",
+     "quote": "On the written request of the Agency, the Council shall hold a general public hearing on the environment impact statement if",
+     "point": "Provides for public hearings on EIAs."
+    },
+    {
+     "sid": "GMB-P05",
+     "pinpoint": "Section 2.1.3.4",
+     "quote": "The statutory requirements for consultations with key local stakeholders before the commencement of mining and throughout the mining cycle has not been very clearly defined in the current legislation as well.",
+     "point": "The Ministry acknowledges that consultation duties are unclear in the law."
+    }
+   ],
+   "gaps": [
+    "No provision for manual or artisanal sand miners, cart haulers or truckers was found.",
+    "No dedicated grievance mechanism for mining-affected communities was found.",
+    "Whether village development committees or Alkalos have a formal role in quarry approval is not set out in the texts read."
+   ]
+  },
+  "alternatives": {
+   "status": "partial",
+   "summary": "The Ministry of Petroleum and Energy names the search for alternatives to coastal sand dunes as a challenge needing national attention and invites the private sector to promote alternative materials and other sources of construction sand, such as dredged river sand. Its strategic plan points to less populated areas with large deposits that could be mined with less harm. No targets or rules for manufactured sand or recycled aggregates were found.",
+   "provisions": [
+    {
+     "sid": "GMB-P06",
+     "pinpoint": "Quarrying Sector in The Gambia",
+     "quote": "the sector faces many challenges which require national attention such as the search for alternatives to coastal sand dunes. The private sector is invited to promote the use of alternative materials and other sources of sand for construction such as dredging of river sand.",
+     "point": "Invites alternatives to coastal dune sand, including dredged river sand."
+    },
+    {
+     "sid": "GMB-P05",
+     "pinpoint": "Section 2.1.3.4",
+     "quote": "There are areas which are less populated with potential large deposits that could be mined without severe impacts on livelihoods and the general environment.",
+     "point": "Points to shifting extraction to less sensitive inland deposits."
+    }
+   ],
+   "gaps": [
+    "No policy, standard or target for manufactured sand, recycled aggregates or other substitutes was found."
+   ]
+  }
+ }
+}

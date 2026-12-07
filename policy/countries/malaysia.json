@@ -1,0 +1,886 @@
+{
+ "schemaVersion": 1,
+ "country": "Malaysia",
+ "watch": "malaysia",
+ "scope": "Federal frame and Selangor. Federal: National Land Code (Peninsular Malaysia), Mineral Development Act, Continental Shelf Act and its 2009 amendment, the EIA Order 2015, the Customs export prohibition order 2023, the Department of Irrigation and Drainage river sand guideline (Amendment 2020) and a ministry media statement on offshore enforcement. Selangor: circulars of the Director of Lands and Mines on sand mining permits (2/2015), royalty rates (4/2024), export permits (1/2025) and seizure rewards (10/2010), and a State Assembly written answer on royalty collections. Not covered: Sabah and Sarawak law, other states' rules, the Selangor Land Rules 2003 text, Auditor-General reports.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "MYS-P01",
+   "title": "National Land Code (Act 828), Revised 2020 (official English revised edition; FAOLEX copy of the Attorney General's Chambers text)",
+   "originalTitle": "Kanun Tanah Negara (Akta 828)",
+   "issuer": "Parliament of Malaysia (revised edition by the Commissioner of Law Revision)",
+   "docType": "Statute",
+   "number": "Act 828 (first enacted as Act No. 56 of 1965)",
+   "jurisdiction": "National (Peninsular Malaysia; not Sabah and Sarawak)",
+   "date": "2020-10-15",
+   "dateKind": "publication in the Gazette of the revised edition",
+   "dateQuote": "15 October 2020",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/mal5145.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "MYS-P02",
+   "title": "Mineral Development Act 1994 (Act 525) (FAOLEX copy)",
+   "originalTitle": "Akta Pembangunan Mineral 1994 (Akta 525)",
+   "issuer": "Parliament of Malaysia",
+   "docType": "Statute",
+   "number": "Act 525",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/mal37927.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "MYS-P03",
+   "title": "Environmental Quality (Prescribed Activities) (Environmental Impact Assessment) Order 2015, P.U. (A) 195 (bilingual gazette; English text official; FAOLEX copy)",
+   "originalTitle": "Perintah Kualiti Alam Sekeliling (Aktiviti yang Ditetapkan) (Penilaian Kesan kepada Alam Sekeliling) 2015",
+   "issuer": "Minister of Natural Resources and Environment, under section 34A(1) of the Environmental Quality Act 1974",
+   "docType": "Order",
+   "number": "P.U. (A) 195",
+   "jurisdiction": "National (sand mining items not applied to Sabah and Sarawak)",
+   "date": "2015-08-28",
+   "dateKind": "publication in the Federal Government Gazette",
+   "dateQuote": "28 August 2015",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/mal223383.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "MYS-P04",
+   "title": "Customs (Prohibition of Exports) Order 2023, P.U. (A) 122 (bilingual gazette; English text official; copy on the Ministry of Investment, Trade and Industry site)",
+   "originalTitle": "Perintah Kastam (Larangan Mengenai Eksport) 2023",
+   "issuer": "Minister of Finance, under section 31(1) of the Customs Act 1967",
+   "docType": "Order",
+   "number": "P.U. (A) 122",
+   "jurisdiction": "National",
+   "date": "2023-04-14",
+   "dateKind": "publication in the Federal Government Gazette",
+   "dateQuote": "14 April 2023",
+   "status": "In force",
+   "url": "https://www.miti.gov.my/miti/resources/Approve%20Permit/PU(A)_122-_Perintah_Kastam_(Larangan_Mengenai_Eksport)_2023.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "MYS-P05",
+   "title": "River Sand Extraction Guideline (Amendment 2020), Department of Irrigation and Drainage Malaysia",
+   "originalTitle": "Garis Panduan Pengambilan Pasir Sungai (Pindaan 2020)",
+   "issuer": "Jabatan Pengairan dan Saliran Malaysia (Department of Irrigation and Drainage, JPS), Ministry of Environment and Water",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National (technical guidance applied by state JPS offices)",
+   "date": "2020",
+   "dateKind": "year of the amendment, from the title",
+   "dateQuote": "GARIS PANDUAN PENGAMBILAN PASIR SUNGAI (PINDAAN 2020)",
+   "status": "In force",
+   "url": "https://www.water.gov.my/jps/resources/GP_PENGAMBILAN_PASIR_SUNGAI_(PINDAAN_2020).pdf",
+   "language": "Malay"
+  },
+  {
+   "sid": "MYS-P06",
+   "title": "Continental Shelf Act 1966 (Act 83), Revised 1972 (FAOLEX copy)",
+   "originalTitle": "Akta Pelantar Benua 1966 (Akta 83)",
+   "issuer": "Parliament of Malaysia",
+   "docType": "Statute",
+   "number": "Act 83",
+   "jurisdiction": "National (continental shelf, beyond state territorial waters)",
+   "date": "1972-08-01",
+   "dateKind": "coming into force of the revised edition",
+   "dateQuote": "1st August, 1972",
+   "status": "Amended",
+   "url": "https://faolex.fao.org/docs/pdf/mal1872.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "MYS-P07",
+   "title": "Continental Shelf (Amendment) Act 2009 (Act A1351) (FAOLEX copy)",
+   "originalTitle": "",
+   "issuer": "Parliament of Malaysia",
+   "docType": "Amendment",
+   "number": "Act A1351",
+   "jurisdiction": "National",
+   "date": "2009-04-30",
+   "dateKind": "publication in the Gazette",
+   "dateQuote": "30 April 2009",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/mal91569.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "MYS-P08",
+   "title": "Media statement of the Minister of Water, Land and Natural Resources on joint monitoring with the Malaysian Maritime Enforcement Agency and the detention of a sand dredger on the continental shelf off Selangor",
+   "originalTitle": "Kenyataan Media YB Dr. Xavier Jayakumar, Menteri Air, Tanah dan Sumber Asli, berhubung kerjasama pemantauan dan tangkapan kapal pasir bersama Agensi Penguatkuasaan Maritim Malaysia (Negeri Selangor) bagi menangani kes kecurian pasir di pelantar benua",
+   "issuer": "Kementerian Air, Tanah dan Sumber Asli (Ministry of Water, Land and Natural Resources)",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2019-10-24",
+   "dateKind": "date of the statement",
+   "dateQuote": "24 OKTOBER 2019",
+   "status": "In force",
+   "url": "https://www.nres.gov.my/ms-my/pustakamedia/KenyataanMedia/20191024%20KENYATAAN%20MEDIA%20KERJASAMA%20PEMANTAUAN%20DAN%20TANGKAPAN%20KAPAL%20PASIR%20BERSAMA%20AGENSI%20PENGUATKUASAAN%20MARITIM%20MALAYSIA,%20NEGERI%20SELANGOR%20BAGI%20MENANGANI%20KES%20KECURIAN%20PASIR%20DI%20PELANTAR.pdf",
+   "language": "Malay"
+  },
+  {
+   "sid": "MYS-P09",
+   "title": "Selangor Director of Lands and Mines Circular No. 2/2015: Guideline on issuing rock material permits for sand mining in Selangor",
+   "originalTitle": "Pekeliling Pengarah Tanah dan Galian Selangor Bilangan 2/2015: Garis Panduan Pengeluaran Permit Bahan Batuan bagi Tujuan Perlombongan Pasir di Negeri Selangor",
+   "issuer": "Pejabat Tanah dan Galian Negeri Selangor (Selangor Land and Mines Office), Director of Lands and Mines",
+   "docType": "Guideline",
+   "number": "Bilangan 2/2015",
+   "jurisdiction": "Selangor",
+   "date": "2015-08-01",
+   "dateKind": "entry into force",
+   "dateQuote": "Pekeliling ini berkuat kuasa mulai 1 Ogos 2015",
+   "status": "In force",
+   "url": "https://ptg.selangor.gov.my/database_stores/attach_view/14/4/273",
+   "language": "Malay"
+  },
+  {
+   "sid": "MYS-P10",
+   "title": "Selangor Director of Lands and Mines Circular No. 4/2024: New royalty rates for rock materials and minerals for local sale and export",
+   "originalTitle": "Pekeliling Pengarah Tanah dan Galian Negeri Selangor Bilangan 4/2024: Kadar Fi Royalti Baharu Bahan Batuan dan Bahan Mineral bagi Tujuan Penjualan Tempatan dan Eksport serta Penyelarasan Semula Unit Ukuran Berat Timbangan di Negeri Selangor",
+   "issuer": "Pejabat Tanah dan Galian Negeri Selangor (Selangor Land and Mines Office), Director of Lands and Mines",
+   "docType": "Guideline",
+   "number": "Bilangan 4/2024",
+   "jurisdiction": "Selangor",
+   "date": "2024-05-24",
+   "dateKind": "entry into force",
+   "dateQuote": "Pekeliling ini berkuat kuasa 24 Mei 2024",
+   "status": "In force",
+   "url": "https://ptg.selangor.gov.my/file_manager/dl_item/554756725a57787062476c755a7941734945467959576868626939515255744654456c4d535535485831425552314e664d6a41794e463874583074425245465358305a4a58314a505755464d56456c66516b464951564a5658303546523056535356395452557842546b6450556935775a47593d",
+   "language": "Malay"
+  },
+  {
+   "sid": "MYS-P11",
+   "title": "Selangor Director of Lands and Mines Circular No. 1/2025: Guideline on export permits for rock materials",
+   "originalTitle": "Pekeliling Pengarah Tanah dan Galian Negeri Selangor Bilangan 1/2025: Garis Panduan Permit Pengeksportan Bahan Batuan Negeri Selangor",
+   "issuer": "Pejabat Tanah dan Galian Negeri Selangor (Selangor Land and Mines Office), Director of Lands and Mines",
+   "docType": "Guideline",
+   "number": "Bilangan 1/2025",
+   "jurisdiction": "Selangor",
+   "date": "2025",
+   "dateKind": "year in the circular number (the signature date is blank)",
+   "dateQuote": "BILANGAN 1/2025",
+   "status": "In force",
+   "url": "https://ptg.selangor.gov.my/file_manager/dl_item/554756725a57787062476c755a7941734945467959576868626939515255744654456c4d5355354858314246546b6442556b46495831425552314e664c56394851564a4a55313951515535455655464f5830564c55314250556c52665169354351565256515535665530564d51553548543149744d5638756347526d",
+   "language": "Malay"
+  },
+  {
+   "sid": "MYS-P12",
+   "title": "Selangor Director of Lands and Mines Circular No. 10/2010: Procedure for rewards for items seized in illegal sand extraction",
+   "originalTitle": "Pekeliling Pengarah Tanah dan Galian Selangor Bilangan 10/2010: Tatacara Pemberian dan Tuntutan Ganjaran bagi Barang Rampasan yang Terlibat dengan Aktiviti Pengeluaran Pasir Secara Tidak Sah di Negeri Selangor",
+   "issuer": "Pejabat Tanah dan Galian Negeri Selangor (Selangor Land and Mines Office), Director of Lands and Mines",
+   "docType": "Guideline",
+   "number": "Bilangan 10/2010",
+   "jurisdiction": "Selangor",
+   "date": "2010",
+   "dateKind": "year in the circular number (signature date not legible in the scan)",
+   "dateQuote": "BILANGAN 10/2010",
+   "status": "Unknown",
+   "url": "https://ptg.selangor.gov.my/database_stores/attach_view/14/4/282",
+   "language": "Malay"
+  },
+  {
+   "sid": "MYS-P13",
+   "title": "Selangor State Legislative Assembly, annex to written answer No. 1: rock material royalty collections in Selangor, 2010 to June 2022",
+   "originalTitle": "Lampiran Jawapan Bertulis No. 1 (ii), Jadual B: Data Kutipan Royalti Bahan Batuan Negeri Selangor bagi Tahun 2010 hingga 2022",
+   "issuer": "Dewan Negeri Selangor (Selangor State Legislative Assembly)",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "Selangor",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://dewan.selangor.gov.my/wp-content/uploads/2022/08/LAMPIRAN-JAWAPAN-BERTULIS-NO-1-ii.pdf",
+   "language": "Malay"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Land, rivers and river sand are state matters in Malaysia. Under the National Land Code, which applies in Peninsular Malaysia, sand is \"rock material\": the definition names gravel and common sand, and excludes minerals defined under mining law. All rock material in a state that has not been specifically disposed of is vested in the State Authority, which may permit its extraction and removal from any land other than reserved forest. The Mineral Development Act in turn excludes rock material from \"mineral\", so ordinary construction sand is governed by land law, not mining law. Offshore, rights to explore and exploit the natural resources of the continental shelf beyond state waters are vested in Malaysia and exercised by the Federal Government. The national river sand guideline of the Department of Irrigation and Drainage notes that river sand mining is administered by each state government.",
+   "provisions": [
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 5 (\"rock material\")",
+     "quote": "\"rock material\" means any rock, stone, gravel, common sand, common earth, common laterite, loam, common clay, soil, mud, turf, peat, coral, shell, and any other rock materials",
+     "point": "Sand and gravel are rock material under the National Land Code."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 5 (\"rock material\")",
+     "quote": "and includes processed materials therefrom, other than minerals defined under any written law relating to mining",
+     "point": "Rock material excludes substances defined as minerals under mining law."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 5 (\"river\")",
+     "quote": "\"river\" means any river, stream, creek or other natural watercourse, and any tributary, distributary or artificial deviation thereof",
+     "point": "The Code defines rivers broadly, including tributaries and artificial deviations."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 40",
+     "quote": "all minerals and rock material within or upon any land in the State the rights to which have not been specifically disposed of by the State Authority",
+     "point": "Undisposed rock material, including sand, is vested solely in the State Authority."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 42(1)(d)",
+     "quote": "to permit the extraction and removal of rock material from any land, other than reserved forest, in accordance with the provisions of Chapter 3 of Part Four",
+     "point": "The State Authority may permit sand extraction from any land except reserved forest."
+    },
+    {
+     "sid": "MYS-P02",
+     "pinpoint": "Section 3(1) (\"mineral\")",
+     "quote": "formed by or subject to a geological process, but excludes water, \"rock material\" as defined in the National Land Code",
+     "point": "The federal mining law does not cover rock material such as sand."
+    },
+    {
+     "sid": "MYS-P06",
+     "pinpoint": "Section 3",
+     "quote": "All rights with respect to the exploration of the continental shelf and the exploitation of its natural resources are hereby vested in Malaysia and shall be exercisable by the Federal Government",
+     "point": "Seabed resources beyond state waters belong to the federation."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 8.0, Note",
+     "quote": "Aktiviti perlombongan pasir sungai adalah ditadbirkan oleh Kerajaan Negeri masing-masing dan mempunyai sedikit perbezaan diantara negeri dari segi pengurusannya",
+     "translation": "River sand mining activities are administered by the respective state governments and differ somewhat between states in how they are managed (machine-assisted)",
+     "point": "The federal guideline acknowledges that river sand mining is a state matter that varies by state."
+    }
+   ],
+   "gaps": [
+    "Sabah (Land Ordinance) and Sarawak (Land Code and Minerals Ordinance) have their own land laws and were not read.",
+    "State land rules made under section 14 of the National Land Code (for example the Selangor Land Rules 2003) were not read; they were referred to in Selangor circulars but no official copy was found.",
+    "The Waters Act 1920 and state water enactments that control works in rivers were not read.",
+    "Whether state territorial waters (up to three nautical miles) are governed by the National Land Code or other state law for sea sand was not confirmed from a primary text."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Sand permits are state permits. Under the National Land Code, permits to extract, remove and transport rock material are issued by the Land Administrator, with the approval of the Director of Mines for mining land or of the controlling officer for reserved land. A permit runs no later than the end of the calendar year, is issued in Form 4C, cannot be assigned and ends on the holder's death. A temporary occupation licence may also authorise extraction. The Land Administrator cannot issue permits for rivers, lakes or springs and land within fifty metres of them that the State Authority has declared by notification; such disposals stay with the State Authority. The national river sand guideline says applications go to the district land administrator, the state director of lands and mines or the state economic planning unit, with technical comments from agencies including the Department of Irrigation and Drainage; the approving authority is the state executive council in most states and the land offices in Selangor, and the guideline recommends a maximum permit term of 12 months per site. In Selangor, permits for sand mining on private, mining and quarry land go through the district land administrator, while state, reserve and state-company land goes through the state company Kumpulan Semesta, with open tender for state land; all applications pass a technical committee chaired by the State Secretary and are confirmed by the state executive council. Offshore sand on the continental shelf needs a licence from the federal Minister, granted at his absolute discretion.",
+   "provisions": [
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 71(1)(a)",
+     "quote": "Permits to extract, remove and transport rock material may, subject to any contrary direction by the State Authority and to the provisions of any rules under section 14, be issued on behalf of the State Authority— (a) in the case of State land, by the Land Administrator",
+     "point": "The Land Administrator issues rock material permits for state land."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 71(2)",
+     "quote": "Nothing in this section shall authorize the Land Administrator to issue permits to extract, remove and transport rock material in respect of— (a) any such river and up to fifty metres of the bank of any such river",
+     "point": "Permits for declared rivers and their fifty-metre bank strip are reserved to the State Authority."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 72(1)",
+     "quote": "shall be issued for a term expiring not later than the end of the calendar year in which it commences, and shall terminate at the expiry of that term",
+     "point": "A rock material permit lasts no longer than the calendar year."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 72(3)",
+     "quote": "Every permit to extract, remove and transport rock material shall be in Form 4c.",
+     "point": "Permits use the statutory Form 4C."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 73",
+     "quote": "a permit to extract, remove and transport rock material shall not be capable of assignment",
+     "point": "Permits cannot be transferred unless rules provide otherwise."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 2.1(c)",
+     "quote": "Semua permohonan untuk mendapatkan kelulusan pengeluaran pasir dari sungai pada masa ini dikemukakan kepada Pentadbir Tanah Daerah (PTD) atau Pengarah Tanah dan Galian Negeri (PTG) atau Pengarah Unit Perancang Ekonomi Negeri (UPEN)",
+     "translation": "All applications for approval to extract sand from rivers are currently submitted to the District Land Administrator, the State Director of Lands and Mines or the Director of the State Economic Planning Unit (machine-assisted)",
+     "point": "River sand applications are filed with state land or planning offices."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 4.1",
+     "quote": "Permit Kebenaran Pengambilan Pasir Sungai akan dikeluarkan oleh PTD/PTG atau Pihak Berkuasa Melulus Negeri masing-masing kepada setiap pengusaha pasir berdasarkan ulasan daripada agensi teknikal termasuk JPS",
+     "translation": "The River Sand Extraction Permit will be issued by the District Land Administrator, the State Director of Lands and Mines or the respective State Approving Authority to each sand operator based on comments from technical agencies including JPS (machine-assisted)",
+     "point": "Permits are issued on the basis of technical agency comments, including from the Department of Irrigation and Drainage."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 4.4(c)",
+     "quote": "Tempoh maksimum permit dihadkan selama 12 bulan sahaja untuk setiap lokasi permohonan",
+     "translation": "The maximum permit period is limited to 12 months only for each application location (machine-assisted)",
+     "point": "The guideline caps river sand permits at 12 months per site."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 2.1",
+     "quote": "semua permohonan pengeluaran permit bahan batuan (Borang 4C) bagi tujuan perlombongan pasir adalah melalui anak syarikat Kerajaan Negeri iaitu Kumpulan Semesta Sendirian Berhad (KSSB)",
+     "translation": "all applications for rock material permits (Form 4C) for sand mining go through the state government subsidiary Kumpulan Semesta Sendirian Berhad (KSSB) (machine-assisted)",
+     "point": "Before the change, all Selangor sand mining permits were channelled through the state company Kumpulan Semesta."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 2.3.2",
+     "quote": "Bagi tanah-tanah anak syarikat Kerajaan Negeri dan Tanah Kerajaan, permohonan hendaklah dibuat melalui KSSB mengikut kaedah sedia ada",
+     "translation": "For land of state government subsidiaries and State land, applications must be made through KSSB under the existing method (machine-assisted)",
+     "point": "State land and state-company land remain routed through Kumpulan Semesta."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.2.2(a)",
+     "quote": "Tanah Kerajaan — tender terbuka",
+     "translation": "State land: open tender (machine-assisted)",
+     "point": "Sand permits on Selangor state land are allocated by open tender."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.3.1",
+     "quote": "hendaklah diangkat pertimbangan melalui Jawatankuasa Teknikal Pemantauan dan Penyeragaman Berkaitan Bahan Batuan dan Mineral yang dipengerusikan oleh Yang Berhormat Dato' Setiausaha Kerajaan Negeri Selangor",
+     "translation": "shall be put for consideration through the Technical Committee on Monitoring and Standardisation of Rock Materials and Minerals chaired by the State Secretary of Selangor (machine-assisted)",
+     "point": "Every Selangor sand permit application goes to a state technical committee."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.4.8",
+     "quote": "Kelulusan permit bahan batuan (Borang 4C) adalah untuk tempoh setahun (berakhir pada 31 Disember tahun kalendar). Tempoh sah bagi setiap permit adalah 3 bulan",
+     "translation": "Approval of a rock material permit (Form 4C) is for one year (ending on 31 December of the calendar year). Each permit is valid for 3 months (machine-assisted)",
+     "point": "Selangor approvals last a calendar year but each permit is valid for three months and must be renewed."
+    },
+    {
+     "sid": "MYS-P06",
+     "pinpoint": "Section 4(3)",
+     "quote": "No person shall explore, prospect or bore for or carry on any operations for the getting of minerals in the sea-bed or subsoil of the continental shelf except in pursuance of a licence",
+     "point": "Seabed extraction on the continental shelf needs a federal licence."
+    },
+    {
+     "sid": "MYS-P06",
+     "pinpoint": "Section 4(6)",
+     "quote": "The grant of a licence under subsection (4) shall in every case be in the absolute discretion of the Minister",
+     "point": "Continental shelf licences are at the Minister's discretion."
+    }
+   ],
+   "gaps": [
+    "How other states allocate river sand permits (tender, application, state company) was not read; only Selangor was covered.",
+    "Whether continental shelf sand licences are still issued, and on what terms, was not found in a primary text; the Continental Shelf Act speaks of \"minerals\" and the ministry statement treats seabed sand as licensed under it.",
+    "Whether state territorial-water sea sand is permitted under the National Land Code or other state rules was not confirmed."
+   ]
+  },
+  "extraction_rules": {
+   "status": "documented",
+   "summary": "The national river sand guideline of the Department of Irrigation and Drainage sets the main technical limits. Sand may be taken only from the middle third of the river width, not within 1,000 metres upstream or downstream of important hydraulic structures such as pump houses, water intakes and bridges unless the department agrees, not at eroding concave banks, and not in rivers narrower than 10 metres without its support. Where a river has a design bed level, extraction may go down to it only if at least 1 metre of sand remains beneath; otherwise 1 metre must be left above it. Where there is no design bed level, dredging may not exceed 1.5 metres and a minimum 1 metre layer must remain. Extraction must stop once the limit is reached. Pump and pontoon is the recommended method; hydraulic excavators are limited to six months of operation and unsuitable in wide channels or on unstable banks, and dredgers are for rivers wider than 150 metres. Stockpiles and washing must be at least 20 metres from the bank or outside the gazetted river reserve, structures across the river to trap sand are prohibited, and recreation areas and protected habitats are closed to extraction. Under the National Land Code, the State Authority keeps permit powers over declared rivers and a fifty-metre bank strip.",
+   "provisions": [
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.1(b)",
+     "quote": "Pengambilan pasir sungai hanya dibenarkan pada 1/3 kawasan tengah sungai dari tebing kanan dan tebing kiri",
+     "translation": "River sand extraction is only permitted in the middle 1/3 of the river from the right and left banks (machine-assisted)",
+     "point": "Extraction is confined to the central third of the channel."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.1(c)",
+     "quote": "Pasir tidak boleh diambil dalam lingkungan 1,000 meter di hulu dan hilir dari mana-mana struktur hidraulik yang penting seperti rumah pam, muka sauk, jambatan, bangunan dan sebagainya kecuali dengan sokongan daripada JPS",
+     "translation": "Sand may not be taken within 1,000 metres upstream and downstream of any important hydraulic structure such as pump houses, water intakes, bridges, buildings and the like except with JPS support (machine-assisted)",
+     "point": "Sets a 1,000-metre buffer around bridges, intakes and other structures."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.1(d)",
+     "quote": "Pasir tidak boleh diambil dimana hakisan terjadi atau dijangka berlaku hakisan di liku tebing yang cekung (concave bank)",
+     "translation": "Sand may not be taken where erosion occurs or is expected on the concave bank of a bend (machine-assisted)",
+     "point": "Bars extraction at eroding outer bends."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.1(g)",
+     "quote": "Pengambilan pasir tidak dibenarkan untuk sungai yang mempunyai kelebaran kurang dari 10 meter kecuali dengan sokongan JPS",
+     "translation": "Sand extraction is not permitted in rivers narrower than 10 metres except with JPS support (machine-assisted)",
+     "point": "Small rivers under 10 metres wide are closed by default."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.3(b)(ii)",
+     "quote": "pengusaha perlu mengekalkan 1 meter lapisan pasir di atas aras rekabentuk dasar sungai",
+     "translation": "the operator must keep a 1 metre layer of sand above the river design bed level (machine-assisted)",
+     "point": "Requires a residual 1-metre sand layer where the sand beneath the design level is thin."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.3(c)(i)",
+     "quote": "kedalaman maksimum pengorekan pasir hendaklah tidak melebihi 1.5 meter atau ketebalan yang akan ditetapkan oleh JPS dan 1 meter minima lapisan pasir di dasar sungai perlu dikekalkan",
+     "translation": "the maximum dredging depth shall not exceed 1.5 metres or a thickness set by JPS, and a minimum 1 metre layer of sand on the riverbed must be kept (machine-assisted)",
+     "point": "Caps dredging depth at 1.5 metres where there is no design bed level."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.3(c)(ii)",
+     "quote": "Aktiviti pengambilan pasir perlu dihentikan serta merta sekiranya pengambilan pasir telah mencapai paras dasar",
+     "translation": "Sand extraction must stop immediately once extraction has reached the bed level limit (machine-assisted)",
+     "point": "Work must stop when the depth limit is reached, even if the permit has time left."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.4(b)",
+     "quote": "Tempoh maksimum operasi yang dibenarkan menggunakan kaedah ini adalah selama enam (6) bulan sahaja bagi mengekalkan kestabilan tebing sungai",
+     "translation": "The maximum operating period allowed using this method is six (6) months only, to maintain riverbank stability (machine-assisted)",
+     "point": "Limits excavator operations to six months."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.4(d)",
+     "quote": "Kaedah kapal korek digunapakai bagi pengambilan pasir sungai bagi sungai yang mempunyai kelebaran lebih 150 meter",
+     "translation": "The dredger method is used for river sand extraction in rivers wider than 150 metres (machine-assisted)",
+     "point": "Dredgers are for rivers wider than 150 metres."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Annex A(i)",
+     "quote": "mestilah diluar rezab sungai atau 20 meter minimum dari tebing sungai (mana-mana yang lebih jauh)",
+     "translation": "must be outside the river reserve or a minimum of 20 metres from the riverbank (whichever is farther) (machine-assisted)",
+     "point": "Stockpiles, washing plants and site buildings must stay back from the bank."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Annex A(l)",
+     "quote": "Pembinaan sebarang struktur merintangi sungai untuk tujuan mengumpulkan pasir adalah dilarang sama sekali",
+     "translation": "The construction of any structure across the river to collect sand is strictly prohibited (machine-assisted)",
+     "point": "Bans in-channel structures that trap sand."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.6(d)",
+     "quote": "Kawasan sungai yang dijadikan tempat rekreasi atau tempat pemeliharaan habitat terlindung tidak dibenarkan untuk sebarang kegiatan pengambilan pasir",
+     "translation": "River areas used for recreation or for protected habitat conservation are not permitted for any sand extraction (machine-assisted)",
+     "point": "Closes recreation and protected-habitat reaches."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 13(1), proviso (ii)",
+     "quote": "within fifty metres of the bank of any such river as may be declared by the State Authority by notification in the Gazette",
+     "point": "Disposals within fifty metres of declared rivers cannot be delegated by the State Authority."
+    }
+   ],
+   "gaps": [
+    "The guideline is federal technical guidance; how far each state writes its limits into permit conditions was not read beyond Selangor.",
+    "No seasonal or monsoon ban was found in the texts read.",
+    "Limits for sea sand dredging (distance from shore, depth) were not found in a primary text.",
+    "The Selangor sand mining circular sets a minimum (not maximum) production of 50,000 tonnes a month per approval for revenue reasons; no Selangor upper volume limit was found."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Under the Environmental Impact Assessment Order made under the Environmental Quality Act, sand mining on land, in rivers, in coastal areas or in territorial waters up to 3 nautical miles from the low-water line needs an EIA when it covers 20 hectares or more; sand mining on the continental shelf always needs one, as does capital dredging and the disposal of dredged material. Splitting an activity into smaller pieces does not avoid the requirement. The sand mining item does not apply in Sabah and Sarawak, which have their own environmental laws. Below the EIA threshold, the national river sand guideline requires surveyed river cross-sections every 25 metres, a long section, and bore logs at least every 500 metres to work out the sand volume that may be removed, plus an erosion and sediment control plan; the spacing of operators is to depend on the river's replenishment rate shown by the bore logs.",
+   "provisions": [
+    {
+     "sid": "MYS-P03",
+     "pinpoint": "First Schedule, item 8(b)",
+     "quote": "Sand mining on land or river or in coastal area or in territorial waters not exceeding 3 nautical miles measured from the low-water line, involving an area of 20 hectares or more.",
+     "point": "Sand mining of 20 hectares or more on land, in rivers or in near-shore waters needs an EIA."
+    },
+    {
+     "sid": "MYS-P03",
+     "pinpoint": "First Schedule, item 8(c)",
+     "quote": "Sand mining in continental shelf area.",
+     "point": "Offshore sand mining on the continental shelf needs an EIA regardless of size."
+    },
+    {
+     "sid": "MYS-P03",
+     "pinpoint": "First Schedule, item 15",
+     "quote": "DREDGING: (a) Capital dredging. (b) Disposal of waste dredged materials.",
+     "point": "Capital dredging and dredged-spoil disposal need an EIA."
+    },
+    {
+     "sid": "MYS-P03",
+     "pinpoint": "Paragraph 3(4)(a)",
+     "quote": "any prescribed activity which has been divided into a size or quantum smaller than the size or quantum specified in the First Schedule and the Second Schedule",
+     "point": "Dividing a project to fall under the threshold still counts as a prescribed activity."
+    },
+    {
+     "sid": "MYS-P03",
+     "pinpoint": "Paragraph 4(1)",
+     "quote": "This Order shall apply to the State of Sarawak in respect of the prescribed activities specified in the following items:",
+     "point": "Only listed items apply in Sarawak and Sabah, and the mining item is not among them."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 2.4(b)(i)",
+     "quote": "perlombongan pasir di sungai meliputi kawasan seluas 20 hektar atau lebih memerlukan Laporan Kajian Kualiti Alam Sekitar (EIA)",
+     "translation": "river sand mining covering an area of 20 hectares or more requires an Environmental Impact Assessment report (machine-assisted)",
+     "point": "The river sand guideline restates the EIA threshold."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.2(a)",
+     "quote": "Pelan keratan rentas sungai perlu diambil antara sela 25 meter atau lain-lain sela di tempat yang diperlukan",
+     "translation": "River cross-section plans must be taken at 25 metre intervals or other intervals where needed (machine-assisted)",
+     "point": "Requires detailed river surveys before approval."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.3(a)(i)",
+     "quote": "Pengusaha perlu menjalankan kerja penyiasatan tanah dengan mengemukakan profil bore log untuk menentukan isipadu pasir sungai yang boleh dikeluarkan",
+     "translation": "The operator must carry out soil investigation and submit bore log profiles to determine the volume of river sand that may be removed (machine-assisted)",
+     "point": "The removable volume is set from bore logs."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Table 2",
+     "quote": "Setiap 500 meter (Rajah 4) 2 borehole",
+     "translation": "Every 500 metres (Figure 4) 2 boreholes (machine-assisted)",
+     "point": "Requires at least two boreholes every 500 metres."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.4",
+     "quote": "hendaklah bergantung kepada kadar penambahan semula (replenishment rate) sungai berkenaan yang dibuktikan melalui Profil Bore Log",
+     "translation": "shall depend on the replenishment rate of the river concerned as shown by the Bore Log Profile (machine-assisted)",
+     "point": "Operator spacing is tied to the replenishment rate."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.6(a)",
+     "quote": "Pengusaha hendaklah mengemukakan Pelan Kawalan Hakisan dan Kelodak (ESCP) mengikut garis panduan MSMA2",
+     "translation": "The operator must submit an Erosion and Sediment Control Plan (ESCP) following the MSMA2 guideline (machine-assisted)",
+     "point": "An erosion and sediment control plan is required before work starts."
+    }
+   ],
+   "gaps": [
+    "EIA guidelines of the Department of Environment for sand mining in Peninsular Malaysia were not read.",
+    "Sabah and Sarawak EIA rules for sand were not read (Sabah has its own river sand EIA guideline, not used here).",
+    "No requirement for a basin-wide sediment budget or district survey was found."
+   ]
+  },
+  "monitoring": {
+   "status": "documented",
+   "summary": "The national river sand guideline asks states or districts to set up a special monitoring and enforcement committee for sand extraction and river water quality, which reports on every operation each year and before permits are renewed or ended. Operators must submit survey plans before, during and after operations, mark the boundary of the approved area with buoys or stakes, and give site access to department officers at any time. In Selangor, sand mining permit holders must install a weighbridge approved by the consumer affairs ministry and CCTV around it, submit monthly production reports, and the land administrator must post at least two staff at every site to control lorries and dockets; dockets are standardised by the state land office. Rock material exports from Selangor run through an online Smart Docket system: each export load needs a system-printed docket marked EXPORT, and holders report production monthly. No publication of monitoring data was found, apart from royalty totals given to the State Assembly.",
+   "provisions": [
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 6.0(a)",
+     "quote": "Sebuah Jawatankuasa Khas Pemantauan dan Penguatkuasaan aktiviti pengambilan pasir dan kawalan kualiti air sungai perlu diwujudkan di peringkat Negeri atau Daerah",
+     "translation": "A Special Committee for Monitoring and Enforcement of sand extraction and river water quality control must be set up at State or District level (machine-assisted)",
+     "point": "Calls for state or district sand monitoring committees."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 6.0(b)",
+     "quote": "Jawatankuasa ini perlu menyediakan laporan berkala setiap aktiviti pengambilan pasir peringkat Negeri atau Daerah setiap tahun",
+     "translation": "This committee must prepare periodic reports on each sand extraction activity at State or District level every year (machine-assisted)",
+     "point": "Committees report annually on each operation."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.2",
+     "quote": "Pengusaha perlu mengemukakan Pelan Ukur sungai sebelum, semasa dan selepas operasi atau bila-bila masa mengikut keperluan Jabatan",
+     "translation": "The operator must submit river survey plans before, during and after operations or at any time the Department requires (machine-assisted)",
+     "point": "Repeat surveys track bed changes."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 5.0",
+     "quote": "Pengusaha perlu membuat penandaan sempadan kawasan operasi pengambilan pasir sungai sepertimana kelulusan dengan menggunakan boya, pancang",
+     "translation": "The operator must mark the boundary of the river sand extraction area as approved using buoys, stakes (machine-assisted)",
+     "point": "Approved areas must be marked on site."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.4.3",
+     "quote": "Pemegang Permit diwajibkan menghantar laporan pengeluaran pada minggu kedua setiap bulan kepada Pentadbir Tanah dan PTGS",
+     "translation": "Permit holders must send production reports in the second week of every month to the Land Administrator and the State Land and Mines Office (machine-assisted)",
+     "point": "Monthly production reporting is mandatory in Selangor."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.4.4",
+     "quote": "Pemegang Permit diwajibkan untuk menyediakan dan mengendalikan kemudahan jambatan timbang (weight bridge)",
+     "translation": "Permit holders must provide and operate a weighbridge (machine-assisted)",
+     "point": "Weighbridges are required at Selangor sand sites."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.4.5",
+     "quote": "Pemegang Permit perlu menyediakan sistem kamera litar tertutup (CCTV) di sekitar kawasan tempat timbangan bagi tujuan pemantauan pengeluaran lori",
+     "translation": "Permit holders must provide a closed-circuit camera (CCTV) system around the weighing area to monitor lorries leaving (machine-assisted)",
+     "point": "CCTV must cover the weighbridge."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.6.1",
+     "quote": "Pentadbir Tanah hendaklah menempatkan sekurang-kurangnya dua (2) orang kakitangan di setiap lokasi pengeluaran bahan batuan",
+     "translation": "The Land Administrator must place at least two (2) staff at every rock material extraction site (machine-assisted)",
+     "point": "Land office staff are stationed at each site."
+    },
+    {
+     "sid": "MYS-P11",
+     "pinpoint": "Annex A, paragraph 4.1",
+     "quote": "Setiap pengeluaran eksport hendaklah menggunapakai doket (permit pengeluaran bahan batuan) yang dicetak melalui sistem SDNS yang mempunyai",
+     "translation": "Every export shipment must use a docket (rock material extraction permit) printed through the SDNS system that bears (machine-assisted)",
+     "point": "Exports require electronic dockets from the Smart Docket system."
+    }
+   ],
+   "gaps": [
+    "No GPS tracking of vessels or trucks, satellite or drone monitoring was found in the texts read (the guideline asks only for GPS coordinates in applications).",
+    "Whether the Smart Docket system also covers domestic sand sales was not confirmed.",
+    "No published monitoring reports were found."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Unlawful extraction, removal or transport of rock material, including sand, is a criminal offence under the National Land Code, with a fine of up to five hundred thousand ringgit, up to five years in prison, or both; abetting carries the same penalty. Anyone holding rock material that is not in its natural place is presumed to have taken it unlawfully, and a court may also order compensation equal to the value of the material. Police inspectors, land administrators and other authorised officers may arrest without warrant and stop, examine and seize vehicles and other things used in the offence. Offshore, mining the continental shelf without a licence carries a fine of up to five hundred thousand ringgit or up to ten years in prison, or both, after the amendment, and machinery and the minerals obtained may be forfeited.",
+   "provisions": [
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 426(1)",
+     "quote": "Any person who, without lawful authority, extracts, removes or transports, or permits the extraction, removal or transportation of rock material from any land commits an offence",
+     "point": "Unpermitted sand extraction or transport is an offence."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 426(1)",
+     "quote": "be liable to a fine not exceeding five hundred thousand ringgit or to imprisonment for a term not exceeding five years or to both",
+     "point": "Sets the maximum fine and prison term."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 426(1a)",
+     "quote": "shall be presumed to have extracted, removed, or transported, or permitted the extraction, removal, or transportation of, rock material without lawful authority",
+     "point": "Possession of displaced rock material raises a presumption of unlawful extraction."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 426(2)",
+     "quote": "compensation equal to the value of the rock material in question, and of any timber felled or damaged in the course of its extraction",
+     "point": "Courts may order compensation for the value of the sand taken."
+    },
+    {
+     "sid": "MYS-P01",
+     "pinpoint": "Section 426A(1)(b)",
+     "quote": "seize any vehicle, tractor, agricultural implement or other thing whatsoever which he has reason to believe was used or is being used in the commission of an offence",
+     "point": "Authorised officers may seize vehicles and equipment."
+    },
+    {
+     "sid": "MYS-P06",
+     "pinpoint": "Section 4(7)",
+     "quote": "all machinery, tools, plant, buildings and other property together with any minerals or other products which may be found upon or proved to have been obtained from the area",
+     "point": "Machinery and material from unlicensed continental shelf mining may be forfeited."
+    },
+    {
+     "sid": "MYS-P07",
+     "pinpoint": "Section 5(b), amending section 4(7)",
+     "quote": "the words \"five hundred thousand ringgit or to imprisonment for a term not exceeding ten years\"",
+     "point": "Raised the offshore penalty to five hundred thousand ringgit or ten years in prison."
+    }
+   ],
+   "gaps": [
+    "Penalties under the Environmental Quality Act for operating without an approved EIA, and under the Customs Act for exporting without a licence, were not read.",
+    "Sabah and Sarawak penalties were not read.",
+    "The amending act that set the current National Land Code penalty was not read separately; the revised edition of 2020 was used."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "Archive records show nationwide operations by the police General Operations Force with land offices, raiding unlicensed pits and seizing excavators, lorries and dredgers worth millions of ringgit, as well as anti-corruption arrests linked to sand mining, maritime agency detentions of unlicensed sea sand dredgers, and a court fine for a sand operator who trespassed on state land. The federal ministry reported the detention of the dredger JINHAI 668 on the continental shelf off Selangor in joint monitoring with the maritime enforcement agency, after its permission had been cancelled. Selangor pays rewards of up to RM5,000.00 per item to officers or members of the public who seize machinery used in illegal sand extraction. The national river sand guideline itself lists extraction without approval, over-extraction and weak monitoring among the administrative problems it seeks to fix.",
+   "provisions": [
+    {
+     "sid": "MYS-P08",
+     "pinpoint": "Paragraph 3",
+     "quote": "telah mengesan dan menahan sebuah kapal korek pasir JINHAI 668 yang disyaki melakukan aktiviti pengerukan, pengambilan dan pemindahan pasir walaupun kebenaran beroperasi kapal tersebut telah dibatalkan",
+     "translation": "detected and detained a sand dredger JINHAI 668 suspected of dredging, taking and moving sand although the vessel's operating permission had been cancelled (machine-assisted)",
+     "point": "Shows federal and maritime enforcement against an offshore dredger operating without valid permission."
+    },
+    {
+     "sid": "MYS-P08",
+     "pinpoint": "Paragraph 5",
+     "quote": "Kes tersebut disiasat oleh APMM Negeri Selangor di bawah Akta Pelantar Benua 1966",
+     "translation": "The case is being investigated by the Selangor Malaysian Maritime Enforcement Agency under the Continental Shelf Act 1966 (machine-assisted)",
+     "point": "Offshore sand theft is prosecuted under the Continental Shelf Act."
+    },
+    {
+     "sid": "MYS-P12",
+     "pinpoint": "Paragraph 2.1",
+     "quote": "ganjaran sehingga RM5,000.00 diberikan kepada mana-mana individu atau pasukan yang berjaya merampas barang / jentera yang terlibat dengan aktiviti pengeluaran pasir secara tidak sah",
+     "translation": "a reward of up to RM5,000.00 is given to any individual or team that succeeds in seizing goods or machinery involved in illegal sand extraction (machine-assisted)",
+     "point": "Selangor rewards seizures of illegal sand mining equipment."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 2.2(c)",
+     "quote": "Aktiviti pengambilan pasir tanpa kelulusan atau permit; v. Pengambilan melebihi kapasiti yang dibenarkan",
+     "translation": "Sand extraction without approval or permit; v. Extraction beyond the permitted capacity (machine-assisted)",
+     "point": "The guideline identifies unpermitted and excess extraction as recurring problems."
+    }
+   ],
+   "records": [
+    "malaysia:MYS-042",
+    "malaysia:MYS-046",
+    "malaysia:MYS-014",
+    "malaysia:MYS-044",
+    "malaysia:MYS-062",
+    "malaysia:MYS-024",
+    "malaysia:MYS-035",
+    "malaysia:MYS-033",
+    "malaysia:MYS-060",
+    "malaysia:MYS-056",
+    "malaysia:MYS-041",
+    "malaysia:MYS-068",
+    "malaysia:MYS-047"
+   ],
+   "gaps": [
+    "No official statistics on sand prosecutions or seizures were found.",
+    "Auditor-General reports on sand management (for example Selangor 2014 and Terengganu 2009) were not read: the National Audit Department site (audit.gov.my) answered robots.txt with a server error, and the copies found are on a non-government archive."
+   ]
+  },
+  "trade_revenue": {
+   "status": "documented",
+   "summary": "Exporting any natural sand from Malaysia needs an export licence: the Customs (Prohibition of Exports) Order lists all kinds of natural sands under heading 25.05, to all countries, with licences issued through the natural resources ministry. Selangor also keeps a ban on exporting sand to Singapore, citing a federal Cabinet decision of 23 Februari 2000 that no new licences be issued to take sand for export to Singapore. Royalties are state revenue. Selangor's royalty for ordinary sand from 24 May 2024 is RM 2.73 per tonne for local sale and RM 4.10 per tonne for export, and export permits cost RM 500.00 to apply and RM 1,000.00 per permit; sand mining permit holders pay royalties every 3 months and lodge infrastructure and land rehabilitation deposits. According to a written answer to the State Assembly, annual sand royalty collected in Selangor peaked at 29,347,296.32 ringgit in the years reported. Offshore licences carry royalties to the Federal Government as set in each licence.",
+   "provisions": [
+    {
+     "sid": "MYS-P04",
+     "pinpoint": "Paragraph 3",
+     "quote": "The exportation of goods specified in columns (2) and (3) of the Second Schedule is prohibited, except under an export licence",
+     "point": "Goods in the Second Schedule need an export licence."
+    },
+    {
+     "sid": "MYS-P04",
+     "pinpoint": "Second Schedule, item 7",
+     "quote": "All kinds of natural sands 25.05 All countries Ministry of Natural Resources, Environment and Climate Change",
+     "point": "All natural sand exports need a licence from the natural resources ministry."
+    },
+    {
+     "sid": "MYS-P11",
+     "pinpoint": "Annex A, paragraph 4.9",
+     "quote": "Pengesksportan sumber bahan batuan (pasir) tidak boleh / tidak dibenarkan dieksport ke Negara Singapura",
+     "translation": "Exports of rock material resources (sand) may not / are not permitted to be exported to Singapore (machine-assisted)",
+     "point": "Selangor bars sand exports to Singapore."
+    },
+    {
+     "sid": "MYS-P11",
+     "pinpoint": "Paragraph 2.1",
+     "quote": "keputusan oleh Jemaah Menteri pada 23 Februari 2000 yang telah memutuskan supaya tidak ada lesen baru dikeluarkan untuk mengambil dan mengalihkan pasir bagi tujuan eksport ke Singapura",
+     "translation": "the decision of the Cabinet on 23 February 2000 that no new licences be issued to take and remove sand for export to Singapore (machine-assisted)",
+     "point": "The Singapore ban rests on a federal Cabinet decision."
+    },
+    {
+     "sid": "MYS-P11",
+     "pinpoint": "Annex A, paragraph 2.11",
+     "quote": "pemohon akan dikenakan kadar fi pengeluaran sejumlah RM 1,000.00 per permit",
+     "translation": "the applicant will be charged an issuance fee of RM 1,000.00 per permit (machine-assisted)",
+     "point": "Sets the export permit fee."
+    },
+    {
+     "sid": "MYS-P11",
+     "pinpoint": "Annex A, paragraph 2.3",
+     "quote": "Setiap permohonan akan dikenakan kadar fi permohonan sebanyak RM 500.00 setiap permohonan",
+     "translation": "Each application will be charged an application fee of RM 500.00 per application (machine-assisted)",
+     "point": "Sets the export application fee."
+    },
+    {
+     "sid": "MYS-P10",
+     "pinpoint": "Annex 1, item 5",
+     "quote": "Sand (pasir biasa) RM 2.73 / metrik tan (mt) RM 4.10 / metrik tan (mt)",
+     "translation": "Sand (ordinary sand) RM 2.73 per metric tonne (local) and RM 4.10 per metric tonne (export) (machine-assisted)",
+     "point": "Sets Selangor sand royalty rates."
+    },
+    {
+     "sid": "MYS-P10",
+     "pinpoint": "Paragraph 4.4",
+     "quote": "Pekeliling ini berkuat kuasa 24 Mei 2024",
+     "translation": "This circular takes effect on 24 May 2024 (machine-assisted)",
+     "point": "The new rates apply from 24 May 2024."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.4.6",
+     "quote": "Pemegang Permit bertanggungjawab untuk menjelaskan royalti kepada Pentadbir Tanah setiap 3 bulan",
+     "translation": "Permit holders are responsible for paying royalties to the Land Administrator every 3 months (machine-assisted)",
+     "point": "Royalties are paid quarterly to the land office."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.5.3",
+     "quote": "Bayaran royalti bagi jenis bahan batuan yang dikeluarkan adalah mengikut Kaedah Tanah Selangor (Kaedah 24) atau apa-apa kadar yang ditentukan oleh Pihak Berkuasa Negeri",
+     "translation": "Royalty for the type of rock material extracted follows the Selangor Land Rules (Rule 24) or any rate set by the State Authority (machine-assisted)",
+     "point": "Royalty rates rest on the state land rules."
+    },
+    {
+     "sid": "MYS-P13",
+     "pinpoint": "Table B, row \"Pasir\", 2019",
+     "quote": "Pasir 14,761,852.22 19,397,890.53 25,608,659.80 29,347,296.32 24,674,232.21 22,166,980.75 15,161,830.53",
+     "translation": "Sand: royalty (RM) for 2016 to 2021 and January to June 2022 (machine-assisted)",
+     "point": "Reports annual sand royalty collections in Selangor."
+    },
+    {
+     "sid": "MYS-P06",
+     "pinpoint": "Section 4(5)(b)",
+     "quote": "to pay to the Federal Government in respect of any minerals recovered by the licensee from the continental shelf such royalties as are specified in the licence",
+     "point": "Offshore licensees pay royalties to the Federal Government."
+    }
+   ],
+   "gaps": [
+    "The federal policy that stopped sea sand exports (reported in 2019) was not found as an official text; it is not in the Customs export order, which licenses rather than bans natural sand exports.",
+    "Royalty rates in other states were not read.",
+    "No import rules for sand were found."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Sand mining listed in the First Schedule of the EIA Order does not require public display of the EIA report or public comment unless the Director General directs it in writing. The national river sand guideline puts the cost of riverbank damage on the operator, who must repair it or lose the deposit of at least RM2,000 per metre of bank expected to be damaged, and must carry public liability insurance until three months after the permit ends; recreation reaches are closed to extraction. In Selangor, sand mining permit holders lodge an infrastructure deposit for damage such as broken roads and collapsed riverbanks. No provision on consultation of riverside communities, livelihoods of small-scale miners or a grievance route was found.",
+   "provisions": [
+    {
+     "sid": "MYS-P03",
+     "pinpoint": "Paragraph 3(2)",
+     "quote": "The activities specified in the First Schedule do not require public display and public comment unless otherwise instructed, in writing, by the Director General.",
+     "point": "Sand mining EIAs need no public display or comment by default."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 4.2(a)",
+     "quote": "wang cagaran atau jaminan bank dengan kadar minima RM2,000/meter panjang kerosakan tebing",
+     "translation": "a deposit or bank guarantee at a minimum rate of RM2,000 per metre length of bank damage (machine-assisted)",
+     "point": "Operators post a deposit against riverbank damage."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 3.6(c)",
+     "quote": "Jika berlaku kerosakan terhadap tebing sungai akibat daripada pengeluaran pasir, pengusaha perlu membaikinya atas tanggungan sendiri",
+     "translation": "If the riverbank is damaged by sand extraction, the operator must repair it at its own cost (machine-assisted)",
+     "point": "Operators bear the cost of bank damage."
+    },
+    {
+     "sid": "MYS-P05",
+     "pinpoint": "Section 4.3(a)",
+     "quote": "Pengusaha perlu menyediakan Insuran Liabiliti Awam (Public Liability Insurance) berkuatkuasa daripada tarikh permit dikeluarkan",
+     "translation": "The operator must provide Public Liability Insurance in force from the date the permit is issued (machine-assisted)",
+     "point": "Public liability insurance is required."
+    },
+    {
+     "sid": "MYS-P09",
+     "pinpoint": "Paragraph 3.5.1(a)",
+     "quote": "kerosakan jalan-jalan JKR/PBT/PLB, tebing sungai runtuh dan sebagainya",
+     "translation": "damage to public works, local authority or other roads, collapsed riverbanks and the like (machine-assisted)",
+     "point": "Selangor's infrastructure deposit covers road damage and bank collapse."
+    }
+   ],
+   "gaps": [
+    "No provision on consultation of affected communities for permits below the EIA threshold was found.",
+    "No provision on livelihoods of manual or small-scale sand workers, or on fishers affected by sea sand dredging, was found.",
+    "No grievance route specific to sand mining was found."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No federal or Selangor policy on manufactured sand, recycled aggregates or other substitutes was found or read."
+   ]
+  }
+ }
+}

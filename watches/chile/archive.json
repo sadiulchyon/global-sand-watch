@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "watch": "chile",
  "records": [
   {
@@ -575,55 +575,6 @@
    "figureQuotes": [
     "N°289, DE 2021, SOBRE AUDITORÍA A LA",
     "fue incoado con fecha 21 de octubre de 2021, mediante resolución exenta"
-   ],
-   "siteType": "mixed"
-  },
-  {
-   "id": "CHL-013",
-   "title": "Informe Final N° 240 / 2022, Municipalidad de Colina",
-   "titleEn": "Final audit report 240 of 2022 on aggregate extraction, municipality of Colina",
-   "publisher": "Contraloría Regional Metropolitana de Santiago",
-   "authors": "Contraloría General de la República",
-   "category": "Official",
-   "date": "2022-09-06",
-   "dateKind": "Published",
-   "dateEvidence": "Source page: 06 DE SEPTIEMBRE DE 2022",
-   "studyPeriod": "Not specified",
-   "language": "Spanish",
-   "countries": [
-    "Chile"
-   ],
-   "basins": [
-    "cl-rivers"
-   ],
-   "counties": [
-    "Metropolitana de Santiago"
-   ],
-   "location": "Colina",
-   "rivers": [
-    "Estero Colina"
-   ],
-   "materials": [
-    "Aggregates",
-    "Rock"
-   ],
-   "topics": [
-    "Audit",
-    "Municipal oversight",
-    "Unpermitted extraction",
-    "Unpaid licence fees"
-   ],
-   "summary": "The comptroller audited how the municipality of Colina handled aggregate extraction from riverbeds and gravel pits between 1 January 2017 and 31 December 2021. It found the municipality had no control procedures setting out inspection duties under its local extraction ordinance. A site visit found a quarry operator and an aggregate company working without municipal permits or inspection, and the aggregate company also lacked a municipal business licence for the activity. The comptroller told the municipality to inspect and, where appropriate, halt the works until permits are obtained, to determine and collect the tax owed, and to open a disciplinary procedure, with deadlines such as 60 working days.",
-   "hasLocalSummary": false,
-   "limitations": "Based on the executive summary. One of the two sites is a rock quarry. Later compliance is not covered. English headline and summary are machine-assisted translations.",
-   "url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/FIRMADO_INFORME+FINAL+N+240_DE+2022_MUNICIPALIDAD+DE+COLINA.pdf/6ef056f6-7909-4e14-8f9d-26a64d226399",
-   "doi": "",
-   "review": "Accepted",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import. Accepted by the editor on 7 December 2026.",
-   "collectedAt": "2026-12-05",
-   "figureQuotes": [
-    "durante el período comprendido entre el 1 de enero de 2017 y 31 de diciembre de 2021",
-    "informando de ello en el plazo de 60 días hábiles"
    ],
    "siteType": "mixed"
   },
@@ -2290,16 +2241,6 @@
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   },
   {
-   "name": "Contraloría Regional Metropolitana de Santiago",
-   "url": "https://www.portaltransparencia.cl/",
-   "kind": "Official",
-   "languages": [
-    "Spanish"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
    "name": "El Observador",
    "url": "https://www.observador.cl/",
    "kind": "News",
@@ -2391,6 +2332,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-07-4",
+   "date": "2026-12-07",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 1,
+   "note": "1 records removed: read from a copy on the government transparency portal; the Comptroller's own site (contraloria.cl) is closed by robots.txt, and copies of closed pages are not used (owner, 7 December 2026)"
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

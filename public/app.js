@@ -90,6 +90,7 @@ function home() {
   const ways = [
     ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them, and export them as CSV or references.`],
     ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.'],
+    ['/policies', 'Policies', 'How countries govern sand extraction: laws, permits, limits and penalties, quoted from primary sources.'],
     ['/method', 'Method', 'How records are collected and checked, and what the counts can and cannot tell you.']
   ];
   view.innerHTML = `
@@ -520,6 +521,64 @@ function volumes(country = '', all = false) {
   $('#vol-all', host)?.addEventListener('click', () => volumes(country, true));
 }
 
+/* ---------- policies ---------- */
+const POLICY_STATUS = {documented: 'Documented', partial: 'Partial', none: 'No provision', unknown: "I don't know"};
+function policiesPage(params) { drawPolicies(params); }   // render() expects a cleanup function or nothing
+async function drawPolicies(params) {
+  view.innerHTML = '<section class="policies wrap"><p class="loading">Loading the policy comparison…</p></section>';
+  if (!state.policy) {
+    try { state.policy = await fetch('data/policy.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('policy'); return r.json(); }); }
+    catch { view.innerHTML = '<div class="load-error wrap" role="alert"><strong>The policy comparison could not be loaded.</strong> Reload the page; if it persists, check <code>data/policy.json</code>.</div>'; return; }
+  }
+  if (route().page !== 'policies') return;   // the visitor moved on while it loaded
+  const {framework, countries, updated} = state.policy, dims = framework.dimensions;
+  const pick = {country: countries.some(c => c.id === params.country) ? params.country : '', dim: dims.some(d => d.id === params.dim) ? params.dim : ''};
+  view.innerHTML = `<section class="policies wrap">
+    <header class="page-head"><p class="eyebrow">Policies</p><h1>How countries govern sand extraction</h1>
+      <p class="lede">Laws, licensing, extraction limits, assessment, monitoring and penalties for river, coastal and marine sand and gravel, compared across ${fmt(countries.length)} countries. Every entry quotes a primary document and links to it; "I don't know" marks what has not yet been found in a primary source.</p></header>
+    <p class="g-legend">${Object.entries(POLICY_STATUS).map(([k, v]) => `<span><i class="st-${k}"></i>${esc(v)}</span>`).join('')}</p>
+    <div class="table-wrap"><table class="matrix pmatrix">
+      <thead><tr><th scope="col">Country</th>${dims.map(d => `<th scope="col" title="${esc(d.question)}">${esc(d.label)}</th>`).join('')}</tr></thead>
+      <tbody>${countries.map(c => `<tr><th scope="row"><button type="button" class="link" data-pc="${esc(c.id)}">${esc(c.country)}</button></th>${dims.map(d => {
+        const st = c.cells[d.id]?.status || 'unknown', lab = `${c.country}, ${d.label}: ${POLICY_STATUS[st]}`;
+        return `<td><button type="button" class="pcell st-${st}" data-pc="${esc(c.id)}" data-pd="${esc(d.id)}" title="${esc(lab)}" aria-label="${esc(lab)}">${esc(POLICY_STATUS[st])}</button></td>`; }).join('')}</tr>`).join('')}</tbody>
+    </table></div>
+    <div id="pdetail" class="pdetail" aria-live="polite"></div>
+    <p class="sec-note">Data updated ${esc(dateLabel({date: updated}))}. Read the full <a href="${REPO}/blob/main/docs/policy-report.md">comparative report</a>, the <a href="${REPO}/blob/main/policy/framework.json">framework</a>, or the open data: <a href="data/policy.json">policy.json</a>. Each dimension maps to recommendations of UNEP's 2022 <cite>Sand and Sustainability</cite> report.</p>
+  </section>`;
+  const host = $('#pdetail', view);
+  const sourceOf = (c, sid) => c.sources.find(s => s.sid === sid) || {};
+  const cellHtml = (c, d) => {
+    const cell = c.cells[d.id] || {status: 'unknown', summary: "I don't know."};
+    return `<article class="pcard">
+      <p class="eyebrow">${esc(c.country)} · <span class="pst st-${cell.status}">${esc(POLICY_STATUS[cell.status])}</span></p>
+      <h2>${esc(d.label)}</h2><p class="pq">${esc(d.question)}</p>
+      <p>${esc(cell.summary)}</p>
+      ${(cell.provisions || []).length ? `<ol class="provs">${cell.provisions.map(p => { const s = sourceOf(c, p.sid), url = safeUrl(s.url);
+        return `<li><p>${esc(p.point)}</p><blockquote lang="${s.language === 'Bengali' ? 'bn' : ''}">${esc(p.quote)}</blockquote>${p.translation ? `<p class="tr">${esc(p.translation)}</p>` : ''}
+          <p class="src">${url ? `<a href="${esc(url)}">${esc(s.title)}</a>` : esc(s.title || p.sid)}${p.pinpoint ? `, ${esc(p.pinpoint)}` : ''}${s.issuer ? ` · ${esc(s.issuer)}` : ''}${s.host ? ` · <em>${esc(s.host)}</em>` : ''}</p></li>`; }).join('')}</ol>` : ''}
+      ${(cell.records || []).filter(g => state.byGid.has(g)).length ? `<h3>In the archive</h3><ul class="rel">${cell.records.map(g => state.byGid.get(g)).filter(Boolean).map(recordItem).join('')}</ul>` : ''}
+      ${cell.gaps ? `<p class="gaps-note"><strong>Still unknown:</strong> ${esc(cell.gaps)}</p>` : ''}
+    </article>`;
+  };
+  const draw = () => {
+    view.querySelectorAll('.pcell').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.pc === pick.country && b.dataset.pd === pick.dim)));
+    const c = countries.find(x => x.id === pick.country);
+    if (!c) { host.innerHTML = '<p class="empty">Select a country or a cell to read the provisions behind it.</p>'; return; }
+    const ds = pick.dim ? dims.filter(d => d.id === pick.dim) : dims;
+    host.innerHTML = `<header class="phead"><h2>${esc(c.country)}</h2><p class="sec-note">${esc(c.scope || '')}</p>${pick.dim ? `<button type="button" class="link" data-pc="${esc(c.id)}">Show all ten dimensions for ${esc(c.country)}</button>` : ''}</header>` + ds.map(d => cellHtml(c, d)).join('');
+  };
+  draw();
+  view.querySelector('.policies').addEventListener('click', e => {
+    const b = e.target.closest('[data-pc]');
+    if (!b) return;
+    pick.country = b.dataset.pc; pick.dim = b.dataset.pd || '';
+    history.replaceState(null, '', href('/policies', {country: pick.country, dim: pick.dim}));
+    draw();
+    host.scrollIntoView({behavior: REDUCED ? 'auto' : 'smooth', block: 'start'});
+  });
+}
+
 /* ---------- method ---------- */
 function methodPage() {
   view.replaceChildren($('#tpl-method').content.cloneNode(true));
@@ -610,7 +669,7 @@ function toast(text) {
 }
 
 /* ---------- pages and addresses ---------- */
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], method: [methodPage, 'Method and limits']};
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], method: [methodPage, 'Method and limits']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
 const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/method'};
 function upgradeAddress() {

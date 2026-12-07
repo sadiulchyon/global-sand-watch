@@ -1,0 +1,992 @@
+{
+ "schemaVersion": 1,
+ "country": "Chile",
+ "watch": "chile",
+ "scope": "National law, with one municipal ordinance as an example of local rules. Read on LeyChile (National Congress Library) in consolidated form: the Mining Code, Water Code, Civil Code, Law 11,402, DFL 850 of 1997 (Ministry of Public Works), Law 21,800 regulating the extraction of aggregates (promulgated 29 January 2026; enters into force one year after publication; LeyChile gives the publication date as 24 February 2026, so its source status is set to Unknown and it is treated as not yet in force), Law 19,300 and the SEIA Regulation (DS 40 of 2012), the Organic Constitutional Law on Municipalities and the Municipal Revenue Law. Also read: the Natales aggregates ordinance (2024), the SEA sediment-regime evaluation criterion (2024), the ChileAtiende sheet on DOH project review, Comptroller audit 240 of 2022 (Colina), two SMA releases and a Judiciary press release on a Supreme Court ruling. All texts are Spanish; all English translations are machine-assisted. Not read: the Law 21,800 regulation and model ordinance, the DOH instruction on mechanised extraction from natural channels, maritime concession rules for navigable channels and the coast, and full court judgments.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "CHL-P01",
+   "title": "Mining Code (Law No. 18,248), consolidated text",
+   "originalTitle": "Código de Minería (Ley N° 18.248)",
+   "issuer": "Ministry of Mining (consolidated text from the National Congress Library, LeyChile)",
+   "docType": "Statute",
+   "number": "Law No. 18,248",
+   "jurisdiction": "National",
+   "date": "1983-09-26",
+   "dateKind": "promulgation",
+   "dateQuote": "Santiago, 26 de septiembre de 1983.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=29668",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P02",
+   "title": "Water Code (Decree with Force of Law No. 1,122), consolidated text",
+   "originalTitle": "Código de Aguas (DFL N° 1.122)",
+   "issuer": "Ministry of Justice (consolidated text from LeyChile)",
+   "docType": "Statute",
+   "number": "DFL No. 1,122 of 1981",
+   "jurisdiction": "National",
+   "date": "1981-08-13",
+   "dateKind": "signed",
+   "dateQuote": "Santiago, 13 de Agosto de 1981.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=5605",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P03",
+   "title": "Civil Code, consolidated text fixed by DFL No. 1 of 2000",
+   "originalTitle": "Código Civil (DFL N° 1, de 2000, del Ministerio de Justicia)",
+   "issuer": "Ministry of Justice (consolidated text from LeyChile)",
+   "docType": "Statute",
+   "number": "DFL No. 1 of 2000",
+   "jurisdiction": "National",
+   "date": "2000-05-16",
+   "dateKind": "signed",
+   "dateQuote": "Santiago, 16 de mayo del 2000.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=172986",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P04",
+   "title": "Law No. 11,402 on river defence and regularisation works (article 11: extraction of gravel and sand from riverbeds)",
+   "originalTitle": "Ley N° 11.402",
+   "issuer": "National Congress; Ministry of Public Works",
+   "docType": "Statute",
+   "number": "Law No. 11,402",
+   "jurisdiction": "National",
+   "date": "1953-11-12",
+   "dateKind": "promulgation",
+   "dateQuote": "Santiago, doce de noviembre de mil novecientos cincuenta y tres.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idLey=11402",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P05",
+   "title": "DFL No. 850 of 1997, organic law of the Ministry of Public Works (consolidated text)",
+   "originalTitle": "DFL N° 850, de 1997, fija el texto refundido de la Ley N° 15.840 y del DFL N° 206 de 1960",
+   "issuer": "Ministry of Public Works (consolidated text from LeyChile)",
+   "docType": "Statute",
+   "number": "DFL No. 850 of 1997",
+   "jurisdiction": "National",
+   "date": "1997-09-12",
+   "dateKind": "signed",
+   "dateQuote": "Santiago, 12 de septiembre de 1997.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=97993",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P06",
+   "title": "Law No. 21,800 regulating the extraction of aggregates (áridos)",
+   "originalTitle": "Ley N° 21.800, regula la extracción de áridos y modifica los cuerpos legales que indica",
+   "issuer": "National Congress; Ministry of Public Works",
+   "docType": "Statute",
+   "number": "Law No. 21,800",
+   "jurisdiction": "National",
+   "date": "2026-01-29",
+   "dateKind": "promulgation",
+   "dateQuote": "Santiago, 29 de enero de 2026.",
+   "status": "Unknown",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=1221719&idVersion=",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P07",
+   "title": "Law No. 19,300 on the general bases of the environment, consolidated text",
+   "originalTitle": "Ley N° 19.300 sobre Bases Generales del Medio Ambiente",
+   "issuer": "National Congress; Ministry General Secretariat of the Presidency",
+   "docType": "Statute",
+   "number": "Law No. 19,300",
+   "jurisdiction": "National",
+   "date": "1994-03-01",
+   "dateKind": "promulgation",
+   "dateQuote": "Santiago, 1° de marzo de 1994.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=30667",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P08",
+   "title": "Supreme Decree No. 40 of 2012, Regulation of the Environmental Impact Assessment System (RSEIA)",
+   "originalTitle": "Decreto N° 40, aprueba Reglamento del Sistema de Evaluación de Impacto Ambiental",
+   "issuer": "Ministry of the Environment",
+   "docType": "Rules",
+   "number": "Supreme Decree No. 40 of 2012",
+   "jurisdiction": "National",
+   "date": "2012-10-30",
+   "dateKind": "signed",
+   "dateQuote": "Santiago, 30 de octubre de 2012.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=1053563",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P09",
+   "title": "Organic Constitutional Law on Municipalities No. 18,695, consolidated text (DFL No. 1 of 2006)",
+   "originalTitle": "DFL N° 1, de 2006, fija el texto refundido de la Ley N° 18.695, Orgánica Constitucional de Municipalidades",
+   "issuer": "Ministry of the Interior (consolidated text from LeyChile)",
+   "docType": "Statute",
+   "number": "DFL No. 1 of 2006",
+   "jurisdiction": "National",
+   "date": "2006-05-09",
+   "dateKind": "signed",
+   "dateQuote": "Santiago, 9 de Mayo de 2006.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=251693&idVersion=",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P10",
+   "title": "Municipal Revenue Law (DL No. 3,063 of 1979), consolidated text fixed by Decree No. 2,385 of 1996",
+   "originalTitle": "Decreto N° 2.385, fija texto refundido y sistematizado del Decreto Ley N° 3.063, de 1979, sobre Rentas Municipales",
+   "issuer": "Ministry of the Interior (consolidated text from LeyChile)",
+   "docType": "Statute",
+   "number": "Decree No. 2,385 of 1996",
+   "jurisdiction": "National",
+   "date": "1996-05-30",
+   "dateKind": "signed",
+   "dateQuote": "Santiago, 30 de mayo de 1996.",
+   "status": "In force",
+   "url": "https://www.bcn.cl/leychile/Consulta/obtxml?opt=7&idNorma=18967&idVersion=",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P11",
+   "title": "Municipality of Natales: ordinance on the extraction, processing, sale and transport of aggregates from quarries and gravel pits (consolidated text, Mayoral Decree No. 1923)",
+   "originalTitle": "Ordenanza para la extracción, procesamiento, comercialización y transporte de áridos desde canteras y/o pozos lastreros de propiedad particular y/o fiscal, de la comuna de Natales",
+   "issuer": "Ilustre Municipalidad de Natales (Magallanes Region)",
+   "docType": "Rules",
+   "number": "Decreto Alcaldicio N° 1923",
+   "jurisdiction": "Natales commune (Magallanes Region)",
+   "date": "2024-10-30",
+   "dateKind": "signed",
+   "dateQuote": "PUERTO NATALES, 30-10-2024",
+   "status": "In force",
+   "url": "https://portal.muninatales.cl/wp-content/uploads/2026/01/DECRETO-ORDENANZA-ARIDOS-MODIFICADO-VB-CONTROL.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P12",
+   "title": "Environmental Assessment Service: evaluation criterion in the SEIA, alteration of the sediment regime",
+   "originalTitle": "Criterio de evaluación en el SEIA: alteración del régimen sedimentológico",
+   "issuer": "Servicio de Evaluación Ambiental (SEA), Executive Directorate",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2024-08-29",
+   "dateKind": "signed",
+   "dateQuote": "Fecha: 29-08-2024",
+   "status": "In force",
+   "url": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2024/08/30/DT_Reg-Sedimentologico_2024.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P14",
+   "title": "Superintendency of the Environment: aggregates inspection strategy in central and southern Chile",
+   "originalTitle": "SMA despliega Estrategia de Fiscalización de Áridos en la zona centro y sur de Chile",
+   "issuer": "Superintendencia del Medio Ambiente (SMA)",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2024-05-28",
+   "dateKind": "publication",
+   "dateQuote": "Santiago, 28 de mayo de 2024",
+   "status": "Unknown",
+   "url": "https://portal.sma.gob.cl/index.php/sma-despliega-estrategia-de-fiscalizacion-de-aridos-en-la-zona-centro-y-sur-de-chile/",
+   "language": "Spanish",
+   "recordId": "chile:CHL-036"
+  },
+  {
+   "sid": "CHL-P15",
+   "title": "Superintendency of the Environment: fine on Áridos Cachapoal",
+   "originalTitle": "Superintendencia del Medio Ambiente multa a Áridos Cachapoal por más de $ 1.440 millones",
+   "issuer": "Superintendencia del Medio Ambiente (SMA)",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "O'Higgins Region",
+   "date": "2020-11-27",
+   "dateKind": "publication",
+   "dateQuote": "Rancagua, 27 de noviembre de 2020.",
+   "status": "Unknown",
+   "url": "https://portal.sma.gob.cl/index.php/superintendencia-del-medio-ambiente-multa-a-aridos-cachapoal-por-mas-de-1-440-millones/",
+   "language": "Spanish",
+   "recordId": "chile:CHL-037"
+  },
+  {
+   "sid": "CHL-P16",
+   "title": "Judiciary press release: Supreme Court orders the SMA to investigate effects on an Indigenous community of aggregate extraction in the Cautín River (case rol 104.505-2020)",
+   "originalTitle": "Corte Suprema ordena Superintendencia del Medioambiente investigar eventual afectación a comunidad indígena por extracción de áridos en río Cautín",
+   "issuer": "Poder Judicial (Supreme Court, Third Chamber; press office)",
+   "docType": "Court judgment",
+   "number": "Rol 104.505-2020",
+   "jurisdiction": "National",
+   "date": "2021-06-22",
+   "dateKind": "publication",
+   "dateQuote": "22-junio-2021",
+   "status": "Unknown",
+   "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/58117",
+   "language": "Spanish"
+  },
+  {
+   "sid": "CHL-P17",
+   "title": "ChileAtiende procedure sheet: review of projects for the extraction of aggregates from natural channels (information provided by the Directorate of Hydraulic Works)",
+   "originalTitle": "Revisión de proyectos para la extracción de áridos en cauces naturales",
+   "issuer": "ChileAtiende (government services portal); content by the Dirección de Obras Hidráulicas",
+   "docType": "Guideline",
+   "number": "Trámite 1351",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.chileatiende.gob.cl/fichas/1351-revision-de-proyectos-para-la-extraccion-de-aridos-en-cauces-naturales",
+   "language": "Spanish"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Construction sand, gravel and other aggregates (áridos) are not mineral substances: the Mining Code excludes surface clays and sand, rock and other materials applicable directly to construction, so they cannot be held under mining concessions. Riverbeds are public: the Water Code defines the natural channel and declares that its soil is in the public domain, and the Civil Code classes such national property as property for public use. Municipalities administer national property for public use in their commune, including its subsoil, and may grant revocable permits on it. Extraction of gravel and sand from riverbeds has long rested on the old riverbed works law (a municipal permit after a favourable technical report from the Ministry of Public Works), with the hydraulic works directorate fixing prohibited zones under the ministry's organic law. The new aggregates law, promulgated in January, is the first statute devoted to aggregates: it regulates extraction, certificates of origin, traceability, prohibited zones, inspection and closure plans, and repeals the old riverbed works law. It enters into force one year after publication in the Diario Oficial and applies to new applications; earlier riverbed authorisations stay under the rules in force when granted. On the publication date shown by LeyChile it is not yet in force.",
+   "provisions": [
+    {
+     "sid": "CHL-P01",
+     "pinpoint": "Article 13",
+     "quote": "No se considerarán sustancias minerales y, por tanto, no se rigen por el presente Código, las arcillas superficiales y las arenas, rocas y demás materiales aplicables directamente a la construcción.",
+     "translation": "Surface clays and the sands, rocks and other materials applicable directly to construction shall not be considered mineral substances and are therefore not governed by this Code. (machine-assisted)",
+     "point": "Takes construction sand and gravel outside the mining regime."
+    },
+    {
+     "sid": "CHL-P02",
+     "pinpoint": "Article 30",
+     "quote": "Álveo o cauce natural de una corriente de uso público es el suelo que el agua ocupa y desocupa alternativamente en sus creces y bajas periódicas.",
+     "translation": "The bed or natural channel of a public watercourse is the ground that the water alternately occupies and leaves in its periodic rises and falls. (machine-assisted)",
+     "point": "Defines the riverbed."
+    },
+    {
+     "sid": "CHL-P02",
+     "pinpoint": "Article 30",
+     "quote": "Este suelo es de dominio público y no accede mientras tanto a las heredades contiguas",
+     "translation": "This ground is in the public domain and meanwhile does not accrue to the adjoining estates (machine-assisted)",
+     "point": "Places the riverbed in the public domain."
+    },
+    {
+     "sid": "CHL-P03",
+     "pinpoint": "Article 589",
+     "quote": "Se llaman bienes nacionales aquellos cuyo dominio pertenece a la nación toda.",
+     "translation": "National property is property whose ownership belongs to the whole nation. (machine-assisted)",
+     "point": "Defines national property, of which property for public use is a class."
+    },
+    {
+     "sid": "CHL-P09",
+     "pinpoint": "Article 5(c)",
+     "quote": "Administrar los bienes municipales y nacionales de uso público, incluido su subsuelo, existentes en la comuna",
+     "translation": "To administer municipal property and national property for public use, including its subsoil, located in the commune (machine-assisted)",
+     "point": "Gives municipalities the administration of public-use property such as riverbeds."
+    },
+    {
+     "sid": "CHL-P09",
+     "pinpoint": "Article 36",
+     "quote": "Los permisos serán esencialmente precarios y podrán ser modificados o dejados sin efecto, sin derecho a indemnización.",
+     "translation": "Permits shall be essentially precarious and may be modified or revoked without any right to compensation. (machine-assisted)",
+     "point": "Makes municipal permits on public-use property revocable without compensation."
+    },
+    {
+     "sid": "CHL-P04",
+     "pinpoint": "Article 11",
+     "quote": "La extracción de ripio y arena en los cauces de los ríos y esteros deberá efectuarse con permiso de las Municipalidades, previo informe favorable de la Dirección General de Obras Públicas del Ministerio de Obras Públicas.",
+     "translation": "The extraction of gravel and sand from the beds of rivers and streams must be carried out with the permission of the municipalities, after a favourable report from the General Directorate of Public Works of the Ministry of Public Works. (machine-assisted)",
+     "point": "Sets the current permit rule for riverbed sand and gravel."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 1",
+     "quote": "La presente ley tiene por objeto regular la extracción de áridos, el certificado de origen, la trazabilidad, las zonas de prohibición y condiciones, así como la fiscalización y el plan de cierre",
+     "translation": "The purpose of this law is to regulate the extraction of aggregates, the certificate of origin, traceability, prohibition zones and conditions, as well as inspection and the closure plan (machine-assisted)",
+     "point": "States the scope of the new aggregates law."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 2(a)",
+     "quote": "que incluye tanto las arcillas superficiales, arenas, ripios, gravas, rocas y demás materiales áridos aplicables directamente a la construcción a que hace referencia el artículo 13 del Código de Minería.",
+     "translation": "which includes surface clays, sands, gravels, rocks and other aggregate materials applicable directly to construction referred to in article 13 of the Mining Code. (machine-assisted)",
+     "point": "Ties the definition of aggregates to the Mining Code exclusion."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 27",
+     "quote": "Derógase la ley N° 11.402, que dispone que las obras de defensa y regularización de las riberas y cauces de los ríos, lagunas y esteros",
+     "translation": "Law No. 11,402, which provides that defence and regularisation works on the banks and beds of rivers, lagoons and streams, is repealed (machine-assisted)",
+     "point": "Repeals the old riverbed works law (pending works stay under it)."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Transitional article 5",
+     "quote": "Esta ley entrará en vigencia un año después de su publicación en el Diario Oficial y será aplicable a las nuevas solicitudes de extracción de áridos que se presenten.",
+     "translation": "This law shall enter into force one year after its publication in the Diario Oficial and shall apply to new applications for the extraction of aggregates. (machine-assisted)",
+     "point": "Defers entry into force by one year and limits it to new applications."
+    }
+   ],
+   "gaps": [
+    "The implementing regulation of Law 21,800 (due within a year of publication) and the model municipal ordinance were not found.",
+    "The Political Constitution and the Organic Constitutional Law on Mining Concessions were not read.",
+    "Rules for navigable rivers and the coast (maritime concessions under DFL 340 of 1960, administered by the maritime authority) were not read."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Under the regime still applied, the municipality grants the permit to extract gravel and sand from riverbeds, after a favourable technical report from the Ministry of Public Works; the hydraulic works directorate only reviews technical viability and does not issue permits. In navigable channels and tidal river mouths the maritime authority administers the channel instead. Any channel modification that may alter flows or endanger people also needs prior approval from the water directorate (DGA). The new aggregates law turns this into a staged procedure: a municipal administrative feasibility report, a technical feasibility report and a technical enabling resolution from the hydraulic works directorate (which may require fluvial engineering studies, a closure plan and guarantees), then a mayoral decree authorising extraction after the operator lodges guarantees and pays municipal fees. Mechanised extraction of up to thirty thousand cubic metres over a project's life is treated as minor. River users' associations (juntas de vigilancia) are notified and may comment. Municipalities can set their own rules by ordinance; Natales, for example, requires an environmental qualification resolution where the SEIA applies and approval by the hydraulic works directorate or the DGA where extraction is near or affects a natural channel. No auction or tender system and no electronic permit system were found in the texts read.",
+   "provisions": [
+    {
+     "sid": "CHL-P04",
+     "pinpoint": "Article 11",
+     "quote": "La extracción de ripio y arena en los cauces de los ríos y esteros deberá efectuarse con permiso de las Municipalidades",
+     "translation": "The extraction of gravel and sand from the beds of rivers and streams must be carried out with the permission of the municipalities (machine-assisted)",
+     "point": "Makes the municipality the permitting authority."
+    },
+    {
+     "sid": "CHL-P17",
+     "pinpoint": "Description",
+     "quote": "La DOH se limita a analizar la viabilidad técnica de tus proyectos de explotación; no entrega permisos de extracción de áridos, ya que esta es una facultad municipal.",
+     "translation": "The DOH limits itself to analysing the technical viability of your extraction projects; it does not issue aggregate extraction permits, as this is a municipal power. (machine-assisted)",
+     "point": "Confirms the split between technical review and municipal permits."
+    },
+    {
+     "sid": "CHL-P17",
+     "pinpoint": "Description",
+     "quote": "Si se trata de cauces naturales navegables o en las desembocaduras expuestas a mareas, la administración está a cargo de la respectiva gobernación marítima o capitanía de puerto.",
+     "translation": "In the case of navigable natural channels or river mouths exposed to tides, administration is in the hands of the respective maritime governorate or port captaincy. (machine-assisted)",
+     "point": "Gives the maritime authority navigable and tidal channels."
+    },
+    {
+     "sid": "CHL-P02",
+     "pinpoint": "Article 41",
+     "quote": "deberán ser aprobadas previamente por la Dirección General de Aguas de conformidad con el procedimiento establecido en el artículo 171.",
+     "translation": "must be approved in advance by the General Water Directorate in accordance with the procedure in article 171. (machine-assisted)",
+     "point": "Requires DGA approval of channel modifications that may cause harm or alter flows."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 4",
+     "quote": "La extracción de áridos en cauce natural no navegable por buques de más de cien toneladas y en zona de regulación anexa al cauce deberá efectuarse con autorización de las respectivas municipalidades, antecedida por una habilitación técnica de la Dirección de Obras Hidráulicas",
+     "translation": "The extraction of aggregates from a natural channel not navigable by ships of more than one hundred tonnes and from the regulated zone adjoining the channel must be carried out with authorisation of the respective municipalities, preceded by a technical enabling resolution of the Directorate of Hydraulic Works (machine-assisted)",
+     "point": "Sets the new two-step permit."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 5",
+     "quote": "El interesado deberá solicitar a la municipalidad o municipalidades respectivas la factibilidad administrativa del sector de interés.",
+     "translation": "The applicant must request administrative feasibility for the area of interest from the respective municipality or municipalities. (machine-assisted)",
+     "point": "Starts the procedure with a municipal feasibility report."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 7",
+     "quote": "Para efectos de esta ley, se considerará como extracción mecanizada menor aquella cuyo volumen a extraer no supere los 30.000 metros cúbicos durante la vida útil del proyecto",
+     "translation": "For the purposes of this law, minor mechanised extraction shall be that whose volume to be extracted does not exceed 30,000 cubic metres over the life of the project (machine-assisted)",
+     "point": "Separates minor from major mechanised extraction by volume."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 6",
+     "quote": "informará a las juntas de vigilancia presentes en el sector de interés que se encuentren debidamente registradas ante la Dirección General de Aguas",
+     "translation": "shall inform the river users' associations (juntas de vigilancia) present in the area of interest that are duly registered with the General Water Directorate (machine-assisted)",
+     "point": "Notifies river users' associations of each application."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 9",
+     "quote": "el titular del proyecto de extracción mecanizada de áridos deberá presentar a la Dirección de Obras Hidráulicas las garantías establecidas en la respectiva resolución favorable",
+     "translation": "the holder of a mechanised aggregate extraction project must present to the Directorate of Hydraulic Works the guarantees set in the respective favourable resolution (machine-assisted)",
+     "point": "Requires guarantees before the municipal authorisation."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 10(4)(b)",
+     "quote": "Si la extracción de áridos está cercana a cauces naturales o los afecta, deberá acompañarse el proyecto correspondiente aprobado por la Dirección de Obras Hidráulicas y/o Dirección General de Aguas, según corresponda.",
+     "translation": "If the extraction of aggregates is near natural channels or affects them, the corresponding project approved by the Directorate of Hydraulic Works and/or the General Water Directorate must be attached, as appropriate. (machine-assisted)",
+     "point": "Shows a municipal ordinance requiring hydraulic approval near channels."
+    }
+   ],
+   "gaps": [
+    "The DOH technical instruction on mechanised extraction from natural channels (2022 version, cited by ChileAtiende; the Natales ordinance cites DOH Exempt Resolution 319/2022) was not found or read.",
+    "Permit durations under the current regime are not set in national law; only one municipal ordinance (Natales, pits) was read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "National law sets no general depth limit, distance from bridges or seasonal ban for riverbed extraction. The Ministry of Public Works fixes prohibited zones for extraction of gravel, sand and stones from riverbeds. The new aggregates law keeps this power with the hydraulic works directorate, which may declare prohibition zones where extraction could interfere with channel hydraulics or deposits are insufficient, and extends control to a regulated zone of one hundred metres beside the channel. The Environmental Assessment Service recommends, as good practice in assessed projects, a minimum extraction level above the thalweg that protects bridges, intakes and river defences, and extraction on the downstream part of bars rather than in eroding reaches. Municipal ordinances add local rules: Natales requires a strip of at least 50 metres on each bank of any watercourse, at least 3 metres between pit floor and water table and benches no deeper than 8 metres, and forbids extraction in protected areas and urban zones.",
+   "provisions": [
+    {
+     "sid": "CHL-P04",
+     "pinpoint": "Article 11",
+     "quote": "La Dirección General de Obras Públicas determinará las zonas prohibidas para la extracción de ripio, arenas y piedras de los cauces antedichos",
+     "translation": "The General Directorate of Public Works shall determine the prohibited zones for the extraction of gravel, sand and stones from those channels (machine-assisted)",
+     "point": "Empowers the ministry to fix no-extraction zones."
+    },
+    {
+     "sid": "CHL-P05",
+     "pinpoint": "Article 14(l)",
+     "quote": "la supervigilancia, reglamentación y determinación de zonas prohibidas para la extracción de materiales áridos, cuyo permiso corresponde a las municipalidades",
+     "translation": "the supervision, regulation and determination of prohibited zones for the extraction of aggregate materials, whose permit belongs to the municipalities (machine-assisted)",
+     "point": "Assigns supervision and prohibited zones to the ministry (deleted by the new aggregates law once in force)."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 11",
+     "quote": "La Dirección de Obras Hidráulicas podrá declarar zonas de prohibición para nuevas extracciones de áridos en cauces naturales y en zonas de regulación anexas",
+     "translation": "The Directorate of Hydraulic Works may declare prohibition zones for new extractions of aggregates in natural channels and adjoining regulated zones (machine-assisted)",
+     "point": "Lets the hydraulic works directorate close reaches to new extraction."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 2(m)",
+     "quote": "área o franja paralela al álveo y en torno a él, cuya dimensión es de cien metros, medidos en terreno desde la línea de inundación de dichos cauces, asociada a una crecida de período de retorno de cien años",
+     "translation": "an area or strip parallel to and around the bed, one hundred metres wide, measured on the ground from the flood line of those channels associated with a flood with a return period of one hundred years (machine-assisted)",
+     "point": "Defines the 100-metre regulated zone beside the channel."
+    },
+    {
+     "sid": "CHL-P12",
+     "pinpoint": "Section 4.1(b)",
+     "quote": "la cota absoluta mínima de extracción deberá ser superior a la cota del thalweg o línea principal de flujo, de tal manera que se mantenga la sección de escurrimiento principal del río durante períodos de bajo caudal.",
+     "translation": "the minimum absolute extraction level should be above the level of the thalweg or main flow line, so that the main flow section of the river is maintained during low-flow periods. (machine-assisted)",
+     "point": "Recommends a minimum extraction level above the thalweg."
+    },
+    {
+     "sid": "CHL-P12",
+     "pinpoint": "Section 4.1(b)",
+     "quote": "Adicionalmente, la profundización debiera asegurar que queden protegidas aquellas estructuras como puentes, bocatomas, defensas fluviales, entre otras.",
+     "translation": "In addition, deepening should ensure that structures such as bridges, intakes and river defences, among others, remain protected. (machine-assisted)",
+     "point": "Recommends protecting bridges and intakes."
+    },
+    {
+     "sid": "CHL-P12",
+     "pinpoint": "Section 4.1(a)",
+     "quote": "extracción ubicada en aquellos sectores del río donde se acumulen naturalmente sedimentos y no en zonas naturales de erosión del lecho.",
+     "translation": "extraction located in those reaches of the river where sediment naturally accumulates and not in natural zones of bed erosion. (machine-assisted)",
+     "point": "Recommends extracting only in depositional reaches."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 35",
+     "quote": "se deberá considerar una franja de protección de a lo menos 50 m. de ancho, en cada rivera de cualquier curso de agua",
+     "translation": "a protection strip at least 50 m wide must be provided on each bank of any watercourse (machine-assisted)",
+     "point": "Sets a 50-metre buffer from watercourses in Natales."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 17",
+     "quote": "La distancia desde el fondo hasta el nivel freático más alto no deberá ser inferior a 3 metros.",
+     "translation": "The distance from the bottom to the highest water table shall not be less than 3 metres. (machine-assisted)",
+     "point": "Keeps pit floors at least 3 metres above groundwater."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 34",
+     "quote": "Los bancos de explotación deberán tener una profundidad de excavación máxima de 8 metros",
+     "translation": "Extraction benches shall have a maximum excavation depth of 8 metres (machine-assisted)",
+     "point": "Limits bench depth to 8 metres."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 30",
+     "quote": "Está prohibida la extracción de arena, ripio y de cualquier otra clase de áridos, desde cualquier zona que constituya protección ambiental de cualquier índole",
+     "translation": "The extraction of sand, gravel and any other kind of aggregates from any zone under environmental protection of any kind is prohibited (machine-assisted)",
+     "point": "Bans extraction in protected areas in Natales."
+    }
+   ],
+   "gaps": [
+    "The DOH technical instruction for riverbed extraction (which likely sets depths and distances) was not read.",
+    "Published prohibited-zone resolutions were not collected.",
+    "Beach and dune sand rules outside the SEIA thresholds were not found."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "The environmental framework law lists industrial extraction of aggregates among the projects that must enter the Environmental Impact Assessment System (SEIA). The SEIA regulation defines industrial scale: for pits or quarries, ten thousand cubic metres a month, one hundred thousand cubic metres over the project life or five hectares; for extraction in a watercourse or water body, twenty thousand cubic metres over the project life in the northern regions (Arica and Parinacota to Coquimbo) and fifty thousand cubic metres from Valparaíso southwards; and for beach sand, fifty thousand cubic metres. Dredging of sand and gravel from inland or marine water bodies also enters above set volumes. Projects with significant effects on natural resources need a full environmental impact study rather than a declaration. The Environmental Assessment Service has issued an evaluation criterion on alteration of the sediment regime, which treats aggregate extraction as a typical cause and sets methods for predicting its effects. Under the new aggregates law, the technical feasibility stage considers the availability and recovery capacity of sediment, and major mechanised projects must present fluvial engineering studies.",
+   "provisions": [
+    {
+     "sid": "CHL-P07",
+     "pinpoint": "Article 10(i)",
+     "quote": "Proyectos de desarrollo minero, incluidos los de carbón, petróleo y gas comprendiendo las prospecciones, explotaciones, plantas procesadoras y disposición de residuos y estériles, así como la extracción industrial de áridos o greda",
+     "translation": "Mining development projects, including coal, oil and gas, covering prospecting, extraction, processing plants and disposal of waste and tailings, as well as industrial extraction of aggregates or clay (machine-assisted)",
+     "point": "Brings industrial aggregate extraction into the SEIA."
+    },
+    {
+     "sid": "CHL-P08",
+     "pinpoint": "Article 3(i.5.1)",
+     "quote": "Tratándose de extracciones en pozos o canteras, la extracción de áridos y/o greda sea igual o superior a diez mil metros cúbicos mensuales",
+     "translation": "In the case of extraction from pits or quarries, extraction of aggregates and/or clay equal to or above ten thousand cubic metres per month (machine-assisted)",
+     "point": "Sets the monthly SEIA threshold for pits and quarries."
+    },
+    {
+     "sid": "CHL-P08",
+     "pinpoint": "Article 3(i.5.1)",
+     "quote": "totales de material removido durante la vida útil del proyecto o actividad, o abarca una superficie total igual o mayor a cinco hectáreas (5 ha)",
+     "translation": "in total of material removed over the life of the project or activity, or covers a total area of five hectares (5 ha) or more (machine-assisted)",
+     "point": "Adds the lifetime volume and area thresholds (the lifetime volume is one hundred thousand cubic metres)."
+    },
+    {
+     "sid": "CHL-P08",
+     "pinpoint": "Article 3(i.5.2)",
+     "quote": "Tratándose de extracciones en un cuerpo o curso de agua, el volumen total de material a remover durante la vida útil del proyecto o actividad sea igual o superior a veinte mil metros cúbicos",
+     "translation": "In the case of extraction from a water body or watercourse, the total volume of material to be removed over the life of the project or activity is equal to or above twenty thousand cubic metres (machine-assisted)",
+     "point": "Sets the riverbed threshold for the northern regions."
+    },
+    {
+     "sid": "CHL-P08",
+     "pinpoint": "Article 3(i.5.2)",
+     "quote": "tratándose de las Regiones de Arica y Parinacota a Coquimbo, o a cincuenta mil metros cúbicos",
+     "translation": "in the regions from Arica and Parinacota to Coquimbo, or fifty thousand cubic metres (machine-assisted)",
+     "point": "Sets the higher threshold that applies from Valparaíso southwards."
+    },
+    {
+     "sid": "CHL-P08",
+     "pinpoint": "Article 3(i.5.3)",
+     "quote": "Tratándose de extracciones de arena en playa, entendiéndose por ésta aquella porción de territorio comprendida entre la línea de baja y alta marea, la extracción sea igual o superior a cincuenta mil metros cúbicos (50.000 m3) durante la vida útil del proyecto.",
+     "translation": "In the case of beach sand extraction, the beach being the area between the low and high tide lines, extraction equal to or above fifty thousand cubic metres (50,000 m3) over the life of the project. (machine-assisted)",
+     "point": "Sets the beach sand threshold."
+    },
+    {
+     "sid": "CHL-P08",
+     "pinpoint": "Article 3(a.3)",
+     "quote": "Dragado de fango, grava, arenas u otros materiales de cuerpos de aguas continentales, en una cantidad igual o superior a veinte mil metros cúbicos",
+     "translation": "Dredging of mud, gravel, sand or other materials from inland water bodies in a quantity equal to or above twenty thousand cubic metres (machine-assisted)",
+     "point": "Brings larger dredging of sand and gravel into the SEIA."
+    },
+    {
+     "sid": "CHL-P07",
+     "pinpoint": "Article 11(b)",
+     "quote": "Efectos adversos significativos sobre la cantidad y calidad de los recursos naturales renovables, incluidos el suelo, agua y aire",
+     "translation": "Significant adverse effects on the quantity and quality of renewable natural resources, including soil, water and air (machine-assisted)",
+     "point": "Triggers a full impact study where such effects arise."
+    },
+    {
+     "sid": "CHL-P12",
+     "pinpoint": "Summary",
+     "quote": "un ejemplo reconocido como actividad susceptible de generar alteraciones del régimen sedimentológico es la extracción de áridos",
+     "translation": "a recognised example of an activity liable to alter the sediment regime is the extraction of aggregates (machine-assisted)",
+     "point": "Makes aggregate extraction a named case for sediment-regime assessment."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 2(h)",
+     "quote": "determina la viabilidad técnica de extracción del recurso árido en el sector consultado, incluyendo la disponibilidad y capacidad de recuperación sedimentológica",
+     "translation": "determines the technical viability of extracting the aggregate resource in the area concerned, including the availability and sediment recovery capacity (machine-assisted)",
+     "point": "Requires a sediment availability and recovery review before approval."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 7(2)",
+     "quote": "Memoria de extracción que describa el proyecto y contemple estudios de ingeniería fluvial, levantamiento topográfico y las medidas de mitigación vial",
+     "translation": "An extraction report describing the project and including fluvial engineering studies, a topographic survey and road mitigation measures (machine-assisted)",
+     "point": "Requires fluvial engineering studies for mechanised projects."
+    }
+   ],
+   "gaps": [
+    "The SEA guide for describing aggregate extraction projects (if any) was not read.",
+    "No basin-wide sediment budget or replenishment study requirement was found outside project review."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "Monitoring today rests on inspection rather than tracking. The water directorate (DGA) polices riverbeds and may order unauthorised works stopped; river users' associations must report aggregate extraction without the competent authorisation to the DGA. The environmental regulator (SMA) runs an aggregates inspection strategy that relies heavily on digital tools, and used a drone over the whole extraction area in at least one inspection. Once in force, the new aggregates law adds a public register of feasibility reports, enabling resolutions, prohibition zones and closure plans on the hydraulic works directorate's website, and a certificate of origin for every load, issued by the operator with an electronic code and filed with the directorate to trace material from source to buyer. Some municipalities require operators to declare extracted volumes every six months and reserve the right to audit them (Natales).",
+   "provisions": [
+    {
+     "sid": "CHL-P02",
+     "pinpoint": "Article 129 bis 2",
+     "quote": "La Dirección General de Aguas podrá ordenar la inmediata paralización de las obras o labores que se ejecuten en los cauces naturales de aguas corrientes o detenidas",
+     "translation": "The General Water Directorate may order the immediate stoppage of works or activities carried out in natural channels of flowing or standing water (machine-assisted)",
+     "point": "Lets the DGA stop riverbed works."
+    },
+    {
+     "sid": "CHL-P02",
+     "pinpoint": "Article 278(6)",
+     "quote": "Denunciar ante la Dirección General de Aguas las labores de extracción de áridos que no cuenten con la autorización competente",
+     "translation": "To report to the General Water Directorate aggregate extraction work that lacks the competent authorisation (machine-assisted)",
+     "point": "Makes river users' associations report unauthorised extraction."
+    },
+    {
+     "sid": "CHL-P14",
+     "pinpoint": "Body",
+     "quote": "Un ejemplo de ello es el uso significativo de herramientas digitales para la mejor identificación del impacto de la actividad",
+     "translation": "An example is the significant use of digital tools to better identify the impact of the activity (machine-assisted)",
+     "point": "Describes the regulator's use of digital tools."
+    },
+    {
+     "sid": "CHL-P14",
+     "pinpoint": "Body",
+     "quote": "se realizó una revisión mediante un drone en toda la zona de extracción y en el Río Laja",
+     "translation": "a drone review was carried out over the whole extraction area and the Laja River (machine-assisted)",
+     "point": "Reports a drone survey during an inspection."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 10",
+     "quote": "Dicha Dirección llevará un Registro de la información relativa a las extracciones de áridos en cauces naturales y en zonas de regulación anexa, el que se publicará en el sitio web institucional",
+     "translation": "That Directorate shall keep a register of information on aggregate extraction in natural channels and adjoining regulated zones, which shall be published on its website (machine-assisted)",
+     "point": "Creates a public register of riverbed extraction."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 10",
+     "quote": "dicha Dirección generará un código electrónico que le permita al titular del proyecto autorizado entregar o complementar la información requerida en el artículo 13 referida a la trazabilidad de los áridos",
+     "translation": "that Directorate shall generate an electronic code allowing the authorised project holder to submit or complete the information required by article 13 on the traceability of aggregates (machine-assisted)",
+     "point": "Sets up electronic traceability reporting."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 13",
+     "quote": "Previo a transportar los áridos extraídos, el titular de un proyecto de extracción debe emitir un certificado de origen",
+     "translation": "Before transporting extracted aggregates, the holder of an extraction project must issue a certificate of origin (machine-assisted)",
+     "point": "Requires a certificate of origin for transport."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 5(3)",
+     "quote": "El titular deberá incluir en el informe obligatorio una declaración semestral que indique el volumen total de áridos extraídos durante los seis meses precedentes.",
+     "translation": "The holder must include in the mandatory report a half-yearly declaration stating the total volume of aggregates extracted in the preceding six months. (machine-assisted)",
+     "point": "Requires half-yearly volume declarations in Natales."
+    }
+   ],
+   "gaps": [
+    "Law 21,800 is not yet in force and its regulation was not found; whether the register and certificate system operate is unknown.",
+    "No GPS, weighbridge or CCTV requirement was found in national law."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Unauthorised riverbed extraction has been an administrative matter. Under the old riverbed works law, fines payable to the municipality range from one to five minimum monthly wages per infraction, imposed by the local police court and doubled for each repeat. Under the Water Code, works carried out without the authorisation of the competent authority that affect water availability attract a fourth-grade fine of 501 to one thousand monthly tax units (UTM), and unapproved channel works a first- to second-grade fine plus an order to modify or demolish. The new aggregates law, once in force, applies that Water Code fine to extraction without municipal authorisation or DOH enabling resolution and to serious breaches of conditions; fines traceability breaches by operators, traders, transporters and building sites with 30 to 100 UTM (60 to 200 UTM on repetition); makes forging or misusing permits or certificates of origin a crime with imprisonment (presidio menor in its minimum to medium degrees) and fines of 60 to 200 UTM; and creates a crime of illegal extraction for those already sanctioned administratively more than once in two years. Both crimes are added to the economic crimes law. Municipal ordinances add local fines, for example up to 5 UTM in Natales.",
+   "provisions": [
+    {
+     "sid": "CHL-P04",
+     "pinpoint": "Article 11",
+     "quote": "multas que fluctuarán entre uno y cinco sueldos vitales mensuales para empleado particular de la industria y del comercio del departamento de Santiago, por cada infracción",
+     "translation": "fines ranging from one to five monthly minimum wages for private employees in industry and commerce in the department of Santiago, for each infraction (machine-assisted)",
+     "point": "Sets the municipal fine for unpermitted riverbed extraction."
+    },
+    {
+     "sid": "CHL-P04",
+     "pinpoint": "Article 11",
+     "quote": "En caso de reincidencia la multa se duplicará por cada nueva infracción.",
+     "translation": "In case of repetition the fine shall be doubled for each new infraction. (machine-assisted)",
+     "point": "Doubles fines for repeat offenders."
+    },
+    {
+     "sid": "CHL-P02",
+     "pinpoint": "Article 173(4)",
+     "quote": "Una multa de cuarto grado cuando se realicen actos u obras, sin contar con la habilitación o el permiso de la autoridad competente, que afecten la disponibilidad de las aguas.",
+     "translation": "A fourth-grade fine where acts or works are carried out without the authorisation or permit of the competent authority that affect the availability of water. (machine-assisted)",
+     "point": "Fines unauthorised works that affect water availability."
+    },
+    {
+     "sid": "CHL-P02",
+     "pinpoint": "Article 173 ter(d)",
+     "quote": "Cuarto grado: 501 a 1.000 unidades tributarias mensuales.",
+     "translation": "Fourth grade: 501 to 1,000 monthly tax units. (machine-assisted)",
+     "point": "Sets the fourth-grade fine range."
+    },
+    {
+     "sid": "CHL-P02",
+     "pinpoint": "Article 172",
+     "quote": "la Dirección General de Aguas impondrá una multa del primer al segundo grado, de conformidad al artículo 173 ter, pudiendo apercibir al infractor y fijar un plazo perentorio para que modifique o destruya total o parcialmente las obras.",
+     "translation": "the General Water Directorate shall impose a first- to second-grade fine under article 173 ter and may order the offender, within a set deadline, to modify or demolish the works in whole or in part. (machine-assisted)",
+     "point": "Penalises unapproved channel works."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 16",
+     "quote": "En aquellos casos a que se refiere el inciso anterior que no cuenten con autorización municipal o la respectiva habilitación técnica de la Dirección de Obras Hidráulicas, la Dirección General de Aguas aplicará la sanción contenida en el numeral 4 del artículo 173 del Código de Aguas.",
+     "translation": "In the cases referred to in the preceding paragraph that lack municipal authorisation or the respective technical enabling resolution of the Directorate of Hydraulic Works, the General Water Directorate shall apply the sanction in number 4 of article 173 of the Water Code. (machine-assisted)",
+     "point": "Applies the Water Code fourth-grade fine to unauthorised extraction."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 13",
+     "quote": "será sancionado con multa de 30 a 100 unidades tributarias mensuales, en atención al volumen total no informado expresado en metros cúbicos.",
+     "translation": "shall be punished with a fine of 30 to 100 monthly tax units, according to the total unreported volume in cubic metres. (machine-assisted)",
+     "point": "Fines failure to file certificates of origin."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 13",
+     "quote": "El tramo de multa podrá incrementarse de 60 a 200 unidades tributarias mensuales en caso de reiteración.",
+     "translation": "The fine range may be increased to 60 to 200 monthly tax units in case of repetition. (machine-assisted)",
+     "point": "Raises fines for repetition."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 15",
+     "quote": "será sancionado con la pena de presidio menor en sus grados mínimo a medio y multa de 60 a 200 unidades tributarias mensuales.",
+     "translation": "shall be punished with imprisonment (presidio menor in its minimum to medium degrees) and a fine of 60 to 200 monthly tax units. (machine-assisted)",
+     "point": "Criminalises forging permits or certificates of origin."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 17",
+     "quote": "Quien extraiga áridos sin una autorización o habilitación técnica favorable será sancionado con presidio menor en su grado mínimo a medio cuando haya sido sancionado administrativamente en más de una oportunidad por la misma conducta",
+     "translation": "Whoever extracts aggregates without an authorisation or favourable technical enabling resolution shall be punished with imprisonment (presidio menor in its minimum to medium degree) when administratively sanctioned more than once for the same conduct (machine-assisted)",
+     "point": "Creates a crime of repeated illegal extraction."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 26",
+     "quote": "\"34. Los artículos 15 y 17 de la ley que regula la extracción de áridos.\".",
+     "translation": "\"34. Articles 15 and 17 of the law regulating the extraction of aggregates.\" (machine-assisted)",
+     "point": "Adds both crimes to the economic crimes law."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 44",
+     "quote": "Las infracciones y contravenciones a la presente ordenanza serán sancionadas con multas de hasta 5 U.T.M, correspondiendo su conocimiento y aplicación al Juez de Policía Local.",
+     "translation": "Infringements of this ordinance shall be punished with fines of up to 5 UTM, heard and applied by the local police judge. (machine-assisted)",
+     "point": "Shows a municipal fine level."
+    }
+   ],
+   "gaps": [
+    "The unit value of the old minimum wage (sueldo vital) used in Law 11,402 and its current conversion were not checked.",
+    "Environmental sanctions under the SMA organic law (Law 20,417) were not read; theft from national property under the Penal Code was not read (the Penal Code text answered 401)."
+   ]
+  },
+  "enforcement": {
+   "status": "documented",
+   "summary": "Official records show enforcement through the environmental regulator and the courts. The SMA describes aggregates as a priority sector with many operations outside the environmental system and many complaints, and runs an inspection strategy with other agencies including the tax service and the public prosecutor. In one case it stopped all extraction at a Cachapoal riverbank operation with tribunal approval and later fined the company two thousand three hundred and seventy-nine annual tax units (UTA) for, among other things, extracting more than one and a half million cubic metres without environmental approval. The Supreme Court upheld a protection action by a Mapuche community and ordered the SMA to investigate mechanised extraction from the Cautín River. Archive records add SMA charges, fines and orders to enter the SEIA, comptroller audits, arrests and stoppages, and community litigation.",
+   "provisions": [
+    {
+     "sid": "CHL-P14",
+     "pinpoint": "Body",
+     "quote": "existe un gran número de extracciones que se encuentra fuera de la institucionalidad ambiental",
+     "translation": "a large number of extractions are outside the environmental institutional framework (machine-assisted)",
+     "point": "Reports widespread extraction outside environmental control."
+    },
+    {
+     "sid": "CHL-P14",
+     "pinpoint": "Body",
+     "quote": "se ha establecido una coordinación con distintos organismos sectoriales, como el Servicio de Impuestos Internos, la Dirección del Trabajo y el Ministerio Público.",
+     "translation": "coordination has been established with various sector bodies, such as the Internal Revenue Service, the Labour Directorate and the Public Prosecutor's Office. (machine-assisted)",
+     "point": "Describes inter-agency enforcement."
+    },
+    {
+     "sid": "CHL-P15",
+     "pinpoint": "Body",
+     "quote": "La multa aplicada a esta empresa es de 2.379 Unidades Tributarias Anuales (UTA), equivalente a más de $ 1.440 millones",
+     "translation": "The fine imposed on this company is 2,379 annual tax units (UTA), equivalent to more than 1,440 million pesos (machine-assisted)",
+     "point": "Records a large SMA fine on a riverbank aggregates firm."
+    },
+    {
+     "sid": "CHL-P15",
+     "pinpoint": "Body",
+     "quote": "el cual se relaciona con la extracción de más de un millón y medio de metros cúbicos de áridos, sin contar con una resolución ambiental que lo aprobara.",
+     "translation": "which relates to extracting more than one and a half million cubic metres of aggregates without an environmental resolution approving it. (machine-assisted)",
+     "point": "Shows over-extraction beyond the permit."
+    },
+    {
+     "sid": "CHL-P15",
+     "pinpoint": "Body",
+     "quote": "previa autorización del Tribunal Ambiental, se detuvo el funcionamiento de toda actividad extractiva",
+     "translation": "with prior authorisation of the Environmental Tribunal, all extractive activity was stopped (machine-assisted)",
+     "point": "Shows an interim stoppage."
+    },
+    {
+     "sid": "CHL-P16",
+     "pinpoint": "Body",
+     "quote": "La Corte Suprema acogió un recurso de protección deducido por la comunidad indígena Mapuche Venancio Huenulao Epu y le ordenó a la Superintendencia del Medioambiente (SMA) investigar la eventual afectación",
+     "translation": "The Supreme Court upheld a protection action filed by the Mapuche Indigenous community Venancio Huenulao Epu and ordered the Superintendency of the Environment (SMA) to investigate the possible harm (machine-assisted)",
+     "point": "Shows the Supreme Court ordering regulatory action."
+    }
+   ],
+   "records": [
+    "chile:CHL-036",
+    "chile:CHL-037",
+    "chile:CHL-038",
+    "chile:CHL-039",
+    "chile:CHL-033",
+    "chile:CHL-034",
+    "chile:CHL-035",
+    "chile:CHL-030",
+    "chile:CHL-045",
+    "chile:CHL-042",
+    "chile:CHL-041",
+    "chile:CHL-040",
+    "chile:CHL-012",
+    "chile:CHL-024",
+    "chile:CHL-015",
+    "chile:CHL-014",
+    "chile:CHL-019",
+    "chile:CHL-016",
+    "chile:CHL-011"
+   ],
+   "gaps": [
+    "No national statistics on DGA fines or stoppages for aggregate extraction were found.",
+    "Comptroller (Contraloría) audits were not used: contraloria.cl is closed by robots.txt, and copies on other sites are not used for closed pages.",
+    "Full texts of Supreme Court rulings were not read (court PDFs on pjud.cl extract with broken accents)."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Revenue is municipal. The Municipal Revenue Law lists the extraction of sand, gravel or other materials from national property for public use, or from gravel pits on private land, among the permits for which municipalities may charge fees; each municipality sets the amount in its fee ordinance. No fee is charged when the gravel or sand is used for public works. Extractive activities with processing also pay the municipal business licence (patente). The new aggregates law says its regulation will set a range of values for municipal fees, based on volume and area affected. Natales, for example, charges 1.6% of a UTM per cubic metre declared in the extraction plan. No export ban, quota or import rule for sand was found.",
+   "provisions": [
+    {
+     "sid": "CHL-P10",
+     "pinpoint": "Article 41(3)",
+     "quote": "Extracción de arena, ripio u otros materiales, de bienes nacionales de uso publico, o desde pozos lastreros ubicados en inmuebles de propiedad particular.",
+     "translation": "Extraction of sand, gravel or other materials from national property for public use, or from gravel pits on privately owned land. (machine-assisted)",
+     "point": "Lists aggregate extraction among chargeable municipal permits."
+    },
+    {
+     "sid": "CHL-P10",
+     "pinpoint": "Article 41",
+     "quote": "Entre otros servicios, concesiones o permisos por los cuales están facultadas las municipalidades para cobrar derechos, se contemplan especialmente los siguientes",
+     "translation": "Among other services, concessions or permits for which municipalities may charge fees, the following are specifically included (machine-assisted)",
+     "point": "Introduces the list of municipal fees."
+    },
+    {
+     "sid": "CHL-P04",
+     "pinpoint": "Article 11",
+     "quote": "No se cobrarán estos derechos cuando la extracción de ripio o arena sea destinada a la ejecución de obras públicas.",
+     "translation": "These fees shall not be charged when the extraction of gravel or sand is intended for public works. (machine-assisted)",
+     "point": "Exempts public works from the fee."
+    },
+    {
+     "sid": "CHL-P05",
+     "pinpoint": "Article 98",
+     "quote": "Asimismo, podrá extraerse ripio y arena de bienes nacionales de uso público para la construcción de caminos públicos o vecinales",
+     "translation": "Likewise, gravel and sand may be extracted from national property for public use for building public or local roads (machine-assisted)",
+     "point": "Allows extraction for public roads."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 7",
+     "quote": "Definirá, a su vez, un rango de valores para el cobro de derechos municipales por la extracción de áridos.",
+     "translation": "It shall also define a range of values for municipal fees for the extraction of aggregates. (machine-assisted)",
+     "point": "Provides for a national fee range by regulation."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 5",
+     "quote": "El pago de los derechos estará establecido por 1.6% de una UTM por metro cúbico a extraer, declarado en el Plan de extracción presentado por el titular.",
+     "translation": "The fee shall be 1.6% of one UTM per cubic metre to be extracted, as declared in the extraction plan submitted by the holder. (machine-assisted)",
+     "point": "Shows a per-cubic-metre municipal fee."
+    }
+   ],
+   "gaps": [
+    "No national royalty exists for aggregates in the texts read; fee levels in other municipal ordinances were not surveyed.",
+    "Customs rules on sand exports or imports were not searched."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Communities can take part through the environmental assessment system: the assessment bodies must ensure informed community participation in impact studies, and participation in declarations can be opened on request where projects create environmental burdens for nearby communities. The new aggregates law gives river users' associations a formal chance to comment on risks to their intakes, lets anyone report breaches of extraction conditions and obliges officials to report them, and distinguishes artisanal (non-mechanised) extraction. The precautionary and transparency principles apply under the new law. Some municipalities issue artisanal subsistence permits: Natales allows small manual extraction of no more than ten cubic metres a month and 50 cubic metres a year, exempt from fees, and accepts anonymous written complaints from any person. No national programme for the livelihoods of manual extractors was found.",
+   "provisions": [
+    {
+     "sid": "CHL-P07",
+     "pinpoint": "Article 26",
+     "quote": "establecer los mecanismos que aseguren la participación informada de la comunidad en el proceso de calificación de los Estudios de Impacto Ambiental",
+     "translation": "establish the mechanisms that ensure informed community participation in the qualification process of Environmental Impact Studies (machine-assisted)",
+     "point": "Requires community participation in impact studies."
+    },
+    {
+     "sid": "CHL-P07",
+     "pinpoint": "Article 30 bis",
+     "quote": "se refieran a proyectos que generen cargas ambientales para las comunidades próximas",
+     "translation": "concern projects that generate environmental burdens for nearby communities (machine-assisted)",
+     "point": "Allows participation in declarations for burdensome projects."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 6",
+     "quote": "formulen observaciones referidas a eventuales riesgos de daño a obras de captación y control de las aguas",
+     "translation": "make observations on possible risks of damage to water intake and control works (machine-assisted)",
+     "point": "Lets river users' associations comment on applications."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 19",
+     "quote": "Toda persona que tome conocimiento de eventuales infracciones a las condiciones establecidas en la autorización de extracción de áridos en cauce natural o en la zona de regulación anexa podrá denunciar estos hechos ante la autoridad competente.",
+     "translation": "Any person who learns of possible breaches of the conditions of an aggregate extraction authorisation in a natural channel or adjoining regulated zone may report them to the competent authority. (machine-assisted)",
+     "point": "Opens a complaint route to anyone."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 2(e)",
+     "quote": "Extracción artesanal: actividad extractiva que utiliza medios no mecánicos, primando el trabajo físico.",
+     "translation": "Artisanal extraction: extractive activity using non-mechanical means, mainly physical labour. (machine-assisted)",
+     "point": "Recognises artisanal extraction."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 38",
+     "quote": "Se otorgará permiso para extraer áridos en forma artesanal a determinadas personas naturales, sólo frente a situaciones social y técnicamente calificadas por los profesionales competentes dentro del municipio",
+     "translation": "Permits to extract aggregates by artisanal means shall be granted to certain natural persons only in situations socially and technically qualified by the competent municipal professionals (machine-assisted)",
+     "point": "Provides artisanal permits in Natales."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 38",
+     "quote": "estas personas también serán inscritas en el registro respectivo, para su posterior control. La extracción no podrá superar los 50",
+     "translation": "these persons shall also be entered in the respective register for later control. Extraction may not exceed 50 [cubic metres a year] (machine-assisted)",
+     "point": "Registers artisanal extractors and caps their annual volume."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 7",
+     "quote": "Quedarán exentos de pago de derechos municipales las personas que gocen de permisos de extracción artesanal de subsistencia",
+     "translation": "Persons holding artisanal subsistence extraction permits shall be exempt from municipal fees (machine-assisted)",
+     "point": "Exempts subsistence extractors from fees."
+    },
+    {
+     "sid": "CHL-P11",
+     "pinpoint": "Article 43",
+     "quote": "Cualquier persona podrá denunciar ante el Municipio o Juzgado de Policía Local, toda actividad que infrinja la presente ordenanza",
+     "translation": "Any person may report to the municipality or the local police court any activity that breaches this ordinance (machine-assisted)",
+     "point": "Gives a local complaint route."
+    }
+   ],
+   "gaps": [
+    "Indigenous consultation (ILO Convention 169 as applied in the SEIA) was not read.",
+    "No national policy on manual or artisanal extractors was found."
+   ]
+  },
+  "alternatives": {
+   "status": "partial",
+   "summary": "The new aggregates law gives the Ministry of Public Works a duty to promote study and planning on public-infrastructure waste, recycling of aggregates and new sources, allows it to put such criteria in public works tenders, and declares iron silicate (a slag) a by-product usable as aggregate for roads and construction. Technical standards for aggregates in mortar and concrete must be adapted within one year of publication to allow recycled aggregates. No numeric target for recycled or manufactured sand was found.",
+   "provisions": [
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 23",
+     "quote": "corresponderá al Ministerio de Obras Públicas promover el estudio y planificación en materia de residuos de infraestructura pública, reciclaje de áridos y nuevas fuentes de este material.",
+     "translation": "the Ministry of Public Works shall promote study and planning on public infrastructure waste, aggregate recycling and new sources of this material. (machine-assisted)",
+     "point": "Tasks the ministry with promoting recycled and alternative aggregates."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Article 23",
+     "quote": "el silicato de fierro será considerado como un subproducto para todos los efectos legales, siendo apto como material árido para caminos y construcciones.",
+     "translation": "iron silicate shall be considered a by-product for all legal purposes, being suitable as aggregate material for roads and construction. (machine-assisted)",
+     "point": "Allows slag as a substitute aggregate."
+    },
+    {
+     "sid": "CHL-P06",
+     "pinpoint": "Transitional article 4",
+     "quote": "deberán adecuarse dentro del plazo de un año, contado desde la publicación de esta ley, para que permitan el uso de áridos reciclados en hormigones y en distintos tipos de construcciones",
+     "translation": "must be adapted within one year of the publication of this law to allow the use of recycled aggregates in concrete and in various types of construction (machine-assisted)",
+     "point": "Orders technical standards to allow recycled aggregates."
+    }
+   ],
+   "gaps": [
+    "The construction and demolition waste roadmap and any circular-economy targets for construction were not read.",
+    "Whether the standards have been adapted is unknown."
+   ]
+  }
+ },
+ "retiredSids": [
+  {
+   "sid": "CHL-P13",
+   "reason": "Dropped 2026-12-07 (owner decision): read from a copy on another government site because the original host is closed by robots.txt; no second route to a closed page."
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "schemaVersion": 1,
+ "country": "Cambodia",
+ "watch": "mekong",
+ "scope": "National law and ministry guidance: the Law on Mineral Resource Management and Exploitation (unofficial English translation of the original text; the amending Law of 2018 is a scanned Khmer PDF and was not read), the Law on Water Resources Management, the Code on Environment and Natural Resources (UNEP-supported English translation), Inter-Ministerial Prakas 191 on EIA for construction minerals (unofficial English), the National Policy on Mineral Resources (unofficial English), and Ministry of Mines and Energy licensing and service pages. Most sand-specific prakas on the ministry site (export ban, scales, inspection, penalties, royalties) are scanned Khmer images or legacy-font PDFs; only their titles in the ministry list are cited. Khmer original texts are authoritative.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "KHM-P01",
+   "title": "Law on Mineral Resource Management and Exploitation (unofficial English translation)",
+   "originalTitle": "ច្បាប់ស្តីពីការគ្រប់គ្រង និងការធ្វើអាជីវកម្មធនធានរ៉ែ",
+   "issuer": "National Assembly of Cambodia (unofficial English translation prepared by MLMUPC, published on FAOLEX)",
+   "docType": "Statute",
+   "number": "Preah Reach Kram NS/RKM/0701/09",
+   "jurisdiction": "National",
+   "date": "2001-07-13",
+   "dateKind": "enactment",
+   "dateQuote": "Enacted July 13, 2001",
+   "status": "Amended",
+   "url": "https://faolex.fao.org/docs/pdf/cam69140.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P02",
+   "title": "Law on Water Resources Management of the Kingdom of Cambodia (English text on FAOLEX)",
+   "issuer": "National Assembly of Cambodia",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2007-06-29",
+   "dateKind": "promulgation",
+   "dateQuote": "this day of 29 June 2007",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/cam75723.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P03",
+   "title": "Code on Environment and Natural Resources (English translation supported by UNEP under the Ministry of Environment)",
+   "originalTitle": "ក្រមបរិស្ថាន និងធនធានធម្មជាតិ",
+   "issuer": "National Assembly and Senate of Cambodia (English translation published by the Ministry of Environment)",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2023-05-30",
+   "dateKind": "adoption by the National Assembly",
+   "dateQuote": "as adopted by the National Assembly on 30 May 2023",
+   "status": "In force",
+   "url": "https://moe.gov.kh/wp-content/uploads/2024/07/Code-on-Environment-and-Natural-Resources.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P04",
+   "title": "Inter-Ministerial Prakas No. 191 on classification of EIA for construction mineral and small-scale mining projects (unofficial English translation, ADB Law and Policy Reform portal)",
+   "issuer": "Ministry of Environment and Ministry of Mines and Energy",
+   "docType": "Rules",
+   "number": "No. 191",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Amended",
+   "url": "https://lpr.adb.org/sites/default/files/resource/%5Bnid%5D/inter-ministerial-prakas-191-on-eia-for-mining.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P05",
+   "title": "Open Pits and Quarry Mining License (ministry guidance page, including construction sand mining)",
+   "issuer": "Ministry of Mines and Energy",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://mme.gov.kh/strategic-sectors/mining/permits-and-licenses/open-pits-and-quarry-mining-license",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P06",
+   "title": "Administrative Services (ministry guidance page on fees, royalties, inspections and sand export)",
+   "issuer": "Ministry of Mines and Energy",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://mme.gov.kh/strategic-sectors/mining/permits-and-licenses/administrative-services",
+   "language": "English",
+   "recordId": "mekong:MSW-1958"
+  },
+  {
+   "sid": "KHM-P07",
+   "title": "National Policy on Mineral Resources 2018-2028 (unofficial English translation, copy on Open Development Cambodia)",
+   "issuer": "Royal Government of Cambodia (prepared by the Ministry of Mines and Energy)",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2018-05",
+   "dateKind": "publication (month only)",
+   "dateQuote": "May, 2018",
+   "status": "In force",
+   "url": "https://data.opendevelopmentcambodia.net/dataset/0cf87204-51df-453f-a1e7-38ce52acfd28/resource/97a2a6fc-40e9-4e71-959b-f6ab45eeff4e/download/mme_national_mineral_policy-en.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P08",
+   "title": "Prakas on the Prohibition of Exporting all types of Construction Sand and Mud-Sand from Koh Kong Province (entry in the ministry legislation list; the Khmer PDF is a scanned image)",
+   "issuer": "Ministry of Mines and Energy",
+   "docType": "Order",
+   "number": "No. 236",
+   "jurisdiction": "Koh Kong Province",
+   "date": "2017-07-10",
+   "dateKind": "date shown in the ministry list",
+   "dateQuote": "10 Jul 2017",
+   "status": "Unknown",
+   "url": "https://mme.gov.kh/strategic-sectors/mining/recent-mining-legislation-and-regulations/page/4",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P09",
+   "title": "Prakas on the Establishment of Scale at Construction Mineral Mine Site (entry in the ministry legislation list; the Khmer PDF is a scanned image)",
+   "issuer": "Ministry of Mines and Energy",
+   "docType": "Rules",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2015-11-23",
+   "dateKind": "date shown in the ministry list",
+   "dateQuote": "23 Nov 2015",
+   "status": "Unknown",
+   "url": "https://mme.gov.kh/strategic-sectors/mining/recent-mining-legislation-and-regulations/page/4",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P10",
+   "title": "Prakas on Procedure on Mineral Inspection for Sand, Gravel, Laterite, Open-pit Sand and Soil Business (entry in the ministry legislation list; the Khmer PDF is a scanned image)",
+   "issuer": "Ministry of Mines and Energy",
+   "docType": "Rules",
+   "number": "No. 0179",
+   "jurisdiction": "National",
+   "date": "2020-04-29",
+   "dateKind": "date shown in the ministry list",
+   "dateQuote": "29 Apr 2020",
+   "status": "Unknown",
+   "url": "https://mme.gov.kh/strategic-sectors/mining/recent-mining-legislation-and-regulations/page/3",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P11",
+   "title": "Prakas on the Procedure of Penalty for Offence under Open-pit and Stone Crushing Mineral Licences for Sand, Gravel, Laterite, Open-pit Sand and Soil Business (entry in the ministry legislation list; the Khmer PDF is a scanned image)",
+   "issuer": "Ministry of Mines and Energy",
+   "docType": "Rules",
+   "number": "No. 0178",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://mme.gov.kh/strategic-sectors/mining/recent-mining-legislation-and-regulations/page/3",
+   "language": "English"
+  },
+  {
+   "sid": "KHM-P12",
+   "title": "Inter-Ministerial Prakas No. 934 on royalties on exported construction sand and mud-mixed sand (catalogue entry in the NCDD legal library; the PDF is a scanned image)",
+   "originalTitle": "ប្រកាសអន្តរក្រសួង លេខ៩៣៤ សហវ.ប្រក ស្តីពីការកំណត់សួយសារខ្សាច់សំណង់ និងខ្សាច់ល្បាយភក់ នាំចេញក្រៅប្រទេស",
+   "issuer": "Ministry of Economy and Finance and Ministry of Industry, Mines and Energy",
+   "docType": "Rules",
+   "number": "No. 934",
+   "jurisdiction": "National",
+   "date": "2010-11-08",
+   "dateKind": "date in the catalogue title",
+   "dateQuote": "ចុះថ្ងៃទី០៨ ខែវិច្ឆិកា ឆ្នាំ២០១០",
+   "status": "Unknown",
+   "url": "https://library.ncdd.gov.kh/detail/3168?lang=km",
+   "language": "Khmer",
+   "recordId": "mekong:MSW-1606"
+  },
+  {
+   "sid": "KHM-P13",
+   "title": "Artisanal Mining License (ministry guidance page)",
+   "issuer": "Ministry of Mines and Energy",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://mme.gov.kh/strategic-sectors/mining/permits-and-licenses/artisanal-mining-license",
+   "language": "English"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Sand and gravel are mineral resources under the Law on Mineral Resource Management and Exploitation, which vests ownership of all mineral resources, including those in territorial waters and the seabed, in the State and requires a licence from the competent institution (the Ministry of Mines and Energy) to explore or exploit them. Sand and gravel are classed as construction minerals mined under a Pits and Quarries licence. Two other laws also apply: the Code on Environment and Natural Resources and the Law on Water Resources Management both make extraction of sand, soil, stones and gravel from the beds and banks of rivers, lakes and the coast subject to authorisation by the water-resources ministry and other ministries concerned. The mining law was amended in a later Act that replaced several articles; that amendment exists only as a scanned Khmer PDF and was not read.",
+   "provisions": [
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 2",
+     "quote": "Ownership of all mineral resources in, on or underneath the land, mountains, plateaus, territorial water and sea islands, and in or on seabed within the territorial integrity of the Kingdom of Cambodia, shall be included in the property of the State.",
+     "point": "Vests ownership of all mineral resources, on land and in territorial waters and the seabed, in the State."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 5",
+     "quote": "No legal entity or natural person shall conduct mineral resource exploration or exploitation without a mineral resource license issued by a competent institution",
+     "point": "Requires a mineral resource licence for any exploration or exploitation."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 11(2)",
+     "quote": "The construction and industrial minerals include sand, gravel, crushed stone, laterite, clay, cement clay, coral, fossil, phosphorite, limestone",
+     "point": "Classes sand and gravel as construction minerals, licensed under the Pits and Quarries category."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 463(2)(c)",
+     "quote": "The extraction of sand, soil, stones, gravel, minerals, petroleum, and gas from the beds, banks, coasts of oceans, rivers, streams, ditches, and lakes.",
+     "point": "Lists extraction of sand and gravel from river, lake and sea beds, banks and coasts among activities needing written approval from the water-resources ministry and other ministries concerned."
+    },
+    {
+     "sid": "KHM-P02",
+     "pinpoint": "Article 12",
+     "quote": "The extraction of sand, soil, stones, gravel, petroleum and gas from the beds and banks of watercourses, lakes, canals and reservoirs is also subject to licensing.",
+     "point": "Makes riverbed and bank sand extraction subject to a water licence as well."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 864(2)",
+     "quote": "During the application of this Code, only the incompatible parts of the provisions of other laws in force shall have no effect from the date of the application of this Code.",
+     "point": "The Code overrides only the incompatible parts of other laws, so the mining and water laws remain in force alongside it."
+    }
+   ],
+   "gaps": [
+    "The amending Law of 2018 (Articles 3, 23, 30 and 33 to 40 of the mining law) exists on the ministry site only as a scanned Khmer PDF; its text, including any change to the definition of minerals in Article 3, was not read.",
+    "The sub-decree on the Sand Resources Management Committee and the 2024 Royal Government decision on sand management (reported in archive record mekong:MSW-591) were not found as readable primary text."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "The Ministry of Mines and Energy licenses construction sand mining through an Open-Pit and Quarry Mining Licence. The licence for construction sand, sand-soil mixtures and gravel is valid for 2 years and may be extended 3 times, each extension for up to 2 years. Applicants first seek a permit in principle; after an on-site inspection they must hold a public consultation forum with residents, and may apply for the licence only if the forum shows community support. The ministry answers within 45 working days. Artisanal licences (Khmer nationals, small family operations) are now supervised by provincial sub-national administrations, in line with the mineral policy of delegating sand permits to sub-national level. The mining law also lets the minister reserve areas of known potential for bidding. No electronic permit or transit-pass system was found.",
+   "provisions": [
+    {
+     "sid": "KHM-P05",
+     "pinpoint": "For Construction Sand Mining: Overview",
+     "quote": "An Open-Pit and Quarry Mining License for construction sand, sand–soil mixtures, and gravel shall be valid for two (2) years. This validity period may be extended three (3) times, with each extension not exceeding two (2) years",
+     "point": "Sets a 2-year licence for construction sand and gravel, extendable 3 times by up to 2 years each."
+    },
+    {
+     "sid": "KHM-P05",
+     "pinpoint": "For Construction Sand Mining: Step 4",
+     "quote": "If the site is approved, the applicant is required to coordinate with the provincial Department of Mines and Energy and sub-national administration to organise a public consultation forum with residents of the proposed area.",
+     "point": "Requires a public consultation forum with residents after site approval."
+    },
+    {
+     "sid": "KHM-P05",
+     "pinpoint": "For Construction Sand Mining: Step 6",
+     "quote": "the Ministry of Mines and Energy will issue a written response to the applicant within 45 working days",
+     "point": "The ministry decides on a complete application within 45 working days."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 13",
+     "quote": "For certain unlicensed areas of known mineral potential, the Minister in charge of mineral resource may, by public notice, declare as an area reserved for bidding",
+     "point": "Allows the minister to put areas of known potential up for bidding."
+    },
+    {
+     "sid": "KHM-P13",
+     "pinpoint": "Overview",
+     "quote": "The Artisanal Mining License is currently under the supervision of the sub-national administration of the respective provinces.",
+     "point": "Artisanal licences are issued and supervised by provincial administrations."
+    },
+    {
+     "sid": "KHM-P07",
+     "pinpoint": "Objective 4, action plan (d)",
+     "quote": "delegating power to sub-national level to grant permits over non-hazardous and short-term mining, such as quarrying, sand or dirt mining.",
+     "point": "Policy is to delegate sand-mining permits to sub-national administrations."
+    }
+   ],
+   "gaps": [
+    "Prakas 0109 on licence procedures and Prakas 321 on artisanal licences were not read (scanned or not found).",
+    "No electronic permit, e-auction or transit-pass system was found."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "Artisanal miners may work only loose silt, gravel, sand and rock within a demarcated area of no more than 1 hectare and to a maximum depth of 5 metres. Mining is prohibited on State land designated as national cultural, historical and heritage sites, and needs written permission in protected or restricted State areas. Extraction of sand or gravel without permission is a prohibited activity in natural protected areas, and excavating sand in fishery conservation areas within their core and conservation zones needs a joint decision of the environment and mines ministries. No national rules on distances from bridges or banks, dredging depth for licensed operators, seasonal bans or dredger equipment were found in readable text.",
+   "provisions": [
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 11(1)",
+     "quote": "Mining crafts may explore and exploit mineral resources found only in loose state in silts, gravel, sand and rock, and within a demarcated area no larger than 1 (one) hectare, and to a maximum depth of 5 (five) meters.",
+     "point": "Limits artisanal sand and gravel mining to 1 hectare and 5 metres depth."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 8",
+     "quote": "It shall be prohibited from conducting the prospecting, exploration and mining on those State owned lands designated as national cultural, historical and heritage sites.",
+     "point": "Bans mining on designated cultural and heritage sites."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 7",
+     "quote": "Before entering certain State owned lands designated as a protected, reserved or restricted areas for the purpose of conducting exploration or mining, the holder of a license shall obtain the written permission",
+     "point": "Requires written permission before mining in protected, reserved or restricted State areas."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 384 (prohibited activities in natural protected areas), item m",
+     "quote": "Extracting stones, gravel, sand, and minerals; pulling out, clearing, excavating without permission",
+     "point": "Prohibits unpermitted sand and gravel extraction in natural protected areas."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 602(b)",
+     "quote": "Digging up or excavating stones, sand, and minerals in fishery conservation areas of conservation zones and core zones may be permitted with prior consultation and joint decision",
+     "point": "Sand excavation in fishery conservation areas needs a joint decision of the environment and mines ministries."
+    }
+   ],
+   "gaps": [
+    "Licence conditions on dredging zones, hours, pipe size and vessel capacity (mentioned in archive records such as mekong:MSW-1465 and mekong:MSW-1395) were not found as readable primary text.",
+    "Ministry directives suspending river dredging (for example the December 2014 order reported in mekong:MSW-587) were not read."
+   ]
+  },
+  "assessment": {
+   "status": "partial",
+   "summary": "Every development project needs an environmental impact assessment approved by the Ministry of Environment before other approvals, and licences issued contrary to that are void. For construction minerals including sand and gravel, an inter-ministerial prakas classifies projects by whether they need an Environmental Protection Contract, an Initial Environmental Examination or a full EIA, and the ministry's sand licence guidance asks for the approved agreement or assessment with the application. The mining law requires an EIA, an environmental management plan and site rehabilitation as part of licence holders' duties. No requirement for replenishment, sediment-budget or district survey studies was found.",
+   "provisions": [
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 654(1)",
+     "quote": "All development projects shall have an environmental impact assessment conducted with approval from the ministry responsible for environment and natural resources before submitting to the competent authority",
+     "point": "Requires an approved EIA before any other approval of a development project."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 654(3)",
+     "quote": "All licenses, permits, or decisions contrary to this Article's provision shall be considered null and void.",
+     "point": "Licences issued without the required EIA are void."
+    },
+    {
+     "sid": "KHM-P04",
+     "pinpoint": "Article 1",
+     "quote": "This Prakas aims at classifying projects of all kinds of construction minerals exploitation such as limestone, Marble, sandstone, aggregate, lateritic, gravel, sand, dirt, clay",
+     "point": "Applies the EIA classification to sand and gravel extraction."
+    },
+    {
+     "sid": "KHM-P05",
+     "pinpoint": "For Construction Sand Mining: Step 5 (documents)",
+     "quote": "Environmental Protection Agreement (EPA) or Environmental and Social Impact Assessment (ESIA) report with Approval Certificate issued by the Ministry of Environment (as applicable).",
+     "point": "A sand licence application must include the approved environmental agreement or impact assessment."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 21(2)",
+     "quote": "Protection of environment as detailed in Law on Environment Protection and Natural Resource Management, an environmental impact assessment and study, an environmental management plan, a mine site restoration and rehabilitation and financial guarantees.",
+     "point": "Makes EIA, environmental management, rehabilitation and financial guarantees licence-holder duties."
+    }
+   ],
+   "gaps": [
+    "The area thresholds in Prakas 191 (by hectare) could not be cited: the ADB copy serves its PDF only to some clients and the checker received the catalogue page; the official Khmer PDF on the ODC site is not machine-readable. Article 3 of Prakas 191 was amended by an inter-ministerial prakas of 2025 (scanned Khmer PDF, not read).",
+    "No requirement for replenishment, sediment-budget or hydrological zoning studies was found in readable text, although the 2024 Royal Government decision reportedly requires hydrological zoning with the water-resources ministry (mekong:MSW-591)."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "The minister keeps a register of every mineral licence and appoints officials to monitor and inspect mining and to keep records of extraction, marketing and export. Ministry inspection teams check the safety, health, environmental and technical condition of licensed sites, record their actions with photographs, and respond to hotline tips and other reports of illegal mining. A ministry prakas provides for scales (weighing) at construction mineral mine sites, and another sets inspection procedure for sand, gravel and soil businesses; both are scanned Khmer PDFs and were not read. Licence-holder data are confidential, though environmental and social information may be released. No GPS, satellite or published monitoring data were found.",
+   "provisions": [
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 10",
+     "quote": "The Minister in charge of mineral resource sector keeps and records in a register of every mineral resource license issued and of any dealings with a mineral license.",
+     "point": "Requires a register of all mineral licences."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 23(3) (original text; Article 23 was amended later)",
+     "quote": "Collate information and maintain records of operations of explorations, mining, treatments, marketing and exportation of mineral resources and products.",
+     "point": "Appointed officials keep records of extraction, sale and export."
+    },
+    {
+     "sid": "KHM-P06",
+     "pinpoint": "Oversight Function: Audits and Inspections for Compliance",
+     "quote": "Inspection teams are dispatched to assess the safety, health, environmental, and technical conditions of licensed operations.",
+     "point": "The ministry sends inspection teams to licensed sites."
+    },
+    {
+     "sid": "KHM-P06",
+     "pinpoint": "Oversight Function: Suppression of Illegal Mineral Activities",
+     "quote": "Reports from local authorities, license holders, social media, or provincial departments",
+     "point": "Missions against illegal mining respond to hotline tips and reports from authorities, licence holders and social media."
+    },
+    {
+     "sid": "KHM-P09",
+     "pinpoint": "Ministry legislation list",
+     "quote": "Prakas on the Establishment of Scale at Construction Mineral Mine Site",
+     "point": "A ministry prakas provides for weighing scales at construction mineral mine sites."
+    },
+    {
+     "sid": "KHM-P10",
+     "pinpoint": "Ministry legislation list",
+     "quote": "Prakas on Procedure on Mineral Inspection for Sand, Gravel, Laterit, Open-pit Sand, and Soil Business",
+     "point": "A ministry prakas sets inspection procedure for sand and gravel businesses."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 20",
+     "quote": "Provided that information related to environmental and social issues may be released to the public upon notice to the holder of such action by the Minister in charge of minerals",
+     "point": "Licence data are confidential, but environmental and social information may be published."
+    }
+   ],
+   "gaps": [
+    "The texts of the scales prakas and the sand inspection prakas (scanned Khmer PDFs) were not read.",
+    "No vessel GPS, satellite or drone monitoring, or published extraction data, was found."
+   ]
+  },
+  "penalties": {
+   "status": "partial",
+   "summary": "Under the Law on Water Resources Management, extracting sand, soil, gravel or stones from river banks and beds without a water licence carries a fine of 5,000,000 to 10,000,000 Riels and/or 1 to 5 years in prison, doubled for repeat offences, and equipment and machinery are confiscated to the State. Under the Code on Environment and Natural Resources, extracting sand or gravel without permission in a natural protected area is an offence punishable by 1 to 5 years in prison and a fine of 100.000.000 to 500.000.000 Riels. The mining law's original penalty for mining without a licence (a fine of 3 times the assessed value of the output, a daily fine, 1 to 5 years in prison and confiscation of equipment) was replaced by a later amendment whose text could not be read; a ministry prakas on penalties for sand, gravel and soil licence offences also exists only as a scan.",
+   "provisions": [
+    {
+     "sid": "KHM-P02",
+     "pinpoint": "Article 36(3)",
+     "quote": "by imposing a fine from five million Riles (5,000,000) to ten million Riles (10,000,000) and or imprisonment from one (01) to five (05) years, on a person who:",
+     "point": "Sets the top band of water-law penalties at 5,000,000 to 10,000,000 Riels and/or 1 to 5 years in prison."
+    },
+    {
+     "sid": "KHM-P02",
+     "pinpoint": "Article 36(3)",
+     "quote": "Exploiting sands, soil, gravel and stones from the banks and beds of river, tributary, stream without water license",
+     "point": "Puts unlicensed riverbed and bank sand extraction in that top band."
+    },
+    {
+     "sid": "KHM-P02",
+     "pinpoint": "Article 36",
+     "quote": "In case of repeated offence, the penalty shall be double.",
+     "point": "Doubles the penalty for repeat offences."
+    },
+    {
+     "sid": "KHM-P02",
+     "pinpoint": "Article 38",
+     "quote": "the perpetrator shall remove all kinds of works constructed in violation of this Law, and to repair and restore the status quo of the sites, and all equipments and machinery will be confiscated as the state property.",
+     "point": "Orders site restoration and confiscation of equipment and machinery."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 850",
+     "quote": "shall be punishable by imprisonment from one (1) year to five (5) years and by a monetary fine between 100.000.000 (one hundred million) Riels to 500.000.000 (five hundred million) Riels:",
+     "point": "Sets the protected-area penalty for these offences at 1 to 5 years in prison and a fine of 100.000.000 to 500.000.000 Riels."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 850(o)",
+     "quote": "Extracting stones, gravel, sand, and minerals; pulling out, clearing, and excavating without permission.",
+     "point": "Lists unpermitted sand and gravel extraction in protected areas among these offences."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 35 (original text, replaced by the amending Law)",
+     "quote": "shall be liable to a fine of an amount equal to 3 (three) times the assessed value for a period the output of mineral has been extracted",
+     "point": "The original text fined unlicensed mining at 3 times the value of the output; this article was later replaced."
+    },
+    {
+     "sid": "KHM-P11",
+     "pinpoint": "Ministry legislation list",
+     "quote": "Prakas on the Procedure of Penalty for Offense under Open-pit and Stone Crushing Mineral License for Sand, Gravel, Laterit, Open-pit Sand, and Soil Business",
+     "point": "A ministry prakas sets the penalty procedure for sand and gravel licence offences (text not read)."
+    }
+   ],
+   "gaps": [
+    "The current penalty articles of the mining law (as replaced by the amending Law) and the inter-ministerial prakas on penalties under the Ministry of Mines and Energy are scanned Khmer PDFs and were not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The Ministry of Mines and Energy runs inspection and suppression missions; illegal activities are fined under the law or sent to the courts, and disputes between licence holders and communities are handled by ministry missions. The mineral policy itself states that law enforcement and supervision of artisanal and small-scale mining are limited and that most such miners are unlicensed, and plans provincial committees to prevent unauthorised mining. Archive records show raids and barge seizures by a ministry task force and the military police, closures of unlicensed dredging sites, revocation of licences in Koh Kong, and suspensions of dredging after riverbank collapses. No national enforcement statistics or audit were read.",
+   "provisions": [
+    {
+     "sid": "KHM-P06",
+     "pinpoint": "Oversight Function: Suppression of Illegal Mineral Activities",
+     "quote": "Illegal activities are penalised according to the law or referred to judicial proceedings.",
+     "point": "Illegal mining is penalised administratively or sent to court."
+    },
+    {
+     "sid": "KHM-P06",
+     "pinpoint": "Oversight Function: Dispute Resolution",
+     "quote": "Missions or meetings are conducted to resolve disputes between license holders and affected communities.",
+     "point": "The ministry handles disputes between licence holders and communities."
+    },
+    {
+     "sid": "KHM-P07",
+     "pinpoint": "Objective 4, section 2",
+     "quote": "The enforcement of laws and the supervision of ASM in Cambodia is currently limited.",
+     "point": "The policy concedes that enforcement against small-scale and illegal mining is limited."
+    },
+    {
+     "sid": "KHM-P07",
+     "pinpoint": "Objective 4, action plan (a)",
+     "quote": "Municipal and Provincial Committees for Preventing Unauthorised Mining, comprising of relevant institutions and provincial departments will be established.",
+     "point": "Plans provincial committees against unauthorised mining."
+    }
+   ],
+   "records": [
+    "mekong:MSW-1465",
+    "mekong:MSW-1592",
+    "mekong:MSW-590",
+    "mekong:MSW-587",
+    "mekong:MSW-1851",
+    "mekong:MSW-1852",
+    "mekong:MSW-1957",
+    "mekong:MSW-1954",
+    "mekong:MSW-806",
+    "mekong:MSW-1395",
+    "mekong:MSW-1915",
+    "mekong:MSW-988"
+   ],
+   "gaps": [
+    "No court judgments, national enforcement statistics or audit reports on sand extraction were found."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Licence holders pay registration and annual land-rental fees and a royalty on the value of minerals extracted, and may not dispose of minerals on which royalty has not been paid. For soil, sand and laterite, the licence fee is 10,000,000 Riels for up to 10 hectares plus 400,000 Riels per extra hectare, with land rental of 30 USD per hectare per year; royalties are declared by the licensee and paid through a partner bank. Sand exports go through the customs single window. Separate prakas set royalties on exported construction and mud-mixed sand and prohibited exports of construction sand and mud-sand from Koh Kong province; both are scanned PDFs and their rates and current status were not read. The mineral policy allows exports only where they show economic, social and environmental benefit.",
+   "provisions": [
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 28",
+     "quote": "the holder of all licenses shall pay the State a royalty on the value of minerals extracted.",
+     "point": "Requires a royalty on the value of extracted minerals."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 30 (original text; Article 30 was amended later)",
+     "quote": "It shall be prohibited to dispose of minerals on which the royalty has not been paid or without a written permit from the Minister.",
+     "point": "Bars disposal of minerals before royalty is paid."
+    },
+    {
+     "sid": "KHM-P05",
+     "pinpoint": "For Construction Stone Mining: Fees, Soil, Sand, Laterite",
+     "quote": "License Fee: 10,000,000 Riel for an area not exceeding 10 hectares Additional Area: 400,000 Riel per hectare beyond 10 hectares Land Rental Fee: 30 USD per hectare per year",
+     "point": "Sets the sand licence fee at 10,000,000 Riels up to 10 hectares, 400,000 Riels per extra hectare, and land rental of 30 USD per hectare per year."
+    },
+    {
+     "sid": "KHM-P06",
+     "pinpoint": "Procedure for Paying Royalties",
+     "quote": "Fill out a Royalty Declaration Form (provided by the Ministry) and submit it to:",
+     "point": "Royalties are self-declared on a ministry form."
+    },
+    {
+     "sid": "KHM-P06",
+     "pinpoint": "Department of Construction Sand Mining",
+     "quote": "To facilitate the export of sand, apply through the one-window service managed by the General Department of Customs.",
+     "point": "Sand exports are applied for through the customs single window."
+    },
+    {
+     "sid": "KHM-P08",
+     "pinpoint": "Ministry legislation list",
+     "quote": "Prakas on the Prohibition of Exporting all types of Construction Sand and Mud-Sand from Koh Kong Province",
+     "point": "A ministry prakas prohibited exports of construction sand and mud-sand from Koh Kong."
+    },
+    {
+     "sid": "KHM-P12",
+     "pinpoint": "Catalogue title",
+     "quote": "ស្តីពីការកំណត់សួយសារខ្សាច់សំណង់ និងខ្សាច់ល្បាយភក់ នាំចេញក្រៅប្រទេស",
+     "translation": "on the determination of royalties on construction sand and mud-mixed sand exported abroad (machine-assisted)",
+     "point": "An inter-ministerial prakas set royalties on exported construction sand and mud-mixed sand."
+    },
+    {
+     "sid": "KHM-P07",
+     "pinpoint": "Objective 5, Export Policy",
+     "quote": "The RGC only allows exportation of Mineral Products that have a positive assessment of economic comparative advantage and social and environmental benefits.",
+     "point": "Export policy allows mineral exports only with a positive economic, social and environmental assessment."
+    }
+   ],
+   "gaps": [
+    "Royalty rates for sand (Inter-Ministerial Prakas 760 and the export royalty prakas) are in scanned PDFs and were not read.",
+    "Whether the Koh Kong export prohibition is still in force, and whether a nationwide sand export ban exists in law, could not be confirmed from primary text (later reporting says sea-sand exports resumed)."
+   ]
+  },
+  "communities": {
+   "status": "documented",
+   "summary": "Before applying for a construction sand licence, the applicant must hold a public consultation forum with residents, and may apply only if the forum shows community support. Licence holders must compensate landowners for damage, with disputes going to the minister, then a joint commission, then the courts. The Code requires prior consultation of affected stakeholders in environmental impact assessment, measures to support livelihoods, and grievance procedures for affected communities. The mineral policy plans a mining fund for local community development and support for artisanal miners, including legalising and organising unauthorised miners in areas unsuitable for industrial mining.",
+   "provisions": [
+    {
+     "sid": "KHM-P05",
+     "pinpoint": "For Construction Sand Mining: Step 5",
+     "quote": "If the public forum results in community support,  the applicant will receive an official letter authorising them to submit the license application.",
+     "point": "A sand licence application may proceed only with community support at the public forum."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 25",
+     "quote": "The holder of a license shall indemnify the land owner both in and out of the license area against damages caused by his/her mining operations",
+     "point": "Requires compensation of landowners for mining damage."
+    },
+    {
+     "sid": "KHM-P01",
+     "pinpoint": "Article 25",
+     "quote": "Where both parties disagree with the settlement of the joint commission, the decision shall be under the jurisdiction of the court.",
+     "point": "Compensation disputes can end in court."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 691(1)",
+     "quote": "The public participation process shall ensure a prior consultation with stakeholders affected by the project regarding proposed impact mitigation measures based on prior and informed consultation.",
+     "point": "Requires prior informed consultation of affected stakeholders in EIA."
+    },
+    {
+     "sid": "KHM-P03",
+     "pinpoint": "Article 691(4)",
+     "quote": "Grievance procedures for affected local communities and resettlement procedures shall be determined by legal instruments of the ministry responsible for environment and natural resources.",
+     "point": "Provides for grievance procedures for affected communities."
+    },
+    {
+     "sid": "KHM-P07",
+     "pinpoint": "Objective 3, action plan (c)",
+     "quote": "Establishing a Mining Fund to Support Local Community Development which is contributed by the mining companies at a proportional rate to the mineral production.",
+     "point": "Plans a community development fund paid by mining companies."
+    },
+    {
+     "sid": "KHM-P07",
+     "pinpoint": "Objective 4, action plan (e)",
+     "quote": "Forming communities and legalizing those unauthorized mining in public and private land where the areas do not have mineral resources potential suitable for large mining industries.",
+     "point": "Plans to legalise and organise unauthorised small miners."
+    }
+   ],
+   "gaps": [
+    "The inter-ministerial prakas establishing the community development fund (2021) and its application to sand licences were not read."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No policy on manufactured sand, recycled aggregates or other substitutes was found in the mining law, the Code, the mineral policy or the ministry pages read."
+   ]
+  }
+ }
+}

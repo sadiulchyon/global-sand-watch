@@ -1,0 +1,1039 @@
+{
+ "schemaVersion": 1,
+ "country": "United Kingdom",
+ "watch": "united-kingdom",
+ "scope": "England first, with devolved differences where quoted. UK statutes: Marine and Coastal Access Act 2009 Part 4 (marine licensing for England, Wales, Northern Ireland and UK offshore waters), Finance Act 2001 Part 2 (aggregates levy), Town and Country Planning Act 1990 sections 1, 55 and 57 (England and Wales); regulations: Marine Works (EIA) Regulations 2007, Town and Country Planning (EIA) Regulations 2017 (England), Environmental Permitting (England and Wales) Regulations 2016 (flood risk activities); England policy: National Planning Policy Framework chapter 11 (September 2026) and planning practice guidance on minerals; Environment Agency guidance on exempt flood risk activities; The Crown Estate (owner of seabed minerals) pages, lifecycle chart, statistics and the annual area-involved report with BMAPA. Scotland: Marine (Scotland) Act 2010 Part 4 and the Scottish aggregates tax Act 2024. Wales and Northern Ireland: licensing authority under the 2009 Act, Welsh mineral planning authorities, and official releases (Natural Resources Wales enforcement; Department for Infrastructure approval of Lough Neagh sand extraction). Legislation texts are the revised versions on legislation.gov.uk. Not covered: Crown Estate Act 1961, Crown Estate Scotland, Scottish, Welsh and Northern Ireland planning law and minerals policy, Northern Ireland marine licensing practice, MMO licence conditions, Crown Estate royalty rates and agreement terms.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "GBR-P01",
+   "title": "Marine and Coastal Access Act 2009, Part 4: Marine licensing",
+   "issuer": "UK Parliament (revised text on legislation.gov.uk)",
+   "docType": "Statute",
+   "number": "2009 c. 23, Part 4",
+   "jurisdiction": "National (England, Wales, Northern Ireland and UK offshore waters; Scottish offshore region in part)",
+   "date": "2011-04-06",
+   "dateKind": "commencement of section 65",
+   "dateQuote": "S. 65 in force at 6.4.2011 by S.I. 2011/556",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/ukpga/2009/23/part/4",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P02",
+   "title": "Marine (Scotland) Act 2010, Part 4: Marine licensing",
+   "issuer": "Scottish Parliament (revised text on legislation.gov.uk)",
+   "docType": "Statute",
+   "number": "2010 asp 5, Part 4",
+   "jurisdiction": "Scotland",
+   "date": "2011-04-06",
+   "dateKind": "commencement of section 20",
+   "dateQuote": "S. 20 in force at 6.4.2011 by S.S.I. 2011/58",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/asp/2010/5/part/4",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P03",
+   "title": "Marine Works (Environmental Impact Assessment) Regulations 2007, Part 2: Regulated activity in relation to which an environmental impact assessment is (or may be) required",
+   "issuer": "UK Government (revised text on legislation.gov.uk)",
+   "docType": "Rules",
+   "number": "S.I. 2007/1518",
+   "jurisdiction": "National (revoked for Scotland)",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/uksi/2007/1518/part/2",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P04",
+   "title": "Marine Works (Environmental Impact Assessment) Regulations 2007, Schedule A2: Descriptions of projects that are Schedule A2 projects",
+   "issuer": "UK Government (revised text on legislation.gov.uk)",
+   "docType": "Rules",
+   "number": "S.I. 2007/1518, Schedule A2",
+   "jurisdiction": "National (revoked for Scotland)",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/uksi/2007/1518/schedule/A2",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P05",
+   "title": "Finance Act 2001, Part 2: Aggregates levy",
+   "issuer": "UK Parliament (revised text on legislation.gov.uk)",
+   "docType": "Statute",
+   "number": "2001 c. 9, Part 2",
+   "jurisdiction": "England, Wales and Northern Ireland",
+   "date": "2002-04-01",
+   "dateKind": "levy commencement date appointed",
+   "dateQuote": "1.4.2002 appointed by S.I. 2002/809",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/ukpga/2001/9/part/2",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P06",
+   "title": "Aggregates Tax and Devolved Taxes Administration (Scotland) Act 2024, Part 1 Chapter 1: The tax",
+   "issuer": "Scottish Parliament (revised text on legislation.gov.uk)",
+   "docType": "Statute",
+   "number": "2024 asp 14",
+   "jurisdiction": "Scotland",
+   "date": "2026-04-01",
+   "dateKind": "commencement of section 1",
+   "dateQuote": "S. 1 in force at 1.4.2026 by S.S.I. 2026/84",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/asp/2024/14/part/1/chapter/1",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P07",
+   "title": "Town and Country Planning Act 1990, section 1: Local planning authorities (mineral planning authority)",
+   "issuer": "UK Parliament (revised text on legislation.gov.uk)",
+   "docType": "Statute",
+   "number": "1990 c. 8, s. 1",
+   "jurisdiction": "England and Wales",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/1",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P08",
+   "title": "Town and Country Planning Act 1990, section 55: Meaning of \"development\"",
+   "issuer": "UK Parliament (revised text on legislation.gov.uk)",
+   "docType": "Statute",
+   "number": "1990 c. 8, s. 55",
+   "jurisdiction": "England and Wales",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/55",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P09",
+   "title": "Town and Country Planning Act 1990, section 57: Planning permission required for development",
+   "issuer": "UK Parliament (revised text on legislation.gov.uk)",
+   "docType": "Statute",
+   "number": "1990 c. 8, s. 57",
+   "jurisdiction": "England and Wales",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/57",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P10",
+   "title": "Town and Country Planning (Environmental Impact Assessment) Regulations 2017, Schedule 2",
+   "issuer": "UK Government (revised text on legislation.gov.uk)",
+   "docType": "Rules",
+   "number": "S.I. 2017/571, Schedule 2",
+   "jurisdiction": "England",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/uksi/2017/571/schedule/2",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P11",
+   "title": "Town and Country Planning (Environmental Impact Assessment) Regulations 2017, Schedule 1",
+   "issuer": "UK Government (revised text on legislation.gov.uk)",
+   "docType": "Rules",
+   "number": "S.I. 2017/571, Schedule 1",
+   "jurisdiction": "England",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/uksi/2017/571/schedule/1",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P12",
+   "title": "Environmental Permitting (England and Wales) Regulations 2016, Schedule 25: Flood risk activities",
+   "issuer": "UK Government (revised text on legislation.gov.uk)",
+   "docType": "Rules",
+   "number": "S.I. 2016/1154, Schedule 25",
+   "jurisdiction": "England and Wales",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/uksi/2016/1154/schedule/25",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P13",
+   "title": "Environmental Permitting (England and Wales) Regulations 2016, regulation 39: Penalties",
+   "issuer": "UK Government (revised text on legislation.gov.uk)",
+   "docType": "Rules",
+   "number": "S.I. 2016/1154, reg. 39",
+   "jurisdiction": "England and Wales",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/uksi/2016/1154/regulation/39",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P14",
+   "title": "Exempt flood risk activities: environmental permits (guidance)",
+   "issuer": "Environment Agency and Department for Environment, Food & Rural Affairs",
+   "docType": "Guideline",
+   "number": null,
+   "jurisdiction": "England",
+   "date": "2020-02-25",
+   "dateKind": "last updated",
+   "dateQuote": "Updated 25 February 2020",
+   "status": "In force",
+   "url": "https://www.gov.uk/government/publications/environmental-permitting-regulations-exempt-flood-risk-activities/exempt-flood-risk-activities-environmental-permits",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P15",
+   "title": "National Planning Policy Framework, Chapter 11: Facilitating the sustainable use of minerals (M1-6)",
+   "issuer": "Ministry of Housing, Communities and Local Government",
+   "docType": "Guideline",
+   "number": null,
+   "jurisdiction": "England",
+   "date": "2026-09-29",
+   "dateKind": "publication",
+   "dateQuote": "29 September 2026",
+   "status": "In force",
+   "url": "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-11-facilitating-the-sustainable-use-of-minerals-m1-6",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P16",
+   "title": "Planning practice guidance: Minerals",
+   "issuer": "Ministry of Housing, Communities and Local Government",
+   "docType": "Guideline",
+   "number": null,
+   "jurisdiction": "England",
+   "date": "2014-10-17",
+   "dateKind": "first publication",
+   "dateQuote": "17 October 2014",
+   "status": "In force",
+   "url": "https://www.gov.uk/guidance/minerals",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P17",
+   "title": "Mineral resources (marine sand and gravel licensing page)",
+   "issuer": "The Crown Estate",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "England, Wales and Northern Ireland",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.thecrownestate.co.uk/our-business/marine/mineral-resources",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P18",
+   "title": "Marine aggregates lifecycle (chart of the tender, option and production agreement stages)",
+   "issuer": "The Crown Estate",
+   "docType": "Guideline",
+   "number": null,
+   "jurisdiction": "England, Wales and Northern Ireland",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.datocms-assets.com/136653/1720791535-aggregates-lifecycle.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P19",
+   "title": "The area involved: 28th annual report. Marine aggregate extraction 2025",
+   "issuer": "The Crown Estate and the British Marine Aggregate Producers Association",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "England and Wales",
+   "date": "2026",
+   "dateKind": "publication year",
+   "dateQuote": "© Crown copyright (2026)",
+   "status": "Unknown",
+   "url": "https://www.datocms-assets.com/136653/1794912549-mineral-resources-area-involved-28th-annual-report.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P20",
+   "title": "Marine aggregates: The Crown Estate licences. Summary of statistics 2025",
+   "issuer": "The Crown Estate",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "England and Wales",
+   "date": "2026-03",
+   "dateKind": "data as at",
+   "dateQuote": "As at March 2026",
+   "status": "Unknown",
+   "url": "https://www.datocms-assets.com/136653/1774873706-mineral-resources-summary-statistics-2026.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P21",
+   "title": "Marine (overview page)",
+   "issuer": "The Crown Estate",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "England, Wales and Northern Ireland",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.thecrownestate.co.uk/our-business/marine",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P22",
+   "title": "Marine aggregate extraction, saltmarsh footbridge and research project all given green light by MMO (news story)",
+   "issuer": "Marine Management Organisation",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "England",
+   "date": "2025-04-09",
+   "dateKind": "publication",
+   "dateQuote": "9 April 2025",
+   "status": "Unknown",
+   "url": "https://www.gov.uk/government/news/marine-aggregate-extraction-saltmarsh-footbridge-and-research-project-all-given-green-light-by-mmo",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P23",
+   "title": "Thomson v Marine Management Organisation [2019] EWHC 2368 (Admin)",
+   "issuer": "High Court of Justice, Queen's Bench Division, Administrative Court (The National Archives, Find Case Law)",
+   "docType": "Court judgment",
+   "number": "[2019] EWHC 2368 (Admin)",
+   "jurisdiction": "England and Wales",
+   "date": "2019-09-06",
+   "dateKind": "judgment",
+   "dateQuote": "Date: 06/09/2019",
+   "status": "Unknown",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2019/2368",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P24",
+   "title": "Mallon announces planning approval for Lough Neagh sand extraction (news release)",
+   "issuer": "Department for Infrastructure (Northern Ireland)",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "Northern Ireland",
+   "date": "2020-10-01",
+   "dateKind": "publication",
+   "dateQuote": "1 October 2020",
+   "status": "Unknown",
+   "url": "https://www.infrastructure-ni.gov.uk/news/mallon-announces-planning-approval-lough-neagh-sand-extraction",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P25",
+   "title": "NRW cracks down on illegal river works to protect communities in South Wales (news release)",
+   "issuer": "Natural Resources Wales",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "Wales",
+   "date": "2024-10-25",
+   "dateKind": "publication",
+   "dateQuote": "25 Oct 2024",
+   "status": "Unknown",
+   "url": "https://naturalresources.wales/about-us/news-and-blogs/news/2024-news-releases/nrw-cracks-down-on-illegal-river-works-to-protect-communities-in-south-wales/?lang=en",
+   "language": "English"
+  },
+  {
+   "sid": "GBR-P26",
+   "title": "Environmental Permitting (England and Wales) Regulations 2016, regulation 38: Offences",
+   "issuer": "UK Government (revised text on legislation.gov.uk)",
+   "docType": "Rules",
+   "number": "S.I. 2016/1154, reg. 38",
+   "jurisdiction": "England and Wales",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.legislation.gov.uk/uksi/2016/1154/regulation/38",
+   "language": "English"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "There is no single sand law; control depends on where the sand lies. At sea, the Marine and Coastal Access Act makes it a licensable marine activity to remove any substance or object from the sea bed, or to carry out any dredging, and forbids such activity without a marine licence from the appropriate licensing authority: the Secretary of State for English waters and UK offshore waters, the Welsh Ministers for Wales, and the Northern Ireland department for Northern Ireland. Scotland has its own Marine (Scotland) Act with the same two activities, licensed by the Scottish Ministers. Ownership of most seabed is separate from regulation: The Crown Estate describes itself as manager of the seabed around England, Wales and Northern Ireland and licenses marine sand and gravel extraction as owner. On land, sand and gravel are minerals governed by the planning system: \"development\" includes mining operations, planning permission is required for any development, and county councils (or unitary, metropolitan and London borough councils) act as mineral planning authorities in England, while in Wales the local planning authority is also the mineral planning authority. In England and Wales, dredging or taking sand, gravel or other material from the bed or banks of a main river is a flood risk activity under the environmental permitting regime.",
+   "provisions": [
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 66(1), item 8",
+     "quote": "To use a vehicle, vessel, aircraft, marine structure or floating container to remove any substance or object from the sea bed within the UK marine licensing area.",
+     "point": "Makes removal of material from the sea bed a licensable marine activity."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 66(1), item 9",
+     "quote": "To carry out any form of dredging within the UK marine licensing area (whether or not involving the removal of any material from the sea or sea bed).",
+     "point": "Makes any dredging a licensable marine activity."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 65(1)",
+     "quote": "except in accordance with a marine licence granted by the appropriate licensing authority.",
+     "point": "Prohibits licensable marine activities without a marine licence."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 113(4)",
+     "quote": "(b) except as provided by paragraph (a), the Welsh Ministers.",
+     "point": "Makes the Welsh Ministers the licensing authority for Welsh waters, with reserved exceptions."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 113(8)",
+     "quote": "In relation to any area not mentioned in subsection (2), (4) or (6), the appropriate licensing authority is the Secretary of State.",
+     "point": "Makes the Secretary of State the licensing authority for English and other UK waters."
+    },
+    {
+     "sid": "GBR-P02",
+     "pinpoint": "s. 21(1), item 6",
+     "quote": "To use a vehicle, vessel, aircraft, marine structure or floating container to remove any substance or object from the seabed within the Scottish marine area.",
+     "point": "Makes seabed removal a licensable activity in Scottish waters."
+    },
+    {
+     "sid": "GBR-P02",
+     "pinpoint": "s. 20(1)",
+     "quote": "except in accordance with a marine licence granted by the Scottish Ministers.",
+     "point": "Requires a marine licence from the Scottish Ministers."
+    },
+    {
+     "sid": "GBR-P21",
+     "pinpoint": "Marine overview page",
+     "quote": "As manager of the seabed and much of the coastline around England, Wales and Northern Ireland",
+     "point": "States The Crown Estate manages the seabed around England, Wales and Northern Ireland."
+    },
+    {
+     "sid": "GBR-P17",
+     "pinpoint": "Mineral resources page",
+     "quote": "We provide licenses for the extraction of marine sand and gravel resources from the seabed",
+     "point": "States The Crown Estate licenses marine sand and gravel extraction."
+    },
+    {
+     "sid": "GBR-P08",
+     "pinpoint": "s. 55(1)",
+     "quote": "means the carrying out of building, engineering, mining or other operations in, on, over or under land",
+     "point": "Defines development to include mining operations."
+    },
+    {
+     "sid": "GBR-P09",
+     "pinpoint": "s. 57(1)",
+     "quote": "planning permission is required for the carrying out of any development of land.",
+     "point": "Requires planning permission for development, including mineral working on land."
+    },
+    {
+     "sid": "GBR-P07",
+     "pinpoint": "s. 1(4)",
+     "quote": "in respect of a site in a non-metropolitan county, the county planning authority; and",
+     "point": "Makes county planning authorities the mineral planning authorities in two-tier areas of England."
+    },
+    {
+     "sid": "GBR-P07",
+     "pinpoint": "s. 1(4B)",
+     "quote": "As to any site in Wales, the local planning authority is also the mineral planning authority.",
+     "point": "Makes Welsh local planning authorities mineral planning authorities."
+    },
+    {
+     "sid": "GBR-P12",
+     "pinpoint": "Sch. 25, para. 3(1)(d)",
+     "quote": "any dredging, raising or taking of any sand, silt, ballast, clay, gravel or other materials from or off the bed or banks of a main river",
+     "point": "Defines removal of sand or gravel from a main river as a flood risk activity."
+    }
+   ],
+   "gaps": [
+    "The Crown Estate Act 1961 and the legal basis of Crown ownership of the seabed and of river and lake beds were not read.",
+    "Northern Ireland planning law (Planning Act (Northern Ireland) 2011) and Scottish planning law for land-won sand and gravel were not read.",
+    "Ownership of non-tidal river beds (riparian owners) was not documented from a primary source."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Marine sand and gravel need two consents. As owner, The Crown Estate runs regular tender rounds; its lifecycle chart shows an exploration and option agreement giving up to five years to prove a resource, followed by a production agreement of 15 years with an option to renew for 15 more. As regulator, the licensing authority (in England the Marine Management Organisation, which granted a 15-year licence for Area 1806 in the East English Channel capped at 1 million tonnes in any 12-month period) decides marine licence applications: it may set the form and fee, must publish notice of the application, must have regard to protecting the environment and human health and preventing interference with other uses of the sea, and may grant the licence unconditionally, with conditions, or refuse it. A licence may run indefinitely or for a set period, and may be varied, suspended or revoked. Harbour authorities need no marine licence for dredging authorised by their own legislation. On land, the mineral planning authority grants planning permission. In England and Wales, removing gravel from a main river needs a flood risk activity permit; registered exemptions cover only limited silt and sand dredging. No electronic transport-pass system applies. Supply is planned through the Managed Aggregate Supply System: development plans in England must keep landbanks of at least seven years for sand and gravel.",
+   "provisions": [
+    {
+     "sid": "GBR-P17",
+     "pinpoint": "Mineral resources page",
+     "quote": "The Crown Estate manages regular marine aggregates tender rounds.",
+     "point": "States that seabed rights are allocated through tender rounds."
+    },
+    {
+     "sid": "GBR-P18",
+     "pinpoint": "Lifecycle chart",
+     "quote": "E&OA: rights granted for up to 5yrs exploration to prove a commercial resource",
+     "point": "Grants up to five years of exploration under an exploration and option agreement."
+    },
+    {
+     "sid": "GBR-P18",
+     "pinpoint": "Lifecycle chart",
+     "quote": "15 years with a renewal option for 15 more",
+     "point": "Sets production agreements at 15 years, renewable for 15 more."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 67(1)",
+     "quote": "The appropriate licensing authority may require an application for a marine licence— (a) to be made in such form as the authority may determine; (b) to be accompanied by a fee.",
+     "point": "Lets the licensing authority set the application form and fee."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 69(1)",
+     "quote": "the need to protect the environment, (b) the need to protect human health, (c) the need to prevent interference with legitimate uses of the sea,",
+     "point": "Lists the matters the authority must weigh in deciding a licence."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 71(1)",
+     "quote": "(a) grant the licence unconditionally, (b) grant the licence subject to such conditions as the authority thinks fit, or (c) refuse the application.",
+     "point": "Sets the three possible licence decisions."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 71(4)(b)",
+     "quote": "that it is to remain in force indefinitely or for a specified period of time",
+     "point": "Allows licences of indefinite or fixed duration."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 72(1)",
+     "quote": "A licensing authority may by notice vary, suspend or revoke a licence granted by it if it appears to the authority that there has been a breach of any of its provisions.",
+     "point": "Allows variation, suspension or revocation for breach."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 75(2)",
+     "quote": "that the activity is undertaken by or on behalf of a harbour authority, and",
+     "point": "Exempts harbour authority dredging authorised by other legislation."
+    },
+    {
+     "sid": "GBR-P22",
+     "pinpoint": "Area 1806",
+     "quote": "Hanson Aggregates Marine Limited applied for a marine licence to dredge marine aggregates at Area 1806",
+     "point": "Shows a marine aggregate licence application to the MMO for Area 1806."
+    },
+    {
+     "sid": "GBR-P22",
+     "pinpoint": "Area 1806",
+     "quote": "The licence allows Hanson Aggregates to dredge marine aggregates for 15 years and extract a maximum of 1 million tonnes of aggregate in any 12-month period.",
+     "point": "Shows the MMO licensing a 15-year marine aggregate dredge capped at 1 million tonnes a year."
+    },
+    {
+     "sid": "GBR-P14",
+     "pinpoint": "FRA24",
+     "quote": "remove gravel from the bed of the river, only accumulated silt or sand",
+     "point": "Excludes gravel removal from the main-river dredging exemption."
+    },
+    {
+     "sid": "GBR-P14",
+     "pinpoint": "Section 1",
+     "quote": "If you cannot meet all the conditions of an exemption, you must apply to the Environment Agency for a permit for your proposed activity .",
+     "point": "Requires an Environment Agency permit where no exemption applies."
+    },
+    {
+     "sid": "GBR-P15",
+     "pinpoint": "M1(2)(b)",
+     "quote": "including landbanks of at least seven years for sand and gravel and at least ten years for crushed rock",
+     "point": "Requires plans to keep a sand and gravel landbank of at least seven years."
+    },
+    {
+     "sid": "GBR-P16",
+     "pinpoint": "Managed Aggregate Supply System",
+     "quote": "The Managed Aggregate Supply System seeks to ensure a steady and adequate supply of aggregate mineral",
+     "point": "Describes the Managed Aggregate Supply System."
+    }
+   ],
+   "gaps": [
+    "The order delegating marine licensing to the Marine Management Organisation and the fee regulations were not read.",
+    "Crown Estate tender-round rules and agreement terms (option and production agreements themselves) were not read; only the lifecycle chart.",
+    "Licensing practice in Northern Ireland (DAERA) and Scotland (Marine Directorate, Crown Estate Scotland) was not read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "No general statutory limits on dredging depth, distance or volume were found; limits are set case by case in marine licences and planning conditions. Marine licence conditions may require further approval before work, equipment for measuring or recording activities, records and returns, and that work take place at a specified site; an MMO licence in the East English Channel caps total extraction at 15 million tonnes over its term and uses trailer suction hopper dredgers. The Crown Estate reports that its Electronic Monitoring System checks that vessels stay within their licensed areas. In English rivers, the Environment Agency exemptions for dredging exclude gravel, limit work to accumulated silt and sand, bar machinery on the bed and banks, and bar work between 15 March and 15 June, and between 1 October and 14 March on salmonid rivers; fish-spawning gravel may be cleaned only on no more than 20 square metres per location and must be put back. On land, national planning policy requires that mineral working has no unacceptable adverse impact on the environment or health, controls noise and dust, and provides restoration and aftercare.",
+   "provisions": [
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 71(3)",
+     "quote": "as to the provision, maintenance, testing or operation of equipment for measuring or recording specified matters relating to any activity authorised by the licence;",
+     "point": "Allows licence conditions on recording equipment."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 71(3)(f)",
+     "quote": "that any activity authorised by the licence must take place at a specified site",
+     "point": "Allows conditions confining work to a specified site."
+    },
+    {
+     "sid": "GBR-P22",
+     "pinpoint": "Area 1806",
+     "quote": "The total permitted extraction over the 15-year term of the licence is 15 million tonnes.",
+     "point": "Caps total extraction under one MMO licence at 15 million tonnes."
+    },
+    {
+     "sid": "GBR-P22",
+     "pinpoint": "Area 1806",
+     "quote": "The extraction of aggregates uses trailer suction hopper dredgers and cargo screening will be employed.",
+     "point": "Names the dredging method authorised."
+    },
+    {
+     "sid": "GBR-P17",
+     "pinpoint": "Mineral resources page",
+     "quote": "ensure that all vessels remain within their allocated licensed area.",
+     "point": "States vessels are kept within licensed areas."
+    },
+    {
+     "sid": "GBR-P14",
+     "pinpoint": "FRA24",
+     "quote": "the works do not involve the use of a vehicle or machinery on the bed or banks of the main river",
+     "point": "Bars machinery on the bed or banks under the dredging exemption."
+    },
+    {
+     "sid": "GBR-P14",
+     "pinpoint": "FRA24",
+     "quote": "the works do not occur between 15 March and 15 June inclusive in any year",
+     "point": "Sets a closed season for exempt dredging."
+    },
+    {
+     "sid": "GBR-P14",
+     "pinpoint": "FRA24",
+     "quote": "on a main river that is a designated salmonid river, the works do not occur between 1 October and 14 March inclusive in any year",
+     "point": "Adds a closed season on salmonid rivers."
+    },
+    {
+     "sid": "GBR-P14",
+     "pinpoint": "FRA17",
+     "quote": "the works are to no more than 20m 2 of gravel per location, with a gap of at least 30m between locations",
+     "point": "Limits gravel cleaning for spawning beds to small patches."
+    },
+    {
+     "sid": "GBR-P14",
+     "pinpoint": "FRA17",
+     "quote": "When you have cleaned the gravel you must put it back.",
+     "point": "Requires cleaned spawning gravel to be returned."
+    },
+    {
+     "sid": "GBR-P15",
+     "pinpoint": "M4(1)(a)",
+     "quote": "Not have unacceptable adverse impact on the natural and historic environment, human health or aviation safety",
+     "point": "Sets the environmental test for mineral working on land."
+    },
+    {
+     "sid": "GBR-P15",
+     "pinpoint": "M4(1)(c)",
+     "quote": "Provide for restoration and aftercare at the earliest opportunity, to be carried out to high environmental standards",
+     "point": "Requires restoration and aftercare of mineral sites."
+    }
+   ],
+   "gaps": [
+    "Standard marine licence conditions for aggregate dredging (exclusion zones, cargo screening, seabed rest periods) were not read.",
+    "Environment Agency or NRW standard rules and permit conditions for gravel removal from rivers were not read.",
+    "Conditions on Lough Neagh dredging in Northern Ireland were not read from the permission itself."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Extraction of minerals by fluvial or marine dredging is a Schedule A2 project under the Marine Works (Environmental Impact Assessment) Regulations: the authority must require an assessment if the project is likely to have significant effects on the environment because of its size, nature or location, and without EIA consent the regulator must not grant the approval and the applicant must not start. The High Court case on the Goodwin Sands records that the MMO made an EIA consent decision before licensing the dredging of up to 2 million cubic metres of sand. On land in England, fluvial or marine dredging is listed in Schedule 2 of the planning EIA regulations for all development, and quarries over 25 hectares need assessment under Schedule 1. Mineral planning authorities must also prepare an annual Local Aggregate Assessment of demand and all supply options. The marine EIA regulations no longer apply in Scotland. No sediment-budget or replenishment study requirement was found.",
+   "provisions": [
+    {
+     "sid": "GBR-P04",
+     "pinpoint": "Sch. A2, para. 10",
+     "quote": "Extraction of minerals by fluvial or marine dredging;",
+     "point": "Lists fluvial and marine dredging as a Schedule A2 project."
+    },
+    {
+     "sid": "GBR-P03",
+     "pinpoint": "reg. 8(1)",
+     "quote": "if it concludes that the project in question is likely, because of its size, nature or location, to have significant effects on the environment.",
+     "point": "Requires an EIA for Schedule A2 projects with significant effects."
+    },
+    {
+     "sid": "GBR-P03",
+     "pinpoint": "reg. 4(c)",
+     "quote": "the regulator must not grant a regulatory approval in respect of the regulated activity; and (ii) the applicant must not commence the regulated activity.",
+     "point": "Bars approval and work before EIA consent."
+    },
+    {
+     "sid": "GBR-P03",
+     "pinpoint": "Part 2, note F1",
+     "quote": "Regulations revoked (S.) (16.5.2017) by The Marine Works (Environmental Impact Assessment) (Scotland) Regulations 2017",
+     "point": "Records that Scotland has its own marine EIA regulations."
+    },
+    {
+     "sid": "GBR-P23",
+     "pinpoint": "para. 2",
+     "quote": "The licence permits it to dredge up to 2 million m3 of sub-tidal sand from the western edge of the South Calliper Sandbank within the Goodwin Sands.",
+     "point": "Records the scale of the Goodwin Sands licence."
+    },
+    {
+     "sid": "GBR-P23",
+     "pinpoint": "para. 4",
+     "quote": "Before granting the licence, the MMO needed to make an Environmental Impact Assessment, EIA, Consent Decision under the Marine Works (Environmental Impact Assessment) Regulations",
+     "point": "Confirms an EIA consent decision precedes a dredging licence."
+    },
+    {
+     "sid": "GBR-P10",
+     "pinpoint": "Sch. 2, para. 2(c)",
+     "quote": "Extraction of minerals by fluvial or marine dredging; All development.",
+     "point": "Brings all fluvial or marine dredging development within EIA screening."
+    },
+    {
+     "sid": "GBR-P11",
+     "pinpoint": "Sch. 1, para. 19",
+     "quote": "Quarries and open‑cast mining where the surface of the site exceeds 25 hectares",
+     "point": "Requires EIA for quarries over 25 hectares."
+    },
+    {
+     "sid": "GBR-P15",
+     "pinpoint": "M1(2)(a)",
+     "quote": "The Local Aggregate Assessment should be prepared annually by the mineral planning authority",
+     "point": "Requires an annual Local Aggregate Assessment."
+    }
+   ],
+   "gaps": [
+    "Habitats Regulations assessment of dredging near protected sites was not read.",
+    "Scottish and Northern Ireland marine EIA regulations were not read."
+   ]
+  },
+  "monitoring": {
+   "status": "documented",
+   "summary": "Each marine licensing authority must keep a register of applications, licences, information supplied under licences, convictions and other enforcement action. Licences may require recording equipment, records and returns. The Crown Estate uses an Electronic Monitoring System on dredging vessels to record activity and intensity, and with the industry association publishes an annual report on the seabed area licensed, dredged and surrendered: its latest report records 1131 square kilometres licensed and 123 square kilometres dredged, and about 18 million tonnes of sand and gravel dredged. On land, national guidance calls for routine monitoring of mineral sites and lets authorities charge for up to 8 monitoring visits in any 12 months. Aggregate Working Parties collect annual data on sales, permissions and reserves.",
+   "provisions": [
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 101(1)",
+     "quote": "Each licensing authority must maintain, as respects activities in relation to which it is the appropriate licensing authority and licences for those activities, a register of licensing information.",
+     "point": "Requires a public register of marine licensing information."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 71(3)(c)",
+     "quote": "as to the keeping of records or the making of returns or giving of other information to the authority;",
+     "point": "Allows conditions requiring records and returns."
+    },
+    {
+     "sid": "GBR-P17",
+     "pinpoint": "Mineral resources page",
+     "quote": "we employ an Electronic Monitoring System to record dredging vessel activities associated with our mineral assets, helping to capture and assess dredging intensity",
+     "point": "Describes electronic monitoring of dredging vessels."
+    },
+    {
+     "sid": "GBR-P19",
+     "pinpoint": "p. 2",
+     "quote": "a commitment to surrender areas no longer containing useful resources of sand and gravel and to publish an annual report detailing the extent of dredging within the licensed areas.",
+     "point": "Commits to an annual published report on dredging extent."
+    },
+    {
+     "sid": "GBR-P19",
+     "pinpoint": "p. 3, 2025 summary",
+     "quote": "The area of seabed licensed decreased to 1131 km2",
+     "point": "Reports the licensed seabed area."
+    },
+    {
+     "sid": "GBR-P19",
+     "pinpoint": "p. 3, 2025 summary",
+     "quote": "123 km2 (130 km2 in 2024)",
+     "point": "Reports the seabed area dredged."
+    },
+    {
+     "sid": "GBR-P19",
+     "pinpoint": "p. 3, 2025 summary",
+     "quote": "The total amount of sand and gravel dredged 18 m tonnes",
+     "point": "Reports total tonnage dredged."
+    },
+    {
+     "sid": "GBR-P16",
+     "pinpoint": "Minerals overview",
+     "quote": "there is a requirement for routine monitoring, and if necessary, enforcement to secure compliance with conditions",
+     "point": "Calls for routine monitoring of mineral sites."
+    },
+    {
+     "sid": "GBR-P16",
+     "pinpoint": "Monitoring visits",
+     "quote": "mineral planning authorities can charge for a maximum of 8 site visits for monitoring site operations within any 12 month period",
+     "point": "Allows charges for up to 8 monitoring visits a year."
+    },
+    {
+     "sid": "GBR-P16",
+     "pinpoint": "Aggregate Working Parties",
+     "quote": "This includes annual data on sales, permissions and mineral reserves in their area, and data on recycled and secondary sources.",
+     "point": "Requires annual data collection on aggregates."
+    }
+   ],
+   "gaps": [
+    "How the MMO uses Electronic Monitoring System data in compliance work was not read.",
+    "Monitoring of river gravel removal and of Lough Neagh dredging was not documented."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Under the Marine and Coastal Access Act it is an offence to carry on a licensable activity without a licence or to breach a licence condition; on conviction on indictment the penalty is a fine, imprisonment of up to two years, or both. Enforcement authorities may also issue compliance, remediation and stop notices, and may be given powers to impose fixed or variable monetary penalties. The Scottish Act provides up to 2 years' imprisonment on indictment for its licensing offences. In England and Wales, carrying on a regulated facility without a permit or breaching a permit is an offence; for a flood risk activity the maximum on indictment is a fine or 2 years' imprisonment or both. Remediation notices are also available.",
+   "provisions": [
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 85(1)",
+     "quote": "contravenes section 65(1), or (b) fails to comply with any condition of a marine licence, commits an offence.",
+     "point": "Makes unlicensed activity and breach of conditions an offence."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 85(4)(b)",
+     "quote": "on conviction on indictment, to a fine or to imprisonment for a term not exceeding two years or to both.",
+     "point": "Sets the maximum penalty on indictment."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 91(2)",
+     "quote": "A remediation notice is a notice requiring a person to do either or both of the following",
+     "point": "Provides for remediation notices."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 102(2)",
+     "quote": "A stop notice is a notice prohibiting a person from carrying on an activity specified in the notice.",
+     "point": "Provides for stop notices."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 95(3)",
+     "quote": "is a penalty of such amount as the enforcement authority may in each case determine.",
+     "point": "Provides for variable monetary penalties set by the authority."
+    },
+    {
+     "sid": "GBR-P02",
+     "pinpoint": "Part 4, offence",
+     "quote": "on conviction on indictment, to a fine or to imprisonment for a period not exceeding 2 years, or to both.",
+     "point": "Sets the Scottish maximum penalty on indictment."
+    },
+    {
+     "sid": "GBR-P26",
+     "pinpoint": "reg. 38(2)",
+     "quote": "It is an offence for a person to fail to comply with or to contravene an environmental permit condition.",
+     "point": "Makes breach of a permit condition an offence."
+    },
+    {
+     "sid": "GBR-P13",
+     "pinpoint": "reg. 39(2)(b)",
+     "quote": "on conviction on indictment to a fine or imprisonment for a term not exceeding 2 years, or both.",
+     "point": "Sets the maximum penalty for flood risk activity offences."
+    }
+   ],
+   "gaps": [
+    "Whether fixed or variable monetary penalty orders have been made under the 2009 Act was not checked.",
+    "Northern Ireland planning enforcement penalties were not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "Official records show enforcement mostly through notices and court review. Natural Resources Wales reports that a specialist team has investigated over 100 cases in South Wales, and that after a contractor removed tonnes of sediment and gravel from the River Ebbw without permission it stopped the work and issued remediation notices, which were complied with. The High Court dismissed a judicial review of the MMO licence for dredging the Goodwin Sands. In Northern Ireland, Lough Neagh sand was dredged without planning permission for years; the archive holds the Court of Appeal ruling reported by Friends of the Earth, the planning approval granted after a public inquiry, and press investigations. No prosecution of illegal sand extraction in the United Kingdom was found in primary sources.",
+   "provisions": [
+    {
+     "sid": "GBR-P25",
+     "pinpoint": "News release",
+     "quote": "a specialist team within NRW, with a dedicated enforcement officer, has investigated over 100 cases across South Wales",
+     "point": "Reports the scale of NRW investigations."
+    },
+    {
+     "sid": "GBR-P25",
+     "pinpoint": "News release",
+     "quote": "a contractor removed tonnes of sediment and gravel from the bed of the River Ebbw near Newport without permission",
+     "point": "Records an unpermitted gravel removal case."
+    },
+    {
+     "sid": "GBR-P25",
+     "pinpoint": "News release",
+     "quote": "Upon discovering the offence, NRW immediately instructed the contractor to stop the work and issued Remediation Notices.",
+     "point": "Records remediation notices issued."
+    },
+    {
+     "sid": "GBR-P23",
+     "pinpoint": "para. 133",
+     "quote": "For those reasons this application is dismissed.",
+     "point": "Records the dismissal of the challenge to the Goodwin Sands licence."
+    }
+   ],
+   "records": [
+    "united-kingdom:GBR-010",
+    "united-kingdom:GBR-011",
+    "united-kingdom:GBR-009",
+    "united-kingdom:GBR-002",
+    "united-kingdom:GBR-005",
+    "united-kingdom:GBR-006",
+    "united-kingdom:GBR-001",
+    "united-kingdom:GBR-008"
+   ],
+   "gaps": [
+    "MMO enforcement records for marine aggregate licences were not found.",
+    "The Northern Ireland Court of Appeal judgment on Lough Neagh was not read from the court record.",
+    "Environment Agency enforcement on river gravel removal in England was not found."
+   ]
+  },
+  "trade_revenue": {
+   "status": "documented",
+   "summary": "Aggregates levy is a tax on any rock, gravel or sand subjected to commercial exploitation in England, Wales or Northern Ireland, at £2.16 per tonne. Marine-dredged aggregate is taxed like land-won aggregate: its originating site is the place where it is first landed, and landing premises may be registered. Aggregate removed from river, canal or harbour beds in dredging done only to create, maintain or improve the waterway is exempt, as is aggregate already used for construction. Scotland replaced the levy with its own Scottish aggregates tax, collected by Revenue Scotland. The Crown Estate takes royalties on marine sand and gravel; its statistics are based on royalty returns. There is no export ban: in the Humber region, 71.8% of construction aggregate dredged went to mainland Europe. Royalty rates were not found.",
+   "provisions": [
+    {
+     "sid": "GBR-P05",
+     "pinpoint": "s. 17(1)",
+     "quote": "any rock, gravel or sand, together with whatever substances are for the time being incorporated in the rock, gravel or sand or naturally occur mixed with it.",
+     "point": "Defines aggregate to include sand and gravel."
+    },
+    {
+     "sid": "GBR-P05",
+     "pinpoint": "s. 16(4)",
+     "quote": "The levy shall be charged at the rate of [ F3 £2.16 ] per tonne of aggregate subjected to commercial exploitation",
+     "point": "Sets the levy rate per tonne."
+    },
+    {
+     "sid": "GBR-P05",
+     "pinpoint": "s. 20(1)(a)",
+     "quote": "in the case of aggregate which has been won from the seabed of any area of sea in",
+     "point": "Brings seabed-won aggregate into the levy."
+    },
+    {
+     "sid": "GBR-P05",
+     "pinpoint": "s. 20(1)(a)",
+     "quote": "to the site where it is first landed after being so won;",
+     "point": "Treats the landing site as the originating site of marine aggregate."
+    },
+    {
+     "sid": "GBR-P05",
+     "pinpoint": "s. 17(3)(c)(i)",
+     "quote": "by being removed from the bed of any river, canal or watercourse (whether natural or artificial) or of any channel in or approach to any port or harbour",
+     "point": "Exempts aggregate removed from waterway beds."
+    },
+    {
+     "sid": "GBR-P05",
+     "pinpoint": "s. 17(3)(c)(ii)",
+     "quote": "in the course of the carrying out of any dredging undertaken exclusively for the purpose of creating, restoring, improving or maintaining that river, canal, watercourse, channel or approach;",
+     "point": "Limits that exemption to navigation and maintenance dredging."
+    },
+    {
+     "sid": "GBR-P06",
+     "pinpoint": "s. 1(1)",
+     "quote": "A tax (to be known as Scottish aggregates tax) is to be charged on aggregate when it is subjected to commercial exploitation in Scotland.",
+     "point": "Creates the Scottish aggregates tax."
+    },
+    {
+     "sid": "GBR-P06",
+     "pinpoint": "s. 1(2)",
+     "quote": "Revenue Scotland is responsible for the collection and management of the tax.",
+     "point": "Gives Revenue Scotland the collection role."
+    },
+    {
+     "sid": "GBR-P20",
+     "pinpoint": "Accompanying notes, note 2",
+     "quote": "All the statistics relate to royalty returns for the 2025 calendar year.",
+     "point": "Shows Crown Estate statistics come from royalty returns."
+    },
+    {
+     "sid": "GBR-P19",
+     "pinpoint": "Humber region",
+     "quote": "71.8 % was delivered to mainland Europe (2.35 mt)",
+     "point": "Shows marine aggregate exports to mainland Europe."
+    }
+   ],
+   "gaps": [
+    "Crown Estate royalty rates and the Scottish aggregates tax rate were not read.",
+    "HMRC aggregates levy statistics were not read."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Marine licence applications must be publicised in the way best calculated to reach interested persons and notified to the local authority; the authority must have regard to representations from anyone with an interest and may hold an inquiry. In Northern Ireland, the Lough Neagh sand permission followed a public inquiry and further representations from participants. No provisions on livelihoods of manual or small-scale miners were found; such mining is not a feature of the laws read.",
+   "provisions": [
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 68(2)",
+     "quote": "Publication under subsection (1) must be in such manner as the authority thinks is best calculated to bring the application to the attention of any persons likely to be interested in it.",
+     "point": "Requires publicity for marine licence applications."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 69(3)",
+     "quote": "The appropriate licensing authority must have regard to any representations which it receives from any person having an interest in the outcome of the application.",
+     "point": "Requires representations to be considered."
+    },
+    {
+     "sid": "GBR-P01",
+     "pinpoint": "s. 70(1)",
+     "quote": "The appropriate licensing authority may cause an inquiry to be held in connection with the determination of an application for a marine licence.",
+     "point": "Allows a public inquiry on a licence application."
+    },
+    {
+     "sid": "GBR-P24",
+     "pinpoint": "News release",
+     "quote": "Following receipt of the PAC Report, the Department took the decision to allow those who had participated in the PI to make comment on it if they wished.",
+     "point": "Shows participants could comment on the inquiry report."
+    }
+   ],
+   "gaps": [
+    "Planning consultation rules for land-won minerals and fishers' involvement in marine aggregate licensing were not read."
+   ]
+  },
+  "alternatives": {
+   "status": "documented",
+   "summary": "National planning policy for England tells plans to count substitute, secondary and recycled materials and minerals waste towards supply in preference to extracting primary materials, to assess all supply options including marine dredged, secondary and recycled sources, and to safeguard sites for handling recycled and secondary aggregate. Aggregates levy does not apply to aggregate already used for construction, which favours recycled material. Planning guidance asks for data on recycled aggregates. The MMO presents marine aggregate as reducing quarrying on land.",
+   "provisions": [
+    {
+     "sid": "GBR-P15",
+     "pinpoint": "M1(6)",
+     "quote": "take account of the contribution that substitute or secondary and recycled materials and minerals waste can make to supply, in preference to the extraction of primary materials",
+     "point": "Prefers substitute, secondary and recycled materials to primary extraction."
+    },
+    {
+     "sid": "GBR-P15",
+     "pinpoint": "M1(2)(a)",
+     "quote": "an assessment of all supply options (including marine dredged, secondary and recycled sources)",
+     "point": "Requires supply assessments to include recycled and marine sources."
+    },
+    {
+     "sid": "GBR-P15",
+     "pinpoint": "M2(c)",
+     "quote": "the handling, processing and distribution of substitute, recycled and secondary aggregate material.",
+     "point": "Safeguards sites for recycled aggregate."
+    },
+    {
+     "sid": "GBR-P05",
+     "pinpoint": "s. 17(2)(b)",
+     "quote": "it has previously been used for construction purposes (whether before or after the commencement date);",
+     "point": "Excludes previously used aggregate from the levy."
+    },
+    {
+     "sid": "GBR-P16",
+     "pinpoint": "Local Aggregate Assessments",
+     "quote": "recycled aggregates, including from construction, demolition and excavation waste;",
+     "point": "Lists recycled aggregates among supply data."
+    },
+    {
+     "sid": "GBR-P22",
+     "pinpoint": "Area 1806",
+     "quote": "Marine aggregate extraction has wider environmental benefits as it reduces both quarrying on land and lorry deliveries over large distances.",
+     "point": "Presents marine aggregate as reducing land quarrying."
+    }
+   ],
+   "gaps": [
+    "No numeric recycling targets were found; Welsh, Scottish and Northern Ireland minerals policies were not read."
+   ]
+  }
+ }
+}
