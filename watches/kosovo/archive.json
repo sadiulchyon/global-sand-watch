@@ -260,6 +260,97 @@
     "Gjatë vitit 2021, ky njësit ka iniciuar 15 raste, ndërsa më 2020 gjithsej 32"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "XKX-006",
+   "title": "KDI: Nxjerrja e paligjshme e zhavorrit po degradon mjedisin",
+   "titleEn": "KDI: illegal gravel extraction is degrading the environment",
+   "publisher": "Telegrafi",
+   "authors": "Telegrafi",
+   "category": "News",
+   "date": "2018-10-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Nga Telegrafi 03/10/2018",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Kosovo"
+   ],
+   "basins": [
+    "xk-rivers"
+   ],
+   "counties": [],
+   "location": "Kosovo-wide",
+   "rivers": [],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "state capture",
+    "NGO report",
+    "riverbed damage",
+    "construction demand",
+    "weak prosecution"
+   ],
+   "summary": "At the launch of its final report, State Capture: the Political Economy of Gravel, the Kosovo Democratic Institute (KDI) said a dramatic rise in gravel extraction by construction companies had damaged the environment, with knock-on effects on local economies and livelihoods. Speakers linked the trend to the post-war building boom and heavy public investment in roads, which raised demand for construction gravel and sand. KDI's Florent Spahija said a lack of democratic oversight had allowed riverbeds to be damaged, harming the economy, local people and even archaeological sites, that politics had placed people in regulatory bodies who enable the digging, and that while civil society and media had been active, courts and prosecutors had not been effective. A large part of Kosovo had been degraded, he said.",
+   "hasLocalSummary": false,
+   "limitations": "Report launch coverage; the report's data and methods are not presented in the article, and authorities are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://telegrafi.com/kdi-nxjerrja-e-paligjshme-e-zhavorrit-po-degradon-mjedisin/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "XKX-007",
+   "title": "Nxjerrja ilegale e zhavorrit, sekuestrohen kamionë dhe ekskavatorë në Rahovec",
+   "titleEn": "Illegal gravel extraction: trucks and excavators seized in Rahovec",
+   "publisher": "Telegrafi",
+   "authors": "Telegrafi",
+   "category": "News",
+   "date": "2024-05-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Nga Telegrafi 20/05/2024",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Kosovo"
+   ],
+   "basins": [
+    "xk-rivers"
+   ],
+   "counties": [
+    "Gjakova District"
+   ],
+   "location": "Several villages in Rahovec municipality",
+   "rivers": [
+    "Drini i Bardhë"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "environmental crime",
+    "seizure of machinery",
+    "prosecution",
+    "inspection"
+   ],
+   "summary": "The Basic Prosecution Office in Gjakova said an inspection by the Ministry of Environment and Spatial Planning together with Kosovo Police found that the environment in several villages of Rahovec municipality was being degraded by illegal gravel extraction along the bed of the Drini i Bardhë (White Drin). The prosecutor coordinating environmental crime cases opened a case for pollution, degradation or destruction of the environment under article 338 of the criminal code and ordered the seizure of a transport truck, three excavators and a separation plant with its equipment. Prosecutors said seizures would continue until all equipment and responsible persons were found, and asked citizens to help.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a prosecution statement; no suspects, companies or volumes are named. District assigned from the prosecution office. English headline and summary are machine-assisted translations.",
+   "url": "https://telegrafi.com/nxjerrja-ilegale-e-zhavorrit-sekuestrohen-kamione-dhe-ekskavatore-ne-rahovec/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "nga neni 338 i KPRK-së"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -302,9 +393,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Telegrafi",
+   "url": "https://telegrafi.com/",
+   "kind": "News",
+   "languages": [
+    "Albanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-2",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

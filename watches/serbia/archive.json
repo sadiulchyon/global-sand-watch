@@ -949,6 +949,106 @@
     "To znači da je moguće sa takve parcele izvući i milion evra"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "SRB-020",
+   "title": "Uhapšen osumnjičeni za nelegalno vađenje peska i šljunka iz Velike Morave u blizini Smedereva",
+   "titleEn": "Suspect arrested over illegal extraction of sand and gravel from the Velika Morava near Smederevo",
+   "publisher": "N1 Srbija",
+   "authors": "Beta",
+   "category": "News",
+   "date": "2026-03-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 03. mar. 2026. 17:31",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Podunavlje District"
+   ],
+   "location": "Lugavčina village, near Smederevo",
+   "rivers": [
+    "Velika Morava"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "arrest",
+    "state land",
+    "water inspection order ignored"
+   ],
+   "summary": "Police in Smederevo arrested a 56-year-old man from Belgrade on suspicion that his company illegally extracted sand and gravel from the Velika Morava, the local police administration said. According to the statement, as owner of the company he is suspected of having taken gravel and sand from the riverbed on state-owned plots in the cadastral area of Lugavčina, near Smederevo, in defiance of a national water inspectorate order banning the work. He is suspected of failing to take environmental protection measures and of thereby gaining unlawful property benefit. He was ordered held for up to 48 hours before being brought before prosecutors.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a police statement; the suspect is identified only by initials, has not been charged in court, and no volumes or amounts are given. Admin area assumed from Smederevo's district. English headline and summary are machine-assisted translations.",
+   "url": "https://n1info.rs/vesti/uhapsen-osumnjiceni-za-nelegalno-vadjenje-peska-i-sljunka-iz-velike-morave-u-blizini-smedereva/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "Policija je uhapsila muškarca (56) iz Beograda zbog sumnje",
+    "Određeno mu je zadržavanje do 48 sati"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SRB-021",
+   "title": "Troje uhapšeno zbog fiktivnih ugovora i nelegalne eksploatacije peska i šljunka iz Južne Morave",
+   "titleEn": "Three arrested over fictitious contracts and illegal extraction of sand and gravel from the Južna Morava",
+   "publisher": "Danas",
+   "authors": "FoNet",
+   "category": "News",
+   "date": "2026-11-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22.11.2026. 15:17",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Nišava District"
+   ],
+   "location": "Company based in Doljevac; Južna Morava riverbed",
+   "rivers": [
+    "Južna Morava"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "arrests",
+    "fraud",
+    "lost public revenue",
+    "Srbijavode"
+   ],
+   "summary": "Serbia's Interior Ministry said police arrested three people linked to a company from Doljevac over suspected fictitious sale contracts and illegal extraction of sand and gravel from the Južna Morava. The company's responsible person is suspected of having ordered employees, between 1 September and 14 October and without a water consent from the public water company Srbijavode, to dig sand and gravel from the riverbed with machinery. Police say about 24 600 cubic metres were removed and sold to third parties, bringing the company an unlawful gain of 29 and a half million dinars and causing the same loss to the state budget and Srbijavode. The co-owners are also suspected of drawing company money through sham contracts. A criminal complaint will also be filed against the company.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a police statement; suspects are identified by initials only and have not been tried. Admin area assumed from Doljevac's district. English headline and summary are machine-assisted translations.",
+   "url": "https://www.danas.rs/vesti/drustvo/hapsenje-fuktivni-ugovori-eksploatacija-sljunka-juzna-morava/",
+   "doi": "",
+   "review": "Owner review pending",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-06",
+   "figureQuotes": [
+    "od 1. septembra do 14. oktobra bez prethodno pribavljene vodne saglasnosti Javnog preduzeća Srbijavode",
+    "neovlašćeno izvađeno 24.600 metara kubnih peska i šljunka",
+    "protivpravnu imovinsku korist u iznosu od 29,5 miliona dinara"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1074,6 +1174,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-06-3",
+   "date": "2026-12-06",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-2",
    "date": "2026-12-06",
