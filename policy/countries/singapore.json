@@ -1,0 +1,743 @@
+{
+ "schemaVersion": 1,
+ "country": "Singapore",
+ "watch": "singapore",
+ "scope": "National law and agency rules. Singapore has almost no domestic sand extraction and imports sand for construction and reclamation, so the file covers the remaining domestic quarry law, State land and foreshore law, the BCA import licensing scheme, MPA rules on dredging and reclamation works, and substitutes. Statute texts come from FAOLEX and the WTO Import Licensing site because Singapore Statutes Online could not be read by the checker; the Foreshores Act, State Lands Act and Building and Construction Authority Act copies are older editions. The 2020 Revised Edition of the BCA Act (informal consolidation in force from 1 April 2022, Asian Development Bank library copy) was read and gives the same penalties and licence terms, but the checker cannot download it.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "SGP-P01",
+   "title": "Sand and Granite Quarries Act 1970 (2020 Revised Edition, informal consolidation in force from 9 March 2025)",
+   "issuer": "Parliament of Singapore (text prepared by the Law Revision Commission; copy on FAOLEX)",
+   "docType": "Statute",
+   "number": "Act 44 of 1970",
+   "jurisdiction": "National",
+   "date": "2025-03-09",
+   "dateKind": "version in force (informal consolidation)",
+   "dateQuote": "version in force from 9/3/2025",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/sin46916.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P02",
+   "title": "Sand and Granite Quarries Regulations (Rg 1, Revised Edition 2001)",
+   "issuer": "Minister under the Sand and Granite Quarries Act (copy on FAOLEX)",
+   "docType": "Rules",
+   "number": "G.N. No. S 129/1974",
+   "jurisdiction": "National",
+   "date": "2001-01-31",
+   "dateKind": "revised edition",
+   "dateQuote": "(31st January 2001)",
+   "status": "Unknown",
+   "url": "https://faolex.fao.org/docs/pdf/sin109954.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P03",
+   "title": "State Lands Protection Act 2022 (informal consolidation in force from 29 May 2026)",
+   "issuer": "Parliament of Singapore (copy on FAOLEX)",
+   "docType": "Statute",
+   "number": "No. 42 of 2022",
+   "jurisdiction": "National",
+   "date": "2026-05-29",
+   "dateKind": "version in force (informal consolidation)",
+   "dateQuote": "version in force from 29/5/2026",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/sin248772.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P04",
+   "title": "State Lands Act (Chapter 314, Revised Edition 1996)",
+   "issuer": "Parliament of Singapore (copy on FAOLEX)",
+   "docType": "Statute",
+   "number": "Chapter 314",
+   "jurisdiction": "National",
+   "date": "1996-12-27",
+   "dateKind": "revised edition",
+   "dateQuote": "(27th December 1996)",
+   "status": "Amended",
+   "url": "https://faolex.fao.org/docs/pdf/sin65124.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P05",
+   "title": "Foreshores Act (Chapter 113, Revised Edition 1985)",
+   "issuer": "Parliament of Singapore (copy on FAOLEX)",
+   "docType": "Statute",
+   "number": "Chapter 113 (Ordinance 8 of 1872)",
+   "jurisdiction": "National",
+   "date": "1987-03-30",
+   "dateKind": "revised edition in operation",
+   "dateQuote": "(30th March 1987)",
+   "status": "Amended",
+   "url": "https://faolex.fao.org/docs/pdf/sin46835.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P06",
+   "title": "Building and Construction Authority Act (Chapter 30A, Revised Edition 2012), Singapore Statutes Online version current at 9 April 2018 (since revised as the Building and Construction Authority Act 1999, 2020 Revised Edition, where Part 5A became Part 7, sections 27 to 40)",
+   "issuer": "Parliament of Singapore (copy filed by Singapore on the WTO Import Licensing site)",
+   "docType": "Statute",
+   "number": "Act 4 of 1999 (Chapter 30A)",
+   "jurisdiction": "National",
+   "date": "2018-04-09",
+   "dateKind": "date of the Singapore Statutes Online version printed",
+   "dateQuote": "Current version as at 09 Apr 2018",
+   "status": "Amended",
+   "url": "https://www.importlicensing.wto.org/sites/default/files/members/132/Building%20and%20Construction%20Authority%20Act%201999_01.04.2018.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P07",
+   "title": "Import of essential construction materials (Importers' Licensing Scheme)",
+   "issuer": "Building and Construction Authority",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2026-10-15",
+   "dateKind": "last updated",
+   "dateQuote": "Last updated on 15 October 2026",
+   "status": "In force",
+   "url": "https://www1.bca.gov.sg/regulatory-info/essential-construction-materials",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P08",
+   "title": "Competent Authorities Requirements for Controlled Items: Building and Construction Authority (BCA)",
+   "issuer": "Singapore Customs",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2026-03-25",
+   "dateKind": "last updated",
+   "dateQuote": "Last updated on 25 March 2026",
+   "status": "In force",
+   "url": "https://www.customs.gov.sg/businesses/national-single-window/tradenet/competent-authorities-requirements/bca/",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P09",
+   "title": "Import licensing procedures notified by Singapore: construction materials, sand and granite (WTO Import Licensing questionnaire reply)",
+   "issuer": "Government of Singapore, as notified to the WTO Committee on Import Licensing (WTO Import Licensing Procedures site)",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://importlicensing.wto.org/content/construction-materials-sand-and-granite",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P10",
+   "title": "Foreshore and Marine Development Projects (COMET)",
+   "issuer": "Maritime and Port Authority of Singapore",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.mpa.gov.sg/port-marine-ops/operations/marine-projects",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P11",
+   "title": "General Guidelines on the Requirements for Application on Dredging and Dumping Works",
+   "issuer": "Maritime and Port Authority of Singapore",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2014-09-18",
+   "dateKind": "date on the document",
+   "dateQuote": "18 Sept 2014",
+   "status": "Unknown",
+   "url": "https://www.mpa.gov.sg/api/media/cbc4cadb-48d5-4b06-a794-816e74968788",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P12",
+   "title": "A Guide on the Use of Recycled Materials (BCA Sustainable Construction Series 4)",
+   "issuer": "Building and Construction Authority",
+   "docType": "Guideline",
+   "number": "ISBN 978-981-08-0737-5",
+   "jurisdiction": "National",
+   "date": "2008",
+   "dateKind": "copyright year",
+   "dateQuote": "Copyright @ 2008 Building and Construction Authority",
+   "status": "Unknown",
+   "url": "https://file.go.gov.sg/use-of-recycled-materials.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P13",
+   "title": "Sustainable Construction (guidebooks and publications page)",
+   "issuer": "Building and Construction Authority",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www1.bca.gov.sg/resources/guidebooks-and-publications/sustainable-construction/",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P14",
+   "title": "Written reply to Parliamentary Question on Research into Incineration Ash and Non-incinerable Waste",
+   "issuer": "Minister for Sustainability and the Environment",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2020-10-06",
+   "dateKind": "date of the written reply",
+   "dateQuote": "6 October 2020",
+   "status": "Unknown",
+   "url": "https://www.mse.gov.sg/latest-news/parliament-q--a-on-research-into-incineration-ash-and-non-incinerable-waste/",
+   "language": "English"
+  },
+  {
+   "sid": "SGP-P15",
+   "title": "Alliance Concrete Singapore Pte Ltd v Sato Kogyo (S) Pte Ltd [2014] SGCA 35",
+   "issuer": "Court of Appeal of Singapore",
+   "docType": "Court judgment",
+   "number": "[2014] SGCA 35",
+   "jurisdiction": "National",
+   "date": "2014-05-30",
+   "dateKind": "decision date",
+   "dateQuote": "Decision Date : 30 May 2014",
+   "status": "In force",
+   "url": "https://www.elitigation.sg/gd/s/2014_SGCA_35",
+   "language": "English",
+   "recordId": "singapore:SGP-027"
+  },
+  {
+   "sid": "SGP-P16",
+   "title": "Transcript of Reply by Minister of Foreign Affairs George Yeo to Question in Parliament on sand and land reclamation",
+   "issuer": "Minister for Foreign Affairs",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2007-02-12",
+   "dateKind": "date of the parliamentary reply",
+   "dateQuote": "Question in Parliament on sand and land reclamation, 12 February 2007",
+   "status": "Unknown",
+   "url": "https://www.mfa.gov.sg/Newsroom/Press-Statements-Transcripts-and-Photos/2007/02/Transcript-of-Reply-by-Minister-of-Foreign-Affairs-George-Yeo-to-Question-in-Parliament-on-sand-and",
+   "language": "English",
+   "recordId": "singapore:SGP-001"
+  },
+  {
+   "sid": "SGP-P17",
+   "title": "eResource for Deploying Innovative Concrete Solutions in Singapore (Version June 2025)",
+   "issuer": "Building and Construction Authority",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2025-06",
+   "dateKind": "version date",
+   "dateQuote": "Version June 2025",
+   "status": "In force",
+   "url": "https://file.go.gov.sg/eresource-for-deploying-innovative-concrete-solutions.pdf",
+   "language": "English"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Singapore law treats sand as a material in short domestic supply; the governing texts deal with the remaining land quarries, with State land and the foreshore, and with imported sand. The Sand and Granite Quarries Act requires a licence from the Licensing Officer to use any land as a sand or granite quarry; a sand quarry is land where people work at getting or preparing sand, gravel or earth. Sand on State land is protected: the State Lands Protection Act counts sand, gravel and other materials as \"substances\" of State land, and State grants and leases bar the holder from digging gravel or sand without the President's written consent. The Government may reclaim the foreshore or sea-bed with the approval of Parliament, and foreshore leases reserve minerals, defined to include sand and gravel, to the State. The Building and Construction Authority Act treats sand and granite as \"essential construction materials\" whose domestic supply is short, and regulates their import.",
+   "provisions": [
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 4(1)",
+     "quote": "No person shall, on or after 15 December 1971, use or manage any land for the purposes of a sand or granite quarry without a licence from the Licensing Officer authorising him to do so.",
+     "point": "Requires a licence from the Licensing Officer to operate any sand or granite quarry."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 2 (\"sand quarry\")",
+     "quote": "means any land on which persons are employed in manual labour in any process for or incidental to the getting, dressing or preparation for the sale or otherwise of sand, gravel or earth",
+     "point": "Defines a sand quarry broadly as land where people work at getting or preparing sand, gravel or earth."
+    },
+    {
+     "sid": "SGP-P03",
+     "pinpoint": "Section 2 (\"substance\")",
+     "quote": "in relation to State land, includes earth, stone, clay, gravel, sand, shell, minerals, mineral oil, natural gas and other materials found on, in or forming part of the State land",
+     "point": "Brings sand and gravel on State land, which includes the foreshore, within the Act's protection."
+    },
+    {
+     "sid": "SGP-P04",
+     "pinpoint": "Section 7(2)(a)",
+     "quote": "will not at any time, without the written consent of the President and subject to such conditions as to the President may seem fit, open, work or dig for any oil, mines, minerals, quarries, laterite, clay, gravel or sand",
+     "point": "Implies into State grants and leases a covenant not to dig for gravel or sand without the President's consent."
+    },
+    {
+     "sid": "SGP-P05",
+     "pinpoint": "Section 4(2)",
+     "quote": "The Government may, subject to the approval of Parliament, reclaim any part of the foreshore or sea-bed of Singapore",
+     "point": "Gives the Government power to reclaim the foreshore and sea-bed, subject to Parliament's approval."
+    },
+    {
+     "sid": "SGP-P05",
+     "pinpoint": "Section 9(5)",
+     "quote": "includes corals, stone, clay, sand, gravel, and other natural deposits, brine, petroleum and any other mineral oil or relative hydrocarbon, and natural gas",
+     "point": "Defines the minerals reserved to the State in foreshore and sea-bed leases to include sand and gravel."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31A (\"essential construction material\"; section 27 in the 2020 Revised Edition)",
+     "quote": "suitable for use in any building works, street works or railway works in Singapore and the domestic supply thereof is short: (a) granite; (b) sand;",
+     "point": "Classes sand and granite as essential construction materials whose domestic supply is short."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31A (\"sand\"; section 27 in the 2020 Revised Edition)",
+     "quote": "means any sand or gravel that is suitable for use as fine aggregate in any building works, street works or railway works in Singapore, but excludes any unwashed or unprocessed marine-dredged sand or gravel",
+     "point": "Defines regulated sand as construction-grade fine aggregate, excluding unwashed marine-dredged sand used for fill."
+    }
+   ],
+   "gaps": [
+    "Current texts of the Foreshores Act 1920 and State Lands Act 1920 (2020 Revised Editions) were not read: Singapore Statutes Online (sso.agc.gov.sg) answered every request with an empty bot-check response; the FAOLEX copies are the 1985 and 1996 revised editions.",
+    "Whether any sand quarry licence is still issued is not known."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Domestic sand quarries need a discretionary licence from the Licensing Officer, granted for up to 12 months and only if the quarry is unlikely to cause nuisance, loss of amenity or danger. Imports are licensed by the Building and Construction Authority (BCA): anyone in the business of importing sand or granite needs an importer's licence (valid for up to 24 months), every consignment needs an import permit, and the applicant must file a procurement plan naming the sites the material will be extracted from. The import permit is applied for electronically: the Cargo Clearance Permit issued through Singapore Customs' TradeNet counts as the BCA import permit, and must be obtained before the goods arrive. Consignments solely for coastal or land reclamation are exempt from the importer licence but still need a Customs permit. Reclamation and dredging works need approval from the Maritime and Port Authority's Committee for Marine Projects (COMET); reclamation larger than 8 hectares (4 hectares within port limits) needs Parliament's approval, smaller works the Minister's.",
+   "provisions": [
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 5(4)",
+     "quote": "any licence granted or renewed in pursuance of this Act or any regulations made thereunder may be for such period not exceeding 12 months as the Licensing Officer thinks fit",
+     "point": "Limits a quarry licence to 12 months."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 8",
+     "quote": "No licence shall be granted unless the Licensing Officer is satisfied that the use of the premises as a sand or granite quarry will be unlikely",
+     "point": "Bars a licence unless the quarry is unlikely to cause nuisance, loss of amenity or danger."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31B(1) (section 28 in the 2020 Revised Edition)",
+     "quote": "no person shall carry on any business of importing any essential construction material unless the person is authorised to do so under a valid licence",
+     "point": "Requires an importer's licence from the BCA to import sand or granite as a business."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31C(1)(a) (section 29 in the 2020 Revised Edition)",
+     "quote": "the import of each consignment of essential construction material by the licensee is authorised by an import permit",
+     "point": "Requires an import permit for every consignment."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31E(5) (section 31 in the 2020 Revised Edition)",
+     "quote": "valid for such period as may be specified therein (being not longer than 24 months)",
+     "point": "Caps the importer's licence at 24 months."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31F(1)(c) (section 32 in the 2020 Revised Edition)",
+     "quote": "the person furnishes a procurement plan regarding the import of essential construction materials, stating — (i) the types of essential construction materials proposed to be procured by that person; (ii) the respective sites from which the essential construction materials are to be extracted or won;",
+     "point": "Makes a licence conditional on a procurement plan naming the extraction sites."
+    },
+    {
+     "sid": "SGP-P07",
+     "pinpoint": "Importers' Licence Applications",
+     "quote": "Any consignment solely for use in coastal or land reclamation works along the coast of Singapore and in any ship or vessel without landing in Singapore",
+     "point": "Exempts reclamation sand from the importer licence."
+    },
+    {
+     "sid": "SGP-P07",
+     "pinpoint": "Import permit requirements",
+     "quote": "The Cargo Clearance Permit (CCP) issued by Singapore Customs' TradeNet will be deemed to be the BCA Import Permit upon approval.",
+     "point": "Uses the electronic TradeNet customs permit as the BCA import permit."
+    },
+    {
+     "sid": "SGP-P08",
+     "pinpoint": "Building and Construction Authority (BCA)",
+     "quote": "A Customs permit must be obtained through TradeNet before the goods arrive in Singapore.",
+     "point": "Requires the customs permit before sand arrives, including reclamation sand exempt from the licence."
+    },
+    {
+     "sid": "SGP-P10",
+     "pinpoint": "Foreshore and Marine Development Projects",
+     "quote": "Projects involving foreshore or marine development require approval from the Committee for Marine Projects (COMET).",
+     "point": "Requires COMET approval for reclamation and for dredging and dumping works."
+    },
+    {
+     "sid": "SGP-P05",
+     "pinpoint": "Section 4(2), proviso",
+     "quote": "where the part of foreshore or sea-bed to be reclaimed does not exceed 8 hectares or, if the whole of that part is within port limits, 4 hectares, the approval of Parliament shall not be required and the Minister may authorise such reclamation",
+     "point": "Lets the Minister approve reclamation up to 8 hectares (4 within port limits); larger areas need Parliament."
+    }
+   ],
+   "gaps": [
+    "The government's own procurement of reclamation sand (tenders and contract terms) was not found in a primary text that can be read without JavaScript."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "For the few domestic sand quarries, the Licensing Officer can order a licensee who disturbs a river or stream bank to restore it; quarry water must be freed of mud, sand and silt before it leaves the site; sand may not be excavated by the direct action of water without written permission; and open pits must be fenced. Dredging in port waters is applied for through COMET, stating the dredging equipment and method. No depth, volume, distance or seasonal limits were found. Extraction rules in the countries Singapore imports from are outside this file.",
+   "provisions": [
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 9(1)",
+     "quote": "Any licensee who in the course of sand and granite quarrying operations interferes in any way with the bank of any river, stream or watercourse may be required by the Licensing Officer, by notice in writing, to restore the bank",
+     "point": "Lets the Licensing Officer order a licensee to restore a river or stream bank the quarry has disturbed."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 10(1)",
+     "quote": "is freed from any mud, sand, silt or any other refuse of the sand quarry which is likely to interfere with the natural flow of water in any river, stream, channel or watercourse",
+     "point": "Requires quarry water to be cleared of mud, sand and silt before it leaves the site."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 12",
+     "quote": "No licensee shall without the written permission of the Licensing Officer use any method of removing or excavating sand by the direct action of fresh water.",
+     "point": "Bans hydraulic excavation of sand without written permission."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 13(1)(a)",
+     "quote": "in the case of a sand quarry in which any open pit exits, erect and thereafter maintain such fencing",
+     "point": "Requires fencing around open sand pits."
+    },
+    {
+     "sid": "SGP-P11",
+     "pinpoint": "Part 1, item 3",
+     "quote": "The applicant shall indicate the dredging equipment and method to be deployed.",
+     "point": "Requires dredging applications to state the equipment and method."
+    }
+   ],
+   "gaps": [
+    "No depth, volume, distance or seasonal limits found for dredging in Singapore waters.",
+    "Licence conditions actually set for sand quarries are not published."
+   ]
+  },
+  "assessment": {
+   "status": "partial",
+   "summary": "No statutory environmental impact assessment requirement for sand extraction or sand imports was found. A sand quarry licence application must include a plan with a comprehensive topographical survey of the land. For foreshore and marine works, the Maritime and Port Authority requires bathymetric and side-scan sonar surveys before and after construction, and dredging applications must include a sampling plan for chemical testing of the material, which may be waived for sand, gravel or rock. Large reclamations need Parliament's approval.",
+   "provisions": [
+    {
+     "sid": "SGP-P02",
+     "pinpoint": "Regulation 3(1)(a)",
+     "quote": "the extent of a comprehensive topographical survey of the land on which it is proposed to operate the proposed sand or granite quarry",
+     "point": "Requires a topographical survey plan with a quarry licence application."
+    },
+    {
+     "sid": "SGP-P10",
+     "pinpoint": "General requirements",
+     "quote": "Pre-construction bathymetric and side scan sonar surveys.",
+     "point": "Requires a pre-construction bathymetric survey for foreshore development."
+    },
+    {
+     "sid": "SGP-P11",
+     "pinpoint": "Part 1, item 2(a)",
+     "quote": "A chartlet/plan showing the number and location of the soil sampling points for chemical testing proposed by the applicant.",
+     "point": "Requires a sampling plan for chemical testing of material to be dredged."
+    },
+    {
+     "sid": "SGP-P11",
+     "pinpoint": "Part 1, item 5(c)",
+     "quote": "Dredged materials may be exempted from full chemical tests if any of the criteria listed below are met",
+     "point": "Allows the chemical tests to be waived, among other cases where the material is sand, gravel or rock."
+    }
+   ],
+   "gaps": [
+    "Ministry of National Development written answers on environmental impact assessments for sand imports and reclamation (mnd.gov.sg Q&A pages) render their text only with JavaScript, so they could not be checked and are not cited.",
+    "Hansard (sprs.parl.gov.sg) is likewise served only through a JavaScript application."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "Imported sand is tracked consignment by consignment: each import permit application declares the licence number, product code, quantity in tonnes, source code, landing point, vessel and arrival date. For a new source, the importer must first submit quarry details, export permits and test reports, and the BCA samples the first consignment; every imported consignment can be held under an isolation order until it is evaluated. The register of licensed importers is public. For domestic quarries, officers may enter premises to survey and inspect, and foreshore works need post-construction bathymetric surveys. No published data on sand import volumes by source, and no vessel tracking rules, were found.",
+   "provisions": [
+    {
+     "sid": "SGP-P09",
+     "pinpoint": "Question 24",
+     "quote": "For Import Permit, the following information must be declared in the application: licence number issued by BCA; HS Code and Product Code; Product Quantity (in TNE); Source Code; Landing Point;",
+     "point": "Requires each import permit to declare product, quantity, source and landing point."
+    },
+    {
+     "sid": "SGP-P07",
+     "pinpoint": "Testing requirements, Stage 1",
+     "quote": "To submit relevant documents such as details of quarry, export permits and test reports to ascertain quality of quarry source can meet BCA’s testing requirements.",
+     "point": "Requires quarry details and export permits before sand from a new source is imported."
+    },
+    {
+     "sid": "SGP-P07",
+     "pinpoint": "Testing requirements, Stage 2",
+     "quote": "BCA will collect samples for testing to confirm quality of aggregates is consistent with what was declared in S1 test reports.",
+     "point": "Has the BCA sample the first consignment from a new source."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31J(1) (section 36 in the 2020 Revised Edition)",
+     "quote": "The Authority may issue an isolation order in respect of any imported consignment of essential construction material upon its entry into Singapore.",
+     "point": "Lets the BCA hold any imported consignment under an isolation order."
+    },
+    {
+     "sid": "SGP-P09",
+     "pinpoint": "Question 15",
+     "quote": "All importers licensed to carry on business of importing essential construction materials will be listed on the Register of Licensed Importers, which is accessible for free on BCA’s website.",
+     "point": "Publishes the register of licensed importers."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 15",
+     "quote": "may enter any premises which are used or which the officer or employee has reasonable cause to believe are to be used as a sand or granite quarry for the purpose of making any survey or inspection",
+     "point": "Gives officers power to enter and inspect sand quarries."
+    },
+    {
+     "sid": "SGP-P10",
+     "pinpoint": "General requirements",
+     "quote": "Post-construction bathymetric and side scan sonar surveys.",
+     "point": "Requires a post-construction bathymetric survey for foreshore development."
+    }
+   ],
+   "gaps": [
+    "No published statistics on sand imports by source or on checks of export permits were found.",
+    "How export permits are verified with source countries is not stated."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Offences are criminal. Importing sand as a business without a BCA licence carries a fine of up to $500,000 or up to 2 years in prison or both, plus up to $10,000 a day for a continuing offence; importing without a valid permit carries the same maximum fine and prison term. Using or supplying a consignment held under an isolation order carries up to $40,000 or 12 months. Running a sand quarry without a licence carries a fine of up to $5,000 plus $100 a day, and a licence can be suspended or revoked without notice or compensation for breach of its conditions. Interfering with sand or other substances on State land without authority is an arrestable offence punishable by a fine of up to $50,000 or 6 months in prison or both, plus $500 a day, and the court may order the offender to pay the value of the substance removed. Amounts are in Singapore dollars.",
+   "provisions": [
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31B(2) (section 28 in the 2020 Revised Edition)",
+     "quote": "shall be liable on conviction to a fine not exceeding $500,000 or to imprisonment for a term not exceeding 2 years or to both and, in the case of a continuing offence, to a fine not exceeding $10,000 for every day",
+     "point": "Sets the penalty for unlicensed importing at up to $500,000 or 2 years, plus $10,000 a day."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31C(2) (section 29 in the 2020 Revised Edition)",
+     "quote": "Any licensee who contravenes subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $500,000 or to imprisonment for a term not exceeding 2 years or to both.",
+     "point": "Sets the same maximum penalty for importing a consignment without a valid permit or outside its terms."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 31D(3) (section 30 in the 2020 Revised Edition)",
+     "quote": "liable on conviction to a fine not exceeding $40,000 or to imprisonment for a term not exceeding 12 months or to both",
+     "point": "Sets the penalty for using or supplying isolated consignments at up to $40,000 or 12 months."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 4(2)",
+     "quote": "shall be liable on conviction to a fine not exceeding $5,000 and, in the case of a continuing offence, to a fine not exceeding $100 for every day or part thereof during which the offence continues after conviction",
+     "point": "Sets the fine for an unlicensed sand quarry at up to $5,000 plus $100 a day."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 5(2)",
+     "quote": "shall be subject to suspension or revocation at any time without compensation and without notice by the Licensing Officer upon breach of any restriction or condition",
+     "point": "Allows a quarry licence to be suspended or revoked without notice for breach."
+    },
+    {
+     "sid": "SGP-P03",
+     "pinpoint": "Section 5(1)(d)",
+     "quote": "interfere with any substance on, in or forming part of State land;",
+     "point": "Makes unauthorised interference with sand and other substances on State land an offence."
+    },
+    {
+     "sid": "SGP-P03",
+     "pinpoint": "Section 5(2)",
+     "quote": "An offence under this section is an arrestable offence.",
+     "point": "Makes the offence arrestable."
+    },
+    {
+     "sid": "SGP-P03",
+     "pinpoint": "Section 6(1)",
+     "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 6 months or to both and, in the case of a continuing offence, to a further fine not exceeding $500 for every day",
+     "point": "Sets the penalty at up to $50,000 or 6 months, plus $500 a day."
+    },
+    {
+     "sid": "SGP-P03",
+     "pinpoint": "Section 8(1)(a)",
+     "quote": "the value of any substance removed from the State land;",
+     "point": "Lets the court order the offender to pay the value of the substance removed."
+    }
+   ],
+   "gaps": [
+    "No penalty in Singapore law was found for importing sand extracted illegally in the source country."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "No prosecutions under the Building and Construction Authority Act or the Sand and Granite Quarries Act were found. The Court of Appeal records that when Indonesia banned sand exports, the BCA announced it would release sand from its stockpile to make up the shortfall. Archive records show Singapore ministers telling Parliament that importers must follow source-country laws and hold export permits, and press reports from Cambodia, Viet Nam and Indonesia alleging that sand reaching Singapore was extracted or exported in breach of those countries' rules.",
+   "provisions": [
+    {
+     "sid": "SGP-P15",
+     "pinpoint": "Para 62",
+     "quote": "On 31 January 2007, the BCA issued a media statement announcing that it would release sand from its stockpiles from 1 February onwards to make up for any immediate shortfall in sand supply.",
+     "point": "Records the state releasing its sand stockpile when an export ban cut supply."
+    }
+   ],
+   "records": [
+    "singapore:SGP-022",
+    "singapore:SGP-013",
+    "singapore:SGP-004",
+    "singapore:SGP-025",
+    "singapore:SGP-014",
+    "singapore:SGP-012",
+    "singapore:SGP-023",
+    "singapore:SGP-027",
+    "singapore:SGP-001"
+   ],
+   "gaps": [
+    "No official figures on refused permits, isolation orders or prosecutions were found."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Construction sand reaches Singapore through BCA import licensing. The BCA charges an import permit fee of S$0.12 per tonne (at least S$10) and an importer licence fee of S$120; Singapore told the WTO that the licensing is meant to assure quality, not to restrict quantity or value. A sand quarry licence costs $4,260 a year. State grants and leases reserve a royalty of 10% of the gross produce of mines and minerals to the State. The BCA is charged with facilitating the supply of essential construction materials and keeps a stockpile: after Indonesia's ban, stockpile sand was sold at $25 per tonne. Singapore stopped importing Indonesian sea sand for reclamation after Indonesia's export ban. No Singapore export ban or quota on sand was found.",
+   "provisions": [
+    {
+     "sid": "SGP-P09",
+     "pinpoint": "Question 34(a)",
+     "quote": "For Import Permit, a fee of S$0.12 per tonne or part thereof of the consignment to which the import permit is to relate; or S$10, whichever is higher.",
+     "point": "Sets the import permit fee at S$0.12 per tonne, at least S$10."
+    },
+    {
+     "sid": "SGP-P09",
+     "pinpoint": "Question 34(b)",
+     "quote": "For Importers’ Licence, an application / renewal fee of S$120.",
+     "point": "Sets the importer licence fee at S$120."
+    },
+    {
+     "sid": "SGP-P09",
+     "pinpoint": "Question 5",
+     "quote": "BCA's import licensing procedures are not intended to restrict the quantity or value of imports.",
+     "point": "States that import licensing does not restrict quantities."
+    },
+    {
+     "sid": "SGP-P02",
+     "pinpoint": "Regulation 6(a)",
+     "quote": "a sand quarry shall be $4,260 per annum",
+     "point": "Sets the sand quarry licence fee at $4,260 a year."
+    },
+    {
+     "sid": "SGP-P04",
+     "pinpoint": "Section 7(1)(a)",
+     "quote": "that there is reserved to the State a royalty of 10% of the gross produce of all mines and minerals other than laterite found in or upon the land",
+     "point": "Reserves a royalty of 10% on minerals in State grants and leases."
+    },
+    {
+     "sid": "SGP-P06",
+     "pinpoint": "Section 8(i)",
+     "quote": "to facilitate the supply of essential construction materials and secure and manage land and facilities related to their import and production",
+     "point": "Charges the BCA with securing the supply of sand and granite."
+    },
+    {
+     "sid": "SGP-P15",
+     "pinpoint": "Para 6",
+     "quote": "The cost of sand obtained from the BCA Stockpile was fixed at $25 per tonne for February 2007.",
+     "point": "Records the price at which stockpile sand was released, $25 per tonne."
+    },
+    {
+     "sid": "SGP-P16",
+     "pinpoint": "Reply",
+     "quote": "we have not imported sea sand for our reclamation works from Indonesia since its export ban in February 2003",
+     "point": "States that Singapore stopped using Indonesian sea sand after Indonesia's export ban."
+    }
+   ],
+   "gaps": [
+    "The stated policy that imported sand must be sourced legally under the exporting country's laws (Ministry of National Development written answers) could not be quoted from a page readable without JavaScript.",
+    "Current stockpile size and pricing not found."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Before the President leases foreshore or sea-bed, the lease must be published in the Gazette and anyone may object in writing to the Minister within 3 weeks. There is no right to compensation for land injuriously affected by reclamation works, including loss of sea frontage; a person whose property is damaged may appeal to the Minister, whose decision is final. A sand quarry may be licensed only if it is unlikely to cause nuisance or damage to neighbours. No provision was found on communities in the countries where Singapore's sand is extracted.",
+   "provisions": [
+    {
+     "sid": "SGP-P05",
+     "pinpoint": "Section 9(3)",
+     "quote": "a notice requiring all persons having objections to the granting of such a lease to send in their objections in writing to the Minister before the expiration of 3 weeks from the date of the publication in the Gazette",
+     "point": "Gives the public 3 weeks to object to a proposed foreshore lease."
+    },
+    {
+     "sid": "SGP-P05",
+     "pinpoint": "Section 7(1)",
+     "quote": "There shall, subject to subsection (2), be no right to compensation in respect of any lands or of any interest therein which may be injuriously affected whether on account of loss of sea frontage",
+     "point": "Rules out compensation for land affected by reclamation works."
+    },
+    {
+     "sid": "SGP-P05",
+     "pinpoint": "Section 7(2)",
+     "quote": "Any person, whose property has been damaged by the execution of the works, may appeal to the Minister, whose decision shall be final.",
+     "point": "Gives owners of damaged property an appeal to the Minister."
+    },
+    {
+     "sid": "SGP-P01",
+     "pinpoint": "Section 8(a)",
+     "quote": "to cause any nuisance or damage to occupants of adjoining or neighbouring land or buildings;",
+     "point": "Bars a quarry licence likely to harm neighbours."
+    }
+   ],
+   "gaps": [
+    "Consultation on large reclamation projects (for example the planned Long Island) is not in the texts read.",
+    "Nothing found on livelihoods or grievance routes in source countries."
+   ]
+  },
+  "alternatives": {
+   "status": "documented",
+   "summary": "The BCA promotes recycled materials so as to depend less on imported construction materials. Its guide allows washed copper slag to replace up to 10% by mass of sand in structural concrete, and defines eco-concrete for non-structural work as concrete with at least 50% of its aggregate replaced by recycled material. A later BCA resource presents recycled concrete aggregate as an alternative to imported coarse aggregate. The National Environment Agency is developing NEWSand from incineration bottom ash and slag as a construction material. No national substitution targets were found.",
+   "provisions": [
+    {
+     "sid": "SGP-P13",
+     "pinpoint": "Sustainable Construction",
+     "quote": "Through sustainable construction, we can reduce both the impact on our limited landfill capacity and dependence on imported construction materials.",
+     "point": "Frames sustainable construction as a way to cut dependence on imported materials."
+    },
+    {
+     "sid": "SGP-P13",
+     "pinpoint": "Sustainable Construction",
+     "quote": "Ways to use less natural aggregates Recycling, upcycling and use of recycled materials",
+     "point": "Promotes recycled materials to reduce natural aggregate use."
+    },
+    {
+     "sid": "SGP-P12",
+     "pinpoint": "Washed Copper Slag, For Structural Works",
+     "quote": "Washed copper slag may be used to replace up to 10% by mass of sand in the production of structural grade concrete subject to the following:",
+     "point": "Allows washed copper slag to replace up to 10% of sand in structural concrete."
+    },
+    {
+     "sid": "SGP-P12",
+     "pinpoint": "Definition of terms",
+     "quote": "Eco-concrete is defined as concrete with at least 50% by mass of total aggregate content replaced by recycled materials, used for non-structural applications.",
+     "point": "Defines eco-concrete as having at least 50% recycled aggregate."
+    },
+    {
+     "sid": "SGP-P17",
+     "pinpoint": "Case Study 2",
+     "quote": "Provides an alternative to imported coarse aggregates.",
+     "point": "Presents recycled concrete aggregate as a substitute for imported coarse aggregate."
+    },
+    {
+     "sid": "SGP-P14",
+     "pinpoint": "Answer",
+     "quote": "The National Environment Agency (NEA) has been studying different ways to convert incineration bottom ash (IBA) into construction material, which we call NEWSand.",
+     "point": "Describes NEWSand made from incineration bottom ash."
+    },
+    {
+     "sid": "SGP-P14",
+     "pinpoint": "Answer",
+     "quote": "These efforts to create NEWSand, if successfully scaled up, will create a sustainable source of construction materials while helping to prolong the lifespan of Semakau Landfill.",
+     "point": "Presents NEWSand as a future substitute source of construction material."
+    }
+   ],
+   "gaps": [
+    "NEA's provisional environmental standards for NEWSand are on nea.gov.sg, which robots.txt closes to Claude-User; not read.",
+    "No national targets for sand substitution found."
+   ]
+  }
+ }
+}

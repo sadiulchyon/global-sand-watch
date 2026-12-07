@@ -1,0 +1,674 @@
+{
+ "schemaVersion": 1,
+ "country": "Senegal",
+ "watch": "senegal",
+ "scope": "National law. Read: Law No 2016-32 on the Mining Code and its implementing Decree No 2017-459 (both in one compilation published by the Embassy of Senegal in Belgium); Law No 2023-15 on the Environment Code (FAOLEX copy of Journal officiel No 7660) and its implementing Decree No 2025-227 (FAOLEX); the Cour des comptes audit of mining control and monitoring, 2019-2021 (vie-publique.sn); the Journal officiel tables of contents for No 7844 of 2025 (Keur Mory sand quarry) and No 6503 of 2009 (Mbeubeuss sea-sand quarry closure), whose scanned PDFs have no text layer; the 2005 Popenguine quarry ban (FAOLEX copy of the Journal officiel). Also read and found silent on sand: the Water Code (Law No 81-13, FAOLEX). Not read: the State domain code, a coastal law (none adopted found), river sand rules for the Senegal River and Casamance, court judgments. All texts are French; translations are machine-assisted.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "SEN-P01",
+   "title": "Law No 2016-32 of 8 November 2016 on the Mining Code",
+   "originalTitle": "Loi n° 2016-32 du 8 novembre 2016 portant Code Minier",
+   "issuer": "National Assembly of Senegal",
+   "docType": "Statute",
+   "number": "Loi n° 2016-32",
+   "jurisdiction": "National",
+   "date": "2016-11-08",
+   "dateKind": "promulgation",
+   "dateQuote": "Loi n° 2016-32 du 8 novembre 2016 portant Code Minier",
+   "status": "In force",
+   "url": "https://ambassadesenegal.be/wp-content/uploads/2022/04/code-minier.pdf",
+   "language": "French"
+  },
+  {
+   "sid": "SEN-P02",
+   "title": "Decree No 2017-459 of 20 March 2017 setting the implementing rules of Law No 2016-32 on the Mining Code",
+   "originalTitle": "Décret n° 2017-459 du 20 mars 2017 fixant les modalités d'application de la loi n° 2016-32 du 08 novembre 2016 portant Code Minier",
+   "issuer": "President of the Republic",
+   "docType": "Rules",
+   "number": "Décret n° 2017-459",
+   "jurisdiction": "National",
+   "date": "2017-03-20",
+   "dateKind": "signature",
+   "dateQuote": "DECRET N°2017-459 DU 20 MARS 2017",
+   "status": "In force",
+   "url": "https://ambassadesenegal.be/wp-content/uploads/2022/04/code-minier.pdf",
+   "language": "French"
+  },
+  {
+   "sid": "SEN-P03",
+   "title": "Law No 2023-15 of 2 August 2023 on the Environment Code",
+   "originalTitle": "Loi n° 2023-15 du 02 août 2023 portant Code de l'Environnement",
+   "issuer": "National Assembly of Senegal",
+   "docType": "Statute",
+   "number": "Loi n° 2023-15",
+   "jurisdiction": "National",
+   "date": "2023-08-02",
+   "dateKind": "promulgation (published in the Journal officiel No 7660 of 16 September 2023)",
+   "dateQuote": "Loi n° 2023-15 du 02 août 2023",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/sen220404.pdf",
+   "language": "French"
+  },
+  {
+   "sid": "SEN-P04",
+   "title": "Decree No 2025-227 of 31 January 2025 implementing certain provisions of Law No 2023-15 on the Environment Code",
+   "originalTitle": "Décret n° 2025-227 du 31 janvier 2025 portant application de certaines dispositions de la loi n° 2023-15 du 02 août 2023 portant Code de l'Environnement",
+   "issuer": "President of the Republic",
+   "docType": "Rules",
+   "number": "Décret n° 2025-227",
+   "jurisdiction": "National",
+   "date": "2025-01-31",
+   "dateKind": "signature",
+   "dateQuote": "Fait à Dakar, le 31 janvier 2025",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/Sen233184.pdf",
+   "language": "French"
+  },
+  {
+   "sid": "SEN-P05",
+   "title": "Audit of the procedures for controlling and monitoring mining operations, 2019-2021: final report",
+   "originalTitle": "Audit des procédures de contrôle et de suivi des opérations minières, gestions 2019-2021, rapport définitif",
+   "issuer": "Cour des comptes (Chambre des Affaires administratives)",
+   "docType": "Audit",
+   "jurisdiction": "National",
+   "date": "2023-11",
+   "dateKind": "month of the final report",
+   "dateQuote": "RAPPORT DEFINITIF NOVEMBRE 2023",
+   "status": "In force",
+   "url": "https://www.vie-publique.sn/docs/20b9d431-0050-4c92-9db4-15dd877c8aae/audit-controle-suivi-operations-minieres-senegal-2019-2021.pdf",
+   "language": "French"
+  },
+  {
+   "sid": "SEN-P06",
+   "title": "Journal officiel No 7844 of 23 August 2025: table of contents listing Ministerial Order No 019356 authorising a permanent public sand quarry at Keur Mory",
+   "originalTitle": "Journal Officiel n°7844 du 23 août 2025 (sommaire)",
+   "issuer": "Ministry of Energy, Petroleum and Mines (order); Journal officiel (vie-publique.sn listing)",
+   "docType": "Gazette notice",
+   "number": "Arrêté ministériel n° 019356",
+   "jurisdiction": "National",
+   "date": "2025-08-23",
+   "dateKind": "gazette publication",
+   "dateQuote": "Journal Officiel n°7844 du 23 août 2025",
+   "status": "In force",
+   "url": "https://www.vie-publique.sn/documents/5181/JO-7844-du-23-aout-2025",
+   "language": "French"
+  },
+  {
+   "sid": "SEN-P07",
+   "title": "Journal officiel No 6503 of 19 December 2009: table of contents listing Ministerial Order No 6305 MMITPME-DMG closing the public sea-sand quarry of Mbeubeuss (Malika)",
+   "originalTitle": "Journal Officiel n°6503 du 19 décembre 2009 (sommaire)",
+   "issuer": "Ministry of Mines, Industry, Agro-industry and SMEs (order); Journal officiel (vie-publique.sn listing)",
+   "docType": "Gazette notice",
+   "number": "Arrêté ministériel n° 6305 MMITPME-DMG",
+   "jurisdiction": "National",
+   "date": "2009-12-19",
+   "dateKind": "gazette publication",
+   "dateQuote": "Journal Officiel n°6503 du 19 décembre 2009",
+   "status": "Unknown",
+   "url": "https://www.vie-publique.sn/documents/2077/JO-6503-du-19-decembre-2009",
+   "language": "French"
+  },
+  {
+   "sid": "SEN-P08",
+   "title": "Ministerial Order No 3127 MEM-DMG of 27 June 2005 prohibiting quarrying in the Popenguine area",
+   "originalTitle": "Arrêté ministériel n° 3127 MEM-DMG en date du 27 juin 2005 portant interdiction d'exploiter une carrière dans le secteur de Popenguine",
+   "issuer": "Minister of Energy and Mines",
+   "docType": "Order",
+   "number": "Arrêté ministériel n° 3127 MEM-DMG",
+   "jurisdiction": "National",
+   "date": "2005-06-27",
+   "dateKind": "signature",
+   "dateQuote": "ARRETE MINISTERIEL n° 3127 MEM-DMG en date du 27 juin 2005",
+   "status": "Unknown",
+   "url": "https://faolex.fao.org/docs/pdf/sen139716.pdf",
+   "language": "French"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Sand is governed as a quarry substance under the Mining Code and its implementing decree. Mineral substances in the soil, subsoil, territorial waters and continental shelf belong to the State, and deposits are classed either as mine or quarry substances; the quarry class covers deposits of construction materials. The Code does not name sand, but gazetted orders under it authorise and close sand quarries by name, including a permanent public sand quarry and a public sea-sand quarry. The right to work quarry substances is acquired only through a quarry opening and operating authorisation. The Environment Code, which replaced the earlier environment code, bans sand extraction outside authorised zones and makes extraction on the coast, the shore and the seabed subject to authorisation by the environment minister. The Water Code read contains no provision on riverbed sand. Texts are in French; translations are machine-assisted.",
+   "provisions": [
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 3",
+     "quote": "Les substances minérales contenues dans le sol et le sous-sol du territoire, ses eaux territoriales et son plateau continental sont la propriété de l'Etat.",
+     "translation": "Mineral substances contained in the soil and subsoil of the territory, its territorial waters and its continental shelf are the property of the State. (Machine-assisted translation.)",
+     "point": "Vests ownership of mineral substances, onshore and offshore, in the State."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 4",
+     "quote": "Les gîtes de substances minérales ou fossiles sont classés, relativement à leur régime légal, en substances de carrières ou en substances de mines.",
+     "translation": "Deposits of mineral or fossil substances are classified, as to their legal regime, as quarry substances or mine substances. (Machine-assisted translation.)",
+     "point": "Splits minerals into a mine regime and a quarry regime."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 1(4)",
+     "quote": "carrière : gîtes de substances minérales ou fossiles soumis au régime des carrières, outre les tourbières, les gîtes de matériaux de construction, d'ornementation, d'empierrement et de viabilité",
+     "translation": "quarry: deposits of mineral or fossil substances subject to the quarry regime, besides peat bogs, deposits of construction, ornamental, metalling and road materials (Machine-assisted translation.)",
+     "point": "Places construction-material deposits in the quarry regime."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 7",
+     "quote": "le droit d'exploiter des substances de carrière qui ne peut être acquis qu'en vertu d'une autorisation d'ouverture et d'exploitation de carrière.",
+     "translation": "the right to work quarry substances, which can be acquired only by virtue of a quarry opening and operating authorisation. (Machine-assisted translation.)",
+     "point": "Makes a quarry authorisation the only route to extracting quarry substances."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 63",
+     "quote": "Nonobstant la situation juridique des terrains sur lesquels les substances minérales de carrière se trouvent, les carrières sont soumises aux dispositions du présent projet de Code.",
+     "translation": "Notwithstanding the legal status of the land on which quarry mineral substances are found, quarries are subject to the provisions of this Code. (Machine-assisted translation.)",
+     "point": "Applies the quarry regime whoever owns the land."
+    },
+    {
+     "sid": "SEN-P06",
+     "pinpoint": "Sommaire, Ministry of Energy, Petroleum and Mines",
+     "quote": "portant autorisation d'ouverture et d'exploitation d'une carrière publique permanente de sable sur une superficie de 62 ha à Keur Mory dans la Commune de Thiénaba",
+     "translation": "authorising the opening and operation of a permanent public sand quarry over an area of 62 ha at Keur Mory in the Commune of Thiénaba (Machine-assisted translation.)",
+     "point": "Shows sand quarries being authorised as public quarries under the Mining Code."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 255",
+     "quote": "La présente loi abroge et remplace la loi n° 2001-01 du 15 janvier 2001 portant Code de l'Environnement.",
+     "translation": "This law repeals and replaces Law No 2001-01 of 15 January 2001 on the Environment Code. (Machine-assisted translation.)",
+     "point": "Replaces the earlier environment code."
+    }
+   ],
+   "gaps": [
+    "No text that names sand among quarry substances was found in the Mining Code or the decree; sand is covered through the construction-materials class and through named quarry orders.",
+    "The Water Code (Law No 81-13) was read on FAOLEX and has no provision on extraction from riverbeds; the State domain code (public maritime domain) was not read.",
+    "A coastal law (loi littoral) has been discussed for years; no adopted text was found."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "The mines minister grants permanent quarry authorisations (public or private) by order, and the mines administration grants temporary ones. Quarries are temporary if worked for no more than one year and permanent beyond that; they may be opened on public or private land. A public quarry, open to the public, is authorised for up to five years, renewable, after consulting the administrative authorities and the local authorities concerned. A private quarry may be granted to any legal person for up to five years, renewable, with a signed specifications document (cahier des charges) annexed. A temporary authorisation fixes the substance, the period and the quantity to be extracted, and the royalties due; it may be renewed once for one year and cannot be transferred. Applications for permanent private quarries must include a surveyed perimeter plan, a technical note on the deposit and an environmental protection and site rehabilitation programme. Removing material from a public quarry requires prior payment of a royalty and an extraction voucher. No auction or electronic permit system was found.",
+   "provisions": [
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 63",
+     "quote": "Les autorisations d'ouverture et d'exploitation de carrière privée ou publique permanentes sont délivrées par le Ministre chargé des Mines.",
+     "translation": "Permanent private or public quarry opening and operating authorisations are issued by the Minister in charge of Mines. (Machine-assisted translation.)",
+     "point": "Gives the mines minister power over permanent quarries."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 63",
+     "quote": "Les autorisations d'ouverture et d'exploitation de carrière privée ou publique temporaires sont délivrées par l'administration des mines.",
+     "translation": "Temporary private or public quarry opening and operating authorisations are issued by the mines administration. (Machine-assisted translation.)",
+     "point": "Gives the mines administration power over temporary quarries."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 64",
+     "quote": "temporaires si la durée de l’exploitation ne dépasse pas un (1) an, ou permanentes lorsque la durée d’exploitation dépasse un (1) an.",
+     "translation": "temporary if the duration of working does not exceed one (1) year, or permanent when the duration of working exceeds one (1) year. (Machine-assisted translation.)",
+     "point": "Defines temporary and permanent quarries by a one-year threshold."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 65",
+     "quote": "L'autorisation d'exploitation de carrière publique est valable pour une durée n'excédant pas cinq (5) ans, renouvelable.",
+     "translation": "The public quarry operating authorisation is valid for a period not exceeding five (5) years, renewable. (Machine-assisted translation.)",
+     "point": "Limits public quarry authorisations to five years, renewable."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 67",
+     "quote": "Le Ministre chargé des Mines peut autoriser, par arrêté, l'ouverture et l'exploitation d'une carrière privée à toute personne morale.",
+     "translation": "The Minister in charge of Mines may authorise, by order, the opening and operation of a private quarry by any legal person. (Machine-assisted translation.)",
+     "point": "Allows private quarries for legal persons by ministerial order."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 67",
+     "quote": "L'autorisation temporaire précise la substance minérale et la durée pendant laquelle le prélèvement est autorisé, fixe la quantité de matériaux à extraire, les redevances à régler",
+     "translation": "The temporary authorisation specifies the mineral substance and the period during which extraction is authorised, fixes the quantity of materials to be extracted, the royalties to be paid (Machine-assisted translation.)",
+     "point": "Requires temporary authorisations to fix the substance, period and quantity."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 68",
+     "quote": "L'autorisation d'ouverture et d'exploitation de carrière privée temporaire peut être renouvelée une seule fois, pour une période d'un (1) an.",
+     "translation": "The temporary private quarry opening and operating authorisation may be renewed only once, for a period of one (1) year. (Machine-assisted translation.)",
+     "point": "Caps temporary private quarries at one renewal."
+    },
+    {
+     "sid": "SEN-P02",
+     "pinpoint": "Article 65",
+     "quote": "un plan de délimitation du périmètre de la carrière privée permanente sollicitée à l'échelle du 1/5000 ou 1/1000, dressé par un géomètre agréé",
+     "translation": "a plan delimiting the perimeter of the permanent private quarry applied for at a scale of 1/5000 or 1/1000, drawn up by a licensed surveyor (Machine-assisted translation.)",
+     "point": "Requires a surveyed perimeter plan with permanent private quarry applications."
+    },
+    {
+     "sid": "SEN-P02",
+     "pinpoint": "Article 63",
+     "quote": "sont soumis au paiement préalable d'une redevance minière. L'Administration des mines compétente délivre un bon d'extraction tiré d'un carnet à souches paraphé.",
+     "translation": "are subject to prior payment of a mining royalty. The competent mines administration issues an extraction voucher taken from an initialled counterfoil book. (Machine-assisted translation.)",
+     "point": "Requires prepayment and an extraction voucher to remove material from a public quarry."
+    }
+   ],
+   "gaps": [
+    "No auction, tender or online permit or transit-pass system was found in the texts read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "The Environment Code prohibits any sand extraction in non-authorised zones and makes any extraction of materials on the coast, the shore and its dependencies, at sea or on the seabed subject to prior authorisation by the environment minister. The mines minister may set protection zones by order in which extraction is banned, to protect buildings, roads, engineering works and wherever the general interest requires. Orders under the mining codes have closed named quarries, including a public sea-sand quarry at Mbeubeuss (Malika) and all quarries at Popenguine. Temporary authorisations fix the quantity of material to be extracted. No numeric limits on depth, distance from banks or structures, seasonal bans or equipment rules for sand were found.",
+   "provisions": [
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 174",
+     "quote": "toute extraction de sable dans les zones non autorisées",
+     "translation": "any extraction of sand in non-authorised zones [is prohibited] (Machine-assisted translation.)",
+     "point": "Bans sand extraction outside authorised zones."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 220",
+     "quote": "ayant entrepris une activité d'extraction de matériaux sur le littoral, le rivage et ses dépendances, en mer ou dans les fonds marins sans autorisation préalable du Ministre chargé de l'Environnement.",
+     "translation": "having undertaken an activity of extracting materials on the coast, the shore and its dependencies, at sea or on the seabed without prior authorisation from the Minister in charge of the Environment. (Machine-assisted translation.)",
+     "point": "Makes coastal and seabed extraction subject to prior authorisation by the environment minister."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 106",
+     "quote": "Des zones de protection peuvent être établies par arrêté du Ministre chargé des Mines, à l'intérieur desquelles la prospection, la recherche et l'exploitation minière de substances minérales sont interdites.",
+     "translation": "Protection zones may be established by order of the Minister in charge of Mines, within which prospecting, exploration and mining of mineral substances are prohibited. (Machine-assisted translation.)",
+     "point": "Allows the mines minister to declare no-extraction zones."
+    },
+    {
+     "sid": "SEN-P07",
+     "pinpoint": "Sommaire, 8 June order",
+     "quote": "ordonnant la fermeture de la carrière publique de sable de mer de Mbeubeuss (Malika)",
+     "translation": "ordering the closure of the public sea-sand quarry of Mbeubeuss (Malika) (Machine-assisted translation.)",
+     "point": "Closed a coastal public sea-sand quarry by ministerial order."
+    },
+    {
+     "sid": "SEN-P08",
+     "pinpoint": "Article premier",
+     "quote": "il est formellement interdit d'exploiter une carrière sur le site de Popenguine.",
+     "translation": "it is formally prohibited to operate a quarry on the site of Popenguine. (Machine-assisted translation.)",
+     "point": "Banned quarrying at a coastal site under the earlier Mining Code."
+    },
+    {
+     "sid": "SEN-P08",
+     "pinpoint": "Article 2",
+     "quote": "Toutes les exploitations de carrières sises à Popenguine seront fermées et transférées sur un autre site.",
+     "translation": "All quarry operations located in Popenguine shall be closed and moved to another site. (Machine-assisted translation.)",
+     "point": "Ordered existing quarries at the site closed and relocated."
+    }
+   ],
+   "gaps": [
+    "No general ban on beach or dune sand extraction was found as a separate text; the 2009 Mbeubeuss closure order was read only from the gazette table of contents (the gazette PDF is a scan without a text layer). Whether the 2005 and 2009 orders are still in force is not known.",
+    "No rules on depth, distance from banks, bridges or dykes, seasonal bans or dredging equipment were found; rules for river sand (Senegal River at Saint-Louis, Casamance) were not found.",
+    "The site jo.gouv.sn (Journal officiel) did not respond, so orders not listed elsewhere could not be read."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Every applicant for a quarry opening and operating authorisation must carry out an environmental impact study at its own cost before starting work, under the Mining Code, and an environmental assessment under the Environment Code, whose validated report includes a rehabilitation and closure plan; the holder must have an environmental compliance certificate before quarrying begins. Environmental assessment must come before any authorisation, and public participation is a condition of its validity. The implementing decree lists extractive activities among projects needing a full environmental and social impact study, and lists extraction of aggregates, naming sand and gravel, among projects needing an initial environmental analysis. The Cour des comptes found that the mining texts exempt public quarries and temporary private quarries from impact study, unlike the Environment Code, and recommended harmonising the two codes. No sediment-budget or replenishment study requirement was found.",
+   "provisions": [
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 102",
+     "quote": "Tout demandeur de permis d'exploitation minière, d'autorisation d'ouverture et d'exploitation de carrière ou d'autorisation d'exploitation de petite mine doit, préalablement au démarrage de ses activités, réaliser, à ses frais, une étude d'impact sur l'environnement",
+     "translation": "Every applicant for a mining permit, a quarry opening and operating authorisation or a small-mine authorisation must, before starting its activities, carry out at its own cost an environmental impact study (Machine-assisted translation.)",
+     "point": "Requires an impact study before quarrying starts."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 175",
+     "quote": "d'ouverture et d'exploitation de carrières, disposer d'un certificat de conformité environnementale.",
+     "translation": "of opening and operating quarries, hold an environmental compliance certificate. (Machine-assisted translation.)",
+     "point": "Requires an environmental compliance certificate before quarry works."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 27",
+     "quote": "L'évaluation environnementale est une étape préalable et obligatoirement réalisée avant toutes procédures d'autorisation, d'approbation et d'octroi de tout permis.",
+     "translation": "Environmental assessment is a prior step, compulsorily carried out before any authorisation, approval or permit-granting procedure. (Machine-assisted translation.)",
+     "point": "Puts assessment before any permit."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 24",
+     "quote": "La participation du public est une partie intégrante du processus de l'évaluation environnementale.",
+     "translation": "Public participation is an integral part of the environmental assessment process. (Machine-assisted translation.)",
+     "point": "Makes public participation part of assessment."
+    },
+    {
+     "sid": "SEN-P04",
+     "pinpoint": "Annexe II, item 14",
+     "quote": "l'extraction et le traitement de minéraux non métalliques ou producteurs d'énergie et extraction d'agrégats (marbre, sable, graviers, schistes, sel, potasse et phosphate)",
+     "translation": "the extraction and processing of non-metallic or energy-producing minerals and extraction of aggregates (marble, sand, gravel, schists, salt, potash and phosphate) (Machine-assisted translation.)",
+     "point": "Lists sand and gravel extraction among projects needing an initial environmental analysis."
+    },
+    {
+     "sid": "SEN-P04",
+     "pinpoint": "Annexe I (list of projects for which an environmental and social impact study is compulsory), items 5-7",
+     "quote": "S. les activités industrielles ; 6. les activités extractives ; 7. la production ou l'extension d'énergie hydroélectrique et thermale",
+     "translation": "5. industrial activities; 6. extractive activities; 7. production or extension of hydroelectric and thermal energy (Machine-assisted translation.)",
+     "point": "Lists extractive activities among projects needing a full environmental and social impact study."
+    },
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Section 1.2.1",
+     "quote": "Le Code minier exonère de l'EIE les exploitations minières semi-mécanisées, les carrières publiques et les carrières privées temporaires alors que le Code de l'environnement la rend obligatoire",
+     "translation": "The Mining Code exempts semi-mechanised mining, public quarries and temporary private quarries from the EIA, whereas the Environment Code makes it compulsory (Machine-assisted translation.)",
+     "point": "Records an audit finding that some quarry types escape impact study."
+    }
+   ],
+   "gaps": [
+    "No requirement for sediment-budget, replenishment or district survey studies was found.",
+    "The decree does not say how the full-study list (extractive activities) and the initial-analysis list (aggregates including sand) are reconciled for a given sand quarry; the arrêtés on assessment procedures were not read."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "Sworn agents of the mines administration have free access to quarry works to check safety and technical conditions, and the administration may have holders audited, including by an independent firm. At public quarries, agents at the entrance collect extraction vouchers and keep a register of the quarry, voucher number, truck number and driver, nature and volume of material, and time of passage. The quarry rehabilitation plan must be audited at least every two years. The Cour des comptes found that quarry tally clerks record truck loads with rudimentary means such as notebooks, that sand and other quarry substances are checked mainly on paper with no on-site weighing, and that reconciling declared output with weighbridge data revealed large under-declaration at the Keur Mory quarry. Mining statistics are published by the mines ministry; no GPS, drone or satellite monitoring of sand extraction was found in the texts.",
+   "provisions": [
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 110",
+     "quote": "Les agents assermentés de l'administration des mines dûment mandatés ont libre accès à tous travaux de prospection, de recherche ou d'exploitation effectués en vertu des dispositions du présent Code",
+     "translation": "Duly mandated sworn agents of the mines administration have free access to all prospecting, exploration or mining works carried out under this Code (Machine-assisted translation.)",
+     "point": "Gives inspectors free access to quarries."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 111",
+     "quote": "celle-ci est habilitée à faire auditer, y compris par un cabinet indépendant, les comptes, installations, infrastructures, systèmes et procédés de tout titulaire de titre minier.",
+     "translation": "it is empowered to have audited, including by an independent firm, the accounts, installations, infrastructure, systems and processes of any holder of a mining title. (Machine-assisted translation.)",
+     "point": "Allows audits of title holders."
+    },
+    {
+     "sid": "SEN-P02",
+     "pinpoint": "Article 63",
+     "quote": "le numéro du camion et l'identité du conducteur ; - la nature et le volume de matériaux extraits ; - la date et l'heure de passage du chargement au point de contrôle.",
+     "translation": "the truck number and the identity of the driver; the nature and volume of materials extracted; the date and time the load passed the checkpoint. (Machine-assisted translation.)",
+     "point": "Requires a checkpoint register of each truck load at public quarries."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 176",
+     "quote": "Ce plan est audité, au moins, tous les deux ans.",
+     "translation": "This plan is audited at least every two years. (Machine-assisted translation.)",
+     "point": "Requires audit of the rehabilitation plan."
+    },
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Section on staff",
+     "quote": "les pointeurs de carrières sont préposés à relever les chargements des camions avec des moyens rudimentaires sources d’imprécision dans l’estimation des productions.",
+     "translation": "quarry tally clerks are assigned to record truck loads with rudimentary means that cause inaccuracy in estimating output. (Machine-assisted translation.)",
+     "point": "Finds that load recording at quarries is imprecise."
+    },
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Section on non-metallic substances",
+     "quote": "Ces substances minérales sont principalement contrôlées sur pièces, ce qui peut engendrer des risques de sous-évaluation ou de fausses déclarations de la part des exploitants.",
+     "translation": "These mineral substances are mainly checked on paper, which may create risks of under-valuation or false declarations by operators. (Machine-assisted translation.)",
+     "point": "Finds that quarry output is checked mainly on paper."
+    },
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Section on non-metallic substances",
+     "quote": "il n'existe pas un dispositif de pesage sur site afin d'évaluer les quantités de minerai réellement extraites.",
+     "translation": "there is no on-site weighing system to assess the quantities of ore actually extracted. (Machine-assisted translation.)",
+     "point": "Finds no on-site weighing."
+    },
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Table 2",
+     "quote": "2019 Carrière Keur Mory 34 820 m3 304 936m3 270 116 m3 81 034 800 FCFA",
+     "translation": "2019, Keur Mory quarry: 34,820 m3 declared, 304,936 m3 recorded at the weighbridge, gap 270,116 m3, corrected royalty 81,034,800 FCFA (Machine-assisted translation.)",
+     "point": "Shows weighbridge data exposing under-declaration at a sand quarry."
+    }
+   ],
+   "gaps": [
+    "No GPS, CCTV, drone or satellite monitoring requirement for sand was found; the audit says tally clerks lack training to use drones and GPS.",
+    "Whether production data by quarry are published was not checked beyond the audit."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Illegal extraction is a criminal offence. Anyone who works a quarry without authorisation faces 1 to 5 years in prison and a fine of 5.000.000 to 125.000.000 CFA francs, and illegally extracted substances are seized and confiscated. Transporting mineral substances without authorisation is punished by 2 months to 1 year and a fine of 1.000.000 to 10.000.000 CFA francs, or either penalty. Courts may also confiscate vehicles and equipment used in the offence and ban the offender from the activity for up to 5 years; companies face fines of up to five times the amount for individuals and closure. Under the Environment Code, extracting materials on the coast, shore or seabed without the environment minister's authorisation is punished by 45 days to 1 year in prison and a fine of 1.000.000 to 5.000.000 CFA francs, and the vehicle used is impounded and auctioned after 3 months unless returned on payment of storage fees.",
+   "provisions": [
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 127",
+     "quote": "Est puni d'un emprisonnement d'un (1) an au moins et de cinq (5) ans au plus et d'une amende de cinq millions (5.000 .000) de francs CFA à cent vingt-cinq millions (125.000.000) de francs CFA",
+     "translation": "Is punished by imprisonment of at least one (1) year and at most five (5) years and a fine of five million (5,000,000) CFA francs to one hundred and twenty-five million (125,000,000) CFA francs (Machine-assisted translation.)",
+     "point": "Sets prison and fines for unauthorised mining or quarrying."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 127",
+     "quote": "quiconque se livre, sans autorisation, à des travaux de recherche ou d'exploitation de mine ou de carrière en violation du présent projet de Code.",
+     "translation": "anyone who, without authorisation, engages in exploration or mining or quarrying works in breach of this Code. (Machine-assisted translation.)",
+     "point": "Defines the offence of unauthorised quarrying."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 132",
+     "quote": "Est puni d'un emprisonnement de deux (2) mois et d'un (1) an au plus et d'une amende d'un million (1.000.000) de francs CFA au moins à dix millions (10.000.000) de francs CFA au plus",
+     "translation": "Is punished by imprisonment of two (2) months and at most one (1) year and a fine of at least one million (1,000,000) CFA francs to at most ten million (10,000,000) CFA francs (Machine-assisted translation.)",
+     "point": "Sets penalties for unauthorised transport of mineral substances."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 137",
+     "quote": "la confiscation des moyens de transport, des choses ou objets qui ont servi à commettre ou étaient destinés à commettre l'infraction",
+     "translation": "confiscation of the means of transport, things or objects used or intended to commit the offence (Machine-assisted translation.)",
+     "point": "Allows confiscation of trucks and equipment."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 137",
+     "quote": "l'interdiction, pendant une durée qui ne peut excéder cinq (5) ans, d'exercer l'activité professionnelle",
+     "translation": "a ban, for a period not exceeding five (5) years, on carrying on the professional activity (Machine-assisted translation.)",
+     "point": "Allows a ban of up to five years from the activity."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 138",
+     "quote": "l'amende dont le taux maximum est égal au quintuple de celui prévu pour les personnes physiques par la loi qui réprime l'infraction",
+     "translation": "a fine whose maximum is five times that provided for natural persons by the law punishing the offence (Machine-assisted translation.)",
+     "point": "Raises company fines to five times the individual maximum."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 220",
+     "quote": "Est punie d'un emprisonnement de quarantecinq (45)jours à un (01) an et d'une amende d'un million (1.000.000) à cinq (05) millions (5.000.000) de francs CFA",
+     "translation": "Is punished by imprisonment of forty-five (45) days to one (01) year and a fine of one million (1,000,000) to five (05) million (5,000,000) CFA francs (Machine-assisted translation.)",
+     "point": "Sets penalties for unauthorised coastal and seabed extraction."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 220",
+     "quote": "le moyen de transport utilisé est mis en fourrière et vendu aux enchères au terme trois (03) mois de confiscation",
+     "translation": "the means of transport used is impounded and sold at auction after three (03) months of confiscation (Machine-assisted translation.)",
+     "point": "Provides for impounding and auction of vehicles."
+    }
+   ],
+   "gaps": [
+    "How often these penalties are imposed in sand cases is not known from the texts."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The Cour des comptes found that illegal and clandestine operations escape the declaration duty, especially sand extraction in Dakar, in the casuarina belt at Guédiawaye and on the Malika corniche, and that despite interventions by the regional mines service with the gendarmerie the mines administration has not stopped the trade. Weighbridge checks corrected royalties at the Keur Mory sand quarry. Gazetted orders have closed a public sea-sand quarry at Malika and all quarries at Popenguine. Archive press records report gendarmerie arrests for clandestine sea-sand extraction, audits and closures of quarries with expired permits around Dakar, a grace period for unlicensed quarries in the north, a regional suspension of sand quarries in Kolda, the closure of two sea-sand quarries in the casuarina belt, and a presidential instruction to end fraudulent sea and dune sand extraction.",
+   "provisions": [
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Section on non-metallic substances",
+     "quote": "Il concerne plus particulièrement l’extraction de sable à Dakar, le phénomène a été observé dans la bande des filaos à Guédiawaye ainsi que sur la corniche de Malika",
+     "translation": "It concerns more particularly sand extraction in Dakar; the phenomenon was observed in the casuarina belt at Guédiawaye and on the Malika corniche (Machine-assisted translation.)",
+     "point": "Records illegal coastal sand extraction around Dakar."
+    },
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Section on non-metallic substances",
+     "quote": "Malgré les interventions du SRMG de Dakar en collaboration avec la Gendarmerie, l’administration minière n’arrive toujours pas à enrayer ce trafic dévastateur et destructeur de l’environnement.",
+     "translation": "Despite interventions by the Dakar regional mines service with the Gendarmerie, the mining administration still cannot stop this devastating and environmentally destructive trade. (Machine-assisted translation.)",
+     "point": "Finds enforcement against illegal sand extraction ineffective."
+    },
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Section 1.2.2",
+     "quote": "Grâce à ce concours, elle a pu déceler des écarts et corriger par ricochet, les redevances que devaient les assujettis.",
+     "translation": "Thanks to this assistance, it was able to detect discrepancies and consequently correct the royalties owed by those liable. (Machine-assisted translation.)",
+     "point": "Shows royalty corrections from weighbridge checks."
+    }
+   ],
+   "records": [
+    "senegal:SEN-008",
+    "senegal:SEN-005",
+    "senegal:SEN-035",
+    "senegal:SEN-038",
+    "senegal:SEN-007",
+    "senegal:SEN-003",
+    "senegal:SEN-028",
+    "senegal:SEN-017",
+    "senegal:SEN-012",
+    "senegal:SEN-037"
+   ],
+   "gaps": [
+    "No court judgments on sand extraction were found.",
+    "Details of the 2025 quarry audit and closures by the mines directorate come from press records, not from an official report read here."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Quarry authorisations carry one-off entry fees of 2 500 000 FCFA for a permanent quarry and 1 000 000 FCFA for a temporary one, and permanent quarries pay an annual surface fee of 50 000 FCFA per hectare. The mining royalty, which cannot be waived, is 4% of market value for crushed quarry substances; for uncrushed or collected quarry substances it is a volume charge of 500 F/m3 for hard materials and 300F/m3 for loose materials such as sand. Of mining revenues, 20% go to a support and equalisation fund for local authorities and 20% to a mining sector support fund. The Cour des comptes reports royalties from quarries rising from 2 464 641 998 FCFA to 3 161 430 121 FCFA over the three audited years. No export ban, quota or import rule for sand was found.",
+   "provisions": [
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 74",
+     "quote": "Autorisation d'exploitation de carrière permanente 2 500 000 FCFA Autorisation d'exploitation de carrière temporaire 1 000 000 FCFA",
+     "translation": "Permanent quarry operating authorisation 2,500,000 FCFA; temporary quarry operating authorisation 1,000,000 FCFA (Machine-assisted translation.)",
+     "point": "Sets entry fees for quarry authorisations."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 75(d)",
+     "quote": "Autorisation d'exploitation de carrière permanente : 50 000 FCFA/",
+     "translation": "Permanent quarry operating authorisation: 50,000 FCFA/[ha/year] (Machine-assisted translation.)",
+     "point": "Sets the annual surface fee for permanent quarries (per hectare per year, as the article continues)."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 77",
+     "quote": "Substances de carrière - Substances de carrière concassées 4% de la valeur marchande du produit concassé.",
+     "translation": "Quarry substances - crushed quarry substances: 4% of the market value of the crushed product. (Machine-assisted translation.)",
+     "point": "Sets the royalty for crushed quarry material."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 77",
+     "quote": "une redevance proportionnelle au volume de substances extraites ou ramassées fixée comme suit : - 500 F/m3 pour les matériaux durs, - 300F/m3 pour les matériaux meubles",
+     "translation": "a royalty proportional to the volume of substances extracted or collected, set as follows: 500 F/m3 for hard materials, 300 F/m3 for loose materials (Machine-assisted translation.)",
+     "point": "Sets volume royalties for uncrushed quarry material, including loose material such as sand."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 77",
+     "quote": "La redevance minière visée au présent article ne peut faire l'objet d'aucune exonération",
+     "translation": "The mining royalty referred to in this article may not be the subject of any exemption (Machine-assisted translation.)",
+     "point": "Bars royalty exemptions."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 113",
+     "quote": "Vingt pour cent (20%) des recettes provenant des opérations minières sont versés dans un Fonds d’appui et de péréquation destiné aux collectivités locales.",
+     "translation": "Twenty percent (20%) of revenue from mining operations is paid into a support and equalisation fund for local authorities. (Machine-assisted translation.)",
+     "point": "Shares mining revenue with local authorities."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 114",
+     "quote": "Vingt pour cent (20%) des recettes provenant des opérations minières sont affectés à un Fonds d’appui au secteur minier",
+     "translation": "Twenty percent (20%) of revenue from mining operations is allocated to a mining sector support fund (Machine-assisted translation.)",
+     "point": "Earmarks revenue for the mining administration."
+    },
+    {
+     "sid": "SEN-P05",
+     "pinpoint": "Table 17",
+     "quote": "Redevances issues des carrières 2 464 641 998 2 906 718 185 3 161 430 121 28% 9%",
+     "translation": "Royalties from quarries: 2,464,641,998 (2019), 2,906,718,185 (2020), 3,161,430,121 (2021) FCFA; overall growth 28%, average annual 9% (Machine-assisted translation.)",
+     "point": "Reports quarry royalty revenue."
+    }
+   ],
+   "gaps": [
+    "No export ban, quota or import rule for sand was found.",
+    "The reference price index for quarry products foreseen in Article 77 was not read."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Public quarry authorisations are granted after consulting the competent administrative authorities and the opinion of the local authorities concerned, and temporary private quarry applications go to the commune or communes concerned for their opinion. Holders of mining titles must pay into a local development support fund, set at 0,5% of annual turnover in the operating phase, for actions defined in a local development plan prepared in consultation with the population. Holders must compensate any person for material damage. Public participation is a condition of validity of environmental assessment. No programme for manual sand diggers or cart haulers and no dedicated grievance route was found.",
+   "provisions": [
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 65",
+     "quote": "après consultation des autorités administratives compétentes et après avis des collectivités locales concernées.",
+     "translation": "after consulting the competent administrative authorities and after the opinion of the local authorities concerned. (Machine-assisted translation.)",
+     "point": "Requires local authority consultation before public quarries are authorised."
+    },
+    {
+     "sid": "SEN-P02",
+     "pinpoint": "Article 72",
+     "quote": "privée temporaire est soumise à l'avis du l'Administration des mines compétente et à la commune ou les communes concernées.",
+     "translation": "temporary private [quarry application] is submitted for the opinion of the competent mines administration and the commune or communes concerned. (Machine-assisted translation.)",
+     "point": "Gives communes a say on temporary private quarries."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 115",
+     "quote": "le montant annuel de ces engagements financiers est de zéro virgule cinq pour cent (0,5%) du chiffre d’affaires hors taxe annuel.",
+     "translation": "the annual amount of these financial commitments is zero point five percent (0.5%) of annual turnover excluding tax. (Machine-assisted translation.)",
+     "point": "Sets the contribution to the local development fund."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 115",
+     "quote": "en concertation avec les populations et les autorités administratives et locales.",
+     "translation": "in consultation with the populations and the administrative and local authorities. (Machine-assisted translation.)",
+     "point": "Requires consultation on the local development plan."
+    },
+    {
+     "sid": "SEN-P01",
+     "pinpoint": "Article 101",
+     "quote": "Le titulaire de titre minier est tenu d'indemniser l'Etat ou toute personne physique ou morale pour les dommages et préjudices matériels causés.",
+     "translation": "The holder of a mining title must compensate the State or any natural or legal person for material damage caused. (Machine-assisted translation.)",
+     "point": "Requires compensation for damage."
+    },
+    {
+     "sid": "SEN-P03",
+     "pinpoint": "Article 24",
+     "quote": "Elle constitue une condition de validité de la procédure d'évaluation environnementale.",
+     "translation": "It constitutes a condition of validity of the environmental assessment procedure. (Machine-assisted translation.)",
+     "point": "Makes public participation a validity condition."
+    }
+   ],
+   "gaps": [
+    "Whether the local development fund applies to quarry authorisations as well as mining titles in practice is not stated in the texts read.",
+    "No provision for manual sand extractors, cart haulers or a grievance mechanism was found."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No policy on manufactured sand, recycled aggregates, dredged sand or other substitutes was found or read. The Mining Code subjects the reuse of quarry waste and tailings to authorisation (Article 72), which is not a substitution policy."
+   ]
+  }
+ }
+}

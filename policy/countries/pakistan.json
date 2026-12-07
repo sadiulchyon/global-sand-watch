@@ -1,0 +1,726 @@
+{
+ "schemaVersion": 1,
+ "country": "Pakistan",
+ "watch": "pakistan",
+ "scope": "Federal frame and two provinces (Punjab, Khyber Pakhtunkhwa), with one Sindh High Court order. Minerals other than mineral oil, natural gas (and nuclear materials) are a provincial subject. Read: the Constitution (National Assembly edition as modified up to 28 February 2012); the Khyber Pakhtunkhwa Mines and Minerals Act 2017, consolidated on KP Code with amendments up to Act XVIII of 2025; the Khyber Pakhtunkhwa Environmental Protection Act 2014 (KP Code); the Punjab Mining Concession Rules 2002 as compiled by the Mines and Minerals Department, amended up to January 2023; the Punjab Mineral Policy 2018; the Punjab Environmental Protection Act 1997 as amended up to 2017; an EPA Punjab letter of 3 October 2025 on Schedule I amendments; and Ali Sher v Province of Sindh (Sindh High Court, 2019). English is the official language of all texts. Not read: the Punjab Mines and Minerals Act 2025 (reported passed; punjabcode.punjab.gov.pk timed out), the Punjab IEE/EIA review regulations 2022 (scanned image), Punjab royalty and penalty notifications (scanned), the KP minor mineral and river bed rules (no official copy found), Sindh laws (sindhlaws.gov.pk unreachable), the Supreme Court judgment in C.P. 55 of 2020 (403; database copy closed by robots.txt), Balochistan and the territories.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "PAK-P01",
+   "title": "Constitution of the Islamic Republic of Pakistan (as modified up to 28 February 2012)",
+   "issuer": "National Assembly of Pakistan",
+   "docType": "Statute",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2012-02-28",
+   "dateKind": "date of the consolidated text",
+   "dateQuote": "As modified upto the 28th February, 2012",
+   "status": "In force",
+   "url": "https://na.gov.pk/uploads/documents/1333523681_951.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "PAK-P02",
+   "title": "Khyber Pakhtunkhwa Mines and Minerals Act, 2017 (formerly Minerals Sector Governance Act), consolidated text with amendments up to Act No. XVIII of 2025",
+   "issuer": "Provincial Assembly of Khyber Pakhtunkhwa (consolidated by the Law and Parliamentary Affairs Department, KP Code)",
+   "docType": "Statute",
+   "number": "Khyber Pakhtunkhwa Act No. XXXVI of 2017",
+   "jurisdiction": "Khyber Pakhtunkhwa",
+   "date": "2017-11-15",
+   "dateKind": "first publication in the Gazette",
+   "dateQuote": "dated the 15th November, 2017",
+   "status": "In force",
+   "url": "https://kpcode.kp.gov.pk/uploads/THE_KHYBER_PAKHTUNKHWA_MINES_AND_MINERALS_ACT_2017.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "PAK-P03",
+   "title": "Khyber Pakhtunkhwa Environmental Protection Act, 2014",
+   "issuer": "Provincial Assembly of Khyber Pakhtunkhwa",
+   "docType": "Statute",
+   "number": "Khyber Pakhtunkhwa Act No. XXXVIII of 2014",
+   "jurisdiction": "Khyber Pakhtunkhwa",
+   "date": "2014-12-11",
+   "dateKind": "first publication in the Gazette",
+   "dateQuote": "dated the 11th December, 2014",
+   "status": "In force",
+   "url": "https://kpcode.kp.gov.pk/uploads/THE_KHYBER_PAKHTUNKHWA_ENVIRONMENTAL_PROTECTION_ACT_2014.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "PAK-P04",
+   "title": "Punjab Mining Concession Rules, 2002 (departmental compilation, amended up to January 2023)",
+   "issuer": "Mines and Minerals Department, Government of the Punjab",
+   "docType": "Rules",
+   "number": null,
+   "jurisdiction": "Punjab",
+   "date": "2023-01",
+   "dateKind": "date of the consolidated text",
+   "dateQuote": "AMENDED UP TO JANUARY 2023",
+   "status": "Amended",
+   "url": "https://mnm.punjab.gov.pk/system/files/PMCR_2002.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "PAK-P05",
+   "title": "Punjab Mineral Policy, 2018",
+   "issuer": "Mines and Minerals Department, Government of the Punjab",
+   "docType": "Guideline",
+   "number": null,
+   "jurisdiction": "Punjab",
+   "date": "2018",
+   "dateKind": "year in title",
+   "dateQuote": "Punjab Mineral Policy, 2018",
+   "status": "Unknown",
+   "url": "https://mnm.punjab.gov.pk/system/files/PunjabMineral-Policy2018_0.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "PAK-P06",
+   "title": "Punjab Environmental Protection Act, 1997 (consolidated text with amendments up to 2017)",
+   "issuer": "Provincial Assembly of the Punjab (consolidated text published by the Environment Protection and Climate Change Department)",
+   "docType": "Statute",
+   "number": "XXXIV of 1997",
+   "jurisdiction": "Punjab",
+   "date": "2017-11-08",
+   "dateKind": "publication of the latest amendment included in the text",
+   "dateQuote": "Punjab Gazette (Extraordinary), dated: 08 November 2017",
+   "status": "Amended",
+   "url": "https://epd.punjab.gov.pk/system/files/Punjab%20Environmental%20Protection%20Act%201997%20with%20all%20amendements_0.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "PAK-P07",
+   "title": "EPA Punjab letter No. 360/PA to DG/EPA/2025 on amendments in categories of projects under section 12 of PEPA 1997",
+   "issuer": "Environmental Protection Agency, Government of the Punjab",
+   "docType": "Order",
+   "number": "No. 360/PA to DG/EPA/2025",
+   "jurisdiction": "Punjab",
+   "date": "2025-10-03",
+   "dateKind": "dated",
+   "dateQuote": "Dated 03.10.2025",
+   "status": "In force",
+   "url": "https://epd.punjab.gov.pk/system/files/Letters%20for%20Div%20Commissioners%20%26%20DCs%20for%20exemption%20cases.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "PAK-P08",
+   "title": "Ali Sher v Province of Sindh and others, C.P. No. D-1185 of 2017 (order)",
+   "issuer": "High Court of Sindh, Circuit Court Hyderabad",
+   "docType": "Court judgment",
+   "number": "C.P. No. D-1185 of 2017",
+   "jurisdiction": "Sindh",
+   "date": "2019-03-06",
+   "dateKind": "decided",
+   "dateQuote": "Date of decision: 06.03.2019",
+   "status": "Unknown",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTM2ODYwY2Ztcy1kYzgz",
+   "language": "English",
+   "recordId": "pakistan:PAK-030"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Under the Constitution, Parliament legislates only on matters in the Federal Legislative List, and provinces legislate on everything else. That list names mineral oil and natural gas but not other minerals, so sand and gravel are a provincial subject; ownerless property in a province vests in the provincial government, while minerals on the continental shelf beyond territorial waters vest in the federal government. Khyber Pakhtunkhwa regulates sand under its Mines and Minerals Act, which defines minor minerals as bajri, shingle, ordinary sand, gravel and ordinary stones. Punjab regulates them under the Punjab Mining Concession Rules, which list ordinary sand and gravel as minor minerals and define ordinary sand as a river (fluviatile) deposit, excluding glass-making silica sand. In Sindh, a High Court order refers to a provincial Act that prohibits taking reti (sand) and bajri from any land without sanction; that Act itself was not read.",
+   "provisions": [
+    {
+     "sid": "PAK-P01",
+     "pinpoint": "Article 142(c)",
+     "quote": "a Provincial Assembly shall, and Majlis-e-Shoora (Parliament) shall not, have power to make laws with respect to any matter not enumerated in the Federal Legislative List",
+     "point": "Gives provinces the power to legislate on all matters outside the Federal Legislative List."
+    },
+    {
+     "sid": "PAK-P01",
+     "pinpoint": "Fourth Schedule, Federal Legislative List, Part II, entry 2",
+     "quote": "Mineral oil and natural gas; liquids and substances declared by Federal law to be dangerously inflammable.",
+     "point": "Keeps only mineral oil and natural gas (and inflammables) on the federal list, leaving other minerals to the provinces."
+    },
+    {
+     "sid": "PAK-P01",
+     "pinpoint": "Article 172(1)",
+     "quote": "Any property which has no rightful owner shall, if located in a Province, vest in the Government of that Province",
+     "point": "Vests ownerless property located in a province in the provincial government."
+    },
+    {
+     "sid": "PAK-P01",
+     "pinpoint": "Article 172(2)",
+     "quote": "All lands, minerals and other things of value within the continental shelf or underlying the ocean",
+     "point": "Vests minerals of the continental shelf beyond territorial waters in the federal government."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 2(bb)",
+     "quote": "minor minerals\" means bajri, shingle, ordinary sand, gravel, and ordinary stones or any other mineral notified by the Government as minor mineral.",
+     "point": "Khyber Pakhtunkhwa classes sand, gravel and bajri as minor minerals."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 78(1)",
+     "quote": "There shall be no mining of minor minerals except under lease",
+     "point": "Requires a lease for any mining of minor minerals in Khyber Pakhtunkhwa."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 2(xxiv)",
+     "quote": "minor minerals\" means ordinary sand, sandstone, silt stone, slate stone and gravel and may include any other mineral so declared by the Government",
+     "point": "Punjab classes ordinary sand and gravel as minor minerals."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 2(xxxi)",
+     "quote": "ordinary sand\" means fluviatile deposit of minute fragments resulting from wearing down of pre-dominantly siliceous rocks",
+     "point": "Defines ordinary sand as a river deposit."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 2(xxxi)",
+     "quote": "but does not include silica sand suitable for glass making",
+     "point": "Leaves glass-making silica sand out of ordinary sand."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 191",
+     "quote": "There shall be no mining of minor minerals except under a lease granted in accordance with these rules.",
+     "point": "Requires a lease for any mining of minor minerals in Punjab."
+    },
+    {
+     "sid": "PAK-P08",
+     "pinpoint": "Paragraph 1",
+     "quote": "which prohibits the lifting of Reti and Bajri.",
+     "point": "The Sindh High Court refers to a Sindh Act that prohibits lifting reti (sand) and bajri."
+    }
+   ],
+   "gaps": [
+    "The Punjab Mines and Minerals Bill/Act 2025, reported in the press as passed by the Punjab Assembly, was not found in an official text; punjabcode.punjab.gov.pk timed out. Whether it has replaced the Punjab Mining Concession Rules is unknown.",
+    "The Sindh (Prohibition of taking minerals including Reti (sand) and Bajri from any land) Act, 2003 and the Sindh Mines and Minerals Governance Act, 2021 were not read (sindhlaws.gov.pk did not respond).",
+    "Balochistan, Islamabad Capital Territory, Gilgit-Baltistan and Azad Jammu and Kashmir were not covered.",
+    "The constitution text read is the National Assembly edition as modified up to 28 February 2012; later amendments were not checked."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Both provinces allocate sand and gravel leases by auction. In Khyber Pakhtunkhwa, District Auction Committees auction minor mineral leases, as is where is, by open auction, sealed tender or e-bidding, for up to one year; bidders must be registered minor mineral contractors and the auction is advertised at least fifteen days ahead. A lease covers the approved minor mineral blocks of a district. In Punjab, leases for minor minerals are granted through open auction by district Auction Committees, for a period the government sets by notification of not more than three years; a Special Experts Committee sets the reserve price, auctions are advertised at least 15 days ahead, leases are normally limited to 500 acres though larger areas can be allowed for gravel or ordinary sand, and the Secretary may cap the number of leases one party holds. In Punjab the Director, Mines and Minerals is the licensing authority for minor minerals; in Khyber Pakhtunkhwa it is the Additional Director General Mines and Minerals. No electronic transit-pass system was found in the texts read; Punjab requires despatch slips (see monitoring).",
+   "provisions": [
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 78(2)",
+     "quote": "granted on \"as is, where is\" basis through open auction",
+     "point": "Khyber Pakhtunkhwa grants minor mineral leases by auction."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 78(2)",
+     "quote": "or sealed tenders or e-bidding] conducted by District Auction Committee.",
+     "point": "Allows sealed tenders and e-bidding through the District Auction Committee."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 78(2)",
+     "quote": "The period of a lease shall be up to",
+     "point": "Sets a maximum lease period (later substituted by an amendment)."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 78(2) as amended",
+     "quote": "one year] granted on \"as is, where is\" basis",
+     "point": "The amended lease period is up to one year."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 78(3)",
+     "quote": "A lease shall be granted in respect of all minor mineral blocks in a district duly approved by the District Auction Committee.",
+     "point": "Leases are granted by district for all approved blocks."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 80(2)",
+     "quote": "advertise in newspapers at least fifteen days prior to the date of auction the location of the area in respect of which the lease is to be granted",
+     "point": "Requires public notice of auctions."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 80(3)",
+     "quote": "A registered minor minerals contractor desirous of taking part in an auction",
+     "point": "Only registered minor mineral contractors may bid."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 2(u)(ii) as amended",
+     "quote": "Additional Director General] Mines and Minerals;",
+     "point": "Names the Additional Director General Mines and Minerals as licensing authority for minor minerals."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 192",
+     "quote": "The Government shall, through notification, specify the period of a lease for minor minerals, not exceeding three years",
+     "point": "Punjab caps minor mineral leases at 3 years, with the period set by notification."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 193",
+     "quote": "A lease shall be granted on \"as is, where is basis\" through open auction conducting by a committee constituted under these rules.",
+     "point": "Punjab grants minor mineral leases by open auction."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 194(1)",
+     "quote": "Government may, by notification, constitute an Auction Committee in each District, to conduct auction of leases for minor minerals.",
+     "point": "Creates district auction committees."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 197",
+     "quote": "No lease shall be granted in respect of an area exceeding 500 acres; provided that a lease for gravel or ordinary sand may be granted for larger area",
+     "point": "Limits lease area to 500 acres, with exceptions for gravel and sand."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 197-A(1)",
+     "quote": "The Special Experts Committee, as notified by the Government shall determine the reserved price of lease before auction of a block or zone of minor minerals.",
+     "point": "A notified expert committee sets reserve prices."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 198",
+     "quote": "For the general information of the public, the Licensing Authority shall, through a public notice, advertise at least 15 days prior to the date of auction",
+     "point": "Requires public notice of auctions."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 207-A",
+     "quote": "may fix the maximum number of leases for different minerals in an area or district on the basis of extent of area, number of blocks, production of mineral and market share",
+     "point": "Allows a cap on the number of leases per holder."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 2, definition of licensing authority",
+     "quote": "in respect of minor minerals, the Director, Mines and Minerals, Punjab or an authority to whom powers have been delegated by the Government;",
+     "point": "Names the licensing authority for minor minerals in Punjab."
+    }
+   ],
+   "gaps": [
+    "The Khyber Pakhtunkhwa Minor Minerals Permit Rules 2017 and the reported Khyber Pakhtunkhwa Mining of Minor Minerals from River Bed Rules, 2022 were not found in an official text.",
+    "The current Punjab notification fixing the lease period for ordinary sand (2016, image file) was not read.",
+    "Punjab's e-auction portal and any electronic transit pass were not documented from a primary text."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "Khyber Pakhtunkhwa bars mining within five hundred meters in urban areas and three hundred meters in rural areas of railway lines, public roads, reservoirs, canals, high-voltage lines, gas pipelines, other public works, archaeological sites and dwellings without permission, and minor mineral leases are subject to the same rule; the government may ban all mining in areas of ecological or tourist importance, and operations within twenty meters of a lease boundary need permission. Punjab bars minor mineral mining within 100 meters of railway lines, water reservoirs, power lines, gas pipelines, other public works and archaeological sites without written permission, and can stop work that is unsafe or wasteful. No depth limits, replenishment-based volume caps, distance from river banks or bridges specifically, seasonal bans or equipment rules for sand were found in the texts read.",
+   "provisions": [
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 35(1)",
+     "quote": "within a distance of five hundred meters in urban areas and three hundred meters in rural area from any railway line, public road, reservoir,",
+     "point": "Sets setback distances from infrastructure and settlements."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 35(1)",
+     "quote": "gas pipeline or other public works, or building or place of archaeological importance, human dwelling except with the previous permission of the Licensing Authority",
+     "point": "Extends the setbacks to pipelines, public works, heritage sites and dwellings."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 35(2)",
+     "quote": "The Government may by notification prohibit all types of mining operations in areas having special considerations of ecological and touristic importance.",
+     "point": "Allows mining bans in ecologically or touristically important areas."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 85",
+     "quote": "The provisions of section 35 of this Act shall",
+     "point": "Applies the setback rule to minor minerals."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 36",
+     "quote": "within a distance of twenty meters from the boundaries of the",
+     "point": "Keeps operations away from lease boundaries."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 213",
+     "quote": "within a distance of 100 meters from any Railways line, water reservoir, power line, gas pipeline or other public works, or building or place of archaeological importance",
+     "point": "Sets a 100-meter setback for minor mineral mining in Punjab."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 227(2)",
+     "quote": "the Licensing Authority shall have the power to stop the work of extraction of minerals in whole or in any part of the area",
+     "point": "Allows the authority to stop defective or unsafe extraction."
+    }
+   ],
+   "gaps": [
+    "No river-specific limits (depth, distance from banks, bridges or embankments, replenishment, monsoon bans, dredger or machinery rules) were found; the reported KP River Bed Rules 2022 may hold them but were not read.",
+    "District bans (for example section 144 orders in Swat, or the Sindh notification of 11.07.2017) appear in court and press records only."
+   ]
+  },
+  "assessment": {
+   "status": "partial",
+   "summary": "In both provinces, no project may start construction or operation without filing an initial environmental examination (IEE), or an environmental impact assessment (EIA) where adverse effects are likely, and obtaining approval from the provincial environmental agency; EIA reviews must include public participation. Khyber Pakhtunkhwa's mining law requires an EIA under the provincial environmental law as part of a mining lease application, with proposals to protect rivers and water sources. Punjab's review regulations for IEEs and EIAs date from 2022 and their Schedule I, which lists projects needing an IEE, was amended for ease of doing business; the regulations text itself is a scanned image and could not be read, so it is not known how sand mining is listed. No requirement for replenishment or sediment-budget studies was found.",
+   "provisions": [
+    {
+     "sid": "PAK-P06",
+     "pinpoint": "Section 12(1)",
+     "quote": "No proponent of a project shall commence construction or operation unless he has filed with the",
+     "point": "Punjab requires environmental approval before a project starts."
+    },
+    {
+     "sid": "PAK-P06",
+     "pinpoint": "Section 12(1)",
+     "quote": "an environmental impact assessment, and has obtained from the",
+     "point": "An EIA is needed where adverse effects are likely."
+    },
+    {
+     "sid": "PAK-P06",
+     "pinpoint": "Section 12(3)",
+     "quote": "Every review of an environmental impact assessment shall be carried out with public participation",
+     "point": "EIA reviews include public participation."
+    },
+    {
+     "sid": "PAK-P07",
+     "pinpoint": "Paragraph 2",
+     "quote": "has approved amendments in said Notifications and Schedule-I of the Punjab Environmental Protection (Review of IEE and EIA) Regulations, 2022 for ease of doing business.",
+     "point": "Shows that the 2022 review regulations and their Schedule I were amended by cabinet decision."
+    },
+    {
+     "sid": "PAK-P03",
+     "pinpoint": "Section 13(1)",
+     "quote": "No proponent of a project shall commence construction and operation unless he has filed with the Agency an initial environmental examination or where the project is likely to cause an adverse environmental effect, an environmental impact assessment",
+     "point": "Khyber Pakhtunkhwa requires an IEE or EIA before a project starts."
+    },
+    {
+     "sid": "PAK-P03",
+     "pinpoint": "Section 13(3)",
+     "quote": "Every review of an environmental impact assessment shall be carried out with public participation",
+     "point": "EIA reviews include public participation."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Mining lease application requirements (Schedule)",
+     "quote": "an environmental impact assessment in terms of the Khyber Pakhtunkhwa Environmental Protection Act, 2014",
+     "point": "Requires an EIA in a mining lease application."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Mining lease application requirements (Schedule)",
+     "quote": "protection of rivers and other sources of water",
+     "point": "The application must address protection of rivers and water sources."
+    }
+   ],
+   "gaps": [
+    "The Punjab Environmental Protection (Review of IEE and EIA) Regulations, 2022 (epd.punjab.gov.pk, scanned PDF) and the 30.09.2025 Schedule I amendment could not be read as text.",
+    "The Khyber Pakhtunkhwa environmental assessment rules or regulations and their schedules were not read.",
+    "The Supreme Court judgment in Civil Petition No. 55 of 2020 (2 February 2023), which press reports say requires environmental approval before minor mineral leases are auctioned in Punjab, was not readable: supremecourt.gov.pk answered 403 and the database copy is closed by robots.txt.",
+    "It is not clear whether the EIA requirement in the KP lease application schedule applies to minor mineral leases."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "Khyber Pakhtunkhwa may set up check posts to verify minerals in transit and collect royalty, requires lease areas to have weighing machines or other means of weighing, keeps enforcement registers and monthly reports, and must publish a quarterly Mineral Enforcement Gazette. In Punjab, minor mineral lessees may not despatch any mineral without a signed despatch slip, and must give officials access for inspection, survey and measurement; the Punjab Mineral Policy commits to a GIS-based mining cadastre. No GPS tracking of trucks or vessels, drone or satellite monitoring was found in the legal texts read.",
+   "provisions": [
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 60(1)",
+     "quote": "establish check posts at suitable places, authorize any official to check the mineral in transit and recover royalty.",
+     "point": "Allows check posts on mineral transport."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 97",
+     "quote": "a properly constructed and correct weighing machine or other suitable means for determining the weight of any mineral or group of minerals won or mined",
+     "point": "Requires weighing of mined minerals."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 90(1)",
+     "quote": "shall specify registers for maintaining record of cases and forms for monthly reports regarding enforcement activities.",
+     "point": "Requires enforcement records and monthly reports."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 90(4)",
+     "quote": "compile reports and publish quarterly Mineral Enforcement Gazette.",
+     "point": "Requires a published quarterly enforcement gazette."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 80(15)",
+     "quote": "inspection, survey, measurement or inquiry about any matter relating to the lease",
+     "point": "Minor mineral lessees must allow inspection."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 229(1)",
+     "quote": "The lessee shall not despatch any mineral from the leased-out area without issuing a despatch slip duly signed by him or his authorized representative",
+     "point": "Requires despatch slips for every load in Punjab."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 214",
+     "quote": "all reasonable facilities to enter upon the leased area for purpose of inspection, survey, measurement or inquiry about any matter relating to the lease",
+     "point": "Lessees must allow inspection."
+    },
+    {
+     "sid": "PAK-P05",
+     "pinpoint": "Section 4 (land access commitments)",
+     "quote": "Developing a mining cadaster based on Geological Information System (GIS)",
+     "point": "The policy commits to a GIS mining cadastre."
+    }
+   ],
+   "gaps": [
+    "Whether the KP Mineral Enforcement Gazette is actually published was not checked.",
+    "Punjab's Illegal Mining Portal, GIS portal and e-auction portal are linked from the department site but were not documented from a primary text."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "In Khyber Pakhtunkhwa, mining without a title or outside the leased area, and unauthorized transport of minerals or minor minerals, are court-tried offences punishable with imprisonment of six months up to five years and a fine of five hundred thousand to two million rupees; they are cognizable and non-bailable, and a further daily fine can be imposed for continuing offences. Officials may also suspend work, seal premises, and seize and impound equipment and machinery, and can call on police support. In Punjab, mining minor minerals without a lease or outside the leased area is punishable by a court with up to three years' imprisonment or a fine of up to Rs.50,000, or both, and the licensing authority can stop the work and recover up to three times the sale price of the mineral taken. Lessees who repeatedly break the rules can be blacklisted for three to five years.",
+   "provisions": [
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 56(1)",
+     "quote": "any area for which he has not obtained a mineral title or unauthorized transportation of minerals",
+     "point": "Makes unlicensed mining and unauthorized transport offences."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 86(2)(a)",
+     "quote": "Part-I of the Schedule-V shall be punishable with imprisonment for a term of minimum six months which may extend up to",
+     "point": "Sets the minimum prison term for the main offences."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 86(2)(a) as amended",
+     "quote": "five years and with a fine] of minimum five hundred thousand which may extend up to two million",
+     "point": "Sets the maximum prison term and the fine range (as amended)."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Schedule-V, Part-I, item 1",
+     "quote": "unauthorized transportation of minerals or Minor Minerals",
+     "point": "Lists unauthorized transport of minor minerals as a court-tried offence."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 86(3)",
+     "quote": "shall be cognizable and non-bailable",
+     "point": "Makes the main offences cognizable and non-bailable."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 89(1)(c)",
+     "quote": "seize and impound implements, equipment and machinery;",
+     "point": "Allows seizure of equipment and machinery."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 91",
+     "quote": "may requisition a police contingent on deputation or payment of charges",
+     "point": "Allows police support for enforcement."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 218(1)",
+     "quote": "he shall be punishable by a court of competent jurisdiction, with imprisonment for a term which may extend to three years or with fine not exceeding Rs.50,000/- or with both.",
+     "point": "Sets court penalties for unlicensed minor mineral mining in Punjab."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 218(2)",
+     "quote": "recover upto three times the sale price of mineral so excavated from the person responsible for such unauthorized work",
+     "point": "Allows recovery of three times the sale price."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 233(1)",
+     "quote": "black-list the lessee for a period not exceeding five years but which shall not be less than three years",
+     "point": "Allows blacklisting of lessees."
+    }
+   ],
+   "gaps": [
+    "Punjab's notified rates of penalties under the Rules (2015, scanned) could not be read.",
+    "Penalties under the reported Punjab Mines and Minerals Act 2025 are unknown.",
+    "Sindh penalties were not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "A Sindh High Court bench, on a petition about sand and gravel lifting near Loni Kot in Jamshoro district, noted a government ban on lifting reti and bajri, found that continued extraction with no action suggested official connivance, observed that excessive lifting had lowered groundwater, and directed police to stop mining without government sanction and report compliance. Archive records show further court orders (Sindh High Court bans in Kirthar National Park, a Supreme Court ruling on environmental approval before mining auctions in Punjab), provincial bans after the Swat River flood in Khyber Pakhtunkhwa, an official report of illegal mining in many Khyber Pakhtunkhwa districts, arrests in Karachi and crackdowns by the Punjab Forest Department.",
+   "provisions": [
+    {
+     "sid": "PAK-P08",
+     "pinpoint": "Paragraph 3",
+     "quote": "due to excessive lifting of reti and bajri despite a ban, the level of subsoil water has dropped to a dangerous level",
+     "point": "The court records groundwater decline from sand and gravel lifting."
+    },
+    {
+     "sid": "PAK-P08",
+     "pinpoint": "Paragraph 3",
+     "quote": "We direct SHOs’ of the area and their superiors concerned to ensure that under no circumstances sand and gravel are allowed to be mined without government sanction.",
+     "point": "Orders police to stop unsanctioned sand and gravel mining."
+    },
+    {
+     "sid": "PAK-P08",
+     "pinpoint": "Paragraph 4",
+     "quote": "take strict action against illegal mining of Reti/ Bajri and limestone in District",
+     "point": "Directs officials to act against illegal mining and report compliance."
+    }
+   ],
+   "records": [
+    "pakistan:PAK-030",
+    "pakistan:PAK-005",
+    "pakistan:PAK-011",
+    "pakistan:PAK-039",
+    "pakistan:PAK-006",
+    "pakistan:PAK-043",
+    "pakistan:PAK-028",
+    "pakistan:PAK-019",
+    "pakistan:PAK-024",
+    "pakistan:PAK-014",
+    "pakistan:PAK-009",
+    "pakistan:PAK-018",
+    "pakistan:PAK-026",
+    "pakistan:PAK-034",
+    "pakistan:PAK-008"
+   ],
+   "gaps": [
+    "Lahore and Peshawar High Court judgments on river sand mining (for example the 2021 Peshawar ruling on Kunhar riverbed mining reported in the press) were not found on the courts' own sites.",
+    "Official enforcement statistics (KP Mineral Enforcement Gazette, Punjab illegal mining cases) were not read."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Holders of minor mineral leases in Khyber Pakhtunkhwa pay bid money from the auction rather than the royalty charged on other minerals, and the province may collect royalty on minerals leaving leased areas through royalty contracts let by sealed tender or open auction; its royalty schedule lists silica sand and sandstone but not ordinary sand or gravel. Bidders deposit twenty five percent of the reserve price as earnest money and must pay one fourth of the bid within three days. In Punjab, the auction winner deposits fifteen percent of the bid money as security, and pays instalments of the bid money on the dates in the allotment letter; lessees also pay surface rent for land used. No export ban, quota or import rule for sand was found.",
+   "provisions": [
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 65(1)",
+     "quote": "other than the holder of a lease for minor mineral and reconnaissance license",
+     "point": "Exempts minor mineral lease holders from the royalty charged on other minerals."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 60(2)",
+     "quote": "may order the collection of royalty on minerals dispatched from the licensed or leased area or areas, as the case may be, through sealed tenders or open auction",
+     "point": "Allows royalty collection through auctioned contracts."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 80(4)",
+     "quote": "percent of the reserve price fixed by the district auction committee",
+     "point": "Earnest money is a share of the reserve price."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 80(4) as amended",
+     "quote": "shall be accompanied by the application fee and earnest money equal to",
+     "point": "Bidders deposit earnest money (the share was raised by an amendment)."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 80(7)",
+     "quote": "issue demand notice to the highest bidder for deposition of one fourth of the bid money within three days.",
+     "point": "Winning bidders pay a quarter of the bid within three days."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Schedule-IV-A, Construction and Industrial Mineral Group",
+     "quote": "Silica Sand (others). Rs. 150 per ton.",
+     "point": "Royalty is charged on silica sand, which is not a minor mineral."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 205(1)",
+     "quote": "deposit fifteen percent of the bid money as security in accordance with the directions of the Licensing Authority.",
+     "point": "Punjab requires a security deposit."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 207(1)",
+     "quote": "The lessee shall pay the instalments, if any, of the bid money in advance on the dates stated in the allotment letter",
+     "point": "Bid money is paid in instalments."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 208(1)",
+     "quote": "a surface rent at the rate assessable under the Revenue Law or rules applicable in the district",
+     "point": "Lessees pay surface rent."
+    }
+   ],
+   "gaps": [
+    "Punjab royalty notifications (2021, 2023, 2024) are scanned images; whether a royalty applies to ordinary sand in Punjab is unknown.",
+    "Punjab \"schedule rates\" for minor minerals by district (2015) were not read.",
+    "No federal export or import rule for sand was searched for."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "EIA reviews in both provinces must be carried out with public participation. In Khyber Pakhtunkhwa, general conditions of mineral titles require holders to make prescribed contributions for the benefit of the local population and to pay compensation for damage; lessees on private land pay surface rent to the landowner, and landowners may excavate minerals on their own land for agricultural or building purposes (not commercial sale) with the Director General's approval. Punjab lessees must compensate for loss caused by their operations, and appeals against licensing decisions go to the Director General and then the Secretary. The Punjab Mineral Policy commits to multi-stakeholder resettlement processes. No provisions on the livelihoods of manual sand miners were found.",
+   "provisions": [
+    {
+     "sid": "PAK-P03",
+     "pinpoint": "Section 13(3)",
+     "quote": "Every review of an environmental impact assessment shall be carried out with public participation",
+     "point": "EIA reviews in Khyber Pakhtunkhwa include public participation."
+    },
+    {
+     "sid": "PAK-P06",
+     "pinpoint": "Section 12(3)",
+     "quote": "Every review of an environmental impact assessment shall be carried out with public participation",
+     "point": "EIA reviews in Punjab include public participation."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Schedule, general conditions of mineral titles",
+     "quote": "make prescribed contributions to Government for the benefits of the local population.",
+     "point": "Requires contributions for local people."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 78(1) proviso",
+     "quote": "owner of a land may level the land or make excavation of mineral for agriculture or building purposes other than commercial mineral extraction or marketing",
+     "point": "Lets landowners excavate for their own non-commercial use with approval."
+    },
+    {
+     "sid": "PAK-P02",
+     "pinpoint": "Section 83",
+     "quote": "A lessee shall pay such compensation as may be assessed by the Licensing Authority",
+     "point": "Minor mineral lessees pay compensation for damage."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 210",
+     "quote": "A lessee shall pay such compensation as may be assessed by the authority concerned in accordance with law",
+     "point": "Punjab lessees pay compensation."
+    },
+    {
+     "sid": "PAK-P04",
+     "pinpoint": "Rule 234(1)",
+     "quote": "prefer an appeal to the Director General, Mines and Minerals, Punjab.",
+     "point": "Provides an appeal route."
+    },
+    {
+     "sid": "PAK-P05",
+     "pinpoint": "Section 4 (land access commitments)",
+     "quote": "Ensuring that comprehensive multi-stakeholder resettlement processes are required in the regulatory framework",
+     "point": "The policy commits to resettlement processes."
+    }
+   ],
+   "gaps": [
+    "No provisions on manual or small-scale sand miners, benefit sharing specific to sand, or community grievance mechanisms beyond appeals were found.",
+    "It is not clear whether the KP local-population contribution applies to minor mineral leases."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No federal or provincial policy on manufactured sand, recycled aggregates or other substitutes was found or read."
+   ]
+  }
+ }
+}
