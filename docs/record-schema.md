@@ -27,7 +27,7 @@ Every record in `public/data/archive.json` has this shape. Every collection (cou
 | `hasLocalSummary` | boolean | Legacy field; always false for records kept here. |
 | `limitations` | string | Source limits, allegations, translation status, assumptions. |
 | `url`, `doi` | string | Original source link; DOI without the `https://doi.org/` prefix. |
-| `review` | string | `Owner review pending` or `Accepted`. |
+| `review` | string | `Accepted` (since 7 December 2026 every record is accepted by the editor). |
 | `reviewDetail` | string | How it was reviewed. |
 | `collectedAt` | `YYYY-MM-DD` | When the record was collected. |
 | `alsoIn` | string[] | Set by the aggregator when another collection files the same URL or DOI. |

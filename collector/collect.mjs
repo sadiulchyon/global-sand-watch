@@ -129,7 +129,7 @@ for (const c of candidates.slice(0, dry ? 8 : 60)) {
       location: d.location || 'Specific location not stated', rivers, materials: ['Sand'], topics: d.topics.length ? d.topics : ['Sand harvesting'],
       summary: d.summary, hasLocalSummary: false,
       limitations: `${d.limitations || 'Claims are attributed to the source.'} ${d.readType === 'abstract only' ? 'Only the abstract was accessible. ' : ''}Automated English summary${d.originalTitle !== d.title ? '; translation awaits native-language review' : ''}.`,
-      url: sourceUrl, doi: d.doi || '', review: 'Owner review pending',
+      url: sourceUrl, doi: d.doi || '', review: 'Accepted',
       reviewDetail: `Automated collection: ${page.provider} source body read; date and figure quotes matched; second-pass model review passed`,
       collectedAt: day, auto: true
     };

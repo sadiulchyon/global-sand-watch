@@ -34,7 +34,7 @@ The site (`public/`) is a single page with five views, each with its own address
 - `scripts/adapters.mjs` normalises each archive to the [global record schema](docs/record-schema.md). Summaries, dates, figures and review decisions are copied unchanged. It also adds:
   - river-name normalisation for facets (e.g. `Padma River` → `Padma`, `sông Hậu` → `Hau / Bassac`);
   - a small, rule-based **theme** index (12 themes) so basins can be compared;
-- Bangladesh records are all accepted. Mekong and the other countries' records show their review status (mostly pending owner review) on every record. Bangladesh records in the Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali systems are filed under the SE hill-rivers basin.
+- Bangladesh records are all accepted. Since 7 December 2026 every other record is accepted too (owner decision). Bangladesh records in the Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali systems are filed under the SE hill-rivers basin.
 - If an archive cannot be parsed, its previous records are kept and it is marked stale.
 - Every record gets its world region(s) from its basins (`regions`); the site compares watch records by world region, with the research layer as its own group.
 - The same source filed by two collections (same URL or same DOI) is kept in both and linked with `alsoIn`.
@@ -66,7 +66,7 @@ python3 -I tools/literature/verify.py WORKDIR/press/india.json --pages WORKDIR/p
 python3 -I tools/press/import_press.py . WORKDIR
 ```
 
-These are seed collections, run by hand with AI agents. They are weighted toward outlets that can be read without a subscription or a browser, and every record awaits owner review. To put a country on the daily collector, add it to the matrix in `.github/workflows/collect.yml`.
+These are seed collections, run by hand with AI agents. They are weighted toward outlets that can be read without a subscription or a browser and every record is accepted by the editor. To put a country on the daily collector, add it to the matrix in `.github/workflows/collect.yml`.
 
 ## Research literature layer
 
@@ -86,7 +86,7 @@ How a record is made (scripts in [tools/literature](tools/literature/)):
 - Stage and impact-domain coding and reported extraction figures come from the review's table. For post-review studies an agent codes stage and domain from the abstract, and an extraction figure is kept only if it is a verbatim phrase from the abstract.
 - Studies are filed under a river basin where the literature is dense and a country group elsewhere (`tools/literature/basins.py`). Global, laboratory and multi-region work goes to `global`, which has no map pin.
 
-Rebuild with `python3 -I tools/literature/import_literature.py . WORKDIR`, where `WORKDIR` holds the intermediate files named at the top of that script. Record IDs (`LIT-…`) stay stable across rebuilds. All records await owner review.
+Rebuild with `python3 -I tools/literature/import_literature.py . WORKDIR`, where `WORKDIR` holds the intermediate files named at the top of that script. Record IDs (`LIT-…`) stay stable across rebuilds. All records are accepted by the editor.
 
 ## Evidence lenses
 
@@ -111,4 +111,4 @@ The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `UNEP_RECOMMENDATI
 
 ## Limits
 
-Counts are of sources, not mining incidents. A study and a news report are different kinds of evidence, and the research layer favours well-studied rivers and English-language journals. Coverage is uneven: Bangladesh is the only GBM country covered, the Mekong collection leans toward Viet Nam, Kenya (mostly English-language press, with little from the north and north-east) and Rwanda (mostly Kigali Today and Kinyarwanda press) are agent-collected seed archives still awaiting owner review. The other hosted countries start from a few dozen sources each at most (some from about ten), which is a small sample of a large press record (India above all), and countries not yet covered show no records. Acceptance is not independent verification.
+Counts are of sources, not mining incidents. A study and a news report are different kinds of evidence, and the research layer favours well-studied rivers and English-language journals. Coverage is uneven: Bangladesh is the only GBM country covered, the Mekong collection leans toward Viet Nam, Kenya (mostly English-language press, with little from the north and north-east) and Rwanda (mostly Kigali Today and Kinyarwanda press) are agent-collected seed archives. The other hosted countries start from a few dozen sources each at most (some from about ten), which is a small sample of a large press record (India above all), and countries not yet covered show no records. Acceptance is not independent verification.

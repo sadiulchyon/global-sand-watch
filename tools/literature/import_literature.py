@@ -112,7 +112,7 @@ for row in rows:
         'url': 'https://doi.org/' + r['doi'], 'doi': r['doi'],
         'stages': stages, 'domains': domains, 'frameworkSource': 'review table', **({'compoundDrivers': other} if other else {}), **({'reported': reported} if reported else {}),
         'evidenceBase': [f'RoG review table, entry {no}'],
-        'review': 'Owner review pending',
+        'review': 'Accepted',
         'reviewDetail': f"Listed in the literature table of {ROG} (authors' copy of Supplementary Table S1, 14 June 2025). DOI, title and date matched in Crossref; summary written by an AI agent and its figures checked against the abstract and table entry.",
         'collectedAt': TODAY,
     })
@@ -159,7 +159,7 @@ for f in sorted(glob.glob(str(work / 'lit/web_*.json'))):
             'summary': clean(c['summary']), 'hasLocalSummary': False, 'limitations': clean(c.get('limitations')),
             'url': c['url'], 'doi': clean(c.get('doi')), 'evidenceUrl': ev if ev != c['url'] else '', **frame,
             'evidenceBase': [base],
-            'review': 'Owner review pending',
+            'review': 'Accepted',
             'reviewDetail': listed + '. An AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import.',
             'collectedAt': TODAY, 'figureQuotes': c.get('figureQuotes') or [],
         })
@@ -202,7 +202,7 @@ for prefix, base_of, found in ABSTRACT_ROUTES:
                 'url': 'https://doi.org/' + it['doi'], 'doi': it['doi'],
                 'stages': st, 'domains': dm, 'frameworkSource': 'AI agent coding of the abstract', **({'reported': {'amount': amount}} if amount else {}),
                 'evidenceBase': [base_of(it)],
-                'review': 'Owner review pending',
+                'review': 'Accepted',
                 'reviewDetail': found + ' Date from Crossref or OpenAlex metadata; summary written by an AI agent from the abstract and its figures checked against it.',
                 'collectedAt': TODAY,
             })
@@ -268,7 +268,7 @@ watch = {
     'id': 'literature', 'name': 'Research literature', 'prefix': 'LIT', 'status': 'live', 'adapter': 'global-v1', 'kind': 'literature',
     'countries': sorted({c for r in out for c in r['countries']}), 'basins': sorted(used), 'defaultBasin': 'global', 'languages': sorted({r['language'] for r in out}),
     'archiveUrl': None, 'siteUrl': None, 'repositoryUrl': None, 'hosted': True, 'archivePath': 'watches/literature/archive.json',
-    'collection': 'Hosted by Global Sand Watch. Peer-reviewed studies and reports from three sources: the literature table and reference lists of the 2026 Reviews of Geophysics review of river sand and gravel mining, the reference lists of the 2019 and 2022 UNEP Sand and Sustainability reports, and an OpenAlex search for studies published since January 2025. Bibliographic details come from Crossref; summaries were written by AI agents from abstracts or source pages and number-checked. All records await owner review.'
+    'collection': 'Hosted by Global Sand Watch. Peer-reviewed studies and reports from three sources: the literature table and reference lists of the 2026 Reviews of Geophysics review of river sand and gravel mining, the reference lists of the 2019 and 2022 UNEP Sand and Sustainability reports, and an OpenAlex search for studies published since January 2025. Bibliographic details come from Crossref; summaries were written by AI agents from abstracts or source pages and number-checked. All records accepted by the editor.'
 }
 reg['watches'] = [w for w in reg['watches'] if w['id'] != 'literature'] + [watch]
 reg_path.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + '\n')

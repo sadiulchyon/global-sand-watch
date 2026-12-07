@@ -141,7 +141,7 @@ for key, cands in by_region.items():
             'materials': [clean(x) for x in c.get('materials') or ['Sand'] if clean(x)] or ['Sand'], 'topics': [clean(t) for t in c.get('topics') or [] if clean(t)][:6],
             'summary': summary, 'hasLocalSummary': False, 'limitations': ' '.join([limitations] + notes).strip(),
             'url': url, 'doi': '', **({'evidenceUrl': ev} if ev and ev != url else {}),
-            'review': 'Owner review pending',
+            'review': 'Accepted',
             'reviewDetail': 'Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import',
             'collectedAt': TODAY, 'figureQuotes': [str(q) for q in c.get('figureQuotes') or []],
             **({'siteType': clean(c['siteType'])} if clean(c.get('siteType')) else {}),
@@ -187,7 +187,7 @@ for key, cands in by_region.items():
     first = min((run['date'] for run in arc['runs']), default=TODAY)
     watch = {'id': key, 'name': cfg['label'], 'prefix': cfg['prefix'], 'status': 'live', 'adapter': 'global-v1', 'countries': [cfg['name']], 'basins': used, 'defaultBasin': cfg['national'],
              'languages': langs, 'archiveUrl': None, 'siteUrl': None, 'repositoryUrl': None, 'collectionPlan': f'watches/{key}/collection-plan.json',
-             'collection': f"Hosted by Global Sand Watch. Seed collection started {first} (sources read by AI research agents; dates and figures re-checked against each page). All records await owner review.",
+             'collection': f"Hosted by Global Sand Watch. Seed collection started {first} (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
              'hosted': True, 'archivePath': f'watches/{key}/archive.json', 'region': cfg['world']}
     ids = [w['id'] for w in reg['watches']]
     if key in ids: reg['watches'][ids.index(key)] = watch
@@ -221,7 +221,7 @@ for key, cands in by_region.items():
         'editorialNotes': ['Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.',
                            'Non-English headlines and summaries need native-language review before acceptance; the original title is kept.',
                            'Do not name private individuals accused of crimes unless the source is a court record or reports a conviction.'],
-        'firstMilestones': ['Owner review of the seed records.', 'Wider coverage of local-language outlets and official documents.', 'Add this country to the daily collector once its API keys are set.'],
+        'firstMilestones': ['Wider coverage of local-language outlets and official documents.', 'Add this country to the daily collector once its API keys are set.'],
         'hostedBy': 'Global Sand Watch',
     }
     (wdir / 'collection-plan.json').write_text(json.dumps(plan, ensure_ascii=False, indent=1) + '\n')
