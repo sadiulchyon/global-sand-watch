@@ -24,6 +24,7 @@ Three kinds of source feed it:
 - `tools/literature/`: research-layer scripts and the shared page checker `verify.py`.
 - `collector/`: the daily collector (`.github/workflows/collect.yml`); needs API-key repository secrets.
 - `docs/record-schema.md`: record format.
+- Policy comparison (started 7 December 2026): `policy/framework.json` (ten dimensions), `policy/countries/<id>.json` (one per country), `docs/policy-schema.md`, `tools/policy/` (`brief.md` for agents, `check.py`, `to_candidates.py` feeding `verify.py`). One dataset will generate both the written report and a site page (owner, 7 December 2026).
 
 ## Commands
 
