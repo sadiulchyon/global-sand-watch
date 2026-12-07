@@ -1,0 +1,901 @@
+{
+ "schemaVersion": 1,
+ "country": "Brazil",
+ "watch": "brazil",
+ "scope": "Federal frame only; no state was covered. Read (consolidated texts of the Chamber of Deputies unless stated): the Constitution (articles 20, 23, 176, 225); the Mining Code (Decree-Law No 227 of 1967) and its regulation, Decree No 9.406 of 2018 as amended to 2022; Law No 6.567 of 1978 on the licensing regime for construction aggregates; the ANM guidance on licence registration (gov.br/anm); CONAMA Resolutions 1/1986, 237/1997, 10/1990, 369/2006 and 307/2002 (copies published by CETESB, because conama.mma.gov.br is closed by robots.txt); the Forest Code (Law No 12.651 of 2012); Law No 9.605 of 1998 on environmental crimes; Law No 8.176 of 1991 (usurpation of Union property); Law No 8.001 of 1990 on CFEM rates and distribution; Law No 9.433 of 1997 on water resources and ANA Resolutions 1.940 and 1.941 of 2017 (Progestão copies); and the TCU's official summaries of two audits of the ANM (2024). Not read: ANM resolutions on licence registration and extraction in rivers (Portaria DNPM 155 of 2016), Decree No 6.514 of 2008, Law No 7.990 of 1989, state laws and licensing rules (for example São Paulo, Rio de Janeiro, Rio Grande do Sul), municipal licences and court judgments. The planalto.gov.br texts were downloaded but not cited, because they are served without a character set and the checker loses their accented letters. All texts are Portuguese; translations are machine-assisted.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "BRA-P01",
+   "title": "Constitution of the Federative Republic of Brazil (consolidated)",
+   "originalTitle": "Constituição da República Federativa do Brasil",
+   "issuer": "National Constituent Assembly (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "1988-10-05",
+   "dateKind": "promulgation",
+   "dateQuote": "Brasília, 5 de outubro de 1988",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P02",
+   "title": "Mining Code (Decree-Law No 227 of 28 February 1967, consolidated)",
+   "originalTitle": "Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Mineração)",
+   "issuer": "President of the Republic (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Statute",
+   "number": "Decreto-Lei nº 227",
+   "jurisdiction": "National",
+   "date": "1967-02-28",
+   "dateKind": "signature",
+   "dateQuote": "Decreto-Lei nº 227, de 28 de Fevereiro de 1967",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-227-28-fevereiro-1967-376017-normaatualizada-pe.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P03",
+   "title": "Decree No 9.406 of 12 June 2018 regulating the Mining Code and Law No 6.567 (consolidated)",
+   "originalTitle": "Decreto nº 9.406, de 12 de junho de 2018",
+   "issuer": "President of the Republic (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Rules",
+   "number": "Decreto nº 9.406",
+   "jurisdiction": "National",
+   "date": "2018-06-12",
+   "dateKind": "signature",
+   "dateQuote": "DECRETO Nº 9.406, DE 12 DE JUNHO DE 2018",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/decret/2018/decreto-9406-12-junho-2018-786851-normaatualizada-pe.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P04",
+   "title": "Law No 6.567 of 24 September 1978 on the special regime (licensing) for the specified mineral substances (consolidated)",
+   "originalTitle": "Lei nº 6.567, de 24 de setembro de 1978",
+   "issuer": "National Congress (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Statute",
+   "number": "Lei nº 6.567",
+   "jurisdiction": "National",
+   "date": "1978-09-24",
+   "dateKind": "sanction",
+   "dateQuote": "LEI Nº 6.567, DE 24 DE SETEMBRO DE 1978",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6567-24-setembro-1978-365772-normaatualizada-pl.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P05",
+   "title": "Licence Registration: guidance (Registro de Licença: orientações)",
+   "originalTitle": "Registro de Licença – Orientações",
+   "issuer": "Agência Nacional de Mineração (ANM)",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.gov.br/anm/pt-br/assuntos/exploracao-mineral/registro-de-licenca/orientacoes",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P06",
+   "title": "CONAMA Resolution No 1 of 23 January 1986 on environmental impact assessment",
+   "originalTitle": "Resolução CONAMA nº 1, de 23 de janeiro de 1986",
+   "issuer": "Conselho Nacional do Meio Ambiente (copy published by CETESB, São Paulo State Environment Company)",
+   "docType": "Rules",
+   "number": "Resolução CONAMA nº 1/1986",
+   "jurisdiction": "National",
+   "date": "1986-01-23",
+   "dateKind": "adoption",
+   "dateQuote": "Resolução CONAMA 1/86, de 23 de janeiro de 1986",
+   "status": "Amended",
+   "url": "https://licenciamento.cetesb.sp.gov.br/legislacao/federal/resolucoes/1986_Res_CONAMA_1_86.pdf",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P07",
+   "title": "CONAMA Resolution No 237 of 19 December 1997 on environmental licensing",
+   "originalTitle": "Resolução CONAMA nº 237, de 19 de dezembro de 1997",
+   "issuer": "Conselho Nacional do Meio Ambiente (copy published by CETESB)",
+   "docType": "Rules",
+   "number": "Resolução CONAMA nº 237/1997",
+   "jurisdiction": "National",
+   "date": "1997-12-19",
+   "dateKind": "adoption (the copy misspells the month as \"DEEZEMBRO\")",
+   "dateQuote": "RESOLUÇÃO CONAMA Nº 237 DE 19 DEEZEMBRO DE 1997",
+   "status": "In force",
+   "url": "https://licenciamento.cetesb.sp.gov.br/legislacao/federal/resolucoes/1997_Res_CONAMA_237.pdf",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P08",
+   "title": "CONAMA Resolution No 10 of 6 December 1990 on environmental licensing of Class II mineral extraction",
+   "originalTitle": "Resolução CONAMA nº 10, de 6 de dezembro de 1990",
+   "issuer": "Conselho Nacional do Meio Ambiente (copy published by CETESB)",
+   "docType": "Rules",
+   "number": "Resolução CONAMA nº 10/1990",
+   "jurisdiction": "National",
+   "date": "1990-12-06",
+   "dateKind": "adoption",
+   "dateQuote": "RESOLUÇÃO CONAMA Nº 10, DE 6 DE DEZEMBRO DE 1990",
+   "status": "Unknown",
+   "url": "https://licenciamento.cetesb.sp.gov.br/legislacao/federal/resolucoes/1990_Res_CONAMA_10.pdf",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P09",
+   "title": "CONAMA Resolution No 369 of 28 March 2006 on exceptional cases allowing intervention in Permanent Preservation Areas",
+   "originalTitle": "Resolução CONAMA nº 369, de 28 de março de 2006",
+   "issuer": "Conselho Nacional do Meio Ambiente (copy published by CETESB)",
+   "docType": "Rules",
+   "number": "Resolução CONAMA nº 369/2006",
+   "jurisdiction": "National",
+   "date": "2006-03-28",
+   "dateKind": "adoption",
+   "dateQuote": "RESOLUÇÃO CONAMA Nº 369, DE 28 DE MARÇO DE 2006",
+   "status": "Unknown",
+   "url": "https://licenciamento.cetesb.sp.gov.br/legislacao/federal/resolucoes/2006_Res_CONAMA_369.pdf",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P10",
+   "title": "Law No 12.651 of 25 May 2012 on the protection of native vegetation (Forest Code, consolidated)",
+   "originalTitle": "Lei nº 12.651, de 25 de maio de 2012",
+   "issuer": "National Congress (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Statute",
+   "number": "Lei nº 12.651",
+   "jurisdiction": "National",
+   "date": "2012-05-25",
+   "dateKind": "sanction",
+   "dateQuote": "LEI Nº 12.651, DE 25 DE MAIO DE 2012",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P11",
+   "title": "Law No 9.605 of 12 February 1998 on criminal and administrative sanctions for conduct harmful to the environment (consolidated)",
+   "originalTitle": "Lei nº 9.605, de 12 de fevereiro de 1998",
+   "issuer": "National Congress (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Statute",
+   "number": "Lei nº 9.605",
+   "jurisdiction": "National",
+   "date": "1998-02-12",
+   "dateKind": "sanction",
+   "dateQuote": "LEI Nº 9.605, DE 12 DE FEVEREIRO DE 1998",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9605-12-fevereiro-1998-365397-normaatualizada-pl.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P12",
+   "title": "Law No 8.176 of 8 February 1991 defining crimes against the economic order (consolidated)",
+   "originalTitle": "Lei nº 8.176, de 8 de fevereiro de 1991",
+   "issuer": "National Congress (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Statute",
+   "number": "Lei nº 8.176",
+   "jurisdiction": "National",
+   "date": "1991-02-08",
+   "dateKind": "sanction",
+   "dateQuote": "LEI Nº 8.176, DE 8 DE FEVEREIRO DE 1991",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8176-8-fevereiro-1991-363881-normaatualizada-pl.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P13",
+   "title": "Law No 8.001 of 13 March 1990 on the rates and distribution of the financial compensation for mineral exploitation (CFEM) (consolidated)",
+   "originalTitle": "Lei nº 8.001, de 13 de março de 1990",
+   "issuer": "National Congress (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Statute",
+   "number": "Lei nº 8.001",
+   "jurisdiction": "National",
+   "date": "1990-03-13",
+   "dateKind": "sanction",
+   "dateQuote": "LEI Nº 8.001, DE 13 DE MARÇO DE 1990",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8001-13-marco-1990-372557-normaatualizada-pl.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P14",
+   "title": "Law No 9.433 of 8 January 1997 on the National Water Resources Policy (consolidated)",
+   "originalTitle": "Lei nº 9.433, de 8 de janeiro de 1997",
+   "issuer": "National Congress (Chamber of Deputies, Centre for Documentation and Information (consolidated text))",
+   "docType": "Statute",
+   "number": "Lei nº 9.433",
+   "jurisdiction": "National",
+   "date": "1997-01-08",
+   "dateKind": "sanction",
+   "dateQuote": "LEI Nº 9.433, DE 8 DE JANEIRO DE 1997",
+   "status": "Amended",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9433-8-janeiro-1997-374778-normaatualizada-pl.html",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P15",
+   "title": "ANA Resolution No 1.940 of 30 October 2017 on insignificant uses and uses not subject to a water-use grant",
+   "originalTitle": "Resolução ANA nº 1.940, de 30 de outubro de 2017",
+   "issuer": "Agência Nacional de Águas (copy on the ANA Progestão site)",
+   "docType": "Rules",
+   "number": "Resolução nº 1.940/2017",
+   "jurisdiction": "National",
+   "date": "2017-10-30",
+   "dateKind": "adoption",
+   "dateQuote": "RESOLUÇÃO Nº 1.940, DE 30 DE OUTUBRO DE 2017",
+   "status": "Unknown",
+   "url": "https://progestao.ana.gov.br/destaque-superior/eventos/oficinas-de-intercambio-1/outorga/sao-luis-2019/res-ana-2017-1940-usos-insignificantes-e-nao-sujeitos-a-outorga.pdf",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P16",
+   "title": "ANA Resolution No 1.941 of 30 October 2017 on the general conditions and obligations of water-use grants",
+   "originalTitle": "Resolução ANA nº 1.941, de 30 de outubro de 2017",
+   "issuer": "Agência Nacional de Águas (copy on the ANA Progestão site)",
+   "docType": "Rules",
+   "number": "Resolução nº 1.941/2017",
+   "jurisdiction": "National",
+   "date": "2017-10-30",
+   "dateKind": "adoption",
+   "dateQuote": "RESOLUÇÃO Nº 1.941, DE 30 DE OUTUBRO DE 2017",
+   "status": "Unknown",
+   "url": "https://progestao.ana.gov.br/destaque-superior/eventos/oficinas-de-intercambio-1/outorga/sao-luis-2019/res-ana-2017-1941-obrigacoes-do-usuario.pdf/@@download/file/Res%20ANA%202017-1941%20-%20Obriga%C3%A7%C3%B5es%20do%20usu%C3%A1rio.pdf",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P17",
+   "title": "TCU audit of ANM utilisation permits (guias de utilização), Acórdão 1368/2024-Plenário: official summary",
+   "originalTitle": "Excesso de autorizações para mineração prejudica pesquisa mineral e eleva danos ao meio ambiente",
+   "issuer": "Tribunal de Contas da União (TCU)",
+   "docType": "Audit",
+   "number": "Acórdão 1368/2024 – TCU – Plenário (TC 039.511/2020-0)",
+   "jurisdiction": "National",
+   "date": "2024-07-16",
+   "dateKind": "publication of the summary",
+   "dateQuote": "16/07/2024",
+   "status": "In force",
+   "url": "https://portal.tcu.gov.br/imprensa/noticias/excesso-de-autorizacoes-para-mineracao-prejudica-pesquisa-mineral-e-eleva-danos-ao-meio-ambiente",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P18",
+   "title": "TCU audit of ANM collection of the CFEM and the annual per-hectare fee: official summary",
+   "originalTitle": "Agência Nacional de Mineração deve adotar medidas para melhorar arrecadação e prevenir sonegação fiscal",
+   "issuer": "Tribunal de Contas da União (TCU)",
+   "docType": "Audit",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2024-10-09",
+   "dateKind": "publication of the summary",
+   "dateQuote": "09/10/2024",
+   "status": "In force",
+   "url": "https://portal.tcu.gov.br/imprensa/noticias/agencia-nacional-de-mineracao-deve-adotar-medidas-para-melhorar-arrecadacao-e-prevenir-sonegacao-fiscal",
+   "language": "Portuguese"
+  },
+  {
+   "sid": "BRA-P19",
+   "title": "CONAMA Resolution No 307 of 5 July 2002 on the management of construction waste",
+   "originalTitle": "Resolução CONAMA nº 307, de 5 de julho de 2002",
+   "issuer": "Conselho Nacional do Meio Ambiente (copy published by CETESB)",
+   "docType": "Rules",
+   "number": "Resolução CONAMA nº 307/2002",
+   "jurisdiction": "National",
+   "date": "2002-07-05",
+   "dateKind": "adoption",
+   "dateQuote": "RESOLUÇÃO CONAMA Nº 307, DE 5 DE JULHO DE 2002",
+   "status": "Amended",
+   "url": "https://licenciamento.cetesb.sp.gov.br/legislacao/federal/resolucoes/2002_Res_CONAMA_307.pdf",
+   "language": "Portuguese"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Brazil is a federation, but mineral resources, including those of the subsoil, belong to the Union, and deposits are property distinct from the land surface. The Union administers mineral resources under the Mining Code, regulated by a presidential decree and by the national mining agency (ANM, which replaced the DNPM). Sand, gravel and saibro used directly in construction, without industrial processing, form a special class: they may be worked under the licensing regime, or under authorisation and concession. The Union, states and municipalities share the duty to register and oversee mining rights in their territories.",
+   "provisions": [
+    {
+     "sid": "BRA-P01",
+     "pinpoint": "Article 20, IX",
+     "quote": "IX - os recursos minerais, inclusive os do subsolo;",
+     "translation": "IX - mineral resources, including those of the subsoil; (Machine-assisted translation.)",
+     "point": "Lists mineral resources among the property of the Union."
+    },
+    {
+     "sid": "BRA-P01",
+     "pinpoint": "Article 176, caput",
+     "quote": "As jazidas, em lavra ou não, e demais recursos minerais e os potenciais de energia hidráulica constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União",
+     "translation": "Deposits, whether worked or not, and other mineral resources and hydraulic energy potentials constitute property distinct from that of the soil, for the purposes of exploitation or use, and belong to the Union (Machine-assisted translation.)",
+     "point": "Separates mineral ownership from land ownership and vests it in the Union."
+    },
+    {
+     "sid": "BRA-P01",
+     "pinpoint": "Article 23, XI",
+     "quote": "registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seus territórios",
+     "translation": "to register, monitor and oversee the grants of rights to research and exploit water and mineral resources in their territories (Machine-assisted translation.)",
+     "point": "Makes oversight of mining rights a common competence of the Union, states, Federal District and municipalities."
+    },
+    {
+     "sid": "BRA-P02",
+     "pinpoint": "Article 1",
+     "quote": "Compete à União administrar os recursos minerais, a indústria de produção mineral e a distribuição, o comércio e o consumo de produtos minerais.",
+     "translation": "It is for the Union to administer mineral resources, the mineral production industry and the distribution, trade and consumption of mineral products. (Machine-assisted translation.)",
+     "point": "Gives the Union the administration of mineral resources."
+    },
+    {
+     "sid": "BRA-P04",
+     "pinpoint": "Article 1, I",
+     "quote": "areias, cascalhos e saibros para utilização imediata na construção civil, no preparo de agregados e argamassas, desde que não sejam submetidos a processo industrial de beneficiamento",
+     "translation": "sands, gravels and saibros for immediate use in civil construction, in the preparation of aggregates and mortars, provided they are not subjected to an industrial beneficiation process (Machine-assisted translation.)",
+     "point": "Classes construction sand and gravel among the substances that may be worked under the licensing regime."
+    },
+    {
+     "sid": "BRA-P04",
+     "pinpoint": "Article 1, caput",
+     "quote": "Poderão ser aproveitados pelo regime de licenciamento, ou de autorização e concessão, na forma da lei:",
+     "translation": "The following may be worked under the licensing regime, or under authorisation and concession, as provided by law: (Machine-assisted translation.)",
+     "point": "Allows these substances under licensing or under the general authorisation and concession regimes."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 12",
+     "quote": "Considera-se licenciamento o aproveitamento das substâncias minerais a que se refere o art. 1º da Lei nº 6.567, de 1978, que, por sua natureza, seu limite espacial e sua utilização econômica, possa ser lavrado, independentemente de trabalhos prévios de pesquisa.",
+     "translation": "Licensing means the working of the mineral substances referred to in art. 1 of Law No 6.567 of 1978 which, by their nature, spatial extent and economic use, can be mined without prior exploration work. (Machine-assisted translation.)",
+     "point": "Defines licensing as extraction of the construction-material substances without prior exploration."
+    }
+   ],
+   "gaps": [
+    "Ownership of riverbeds and of the beds of federal and state waters (Constitution articles 20 and 26) and its interaction with the licensing regime were not analysed."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Under the licensing regime the applicant needs a specific licence from the municipality where the deposit lies and registration of that licence with the federal mining agency (originally the DNPM, now the ANM). Licensing is open only to the landowner or a person with the owner's express permission, and is limited to 50 hectares. The ANM must complete registration within sixty days of the environmental licence being presented, otherwise registration takes effect tacitly. The ANM guidance lists the minimum contents of the municipal licence and exempts areas in riverbeds from the prior assent of the public body owning the land. The same substances may also be granted by the ANM under the concession regime. There is no auction or tender for licences; they are applied for.",
+   "provisions": [
+    {
+     "sid": "BRA-P02",
+     "pinpoint": "Article 2, III",
+     "quote": "regime de licenciamento, quando depender de licença expedida em obediência a regulamentos administrativos locais e de registro da licença no Departamento Nacional de Produção Mineral - DNPM;",
+     "translation": "licensing regime, when it depends on a licence issued in accordance with local administrative regulations and on registration of the licence with the National Department of Mineral Production - DNPM; (Machine-assisted translation.)",
+     "point": "Defines the licensing regime as a local licence plus federal registration."
+    },
+    {
+     "sid": "BRA-P04",
+     "pinpoint": "Article 3",
+     "quote": "O licenciamento depende da obtenção, pelo interessado, de licença específica, expedida pela autoridade administrativa local, no município de situação da jazida, e da efetivação do competente registro no Departamento Nacional da Produção Mineral",
+     "translation": "Licensing depends on the applicant obtaining a specific licence issued by the local administrative authority in the municipality where the deposit lies, and on registration with the National Department of Mineral Production (Machine-assisted translation.)",
+     "point": "Requires a municipal licence and federal registration."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 13, III",
+     "quote": "regime de licenciamento, quando depender de licença expedida em obediência a regulamentos administrativos locais e de registro da licença na ANM;",
+     "translation": "licensing regime, when it depends on a licence issued in accordance with local administrative regulations and on registration of the licence with the ANM; (Machine-assisted translation.)",
+     "point": "Moves the registration to the ANM."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 13, I",
+     "quote": "quando outorgada pela ANM, se tiver por objeto as substâncias minerais de que trata o art. 1º da Lei nº 6.567, de 1978;",
+     "translation": "when granted by the ANM, if its object is the mineral substances referred to in art. 1 of Law No 6.567 of 1978; (Machine-assisted translation.)",
+     "point": "Lets the ANM grant concessions for the construction-material substances."
+    },
+    {
+     "sid": "BRA-P04",
+     "pinpoint": "Article 2",
+     "quote": "O aproveitamento mineral por licenciamento é facultado exclusivamente ao proprietário do solo ou a quem dele tiver expressa autorização",
+     "translation": "Mineral working by licensing is available exclusively to the owner of the land or to whoever has his express authorisation (Machine-assisted translation.)",
+     "point": "Restricts licensing to landowners or those they authorise."
+    },
+    {
+     "sid": "BRA-P04",
+     "pinpoint": "Article 5, sole paragraph",
+     "quote": "O licenciamento fica adstrito à área máxima de 50 (cinquenta) hectares.",
+     "translation": "Licensing is limited to a maximum area of 50 (fifty) hectares. (Machine-assisted translation.)",
+     "point": "Caps a licensed area at 50 hectares."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 39, § 1",
+     "quote": "será concluída no prazo de sessenta dias, contado da data de apresentação da licença ambiental competente.",
+     "translation": "shall be completed within sixty days from the date the relevant environmental licence is presented. (Machine-assisted translation.)",
+     "point": "Sets a deadline for ANM registration after the environmental licence."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 39, § 2",
+     "quote": "Encerrado o prazo de que trata o § 1º sem que a ANM tenha se manifestado, desde que cumpridos os requisitos de que trata o referido parágrafo, serão produzidos os efeitos da efetivação do registro.",
+     "translation": "Once the period in § 1 ends without the ANM having responded, provided the requirements of that paragraph are met, the effects of registration shall be produced. (Machine-assisted translation.)",
+     "point": "Makes registration take effect tacitly if the ANM does not respond."
+    },
+    {
+     "sid": "BRA-P05",
+     "pinpoint": "Licença municipal",
+     "quote": "Para fins de registro na ANM, a licença deverá conter, no mínimo, as seguintes informações: - Nome do licenciado; - Localização, município e Estado em que se situa a área; - Substância mineral licenciada; - Área licenciada em hectares",
+     "translation": "For registration with the ANM, the licence must contain at least the following information: name of the licensee; location, municipality and state of the area; licensed mineral substance; licensed area in hectares (Machine-assisted translation.)",
+     "point": "Sets the minimum contents of the municipal licence."
+    },
+    {
+     "sid": "BRA-P05",
+     "pinpoint": "Propriedade do solo",
+     "quote": "Tratando-se de aproveitamento de jazida situada em imóvel pertencente à pessoa jurídica de direito público, com exceção de áreas em leito de rio, o licenciamento ficará sujeito ao prévio assentimento desta",
+     "translation": "Where the deposit lies on property belonging to a legal person of public law, except for areas in a riverbed, licensing is subject to its prior assent (Machine-assisted translation.)",
+     "point": "Exempts riverbed areas from the public owner's prior assent."
+    }
+   ],
+   "gaps": [
+    "The ANM resolution governing licence registration (the guidance cites Portaria DNPM No 155 of 2016; a revised resolution was put to public consultation) was not read.",
+    "The term of a licence is not fixed in the federal texts read; it follows the municipal licence. No electronic transit or haulage document for sand was found in the federal texts.",
+    "Municipal licensing rules and state environmental licensing (for example São Paulo or Rio de Janeiro) were not read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "No federal depth, volume, bridge-distance or seasonal limits for sand extraction were found. The main federal limits come from forest and environmental law. Strips along every natural watercourse are Permanent Preservation Areas (APP), at least 30 metres wide for watercourses under 10 metres wide and up to 500 metres for the widest rivers. Vegetation in an APP may be cleared only for public utility, social interest or low impact. Sand, clay, saibro and gravel extraction authorised by the competent authority is classed as social interest, while it is excluded from the public-utility category that covers other mining. Under a resolution of the National Environment Council (CONAMA) on APP interventions, mineral extraction in an APP requires an EIA/RIMA, proof that there is no technical or locational alternative, and an assessment of cumulative effects in the sub-basin. Where sand is dredged from a federal river with water pumped to carry the material, a water-use grant is needed, and the grant holder must return the water to the river.",
+   "provisions": [
+    {
+     "sid": "BRA-P10",
+     "pinpoint": "Article 4, I",
+     "quote": "as faixas marginais de qualquer curso d'água natural perene e intermitente, excluídos os efêmeros, desde a borda da calha do leito regular, em largura mínima de:",
+     "translation": "the marginal strips of any perennial or intermittent natural watercourse, excluding ephemeral ones, from the edge of the regular channel, with a minimum width of: (Machine-assisted translation.)",
+     "point": "Makes riverbank strips Permanent Preservation Areas."
+    },
+    {
+     "sid": "BRA-P10",
+     "pinpoint": "Article 4, I, a)",
+     "quote": "a) 30 (trinta) metros, para os cursos d'água de menos de 10 (dez) metros de largura;",
+     "translation": "a) 30 (thirty) metres, for watercourses less than 10 (ten) metres wide; (Machine-assisted translation.)",
+     "point": "Sets the narrowest riverbank buffer at 30 metres."
+    },
+    {
+     "sid": "BRA-P10",
+     "pinpoint": "Article 4, I, e)",
+     "quote": "e) 500 (quinhentos) metros, para os cursos d'água que tenham largura superior a 600 (seiscentos) metros;",
+     "translation": "e) 500 (five hundred) metres, for watercourses more than 600 (six hundred) metres wide; (Machine-assisted translation.)",
+     "point": "Sets the widest riverbank buffer at 500 metres."
+    },
+    {
+     "sid": "BRA-P10",
+     "pinpoint": "Article 8",
+     "quote": "A intervenção ou a supressão de vegetação nativa em Área de Preservação Permanente somente ocorrerá nas hipóteses de utilidade pública, de interesse social ou de baixo impacto ambiental previstas nesta Lei.",
+     "translation": "Intervention in or suppression of native vegetation in a Permanent Preservation Area shall occur only in the cases of public utility, social interest or low environmental impact provided for in this Law. (Machine-assisted translation.)",
+     "point": "Limits clearing in riverbank buffers to listed exceptions."
+    },
+    {
+     "sid": "BRA-P10",
+     "pinpoint": "Article 3, IX, f)",
+     "quote": "f) as atividades de pesquisa e extração de areia, argila, saibro e cascalho, outorgadas pela autoridade competente;",
+     "translation": "f) the activities of research and extraction of sand, clay, saibro and gravel granted by the competent authority; (Machine-assisted translation.)",
+     "point": "Classes authorised sand and gravel extraction as social interest."
+    },
+    {
+     "sid": "BRA-P10",
+     "pinpoint": "Article 3, VIII, b)",
+     "quote": "bem como mineração, exceto, neste último caso, a extração de areia, argila, saibro e cascalho;",
+     "translation": "as well as mining, except, in this last case, the extraction of sand, clay, saibro and gravel; (Machine-assisted translation.)",
+     "point": "Excludes sand and gravel from the public-utility mining exception."
+    },
+    {
+     "sid": "BRA-P09",
+     "pinpoint": "Article 2, II, d)",
+     "quote": "d) as atividades de pesquisa e extração de areia, argila, saibro e cascalho, outorgadas pela autoridade competente;",
+     "translation": "d) the activities of research and extraction of sand, clay, saibro and gravel granted by the competent authority; (Machine-assisted translation.)",
+     "point": "Lists sand and gravel extraction among social-interest cases allowing intervention in an APP."
+    },
+    {
+     "sid": "BRA-P09",
+     "pinpoint": "Article 7, caput",
+     "quote": "A intervenção ou supressão de vegetação em APP para a extração de substâncias minerais, observado o disposto na Seção I desta Resolução, fica sujeita à apresentação de Estudo Prévio de Impacto Ambiental-EIA e respectivo Relatório de Impacto sobre o Meio Ambiente-RIMA",
+     "translation": "Intervention in or suppression of vegetation in an APP for the extraction of mineral substances is subject to presentation of a prior Environmental Impact Study (EIA) and its Environmental Impact Report (RIMA) (Machine-assisted translation.)",
+     "point": "Requires an EIA/RIMA for mineral extraction in an APP."
+    },
+    {
+     "sid": "BRA-P09",
+     "pinpoint": "Article 7, II",
+     "quote": "justificação da necessidade da extração de substâncias minerais em APP e a inexistência de alternativas técnicas e locacionais da exploração da jazida;",
+     "translation": "justification of the need to extract mineral substances in the APP and the absence of technical and locational alternatives for working the deposit; (Machine-assisted translation.)",
+     "point": "Requires proof that there is no alternative site."
+    },
+    {
+     "sid": "BRA-P09",
+     "pinpoint": "Article 7, III",
+     "quote": "avaliação do impacto ambiental agregado da exploração mineral e os efeitos cumulativos nas APP's, da sub-bacia do conjunto de atividades de lavra mineral atuais e previsíveis",
+     "translation": "assessment of the aggregate environmental impact of mineral exploitation and the cumulative effects on the APPs of the sub-basin of all current and foreseeable mining activities (Machine-assisted translation.)",
+     "point": "Requires a cumulative assessment at sub-basin scale."
+    },
+    {
+     "sid": "BRA-P14",
+     "pinpoint": "Article 12, V",
+     "quote": "outros usos que alterem o regime, a quantidade ou a qualidade da água existente em um corpo de água.",
+     "translation": "other uses that alter the regime, quantity or quality of the water in a water body. (Machine-assisted translation.)",
+     "point": "Subjects uses that alter a water body to a water-use grant."
+    },
+    {
+     "sid": "BRA-P15",
+     "pinpoint": "Article on uses not subject to a grant, c)",
+     "quote": "Extração mineral, exceto no caso de areia em leito de rio em que haja captação de água destinada à composição de polpa para transporte",
+     "translation": "Mineral extraction, except in the case of sand in a riverbed where water is abstracted to form a slurry for transport (Machine-assisted translation.)",
+     "point": "Requires a water-use grant for riverbed sand dredging that pumps slurry."
+    },
+    {
+     "sid": "BRA-P16",
+     "pinpoint": "Obligations, IV",
+     "quote": "Garantir, nas outorgas de direito de uso de recursos hídricos para a finalidade de extração de areia em leito de rio, o retorno da água ao corpo hídrico",
+     "translation": "To ensure, in water-use grants for the purpose of riverbed sand extraction, the return of the water to the water body (Machine-assisted translation.)",
+     "point": "Requires the water used in sand dredging to be returned to the river."
+    }
+   ],
+   "gaps": [
+    "No federal rule on dredging depth, extraction volume, distance from bridges or embankments, seasonal bans or equipment was found; such limits may be set in state environmental licences and municipal rules, which were not read.",
+    "The legal status of CONAMA Resolution 369 after the 2012 Forest Code replaced the 1965 Code it regulated was not established, and whether ANA Resolutions 1.940 and 1.941 have been replaced by a newer consolidated grant resolution is not known."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "The Constitution requires a prior environmental impact study, made public, for activities that may cause significant degradation. The CONAMA resolution on environmental impact assessment lists the extraction of ore, including Class II (construction materials) under the Mining Code, among activities that need an EIA and RIMA. The CONAMA licensing resolution subjects open-pit mining, including alluvial mining, and dredging in water bodies to environmental licensing, in three stages (preliminary, installation and operating licences). A further CONAMA resolution sets specific licensing rules for Class II extraction; the environmental agency may waive the EIA/RIMA and accept an Environmental Control Report instead, and the installation licence must be presented to the mining agency to obtain registration. No federal requirement for replenishment or sediment-budget studies was found.",
+   "provisions": [
+    {
+     "sid": "BRA-P01",
+     "pinpoint": "Article 225, § 1, IV",
+     "quote": "exigir, na forma da lei, para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicidade;",
+     "translation": "to require, as provided by law, for the installation of works or activities potentially causing significant environmental degradation, a prior environmental impact study, which shall be made public; (Machine-assisted translation.)",
+     "point": "Makes prior EIA a constitutional requirement."
+    },
+    {
+     "sid": "BRA-P06",
+     "pinpoint": "Article 2, IX",
+     "quote": "extração de minério, inclusive os da classe II, definidas no Código de Mineração;",
+     "translation": "extraction of ore, including that of class II, as defined in the Mining Code; (Machine-assisted translation.)",
+     "point": "Puts construction-material extraction on the EIA/RIMA list."
+    },
+    {
+     "sid": "BRA-P07",
+     "pinpoint": "Article 2, caput",
+     "quote": "empreendimentos capazes, sob qualquer forma, de causar degradação ambiental, dependerão de prévio licenciamento do órgão ambiental competente, sem prejuízo de outras licenças legalmente exigíveis.",
+     "translation": "undertakings capable in any way of causing environmental degradation shall depend on prior licensing by the competent environmental agency, without prejudice to other legally required licences. (Machine-assisted translation.)",
+     "point": "Requires prior environmental licensing."
+    },
+    {
+     "sid": "BRA-P07",
+     "pinpoint": "Annex 1",
+     "quote": "lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento",
+     "translation": "open-pit mining, including alluvial, with or without beneficiation (Machine-assisted translation.)",
+     "point": "Lists alluvial mining among activities subject to licensing."
+    },
+    {
+     "sid": "BRA-P07",
+     "pinpoint": "Annex 1",
+     "quote": "dragagem e derrocamentos em corpos d'água",
+     "translation": "dredging and rock removal in water bodies (Machine-assisted translation.)",
+     "point": "Lists dredging in water bodies among activities subject to licensing."
+    },
+    {
+     "sid": "BRA-P07",
+     "pinpoint": "Article 8",
+     "quote": "O Poder Público, no exercício de sua competência de controle, expedirá as seguintes licenças: I. Licença Prévia (LP)",
+     "translation": "The Public Authority, exercising its control competence, shall issue the following licences: I. Preliminary Licence (LP) (Machine-assisted translation.)",
+     "point": "Sets up the staged environmental licences."
+    },
+    {
+     "sid": "BRA-P08",
+     "pinpoint": "Article 1",
+     "quote": "A explotação de bens minerais da Classe II deverá ser precedida de licenciamento ambiental do órgão de meio ambiente ou do IBAMA, quando couber",
+     "translation": "The exploitation of Class II mineral goods must be preceded by environmental licensing by the environmental agency or by IBAMA, where applicable (Machine-assisted translation.)",
+     "point": "Requires environmental licensing before construction-material extraction."
+    },
+    {
+     "sid": "BRA-P08",
+     "pinpoint": "Article 3, sole paragraph",
+     "quote": "Na hipótese da dispensa da apresentação do EIA/RIMA, o empreendedor deverá apresentar um Relatório de Controle Ambiental - RCA",
+     "translation": "Where presentation of the EIA/RIMA is waived, the developer must present an Environmental Control Report - RCA (Machine-assisted translation.)",
+     "point": "Allows a lighter Environmental Control Report when the EIA is waived."
+    },
+    {
+     "sid": "BRA-P08",
+     "pinpoint": "Article 6",
+     "quote": "O empreendedor deverá apresentar ao DNPM a Licença de Instalação, para obtenção do Registro de Licenciamento.",
+     "translation": "The developer must present the Installation Licence to the DNPM to obtain the Licensing Registration. (Machine-assisted translation.)",
+     "point": "Links environmental and mining registration."
+    }
+   ],
+   "gaps": [
+    "No federal requirement for replenishment studies, sediment budgets or river-wide carrying-capacity studies was found.",
+    "State EIA rules and thresholds for sand (for example São Paulo or Rio Grande do Sul) were not read."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "Licence holders must send the mining agency a simplified annual report of the previous year's activities by 31 March, and giving false data in the annual mining report is an administrative offence. Municipalities must make sure extraction starts only after the licensing title is presented locally. Holders of water-use grants for riverbed sand must monitor and record monthly volumes and file a water-use declaration. Federal auditors found that monitoring is thin: in 2022 the ANM inspected only 17 mining companies. No federal requirement for GPS, cameras, drones or satellite monitoring of sand extraction was found.",
+   "provisions": [
+    {
+     "sid": "BRA-P04",
+     "pinpoint": "Article 9",
+     "quote": "O titular do licenciamento é obrigado a apresentar ao D.N.P.M., até 31 de março de cada ano, relatório simplificado das atividades desenvolvidas no ano anterior",
+     "translation": "The licence holder must present to the DNPM, by 31 March each year, a simplified report of the activities carried out in the previous year (Machine-assisted translation.)",
+     "point": "Requires an annual activity report by 31 March."
+    },
+    {
+     "sid": "BRA-P04",
+     "pinpoint": "Article 6, sole paragraph",
+     "quote": "Incumbe à autoridade municipal exercer vigilância para assegurar que o aproveitamento da substância mineral só se efetive depois de apresentado ao órgão local competente o título de licenciamento",
+     "translation": "The municipal authority must keep watch to ensure that working of the mineral substance takes place only after the licensing title has been presented to the competent local body (Machine-assisted translation.)",
+     "point": "Gives municipalities a watching duty."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 54, XXX",
+     "quote": "deixar de prestar, no relatório anual de lavra, informação ou dado exigido por lei ou por resolução da ANM ou prestar informação falsa ou dado falso;",
+     "translation": "failing to provide, in the annual mining report, information or data required by law or by ANM resolution, or providing false information or data; (Machine-assisted translation.)",
+     "point": "Makes false or missing annual-report data an offence."
+    },
+    {
+     "sid": "BRA-P16",
+     "pinpoint": "Obligations, VI",
+     "quote": "Monitorar e registrar os volumes mensais e enviar a Declaração de uso de Recursos Hídricos (DAURH)",
+     "translation": "To monitor and record monthly volumes and send the Declaration of Water Resources Use (DAURH) (Machine-assisted translation.)",
+     "point": "Requires grant holders to record and declare water volumes."
+    },
+    {
+     "sid": "BRA-P18",
+     "pinpoint": "Summary",
+     "quote": "Em 2022, apenas 17 empresas de mineração foram fiscalizadas.",
+     "translation": "In 2022, only 17 mining companies were inspected. (Machine-assisted translation.)",
+     "point": "Shows how few ANM inspections took place."
+    }
+   ],
+   "gaps": [
+    "Whether the ANM or state agencies use remote sensing, vessel tracking or haulage controls for sand, and whether annual-report data are published, was not established from primary sources."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Illegal sand extraction is a crime under two laws. Extracting mineral resources without, or contrary to, the required authorisation, permit, concession or licence carries six months to one year of detention and a fine under the Environmental Crimes Law, which also punishes failure to restore the site. Producing goods or exploiting raw material belonging to the Union without legal authorisation is usurpation, a crime against property punished by one to five years of detention and a fine; those who buy, transport or sell such material face the same penalty. Products and instruments of an offence are seized. Administrative sanctions under environmental law include fines, seizure of equipment and vehicles, embargo and suspension, with fines from fifty reais to fifty million reais. The mining decree adds warnings, fines from two thousand reais to one billion reais, daily fines, forfeiture of the title, seizure of ore and equipment, and suspension of mining.",
+   "provisions": [
+    {
+     "sid": "BRA-P11",
+     "pinpoint": "Article 55",
+     "quote": "Executar pesquisa, lavra ou extração de recursos minerais sem a competente autorização, permissão, concessão ou licença, ou em desacordo com a obtida: Pena - detenção, de seis meses a um ano, e multa.",
+     "translation": "Carrying out research, mining or extraction of mineral resources without the proper authorisation, permit, concession or licence, or contrary to the one obtained: Penalty - detention of six months to one year, and a fine. (Machine-assisted translation.)",
+     "point": "Makes unlicensed extraction an environmental crime."
+    },
+    {
+     "sid": "BRA-P11",
+     "pinpoint": "Article 55, sole paragraph",
+     "quote": "Nas mesmas penas incorre quem deixa de recuperar a área pesquisada ou explorada",
+     "translation": "The same penalties apply to whoever fails to restore the area researched or exploited (Machine-assisted translation.)",
+     "point": "Punishes failure to restore the site."
+    },
+    {
+     "sid": "BRA-P12",
+     "pinpoint": "Article 2",
+     "quote": "Constitui crime contra o patrimônio, na modalidade de usurpacão, produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo. Pena detenção, de um a cinco anos e multa.",
+     "translation": "It is a crime against property, in the form of usurpation, to produce goods or exploit raw material belonging to the Union without legal authorisation or contrary to the obligations of the authorising title. Penalty: detention of one to five years and a fine. (Machine-assisted translation.)",
+     "point": "Makes extraction of Union minerals without title the crime of usurpation."
+    },
+    {
+     "sid": "BRA-P12",
+     "pinpoint": "Article 2, § 1",
+     "quote": "Incorre na mesma pena aquele que, sem autorização legal, adquirir, transportar, industrializar, tiver consigo, consumir ou comercializar produtos ou matéria-prima",
+     "translation": "The same penalty applies to anyone who, without legal authorisation, acquires, transports, processes, holds, consumes or trades products or raw material (Machine-assisted translation.)",
+     "point": "Extends the crime to buyers, transporters and traders."
+    },
+    {
+     "sid": "BRA-P11",
+     "pinpoint": "Article 25",
+     "quote": "Verificada a infração, serão apreendidos seus produtos e instrumentos, lavrando-se os respectivos autos.",
+     "translation": "Once the offence is verified, its products and instruments shall be seized, and the corresponding records drawn up. (Machine-assisted translation.)",
+     "point": "Requires seizure of products and instruments."
+    },
+    {
+     "sid": "BRA-P11",
+     "pinpoint": "Article 72, IV and VII",
+     "quote": "instrumentos, petrechos, equipamentos ou veículos de qualquer natureza utilizados na infração; V - destruição ou inutilização do produto; VI - suspensão de venda e fabricação do produto; VII - embargo de obra ou atividade;",
+     "translation": "instruments, gear, equipment or vehicles of any kind used in the offence; V - destruction or disabling of the product; VI - suspension of sale and manufacture of the product; VII - embargo of works or activity; (Machine-assisted translation.)",
+     "point": "Lists seizure of equipment and vehicles and embargo among administrative sanctions."
+    },
+    {
+     "sid": "BRA-P11",
+     "pinpoint": "Article 75",
+     "quote": "sendo o mínimo de R$ 50,00 (cinqüenta reais) e o máximo de R$ 50.000.000,00 (cinqüenta milhões de reais).",
+     "translation": "the minimum being R$ 50.00 (fifty reais) and the maximum R$ 50,000,000.00 (fifty million reais). (Machine-assisted translation.)",
+     "point": "Sets the administrative fine range under environmental law."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 52, VII-IX",
+     "quote": "VII - multa diária; (Inciso acrescido pelo Decreto nº 11.197, de 15/9/2022, em vigor em 30/11/2022) VIII - apreensão de minérios, bens e equipamentos; e",
+     "translation": "VII - daily fine; (item added by Decree No 11.197 of 15/9/2022, in force on 30/11/2022) VIII - seizure of ores, goods and equipment; and (Machine-assisted translation.)",
+     "point": "Adds daily fines and seizure of ore and equipment to mining sanctions."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 52, III",
+     "quote": "III - caducidade do título;",
+     "translation": "III - forfeiture of the title; (Machine-assisted translation.)",
+     "point": "Allows forfeiture of the mining title."
+    },
+    {
+     "sid": "BRA-P03",
+     "pinpoint": "Article 53",
+     "quote": "O valor da multa de que trata o inciso II do caput do art. 52 variará entre R$ 2.000,00 (dois mil reais) e R$ 1.000.000.000,00 (um bilhão de reais), conforme a gravidade da infração.",
+     "translation": "The amount of the fine in item II of art. 52 shall range from R$ 2,000.00 (two thousand reais) to R$ 1,000,000,000.00 (one billion reais), according to the seriousness of the offence. (Machine-assisted translation.)",
+     "point": "Sets the mining fine range."
+    }
+   ],
+   "gaps": [
+    "The environmental-sanctions decree (Decree No 6.514 of 2008), which sets the specific administrative fine for unlicensed mineral extraction, was not read."
+   ]
+  },
+  "enforcement": {
+   "status": "documented",
+   "summary": "Enforcement is active but uneven. The Federal Court of Accounts (TCU) found that the ANM uses utilisation permits for extraction in exploration areas far more than intended, issued them for substances or quantities beyond the rules, and that there is evidence of illegal mining under such permits without environmental licensing; it ordered the ANM to make the permits conditional on a prior environmental licence and to sanction breaches. A separate TCU audit found an average royalty evasion rate of 40,2% among audited payers and very few ANM inspections. Archive records show frequent Federal Police operations against illegal sand extraction with arrests and dredge seizures, prosecutions for usurpation of Union property, civil suits by federal prosecutors for restitution and restoration, and court rulings on sand mining zoning in Rio Grande do Sul.",
+   "provisions": [
+    {
+     "sid": "BRA-P17",
+     "pinpoint": "Summary",
+     "quote": "Há também evidências de lavra ilegal, mediante guias de utilização sem licenciamento ambiental.",
+     "translation": "There is also evidence of illegal mining through utilisation permits without environmental licensing. (Machine-assisted translation.)",
+     "point": "Reports TCU findings of illegal mining under ANM permits."
+    },
+    {
+     "sid": "BRA-P17",
+     "pinpoint": "Summary",
+     "quote": "A auditoria também constatou a emissão de guias de utilização para a lavra de substâncias não previstas e/ou em quantidade superior aos limites estabelecidos nos normativos correlatos.",
+     "translation": "The audit also found utilisation permits issued for mining substances not provided for and/or in quantities above the limits set in the related rules. (Machine-assisted translation.)",
+     "point": "Records permits issued beyond legal limits."
+    },
+    {
+     "sid": "BRA-P17",
+     "pinpoint": "Summary",
+     "quote": "revise a Portaria-DNPM 155/2016 para condicionar a emissão de guias de utilização à previa apresentação do licenciamento ambiental",
+     "translation": "revise DNPM Ordinance 155/2016 to make the issue of utilisation permits conditional on the prior presentation of environmental licensing (Machine-assisted translation.)",
+     "point": "Orders the ANM to tie permits to environmental licensing."
+    },
+    {
+     "sid": "BRA-P18",
+     "pinpoint": "Summary",
+     "quote": "O percentual médio de sonegação entre 134 processos fiscalizados pela ANM, cujos titulares pagaram espontaneamente a Cfem, foi de 40,2%.",
+     "translation": "The average evasion rate among 134 cases inspected by the ANM, whose holders paid the CFEM spontaneously, was 40.2%. (Machine-assisted translation.)",
+     "point": "Quantifies royalty evasion found by the TCU."
+    }
+   ],
+   "records": [
+    "brazil:BRA-057",
+    "brazil:BRA-062",
+    "brazil:BRA-059",
+    "brazil:BRA-060",
+    "brazil:BRA-064",
+    "brazil:BRA-058",
+    "brazil:BRA-056",
+    "brazil:BRA-063",
+    "brazil:BRA-005",
+    "brazil:BRA-010",
+    "brazil:BRA-011",
+    "brazil:BRA-018",
+    "brazil:BRA-017",
+    "brazil:BRA-009",
+    "brazil:BRA-016",
+    "brazil:BRA-003",
+    "brazil:BRA-037"
+   ],
+   "gaps": [
+    "The full text of TCU Acórdão 1368/2024 and of the CFEM audit acórdão were not read (only the TCU's official summaries); the TCU findings are not specific to sand.",
+    "No national statistics on prosecutions, seizures or fines for illegal sand extraction were found."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "The royalty is the financial compensation for mineral exploitation (CFEM). Its rate for rocks, sand, gravel, saibro and other substances used directly in construction is 1%, within a legal ceiling of 4%, charged on gross sales revenue less taxes. Most of the CFEM goes to the places where mining happens: 60% to the Federal District and municipalities where production occurs, and 15% to affected municipalities. The Constitution guarantees states and municipalities a share of mineral revenue or compensation. The TCU found heavy evasion of the CFEM. No export ban, quota or import rule for sand was found.",
+   "provisions": [
+    {
+     "sid": "BRA-P13",
+     "pinpoint": "Annex, a)",
+     "quote": "1% (um por cento) Rochas, areias, cascalhos, saibros e demais substâncias minerais quando destinadas ao uso imediato na construção civil",
+     "translation": "1% (one per cent) Rocks, sands, gravels, saibros and other mineral substances when intended for immediate use in civil construction (Machine-assisted translation.)",
+     "point": "Sets the CFEM rate for construction sand and gravel."
+    },
+    {
+     "sid": "BRA-P13",
+     "pinpoint": "Article 2, caput",
+     "quote": "As alíquotas da Compensação Financeira pela Exploração de Recursos Minerais (CFEM) serão aquelas constantes do Anexo desta Lei, observado o limite de 4% (quatro por cento)",
+     "translation": "The rates of the Financial Compensation for the Exploitation of Mineral Resources (CFEM) shall be those in the Annex to this Law, subject to the limit of 4% (four per cent) (Machine-assisted translation.)",
+     "point": "Caps CFEM rates."
+    },
+    {
+     "sid": "BRA-P13",
+     "pinpoint": "Article 2, I",
+     "quote": "na venda, sobre a receita bruta da venda, deduzidos os tributos incidentes sobre sua comercialização;",
+     "translation": "on sale, on the gross sales revenue, less the taxes levied on its sale; (Machine-assisted translation.)",
+     "point": "Sets the CFEM base."
+    },
+    {
+     "sid": "BRA-P13",
+     "pinpoint": "Article 2, § 2, VI",
+     "quote": "VI - 60% (sessenta por cento) para o Distrito Federal e os Municípios onde ocorrer a produção;",
+     "translation": "VI - 60% (sixty per cent) to the Federal District and the Municipalities where production occurs; (Machine-assisted translation.)",
+     "point": "Gives most of the CFEM to producing municipalities."
+    },
+    {
+     "sid": "BRA-P13",
+     "pinpoint": "Article 2, § 2, VII",
+     "quote": "VII - 15% (quinze por cento) para o Distrito Federal e os Municípios, quando a produção ocorrer em seus territórios",
+     "translation": "VII - 15% (fifteen per cent) to the Federal District and the Municipalities, when production occurs in their territories (Machine-assisted translation.)",
+     "point": "Allocates a further share to municipalities, including affected ones."
+    },
+    {
+     "sid": "BRA-P01",
+     "pinpoint": "Article 20, § 1",
+     "quote": "de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração.",
+     "translation": "of other mineral resources in their territory, continental shelf, territorial sea or exclusive economic zone, or financial compensation for that exploitation. (Machine-assisted translation.)",
+     "point": "Guarantees subnational governments a share of mineral revenue."
+    }
+   ],
+   "gaps": [
+    "No sand export ban, quota or import rule was found, and federal trade rules for sand were not searched in depth.",
+    "Municipal fees for the local licence and the ANM registration fee were not read."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Federal rules give the public access to environmental impact reports and provide for public hearings in licensing where applicable. Where a licence is granted to a third party after the landowner's licence is cancelled, the new holder must pay the landowner rent and compensation for damage. No federal provision on manual sand workers' livelihoods or a dedicated grievance route for sand extraction was found.",
+   "provisions": [
+    {
+     "sid": "BRA-P06",
+     "pinpoint": "Article 11",
+     "quote": "Respeitado o sigilo industrial, assim solicitando e demonstrando pelo interesse o RIMA será acessível ao público.",
+     "translation": "Subject to industrial secrecy, when so requested and the interest shown, the RIMA shall be accessible to the public. (Machine-assisted translation.)",
+     "point": "Makes the environmental impact report public."
+    },
+    {
+     "sid": "BRA-P06",
+     "pinpoint": "Article 11, § 2",
+     "quote": "promoverá a realização de audiência pública para informação sobre o projeto e seus impactos ambientais e discussão do RIMA.",
+     "translation": "shall hold a public hearing to inform about the project and its environmental impacts and to discuss the RIMA. (Machine-assisted translation.)",
+     "point": "Provides for public hearings on the EIA."
+    },
+    {
+     "sid": "BRA-P07",
+     "pinpoint": "Article 3",
+     "quote": "garantida a realização de audiências públicas, quando couber, de acordo com a regulamentação.",
+     "translation": "public hearings being guaranteed, where applicable, in accordance with the regulations. (Machine-assisted translation.)",
+     "point": "Guarantees public hearings in licensing where applicable."
+    },
+    {
+     "sid": "BRA-P04",
+     "pinpoint": "Article 11",
+     "quote": "é obrigado a pagar ao proprietário do solo renda pela ocupação do terreno e indenização pelos danos ocasionados ao imóvel",
+     "translation": "is obliged to pay the landowner rent for occupying the land and compensation for damage caused to the property (Machine-assisted translation.)",
+     "point": "Requires rent and compensation to the landowner."
+    }
+   ],
+   "gaps": [
+    "No federal provision on artisanal sand extractors (areeiros), riverine or traditional communities affected by sand extraction, or a grievance mechanism was found; state rules were not read."
+   ]
+  },
+  "alternatives": {
+   "status": "partial",
+   "summary": "A CONAMA resolution on construction waste classes construction and demolition waste such as concrete, bricks and paving rubble as Class A waste, reusable or recyclable as aggregates, and requires that it be reused or recycled as aggregates or stored in landfills that allow later recycling. No federal target or policy promoting manufactured sand or other substitutes for natural sand was found.",
+   "provisions": [
+    {
+     "sid": "BRA-P19",
+     "pinpoint": "Article 3, I",
+     "quote": "Classe A - são os resíduos reutilizáveis ou recicláveis como agregados, tais como: a) de construção, demolição, reformas e reparos de pavimentação e de outras obras de infra-estrutura",
+     "translation": "Class A - waste that can be reused or recycled as aggregates, such as: a) from construction, demolition, renovation and repair of paving and other infrastructure works (Machine-assisted translation.)",
+     "point": "Defines construction waste recyclable as aggregate."
+    },
+    {
+     "sid": "BRA-P19",
+     "pinpoint": "Article 10, I",
+     "quote": "Classe A: deverão ser reutilizados ou reciclados na forma de agregados, ou encaminhados a áreas de aterro de resíduos da construção civil, sendo dispostos de modo a permitir a sua utilização ou reciclagem futura;",
+     "translation": "Class A: must be reused or recycled as aggregates, or sent to construction-waste landfill areas, placed so as to allow their future use or recycling; (Machine-assisted translation.)",
+     "point": "Requires Class A waste to be recycled as aggregate or stored for later recycling."
+    }
+   ],
+   "gaps": [
+    "Later amendments to CONAMA Resolution 307 and the National Solid Waste Policy (Law No 12.305 of 2010) were not read; no target for recycled aggregates or manufactured sand was found."
+   ]
+  }
+ }
+}

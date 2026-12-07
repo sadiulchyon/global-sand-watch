@@ -1,0 +1,756 @@
+{
+ "schemaVersion": 1,
+ "country": "Mexico",
+ "watch": "mexico",
+ "scope": "Federal law: National Waters Law (consolidated to its December 2025 amendment) and its Regulations, Mining Law, LGEEPA and its EIA Regulations, Federal Duties Law, General Law of National Assets; CONAGUA concession criteria, SEMARNAT statistics, one federal audit (ASF) and one PROFEPA enforcement release. Mexico City is the only state-level text covered (construction-waste recycling). State rules on pits outside national waters are not covered.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "MEX-P01",
+   "title": "National Waters Law (consolidated text, last amended 11 December 2025)",
+   "originalTitle": "Ley de Aguas Nacionales",
+   "issuer": "Congress of the Union; Chamber of Deputies, Secretariat of Parliamentary Services (consolidated text)",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2025-12-11",
+   "dateKind": "last amendment published in the DOF (consolidated text)",
+   "dateQuote": "Última reforma publicada DOF 11-12-2025",
+   "status": "In force",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAN.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P02",
+   "title": "Regulations of the National Waters Law (consolidated text, last amended 25 August 2014)",
+   "originalTitle": "Reglamento de la Ley de Aguas Nacionales",
+   "issuer": "Federal Executive; Chamber of Deputies, Secretariat of Parliamentary Services (consolidated text)",
+   "docType": "Rules",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2014-08-25",
+   "dateKind": "last amendment published in the DOF (consolidated text)",
+   "dateQuote": "Última reforma publicada DOF 25-08-2014",
+   "status": "In force",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAN_250814.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P03",
+   "title": "Mining Law (formerly \"Ley Minera\"; consolidated text, last amended 8 May 2023)",
+   "originalTitle": "Ley de Minería (antes \"Ley Minera\")",
+   "issuer": "Congress of the Union; Chamber of Deputies, Secretariat of Parliamentary Services (consolidated text)",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2023-05-08",
+   "dateKind": "last amendment published in the DOF (consolidated text)",
+   "dateQuote": "Última reforma publicada DOF 08-05-2023",
+   "status": "In force",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMin.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P04",
+   "title": "General Law of Ecological Balance and Environmental Protection (LGEEPA; consolidated text, last amended 19 January 2026)",
+   "originalTitle": "Ley General del Equilibrio Ecológico y la Protección al Ambiente",
+   "issuer": "Congress of the Union; Chamber of Deputies, Secretariat of Parliamentary Services (consolidated text)",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2026-01-19",
+   "dateKind": "last amendment published in the DOF (consolidated text)",
+   "dateQuote": "Última reforma publicada DOF 19-01-2026",
+   "status": "In force",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGEEPA.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P05",
+   "title": "LGEEPA Regulations on Environmental Impact Assessment (consolidated text, last amended 31 October 2014)",
+   "originalTitle": "Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en materia de Evaluación del Impacto Ambiental",
+   "issuer": "Federal Executive; Chamber of Deputies, Secretariat of Parliamentary Services (consolidated text)",
+   "docType": "Rules",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2014-10-31",
+   "dateKind": "last amendment published in the DOF (consolidated text)",
+   "dateQuote": "Última reforma publicada DOF 31-10-2014",
+   "status": "In force",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MEIA_311014.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P06",
+   "title": "Federal Duties Law (consolidated text, last amended 13 November 2026)",
+   "originalTitle": "Ley Federal de Derechos",
+   "issuer": "Congress of the Union; Chamber of Deputies, Secretariat of Parliamentary Services (consolidated text)",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2026-11-13",
+   "dateKind": "last amendment published in the DOF (consolidated text)",
+   "dateQuote": "Última reforma publicada DOF 13-11-2026",
+   "status": "In force",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P07",
+   "title": "General Law of National Assets (consolidated text, last amended 14 November 2025)",
+   "originalTitle": "Ley General de Bienes Nacionales",
+   "issuer": "Congress of the Union; Chamber of Deputies, Secretariat of Parliamentary Services (consolidated text)",
+   "docType": "Statute",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2025-11-14",
+   "dateKind": "last amendment published in the DOF (consolidated text)",
+   "dateQuote": "Última reforma publicada DOF 14-11-2025",
+   "status": "In force",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGBN.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P08",
+   "title": "CONAGUA criteria and guidelines for granting or refusing a concession or assignment to extract stone materials",
+   "originalTitle": "Criterios y Lineamientos para otorgar una concesión o asignación para la extracción de materiales pétreos o negar la misma",
+   "issuer": "National Water Commission (CONAGUA)",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.gob.mx/cms/uploads/attachment/file/666158/Criterios_para_otorgar_concesi_n_de_extracci_n_de_materiales_p_treos.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P09",
+   "title": "Concession titles and resources in riverbanks or federal zones and in the extraction of construction materials in national assets managed by CONAGUA (SEMARNAT environmental statistics compendium table)",
+   "originalTitle": "Títulos de concesión y recursos concesionados en las riberas o zonas federales y en la extracción de materiales de construcción en los bienes nacionales a cargo de la CONAGUA",
+   "issuer": "SEMARNAT, Dirección General de Estadística e Información Ambiental (from CONAGUA data)",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://apps1.semarnat.gob.mx:8443/dgeia/compendio_2020/archivos/01_agua/d3_agua03_06.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P10",
+   "title": "Superior Audit Office: performance audit of CONAGUA collection and enforcement of duties and charges on national waters (2023 Public Account, audit 102)",
+   "originalTitle": "Desempeño de la Comisión Nacional del Agua en la Recaudación y Fiscalización de Derechos y Aprovechamientos de Aguas Nacionales",
+   "issuer": "Auditoría Superior de la Federación (ASF)",
+   "docType": "Audit",
+   "number": "Auditoría de Desempeño: 2023-5-16B00-07-0102-2024",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.asf.gob.mx/Trans/Informes/IR2023c/Documentos/Auditorias/2023_0102_a.pdf",
+   "language": "Spanish"
+  },
+  {
+   "sid": "MEX-P11",
+   "title": "PROFEPA sanctions extraction of stone material and damage to the Chicalote River, Aguascalientes (press release 306/2026)",
+   "originalTitle": "Sanciona Profepa extracción de material pétreo y afectación al Río Chicalote, en Aguascalientes",
+   "issuer": "Federal Attorney for Environmental Protection (PROFEPA)",
+   "docType": "Report",
+   "number": "Comunicado de prensa núm. 306/2026",
+   "jurisdiction": "National",
+   "date": "2026-06-09",
+   "dateKind": "published",
+   "dateQuote": "09 de junio de 2026",
+   "status": "Unknown",
+   "url": "https://www.gob.mx/profepa/prensa/sanciona-profepa-extraccion-de-material-petreo-y-afectacion-al-rio-chicalote-en-aguascalientes?idiom=es",
+   "language": "Spanish",
+   "recordId": "mexico:MEX-037"
+  },
+  {
+   "sid": "MEX-P12",
+   "title": "Mexico City environmental standard NACDMX-007-RNAT-2019 on construction and demolition waste (notice in the Official Gazette of Mexico City; copy held by PAOT)",
+   "originalTitle": "Aviso por el que se da a conocer la Norma Ambiental para la Ciudad de México NACDMX-007-RNAT-2019, que establece la clasificación y especificaciones de manejo integral para los residuos de la construcción y demolición en la Ciudad de México",
+   "issuer": "Secretaría del Medio Ambiente de la Ciudad de México (SEDEMA)",
+   "docType": "Gazette notice",
+   "number": "NACDMX-007-RNAT-2019",
+   "jurisdiction": "Mexico City",
+   "date": "2021-07-20",
+   "dateKind": "published in the Official Gazette of Mexico City",
+   "dateQuote": "20 de julio de 2021 GACETA OFICIAL DE LA CIUDAD DE MÉXICO",
+   "status": "In force",
+   "url": "https://paot.mx/centro/normas_a/2022/GOCDMX_21-07-20_SEDEMA-93-115.pdf",
+   "language": "Spanish"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Sand, gravel and stone taken from the beds of national waters (\"materiales pétreos\") are governed by the National Waters Law. The Law defines them as sand, gravel, stone or other construction material extracted from a lake basin, riverbed or the other national assets it lists, and places them under the water authority (CONAGUA and its basin bodies); a concession is required to exploit them. Riverbeds, lake basins and the riverbanks or federal zones beside them are national assets for common use under the General Law of National Assets. The Mining Law excludes rocks and their weathering products usable only as construction materials, so ordinary sand and gravel are not mining concessions. Outside national waters, the LGEEPA gives states the control of pollution from such non-reserved construction materials; state laws were not read.",
+   "provisions": [
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 3, fr. XXXVII",
+     "quote": "Materiales tales como arena, grava, piedra y/o cualquier otro tipo de material utilizado en la construcción, que sea extraído de un vaso, cauce o de cualesquiera otros bienes señalados en Artículo 113 de esta Ley",
+     "translation": "Materials such as sand, gravel, stone and/or any other type of material used in construction, extracted from a lake basin, riverbed or any other assets listed in Article 113 of this Law (machine-assisted)",
+     "point": "Defines stone materials (materiales pétreos) as construction sand, gravel and stone taken from beds and basins of national waters."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 113 Bis, first and second paragraphs",
+     "quote": "Quedarán al cargo de \"la Autoridad del Agua\" los materiales pétreos localizados dentro de los cauces de las aguas nacionales y en sus bienes públicos inherentes. Será obligatorio contar con concesión para el aprovechamiento de los materiales referidos.",
+     "translation": "Stone materials located within the beds of national waters and their inherent public assets shall be under the charge of \"the Water Authority\". A concession is mandatory to exploit these materials. (machine-assisted)",
+     "point": "Puts riverbed sand and gravel under the water authority and makes a concession compulsory for its use."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 113, fr. III-IV",
+     "quote": "Los cauces de las corrientes de aguas nacionales; IV. Las riberas o zonas federales contiguas a los cauces de las corrientes y a los vasos o depósitos de propiedad nacional",
+     "translation": "The beds of national water streams; IV. The riverbanks or federal zones adjoining the beds of streams and nationally owned basins or reservoirs (machine-assisted)",
+     "point": "Lists riverbeds and adjoining federal zones among the national assets the water authority administers."
+    },
+    {
+     "sid": "MEX-P07",
+     "pinpoint": "Art. 7, fr. VIII-IX",
+     "quote": "Los cauces de las corrientes y los vasos de los lagos, lagunas y esteros de propiedad nacional; IX.- Las riberas y zonas federales de las corrientes;",
+     "translation": "The beds of streams and the basins of nationally owned lakes, lagoons and estuaries; IX. The riverbanks and federal zones of streams; (machine-assisted)",
+     "point": "Classes riverbeds, lake basins and riverbank federal zones as national assets for common use."
+    },
+    {
+     "sid": "MEX-P07",
+     "pinpoint": "Art. 7, fr. IV-V",
+     "quote": "Las playas marítimas, entendiéndose por tales las partes de tierra que por virtud de la marea cubre y descubre el agua, desde los límites de mayor reflujo hasta los límites de mayor flujo anuales; V.- La zona federal marítimo terrestre;",
+     "translation": "Sea beaches, meaning the parts of land that the tide covers and uncovers, from the limits of greatest ebb to the limits of greatest annual flow; V. The federal maritime-terrestrial zone; (machine-assisted)",
+     "point": "Classes beaches and the federal maritime-terrestrial zone as national assets for common use."
+    },
+    {
+     "sid": "MEX-P03",
+     "pinpoint": "Art. 5, fr. IV",
+     "quote": "Las rocas o los productos de su descomposición que sólo puedan utilizarse para la fabricación de materiales de construcción o se destinen a este fin;",
+     "translation": "Rocks or the products of their decomposition that can only be used to make construction materials or are intended for that purpose; (machine-assisted)",
+     "point": "Excludes construction rock, sand and gravel from the Mining Law."
+    },
+    {
+     "sid": "MEX-P04",
+     "pinpoint": "Art. 7, fr. X",
+     "quote": "La prevención y el control de la contaminación generada por el aprovechamiento de las sustancias no reservadas a la Federación, que constituyan depósitos de naturaleza similar a los componentes de los terrenos",
+     "translation": "The prevention and control of pollution generated by the exploitation of substances not reserved to the Federation that form deposits similar in nature to the components of the land (machine-assisted)",
+     "point": "Gives states the control of pollution from extraction of non-reserved substances such as construction materials."
+    }
+   ],
+   "gaps": [
+    "State laws and rules on sand and gravel pits outside national waters (for example the State of Mexico, Jalisco, Oaxaca, Baja California) were not read.",
+    "Which authority grants extraction from beaches and the seabed (the federal maritime-terrestrial zone regulations) was not read.",
+    "The new General Water Law (Ley General de Aguas) was downloaded; it does not mention stone materials, so it was not cited."
+   ]
+  },
+  "licensing": {
+   "status": "partial",
+   "summary": "CONAGUA (through its basin bodies) grants concessions for extracting stone materials. Under the Regulations, extraction may be granted only in riverbeds and lake basins, never in the riverbanks or federal zones, and only if protection or safety zones are not affected. Concessions may be put out to competitive tender on published terms that weigh rational use and hydraulic improvement of the stretch, and may be granted by volume or by extraction period. Applicants state the material, volumes, commercial value and use; CONAGUA criteria require one application per extraction bank, a monthly extraction programme and an environmental impact authorisation. The concession is revoked for extracting more than authorised, breaching standards, unpaid duties, damaging water ecosystems or letting third parties extract. No electronic permit or transit-pass system was found.",
+   "provisions": [
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 176, first paragraph",
+     "quote": "La extracción de materiales pétreos sólo se podrá concesionar en los cauces y vasos, siempre y cuando no se afecten las zonas de protección o seguridad de los mismos.",
+     "translation": "The extraction of stone materials may only be granted by concession in riverbeds and lake basins, provided their protection or safety zones are not affected. (machine-assisted)",
+     "point": "Limits concessions to riverbeds and lake basins, and only where protection zones are not affected."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 176, first paragraph",
+     "quote": "\"La Comisión\" no expedirá concesiones para la explotación de materiales pétreos de las riberas o zonas federales de los cauces y vasos de propiedad nacional.",
+     "translation": "\"The Commission\" shall not issue concessions for exploiting stone materials from the riverbanks or federal zones of nationally owned beds and basins. (machine-assisted)",
+     "point": "Bars concessions for extracting from riverbanks and federal zones."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 176, last paragraphs",
+     "quote": "Las concesiones para la extracción de materiales pétreos podrán ser objeto de concurso, de acuerdo a las bases que para tal efecto se publiquen, en las cuales se considerará la explotación racional de los materiales y la mejoría de las condiciones hidráulicas del tramo concesionado.",
+     "translation": "Concessions for extracting stone materials may be put out to tender under published terms, which shall consider the rational exploitation of the materials and the improvement of the hydraulic conditions of the conceded stretch. (machine-assisted)",
+     "point": "Allows competitive tenders that weigh rational use and hydraulic improvement."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 176, last paragraph",
+     "quote": "Las concesiones se podrán otorgar por volumen o por el periodo de extracción solicitado.",
+     "translation": "Concessions may be granted by volume or for the extraction period requested. (machine-assisted)",
+     "point": "Lets concessions be set by volume or by period."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 174 (application)",
+     "quote": "Cuando se pretenda realizar la explotación de materiales deberán precisarse sus características, volúmenes de extracción, su valor comercial y el uso a que vayan a destinarse.",
+     "translation": "Where materials are to be exploited, their characteristics, extraction volumes, commercial value and intended use must be specified. (machine-assisted)",
+     "point": "Requires applications to state the material, volumes, commercial value and use."
+    },
+    {
+     "sid": "MEX-P08",
+     "pinpoint": "Requirement 1",
+     "quote": "Concesión para la extracción de materiales o mediante un escrito que contenga la información señalada en ambas solicitudes por cada banco de material.",
+     "translation": "Concession for the extraction of materials, or by a written submission containing the information indicated in both application forms, for each material bank. (machine-assisted)",
+     "point": "Requires a separate application for each extraction bank."
+    },
+    {
+     "sid": "MEX-P08",
+     "pinpoint": "Additional information (d)",
+     "quote": "Las concesiones se podrán otorgar por volumen o por el período de extracción solicitado, deberá presentar un programa mensual de extracción.",
+     "translation": "Concessions may be granted by volume or for the extraction period requested; a monthly extraction programme must be submitted. (machine-assisted)",
+     "point": "Requires concessionaires to file a monthly extraction programme."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 113 Bis, fr. I-II",
+     "quote": "Disponer de materiales pétreos en volúmenes mayores que los autorizados; II. Disponer de materiales pétreos sin cumplir con las Normas Oficiales Mexicanas respectivas;",
+     "translation": "Taking stone materials in volumes greater than those authorised; II. Taking stone materials without complying with the respective Mexican Official Standards; (machine-assisted)",
+     "point": "Makes over-extraction and breach of standards grounds for revoking the concession."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 113 Bis, fr. VI",
+     "quote": "Dañar ecosistemas vitales al agua como consecuencia de la disposición de materiales pétreos;",
+     "translation": "Damaging ecosystems vital to water as a result of taking stone materials; (machine-assisted)",
+     "point": "Makes damage to water ecosystems a ground for revocation."
+    }
+   ],
+   "gaps": [
+    "No electronic permit, transit-pass or truck-tracking system for stone materials was found.",
+    "Published tender terms (bases de concurso) and concession durations in practice were not found."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "Extraction is not allowed in the riverbank or federal zone, which the Law defines as strips ten metres wide alongside the channel (five metres where the channel is no wider than five metres). Where the channel cannot be worked from one bank, mechanical methods must not obstruct the flow; in intermittent streams extraction must not harmfully change the natural hydraulic section or affect the banks, the federal zone or the protection zone. Concessionaires must restore the banks, returning overburden and fill so the site can revegetate. No national depth, distance-from-bridge or seasonal limits were found, and no Mexican Official Standard (NOM) on stone-material extraction was found.",
+   "provisions": [
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 3, fr. XLVII",
+     "quote": "Las fajas de diez metros de anchura contiguas al cauce de las corrientes o al vaso de los depósitos de propiedad nacional, medidas horizontalmente a partir del nivel de aguas máximas ordinarias.",
+     "translation": "The strips ten metres wide adjoining the channel of streams or the basin of nationally owned reservoirs, measured horizontally from the ordinary high-water level. (machine-assisted)",
+     "point": "Defines the riverbank federal zone as a strip ten metres wide."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 3, fr. XLVII",
+     "quote": "La amplitud de la ribera o zona federal será de cinco metros en los cauces con una anchura no mayor de cinco metros.",
+     "translation": "The width of the riverbank or federal zone shall be five metres in channels no wider than five metres. (machine-assisted)",
+     "point": "Narrows the federal zone to five metres beside small channels."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 176, fr. I",
+     "quote": "En el caso de cauces cuyas características hidráulicas impidan la extracción de los materiales desde una de las márgenes, el concesionario deberá emplear procedimientos mecánicos que no afecten el libre flujo de la corriente;",
+     "translation": "Where the hydraulic characteristics of the channel prevent extraction from one of the banks, the concessionaire must use mechanical procedures that do not affect the free flow of the stream; (machine-assisted)",
+     "point": "Requires in-channel machinery not to obstruct the flow."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 176, fr. II",
+     "quote": "En el caso de corrientes intermitentes, la extracción no deberá modificar en forma perjudicial la sección hidráulica natural, ni afectar los márgenes, la zona federal o la zona de protección",
+     "translation": "In intermittent streams, extraction must not harmfully modify the natural hydraulic section, nor affect the banks, the federal zone or the protection zone (machine-assisted)",
+     "point": "Protects the hydraulic section and banks of intermittent streams."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 176, fr. III",
+     "quote": "Los concesionarios para la extracción de materiales pétreos deberán recuperar los bancos de acuerdo con las condiciones ambientales y de paisaje de la zona donde se localicen",
+     "translation": "Concessionaires for the extraction of stone materials must restore the banks according to the environmental and landscape conditions of the area where they are located (machine-assisted)",
+     "point": "Requires restoration of extraction banks."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 176, fr. III",
+     "quote": "deberán devolver al sitio los materiales resultado del despalme y, en su caso, el producto de excavaciones, mediante nivelaciones o cortes que faciliten la revegetación",
+     "translation": "they must return to the site the stripped overburden and, where applicable, the excavated material, through levelling or cuts that make revegetation easier (machine-assisted)",
+     "point": "Requires overburden to be returned and the site levelled for revegetation."
+    }
+   ],
+   "gaps": [
+    "No Mexican Official Standard (NOM) on stone-material extraction was found; basin-level rules on extraction control, which the CONAGUA criteria mention \"en caso de que exista\", were not found.",
+    "Depth, volume per site, distance from bridges and infrastructure, and seasonal limits: none found in the national texts read."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Works and activities in rivers, lakes, coastal ecosystems and their federal zones need prior environmental impact authorisation from SEMARNAT under the LGEEPA. The EIA Regulations list any commercial activity in rivers, lakes, lagoons and estuaries connected to the sea, their shores or federal zones, and dredging of national water bodies. CONAGUA criteria require the impact authorisation, or proof of exemption, with a concession application, along with topography and bathymetry for each extraction bank. No replenishment or sediment-budget study requirement was found.",
+   "provisions": [
+    {
+     "sid": "MEX-P04",
+     "pinpoint": "Art. 28, fr. X",
+     "quote": "Obras y actividades en humedales, ecosistemas costeros, lagunas, ríos, lagos y esteros conectados con el mar, así como en sus litorales o zonas federales.",
+     "translation": "Works and activities in wetlands, coastal ecosystems, lagoons, rivers, lakes and estuaries connected to the sea, and on their shores or federal zones. (machine-assisted)",
+     "point": "Requires prior environmental impact authorisation for works in rivers, lakes, coasts and their federal zones."
+    },
+    {
+     "sid": "MEX-P04",
+     "pinpoint": "Art. 28, first paragraph",
+     "quote": "quienes pretendan llevar a cabo alguna de las siguientes obras o actividades, requerirán previamente la autorización en materia de impacto ambiental de la Secretaría:",
+     "translation": "those who intend to carry out any of the following works or activities shall require prior environmental impact authorisation from the Secretariat: (machine-assisted)",
+     "point": "Makes SEMARNAT authorisation a precondition for the listed works."
+    },
+    {
+     "sid": "MEX-P05",
+     "pinpoint": "Art. 5, R) fr. II",
+     "quote": "Cualquier actividad que tenga fines u objetivos comerciales, con excepción de las actividades pesqueras",
+     "translation": "Any activity with commercial purposes or objectives, except fishing activities (machine-assisted)",
+     "point": "Brings any commercial activity in rivers, lakes, coastal lagoons and their federal zones under EIA."
+    },
+    {
+     "sid": "MEX-P05",
+     "pinpoint": "Art. 5, A) fr. X",
+     "quote": "Obras de dragado de cuerpos de agua nacionales;",
+     "translation": "Dredging works in national water bodies; (machine-assisted)",
+     "point": "Brings dredging of national water bodies under EIA."
+    },
+    {
+     "sid": "MEX-P08",
+     "pinpoint": "Requirement 12",
+     "quote": "Autorización en materia de impacto ambiental o documento que acredite la exención, en su caso.",
+     "translation": "Environmental impact authorisation or a document proving exemption, as applicable. (machine-assisted)",
+     "point": "Requires the EIA authorisation or exemption with each concession application."
+    },
+    {
+     "sid": "MEX-P08",
+     "pinpoint": "Requirement 11",
+     "quote": "que incluya la topografía y batimetría por banco de extracción. Su construcción no deberá perjudicar el régimen hidráulico ni lesionar derechos de terceros.",
+     "translation": "including the topography and bathymetry for each extraction bank. Their construction must not harm the hydraulic regime or infringe the rights of third parties. (machine-assisted)",
+     "point": "Requires topographic and bathymetric surveys for each extraction bank."
+    }
+   ],
+   "gaps": [
+    "No replenishment, sediment-budget or basin-wide survey requirement found.",
+    "EIA practice for sand banks (number of authorisations, exemptions) not found."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "The water authority must supervise extraction and periodically review whether concessions are valid and complied with. Extractors must keep a daily record of volumes extracted in a format authorised by the tax administration. Stone-material concessions are entered in the Public Register of Water Rights (REPDA). SEMARNAT publishes yearly totals: the latest year in its table shows 3,972 extraction titles with a conceded volume of 267,668,041 cubic metres a year. The federal audit office found 4,517 stone-material titles in the REPDA, including 5 with zero extraction volume and 1 duplicate. No GPS, satellite, drone or weighbridge monitoring requirement was found.",
+   "provisions": [
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 113 Bis, third paragraph",
+     "quote": "“La Autoridad del Agua” vigilará la explotación de dichos materiales y revisará periódicamente la vigencia y cumplimiento de las concesiones otorgadas a personas físicas y morales, con carácter público o privado.",
+     "translation": "\"The Water Authority\" shall supervise the exploitation of these materials and periodically review the validity and compliance of concessions granted to individuals and legal entities, public or private. (machine-assisted)",
+     "point": "Requires the water authority to supervise extraction and review concessions periodically."
+    },
+    {
+     "sid": "MEX-P06",
+     "pinpoint": "Art. 236, fourth paragraph",
+     "quote": "Las personas físicas y morales que extraigan materiales pétreos, estarán obligados a llevar un registro diario de los volúmenes extraídos en el formato que para tal efecto autorice el Servicio de Administración Tributaria.",
+     "translation": "Individuals and legal entities that extract stone materials shall keep a daily record of the volumes extracted in the format authorised by the Tax Administration Service. (machine-assisted)",
+     "point": "Requires a daily log of extracted volumes."
+    },
+    {
+     "sid": "MEX-P08",
+     "pinpoint": "Additional considerations 2",
+     "quote": "Los derechos de explotación, uso o aprovechamiento de materiales pétreos inscritos en el Registro Público de Derechos de Agua.",
+     "translation": "The rights to exploit, use or take stone materials entered in the Public Register of Water Rights. (machine-assisted)",
+     "point": "Shows stone-material rights are entered in the REPDA and weighed before a new concession."
+    },
+    {
+     "sid": "MEX-P09",
+     "pinpoint": "Table, final total row",
+     "quote": "Total Total 115,643 2,345,761,980 3,972 267,668,041",
+     "translation": "Total Total 115,643 2,345,761,980 3,972 267,668,041 (columns: federal-zone occupation titles, conceded area in m2, extraction titles, conceded extraction volume in m3/year) (machine-assisted)",
+     "point": "The latest year in the table shows 3,972 extraction titles and 267,668,041 cubic metres a year conceded."
+    },
+    {
+     "sid": "MEX-P09",
+     "pinpoint": "Notes",
+     "quote": "Es el volumen permitido de extracción de materiales de construcción como arena, grava, piedra y otros, en aguas nacionales y bienes inherentes",
+     "translation": "It is the permitted extraction volume of construction materials such as sand, gravel, stone and others, in national waters and inherent assets (machine-assisted)",
+     "point": "Defines the published volume as the permitted extraction of sand, gravel and stone."
+    },
+    {
+     "sid": "MEX-P10",
+     "pinpoint": "Result c) a), REPDA",
+     "quote": "46,638 (8.0%) a obras en zonas de libre alumbramiento; 4,517 (0.8%) a títulos de materiales pétreos, y 455 (0.1%) a títulos de distritos de riego.",
+     "translation": "46,638 (8.0%) to works in free-pumping zones; 4,517 (0.8%) to stone-material titles, and 455 (0.1%) to irrigation district titles. (machine-assisted)",
+     "point": "The audit counted 4,517 stone-material titles in the REPDA."
+    },
+    {
+     "sid": "MEX-P10",
+     "pinpoint": "Footnote 8",
+     "quote": "5 títulos de extracción de materiales pétreos que tuvieron volúmenes de extracción en cero, y 1 título de extracción de materiales pétreos duplicado.",
+     "translation": "5 stone-material extraction titles that had zero extraction volumes, and 1 duplicated stone-material extraction title. (machine-assisted)",
+     "point": "The audit found 5 stone-material titles with zero volume and 1 duplicate in the register."
+    }
+   ],
+   "gaps": [
+    "No GPS, satellite, drone, CCTV or weighbridge requirement found.",
+    "Whether CONAGUA publishes inspection results for stone-material concessions is unknown."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Exploiting riverbed assets or stone materials without a concession, or in greater quantity or a different way than the title allows, are administrative offences that CONAGUA fines at 2,160 to 30,000 Units of Measure and Update (UMA), and it may close works and suspend or revoke concessions; fines rise by up to a third on repeat offences. Damage to banks and channels must be fully repaired. Since the December amendment, altering, diverting or obstructing channels without authorisation in a way that harms hydraulic conditions or endangers people or ecosystems is a federal crime punished by three months to five years in prison. Using national assets without a concession is also a crime under the General Law of National Assets, punished by two to twelve years in prison.",
+   "provisions": [
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 119, fr. XXIII",
+     "quote": "Explotar, usar o aprovechar bienes nacionales determinados en los Artículos 113 y 113 BIS de esta Ley, sin contar con título de concesión;",
+     "translation": "Exploiting, using or taking national assets specified in Articles 113 and 113 BIS of this Law without a concession title; (machine-assisted)",
+     "point": "Makes extraction without a concession an offence."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 119, fr. XXIV",
+     "quote": "en cantidad superior o en forma distinta a lo establecido en el respectivo título de concesión;",
+     "translation": "in a quantity greater than, or in a manner different from, that set in the respective concession title; (machine-assisted)",
+     "point": "Makes extraction beyond the concession an offence."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 120, fr. III",
+     "quote": "Multa de 2,160 a 30,000 Unidades de Medida y Actualización, en el caso de violación a las fracciones II, III, IV, V, VII, VIII, IX, XIII, XIV, XV, XVII, XX, XXIII, XXIV, XXV, XXVI, y XXVII;",
+     "translation": "Fine of 2,160 to 30,000 Units of Measure and Update for violations of sections II, III, IV, V, VII, VIII, IX, XIII, XIV, XV, XVII, XX, XXIII, XXIV, XXV, XXVI and XXVII; (machine-assisted)",
+     "point": "Sets fines of 2,160 to 30,000 UMA for unlicensed or excess extraction."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 120, fr. IV-V",
+     "quote": "La suspensión o revocación de las concesiones, asignaciones, permisos o autorizaciones correspondientes, según la gravedad de la falta.",
+     "translation": "Suspension or revocation of the corresponding concessions, assignments, permits or authorisations, according to the seriousness of the offence. (machine-assisted)",
+     "point": "Allows suspension or revocation of the concession."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 120, reincidence",
+     "quote": "En caso de reincidencia, la multa se incrementará hasta en una tercera parte de los montos previstos en este artículo, así como la revocación del título y la clausura definitiva.",
+     "translation": "In case of repeat offence, the fine shall be increased by up to one third of the amounts set in this article, together with revocation of the title and permanent closure. (machine-assisted)",
+     "point": "Raises fines and adds revocation and permanent closure for repeat offenders."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 113 Bis, last paragraph",
+     "quote": "De detectarse daños apreciables a taludes, cauces y otros elementos vinculados con la gestión del agua, a juicio de \"la Autoridad del Agua\", conforme a sus respectivas atribuciones, deberán repararse totalmente por las personas causantes",
+     "translation": "If appreciable damage to slopes, channels and other elements linked to water management is detected, in the judgement of \"the Water Authority\", it must be fully repaired by those who caused it (machine-assisted)",
+     "point": "Requires those responsible to repair damage to banks and channels in full."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 123 Bis 4",
+     "quote": "Se le impondrán de tres meses a cinco años de prisión y multa de doscientas a dos mil Unidades de Medida y Actualización a quien, sin autorización expedida por la autoridad competente altere, desvíe u obstruya los cauces",
+     "translation": "Three months to five years in prison and a fine of two hundred to two thousand Units of Measure and Update shall be imposed on whoever, without authorisation from the competent authority, alters, diverts or obstructs the channels (machine-assisted)",
+     "point": "Makes unauthorised alteration or obstruction of channels a crime with prison."
+    },
+    {
+     "sid": "MEX-P07",
+     "pinpoint": "Art. 150",
+     "quote": "La pena señalada en el artículo anterior se impondrá a quien use, aproveche o explote un bien que pertenece a la Nación, sin haber obtenido previamente concesión, permiso o autorización",
+     "translation": "The penalty set in the previous article shall be imposed on whoever uses, takes or exploits an asset belonging to the Nation without first obtaining a concession, permit or authorisation (machine-assisted)",
+     "point": "Makes exploiting national assets without a concession a crime."
+    },
+    {
+     "sid": "MEX-P07",
+     "pinpoint": "Art. 149",
+     "quote": "Se sancionará con prisión de dos a doce años y multa de trescientas a mil veces el salario mínimo general diario vigente para el Distrito Federal",
+     "translation": "Shall be punished with two to twelve years in prison and a fine of three hundred to one thousand times the general daily minimum wage in force for the Federal District (machine-assisted)",
+     "point": "Sets the prison term and fine that the next article applies to unlicensed use of national assets."
+    }
+   ],
+   "gaps": [
+    "The Federal Penal Code has no offence specific to sand or stone extraction in the environmental-crimes title read; whether its other provisions are used in sand cases is unknown.",
+    "Seizure of machinery: PROFEPA press releases report seizures, but the legal basis in the LGEEPA was not quoted."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The federal environmental enforcement agency (PROFEPA) regularly closes extraction banks in rivers for lacking an environmental impact authorisation, often with CONAGUA and the National Guard. In one case on the Chicalote River it found extraction over about 2,349 square metres with excavations seven to eight metres deep, and imposed a total temporary closure. The archive holds PROFEPA closures and machinery seizures in Oaxaca, Chiapas, Veracruz, Chihuahua and Aguascalientes, investigations of concessions in Baja California and Tabasco, and a parliamentary motion on the San Rodrigo River. No court judgments were read.",
+   "provisions": [
+    {
+     "sid": "MEX-P11",
+     "pinpoint": "Press release, second paragraph",
+     "quote": "Durante la diligencia se constató en flagrancia la realización de trabajos de extracción de material pétreo en una superficie aproximada de 2,349",
+     "translation": "During the inspection, extraction of stone material was found in progress over an area of approximately 2,349 [m²]. (machine-assisted)",
+     "point": "PROFEPA caught extraction in progress over about 2,349 m² of the riverbed."
+    },
+    {
+     "sid": "MEX-P11",
+     "pinpoint": "Press release, second paragraph",
+     "quote": "Asimismo, se documentaron excavaciones con profundidades de entre siete y ocho metros, las cuales modificaron las condiciones naturales del cauce del río.",
+     "translation": "Excavations between seven and eight metres deep were also documented, which altered the natural conditions of the river channel. (machine-assisted)",
+     "point": "PROFEPA recorded excavations seven to eight metres deep that altered the channel."
+    },
+    {
+     "sid": "MEX-P11",
+     "pinpoint": "Press release, third paragraph",
+     "quote": "la Profepa impuso como medida de seguridad la clausura total temporal de las actividades de aprovechamiento de material pétreo en el sitio inspeccionado.",
+     "translation": "PROFEPA imposed, as a safety measure, the total temporary closure of the stone-material extraction activities at the inspected site. (machine-assisted)",
+     "point": "PROFEPA closed the site because no environmental impact authorisation was shown."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 123 Bis 1",
+     "quote": "En los casos en que se presuma la existencia de algún delito, \"la Comisión\" formulará la denuncia correspondiente ante el Ministerio Público que corresponda.",
+     "translation": "Where a crime is presumed to exist, \"the Commission\" shall file the corresponding complaint with the competent Public Prosecutor. (machine-assisted)",
+     "point": "Requires CONAGUA to report presumed crimes to prosecutors."
+    }
+   ],
+   "records": [
+    "mexico:MEX-037",
+    "mexico:MEX-036",
+    "mexico:MEX-041",
+    "mexico:MEX-040",
+    "mexico:MEX-044",
+    "mexico:MEX-042",
+    "mexico:MEX-043",
+    "mexico:MEX-039",
+    "mexico:MEX-038",
+    "mexico:MEX-022",
+    "mexico:MEX-003",
+    "mexico:MEX-002",
+    "mexico:MEX-024",
+    "mexico:MEX-011",
+    "mexico:MEX-028",
+    "mexico:MEX-029",
+    "mexico:MEX-014",
+    "mexico:MEX-020"
+   ],
+   "gaps": [
+    "No national statistics on inspections, closures, fines or prosecutions for stone-material extraction found.",
+    "No court judgments read.",
+    "CONAGUA inspection results not found."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Under the Federal Duties Law, anyone extracting materials from riverbeds, lake basins and nationally owned deposits pays a duty per cubic metre, MXN 37.41 for gravel and for sand, in advance each month on the volume planned. Material removed by desilting approved by CONAGUA is exempt. Sand and gravel taken from beaches, the federal maritime-terrestrial zone, reclaimed land or the seabed pay MXN 23.31 per cubic metre, with port dredging exempt. Each concession title for extraction from riverbeds and basins costs MXN 2,407.81 to process. No export ban, quota or import rule was found.",
+   "provisions": [
+    {
+     "sid": "MEX-P06",
+     "pinpoint": "Art. 236, first paragraph",
+     "quote": "Están obligadas a pagar el derecho por extracción de materiales, las personas físicas y morales que extraigan de los cauces, vasos y zonas de corrientes, así como de los depósitos de propiedad nacional, por cada metro cúbico",
+     "translation": "Individuals and legal entities that extract from beds, basins and stream zones, as well as from nationally owned deposits, are obliged to pay the duty for extraction of materials, for each cubic metre (machine-assisted)",
+     "point": "Sets a per-cubic-metre duty on riverbed and lakebed extraction."
+    },
+    {
+     "sid": "MEX-P06",
+     "pinpoint": "Art. 236, fr. I-II",
+     "quote": "I. Grava ...................................................................................................................... $37.41 II. Arena ...................................................................................................................... $37.41",
+     "translation": "I. Gravel ... $37.41 II. Sand ... $37.41 (machine-assisted)",
+     "point": "Sets the duty at 37.41 pesos per cubic metre for gravel and for sand."
+    },
+    {
+     "sid": "MEX-P06",
+     "pinpoint": "Art. 236, third paragraph",
+     "quote": "El derecho se pagará mensualmente, dentro de los diez días previos a la extracción, considerando el volumen de material que se tenga programado extraer durante ese periodo.",
+     "translation": "The duty shall be paid monthly, within the ten days before extraction, based on the volume of material planned to be extracted in that period. (machine-assisted)",
+     "point": "Requires monthly payment in advance on planned volumes."
+    },
+    {
+     "sid": "MEX-P06",
+     "pinpoint": "Art. 236, last paragraph",
+     "quote": "No se pagará el derecho a que se refiere este artículo cuando el material se extraiga por actividades de desazolve, siempre que estas actividades hayan sido aprobadas previamente por la Comisión Nacional del Agua",
+     "translation": "The duty in this article shall not be paid when the material is extracted through desilting activities, provided these activities have been approved in advance by the National Water Commission (machine-assisted)",
+     "point": "Exempts approved desilting from the duty."
+    },
+    {
+     "sid": "MEX-P06",
+     "pinpoint": "Art. 232-D-1",
+     "quote": "personas físicas y morales que los extraigan de las playas, la zona federal marítimo terrestre y los terrenos ganados al mar o de cualquier otro depósito de aguas marítimas, así como del lecho marino",
+     "translation": "individuals and legal entities that extract them from beaches, the federal maritime-terrestrial zone and land reclaimed from the sea or any other marine water deposit, as well as from the seabed (machine-assisted)",
+     "point": "Sets a separate duty for extraction from beaches, coasts and the seabed."
+    },
+    {
+     "sid": "MEX-P06",
+     "pinpoint": "Art. 232-D-1, schedule",
+     "quote": "Grava ........................................................................................................................... $23.31 Arena ........................................................................................................................... $23.31",
+     "translation": "Gravel ... $23.31 Sand ... $23.31 (machine-assisted)",
+     "point": "Sets the coastal and seabed duty at 23.31 pesos per cubic metre for gravel and for sand."
+    },
+    {
+     "sid": "MEX-P06",
+     "pinpoint": "Art. 192-A, fr. I",
+     "quote": "I. Por cada título de concesión para la extracción de materiales de cauces, vasos y depósitos de propiedad nacional. ................................................................................................ $2,407.81",
+     "translation": "I. For each concession title for the extraction of materials from nationally owned beds, basins and deposits ... $2,407.81 (machine-assisted)",
+     "point": "Sets a processing fee of 2,407.81 pesos for each extraction concession title."
+    }
+   ],
+   "gaps": [
+    "No export ban, quota or import rule found (customs rules not read).",
+    "Revenue collected from the stone-material duty not found.",
+    "State and municipal charges on sand pits outside national waters not read."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "When SEMARNAT receives an environmental impact statement it must make it public, and at the request of any member of the affected community it may hold a public consultation in which anyone can propose extra mitigation measures; the resolution must record the consultation. Anyone, including groups and NGOs, may file a citizen complaint (denuncia popular) about acts that damage water resources or their associated assets. Concession titles may require keeping access to the stream for manual water use and watering animals. No provision on the livelihoods of manual sand miners was found.",
+   "provisions": [
+    {
+     "sid": "MEX-P04",
+     "pinpoint": "Art. 34",
+     "quote": "La Secretaría, a solicitud de cualquier persona de la comunidad de que se trate, podrá llevar a cabo una consulta pública, conforme a las siguientes bases:",
+     "translation": "The Secretariat, at the request of any person from the community concerned, may carry out a public consultation, on the following bases: (machine-assisted)",
+     "point": "Allows a public consultation on an EIA at the request of anyone in the affected community."
+    },
+    {
+     "sid": "MEX-P04",
+     "pinpoint": "Art. 34, fr. IV",
+     "quote": "Cualquier interesado, dentro del plazo de veinte días contados a partir de que la Secretaría ponga a disposición del público la manifestación de impacto ambiental",
+     "translation": "Any interested party, within twenty days from when the Secretariat makes the environmental impact statement available to the public (machine-assisted)",
+     "point": "Gives anyone twenty days to propose added mitigation measures or comments."
+    },
+    {
+     "sid": "MEX-P01",
+     "pinpoint": "Art. 124 Bis",
+     "quote": "podrán recurrir a la denuncia popular en los términos del Capítulo VII de la Ley General de Equilibrio Ecológico y Protección al Ambiente, cuando se cometan actos que produzcan o puedan producir desequilibrios o daños a los recursos hídricos o sus bienes inherentes.",
+     "translation": "may file a citizen complaint under Chapter VII of the General Law of Ecological Balance and Environmental Protection when acts are committed that cause or may cause imbalance or damage to water resources or their inherent assets. (machine-assisted)",
+     "point": "Gives anyone a citizen-complaint route against damage to rivers and their beds."
+    },
+    {
+     "sid": "MEX-P02",
+     "pinpoint": "Art. 178",
+     "quote": "la servidumbre que proceda y el acceso a la corriente para que las aguas puedan ser utilizadas por medios manuales o para abrevadero de animales.",
+     "translation": "the applicable easement and access to the stream so that the water may be used by manual means or for watering animals. (machine-assisted)",
+     "point": "Lets CONAGUA require concessionaires to keep public access to the stream."
+    }
+   ],
+   "gaps": [
+    "No provision on manual or artisanal sand miners found.",
+    "Indigenous consultation rules applying to sand concessions not read."
+   ]
+  },
+  "alternatives": {
+   "status": "partial",
+   "summary": "No national policy promoting manufactured sand or recycled aggregates was found. Mexico City's environmental standard on construction and demolition waste requires public and private construction works to incorporate recycled product in the non-structural elements it lists, to state the share of recycled aggregates in the project, and to send residual material to recycling plants; a table sets minimum recycled-aggregate content and use by element (for example bases and sub-bases). Other states were not checked.",
+   "provisions": [
+    {
+     "sid": "MEX-P12",
+     "pinpoint": "Para. 8.6.2.2",
+     "quote": "Se deberá incorporar producto reciclado para las obras privadas y públicas de construcción",
+     "translation": "Recycled product must be incorporated in private and public construction works (machine-assisted)",
+     "point": "Requires recycled product in public and private construction works in Mexico City."
+    },
+    {
+     "sid": "MEX-P12",
+     "pinpoint": "Para. 8.6.2.2",
+     "quote": "el porcentaje de utilización de agregados reciclados se debe asentar en el proyecto ejecutivo de obra",
+     "translation": "the percentage of recycled aggregates used must be recorded in the executive project of the works (machine-assisted)",
+     "point": "Requires the share of recycled aggregates to be stated in the project."
+    },
+    {
+     "sid": "MEX-P12",
+     "pinpoint": "Para. 8.6.2.1",
+     "quote": "El material residual, deberá ser enviado a centros de acopio, transferencia y/o PR-RCD para su debido aprovechamiento",
+     "translation": "Residual material must be sent to collection or transfer centres and/or construction-waste recycling plants for proper use (machine-assisted)",
+     "point": "Sends construction and demolition waste to recycling plants."
+    },
+    {
+     "sid": "MEX-P12",
+     "pinpoint": "Para. 8.6.2.3",
+     "quote": "Los agregados reciclados provenientes de residuos de la construcción deberán aprovecharse de acuerdo con la tabla siguiente:",
+     "translation": "Recycled aggregates from construction waste shall be used according to the following table: (machine-assisted)",
+     "point": "Introduces the table of minimum recycled-aggregate uses."
+    }
+   ],
+   "gaps": [
+    "No national target or incentive for manufactured sand or recycled aggregates found.",
+    "Recycled-aggregate rules of other states not read."
+   ]
+  }
+ }
+}

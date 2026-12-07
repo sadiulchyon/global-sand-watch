@@ -8,8 +8,8 @@ fw = json.loads((repo / 'policy/framework.json').read_text())
 dims = [d['id'] for d in fw['dimensions']]; statuses = set(fw['cellStatus'])
 wj = json.loads((repo / 'public/watches.json').read_text())
 watches = {w['id'] for w in (wj.get('watches', wj) if isinstance(wj, dict) else wj)}
-# Native digits (Bengali, Devanagari, Thai, Khmer, Lao, Myanmar, Arabic-Indic...) compare as ASCII.
-def ascii_digits(t): return ''.join(str(int(ch)) if ch.isdigit() and not ch.isascii() else ch for ch in t)
+# Native decimal digits (superscripts such as m³ are left alone) (Bengali, Devanagari, Thai, Khmer, Lao, Myanmar, Arabic-Indic...) compare as ASCII.
+def ascii_digits(t): return ''.join(str(int(ch)) if ch.isdecimal() and not ch.isascii() else ch for ch in t)
 errors = []; seen_sids = set()
 def err(f, m): errors.append(f'{f.name}: {m}')
 for f in sorted((repo / 'policy/countries').glob('*.json')):
