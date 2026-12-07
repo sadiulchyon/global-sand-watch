@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "India",
  "watch": "india",
- "scope": "National frame only: the MMDR Act 1957 (consolidated to November 2025), the MoEFCC Sustainable Sand Mining Management Guidelines 2016 and Enforcement and Monitoring Guidelines for Sand Mining 2020, the Supreme Court orders in Deepak Kumar v State of Haryana (2012) and the MoEF office memorandum implementing them. State minor mineral concession rules, which govern leasing, royalty and penalties in detail, are not yet covered. The EIA Notification 2006 and its 2016 amendment were not read directly.",
+ "scope": "National frame and two states. National: the MMDR Act 1957 (consolidated to November 2025); the EIA Notification amendment S.O. 141(E) of 15 January 2016 (district authorities, District Survey Reports) and S.O. 3611(E) of 25 July 2018; the MoEFCC Sustainable Sand Mining Management Guidelines 2016 and Enforcement and Monitoring Guidelines 2020; the Ministry of Mines Sand Mining Framework 2018 (read as annexed to a MoEFCC affidavit before the National Green Tribunal; the text is OCR of a scan); the Supreme Court orders in Deepak Kumar v State of Haryana (2012) and the MoEF office memorandum implementing them. States: Uttar Pradesh and Maharashtra through the Framework state profiles and audits by the Comptroller and Auditor General (Uttar Pradesh, Report No. 9 of 2024; Maharashtra, revenue audit for the year ended 31 March 2015, now dated). Not read: the texts of the Uttar Pradesh Minor Mineral (Concession) Rules and the Maharashtra Minor Mineral Extraction Rules and sand policies (the Maharashtra government resolutions site requires a captcha; district copies are closed by robots.txt), the base EIA Notification 2006 itself, and the current legal status of S.O. 141(E) after National Green Tribunal orders. Other states are not covered.",
  "updated": "2026-12-07",
  "sources": [
   {
@@ -89,12 +89,82 @@
    "url": "https://environmentclearance.nic.in/writereaddata/OMs-2004-2021/115_OM_18_05_2012.pdf",
    "language": "English",
    "recordId": "india:IND-059"
+  },
+  {
+   "sid": "IND-P07",
+   "title": "Notification S.O. 141(E) amending the Environment Impact Assessment Notification, 2006 (district-level appraisal of minor mineral mining)",
+   "issuer": "Ministry of Environment, Forest and Climate Change",
+   "docType": "Gazette notice",
+   "number": "S.O. 141(E)",
+   "jurisdiction": "National",
+   "date": "2016-01-15",
+   "dateKind": "notification",
+   "dateQuote": "New Delhi, the 15th January, 2016",
+   "status": "Unknown",
+   "url": "https://environmentclearance.nic.in/writereaddata/EIA_Notifications/27_SO141E_15012016.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "IND-P08",
+   "title": "Notification S.O. 3611(E) amending the Environment Impact Assessment Notification, 2006 (procedure for District Survey Reports)",
+   "issuer": "Ministry of Environment, Forest and Climate Change",
+   "docType": "Gazette notice",
+   "number": "S.O. 3611(E)",
+   "jurisdiction": "National",
+   "date": "2018-07-25",
+   "dateKind": "notification",
+   "dateQuote": "New Delhi, the 25th July, 2018",
+   "status": "Unknown",
+   "url": "https://environmentclearance.nic.in/writereaddata/EIA_Notifications/35_SO3611(E)_27072018.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "IND-P09",
+   "title": "Sand Mining Framework (Ministry of Mines), as annexed (Annexure R2/5) to the MoEFCC counter affidavit in NGT O.A. No. 440 of 2023, Naveen Kumar v State of Uttar Pradesh",
+   "issuer": "Ministry of Mines (annexed by the Ministry of Environment, Forest and Climate Change)",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2018",
+   "dateKind": "year of the Framework, as cited in the affidavit",
+   "dateQuote": "Ministry of Mines issued Sand Mining Framework 2018",
+   "status": "Unknown",
+   "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Counter%20Affidavit%20of%20MoEF%20in%20OA%20NO%20440%20of%202023%20(Naveen%20Kumar%20Vs,%20State%20of%20UP%20&%20Ors.).pdf",
+   "language": "English"
+  },
+  {
+   "sid": "IND-P10",
+   "title": "Report of the Comptroller and Auditor General of India on Mining in Uttar Pradesh and Socio-Economic Impact of Illegal Mining (Report No. 9 of 2024)",
+   "issuer": "Comptroller and Auditor General of India",
+   "docType": "Audit",
+   "number": "Report No. 9 of 2024",
+   "jurisdiction": "State: Uttar Pradesh",
+   "date": "2024",
+   "dateKind": "report year",
+   "dateQuote": "Government of Uttar Pradesh Report No. 9 of 2024",
+   "status": "Unknown",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2025/PA-on-Mining-Report-No-09-English-(Complete)-0689c7e961b5888.79834319.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "IND-P11",
+   "title": "Audit Report (Revenue Sector) for the year ended 31 March 2015, Government of Maharashtra, Chapter VII: Non-Tax Receipts (performance audit of mineral receipts)",
+   "issuer": "Comptroller and Auditor General of India",
+   "docType": "Audit",
+   "number": "",
+   "jurisdiction": "State: Maharashtra",
+   "date": "2015-03-31",
+   "dateKind": "end of the audited year",
+   "dateQuote": "Audit Report for the year ended 31 March 2015 on Revenue Sector",
+   "status": "Unknown",
+   "url": "https://www.cag.gov.in/uploads/download_audit_report/2016/Chapter_7_Non_Tax_Receipts.pdf",
+   "language": "English"
   }
  ],
  "cells": {
   "legal_basis": {
    "status": "partial",
-   "summary": "Ordinary sand and gravel are minor minerals under the Mines and Minerals (Development and Regulation) Act. State governments make the rules that govern minor mineral concessions, and the Supreme Court has told them to frame such rules in line with central recommendations. The Act also bars transporting or storing any mineral except under the Act and its rules. Ownership of the resource is not stated in the texts read.",
+   "summary": "Ordinary sand and gravel are minor minerals under the Mines and Minerals (Development and Regulation) Act. State governments make the rules that govern minor mineral concessions, and the Supreme Court has told them to frame such rules in line with central recommendations. The Act also bars transporting or storing any mineral except under the Act and its rules. Ownership of the resource is not stated in the texts read. Uttar Pradesh and Maharashtra, the two states covered, each have their own minor mineral concession or extraction rules and, in Uttar Pradesh, separate rules against illegal mining, transport and storage.",
    "provisions": [
     {
      "sid": "IND-P01",
@@ -119,16 +189,28 @@
      "pinpoint": "Paragraph 14",
      "quote": "the State Governments have to frame proper rules in accordance with the recommendations, under Section 15 of the Mines and Minerals (Development and Regulation) Act, 1957.",
      "point": "The Supreme Court directed states to frame minor mineral rules following central recommendations."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 1.2",
+     "quote": "the Uttar Pradesh Minor Mineral (Concession) Rules, 1963 and 2021 and the Uttar Pradesh Minerals (Prevention of Illegal Mining, Transportation and Storage) Rules, 2002 and 2018 were framed by the State Government.",
+     "point": "Uttar Pradesh governs sand under its own minor mineral concession rules and illegal-mining rules."
+    },
+    {
+     "sid": "IND-P11",
+     "pinpoint": "Paragraph 7.2.1",
+     "quote": "State Government framed Maharashtra Minor Mineral Extraction (Development and Regulation) Rules, 2013 effective from 24th October 2013",
+     "point": "Maharashtra governs sand under its minor mineral extraction rules."
     }
    ],
    "gaps": [
     "Ownership of riverbed sand (state property under state laws) not documented from a primary text.",
-    "State minor mineral concession rules not read."
+    "Texts of the Uttar Pradesh and Maharashtra rules not read; other states not covered."
    ]
   },
   "licensing": {
    "status": "partial",
-   "summary": "States set by rule the authority, terms and conditions for granting or renewing quarry and mining leases for minor minerals. Central guidelines say a District Survey Report must be prepared before any auction, e-auction or grant, that potential sand reaches be auctioned with geo-tagged details, that states develop an online portal for selling sand, and that transit permits be secured and linked to a state monitoring system. Lease terms are set by state rules, which were not read.",
+   "summary": "States set by rule the authority, terms and conditions for granting or renewing quarry and mining leases for minor minerals. Central guidelines say a District Survey Report must be prepared before any auction or grant, that sand reaches be auctioned with geo-tagged details, and that states develop online sand sales portals. The Ministry of Mines framework describes tender, auction and tender-cum-auction models, noting that auctions raise state revenue but also consumer prices. In Uttar Pradesh, long-term sand leases are granted by e-tender cum e-auction and short-term needs by mining permits; the framework recorded five-year quarry leases, six-month short-term permits, and a lump sum enhanced by 10 percent each year. In Maharashtra the framework recorded one-year quarry leases allocated by online forward e-tender, with lease size set each year by an assessment of sand stock after the monsoon.",
    "provisions": [
     {
      "sid": "IND-P01",
@@ -153,10 +235,53 @@
      "pinpoint": "Para 1.2.12",
      "quote": "It is suggested that the State Government should develop an online portal for sale and purchase of Sand & RBM.",
      "point": "Recommends state online portals for sand sales."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Para 1.2.9.3",
+     "quote": "The realization to the State in this model is high, as the State retains the royalty as well as the auction premium. However, the model also leads to increase in prices for the end consumers",
+     "point": "The framework notes that auctions raise state revenue but also consumer prices."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 2.1",
+     "quote": "mineral concession in the State is granted through e-tender cum e-auction system for long term mining leases and mining permit system for short term",
+     "point": "Uttar Pradesh grants long-term leases by e-tender cum e-auction and short-term permits."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.13 (Uttar Pradesh)",
+     "quote": "The lump-sum amount in e-auction is on yearly basis irrespective of the quantity to be extracted and for every consecutive years amount to be paid is enhanced by 10 percent from previous year.",
+     "point": "Uttar Pradesh auction payments rise by 10 percent a year regardless of quantity extracted."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.13 (Uttar Pradesh)",
+     "quote": "The period of a quarry lease concession is five years. Apart from quarry lease, short term permits are also issued in the State for specific purposes, which are valid for a period of six months.",
+     "point": "Uttar Pradesh quarry leases ran five years; short-term permits six months."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.8 (Maharashtra)",
+     "quote": "The concessions of sand mines are called quarry lease. The time period for quarry lease is one year.",
+     "point": "Maharashtra sand quarry leases ran one year."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.8 (Maharashtra)",
+     "quote": "Under the policy, the allocation of sand reaches in the State is through e-tender i.e. forward premium method to be quoted by the bidder.",
+     "point": "Maharashtra allocated sand reaches by forward e-tender."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.8 (Maharashtra)",
+     "quote": "every year after monsoon, in the month of October, assessment of the quantity of sand is done and based on the assessment the size of concessions is decided.",
+     "point": "Maharashtra set concession size each year from a post-monsoon assessment of sand stock."
     }
    ],
    "gaps": [
-    "Allocation method, lease duration and permit systems in each state not read."
+    "Current Uttar Pradesh and Maharashtra rule texts not read; the Maharashtra Sand Policy of 2025 (government resolution) could not be reached.",
+    "Other states not covered."
    ]
   },
   "extraction_rules": {
@@ -200,7 +325,7 @@
   },
   "assessment": {
    "status": "documented",
-   "summary": "Since the Supreme Court order in Deepak Kumar, minor mineral leases below five hectares also need environmental clearance; before it, the EIA Notification required clearance only for leases of 5 ha and above. The sustainable sand mining guidelines assign clusters of small sand leases up to 5 ha to district-level authorities (DEIAA and DEAC) and require district surveys of sand resources at regular intervals. The enforcement and monitoring guidelines require regular replenishment studies.",
+   "summary": "Since the Supreme Court order in Deepak Kumar, minor mineral leases below five hectares also need environmental clearance; before it, the EIA Notification required clearance only for leases of 5 ha and above. An amendment to the EIA Notification created District Environment Impact Assessment Authorities, chaired by the District Magistrate or Collector, to clear category B2 minor mineral leases of five hectares or less, and made a District Survey Report the basis for clearance; the report is placed in public for twenty one days and updated once every five years. Clusters of leases share one public consultation. The enforcement and monitoring guidelines require regular replenishment studies. In Maharashtra, the Ground Water Survey and Development Agency, the District Mining Officer and the Tahsildar jointly survey sand quantity before allotment.",
    "provisions": [
     {
      "sid": "IND-P04",
@@ -231,15 +356,52 @@
      "pinpoint": "Section 3 (viii)",
      "quote": "Regular replenishment study needs to be carried out to keep a balance between deposition and extraction.",
      "point": "Requires regular replenishment studies."
+    },
+    {
+     "sid": "IND-P07",
+     "pinpoint": "Paragraph 4(iv) (inserted)",
+     "quote": "The ‘B2’ Category projects pertaining to mining of minor mineral of lease area less than or equal to five hectare shall require prior environmental clearance from DEIAA.",
+     "point": "District authorities clear minor mineral leases of five hectares or less."
+    },
+    {
+     "sid": "IND-P07",
+     "pinpoint": "Paragraph 3A(2) (inserted)",
+     "quote": "The District Magistrate or District Collector shall be the Chairperson of the DEIAA.",
+     "point": "The District Magistrate or Collector chairs the district authority."
+    },
+    {
+     "sid": "IND-P07",
+     "pinpoint": "Appendix X",
+     "quote": "The District Survey Report shall form the basis for application for environmental clearance, preparation of reports and appraisal of projects. The Report shall be updated once every five years.",
+     "point": "Makes the District Survey Report the basis for clearance and requires updating once every five years."
+    },
+    {
+     "sid": "IND-P07",
+     "pinpoint": "Appendix XI",
+     "quote": "There shall be one public consultation for entire cluster after which the final Environment Impact Assessment or Environment Management Plan report for the cluster shall be prepared.",
+     "point": "Clusters of small leases share one public consultation and one EIA or EMP."
+    },
+    {
+     "sid": "IND-P08",
+     "pinpoint": "Appendix X (substituted)",
+     "quote": "In the said notification, for Appendix X, the following shall be substituted",
+     "point": "A later amendment replaced the procedure for preparing District Survey Reports."
+    },
+    {
+     "sid": "IND-P11",
+     "pinpoint": "Paragraph 7.2.3.6",
+     "quote": "the Ground Water Survey and Development Agency (GSDA), DMO and concerned Tahsildar are required to conduct a joint survey to ascertain the quantity of sand and its effects on water level in the vicinity of the ghats.",
+     "point": "Maharashtra requires a joint survey of sand quantity and groundwater effects before allotment."
     }
    ],
    "gaps": [
-    "Text of the EIA Notification 2006 and its 15 January 2016 amendment (S.O. 141(E)) not read; their current legal status after National Green Tribunal orders not checked."
+    "Text of the base EIA Notification 2006 not read.",
+    "Current legal status of S.O. 141(E) and the district authorities after National Green Tribunal orders not checked."
    ]
   },
   "monitoring": {
    "status": "documented",
-   "summary": "Central guidelines call for GPS on every sand vehicle, weighbridges with CCTV at stockyards and active reaches, drones for remote surveillance, transport permits with security features such as barcodes and QR codes, and an independent third-party environmental audit of every lease at least once a year, published in the public domain.",
+   "summary": "Central guidelines call for GPS on every sand vehicle, weighbridges with CCTV at stockyards and active reaches, drones for remote surveillance, transport permits with security features such as barcodes and QR codes, and an independent third-party environmental audit of every lease at least once a year, published in the public domain. Uttar Pradesh replaced paper transit passes with electronic ones (e-MM-11) and runs an integrated mining surveillance system: as of April 2022, 80000 vehicles were registered, 441 weighbridges installed and 75 hand-held machines issued, but the auditor found it was used only to check transport, not to watch mine sites by drone. In Maharashtra, the auditor found no check on the quantity of sand actually extracted after a ghat is allotted.",
    "provisions": [
     {
      "sid": "IND-P03",
@@ -270,15 +432,45 @@
      "pinpoint": "Monitoring system for sustainable sand mining",
      "quote": "The security feature of Transport Permit shall be as under: (a) Printed on Indian Banks' Association (IBA) approved Magnetic Ink Character Recognition (MICR) Code paper. (b) Unique Barcode. (c) Unique Quick Response (QR) code.",
      "point": "Sets security features for sand transport permits."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Para 1.2.13.1",
+     "quote": "At the stockyard, the stock supervisor should verify the authenticity of online payment receipt before issuing the transit pass. The loading of sand should be monitored electronically and all transporting vehicles should pass through an electronically monitored weigh bridge.",
+     "point": "The framework proposes electronic loading checks and weighbridges at stockyards."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 5",
+     "quote": "From August 2017, electronic transit pass (e-MM-11 form) was introduced in place of physical MM-11 form for transportation of minerals.",
+     "point": "Uttar Pradesh moved to electronic transit passes."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 5",
+     "quote": "As on April 2022, 80000 vehicles were registered under the iMSS, 441 Weigh bridges were installed in the mining areas, 75 hand-held machines were provided to the Mining Officers",
+     "point": "Records the scale of Uttar Pradesh mining surveillance: 80000 vehicles, 441 weighbridges, 75 hand-held machines."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 5",
+     "quote": "iMSS was not used for curbing onsite illegal mining through use of drone surveillance and could be used only for checking of illegal transportation of minerals.",
+     "point": "The auditor found the system checked transport only, not mine sites."
+    },
+    {
+     "sid": "IND-P11",
+     "pinpoint": "Paragraph 7.2.3.6",
+     "quote": "Thus, the policy envisaged that quantity of sand available at the time of allotment but it does not envisage any check on the extraction of the sand after its allotment.",
+     "point": "Maharashtra policy had no check on extraction after allotment."
     }
    ],
    "gaps": [
-    "Whether states run these systems and publish the data is not known."
+    "Whether other states run these systems and publish the data is not known."
    ]
   },
   "penalties": {
    "status": "documented",
-   "summary": "Mining or transporting minerals without a lease or permit is a criminal, cognizable offence under the MMDR Act, punishable with up to five years in prison and a fine of up to five lakh rupees per hectare. State rules may add penalties of up to two years or five lakh rupees. Tools, equipment and vehicles seized can be confiscated by court order, and states may make rules against illegal mining, transport and storage. State rules set further fines.",
+   "summary": "Mining or transporting minerals without a lease or permit is a criminal, cognizable offence under the MMDR Act, punishable with up to five years in prison and a fine of up to five lakh rupees per hectare. State rules may add penalties of up to two years or five lakh rupees. Tools, equipment and vehicles seized can be confiscated by court order, and states may make rules against illegal mining, transport and storage. State rules set further fines. Uttar Pradesh raised the punishment for illegal mining to imprisonment of up to five years; in Maharashtra, unauthorised extraction draws a penalty of up to three times the market value of the mineral under the Land Revenue Code.",
    "provisions": [
     {
      "sid": "IND-P01",
@@ -309,15 +501,27 @@
      "pinpoint": "Section 23-C(1)",
      "quote": "The State Government may, by notification in the Official Gazette, make rules for preventing illegal mining, transportation and storage of minerals and for the purposes connected therewith.",
      "point": "Empowers states to make rules against illegal mining, transport and storage."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 5",
+     "quote": "Punishment for illegal mining was increased (May 2017) with provision of imprisonment for a term which may extend upto five years or with fine which shall not be less than",
+     "point": "Uttar Pradesh raised the prison term for illegal mining to up to five years."
+    },
+    {
+     "sid": "IND-P11",
+     "pinpoint": "Paragraph 7.2.1",
+     "quote": "any person without any lawful authority extracts, removes, collects, replaces, disposes of any mineral, the State Government shall recover the penalty not exceeding a sum determined at three times the market value",
+     "point": "Maharashtra penalises unauthorised extraction at up to three times market value."
     }
    ],
    "gaps": [
-    "State-level fines and compounding rates not read."
+    "Fine amounts in the Uttar Pradesh rules not read; other states not covered."
    ]
   },
   "enforcement": {
    "status": "partial",
-   "summary": "In Deepak Kumar the Supreme Court found that states had auctioned small sand and gravel permits without applying central recommendations, and ordered the seizure of illegally mined material and vehicles in Rajasthan, where more than 60 million MT of bajri was being produced without environmental clearance. Archive records show the National Green Tribunal and Supreme Court committees directing states on illegal sand mining in recent years. No national statistics were read.",
+   "summary": "In Deepak Kumar the Supreme Court found that states had auctioned small sand and gravel permits without applying central recommendations, and ordered the seizure of illegally mined material and vehicles in Rajasthan, where more than 60 million MT of bajri was being produced without environmental clearance. In Uttar Pradesh, cases of illegal excavation or transport detected rose 155 per cent, from 10,188 to 25,986 a year, and the auditor found four sand leases allotted near bridges. In Maharashtra, the auditor found that 1,598 of 3,096 sand ghats identified for auction were not auctioned and that 122 ghats went unauctioned for lack of environmental clearance. District Collectors in Maharashtra use drones and CCTV against illegal mining in some districts. Archive records show the National Green Tribunal and Supreme Court committees directing states on illegal sand mining.",
    "provisions": [
     {
      "sid": "IND-P04",
@@ -336,6 +540,36 @@
      "pinpoint": "Order",
      "quote": "production of more than 60 million MT of bajri is taking place without obtaining environment clearance",
      "point": "Recorded more than 60 million MT of bajri produced without clearance in Rajasthan."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 5",
+     "quote": "number of cases of illegal excavation/transportation of minerals detected by the Department increased (155 per cent) from 10,188 cases in 2017-18 to 25,986 cases in 2021-22",
+     "point": "Detected illegal mining cases in Uttar Pradesh rose 155 per cent, from 10,188 to 25,986."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 2.2",
+     "quote": "Audit noticed that four mining leases of sand/ morrum were allotted near bridges in three districts.",
+     "point": "The auditor found four sand leases allotted near bridges."
+    },
+    {
+     "sid": "IND-P11",
+     "pinpoint": "Paragraph 7.2.3.5(b)",
+     "quote": "We noticed that during 2010-14 out of 3,096 sand ghats identified for auction, 1,598 sand ghats having an upset price of",
+     "point": "In Maharashtra 1,598 of 3,096 sand ghats identified for auction were not auctioned."
+    },
+    {
+     "sid": "IND-P11",
+     "pinpoint": "Paragraph 7.2.3.5(b)",
+     "quote": "122 sand ghats involving revenue of",
+     "point": "In Kolhapur and Nagpur, 122 ghats were not auctioned for lack of environmental clearance."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "State profile (Maharashtra)",
+     "quote": "The District Collectors in the State are empowered to make decisions to curb illegal mining and some of them use drones and CCTV cameras to monitor the reaches.",
+     "point": "Some Maharashtra District Collectors use drones and CCTV against illegal mining."
     }
    ],
    "records": [
@@ -349,12 +583,12 @@
     "india:IND-260"
    ],
    "gaps": [
-    "No Ministry of Mines or state data on illegal mining cases, seizures or convictions read; no CAG audit read."
+    "No national data on illegal mining cases, seizures or convictions read; states other than Uttar Pradesh and Maharashtra not covered; the Maharashtra audit is dated."
    ]
   },
   "trade_revenue": {
    "status": "partial",
-   "summary": "Holders of minor mineral concessions pay royalty or dead rent at rates set in state rules; a state may raise the royalty rate no more than once in three years. States also fix payments by minor mineral concession holders to District Mineral Foundations. Export or import rules for sand were not found in the texts read.",
+   "summary": "Holders of minor mineral concessions pay royalty or dead rent at rates set in state rules; a state may raise the royalty rate no more than once in three years. States also fix payments by minor mineral concession holders to District Mineral Foundations. Export or import rules for sand were not found in the texts read. In Uttar Pradesh total royalty may be at most 20 per cent of the pit-mouth value; the framework recorded sand royalty of Rs 65 per cubic metre, with 10% of royalty paid to the District Mineral Foundation. In Maharashtra the framework recorded royalty of Rs 400 per brass, collected within the auction premium.",
    "provisions": [
     {
      "sid": "IND-P01",
@@ -373,16 +607,40 @@
      "pinpoint": "Section 15(4)(c)",
      "quote": "the amount of payment to be made to the District Mineral Foundation by concession holders of minor minerals under section 15A.",
      "point": "States fix District Mineral Foundation payments by minor mineral holders."
+    },
+    {
+     "sid": "IND-P10",
+     "pinpoint": "Paragraph 1.6",
+     "quote": "Rule 21 (2) of the UPMMC Rules, 1963 the total royalty is fixed at the rate of not more than 20 per cent of the pits mouth value of minerals",
+     "point": "Caps Uttar Pradesh royalty at 20 per cent of pit-mouth value."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.13 (Uttar Pradesh)",
+     "quote": "The royalty applicable for sand in the State is Rs 65 per cubic metre.",
+     "point": "Uttar Pradesh sand royalty was Rs 65 per cubic metre."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.13 (Uttar Pradesh)",
+     "quote": "Other than premium, the successful bidder has to pay 10% of royalty as DMF, 2% TDS and applicable GST.",
+     "point": "Uttar Pradesh bidders also pay 10% of royalty to the District Mineral Foundation, 2% TDS and GST."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.8 (Maharashtra)",
+     "quote": "Currently, royalty rate in the State is Rs 400 per brass but following the allocation method after 2016 rules, the royalty collected is inclusive of the auction premium.",
+     "point": "Maharashtra royalty was Rs 400 per brass, included in the auction premium."
     }
    ],
    "gaps": [
-    "State royalty rates not read.",
+    "Current state royalty rates not read from the rules themselves.",
     "No export or import rules for sand found (DGFT policy not read)."
    ]
   },
   "communities": {
    "status": "partial",
-   "summary": "The district survey report listing proposed sand leases must be open for public comment for at least one month, and a three-member committee of local inhabitants is associated with each annual environmental audit. Potters, tile makers and village customary extraction for personal or community use are exempt from environmental clearance. State rules may provide for compensating third parties harmed by mining. A grievance centre is proposed for sand consumers, but no grievance route for affected communities was found.",
+   "summary": "The district survey report listing proposed sand leases must be open for public comment for at least one month, and a three-member committee of local inhabitants is associated with each annual environmental audit. Potters, tile makers and village customary extraction for personal or community use are exempt from environmental clearance. State rules may provide for compensating third parties harmed by mining. A grievance centre is proposed for sand consumers, but no grievance route for affected communities was found. In Maharashtra, auctioning a river sand block required approval by the Gram Sabha of the village, with at least 50% voting in favour.",
    "provisions": [
     {
      "sid": "IND-P03",
@@ -419,6 +677,18 @@
      "pinpoint": "Para 1.2.13.3",
      "quote": "a customer grievance redressal center should be established to enquire about the grievances faced by the sand consumers.",
      "point": "Proposes a grievance centre for sand consumers."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Section 3.8 (Maharashtra)",
+     "quote": "Before conducting the auction of river basin; approval of the Gramsabha in which the river basin lies is required with at least 50% voting in favour of the allocation of the block.",
+     "point": "Maharashtra required Gram Sabha approval, at least 50% in favour, before auctioning a sand block."
+    },
+    {
+     "sid": "IND-P07",
+     "pinpoint": "Appendix X",
+     "quote": "posting it on district’s website for twenty one days",
+     "point": "The draft District Survey Report is open for public comment for twenty one days."
     }
    ],
    "gaps": [
@@ -427,7 +697,7 @@
   },
   "alternatives": {
    "status": "partial",
-   "summary": "The sustainable sand mining guidelines call for promoting manufactured sand, artificial sand, recycled building material and quarry dust as substitutes, and the enforcement and monitoring guidelines require district surveys to list alternative sources such as M-Sand. No targets were found.",
+   "summary": "The sustainable sand mining guidelines call for promoting manufactured sand, artificial sand, recycled building material and quarry dust as substitutes, and district surveys must list alternative sources such as M-Sand. The Ministry of Mines framework proposes three alternatives to river sand: manufactured sand, sand separated from coal mine overburden, and imported sand for coastal cities. No national targets were found.",
    "provisions": [
     {
      "sid": "IND-P02",
@@ -452,10 +722,28 @@
      "pinpoint": "Section 4.2 (b)",
      "quote": "to identify the source of River Bed Material and alternative source of sand (M-Sand).",
      "point": "Requires district surveys to identify alternative sand sources."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Foreword",
+     "quote": "This framework also lays emphasis on the alternatives of sand i.e; Manufactured sand, sand from mined overburden, and import of sand",
+     "point": "The framework names manufactured sand, overburden sand and imports as alternatives."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Para 1.2.3",
+     "quote": "imported Sand Can be beneficial and cost effective for coastal cities like Chennai, Mumbai, Vizag, Kochin, Goa, Mangalore, Thiruvananthapuram etc.",
+     "point": "The framework suggests imported sand for coastal cities."
+    },
+    {
+     "sid": "IND-P09",
+     "pinpoint": "Para 1.2.3.2",
+     "quote": "Manufactured Sand (M-sand) is the most common alternate of river sand, which has already gained prominence in some of the southern States.",
+     "point": "The framework notes M-sand is already established in some southern states."
     }
    ],
    "gaps": [
-    "No national targets for substitutes found; the Ministry of Mines Sand Mining Framework (2018) and state M-sand policies not read."
+    "No national targets for substitutes found; state M-sand policies (Karnataka, Andhra Pradesh, Telangana, Uttar Pradesh, Maharashtra) not read from their own texts."
    ]
   }
  }

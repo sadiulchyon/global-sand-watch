@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "Bangladesh",
  "watch": "bangladesh",
- "scope": "National law only: the Balumahal and Soil Management Act 2010 as amended in 2023 (consolidated text on bdlaws). The Balumahal and Soil Management Rules (2011, replaced in November 2025) and the Environment Conservation Rules are not yet covered.",
+ "scope": "National law and one enforcement guideline: the Balumahal and Soil Management Act 2010 as amended in 2023 (consolidated text on bdlaws) and the Department of Environment Enforcement Guidelines (December 2023, English text on FAOLEX). The Balumahal and Soil Management Rules 2025 (S.R.O. 453-Law/2025, which replaced the 2011 Rules) and the Environment Conservation Rules 2023 were looked for but every copy found (gazette and ministry PDFs) uses legacy Bijoy font encoding, so no text could be quoted; they are not covered.",
  "updated": "2026-12-07",
  "sources": [
   {
@@ -36,6 +36,20 @@
    "url": "https://bdlaws.minlaw.gov.bd/act-print-1453.html",
    "language": "Bengali",
    "recordId": "bangladesh:BSW-015"
+  },
+  {
+   "sid": "BGD-P03",
+   "title": "Enforcement Guidelines",
+   "issuer": "Department of Environment, Ministry of Environment, Forest and Climate Change",
+   "docType": "Guideline",
+   "number": "",
+   "jurisdiction": "National",
+   "date": "2023-12",
+   "dateKind": "publication",
+   "dateQuote": "Publication Date: December 2023",
+   "status": "Unknown",
+   "url": "https://faolex.fao.org/docs/pdf/BGD234326.pdf",
+   "language": "English"
   }
  ],
  "cells": {
@@ -124,7 +138,7 @@
     }
    ],
    "gaps": [
-    "Procedure, enlistment terms and any transit pass are set by the Balumahal and Soil Management Rules (replaced in 2025), which were not read."
+    "Procedure, enlistment terms and any transit pass are set by the Balumahal and Soil Management Rules (replaced in 2025), which could not be read (Bijoy-encoded copies only)."
    ]
   },
   "extraction_rules": {
@@ -182,7 +196,7 @@
     }
    ],
    "gaps": [
-    "Depth, volume and seasonal limits, if any, would be in the Rules, which were not read."
+    "Depth, volume and seasonal limits, if any, would be in the Rules, which could not be read (Bijoy-encoded copies only)."
    ]
   },
   "assessment": {
@@ -219,13 +233,13 @@
     }
    ],
    "gaps": [
-    "Environment Conservation Rules (EIA categories for dredging and sand extraction) not read.",
+    "Environment Conservation Rules 2023 (whether sand extraction or a balumahal needs an environmental clearance certificate or EIA) could not be read: the only copies found are Bijoy-encoded.",
     "No replenishment or sediment-budget requirement found in the Act."
    ]
   },
   "monitoring": {
    "status": "partial",
-   "summary": "The government may direct that the quantity a lessee extracts be monitored by buying satellite data, installing CCTV cameras, or digital surveys by a government-approved firm every 6 months, and that boundaries and sand quantities be fixed and stated in the lease notice and contract. Whether these directions have been issued, and whether data are published, is not known.",
+   "summary": "The government may direct that the quantity a lessee extracts be monitored by buying satellite data, installing CCTV cameras, or digital surveys by a government-approved firm every 6 months, and that boundaries and sand quantities be fixed and stated in the lease notice and contract. Whether these directions have been issued, and whether data are published, is not known. Department of Environment inspection reports are to record the amount of stone or sand extracted.",
    "provisions": [
     {
      "sid": "BGD-P01",
@@ -240,6 +254,12 @@
      "quote": "বালুমহালের সীমানা চৌহদ্দি ও বালুর পরিমাণ নির্ণয় এবং ইজারা বিজ্ঞপ্তি ও চুক্তিতে উহা উল্লেখকরণ",
      "translation": "determining the boundaries of the balumahal and the quantity of sand, and stating them in the lease notice and contract (machine-assisted)",
      "point": "Lets the government require boundaries and sand volumes to be fixed in lease notices and contracts."
+    },
+    {
+     "sid": "BGD-P03",
+     "pinpoint": "Inspection report contents, item (j)",
+     "quote": "(i) Extent and duration of hill/dune cutting including land schedule/reservoir filling (j) Amount of stone or sand extraction",
+     "point": "Inspection reports must record the amount of sand extracted."
     }
    ],
    "gaps": [
@@ -249,7 +269,7 @@
   },
   "penalties": {
    "status": "documented",
-   "summary": "Extracting sand or soil in breach of the Act or without permission is a criminal offence punishable by up to 2 years in prison or a fine of 50 thousand to 10 lakh taka, or both, and, since the amendment, the dredgers, vehicles and equipment used are forfeited to the government. Offences are tried by executive magistrates in mobile courts or by judicial magistrates, and are bailable, cognizable and compoundable.",
+   "summary": "Extracting sand or soil in breach of the Act or without permission is a criminal offence punishable by up to 2 years in prison or a fine of 50 thousand to 10 lakh taka, or both, and, since the amendment, the dredgers, vehicles and equipment used are forfeited to the government. Offences are tried by executive magistrates in mobile courts or by judicial magistrates, and are bailable, cognizable and compoundable. Under the Department of Environment enforcement guidelines, environmental compensation for illegal sand extraction is set at 30 taka per cubic foot.",
    "provisions": [
     {
      "sid": "BGD-P01",
@@ -285,13 +305,19 @@
      "quote": "এই আইনের অধীন অপরাধ জামিনযোগ্য (Bailable), আমলযোগ্য (Cognizable) ও আপোষযোগ্য (Compoundable) হইবে",
      "translation": "Offences under this Act shall be bailable, cognizable and compoundable (machine-assisted)",
      "point": "Makes offences bailable, cognizable and compoundable."
+    },
+    {
+     "sid": "BGD-P03",
+     "pinpoint": "Compensation table (environmental and ecological damage)",
+     "quote": "2. Illegal sand extraction Per cubic foot 30/- (30 only)",
+     "point": "Sets environmental compensation for illegal sand extraction at 30 taka per cubic foot."
     }
    ],
    "gaps": []
   },
   "enforcement": {
    "status": "partial",
-   "summary": "The Act sends offences to executive magistrates in mobile courts, and archive records show mobile courts fining operators, jailing workers and seizing dredgers and bulkheads on the Meghna, Brahmaputra and other rivers, and district orders forming committees against illegal extraction. No national statistics or audit of enforcement were read.",
+   "summary": "The Act sends offences to executive magistrates in mobile courts, and archive records show mobile courts fining operators, jailing workers and seizing dredgers and bulkheads on the Meghna, Brahmaputra and other rivers. Separately, the Department of Environment lists illegal sand mining among the activities for which it levies environmental compensation at enforcement hearings, and its inspectors may seize equipment used for illegal sand extraction. No national statistics or audit of enforcement were read.",
    "provisions": [
     {
      "sid": "BGD-P01",
@@ -299,6 +325,18 @@
      "quote": "এই আইনের অধীন অপরাধ নির্বাহী ম্যাজিস্ট্রেট কর্তৃক ভ্রাম্যমান আদালত বা বিচারিক ম্যাজিস্ট্রেট আদালতে বিচার হইবে",
      "translation": "Offences under this Act shall be tried by an executive magistrate in a mobile court or in a judicial magistrate court (machine-assisted)",
      "point": "Mobile courts run by executive magistrates are the main enforcement route."
+    },
+    {
+     "sid": "BGD-P03",
+     "pinpoint": "Section on compensation calculation at enforcement hearings",
+     "quote": "Following are examples of such activities/incidents: (a) Construction and operation of brick kilns (b) Illegal sand mining",
+     "point": "The Department of Environment can levy compensation for illegal sand mining at enforcement hearings."
+    },
+    {
+     "sid": "BGD-P03",
+     "pinpoint": "Inspection procedure, item (h)",
+     "quote": "equipment used in hill/dune cutting or equipment used in reservoir filling or illegal sand; or stone quarrying/other evidence",
+     "point": "Lists equipment used for illegal sand extraction among items inspectors may seize in due process."
     }
    ],
    "records": [
@@ -351,7 +389,7 @@
    ],
    "gaps": [
     "Export policy order and any import rules not read.",
-    "Rates and fees are in the Rules, not read."
+    "Rates and fees are in the Rules, which could not be read (Bijoy-encoded copies only)."
    ]
   },
   "communities": {
