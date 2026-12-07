@@ -171,7 +171,7 @@ BASINS = [
 
 # Text added to an existing registry basin's note once a hosted country reports on it.
 BASIN_NOTES = {
- 'gbm': 'Bangladesh, India and Nepal are covered by collections hosted here. Bhutan and the Tibetan upper Brahmaputra have no coverage yet.',
+ 'gbm': 'Bangladesh, India and Nepal are covered. Bhutan and the Tibetan upper Brahmaputra have no coverage yet.',
 }
 
 SCOPE = ('Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, '

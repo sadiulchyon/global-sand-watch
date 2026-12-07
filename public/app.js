@@ -156,13 +156,10 @@ const planUrl = w => `${REPO}/blob/main/${w.collectionPlan || w.archivePath}`;
 const planLabel = w => w.collectionPlan ? 'collection plan' : 'data';
 
 function basinCard(b, recs, studies, hidden) {
-  const watches = state.registry.watches.filter(w => w.basins.includes(b.id) && w.kind !== 'literature');
   const live = recs.length > 0;
   const top = themeShares(recs).slice(0, 3).map(([t]) => `<li>${esc(t)}</li>`).join('');
   const years = recs.map(r => r.date?.slice(0, 4)).filter(Boolean).sort();
   const missing = b.countries.filter(c => !b.covered.includes(c));
-  const hosted = watches.filter(w => w.hosted);
-  const links = hosted.length ? `<span class="hosted">Hosted here</span> · ${hosted.map(w => `<a href="${esc(planUrl(w))}">${esc(hosted.length > 1 ? `${w.name} ${planLabel(w) === 'data' ? 'data' : 'plan'}` : planLabel(w))}</a>`).join(' · ')}` : '';
   return `<article class="basin${live ? '' : ' planned'}"${hidden ? ' hidden' : ''}>
     <header><span class="chip">${live ? 'Live' : 'In preparation'}</span><span class="region">${esc(b.region)}</span></header>
     <h4>${esc(b.name)}</h4>
@@ -171,7 +168,7 @@ function basinCard(b, recs, studies, hidden) {
     ${top ? `<ul class="themes">${top}</ul>` : ''}
     <p class="note">${esc(b.note)}${missing.length && live ? ` Not yet covered: ${esc(missing.join(', '))}.` : ''}</p>
     ${studies ? `<p class="studies"><a href="${href('/archive', {basin: b.id, layer: RESEARCH})}">${fmt(studies)} research ${studies === 1 ? 'study' : 'studies'} on this basin →</a></p>` : ''}
-    <footer><span>${links}</span>${live ? `<a class="open" href="${href('/archive', {basin: b.id})}">Open records →</a>` : ''}</footer>
+    ${live ? `<footer><a class="open" href="${href('/archive', {basin: b.id})}">Open records →</a></footer>` : ''}
   </article>`;
 }
 
