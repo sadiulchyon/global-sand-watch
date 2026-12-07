@@ -112,11 +112,17 @@ select option { background: var(--bg-2); color: var(--text); }
 /* home */
 .hero { position: relative; min-height: max(100vh, 760px); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
 .hero-map { position: absolute; top: 96px; left: 50%; width: max(100%, 1200px); transform: translateX(-50%); }
-.hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to top, var(--bg) 22%, rgba(5, 19, 17, .75) 42%, transparent 70%), linear-gradient(to right, rgba(5, 19, 17, .7), transparent 55%); }
 .hero-in { position: relative; z-index: 2; padding-top: 340px; pointer-events: none; }
 .hero-in > * { pointer-events: auto; }   /* the map behind stays hoverable */
 .hero-in .lede { max-width: 560px; }
-.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 8px rgba(94, 211, 195, .6); }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); animation: beacon 2.4s ease-out infinite; }
+@keyframes beacon { 0% { box-shadow: 0 0 0 0 rgba(94, 211, 195, .75); } 70% { box-shadow: 0 0 0 9px rgba(94, 211, 195, 0); } 100% { box-shadow: 0 0 0 0 rgba(94, 211, 195, 0); } }
+/* tablets and wider: the whole map sits above the headline, so no text covers it and every country and dot can be clicked */
+@media (min-width: 621px) {
+  .hero { min-height: 0; justify-content: flex-start; }
+  .hero-map { position: relative; top: auto; left: auto; transform: none; width: min(100% - 48px, 1280px); margin: 92px auto 0; }
+  .hero-in { padding-top: 12px; }
+}
 .hero-foot { position: relative; z-index: 2; margin: 64px auto 40px; }
 .ticker { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; border-top: 1px solid var(--line); }
 .ticker div { display: flex; flex-direction: column-reverse; padding: 22px 20px 0 0; }
@@ -346,7 +352,6 @@ dialog::backdrop { background: rgba(2, 8, 7, .7); backdrop-filter: blur(4px); }
 @media (max-width: 960px) {
   .top nav a { padding: 8px 10px; } .top .btn-glow { display: none; }
   .ticker { grid-template-columns: repeat(2, 1fr); }
-  .hero-in { padding-top: 260px; }
   .map-controls { align-items: flex-start; }
   .latest-list button { grid-template-columns: 110px minmax(0, 1fr); gap: 4px 24px; }
   .latest-list .where { grid-column: 2; text-align: left; }
@@ -379,7 +384,7 @@ dialog::backdrop { background: rgba(2, 8, 7, .7); backdrop-filter: blur(4px); }
   /* home: the map sits above the headline instead of behind it */
   .hero { min-height: 0; }
   .hero-map { top: 76px; width: 780px; transform: translateX(-56%); }
-  .hero-in { padding-top: 300px; }
+  .hero-in { padding-top: 396px; }   /* clears the 780 x 308 px map that starts at 76px */
   .hero-foot { margin: 48px auto 24px; }
   .ticker div { padding-top: 18px; }
   .ways { padding: 64px 0 0; }
