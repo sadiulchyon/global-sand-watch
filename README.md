@@ -26,7 +26,10 @@ node scripts/serve.mjs    # http://127.0.0.1:4173/
 node scripts/build-pages.mjs   # static site in _site/
 ```
 
-The site (`public/`) is a single page with five views, each with its own address: home (`#/`), map (`#/map?basin=mekong`), archive (`#/archive?q=padma&sort=oldest`, every filter in the address), insights (`#/insights`) and method (`#/method`). Any view opens a record with `record=<global ID>`. Addresses of the earlier one-page site (`?q=…`, `?record=…`, `#method` and the like) still open the right view. `app.js` draws the views, `map.js` the world map, and `core.js` holds the filtering and export helpers shared with `scripts/check.mjs`.
+The site (`public/`) is a single page with four views, each with its own address: home (`#/`), archive (`#/archive?q=padma&sort=oldest`, every filter in the address), insights (`#/insights`) and method (`#/method`). Any view opens a record with `record=<global ID>`. Addresses of the earlier sites (`#/map…`, `?q=…`, `?record=…`, `#method` and the like) still open the right view.
+
+- **Home:** the headline and search above the fold, then a sideways strip of field photos and clips (`public/media.json`, files in `public/media/`; the owner's own field work, credited "Global Sand Watch field work").
+- **Archive:** the world map first (click a country or basin dot to filter; *All evidence / Press & official / Research* and *World / South & Southeast Asia / East Africa / Europe* buttons sit below it), then search with sort, filters, CSV/RIS export, results and the basin cards (a whole card opens its records). A zoomed view filters the records to basins in that region and shows as an entry in the region menu; choosing Europe, South Asia or Southeast Asia in the menu zooms the map. The map draws country labels (hidden on phones) and major rivers. `app.js` draws the views, `map.js` the world map, and `core.js` holds the filtering and export helpers shared with `scripts/check.mjs`.
 
 ## How it works
 
@@ -86,6 +89,8 @@ How a record is made (scripts in [tools/literature](tools/literature/)):
 - Stage and impact-domain coding and reported extraction figures come from the review's table. For post-review studies an agent codes stage and domain from the abstract, and an extraction figure is kept only if it is a verbatim phrase from the abstract.
 - Studies are filed under a river basin where the literature is dense and a country group elsewhere (`tools/literature/basins.py`). Global, laboratory and multi-region work goes to `global`, which has no map pin.
 
+Items from the UNEP reference lists that are not about sand or gravel extraction were taken out on 7 December 2026 (logged in `watches/literature/removed.json`).
+
 Rebuild with `python3 -I tools/literature/import_literature.py . WORKDIR`, where `WORKDIR` holds the intermediate files named at the top of that script. Record IDs (`LIT-…`) stay stable across rebuilds. All records are accepted by the editor.
 
 ## Evidence lenses
@@ -107,7 +112,7 @@ The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `UNEP_RECOMMENDATI
 
 ## Map data
 
-`public/world-shapes.js` is built by `scripts/map/build-world.py` from Natural Earth 1:110m admin-0 countries v5.1.2 (public domain, checksum-verified, same file as Mekong Sand Watch). Basin pins are approximate positions, not basin outlines or extraction sites.
+`public/world-shapes.js` is built by `scripts/map/build-world.py` from Natural Earth 1:110m admin-0 countries v5.1.2 (public domain, checksum-verified). `public/world-rivers.js` is built by `scripts/map/build-rivers.py` from Natural Earth 1:50m rivers and lake centerlines v5.1.2 (public domain, checksum-verified, simplified): the world view draws scalerank 1–3, zoomed views 1–5 plus any smaller river a record names. Basin pins are approximate positions, not basin outlines or extraction sites; country labels are placed in `map.js`.
 
 ## Limits
 
