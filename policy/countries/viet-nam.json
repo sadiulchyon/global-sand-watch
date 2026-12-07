@@ -1,0 +1,634 @@
+{
+ "schemaVersion": 1,
+ "country": "Viet Nam",
+ "watch": "viet-nam",
+ "scope": "National law: the Law on Geology and Minerals (consolidated to 2026), Decree 193/2025/ND-CP (consolidated to 2026, which replaced Decree 23/2020/ND-CP on riverbed sand), the mineral administrative penalty decree 36/2020/ND-CP (consolidated), Criminal Code Article 227, the building-materials strategy (Decision 1266/QD-TTg) and the 2026 export circular. Provincial rules are not covered. Vietnamese quotes with machine-assisted translations.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "VNM-P01",
+   "title": "Law on Geology and Minerals (consolidated text, as amended to 2026)",
+   "originalTitle": "Luật Địa chất và khoáng sản (văn bản hợp nhất)",
+   "issuer": "National Assembly (consolidated by the Office of the National Assembly)",
+   "docType": "Statute",
+   "number": "Law No. 54/2024/QH15, as amended by Laws No. 142/2025/QH15, 147/2025/QH15 and 21/2026/QH16",
+   "jurisdiction": "National",
+   "date": "2024-11-29",
+   "dateKind": "adoption of the original law (the consolidated text is dated September 2026)",
+   "dateQuote": "ngày 29 tháng 11 năm 2024",
+   "status": "In force",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/149-vbhn-vpqh.signed.pdf",
+   "language": "Vietnamese"
+  },
+  {
+   "sid": "VNM-P02",
+   "title": "Decree 193/2025/ND-CP detailing the Law on Geology and Minerals (consolidated, as amended by Decree 21/2026/ND-CP)",
+   "originalTitle": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản (văn bản hợp nhất)",
+   "issuer": "Government of Viet Nam (consolidated text published by the Ministry of Agriculture and Environment, Department of Geology and Minerals)",
+   "docType": "Rules",
+   "number": "Decree No. 193/2025/NĐ-CP, as amended by Decree No. 21/2026/NĐ-CP",
+   "jurisdiction": "National",
+   "date": "2025-07-02",
+   "dateKind": "issue and entry into force of the original decree",
+   "dateQuote": "ngày 02 tháng 7 năm 2025",
+   "status": "In force",
+   "url": "https://dcks.mae.gov.vn/noidung/Lists/VBQPPL/Attachments/131/VBHN%20ND%20huong%20dan%20thi%20hanh%20luat.pdf",
+   "language": "Vietnamese"
+  },
+  {
+   "sid": "VNM-P03",
+   "title": "Decree 36/2020/ND-CP on administrative penalties in the mineral sector (consolidated, as amended to 2025)",
+   "originalTitle": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực khoáng sản (văn bản hợp nhất)",
+   "issuer": "Government of Viet Nam (consolidated by the Ministry of Agriculture and Environment)",
+   "docType": "Rules",
+   "number": "Decree No. 36/2020/NĐ-CP, as amended by Decrees No. 04/2022/NĐ-CP and 290/2025/NĐ-CP",
+   "jurisdiction": "National",
+   "date": "2020-03-24",
+   "dateKind": "issue of the original decree (the consolidated text is from 2026)",
+   "dateQuote": "ngày 24 tháng 3 năm 2020",
+   "status": "Amended",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/84-vbhn-bnnmt.signed.pdf",
+   "language": "Vietnamese"
+  },
+  {
+   "sid": "VNM-P04",
+   "title": "Criminal Code (consolidated text No. 135/VBHN-VPQH, as amended to 2025)",
+   "originalTitle": "Bộ luật Hình sự (văn bản hợp nhất)",
+   "issuer": "National Assembly (consolidated by the Office of the National Assembly)",
+   "docType": "Statute",
+   "number": "Code No. 100/2015/QH13, as amended by Laws No. 12/2017/QH14, 59/2024/QH15 and 86/2025/QH15",
+   "jurisdiction": "National",
+   "date": "2015-11-27",
+   "dateKind": "adoption of the original code",
+   "dateQuote": "ngày 27 tháng 11 năm 2015",
+   "status": "In force",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf",
+   "language": "Vietnamese"
+  },
+  {
+   "sid": "VNM-P05",
+   "title": "Decision 1266/QD-TTg approving the Strategy for the development of Viet Nam's building materials, 2021-2030, with a vision to 2050",
+   "originalTitle": "Quyết định phê duyệt Chiến lược phát triển vật liệu xây dựng Việt Nam thời kỳ 2021 - 2030, định hướng đến năm 2050",
+   "issuer": "Prime Minister (published in the Official Gazette, Công báo)",
+   "docType": "Order",
+   "number": "Decision No. 1266/QĐ-TTg",
+   "jurisdiction": "National",
+   "date": "2020-08-18",
+   "dateKind": "signature",
+   "dateQuote": "ngày 18 tháng 8 năm 2020",
+   "status": "In force",
+   "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/8/31937/32332-1-2020843-8441266-qd-ttg.pdf",
+   "language": "Vietnamese"
+  },
+  {
+   "sid": "VNM-P06",
+   "title": "Circular 11/2026/TT-BXD on the list, specifications and technical criteria of construction-material minerals permitted for export",
+   "originalTitle": "Thông tư quy định danh mục, quy cách và chỉ tiêu kỹ thuật khoáng sản làm vật liệu xây dựng được phép xuất khẩu",
+   "issuer": "Ministry of Construction",
+   "docType": "Rules",
+   "number": "Circular No. 11/2026/TT-BXD (number from the file name; the number field is blank on the published copy)",
+   "jurisdiction": "National",
+   "date": "2026-03-31",
+   "dateKind": "signature",
+   "dateQuote": "ngày 31 tháng 3 năm 2026",
+   "status": "In force",
+   "url": "https://moc.gov.vn/Images/FileVanBan/BXD_11-2026-TT-BXD_31032026.pdf",
+   "language": "Vietnamese"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "partial",
+   "summary": "The Law on Geology and Minerals governs sand and gravel, on land and at sea out to the continental shelf. It sorts minerals into four groups: ordinary construction-material minerals are group III, while group IV (fill and embankment material) expressly excludes sand and gravel from riverbeds, lakebeds and the sea, so these fall under groups II or III. A separate chapter of the Law, detailed by the implementing decree, regulates riverbed, lakebed and marine sand and gravel; that decree repealed the earlier riverbed sand decree, Decree 23/2020/NĐ-CP. Ownership of the resource is not stated in the texts read.",
+   "provisions": [
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 1(1)",
+     "quote": "quản lý nhà nước về địa chất, khoáng sản trong phạm vi đất liền, hải đảo, nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa",
+     "translation": "state management of geology and minerals within the mainland, islands, internal waters, territorial sea, contiguous zone, exclusive economic zone and continental shelf (machine-assisted)",
+     "point": "Sets the territorial scope of the Law, including marine areas."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 6(1)(c)",
+     "quote": "Khoáng sản nhóm III bao gồm: khoáng sản làm vật liệu xây dựng thông thường, trừ trường hợp quy định tại điểm b và điểm d khoản này",
+     "translation": "Group III minerals include: minerals used as ordinary construction materials, except the cases in points b and d of this clause (machine-assisted)",
+     "point": "Classes ordinary construction-material minerals, including construction sand, as group III."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 6(1)(d)",
+     "quote": "đất lẫn đá, cát, cuội hoặc sỏi; cát (trừ cát, sỏi lòng sông, lòng hồ và khu vực biển)",
+     "translation": "soil mixed with rock, sand, cobbles or gravel; sand (except sand and gravel from riverbeds, lakebeds and sea areas) (machine-assisted)",
+     "point": "Keeps riverbed, lakebed and marine sand and gravel out of group IV (fill material)."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 86(1)",
+     "quote": "Hoạt động thăm dò, khai thác cát, sỏi lòng sông, lòng hồ và khu vực biển phải tuân thủ quy định đối với khoáng sản nhóm II hoặc nhóm III",
+     "translation": "Exploration and extraction of riverbed, lakebed and marine sand and gravel must comply with the rules for group II or group III minerals (machine-assisted)",
+     "point": "Places riverbed, lakebed and marine sand and gravel under the group II or III regime."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 155(2)(d)",
+     "quote": "Nghị định số 23/2020/NĐ-CP ngày 24 tháng 02 năm 2020 của Chính phủ quy định về quản lý cát, sỏi lòng sông và bảo vệ lòng, bờ, bãi sông.",
+     "translation": "Decree No. 23/2020/ND-CP of 24 February 2020 of the Government on management of riverbed sand and gravel and protection of riverbeds, banks and floodplains. (machine-assisted)",
+     "point": "Lists the former riverbed sand decree among the decrees that ceased to have effect when the implementing decree took effect."
+    }
+   ],
+   "gaps": [
+    "Ownership of mineral resources (set by the Constitution and the Land Law) was not read.",
+    "Appendix I of Decree 193, which lists minerals by group, is not in the consolidated copy read."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "The chair of the provincial People's Committee licenses exploration and extraction of group II and III minerals, which covers riverbed sand, unless the area is at sea beyond provincial boundaries (then the ministry licenses). Before licensing riverbed, lakebed or marine sand, the licensing body must consult the agencies concerned, and neighbouring provinces where the area lies on a provincial border. A riverbed or lakebed sand licence runs for at most 10 years in total, including extensions, and must state the hours of the day and the period of the year when extraction is allowed. Extraction rights are generally allocated by auction in planned mining areas; for sand and gravel from riverbeds, lakebeds and the sea, the auction deposit is 20% to 50% of the estimated licence fee.",
+   "provisions": [
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 108(2)(a)",
+     "quote": "Giấy phép thăm dò khoáng sản nhóm II, nhóm III; giấy phép khai thác khoáng sản nhóm II, nhóm III; giấy phép khai thác khoáng sản nhóm IV;",
+     "translation": "Exploration licences for group II and III minerals; extraction licences for group II and III minerals; extraction licences for group IV minerals; (machine-assisted)",
+     "point": "These licences are issued by the chair of the provincial People's Committee."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 87(1)",
+     "quote": "giấy phép khai thác khoáng sản cát, sỏi lòng sông, lòng hồ, khu vực biển có trách nhiệm lấy ý kiến của cơ quan, tổ chức có liên quan trước khi cấp giấy phép",
+     "translation": "[the authority issuing] extraction licences for riverbed, lakebed and marine sand and gravel must consult the agencies and organisations concerned before issuing the licence (machine-assisted)",
+     "point": "Requires consultation of relevant agencies before a sand licence is issued."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 87(3)",
+     "quote": "Giấy phép khai thác cát, sỏi lòng sông, lòng hồ có thời hạn tối đa không quá 10 năm.",
+     "translation": "A licence to extract riverbed or lakebed sand and gravel has a maximum term of no more than 10 years. (machine-assisted)",
+     "point": "Caps the term of a riverbed or lakebed sand licence at 10 years."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 87(4)",
+     "quote": "Giấy phép khai thác phải quy định thời gian được phép khai thác trong ngày, thời gian khai thác trong năm",
+     "translation": "The extraction licence must specify the permitted extraction hours in the day and the extraction period in the year (machine-assisted)",
+     "point": "Requires each licence to fix daily hours and the yearly extraction period."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 100(1)",
+     "quote": "Đấu giá quyền khai thác khoáng sản thực hiện ở các khu vực quy hoạch hoạt động khoáng sản, khai thác tận thu khoáng sản, khai thác khoáng sản nhóm IV",
+     "translation": "Auctions of mineral extraction rights are held in areas planned for mineral activities, salvage extraction and group IV extraction (machine-assisted)",
+     "point": "Makes auction the general route for allocating extraction rights, subject to exceptions."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 145(1)(b)",
+     "quote": "Tối thiểu là 20% và tối đa là 50% tổng giá trị tiền cấp quyền khai thác khoáng sản dự tính của khu vực khoáng sản nhóm IV và khoáng sản là cát, sỏi lòng sông, lòng hồ, khu vực biển",
+     "translation": "At least 20% and at most 50% of the total estimated licence fee of the mineral area for group IV minerals and for sand and gravel from riverbeds, lakebeds and sea areas (machine-assisted)",
+     "point": "Sets the auction deposit for riverbed, lakebed and marine sand areas."
+    }
+   ],
+   "gaps": [
+    "Whether any electronic permit or transit-pass system exists for sand was not found; transport rules require invoices and documents instead (see monitoring)."
+   ]
+  },
+  "extraction_rules": {
+   "status": "documented",
+   "summary": "Mining is banned within the protection corridors of transport, irrigation, hydropower and dyke works, among other no-mining zones, and areas may be temporarily closed where river sections or banks are eroding or at risk of erosion. Each licence fixes daily hours and a yearly period, and the provincial chair sets extraction hours for the province but must ensure that riverbed and lakebed sand is never mined at night. In reservoirs only the reserves deposited by sedimentation may be mined, and mining must stop once the licensed reserve is exhausted. Licence holders must mark the mining boundary with markers or buoys, register their vessels, and are fined for mining beyond the permitted area or below the permitted depth; the licence sets that depth.",
+   "provisions": [
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 26(1)(e)",
+     "quote": "phạm vi hành lang bảo vệ an toàn hoặc phạm vi bảo vệ công trình giao thông, thủy lợi, thủy điện, đê điều",
+     "translation": "the safety protection corridor or protection zone of transport, irrigation, hydropower and dyke works (machine-assisted)",
+     "point": "Lists the protection zones of infrastructure and dykes among no-mining areas."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 26(2)(d)",
+     "quote": "Khu vực sông, đoạn sông bị sạt, lở hoặc có nguy cơ bị sạt, lở bờ, bãi sông; khu vực bờ biển bị sạt, lở hoặc có nguy cơ sạt, lở bờ biển.",
+     "translation": "River areas or river sections that are eroding or at risk of bank or floodplain erosion; coastal areas that are eroding or at risk of coastal erosion. (machine-assisted)",
+     "point": "Allows temporary mining bans on eroding river sections and coasts."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 115(4)",
+     "quote": "quy định thời gian khai thác trong năm trên địa bàn tỉnh và phải bảo đảm không khai thác vào ban đêm đối với cát, sỏi lòng sông, lòng hồ.",
+     "translation": "[the provincial chair] sets the extraction period in the year in the province and must ensure no extraction at night for riverbed and lakebed sand and gravel. (machine-assisted)",
+     "point": "Bans night-time extraction of riverbed and lakebed sand."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 113(1)(a)",
+     "quote": "không làm suy giảm chức năng của hồ chứa; chỉ được phép khai thác phần trữ lượng do bồi lắng;",
+     "translation": "not reducing the functions of the reservoir; only the reserves formed by sedimentation may be extracted; (machine-assisted)",
+     "point": "Limits reservoir sand mining to sediment deposits."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 86(3)",
+     "quote": "Trường hợp đã khai thác đủ trữ lượng khoáng sản quy định trong giấy phép khai thác khoáng sản phải dừng khai thác và thực hiện thủ tục đóng cửa mỏ khoáng sản.",
+     "translation": "Where the mineral reserves set in the extraction licence have been fully extracted, extraction must stop and the mine-closure procedure must be carried out. (machine-assisted)",
+     "point": "Requires mining to stop once the licensed reserve is reached."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 115(3)(a)",
+     "quote": "Xác định ranh giới khu vực khai thác; cắm mốc hoặc thả phao xác định các điểm khép góc khu vực khai thác đối với hoạt động khai thác cát, sỏi lòng sông;",
+     "translation": "Determine the boundary of the extraction area; place markers or drop buoys at the corner points of the extraction area for riverbed sand and gravel extraction; (machine-assisted)",
+     "point": "Requires the licensed area to be marked out on the river."
+    },
+    {
+     "sid": "VNM-P03",
+     "pinpoint": "Article 37(8)",
+     "quote": "vượt ra ngoài ranh giới khu vực được phép khai thác (theo bề mặt) hoặc vượt quá độ sâu cho phép khai thác",
+     "translation": "beyond the boundary of the permitted extraction area (by surface) or beyond the permitted extraction depth (machine-assisted)",
+     "point": "Treats mining outside the licensed area or below the permitted depth as an offence."
+    }
+   ],
+   "gaps": [
+    "No fixed national distances from bridges or embankments were found; distances follow the protection corridors set by transport, irrigation and dyke laws, which were not read.",
+    "Provincial decisions on extraction hours and seasons were not read."
+   ]
+  },
+  "assessment": {
+   "status": "partial",
+   "summary": "Riverbed, lakebed and marine sand extraction must be assessed for impacts under the water resources, marine and environmental protection laws, and a licence application must include an approved environmental impact assessment report or an environmental permit. Regional plans covering inter-provincial river basins must include the potential sand resource of the basin and orient licensed capacity so as to keep impacts on the basin's natural balance as low as possible. Licence holders must plan monitoring of sediment accretion in the mining area.",
+   "provisions": [
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 86(1)(b)",
+     "quote": "Hoạt động khai thác phải được đánh giá tác động theo quy định của pháp luật về tài nguyên nước, pháp luật về tài nguyên, môi trường biển và hải đảo, pháp luật về bảo vệ môi trường",
+     "translation": "Extraction must be impact-assessed under the law on water resources, the law on marine and island resources and environment, and the law on environmental protection (machine-assisted)",
+     "point": "Requires impact assessment of sand extraction under environmental and water laws."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 61(3)(d)",
+     "quote": "Báo cáo đánh giá tác động môi trường đã được phê duyệt kết quả thẩm định hoặc báo cáo đề xuất cấp giấy phép môi trường đã được cấp giấy phép môi trường",
+     "translation": "An environmental impact assessment report whose appraisal result has been approved, or an environmental permit application report for which an environmental permit has been issued (machine-assisted)",
+     "point": "Lists an approved EIA or environmental permit among the licence application documents."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 111(1)",
+     "quote": "cơ quan chủ trì lập quy hoạch vùng đưa nội dung quản lý cát, sỏi lòng sông quy định tại khoản 2 Điều này vào quy hoạch vùng tương ứng",
+     "translation": "the agency leading the regional plan shall include the riverbed sand and gravel management content in clause 2 of this Article in the corresponding regional plan (machine-assisted)",
+     "point": "Requires riverbed sand management in regional plans for inter-provincial basins."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 111(2)(c)",
+     "quote": "bảo đảm tác động thấp nhất đến cân bằng tự nhiên của lưu vực, gắn với nhu cầu sử dụng cát, sỏi để phát triển hạ tầng của các địa phương liên quan",
+     "translation": "ensuring the lowest impact on the natural balance of the basin, linked to the demand for sand and gravel for infrastructure development in the localities concerned (machine-assisted)",
+     "point": "Ties licensed sand capacity in a basin to its natural balance and local demand."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 112(1)",
+     "quote": "Lập phương án quan trắc, đánh giá mức độ bồi tụ tại khu vực khai thác; đánh giá mức độ biến động đáy sông, hồ, biển khu vưc lân cận.",
+     "translation": "Prepare a plan to monitor and assess the degree of accretion in the extraction area; assess changes in the river, lake or sea bed in the adjacent area. (machine-assisted)",
+     "point": "Requires licence holders to monitor replenishment and bed change."
+    }
+   ],
+   "gaps": [
+    "The Law on Environmental Protection and its EIA thresholds for sand mining were not read.",
+    "No basin-wide sediment budget requirement was found beyond the regional-plan content."
+   ]
+  },
+  "monitoring": {
+   "status": "documented",
+   "summary": "Sand extraction must be controlled and monitored with modern technology to track reserves and erosion risk. Holders of riverbed, lakebed and marine sand licences must fit voyage-monitoring (GPS-type) devices on extraction and transport vessels, linked to provincial and ministry mineral information systems, and map the bed of the mining area and its surroundings every 6 months. Measuring or weighing devices must control output and be able to share data automatically. Storage yards must post public notices and install scales or measuring devices and cameras, and mine sites must display licence details on public boards. Vessels carrying sand must carry invoices and documents proving lawful origin. Licence and inspection data are part of the national mineral database; whether monitoring data are published was not found.",
+   "provisions": [
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 86(1)(a)",
+     "quote": "Hoạt động khai thác phải được kiểm soát và giám sát bằng các phương tiện, thiết bị công nghệ hiện đại để bảo đảm kiểm soát được sự biến động trữ lượng khoáng sản",
+     "translation": "Extraction must be controlled and monitored with modern technological means and equipment to keep control of changes in mineral reserves (machine-assisted)",
+     "point": "Requires technology-based monitoring of sand extraction."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 88(2)(b)",
+     "quote": "Lắp đặt thiết bị giám sát hành trình, lưu trữ dữ liệu, thông tin về vị trí, hành trình di chuyển của phương tiện, thiết bị sử dụng để khai thác, vận chuyển",
+     "translation": "Install voyage-monitoring devices that store data and information on the position and movement of vessels and equipment used for extraction and transport (machine-assisted)",
+     "point": "Requires tracking devices on sand extraction and transport vessels."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 112(2)",
+     "quote": "Lập bản đồ đáy sông, hồ, biển tại khu vực khai thác và khu vực lân cận định kỳ 6 tháng 1 lần.",
+     "translation": "Map the river, lake or sea bed in the extraction area and adjacent area once every 6 months. (machine-assisted)",
+     "point": "Requires bed surveys every 6 months."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 59(5)(d)",
+     "quote": "Thiết bị cân, thiết bị đo đạc, thiết bị giám sát hành trình phải có khả năng kết nối, phân tích, chia sẻ dữ liệu tự động với hệ thống thông tin, dữ liệu về hoạt động khoáng sản.",
+     "translation": "Weighing devices, measuring devices and voyage-monitoring devices must be able to connect, analyse and share data automatically with the mineral activity information and data system. (machine-assisted)",
+     "point": "Requires output and tracking devices to feed the mineral information system."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 116(1)(c)",
+     "quote": "lắp đặt thiết bị cân hoặc thiết bị đo đạc, camera để giám sát khối lượng cát, sỏi mua - bán tại bến bãi, diện tích bến bãi.",
+     "translation": "install weighing or measuring devices and cameras to monitor the volume of sand and gravel bought and sold at the yard, and the yard area. (machine-assisted)",
+     "point": "Requires scales and cameras at sand yards."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 117(2)",
+     "quote": "Trong quá trình vận chuyển cát, sỏi, chủ phương tiện phải mang theo hóa đơn, chứng từ chứng minh nguồn gốc của cát, sỏi là hợp pháp",
+     "translation": "While transporting sand and gravel, the vessel owner must carry invoices and documents proving that the sand and gravel are of lawful origin (machine-assisted)",
+     "point": "Requires proof of lawful origin during transport."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 88(2)(d)",
+     "quote": "Lắp đặt bảng thông báo để công khai thông tin về giấy phép khai thác, dự án khai thác",
+     "translation": "Install notice boards to publicly disclose information on the extraction licence and extraction project (machine-assisted)",
+     "point": "Requires public notice boards at mining sites."
+    }
+   ],
+   "gaps": [
+    "Whether tracking, weighing or camera data are published was not found.",
+    "Satellite or drone monitoring is not named in the texts read."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Illegal extraction is an administrative offence under the mineral penalty decree and a crime under the Criminal Code. The decree caps fines for one violation at VND 1.000.000.000 for individuals and VND 2.000.000.000 for organisations, and organisations pay twice the individual rate. Mining riverbed, estuary or coastal sand without a licence is fined from VND 20.000.000 to 30.000.000 where under 10 m3 was taken, rising to VND 150.000.000 to 200.000.000 from 50 m3; the sand and the vessels used, including indirectly involved vessels, are confiscated, and the offender must repair damage to dykes and other works. Under the Criminal Code, unlicensed mining with illegal profit of VND 100.000.000 or more, minerals worth VND 500.000.000 or more, or after an earlier administrative penalty, is punishable by a fine of VND 300.000.000 to 1.500.000.000 or 06 months to 03 years in prison, and in aggravated cases by a fine of VND 1.500.000.000 to 5.000.000.000 or 02 to 07 years. Companies (commercial legal entities) can also be prosecuted. (Amounts in Vietnamese dong, written with dots as thousands separators as in the source; no USD conversion given.)",
+   "provisions": [
+    {
+     "sid": "VNM-P03",
+     "pinpoint": "Article 4(1)",
+     "quote": "Mức phạt tiền tối đa đối với một hành vi vi phạm hành chính trong lĩnh vực khoáng sản là 1.000.000.000 đồng đối với cá nhân và là 2.000.000.000 đồng đối với tổ chức",
+     "translation": "The maximum fine for one administrative violation in the mineral sector is VND 1,000,000,000 for individuals and VND 2,000,000,000 for organisations (machine-assisted)",
+     "point": "Caps administrative fines."
+    },
+    {
+     "sid": "VNM-P03",
+     "pinpoint": "Article 5(1)",
+     "quote": "Mức phạt tiền đối với tổ chức (kể cả chi nhánh, văn phòng đại diện thực hiện hành vi vi phạm hành chính trong phạm vi và thời hạn được ủy quyền của doanh nghiệp) gấp 02 lần mức phạt tiền đối với cá nhân.",
+     "translation": "The fine for organisations (including branches and representative offices acting within the scope and term authorised by the enterprise) is 02 times the fine for individuals. (machine-assisted)",
+     "point": "Doubles fines for organisations."
+    },
+    {
+     "sid": "VNM-P03",
+     "pinpoint": "Article 48(1)(a)",
+     "quote": "Từ 20.000.000 đồng đến 30.000.000 đồng khi tổng khối lượng khoáng sản đã khai thác tại thời điểm phát hiện vi phạm dưới 10 m3;",
+     "translation": "From VND 20,000,000 to 30,000,000 where the total volume extracted at the time the violation is detected is under 10 m3; (machine-assisted)",
+     "point": "Sets the lowest fine band for unlicensed riverbed sand mining."
+    },
+    {
+     "sid": "VNM-P03",
+     "pinpoint": "Article 48(1)(e)",
+     "quote": "Từ 150.000.000 đồng đến 200.000.000 đồng khi tổng khối lượng khoáng sản đã khai thác tại thời điểm phát hiện vi phạm từ 50 m3 trở lên.",
+     "translation": "From VND 150,000,000 to 200,000,000 where the total volume extracted at the time the violation is detected is 50 m3 or more. (machine-assisted)",
+     "point": "Sets the highest fine band for unlicensed riverbed sand mining."
+    },
+    {
+     "sid": "VNM-P03",
+     "pinpoint": "Article 48(2)",
+     "quote": "Tịch thu toàn bộ tang vật là khoáng sản trong trường hợp chưa bị tiêu thụ, tẩu tán, tiêu hủy; tịch thu phương tiện sử dụng (kể cả phương tiện khai thác trực tiếp và",
+     "translation": "Confiscation of all minerals that are exhibits where not yet sold, dispersed or destroyed; confiscation of the means used (including vessels extracting directly and (machine-assisted)",
+     "point": "Provides for confiscation of the sand and of the vessels used."
+    },
+    {
+     "sid": "VNM-P03",
+     "pinpoint": "Article 48(3)(a)",
+     "quote": "đền bù, trả kinh phí khắc phục, sửa chữa những hư hỏng của công trình đê điều, công trình hạ tầng kỹ thuật khác, công trình dân dụng",
+     "translation": "compensate and pay the cost of remedying and repairing damage to dyke works, other technical infrastructure and civil works (machine-assisted)",
+     "point": "Makes offenders pay for damage to dykes and other works."
+    },
+    {
+     "sid": "VNM-P04",
+     "pinpoint": "Article 227(1)",
+     "quote": "thì bị phạt tiền từ 300.000.000 đồng đến 1.500.000.000 đồng hoặc phạt tù từ 06 tháng đến 03 năm:",
+     "translation": "shall be fined from VND 300,000,000 to 1,500,000,000 or imprisoned from 06 months to 03 years: (machine-assisted)",
+     "point": "Sets the basic criminal penalty for unlicensed or off-licence extraction."
+    },
+    {
+     "sid": "VNM-P04",
+     "pinpoint": "Article 227(1)(a)-(b)",
+     "quote": "Thu lợi bất chính từ nghiên cứu, thăm dò, khai thác tài nguyên nước, dầu khí hoặc khoáng sản khác từ 100.000.000 đồng đến dưới 500.000.000 đồng; b) Khoáng sản trị giá từ 500.000.000 đồng",
+     "translation": "Illegal profit from research, exploration or extraction of water, oil and gas or other minerals of VND 100,000,000 to under 500,000,000; b) Minerals worth from VND 500,000,000 (machine-assisted)",
+     "point": "Sets the profit and value thresholds for criminal liability."
+    },
+    {
+     "sid": "VNM-P04",
+     "pinpoint": "Article 227(1)(đ)",
+     "quote": "Đã bị xử phạt vi phạm hành chính về một trong các hành vi quy định tại Điều này hoặc đã bị kết án về tội này, chưa được xóa án tích mà còn vi phạm.",
+     "translation": "Has already been administratively sanctioned for one of the acts in this Article, or convicted of this offence without the conviction being expunged, and violates again. (machine-assisted)",
+     "point": "Makes repeat offending after an administrative penalty a crime."
+    },
+    {
+     "sid": "VNM-P04",
+     "pinpoint": "Article 227(2)",
+     "quote": "1.500.000.000 đồng đến 5.000.000.000 đồng hoặc phạt tù từ 02 năm đến 07 năm:",
+     "translation": "VND 1,500,000,000 to 5,000,000,000 or imprisonment from 02 to 07 years: (machine-assisted)",
+     "point": "Sets the aggravated criminal penalty."
+    },
+    {
+     "sid": "VNM-P04",
+     "pinpoint": "Article 227(4)",
+     "quote": "Pháp nhân thương mại phạm tội quy định tại Điều này, thì bị phạt như sau:",
+     "translation": "A commercial legal entity committing the offence in this Article shall be punished as follows: (machine-assisted)",
+     "point": "Extends criminal liability to companies."
+    }
+   ],
+   "gaps": [
+    "The penalty decree was issued under the former Mineral Law; a replacement under the Law on Geology and Minerals was not found in force. The ministry has published a draft.",
+    "Penalties for buying, selling or transporting sand of unlawful origin in the decree were not extracted."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The implementing decree requires neighbouring provinces to adopt coordination rules for riverbed sand, under which provincial police and military commands patrol and handle illegal sand mining, working with the waterway and environmental police. Archive records show this in practice: frequent seizures of dredgers and barges in the Mekong Delta and on central rivers, criminal trials, and the conviction of a former An Giang provincial chairman for helping illegal sand miners, a later sentence reduction, and government inspection findings on sand licensing in Mekong Delta provinces. Officers have been killed or maimed in the course of enforcement.",
+   "provisions": [
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 114(3)(c)",
+     "quote": "trách nhiệm của Công an tỉnh, Bộ chỉ huy Quân sự tỉnh trong việc tuần tra, kiểm tra, xử lý vi phạm theo quy định đối với hoạt động khai thác cát, sỏi trái phép trên địa bàn địa phương",
+     "translation": "the responsibility of the provincial police and provincial military command for patrolling, inspecting and handling violations involving illegal sand and gravel extraction in the locality (machine-assisted)",
+     "point": "Assigns police and military patrols against illegal sand mining."
+    },
+    {
+     "sid": "VNM-P02",
+     "pinpoint": "Article 114(3)(b)",
+     "quote": "Phối hợp trong phát hiện, ngăn chặn, giải tỏa hoạt động khai thác cát, sỏi lòng sông không có giấy phép",
+     "translation": "Coordinate in detecting, stopping and clearing unlicensed riverbed sand and gravel extraction (machine-assisted)",
+     "point": "Requires inter-provincial coordination against unlicensed mining."
+    }
+   ],
+   "records": [
+    "mekong:MSW-646",
+    "mekong:MSW-641",
+    "mekong:MSW-1944",
+    "mekong:MSW-716",
+    "mekong:MSW-616",
+    "mekong:MSW-112",
+    "mekong:MSW-413",
+    "mekong:MSW-470",
+    "mekong:MSW-110",
+    "mekong:MSW-857",
+    "mekong:MSW-607",
+    "viet-nam:VNM-008",
+    "viet-nam:VNM-012",
+    "viet-nam:VNM-028",
+    "viet-nam:VNM-040",
+    "viet-nam:VNM-050",
+    "viet-nam:VNM-069",
+    "viet-nam:VNM-077",
+    "viet-nam:VNM-007"
+   ],
+   "gaps": [
+    "No national statistics on prosecutions or seizures from an official source were read.",
+    "Government Inspectorate conclusions were not read in full; only press records are linked."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Miners pay an extraction-rights fee, collected through auction or without auction, calculated from the licensed reserve, a price and a rate, charged yearly and settled against actual output; they also owe resource tax and an environmental protection fee. The building-materials strategy states that naturally extracted construction sand is not exported. The Ministry of Construction's export list allows only listed construction minerals with lawful origin; its sand entries are silica sands and crushed quartz sand, while pebbles and gravel appear among the listed stone products. The state may set export and import policies for minerals that prioritise domestic supply.",
+   "provisions": [
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 98(1)",
+     "quote": "Nhà nước thu tiền cấp quyền khai thác khoáng sản thông qua đấu giá hoặc không đấu giá.",
+     "translation": "The State collects the mineral extraction-rights fee through auction or without auction. (machine-assisted)",
+     "point": "Establishes the extraction-rights fee."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 99(2)-(3)",
+     "quote": "được thu theo năm. 3. Tiền cấp quyền khai thác khoáng sản được quyết toán theo sản lượng khai thác thực tế.",
+     "translation": "is collected yearly. 3. The extraction-rights fee is settled according to actual output. (machine-assisted)",
+     "point": "Charges the fee yearly and settles it on actual output."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 3(5)",
+     "quote": "Nhà nước có chính sách dự trữ khoáng sản, xuất khẩu, nhập khẩu khoáng sản trong từng thời kỳ phù hợp với mục tiêu phát triển bền vững kinh tế - xã hội",
+     "translation": "The State has policies on mineral reserves, export and import of minerals in each period consistent with sustainable socio-economic development goals (machine-assisted)",
+     "point": "Lets the state set mineral export and import policy."
+    },
+    {
+     "sid": "VNM-P05",
+     "pinpoint": "Appendix X, item 1(a)",
+     "quote": "Không sử dụng cát sông đạt tiêu chuẩn kỹ thuật dùng cho bê tông làm vật liệu san lấp. Không xuất khẩu cát xây dựng khai thác từ tự nhiên.",
+     "translation": "Do not use river sand that meets technical standards for concrete as fill material. Do not export naturally extracted construction sand. (machine-assisted)",
+     "point": "States that natural construction sand is not exported and concrete-grade river sand is not used as fill."
+    },
+    {
+     "sid": "VNM-P06",
+     "pinpoint": "Article 2(1)",
+     "quote": "Danh mục, quy cách và chỉ tiêu kỹ thuật các loại khoáng sản làm vật liệu xây dựng được phép xuất khẩu quy định tại Phụ lục I",
+     "translation": "The list, specifications and technical criteria of construction-material minerals permitted for export are set out in Appendix I (machine-assisted)",
+     "point": "Sets a positive list of exportable construction minerals."
+    },
+    {
+     "sid": "VNM-P06",
+     "pinpoint": "Article 2(2)",
+     "quote": "Khoáng sản làm vật liệu xây dựng xuất khẩu phải có nguồn gốc hợp pháp",
+     "translation": "Exported construction-material minerals must be of lawful origin (machine-assisted)",
+     "point": "Requires lawful origin for exports."
+    }
+   ],
+   "gaps": [
+    "Resource tax rates and the environmental protection fee for sand (Decree 27/2023/ND-CP and provincial resolutions) were not read.",
+    "Appendix III of Decree 193 (auction rates) and the fee rate table are not in the consolidated copy read.",
+    "Whether the strategy statement on exports is backed by a binding ban beyond the positive export list was not confirmed."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Localities, communities, households and individuals where minerals are mined may comment on safety, security and environmental measures, have priority for local employment, and may ask the authorities for an email, telephone or address to receive complaints and recommendations. Part of mining revenue is returned to the locality. Communities are also expected to help protect resources and monitor mining. The texts read do not address manual or small-scale sand miners' livelihoods.",
+   "provisions": [
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 8(1)(b)",
+     "quote": "Tham gia góp ý về biện pháp bảo đảm an toàn lao động, an ninh trật tự và bảo vệ môi trường, cảnh quan thiên nhiên;",
+     "translation": "Take part in commenting on measures for occupational safety, security and order, and protection of the environment and natural landscape; (machine-assisted)",
+     "point": "Gives local communities a right to comment on mining safety and environmental measures."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 8(1)(c)",
+     "quote": "Được ưu tiên sử dụng lao động địa phương vào khai thác khoáng sản và các dịch vụ có liên quan;",
+     "translation": "Local labour is given priority in mineral extraction and related services; (machine-assisted)",
+     "point": "Gives priority to local workers."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 8(1)(d)",
+     "quote": "cung cấp địa chỉ thư điện tử, số điện thoại hoặc địa chỉ tiếp nhận, trả lời phản ánh, kiến nghị trong việc bảo vệ tài nguyên địa chất, khoáng sản",
+     "translation": "provide an email address, telephone number or address to receive and answer complaints and recommendations on protecting geological and mineral resources (machine-assisted)",
+     "point": "Creates a grievance contact route."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 8(1)(a)",
+     "quote": "Địa phương nơi có khoáng sản được khai thác được Nhà nước điều tiết khoản thu từ hoạt động khai thác khoáng sản để hỗ trợ phát triển kinh tế - xã hội",
+     "translation": "Localities where minerals are mined receive a share of revenue from mineral extraction allocated by the State to support socio-economic development (machine-assisted)",
+     "point": "Returns part of mining revenue to host localities."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 8(2)(b)",
+     "quote": "Tham gia bảo vệ tài nguyên địa chất, khoáng sản chưa khai thác; giám sát hoạt động khoáng sản;",
+     "translation": "Take part in protecting unexploited geological and mineral resources; monitor mineral activities; (machine-assisted)",
+     "point": "Gives communities a role in monitoring mining."
+    }
+   ],
+   "gaps": [
+    "No provision on manual or artisanal sand miners was found.",
+    "Public consultation within the EIA process (environmental protection law) was not read."
+   ]
+  },
+  "alternatives": {
+   "status": "documented",
+   "summary": "The national building-materials strategy sets substitution targets for its first phase: manufactured (crushed) sand and sand recycled from industrial and construction waste should replace at least 40% of natural sand used in construction, and brackish-water, fine and sea sand a further 10%. In the following phase natural sand use is to be minimised and crushed, recycled and brackish-water sand should reach at least 60% of construction sand. River sand is to be phased out as fill. The Law on Geology and Minerals also promotes circular and green economy models in mining.",
+   "provisions": [
+    {
+     "sid": "VNM-P05",
+     "pinpoint": "Appendix X, item 1(a)",
+     "quote": "phấn đấu đạt mục tiêu sử dụng cát nghiền, cát tái chế từ phế thải công nghiệp và xây dựng để thay thế tối thiểu 40% lượng dùng cát thiên nhiên trong xây dựng;",
+     "translation": "aim to use crushed sand and sand recycled from industrial and construction waste to replace at least 40% of natural sand used in construction; (machine-assisted)",
+     "point": "Sets a 40% substitution target for the first phase."
+    },
+    {
+     "sid": "VNM-P05",
+     "pinpoint": "Appendix X, item 1(a)",
+     "quote": "phấn đấu đạt mục tiêu sử dụng thay thế cho 10% lượng dùng cát thiên nhiên trong xây dựng.",
+     "translation": "aim to replace 10% of natural sand used in construction. (machine-assisted)",
+     "point": "Sets a further 10% target for brackish-water, fine and sea sand."
+    },
+    {
+     "sid": "VNM-P05",
+     "pinpoint": "Appendix X, item 1(b)",
+     "quote": "Hạn chế tối đa sử dụng cát tự nhiên trong xây dựng; nâng cao tỷ lệ sử dụng cát nghiền, cát tái chế từ phế thải công nghiệp và xây dựng, cát nước lợ lên tối thiểu 60%",
+     "translation": "Minimise the use of natural sand in construction; raise the share of crushed sand, sand recycled from industrial and construction waste, and brackish-water sand to at least 60% (machine-assisted)",
+     "point": "Sets a 60% target for the second phase."
+    },
+    {
+     "sid": "VNM-P05",
+     "pinpoint": "Appendix X, item 1(a)",
+     "quote": "Từng bước hạn chế sử dụng cát sông làm vật liệu san lấp;",
+     "translation": "Gradually restrict the use of river sand as fill material; (machine-assisted)",
+     "point": "Phases down river sand as fill."
+    },
+    {
+     "sid": "VNM-P01",
+     "pinpoint": "Article 3(1)",
+     "quote": "đẩy mạnh việc áp dụng mô hình kinh tế tuần hoàn, kinh tế xanh trong hoạt động khoáng sản, chế biến khoáng sản.",
+     "translation": "promote the application of circular economy and green economy models in mineral activities and mineral processing. (machine-assisted)",
+     "point": "Commits the state to circular-economy models in mining."
+    }
+   ],
+   "gaps": [
+    "Progress against the targets and any newer strategy or decision were not read."
+   ]
+  }
+ }
+}

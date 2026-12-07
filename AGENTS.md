@@ -57,7 +57,7 @@ The goal (owner, 7 December 2026) is a comparative, comprehensive account of how
 3. For each country: `python3 -I tools/policy/to_candidates.py policy/countries/X.json WORKDIR/policy/X.json`, then `python3 -I tools/literature/verify.py WORKDIR/policy/X.json --pages WORKDIR/policy/pages --out WORKDIR/policy/reports/X.json` (create `reports/` first). Every source must be `ok`.
 4. Commit only the country files (and fixes to `tools/policy/`).
 
-Coverage so far (7 December 2026): Bangladesh (national Act as amended in 2023 and the DoE Enforcement Guidelines; the Rules 2025 and ECR 2023 exist only as Bijoy-encoded PDFs, so they are not quotable) and India (national frame, EIA amendments of 2016 and 2018, the Ministry of Mines Sand Mining Framework 2018, and Uttar Pradesh and Maharashtra through CAG audits; state rule texts not read). Lessons from the pilot are at the end of the brief.
+Coverage so far (7 December 2026): Bangladesh (national Act as amended in 2023 and the DoE Enforcement Guidelines; the Rules 2025 and ECR 2023 exist only as Bijoy-encoded PDFs, so they are not quotable), India (national frame, EIA amendments of 2016 and 2018, the Ministry of Mines Sand Mining Framework 2018, and Uttar Pradesh and Maharashtra through CAG audits; state rule texts not read), and tier 1 batch 1: Viet Nam, Cambodia, Laos, Thailand and China (national law; Yangtze rules for China; each file's `scope` and gaps say what could not be read, for example Thailand's Interior sand dredging regulation behind bot challenges and Cambodian and Lao scans without a text layer).
 
 ## Rules that must hold
 

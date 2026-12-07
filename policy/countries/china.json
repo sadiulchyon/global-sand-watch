@@ -1,0 +1,772 @@
+{
+ "schemaVersion": 1,
+ "country": "China",
+ "watch": "china",
+ "scope": "National frame only: the Water Law (as amended 2016), the River Course Management Regulations (as revised 2026), the Mineral Resources Law (revised 2024) and its Implementing Regulations (2026); for the Yangtze, the Yangtze River Protection Law (2020), the State Council Regulations on Yangtze River Channel Sand Mining (as revised 2023) and the Ministry of Water Resources Implementing Measures (Order No. 56); marine sand through the Ministry of Natural Resources trading rules (2023) and the judicial texts; judicial interpretation (2016), opinion (2022) and sea-sand minutes (2023); the national sand and gravel guidance (2020); and the 2027 environmental impact assessment directory. Provincial river sand regulations (for example Guangdong, Jiangxi, Hunan) are not covered, nor the Criminal Law text, the 2021 assessment directory in force, or Ministry of Natural Resources sea sand rules beyond the trading rules. Statute texts were read from official ministry copies because flk.npc.gov.cn is closed by robots.txt.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "CHN-P01",
+   "title": "Water Law of the People's Republic of China (revised 2002, as amended to 2016)",
+   "originalTitle": "中华人民共和国水法",
+   "issuer": "National People's Congress Standing Committee (text published by the Ministry of Ecology and Environment)",
+   "docType": "Statute",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2016-07-02",
+   "dateKind": "latest amendment",
+   "dateQuote": "根据2016年7月2日第十二届全国人民代表大会常务委员会第二十一次会议通过",
+   "status": "In force",
+   "url": "https://www.mee.gov.cn/ywgz/fgbz/fl/201610/t20161008_365107.shtml",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P02",
+   "title": "Yangtze River Protection Law of the People's Republic of China",
+   "originalTitle": "中华人民共和国长江保护法",
+   "issuer": "National People's Congress Standing Committee (text published by the Ministry of Ecology and Environment)",
+   "docType": "Statute",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2020-12-26",
+   "dateKind": "adoption",
+   "dateQuote": "2020年12月26日第十三届全国人民代表大会常务委员会第二十四次会议通过",
+   "status": "In force",
+   "url": "https://www.mee.gov.cn/ywgz/fgbz/fl/202012/t20201227_814985.shtml",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P03",
+   "title": "Regulations on the Management of Sand Mining in the Yangtze River Channel (as revised 2023)",
+   "originalTitle": "长江河道采砂管理条例",
+   "issuer": "State Council (text from the National Administrative Regulations Database, Ministry of Justice)",
+   "docType": "Rules",
+   "number": "State Council Decree No. 320",
+   "jurisdiction": "National",
+   "date": "2023-07-20",
+   "dateKind": "latest revision",
+   "dateQuote": "根据2023年7月20日《国务院关于修改和废止部分行政法规的决定》修订",
+   "status": "In force",
+   "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1684",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P04",
+   "title": "Implementing Measures for the Regulations on the Management of Sand Mining in the Yangtze River Channel",
+   "originalTitle": "长江河道采砂管理条例实施办法",
+   "issuer": "Ministry of Water Resources (published in the State Council Gazette)",
+   "docType": "Rules",
+   "number": "Ministry of Water Resources Order No. 56",
+   "jurisdiction": "National",
+   "date": "2024-11-12",
+   "dateKind": "promulgation",
+   "dateQuote": "2024年11月12日水利 部令第56号公布",
+   "status": "In force",
+   "url": "https://www.gov.cn/gongbao/2025/issue_11806/202501/content_6999377.html",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P05",
+   "title": "Regulations of the People's Republic of China on River Course Management (as revised to 2026)",
+   "originalTitle": "中华人民共和国河道管理条例",
+   "issuer": "State Council (text from the National Administrative Regulations Database, Ministry of Justice)",
+   "docType": "Rules",
+   "number": "State Council Decree No. 3 (1988)",
+   "jurisdiction": "National",
+   "date": "2026-10-29",
+   "dateKind": "latest revision",
+   "dateQuote": "根据2026年10月29日《国务院关于修改和废止部分行政法规的决定》第六次修订",
+   "status": "In force",
+   "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1855",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P06",
+   "title": "Mineral Resources Law of the People's Republic of China (revised 2024)",
+   "originalTitle": "中华人民共和国矿产资源法",
+   "issuer": "National People's Congress Standing Committee (text published by the Ministry of Ecology and Environment)",
+   "docType": "Statute",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2024-11-08",
+   "dateKind": "revision adopted",
+   "dateQuote": "2024年11月8日第十四届全国人民代表大会常务委员会第十二次会议修订",
+   "status": "In force",
+   "url": "https://www.mee.gov.cn/ywgz/fgbz/fl/202511/t20251107_1132286.shtml",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P07",
+   "title": "Implementing Regulations of the Mineral Resources Law",
+   "originalTitle": "中华人民共和国矿产资源法实施条例",
+   "issuer": "State Council (published in the State Council Gazette)",
+   "docType": "Rules",
+   "number": "State Council Decree No. 839",
+   "jurisdiction": "National",
+   "date": "2026-05-09",
+   "dateKind": "adoption",
+   "dateQuote": "2026年5月9日国务院第85次常务会议通过",
+   "status": "In force",
+   "url": "https://www.gov.cn/gongbao/2026/issue_12766/202605/content_7070602.html",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P08",
+   "title": "Interpretation of the Supreme People's Court and the Supreme People's Procuratorate on Several Issues of Applicable Law in Handling Criminal Cases of Illegal Mining and Destructive Mining",
+   "originalTitle": "最高人民法院 最高人民检察院关于办理非法采矿、破坏性采矿刑事案件适用法律若干问题的解释",
+   "issuer": "Supreme People's Court and Supreme People's Procuratorate",
+   "docType": "Rules",
+   "number": "Fa Shi [2016] No. 25",
+   "jurisdiction": "National",
+   "date": "2016-11-28",
+   "dateKind": "publication",
+   "dateQuote": "2016年11月28日",
+   "status": "In force",
+   "url": "https://www.court.gov.cn/fabu/xiangqing/31621.html",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P09",
+   "title": "Opinions of the Supreme People's Court on Giving Full Play to Environmental and Resource Trials and Punishing Crimes of Stealing Mineral Resources",
+   "originalTitle": "最高人民法院关于充分发挥环境资源审判职能作用依法惩处盗采矿产资源犯罪的意见",
+   "issuer": "Supreme People's Court",
+   "docType": "Guideline",
+   "number": "Fa Fa [2022] No. 19",
+   "jurisdiction": "National",
+   "date": "2022-07-08",
+   "dateKind": "publication",
+   "dateQuote": "发布时间：2022-07-08",
+   "status": "In force",
+   "url": "https://www.court.gov.cn/fabu/xiangqing/364911.html",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P10",
+   "title": "Minutes of the Symposium on Combating Sea-Sand Offences and Crimes According to Law (Supreme People's Court, Supreme People's Procuratorate and China Coast Guard)",
+   "originalTitle": "依法打击涉海砂违法犯罪座谈会纪要",
+   "issuer": "Supreme People's Court, Supreme People's Procuratorate and China Coast Guard",
+   "docType": "Guideline",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2023-06-08",
+   "dateKind": "publication",
+   "dateQuote": "发布时间：2023-06-08",
+   "status": "In force",
+   "url": "https://www.court.gov.cn/fabu/xiangqing/402792.html",
+   "language": "Chinese",
+   "recordId": "china:CHN-045"
+  },
+  {
+   "sid": "CHN-P11",
+   "title": "Ministry of Natural Resources Notice issuing the Trading Rules for the Transfer of Mining Rights",
+   "originalTitle": "自然资源部关于印发矿业权出让交易规则的通知",
+   "issuer": "Ministry of Natural Resources (published in the State Council Gazette)",
+   "docType": "Guideline",
+   "number": "Zi Ran Zi Gui [2023] No. 1",
+   "jurisdiction": "National",
+   "date": "2023-01-03",
+   "dateKind": "issue",
+   "dateQuote": "2023年1月3日",
+   "status": "In force",
+   "url": "https://www.gov.cn/gongbao/content/2023/content_5747265.htm",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P12",
+   "title": "Guiding Opinions on Promoting the Healthy and Orderly Development of the Sand and Gravel Industry",
+   "originalTitle": "关于促进砂石行业健康有序发展的指导意见",
+   "issuer": "National Development and Reform Commission and fourteen other departments (issued with State Council consent)",
+   "docType": "Guideline",
+   "number": "Fa Gai Jia Ge [2020] No. 473",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.gov.cn/zhengce/zhengceku/2020-03/27/5496182/files/1cab0d1191fb4d33843e4c9b3acff15a.pdf",
+   "language": "Chinese"
+  },
+  {
+   "sid": "CHN-P13",
+   "title": "Classification Directory for the Ecological and Environmental Impact Assessment of Construction Projects (2027 edition; takes effect 1 January 2027)",
+   "originalTitle": "建设项目生态环境影响评价分类管理名录（2027年版）",
+   "issuer": "Ministry of Ecology and Environment",
+   "docType": "Rules",
+   "number": "Ministry of Ecology and Environment Order No. 41",
+   "jurisdiction": "National",
+   "date": "2026-09-03",
+   "dateKind": "promulgation",
+   "dateQuote": "2026年9月3日生态环境部令第41号公布",
+   "status": "Unknown",
+   "url": "https://www.mee.gov.cn/gzk/gz/202611/t20261120_1187132.shtml",
+   "language": "Chinese"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "China has no single sand law. Mineral resources, sand included, belong to the State, and the Mineral Resources Law requires a mining right to extract them, with exemptions for individuals digging sand, stone or clay for their own use as ordinary building material and for builders digging within an approved work area. River sand is governed mainly through water law: the Water Law sets up a national river sand mining permit system whose implementing rules are left to the State Council, and the River Course Management Regulations require approval for sand mining inside river management areas. For the Yangtze below Yibin, a dedicated State Council regulation and its Ministry of Water Resources implementing measures apply, and the Yangtze River Protection Law sets a basin-wide planning and permit system. Marine sand needs both a sea-area use right and a mining right. No national regulation on river sand mining outside the Yangtze was found.",
+   "provisions": [
+    {
+     "sid": "CHN-P06",
+     "pinpoint": "Article 4",
+     "quote": "矿产资源属于国家所有，由国务院代表国家行使矿产资源的所有权。",
+     "translation": "Mineral resources belong to the State; the State Council exercises ownership of mineral resources on behalf of the State. (machine-assisted)",
+     "point": "Vests ownership of all mineral resources in the State."
+    },
+    {
+     "sid": "CHN-P06",
+     "pinpoint": "Article 29",
+     "quote": "个人为生活自用采挖只能用作普通建筑材料的砂、石、黏土",
+     "translation": "individuals digging sand, stone or clay usable only as ordinary building material for their own living needs (machine-assisted)",
+     "point": "Exempts individuals digging building sand for their own use from needing a mining right."
+    },
+    {
+     "sid": "CHN-P06",
+     "pinpoint": "Article 29",
+     "quote": "建设项目施工单位在批准的作业区域和建设工期内，因施工需要采挖只能用作普通建筑材料的砂、石、黏土",
+     "translation": "construction units digging sand, stone or clay usable only as ordinary building material, within the approved work area and construction period, for construction needs (machine-assisted)",
+     "point": "Exempts builders digging building sand within an approved site and period from needing a mining right."
+    },
+    {
+     "sid": "CHN-P01",
+     "pinpoint": "Article 39",
+     "quote": "国家实行河道采砂许可制度。河道采砂许可制度实施办法，由国务院规定。",
+     "translation": "The State applies a river sand mining permit system. Implementing measures for the permit system are set by the State Council. (machine-assisted)",
+     "point": "Creates a national river sand mining permit system and leaves its details to the State Council."
+    },
+    {
+     "sid": "CHN-P05",
+     "pinpoint": "Article 25",
+     "quote": "在河道管理范围内进行下列活动，必须报经河道主管机关批准",
+     "translation": "The following activities within river management areas must be approved by the competent river authority (machine-assisted)",
+     "point": "Requires approval from the river authority for activities in river management areas."
+    },
+    {
+     "sid": "CHN-P05",
+     "pinpoint": "Article 25(1)",
+     "quote": "采砂、取土、淘金、弃置砂石或者淤泥",
+     "translation": "sand mining, earth taking, gold panning, dumping sand, gravel or silt (machine-assisted)",
+     "point": "Lists sand mining among activities needing river authority approval."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 2",
+     "quote": "在长江宜宾以下干流河道内从事开采砂石(以下简称长江采砂)及其管理活动的，应当遵守本条例。",
+     "translation": "Mining sand and gravel in the main channel of the Yangtze below Yibin (Yangtze sand mining) and its management shall comply with these Regulations. (machine-assisted)",
+     "point": "Applies the Yangtze regulation to the main stem below Yibin."
+    },
+    {
+     "sid": "CHN-P02",
+     "pinpoint": "Article 28",
+     "quote": "国家建立长江流域河道采砂规划和许可制度。",
+     "translation": "The State establishes a planning and permit system for river sand mining in the Yangtze basin. (machine-assisted)",
+     "point": "Extends planning and permits for river sand mining to the whole Yangtze basin."
+    },
+    {
+     "sid": "CHN-P08",
+     "pinpoint": "Article 5",
+     "quote": "未取得海砂开采海域使用权证，且未取得采矿许可证，采挖海砂",
+     "translation": "mining sea sand without a sea-area use right certificate for sea sand mining and without a mining licence (machine-assisted)",
+     "point": "Shows that sea sand mining requires both a sea-area use right and a mining licence."
+    }
+   ],
+   "gaps": [
+    "No national river sand mining regulation outside the Yangtze was found; the Water Law leaves implementing rules to the State Council, and provinces (for example Guangdong) have their own sand mining regulations, which were not read.",
+    "The Water Law text read is the 2016 amendment; a later amendment, if any, was not checked.",
+    "The national law database (flk.npc.gov.cn) is closed by robots.txt; statute texts were read from Ministry of Ecology and Environment copies."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "On the Yangtze below Yibin, the river-side provincial water departments issue sand mining permits, and the Changjiang Water Resources Commission issues them for key inter-provincial reaches. Applicants apply to city or county water departments, which forward the file within 10 days; the approving body decides within 30 days and must explain a refusal within 7 days. Permits are issued one per vessel per mining area, in electronic form, and last no longer than one mining period. Permits may not be forged, altered, sold, rented or lent. Applications are refused if, among other grounds, the dredger power exceeds 1250 kilowatts. Mining rights under the Mineral Resources Law are allocated by tender, auction or listing unless the law allows otherwise, and sea sand mining rights are tendered together with sea-area use rights.",
+   "provisions": [
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 9",
+     "quote": "河道采砂许可证由沿江省、直辖市人民政府水行政主管部门审批发放；属于省际边界重点河段的，经有关省、直辖市人民政府水行政主管部门签署意见后，由长江水利委员会审批发放",
+     "translation": "River sand mining permits are approved and issued by the water departments of the river-side provinces and municipalities; for key inter-provincial reaches, after those departments give their opinions, by the Changjiang Water Resources Commission (machine-assisted)",
+     "point": "Divides permit authority between provinces and the Changjiang Water Resources Commission."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 10",
+     "quote": "市、县人民政府水行政主管部门应当自收到申请之日起10日内签署意见",
+     "translation": "city and county water departments shall give their opinion within 10 days of receiving the application (machine-assisted)",
+     "point": "Requires local water departments to forward applications within 10 days."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 10",
+     "quote": "应当自收到申请之日起30日内予以审批；不予批准的，应当在作出不予批准决定之日起7日内通知申请人，并说明理由",
+     "translation": "shall decide within 30 days of receiving the application; where it refuses, it shall notify the applicant within 7 days of the decision and give reasons (machine-assisted)",
+     "point": "Sets a 30-day decision period and a 7-day notice with reasons for refusals."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 12",
+     "quote": "禁止伪造、涂改或者买卖、出租、出借或者以其他方式转让河道采砂许可证。",
+     "translation": "Forging, altering, buying, selling, renting, lending or otherwise transferring a river sand mining permit is prohibited. (machine-assisted)",
+     "point": "Bans trading or lending of permits."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 16",
+     "quote": "河道采砂许可证实行按可采区一船一证，并采用电子证照。河道采砂许可证的有效期限不得超过一个可采期，届满自行失效。",
+     "translation": "River sand mining permits are issued one per vessel per mining area and take the form of electronic licences. A permit is valid for no more than one mining period and lapses on expiry. (machine-assisted)",
+     "point": "Requires one electronic permit per vessel per mining area, valid for one mining period at most."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 15(3)",
+     "quote": "采砂设备功率超过1250千瓦，不具备平缓移动开采作业方式的",
+     "translation": "the sand mining equipment exceeds 1250 kilowatts of power and cannot work by gently moving extraction (machine-assisted)",
+     "point": "Refuses applications for dredgers over 1250 kW without gentle moving extraction."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 11",
+     "quote": "鼓励长江河道砂石统一开采管理，推进集约化、规模化、规范化开采。",
+     "translation": "Unified extraction management of Yangtze channel sand is encouraged, promoting intensive, large-scale and standardised extraction. (machine-assisted)",
+     "point": "Encourages unified, consolidated extraction of Yangtze sand."
+    },
+    {
+     "sid": "CHN-P06",
+     "pinpoint": "Article 17",
+     "quote": "矿业权应当通过招标、拍卖、挂牌等竞争性方式出让",
+     "translation": "Mining rights shall be transferred through competitive methods such as tender, auction and listing (machine-assisted)",
+     "point": "Requires mining rights to be allocated competitively."
+    },
+    {
+     "sid": "CHN-P11",
+     "pinpoint": "Paragraph 40",
+     "quote": "涉及海砂开采的，应当按规定实行海砂采矿权和海域使用权“两权合一”招标、拍卖、挂牌出让。",
+     "translation": "Where sea sand mining is involved, the sea sand mining right and the sea-area use right shall be combined (\"two rights in one\") and transferred by tender, auction or listing as required. (machine-assisted)",
+     "point": "Requires sea sand mining rights and sea-area use rights to be tendered together."
+    }
+   ],
+   "gaps": [
+    "Permit procedures for rivers outside the Yangtze main stem are set by provincial regulations, which were not read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "documented",
+   "summary": "Where sand mining affects river stability or endangers embankments, county-level water departments must designate and announce no-mining zones and periods. On the Yangtze, a sand mining plan sets no-mining and mining zones, closed and open periods, an annual volume cap and a cap on the number of vessels in each mining area; approvals may not exceed the annual cap. Every year from 1 June to 30 September is a closed season on the Yangtze below Yibin, and the Three Gorges reservoir section is closed when flow at the Cuntan station exceeds 25000 cubic metres per second. Provinces may add zones or lengthen closures. Mining vessels must be moored at designated places outside permitted work, and sand from channel or river dredging may not be sold without authorisation or used as cover for illegal mining. Mining in river management areas must keep to the approved area and method. Depth limits and distances from bridges were not found in national texts.",
+   "provisions": [
+    {
+     "sid": "CHN-P01",
+     "pinpoint": "Article 39",
+     "quote": "在河道管理范围内采砂，影响河势稳定或者危及堤防安全的，有关县级以上人民政府水行政主管部门应当划定禁采区和规定禁采期，并予以公告。",
+     "translation": "Where sand mining within river management areas affects river regime stability or endangers embankments, the water departments of governments at or above county level shall designate no-mining zones and periods and announce them. (machine-assisted)",
+     "point": "Requires no-mining zones and periods where mining threatens river stability or embankments."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 6",
+     "quote": "(一)禁采区和可采区；",
+     "translation": "(1) no-mining zones and mining zones; (machine-assisted)",
+     "point": "The Yangtze sand mining plan must set no-mining and mining zones."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 6",
+     "quote": "(三)年度采砂控制总量；",
+     "translation": "(3) the annual total sand extraction cap; (machine-assisted)",
+     "point": "The plan must set an annual extraction cap."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 6",
+     "quote": "(四)可采区内采砂船只的控制数量。",
+     "translation": "(4) the cap on the number of sand mining vessels in mining zones. (machine-assisted)",
+     "point": "The plan must cap the number of vessels in each mining zone."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 6",
+     "quote": "每年6月1日至9月30日为长江采砂的禁止采砂期，其中，长江寸滩水文站流量大于25000立方米每秒时，为长江干流三峡库区段采砂的禁止采砂期。",
+     "translation": "Each year from 1 June to 30 September is the closed season for Yangtze sand mining; for the Three Gorges reservoir section of the main stem, the closed season applies when flow at the Cuntan hydrological station exceeds 25000 cubic metres per second. (machine-assisted)",
+     "point": "Sets a closed season from 1 June to 30 September and a flow-based closure in the Three Gorges reservoir."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 8",
+     "quote": "实际审批的年度采砂总量不得超过长江采砂规划确定的年度采砂控制总量。",
+     "translation": "The annual total volume actually approved shall not exceed the annual cap set by the Yangtze sand mining plan. (machine-assisted)",
+     "point": "Caps approvals at the planned annual volume."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 7",
+     "quote": "可以根据本行政区域内长江的水情、工情、汛情、航道变迁和管理等需要，在长江采砂规划确定的禁采区、禁采期外增加禁采范围、延长禁采期限",
+     "translation": "may, according to water, engineering, flood, channel and management conditions, add no-mining areas and extend closed periods beyond those set by the Yangtze sand mining plan (machine-assisted)",
+     "point": "Lets provinces add no-mining areas and extend closures."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 16",
+     "quote": "采砂船舶应当集中停放在沿江县级人民政府指定的地点",
+     "translation": "sand mining vessels shall be moored together at places designated by river-side county governments (machine-assisted)",
+     "point": "Requires mining vessels to be moored at designated places when not working."
+    },
+    {
+     "sid": "CHN-P02",
+     "pinpoint": "Article 28",
+     "quote": "禁止在长江流域禁止采砂区和禁止采砂期从事采砂活动。",
+     "translation": "Sand mining in no-mining zones and closed periods in the Yangtze basin is prohibited. (machine-assisted)",
+     "point": "Bans mining in designated no-mining zones and closed periods across the basin."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 17",
+     "quote": "禁止利用河道整治、航道整治、清淤疏浚等名义开展非法采砂活动。",
+     "translation": "Illegal sand mining in the name of river regulation, channel regulation or dredging is prohibited. (machine-assisted)",
+     "point": "Bans using dredging or river works as cover for illegal mining."
+    },
+    {
+     "sid": "CHN-P05",
+     "pinpoint": "Article 40",
+     "quote": "在河道管理范围内采砂、取土、淘金，必须按照经批准的范围和作业方式进行",
+     "translation": "Sand mining, earth taking and gold panning within river management areas must follow the approved area and working method (machine-assisted)",
+     "point": "Requires mining in river areas to keep to the approved area and method."
+    }
+   ],
+   "gaps": [
+    "No national depth limit or minimum distance from bridges, embankments or banks was found; these may be in provincial rules or the Yangtze sand mining plans, which were not read."
+   ]
+  },
+  "assessment": {
+   "status": "partial",
+   "summary": "On the Yangtze, each mining area needs a feasibility study, which must analyse channel evolution and sediment supply and assess effects on river stability, flood control, water supply, navigation, the environment and infrastructure, with mitigation measures. The water authorities must monitor riverbed change before and after mining in each mining area. Under the new environmental impact assessment classification directory, which is published but not yet in force, the category for earth, sand and stone quarrying excludes river sand mining; whether river sand mining falls under another category was not established.",
+   "provisions": [
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 9",
+     "quote": "长江采砂实行可行性论证报告制度。采砂可行性论证报告按可采区分区进行",
+     "translation": "Yangtze sand mining is subject to a feasibility study report system; reports are prepared separately for each mining area (machine-assisted)",
+     "point": "Requires a feasibility study for each Yangtze mining area."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 10(2)",
+     "quote": "采砂区选择原则与布置、砂石补给分析、采砂区可利用砂石总量分析、开采控制条件",
+     "translation": "selection principles and layout of mining areas, analysis of sand replenishment, analysis of the total usable sand in the mining area, and extraction control conditions (machine-assisted)",
+     "point": "The study must include a sand replenishment analysis and extraction limits."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 10(3)",
+     "quote": "采砂对河势稳定、防洪安全、供水安全、通航安全、生态环境保护和基础设施安全运行的影响分析，以及减免不利影响的对策与措施",
+     "translation": "analysis of the effects of mining on river stability, flood safety, water supply, navigation, ecological protection and safe operation of infrastructure, and measures to avoid or reduce adverse effects (machine-assisted)",
+     "point": "The study must assess environmental and safety impacts and mitigation."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 18",
+     "quote": "沿江省、直辖市人民政府水行政主管部门应当组织对本行政区域内长江河道可采区采砂前后河床变化进行监测",
+     "translation": "the water departments of river-side provinces and municipalities shall organise monitoring of riverbed change before and after mining in mining areas within their jurisdiction (machine-assisted)",
+     "point": "Requires before-and-after riverbed monitoring in mining areas."
+    },
+    {
+     "sid": "CHN-P13",
+     "pinpoint": "Category 11",
+     "quote": "土砂石开采 101（含选矿；河道采砂 除外 ）",
+     "translation": "Earth, sand and stone quarrying 101 (including ore dressing; excluding river sand mining) (machine-assisted)",
+     "point": "The new assessment directory leaves river sand mining out of the quarrying category."
+    }
+   ],
+   "gaps": [
+    "The 2021 classification directory now in force was not read (the provincial copy timed out).",
+    "Assessment requirements for marine sand mining (sea-area use assessment and marine environmental impact reports) were not read."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "The Changjiang Water Resources Commission and the river-side provinces must build a unified Yangtze sand mining information platform to trace sand through extraction, transport, purchase and sale. Yangtze sand mining uses a mining and transport management form (a chain-of-custody slip) whose data go into that platform, and permits are electronic. Water authorities inspect permits, compliance, use of the transport forms, sand stockpiles and vessel mooring. The national sand and gravel guidance calls for applying the Yangtze transport-slip system and for monitoring national sand supply and prices every two months. Whether monitoring data are published was not found.",
+   "provisions": [
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 17",
+     "quote": "建立统一的长江河道采砂管理信息平台，推进实施长江河道砂石开采、运输、收购、销售全过程追溯。",
+     "translation": "establish a unified Yangtze river sand mining management information platform and promote full-process tracing of Yangtze sand through extraction, transport, purchase and sale. (machine-assisted)",
+     "point": "Requires a unified information platform tracing Yangtze sand from extraction to sale."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 20",
+     "quote": "长江采砂实行砂石采运管理单制度，砂石采运管理单信息纳入长江河道采砂管理信息平台。",
+     "translation": "Yangtze sand mining applies a sand mining and transport management form system, and the form data are entered in the Yangtze river sand mining management information platform. (machine-assisted)",
+     "point": "Requires transport slips whose data feed the platform."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 22(3)",
+     "quote": "执行河道砂石采运管理单制度要求的情况",
+     "translation": "compliance with the river sand mining and transport management form system (machine-assisted)",
+     "point": "Makes use of transport slips a subject of inspection."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 22(5)",
+     "quote": "采砂船舶停放的情况",
+     "translation": "the mooring of sand mining vessels (machine-assisted)",
+     "point": "Makes vessel mooring a subject of inspection."
+    },
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 7(19)",
+     "quote": "落实长江河道采运管理“四联单” 制度",
+     "translation": "implement the four-part form system for Yangtze channel sand mining and transport (machine-assisted)",
+     "point": "Calls for applying the Yangtze four-part transport slip."
+    },
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 8(23)",
+     "quote": "加强砂石市场供应和 价格监测预测预警，及时分析研判市场供求变化，每两个月调度",
+     "translation": "strengthen monitoring, forecasting and early warning of sand and gravel supply and prices, promptly analyse changes in supply and demand, and every two months review [national supply and demand] (machine-assisted)",
+     "point": "Calls for monitoring of sand supply and prices with a review every two months."
+    }
+   ],
+   "gaps": [
+    "No national rule on GPS, satellite or video monitoring of dredgers was found in the texts read; provincial practice was not read.",
+    "Whether platform data are published is not known."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "On the Yangtze main stem, mining without a permit leads to confiscation of the sand, the illegal income, the vessels and equipment, and a fine of 2 to 20 times the value of the sand, or two hundred thousand to two million yuan where the value is under one hundred thousand yuan. Mining against permit terms is fined 1 to 2 times the value, rising to the higher scale with permit revocation for serious cases or mining in closed zones or periods. Transporting, buying or selling unpermitted Yangtze sand is fined twenty thousand to two hundred thousand yuan, or up to two million yuan in serious cases. The Yangtze River Protection Law applies the same scale (two to twenty times the value) across the basin. Under the Mineral Resources Law, mining without a mining right is fined three to five times the market value. Unlicensed river sand mining and unlicensed sea sand mining are prosecuted as the crime of illegal mining when the thresholds of the judicial interpretation are met, including where mining seriously affects river stability and flood safety or seriously damages the coastline. Ship captains who transfer or carry illegally mined sea sand can be convicted of illegal mining or of concealing criminal proceeds, and vessels used for the crime are confiscated.",
+   "provisions": [
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 18",
+     "quote": "没收违法开采的砂石和违法所得以及采砂船舶和挖掘机械等作业设备、工具，并处违法开采的砂石货值金额2倍以上20倍以下的罚款；货值金额不足10万元的，并处20万元以上200万元以下的罚款",
+     "translation": "confiscate the illegally mined sand, the illegal income and the sand mining vessels, excavators and other equipment and tools, and impose a fine of 2 to 20 times the value of the sand; where the value is under 100,000 yuan, a fine of 200,000 to 2,000,000 yuan (machine-assisted)",
+     "point": "Sets confiscation and fines for unpermitted Yangtze mining."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 19",
+     "quote": "并处违法开采的砂石货值金额1倍以上2倍以下的罚款",
+     "translation": "and impose a fine of 1 to 2 times the value of the illegally mined sand (machine-assisted)",
+     "point": "Fines mining that breaches permit terms."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 19",
+     "quote": "情节严重或者在禁采区、禁采期采砂的，没收违法开采的砂石和违法所得以及采砂船舶和挖掘机械等作业设备、工具，吊销河道采砂许可证",
+     "translation": "where the case is serious or mining takes place in no-mining zones or periods, confiscate the illegally mined sand, the illegal income, the vessels, excavators and other equipment and tools, and revoke the permit (machine-assisted)",
+     "point": "Adds confiscation of vessels and permit revocation for serious cases or closed zones."
+    },
+    {
+     "sid": "CHN-P03",
+     "pinpoint": "Article 20",
+     "quote": "并处2万元以上20万元以下的罚款；情节严重的，并处20万元以上200万元以下的罚款",
+     "translation": "and impose a fine of 20,000 to 200,000 yuan; where serious, a fine of 200,000 to 2,000,000 yuan (machine-assisted)",
+     "point": "Fines the transport, purchase and sale of unpermitted Yangtze sand."
+    },
+    {
+     "sid": "CHN-P02",
+     "pinpoint": "Article 91",
+     "quote": "没收违法所得以及用于违法活动的船舶、设备、工具，并处货值金额二倍以上二十倍以下罚款",
+     "translation": "confiscate illegal income and the vessels, equipment and tools used, and impose a fine of two to twenty times the value of the goods (machine-assisted)",
+     "point": "Applies confiscation and value-based fines to illegal mining across the Yangtze basin."
+    },
+    {
+     "sid": "CHN-P06",
+     "pinpoint": "Article 64",
+     "quote": "没收直接用于违法开采的工具、设备以及违法采出的矿产品，并处违法采出的矿产品市场价值三倍以上五倍以下罚款",
+     "translation": "confiscate the tools and equipment directly used for illegal mining and the illegally extracted mineral products, and impose a fine of three to five times their market value (machine-assisted)",
+     "point": "Penalises mining without a mining right under the Mineral Resources Law."
+    },
+    {
+     "sid": "CHN-P08",
+     "pinpoint": "Article 4",
+     "quote": "在河道管理范围内采砂，具有下列情形之一，符合刑法第三百四十三条第一款和本解释第二条、第三条规定的，以非法采矿罪定罪处罚",
+     "translation": "sand mining within river management areas that falls under any of the following circumstances and meets Article 343(1) of the Criminal Law and Articles 2 and 3 of this Interpretation shall be convicted and punished as the crime of illegal mining (machine-assisted)",
+     "point": "Treats unlicensed river sand mining as the crime of illegal mining."
+    },
+    {
+     "sid": "CHN-P08",
+     "pinpoint": "Article 4",
+     "quote": "但严重影响河势稳定，危害防洪安全的，应当认定为刑法第三百四十三条第一款规定的“情节严重”",
+     "translation": "but seriously affects river regime stability and endangers flood safety, it shall be deemed \"serious circumstances\" under Article 343(1) of the Criminal Law (machine-assisted)",
+     "point": "Makes serious harm to river stability and flood safety an aggravating circumstance."
+    },
+    {
+     "sid": "CHN-P08",
+     "pinpoint": "Article 5",
+     "quote": "但造成海岸线严重破坏的，应当认定为刑法第三百四十三条第一款规定的“情节严重”",
+     "translation": "but causes serious damage to the coastline, it shall be deemed \"serious circumstances\" under Article 343(1) of the Criminal Law (machine-assisted)",
+     "point": "Makes serious coastline damage from sea sand mining an aggravating circumstance."
+    },
+    {
+     "sid": "CHN-P10",
+     "pinpoint": "Paragraph 2",
+     "quote": "对过驳和运输海砂的船主或者船长，依照刑法第三百四十三条第一款的规定，以非法采矿罪定罪处罚",
+     "translation": "ship owners or captains who transfer and transport sea sand shall be convicted and punished for illegal mining under Article 343(1) of the Criminal Law (machine-assisted)",
+     "point": "Extends illegal mining liability to those who transfer and carry illegally mined sea sand."
+    },
+    {
+     "sid": "CHN-P10",
+     "pinpoint": "Paragraph 14",
+     "quote": "一般可以认定为《非法采矿解释》第十二条第二款规定的“用于犯罪的专门工具”，并依法予以没收",
+     "translation": "may generally be deemed \"tools specially used for crime\" under Article 12(2) of the Illegal Mining Interpretation and confiscated according to law (machine-assisted)",
+     "point": "Allows confiscation of vessels used for illegal sea sand mining."
+    }
+   ],
+   "gaps": [
+    "The prison terms in Article 343 of the Criminal Law were not quoted, because no open official copy of the Criminal Law was read.",
+    "Penalties in provincial regulations were not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "The Supreme People's Court has told courts that in sand theft cases in river management areas and at sea they must weigh harm to embankments, waterways, navigation and coastlines. The joint sea-sand minutes of the top court, the top procuratorate and the Coast Guard state that sea sand offences are frequent and breed criminal gangs at sea. Archive records show guiding cases and typical cases of the Supreme People's Court on illegal sand mining in the Yangtze and Dongting Lake, police campaigns against Yangtze sand mining gangs, central environmental inspections that found unlawful sand permits in a Hunan wetland reserve and illegal sea-sand washing in Guangdong, and administrative fines under the Yangtze River Protection Law.",
+   "provisions": [
+    {
+     "sid": "CHN-P09",
+     "pinpoint": "Paragraph 7",
+     "quote": "对在河道管理范围、海域实施盗采砂石行为的，要充分关注和考虑其危害堤防安全、航道畅通、通航安全或者造成岸线破坏等因素",
+     "translation": "for sand theft in river management areas or sea areas, full attention shall be paid to harm to embankment safety, waterway flow and navigation safety, or damage to the shoreline (machine-assisted)",
+     "point": "Directs courts to weigh harm to embankments, navigation and shorelines in sand theft cases."
+    },
+    {
+     "sid": "CHN-P10",
+     "pinpoint": "Opening",
+     "quote": "近年来，涉海砂违法犯罪活动高发多发，威胁海洋生态环境安全，催生海上黑恶势力",
+     "translation": "In recent years sea-sand offences and crimes have been frequent, threatening the marine environment and giving rise to criminal gangs at sea (machine-assisted)",
+     "point": "Records that sea sand offences are frequent and linked to organised crime."
+    }
+   ],
+   "records": [
+    "china:CHN-045",
+    "china:CHN-024",
+    "china:CHN-022",
+    "china:CHN-077",
+    "china:CHN-038",
+    "china:CHN-023",
+    "china:CHN-020",
+    "china:CHN-030",
+    "china:CHN-046",
+    "china:CHN-031",
+    "china:CHN-078",
+    "china:CHN-044"
+   ],
+   "gaps": [
+    "No official national statistics on sand mining permits, inspections or penalties were read; Ministry of Water Resources and Ministry of Public Security reports were not checked."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "The River Course Management Regulations still require miners in river management areas to pay a management fee to the river authority, at rates set by the water and finance ministries. A mining right contract under the Mineral Resources Law sets the mining right transfer proceeds, which must follow national rules. The national sand and gravel guidance calls for strict control of sand and gravel exports and for guiding firms to import more. Royalty rates, a national export ban and the current status of the river sand management fee were not confirmed.",
+   "provisions": [
+    {
+     "sid": "CHN-P05",
+     "pinpoint": "Article 40",
+     "quote": "并向河道主管机关缴纳管理费。收费的标准和计收办法由国务院水利行政主管部门会同国务院",
+     "translation": "and pay a management fee to the competent river authority. The fee rates and collection method are set by the water administration department of the State Council together with the State Council (machine-assisted)",
+     "point": "Requires a management fee for sand mining in river areas."
+    },
+    {
+     "sid": "CHN-P06",
+     "pinpoint": "Article 21",
+     "quote": "矿业权出让合同约定的矿业权出让收益数额与缴纳方式等，应当符合国家有关矿业权出让收益征收的规定。",
+     "translation": "The amount and payment of mining right transfer proceeds agreed in the transfer contract shall comply with national rules on collecting such proceeds. (machine-assisted)",
+     "point": "Ties mining right payments to national rules on transfer proceeds."
+    },
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 7(21)",
+     "quote": "从严管控砂石出口，合理引导 市场主体扩大砂石进口规模。",
+     "translation": "Strictly control sand and gravel exports and guide market players to expand sand and gravel imports. (machine-assisted)",
+     "point": "Calls for strict export control and more imports of sand and gravel."
+    }
+   ],
+   "gaps": [
+    "The resource tax on sand and gravel and any national export ban or licence list (Ministry of Commerce) were not read.",
+    "Whether the river sand management fee is still collected was not checked."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "The Yangtze River Protection Law gives citizens and organisations the right to obtain environmental information and to report and complain about damage to the basin's natural resources, and requires authorities to publish information and improve public participation. The Yangtze implementing measures require applicants whose mining affects third parties to submit an agreement with them. No national provisions on consultation of riverside communities or on manual sand miners' livelihoods were found.",
+   "provisions": [
+    {
+     "sid": "CHN-P02",
+     "pinpoint": "Article 79",
+     "quote": "公民、法人和非法人组织有权依法获取长江流域生态环境保护相关信息，举报和控告破坏长江流域自然资源",
+     "translation": "Citizens, legal persons and unincorporated organisations have the right to obtain information on Yangtze environmental protection and to report and complain about damage to the basin's natural resources (machine-assisted)",
+     "point": "Gives the public a right to information and to report damage."
+    },
+    {
+     "sid": "CHN-P02",
+     "pinpoint": "Article 79",
+     "quote": "完善公众参与程序，为公民、法人和非法人组织参与和监督长江流域生态环境保护提供便利",
+     "translation": "improve public participation procedures and make it easier for citizens and organisations to take part in and supervise Yangtze environmental protection (machine-assisted)",
+     "point": "Requires authorities to improve public participation."
+    },
+    {
+     "sid": "CHN-P04",
+     "pinpoint": "Article 14(3)",
+     "quote": "采砂活动与第三者有利害关系的，与第三者达成的协议或者有关文件",
+     "translation": "where the sand mining affects the interests of third parties, the agreement reached with them or related documents (machine-assisted)",
+     "point": "Requires applicants to show agreements with affected third parties."
+    }
+   ],
+   "gaps": [
+    "No rules on manual or small-scale sand miners were found; provincial practice was not read."
+   ]
+  },
+  "alternatives": {
+   "status": "documented",
+   "summary": "The national sand and gravel guidance, issued by fifteen departments with State Council consent, aims to control river and lake sand extraction and steadily raise the share of manufactured sand and other substitutes, moving towards meeting construction needs mainly with manufactured sand. It supports the use of waste rock, slag and tailings, recycled sand made from construction demolition waste and other solid waste, pilot use of sand silted in reservoirs such as the Three Gorges, and orderly marine sand use under quality standards. No numeric targets were found.",
+   "provisions": [
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 1",
+     "quote": "合理控制河湖砂开采，逐步提 升机制砂石等替代砂源利用比例",
+     "translation": "reasonably control river and lake sand extraction and gradually raise the share of manufactured sand and other substitute sources (machine-assisted)",
+     "point": "Sets the aim of shifting from river sand to substitutes."
+    },
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 2(1)",
+     "quote": "逐步过渡到依靠机 制砂石满足建设需要为主",
+     "translation": "gradually move to meeting construction needs mainly with manufactured sand and gravel (machine-assisted)",
+     "point": "Makes manufactured sand the intended main supply."
+    },
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 5(11)",
+     "quote": "鼓励和支持综合利用废石、矿渣和尾矿等砂石资源",
+     "translation": "encourage and support the comprehensive use of waste rock, slag, tailings and other sand and gravel resources (machine-assisted)",
+     "point": "Supports sand from mining waste."
+    },
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 5(12)",
+     "quote": "鼓励利用固废资源制造再生砂石。鼓励利用建筑拆 除垃圾等固",
+     "translation": "Encourage making recycled sand and gravel from solid waste. Encourage the use of construction demolition waste and other solid (machine-assisted)",
+     "point": "Supports recycled sand from demolition and other solid waste."
+    },
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 3",
+     "quote": "加快探索三峡库区等开展水库淤积砂综合 利用试点",
+     "translation": "speed up pilots on using sand silted in reservoirs such as the Three Gorges reservoir area (machine-assisted)",
+     "point": "Supports pilots on using reservoir sediment."
+    },
+    {
+     "sid": "CHN-P12",
+     "pinpoint": "Section 4(10)",
+     "quote": "严格执行海砂使用标准，确保海 砂质量符合使用",
+     "translation": "strictly apply sea sand use standards to ensure sea sand quality meets use (machine-assisted)",
+     "point": "Requires marine sand to meet use standards."
+    }
+   ],
+   "gaps": [
+    "The 2019 opinions on manufactured sand (工信部联原〔2019〕239号) and any national targets were not read."
+   ]
+  }
+ }
+}
