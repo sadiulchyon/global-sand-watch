@@ -31,6 +31,7 @@ One entry per legal or official document.
 | `url`, `evidenceUrl` | Official page or PDF. `evidenceUrl` only when the checked copy differs (an Internet Archive capture of a page that is gone). |
 | `language` | Language of the text. |
 | `recordId` | The archive record for the same document, if there is one. |
+| `host` | Only when the text is read from a non-government host because no government copy is open (owner, 7 December 2026: allowed, labelled): who hosts it and why, starting "NGO-hosted copy:". |
 
 ## Cells
 

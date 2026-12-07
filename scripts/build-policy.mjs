@@ -63,7 +63,7 @@ for (const c of countries) {
   L('');
   L(`Scope: ${c.scope}`);
   L('');
-  for (const s of c.sources) L(`- **${s.sid}** ${s.issuer}, *${s.title}*${s.number ? `, ${s.number}` : ''}${s.date ? ` (${s.dateKind || 'dated'} ${s.date})` : ''}. ${s.status}. ${s.language}. <${s.url}>`);
+  for (const s of c.sources) L(`- **${s.sid}** ${s.issuer}, *${s.title}*${s.number ? `, ${s.number}` : ''}${s.date ? ` (${s.dateKind || 'dated'} ${s.date})` : ''}. ${s.status}. ${s.language}.${s.host ? ` ${s.host}.` : ''} <${s.url}>`);
   L('');
 }
 writeFileSync(path.join(root, 'docs/policy-report.md'), lines.join('\n'));

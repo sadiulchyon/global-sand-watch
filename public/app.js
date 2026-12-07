@@ -556,7 +556,7 @@ async function drawPolicies(params) {
       <p>${esc(cell.summary)}</p>
       ${(cell.provisions || []).length ? `<ol class="provs">${cell.provisions.map(p => { const s = sourceOf(c, p.sid), url = safeUrl(s.url);
         return `<li><p>${esc(p.point)}</p><blockquote lang="${s.language === 'Bengali' ? 'bn' : ''}">${esc(p.quote)}</blockquote>${p.translation ? `<p class="tr">${esc(p.translation)}</p>` : ''}
-          <p class="src">${url ? `<a href="${esc(url)}">${esc(s.title)}</a>` : esc(s.title || p.sid)}${p.pinpoint ? `, ${esc(p.pinpoint)}` : ''}${s.issuer ? ` · ${esc(s.issuer)}` : ''}</p></li>`; }).join('')}</ol>` : ''}
+          <p class="src">${url ? `<a href="${esc(url)}">${esc(s.title)}</a>` : esc(s.title || p.sid)}${p.pinpoint ? `, ${esc(p.pinpoint)}` : ''}${s.issuer ? ` · ${esc(s.issuer)}` : ''}${s.host ? ` · <em>${esc(s.host)}</em>` : ''}</p></li>`; }).join('')}</ol>` : ''}
       ${(cell.records || []).filter(g => state.byGid.has(g)).length ? `<h3>In the archive</h3><ul class="rel">${cell.records.map(g => state.byGid.get(g)).filter(Boolean).map(recordItem).join('')}</ul>` : ''}
       ${cell.gaps ? `<p class="gaps-note"><strong>Still unknown:</strong> ${esc(cell.gaps)}</p>` : ''}
     </article>`;
