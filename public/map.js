@@ -1,6 +1,7 @@
 // World map: countries shaded by the number of records that name them, a dot for every river basin.
 // Hovering shows a country's or basin's counts; selecting one keeps it highlighted.
 import {WORLD, countryShapes} from './world-shapes.js';
+import {rivers} from './world-rivers.js';
 import {esc, fmt, RESEARCH, REDUCED} from './util.js';
 
 export const LEVELS = {all: [1, 25, 100, 300, 1000], research: [1, 5, 15, 30, 50]};
@@ -72,7 +73,7 @@ export function tally(records, layer = '') {
 }
 
 export function countryMap(host, {records, basins}, {layer = '', view = 'world', intro = false, tip = null, selected = null, onPick = null, keys = true, filtered = false} = {}) {
-  const t = tally(records, layer);
+  const t = tally(records, layer), named = new Set(records.flatMap(r => r.rivers || []));   // smaller rivers are drawn when zoomed in if a record names them
   const steps = layer === RESEARCH ? LEVELS.research : LEVELS.all;
   const level = n => n ? steps.filter(s => n >= s).length : 0;
   // Research-only basins are drawn first, so the watched basins sit on top of them. When the records are filtered
@@ -86,6 +87,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       const n = t.country.get(name) || 0;
       return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${t.rCountry.get(name) || 0}" style="--x:${(startX(p) / WORLD.width).toFixed(3)}"${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
     }).join('')}</g>
+    <g class="rivers" aria-hidden="true">${rivers.filter(([rank, name]) => rank <= (view === 'world' ? 3 : 5) || (view !== 'world' && named.has(name))).map(([rank, , d]) => `<path d="${d}" class="r${Math.min(rank, 4)}"/>`).join('')}</g>
     <g class="labels" aria-hidden="true">${labels(vb, pins.map(b => [...project(...b.pin), (b.layer ? 2.5 : 3 + Math.sqrt(t.basin.get(b.id) || 0) / 7) * zoom * 1.3]), t, level)}</g>
     <g class="pins">${pins.map(b => {
       const [x, y] = project(...b.pin), n = t.basin.get(b.id) || 0;

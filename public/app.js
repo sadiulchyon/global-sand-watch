@@ -259,7 +259,7 @@ function archivePage(params) {
       </div>
     <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
     <p class="legend"></p>
-    <p class="map-note">Select a country, a river basin or a region view to filter the records below; select a country or basin again to clear. Boundaries: Natural Earth 1:110m (public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>
+    <p class="map-note">Select a country, a river basin or a region view to filter the records below; select a country or basin again to clear. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>
     <form class="filters" id="filters" role="search">
       <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
