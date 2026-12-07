@@ -97,7 +97,7 @@ function home() {
       <div class="hero-map"></div><div class="tip" hidden></div>
       <div class="hero-in wrap">
         <p class="kicker"><span class="live-dot"></span>Live archive · updated ${esc(updated)}</p>
-        <h1>Sand moves across borders.<span>So should the evidence.</span></h1>
+        <h1>Follow the sand.<span>Find the evidence.</span></h1>
         <p class="lede">A public archive of press reports, official records and research on sand and gravel mining, searchable by river basin and country. Every record links to its source.</p>
         <form class="search" role="search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
           <input name="q" type="search" placeholder="Search a river, place, publisher or topic" aria-label="Search the archive"><button>Search</button></form>

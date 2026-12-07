@@ -115,8 +115,8 @@ select option { background: var(--bg-2); color: var(--text); }
 .hero-in { position: relative; z-index: 2; padding-top: 340px; pointer-events: none; }
 .hero-in > * { pointer-events: auto; }   /* the map behind stays hoverable */
 .hero-in .lede { max-width: 560px; }
-.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); animation: beacon 2.4s ease-out infinite; }
-@keyframes beacon { 0% { box-shadow: 0 0 0 0 rgba(94, 211, 195, .75); } 70% { box-shadow: 0 0 0 9px rgba(94, 211, 195, 0); } 100% { box-shadow: 0 0 0 0 rgba(94, 211, 195, 0); } }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); animation: beacon 2s ease-out infinite; }
+@keyframes beacon { 0% { box-shadow: 0 0 0 0 rgba(94, 211, 195, .75); } 70% { box-shadow: 0 0 0 12px rgba(94, 211, 195, 0); } 100% { box-shadow: 0 0 0 0 rgba(94, 211, 195, 0); } }
 /* tablets and wider: the whole map sits above the headline, so no text covers it and every country and dot can be clicked */
 @media (min-width: 621px) {
   .hero { min-height: 0; justify-content: flex-start; }
