@@ -216,6 +216,13 @@ function basinsHtml() {
 }
 
 const SHORT_VIEW = {asia: 'S & SE Asia'};   // phone labels
+// A zoomed map view also filters the records: those filed under a basin whose registry region the view covers.
+const VIEW_REGIONS = {asia: ['South Asia', 'Southeast Asia'], africa: ['East Africa'], europe: ['Europe']};
+function inView(records, mview) {
+  const regions = VIEW_REGIONS[mview];
+  if (!regions) return records;
+  return records.filter(r => r.basins.some(id => regions.includes(state.basinById[id]?.region)));
+}
 
 /* ---------- archive ---------- */
 const FACETS = {
@@ -252,7 +259,7 @@ function archivePage(params) {
       </div>
     <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
     <p class="legend"></p>
-    <p class="map-note">Select a country or a river basin to filter the records below; select it again to clear. Boundaries: Natural Earth 1:110m (public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>
+    <p class="map-note">Select a country, a river basin or a region view to filter the records below; select a country or basin again to clear. Boundaries: Natural Earth 1:110m (public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>
     <form class="filters" id="filters" role="search">
       <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
@@ -282,7 +289,7 @@ function archivePage(params) {
 
   const drawFilters = () => {
     for (const [key, cfg] of Object.entries(FACETS)) {
-      let opts = facetCounts(state.records, f, key, cfg.values);
+      let opts = facetCounts(inView(state.records, mview), f, key, cfg.values);
       if (cfg.limit) opts = opts.slice(0, cfg.limit);
       if (cfg.order) opts.sort((a, b) => cfg.order.indexOf(a[0]) - cfg.order.indexOf(b[0]));
       if (f[key] && !opts.some(([v]) => v === f[key])) opts.unshift([f[key], 0]);
@@ -304,8 +311,8 @@ function archivePage(params) {
   };
   const drawResults = (from = 0) => {
     const list = current;
-    const active = FILTER_KEYS.filter(k => f[k]).length;
-    $('#result-count', view).textContent = `${fmt(list.length)} of ${fmt(state.records.length)} records${active ? ' match the filters' : ''}.`;
+    const active = FILTER_KEYS.filter(k => f[k]).length, where = VIEW_REGIONS[mview] ? ` in ${VIEW_NAMES.find(([v]) => v === mview)[1]}` : '';
+    $('#result-count', view).textContent = `${fmt(list.length)} of ${fmt(state.records.length)} records${where}${active ? ' match the filters' : ''}.`;
     $('#results', view).innerHTML = list.slice(0, shown).map((r, i) => {
       const w = state.watchById[r.watch];
       const where = [r.publisher, r.rivers.slice(0, 3).join(', '), (r.counties || []).join(', '), r.countries.join(', ')].filter(Boolean).join(' · ');
@@ -337,7 +344,7 @@ function archivePage(params) {
   };
   const update = () => {
     shown = PAGE;
-    current = sortRecords(filterRecords(state.records, f), sort);
+    current = sortRecords(filterRecords(inView(state.records, mview), f), sort);
     drawMap();
     drawFilters();
     drawResults();
@@ -353,11 +360,17 @@ function archivePage(params) {
     timer = setTimeout(() => { f[el.name] = el.value.trim(); update(); }, el.name === 'q' ? 220 : 0);
   });
   form.addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); f.q = form.elements.q.value.trim(); update(); });
-  form.addEventListener('reset', e => { e.preventDefault(); for (const k of FILTER_KEYS) f[k] = ''; form.elements.q.value = ''; update(); });
+  form.addEventListener('reset', e => { e.preventDefault(); for (const k of FILTER_KEYS) f[k] = ''; form.elements.q.value = ''; mview = 'world'; update(); });
   $('.map-controls', view).addEventListener('click', e => {
     const l = e.target.closest('[data-layer]'), v = e.target.closest('[data-view]');
     if (l) { f.layer = l.dataset.layer; update(); }
-    if (v) { mview = v.dataset.view; update(); }
+    if (v) {
+      mview = v.dataset.view;
+      const regions = VIEW_REGIONS[mview];   // drop a basin or country selection the new view leaves out
+      if (regions && f.basin && !regions.includes(state.basinById[f.basin]?.region)) f.basin = '';
+      if (regions && f.country && !inView(state.records, mview).some(r => r.countries.includes(f.country))) f.country = '';
+      update();
+    }
   });
   $('#basins', view).addEventListener('click', e => {
     const more = e.target.closest('[data-more-basins]');
