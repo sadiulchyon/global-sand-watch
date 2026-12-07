@@ -10,6 +10,54 @@ const project = (lon, lat) => [(lon + 180) * WORLD.k, (WORLD.lat0 - lat) * WORLD
 function box(lon0, lat1, lon1, lat0) { const [x0, y0] = project(lon0, lat1), [x1, y1] = project(lon1, lat0); return [x0, y0, x1 - x0, y1 - y0]; }
 export const VIEWS = {world: [0, 0, WORLD.width, WORLD.height], asia: box(62, 40, 122, 2), africa: box(22, 9, 48, -10), europe: box(-12, 60, 32, 35)};
 export const VIEW_NAMES = [['world', 'World'], ['asia', 'South & Southeast Asia'], ['africa', 'East Africa'], ['europe', 'Europe']];
+// Country labels for the zoomed views: one per country big enough to hold it, at the centroid of its largest outline.
+const SHORT = {'Republic of Serbia': 'Serbia', 'Bosnia and Herzegovina': 'Bosnia', 'United Kingdom': 'UK', 'North Macedonia': 'N. Macedonia', 'Lao PDR': 'Laos',
+  'Democratic Republic of the Congo': 'DR Congo', 'Central African Republic': 'CAR', 'United Republic of Tanzania': 'Tanzania'};
+const anchors = new Map();
+function anchor(name, p) {
+  if (anchors.has(name)) return anchors.get(name);
+  let best = null;
+  for (const ring of p.split('Z')) {
+    const pts = [...ring.matchAll(/(-?[\d.]+),(-?[\d.]+)/g)].map(m => [+m[1], +m[2]]);
+    if (pts.length < 3) continue;
+    let a = 0, cx = 0, cy = 0;
+    for (let i = 0; i < pts.length; i++) {
+      const [x0, y0] = pts[i], [x1, y1] = pts[(i + 1) % pts.length], c = x0 * y1 - x1 * y0;
+      a += c; cx += (x0 + x1) * c; cy += (y0 + y1) * c;
+    }
+    if (a && (!best || Math.abs(a) > best.area)) best = {area: Math.abs(a) / 2, x: cx / (3 * a), y: cy / (3 * a), pts};
+  }
+  anchors.set(name, best);
+  return best;
+}
+function inside(pts, x, y) {
+  let in_ = false;
+  for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+    const [xi, yi] = pts[i], [xj, yj] = pts[j];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) in_ = !in_;
+  }
+  return in_;
+}
+function labels(vb, pins, t, level) {
+  const [x0, y0, w, h] = vb, size = w * .0105, out = [];
+  for (const [name, p] of Object.entries(countryShapes)) {
+    const a = anchor(name, p), text = SHORT[name] || name;
+    if (!a || a.area < (text.length * size * .62) * size * 2.2) continue;   // too small to hold its name
+    if (a.x < x0 + w * .03 || a.x > x0 + w * .97 || a.y < y0 + h * .04 || a.y > y0 + h * .96) continue;
+    // Keep the label off the basin dots: try the centroid, then below, above or beside a dot it would cover, staying inside the country.
+    const half = text.length * size * .3, hits = (x, y) => pins.some(([px, py, r]) => Math.abs(px - x) < half + r && Math.abs(py - y) < size * .6 + r);
+    let spot = [a.x, a.y];
+    if (hits(...spot)) {
+      const near = pins.filter(([px, py, r]) => Math.abs(px - a.x) < half + r && Math.abs(py - a.y) < size * .6 + r);
+      const tries = near.flatMap(([px, py, r]) => [[px, py + r + size * .95], [px, py - r - size * .95], [px + r + half + size * .4, py], [px - r - half - size * .4, py]]);
+      spot = tries.find(([x, y]) => !hits(x, y) && inside(a.pts, x, y));
+      if (!spot) continue;
+    }
+    const [x, y] = spot, n = t.country.get(name) || 0;
+    out.push(`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="${!n ? 'none' : level(n) >= 4 ? 'dark' : ''}" font-size="${size.toFixed(2)}">${esc(text)}</text>`);
+  }
+  return out.join('');
+}
 const startX = p => +(/M\s*(-?[\d.]+)/.exec(p)?.[1] || 0);
 
 export function tally(records, layer = '') {
@@ -38,6 +86,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       const n = t.country.get(name) || 0;
       return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${t.rCountry.get(name) || 0}" style="--x:${(startX(p) / WORLD.width).toFixed(3)}"${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
     }).join('')}</g>
+    ${view !== 'world' ? `<g class="labels" aria-hidden="true">${labels(vb, pins.map(b => [...project(...b.pin), (b.layer ? 2.5 : 3 + Math.sqrt(t.basin.get(b.id) || 0) / 7) * zoom * 1.3]), t, level)}</g>` : ''}
     <g class="pins">${pins.map(b => {
       const [x, y] = project(...b.pin), n = t.basin.get(b.id) || 0;
       const r = (!n ? 2.6 : b.layer ? 1.6 + Math.sqrt(n) / 3 : 3 + Math.sqrt(n) / 7) * zoom;

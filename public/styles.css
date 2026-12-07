@@ -97,6 +97,11 @@ select option { background: var(--bg-2); color: var(--text); }
 .cmap path.has:hover, .cmap path.has:focus-visible { fill: #2c8a7f; }
 .cmap path.sel, .cmap path.sel:hover { fill: #3fb3a3; stroke: var(--sand-2); stroke-width: 1.4px; filter: drop-shadow(0 0 5px rgba(94, 211, 195, .45)); }
 .cmap :focus { outline: none; }
+.cmap .labels text { fill: rgba(232, 226, 210, .62); text-anchor: middle; dominant-baseline: middle; font-family: var(--sans); font-weight: 500; letter-spacing: .02em; pointer-events: none;
+  paint-order: stroke; stroke: rgba(6, 20, 17, .55); stroke-width: .35px; stroke-linejoin: round; }
+.cmap .labels text.none { fill: rgba(232, 226, 210, .32); }
+.cmap .labels text.dark { fill: rgba(12, 22, 18, .72); stroke: rgba(240, 225, 195, .4); }
+@media (max-width: 720px) { .cmap .labels { display: none; } }   /* names would be too small to read */
 .pin { cursor: pointer; }
 .pin .core { fill: var(--cyan); stroke: var(--bg); stroke-width: 1.1px; vector-effect: non-scaling-stroke; transition: fill .2s; }
 .pin.lit .core { fill: var(--bg); stroke: var(--cyan); stroke-width: 1px; }
