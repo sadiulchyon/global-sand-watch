@@ -1,0 +1,748 @@
+{
+ "schemaVersion": 1,
+ "country": "Italy",
+ "watch": "italy",
+ "scope": "National frame: the 1927 mining law (arts. 2 and 45), the 1904 hydraulic works consolidated text (arts. 96 and 97), Law 37/1994 (arts. 1 and 5), the Environmental Code D.Lgs. 152/2006 (arts. 109 and 115, Part II Annexes III and IV), Law 179/2002 art. 21 on beach nourishment, and the Criminal Code on theft, all read article by article on Normattiva. Regions: Emilia-Romagna (L.R. 17/1991, consolidated on Demetra) and Piedmont (L.R. 23/2016 as published in the regional bulletin; later amendments not checked). Lombardy (database rejected automated requests) and other regions, provincial quarry plans (PIAE), basin plans and the ministerial decree on dredged sediments (D.M. 173/2016) are not covered. Quotes are Italian with machine-assisted English translations.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "ITA-P01",
+   "title": "Royal Decree No. 1443 of 29 July 1927 (mining law), article 2: mines and quarries",
+   "originalTitle": "Regio decreto 29 luglio 1927, n. 1443: Norme di carattere legislativo per disciplinare la ricerca e la coltivazione delle miniere nel Regno, art. 2",
+   "issuer": "King; Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "R.D. n. 1443/1927",
+   "jurisdiction": "National",
+   "date": "1927-08-23",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.194 del 23-08-1927)",
+   "status": "Amended",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1927-07-29;1443~art2",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P02",
+   "title": "Royal Decree No. 1443 of 29 July 1927 (mining law), article 45: quarries",
+   "originalTitle": "Regio decreto 29 luglio 1927, n. 1443: Norme di carattere legislativo per disciplinare la ricerca e la coltivazione delle miniere nel Regno, art. 45",
+   "issuer": "King; Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "R.D. n. 1443/1927",
+   "jurisdiction": "National",
+   "date": "1927-08-23",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.194 del 23-08-1927)",
+   "status": "Amended",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1927-07-29;1443~art45",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P03",
+   "title": "Royal Decree No. 523 of 25 July 1904, consolidated text on hydraulic works, article 97: works needing a permit",
+   "originalTitle": "Regio decreto 25 luglio 1904, n. 523: Testo unico delle disposizioni di legge intorno alle opere idrauliche delle diverse categorie, Testo unico art. 97",
+   "issuer": "King; Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "R.D. n. 523/1904",
+   "jurisdiction": "National",
+   "date": "1904-10-07",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.234 del 07-10-1904)",
+   "status": "In force",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1904-07-25;523:1~art97",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P04",
+   "title": "Royal Decree No. 523 of 25 July 1904, consolidated text on hydraulic works, article 96: works banned outright",
+   "originalTitle": "Regio decreto 25 luglio 1904, n. 523: Testo unico delle disposizioni di legge intorno alle opere idrauliche delle diverse categorie, Testo unico art. 96",
+   "issuer": "King; Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "R.D. n. 523/1904",
+   "jurisdiction": "National",
+   "date": "1904-10-07",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.234 del 07-10-1904)",
+   "status": "In force",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1904-07-25;523:1~art96",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P05",
+   "title": "Law No. 37 of 5 January 1994 on the environmental protection of state-owned river, lake and other public water areas, article 5",
+   "originalTitle": "Legge 5 gennaio 1994, n. 37: Norme per la tutela ambientale delle aree demaniali dei fiumi, dei torrenti, dei laghi e delle altre acque pubbliche, art. 5",
+   "issuer": "Parliament; Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "Legge n. 37/1994",
+   "jurisdiction": "National",
+   "date": "1994-01-19",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.14 del 19-01-1994 - Suppl. Ordinario n. 11)",
+   "status": "In force",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1994-01-05;37~art5",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P06",
+   "title": "Law No. 37 of 5 January 1994, article 1 (replacing article 942 of the Civil Code on land left by flowing water)",
+   "originalTitle": "Legge 5 gennaio 1994, n. 37: Norme per la tutela ambientale delle aree demaniali dei fiumi, dei torrenti, dei laghi e delle altre acque pubbliche, art. 1",
+   "issuer": "Parliament; Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "Legge n. 37/1994",
+   "jurisdiction": "National",
+   "date": "1994-01-19",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.14 del 19-01-1994 - Suppl. Ordinario n. 11)",
+   "status": "In force",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1994-01-05;37~art1",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P07",
+   "title": "Legislative Decree No. 152 of 3 April 2006 (Environmental Code), article 115: protection of areas next to water bodies",
+   "originalTitle": "Decreto legislativo 3 aprile 2006, n. 152: Norme in materia ambientale, art. 115",
+   "issuer": "Government (legislative decree); Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "D.Lgs. n. 152/2006",
+   "jurisdiction": "National",
+   "date": "2006-04-14",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.88 del 14-04-2006 - Suppl. Ordinario n. 96)",
+   "status": "In force",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art115",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P08",
+   "title": "Legislative Decree No. 152 of 2006, Part II, Annex III: projects subject to regional environmental impact assessment",
+   "originalTitle": "Decreto legislativo 3 aprile 2006, n. 152: Norme in materia ambientale, Parte II, Allegato III",
+   "issuer": "Government (legislative decree); Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "D.Lgs. n. 152/2006",
+   "jurisdiction": "National",
+   "date": "2006-04-14",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.88 del 14-04-2006 - Suppl. Ordinario n. 96)",
+   "status": "Amended",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152:1~art3",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P09",
+   "title": "Legislative Decree No. 152 of 2006, Part II, Annex IV: projects subject to regional EIA screening",
+   "originalTitle": "Decreto legislativo 3 aprile 2006, n. 152: Norme in materia ambientale, Parte II, Allegato IV",
+   "issuer": "Government (legislative decree); Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "D.Lgs. n. 152/2006",
+   "jurisdiction": "National",
+   "date": "2006-04-14",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.88 del 14-04-2006 - Suppl. Ordinario n. 96)",
+   "status": "Amended",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152:1~art4",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P10",
+   "title": "Legislative Decree No. 152 of 2006, article 109: placing dredged material at sea",
+   "originalTitle": "Decreto legislativo 3 aprile 2006, n. 152: Norme in materia ambientale, art. 109",
+   "issuer": "Government (legislative decree); Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "D.Lgs. n. 152/2006",
+   "jurisdiction": "National",
+   "date": "2006-04-14",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.88 del 14-04-2006 - Suppl. Ordinario n. 96)",
+   "status": "Amended",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art109",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P11",
+   "title": "Law No. 179 of 31 July 2002 (environmental provisions), article 21: authorisation of coastal protection works including beach nourishment",
+   "originalTitle": "Legge 31 luglio 2002, n. 179: Disposizioni in materia ambientale, art. 21",
+   "issuer": "Parliament; Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "Legge n. 179/2002",
+   "jurisdiction": "National",
+   "date": "2002-08-13",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.189 del 13-08-2002)",
+   "status": "In force",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2002-07-31;179~art21",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P12",
+   "title": "Emilia-Romagna Regional Law No. 17 of 18 July 1991 on quarrying activities (consolidated text)",
+   "originalTitle": "Legge regionale 18 luglio 1991, n. 17: Disciplina delle attività estrattive (testo coordinato)",
+   "issuer": "Regional Legislative Assembly of Emilia-Romagna (Demetra database)",
+   "docType": "Statute",
+   "number": "L.R. n. 17/1991",
+   "jurisdiction": "Emilia-Romagna",
+   "date": "1991-07-18",
+   "dateKind": "enacted",
+   "dateQuote": "LEGGE REGIONALE 18 luglio 1991, n. 17",
+   "status": "Amended",
+   "url": "https://demetra.regione.emilia-romagna.it/al/articolo?urn=er:assemblealegislativa:legge:1991;17",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P13",
+   "title": "Piedmont Regional Law No. 23 of 17 November 2016 on quarrying activities (text as published in the Regional Official Bulletin)",
+   "originalTitle": "Legge regionale 17 novembre 2016, n. 23: Disciplina delle attività estrattive: disposizioni in materia di cave",
+   "issuer": "Regional Council of Piedmont; Bollettino Ufficiale della Regione Piemonte",
+   "docType": "Statute",
+   "number": "L.R. n. 23/2016",
+   "jurisdiction": "Piedmont",
+   "date": "2016-11-21",
+   "dateKind": "published in the Bollettino Ufficiale (BU46S1)",
+   "dateQuote": "REGIONE PIEMONTE BU46S1 21/11/2016",
+   "status": "In force",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2016/46/attach/l201623cave.pdf",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P14",
+   "title": "Criminal Code, article 625: aggravating circumstances of theft (with the 2017 amendment note)",
+   "originalTitle": "Codice penale (R.D. 19 ottobre 1930, n. 1398), art. 625: Circostanze aggravanti",
+   "issuer": "King; Parliament (amendments); Normattiva (official database of Italian state law, Istituto Poligrafico e Zecca dello Stato)",
+   "docType": "Statute",
+   "number": "R.D. n. 1398/1930",
+   "jurisdiction": "National",
+   "date": "1930-10-26",
+   "dateKind": "published in the Gazzetta Ufficiale",
+   "dateQuote": "(GU n.251 del 26-10-1930)",
+   "status": "Amended",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398:1~art625",
+   "language": "Italian"
+  },
+  {
+   "sid": "ITA-P15",
+   "title": "Parliamentary commission of inquiry into the waste cycle: record of the sitting of 5 February 2013 (law-enforcement report on coastal Caserta)",
+   "originalTitle": "Commissione parlamentare di inchiesta sulle attività illecite connesse al ciclo dei rifiuti, seduta del 5 febbraio 2013",
+   "issuer": "Camera dei Deputati and Senato della Repubblica",
+   "docType": "Report",
+   "number": "",
+   "jurisdiction": "Campania (Caserta province)",
+   "date": "2013-02-05",
+   "dateKind": "sitting",
+   "dateQuote": "SEDUTA DEL 5 FEBBRAIO 2013",
+   "status": "Unknown",
+   "url": "https://documenti.camera.it/_dati/leg16/lavori/stenbic/39/2013/0205/pdf053.pdf",
+   "language": "Italian",
+   "recordId": "italy:ITA-011"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "The 1927 mining law splits mineral working into mines and quarries; materials for building, road and hydraulic construction, which include construction sand and gravel, fall in the second category (quarries). Quarries are left to the owner of the land, and the state may grant a concession only if the owner does not work it; regions may now revoke a quarry authorisation where working causes serious hydrogeological danger. Sand and gravel in rivers, lakes and the sea are different: riverbeds and land left by flowing water belong to the public domain (demanio), and extraction there is governed by water and hydraulic law rather than quarry law. Regions legislate on quarries outside the public domain: the Emilia-Romagna and Piedmont quarry laws both apply to second-category materials of the 1927 law and expressly exclude the river and lake domain.",
+   "provisions": [
+    {
+     "sid": "ITA-P01",
+     "pinpoint": "Art. 2",
+     "quote": "Le lavorazioni indicate nell'art. 1 si distinguono in due categorie: miniere e cave.",
+     "translation": "The works referred to in art. 1 are divided into two categories: mines and quarries. (machine-assisted)",
+     "point": "Divides mineral working into mines and quarries."
+    },
+    {
+     "sid": "ITA-P01",
+     "pinpoint": "Art. 2, third paragraph, b)",
+     "quote": "Appartiene alla seconda categoria la coltivazione: a) delle torbe; b) dei materiali per costruzioni edilizie, stradali ed idrauliche;",
+     "translation": "The second category covers the working of: a) peat; b) materials for building, road and hydraulic construction; (machine-assisted)",
+     "point": "Places construction materials, including sand and gravel, in the quarry category."
+    },
+    {
+     "sid": "ITA-P02",
+     "pinpoint": "Art. 45, first paragraph",
+     "quote": "Le cave e le torbiere sono lasciate in disponibilità del proprietario del suolo.",
+     "translation": "Quarries and peat bogs are left at the disposal of the landowner. (machine-assisted)",
+     "point": "Leaves quarries to the landowner rather than the state."
+    },
+    {
+     "sid": "ITA-P02",
+     "pinpoint": "Art. 45, last paragraph",
+     "quote": "la regione può, con deliberazione motivata della Giunta, disporre la revoca immediata dell'autorizzazione e l'acquisizione della cava al patrimonio indisponibile della regione.",
+     "translation": "the region may, by reasoned decision of the regional executive, order the immediate revocation of the authorisation and the acquisition of the quarry into the inalienable property of the region. (machine-assisted)",
+     "point": "Lets regions revoke a quarry authorisation and take over the quarry when safety orders are ignored."
+    },
+    {
+     "sid": "ITA-P06",
+     "pinpoint": "Art. 1 (Civil Code art. 942)",
+     "quote": "I terreni abbandonati dalle acque correnti, che insensibilmente si ritirano da una delle rive portandosi sull'altra, appartengono al demanio pubblico",
+     "translation": "Land abandoned by flowing waters that gradually withdraw from one bank to the other belongs to the public domain (machine-assisted)",
+     "point": "Keeps land left by rivers in the public domain."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 3, para. 1",
+     "quote": "Fermo quanto disposto dall'articolo 2 la presente legge disciplina le attività svolte in aree diverse dal demanio fluviale, lacuale, marittimo",
+     "translation": "Without prejudice to article 2, this law governs activities carried out in areas other than the river, lake and maritime public domain (machine-assisted)",
+     "point": "Limits the Emilia-Romagna quarry law to land outside the water public domain."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 1, para. 2",
+     "quote": "dei materiali appartenenti alla seconda categoria dell'articolo 2 del regio decreto 29 luglio 1927, n. 1443",
+     "translation": "of the materials belonging to the second category of article 2 of Royal Decree No. 1443 of 29 July 1927 (machine-assisted)",
+     "point": "Applies the Piedmont quarry law to second-category (quarry) materials."
+    }
+   ],
+   "gaps": [
+    "No national framework law on quarries was read; quarry law is regional, and only Emilia-Romagna and Piedmont were covered (the Lombardy law database rejected automated requests).",
+    "The constitutional allocation of quarry powers to regions (D.P.R. 616/1977) was not read."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "Taking pebbles, gravel, sand and other material from the beds of public rivers, torrents and canals needs a special permit from the hydraulic authority, except where custom allows it, and the authority may limit or forbid even customary taking. On land, quarrying is authorised regionally: in Emilia-Romagna the municipality issues the authorisation, only in areas foreseen by the quarry plan and after an agreement (convenzione) with the operator; the authorisation fixes type and quantity per year, maximum extent and depth, and the expiry date, and may not exceed five years. In Piedmont authorisations and concessions may not exceed fifteen years. In Emilia-Romagna any excavation from the river domain for hydraulic works needs a regional authorisation and is open only to holders of a state concession to occupy the domain. For coastal sand, the region authorises beach nourishment and the placing of seabed dredged material in coastal containment structures, after hearing the harbour-office fisheries commission when seabed material is used; the region also authorises placing seabed dredged material at sea. No transit-pass system was found.",
+   "provisions": [
+    {
+     "sid": "ITA-P03",
+     "pinpoint": "Art. 97, m)",
+     "quote": "l'estrazione di ciottoli, ghiaia, sabbia ed altre materie dal letto dei fiumi, torrenti e canali pubblici, eccettuate quelle località ove per invalsa consuetudine si suole praticare senza speciale autorizzazione per usi pubblici e privati.",
+     "translation": "the extraction of pebbles, gravel, sand and other materials from the bed of public rivers, torrents and canals, except in places where by established custom it is practised without special authorisation for public and private uses. (machine-assisted)",
+     "point": "Requires a special permit to take sand and gravel from public riverbeds."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 11, para. 1",
+     "quote": "L'esercizio dell'attività estrattiva è consentito con provvedimento autorizzativo del Comune, esclusivamente nelle aree previste dal Piano delle attività estrattive",
+     "translation": "Quarrying is allowed by authorisation of the municipality, only in the areas foreseen by the quarrying plan (machine-assisted)",
+     "point": "Gives municipalities the power to authorise quarries within planned areas."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 11, para. 4, a)-b)",
+     "quote": "il tipo e la quantità di materiali di cava di cui è consentita la coltivazione, con riferimento ai singoli anni di durata dell'autorizzazione stessa;",
+     "translation": "the type and quantity of quarry materials whose working is allowed, for each year of the authorisation (machine-assisted)",
+     "point": "Requires the authorisation to set yearly quantities."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 15, para. 1",
+     "quote": "La durata dell'autorizzazione e della relative convenzione non può essere superiore a cinque anni nè, di norma, inferiore a tre anni.",
+     "translation": "The duration of the authorisation and its agreement may not exceed five years nor, as a rule, be less than three years. (machine-assisted)",
+     "point": "Caps Emilia-Romagna quarry authorisations at five years."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 2, para. 4",
+     "quote": "Le escavazioni di cui al comma 2 sono subordinate ad autorizzazione regionale. Il provvedimento di autorizzazione può essere emesso solo nei confronti di soggetti muniti di concessione governativa per l'occupazione del suolo demaniale.",
+     "translation": "The excavations referred to in paragraph 2 are subject to regional authorisation. The authorisation may be issued only to persons holding a government concession to occupy state land. (machine-assisted)",
+     "point": "Requires a regional authorisation and a state occupation concession for excavation in the river domain."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 19, para. 1",
+     "quote": "L'autorizzazione e la concessione non possono essere rilasciate per un periodo superiore a quindici anni",
+     "translation": "The authorisation and the concession may not be granted for a period longer than fifteen years (machine-assisted)",
+     "point": "Caps Piedmont quarry permits at fifteen years."
+    },
+    {
+     "sid": "ITA-P11",
+     "pinpoint": "Art. 21",
+     "quote": "Per gli interventi di ripascimento della fascia costiera, nonché di immersione di materiali di escavo di fondali marini, o salmastri o di terreni litoranei emersi all'interno di casse di colmata",
+     "translation": "For beach nourishment works on the coastal strip, and for placing material dredged from marine or brackish seabeds or emerged coastal land inside fill basins (machine-assisted)",
+     "point": "Covers authorisation of beach nourishment and placement of dredged seabed material."
+    },
+    {
+     "sid": "ITA-P11",
+     "pinpoint": "Art. 21",
+     "quote": "In caso di impiego di materiali provenienti da fondali marini, la regione, all'avvio dell'istruttoria per il rilascio della predetta autorizzazione, acquisisce il parere della commissione consultiva della pesca",
+     "translation": "Where materials from the seabed are used, the region, at the start of the procedure for that authorisation, obtains the opinion of the fisheries advisory commission (machine-assisted)",
+     "point": "Makes the region the authority and requires a fisheries opinion when seabed sand is used."
+    },
+    {
+     "sid": "ITA-P10",
+     "pinpoint": "Art. 109, para. 2",
+     "quote": "L'autorizzazione all'immersione in mare dei materiali di cui al comma 1, lettera a), è rilasciata dalla regione",
+     "translation": "Authorisation to place at sea the materials referred to in paragraph 1, letter a), is issued by the region (machine-assisted)",
+     "point": "Makes the region issue permits for placing dredged seabed material at sea."
+    }
+   ],
+   "gaps": [
+    "How offshore sand for beach nourishment is licensed beyond the regional authorisation (and the ministerial decree on dredged-material handling, D.M. 173/2016) was not read.",
+    "Allocation is by application and plan; no rule on auctions or tenders was found in the texts read."
+   ]
+  },
+  "extraction_rules": {
+   "status": "documented",
+   "summary": "Emilia-Romagna and Piedmont ban the extraction of stone material (materiali litoidi) in watercourses and in the river and lake domain (Emilia-Romagna also the maritime domain), except extraction arising from hydraulic defence and river-management works for the good regime of the waters and river renaturation, identified by basin planning. National hydraulic law bans outright excavations near the foot of embankments closer than local rules allow, or, failing such rules, closer than ten metres, and the river permit authority may limit or forbid customary extraction whenever it could harm the water regime. The Environmental Code requires regions to regulate works in a strip of at least 10 metres from the banks of rivers, lakes, ponds and lagoons. Quarry authorisations in Emilia-Romagna set the maximum extent and depth against fixed survey points.",
+   "provisions": [
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 2, para. 1",
+     "quote": "Nei corsi d'acqua e nel demanio fluviale, lacuale e marittimo, su cui ha competenza la Regione, è vietata l'estrazione di materiali litoidi.",
+     "translation": "In watercourses and in the river, lake and maritime domain under regional competence, the extraction of stone materials is prohibited. (machine-assisted)",
+     "point": "Bans in-river and coastal-domain extraction in Emilia-Romagna."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 2, para. 2",
+     "quote": "La disposizione del comma 1 non si applica alle estrazioni che derivano da interventi di difesa e sistemazione idraulica finalizzati al buon regime delle acque ed alla rinaturalizzazione dei corsi d'acqua.",
+     "translation": "Paragraph 1 does not apply to extraction arising from hydraulic defence and management works aimed at the good regime of the waters and the renaturalisation of watercourses. (machine-assisted)",
+     "point": "Allows extraction only as part of hydraulic or restoration works."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 1, para. 3",
+     "quote": "Nei corsi d'acqua e nel demanio fluviale e lacuale è vietata l'estrazione di materiali litoidi, che non è comunque normata dalla presente legge.",
+     "translation": "In watercourses and in the river and lake domain the extraction of stone materials is prohibited, and is in any case not governed by this law. (machine-assisted)",
+     "point": "Bans in-river extraction in Piedmont."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 1, para. 5",
+     "quote": "Gli interventi di cui al comma 4 sono individuati dalla pianificazione di bacino e dalle direttive che compongono il Piano stralcio per l'assetto idrogeologico del bacino del Po (PAI)",
+     "translation": "The works referred to in paragraph 4 are identified by basin planning and by the directives of the Po basin hydrogeological plan (PAI) (machine-assisted)",
+     "point": "Ties permitted in-river removal to Po basin planning."
+    },
+    {
+     "sid": "ITA-P03",
+     "pinpoint": "Art. 97, m), second sentence",
+     "quote": "Anche per queste località però l'autorità amministrativa limita o proibisce tali estrazioni ogni qualvolta riconosca poterne il regime delle acque e gl'interessi pubblici o privati essere lesi;",
+     "translation": "Even in these places, however, the administrative authority limits or prohibits such extraction whenever it finds that the water regime and public or private interests may be harmed; (machine-assisted)",
+     "point": "Lets the authority restrict or forbid customary riverbed extraction."
+    },
+    {
+     "sid": "ITA-P04",
+     "pinpoint": "Art. 96, f)",
+     "quote": "ed in mancanza di tali discipline a distanza minore di metri quattro per le piantagioni e smovimento del terreno e di metri dieci per le fabbriche e per gli scavi;",
+     "translation": "and, failing such rules, at a distance of less than four metres for planting and earth movement and ten metres for buildings and excavations; (machine-assisted)",
+     "point": "Bans excavation close to the foot of river embankments."
+    },
+    {
+     "sid": "ITA-P07",
+     "pinpoint": "Art. 115, para. 1",
+     "quote": "le regioni disciplinano gli interventi di trasformazione e di gestione del suolo e del soprassuolo previsti nella fascia di almeno 10 metri dalla sponda di fiumi, laghi, stagni e lagune",
+     "translation": "the regions regulate works transforming and managing the soil and vegetation in the strip of at least 10 metres from the banks of rivers, lakes, ponds and lagoons (machine-assisted)",
+     "point": "Requires regional rules for a riparian strip next to water bodies."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 11, para. 4, b)",
+     "quote": "l'estensione e la profondità massima consentite riferite a specifici punti fissi di misurazione;",
+     "translation": "the maximum extent and depth allowed, referred to specific fixed measurement points; (machine-assisted)",
+     "point": "Requires quarry permits to set maximum extent and depth."
+    }
+   ],
+   "gaps": [
+    "No national statutory ban on riverbed extraction was found in the texts read; the bans quoted are regional.",
+    "No numeric distances from bridges or seasonal restrictions were found; Po basin plan (PAI) directives were not read."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Under the Environmental Code, quarries extracting more than 500.000 cubic metres a year or covering more than 20 hectares need a regional environmental impact assessment (VIA), and all other quarries go through regional screening. Measures authorising extraction of stone material from the river and lake domain must rest on prior assessments and impact studies that put the good regime of the waters and the geomorphological balance first. In Emilia-Romagna each provincial quarry plan (PIAE) must come with an environmental balance study, and detailed plans for quarry areas must assess direct and indirect impacts.",
+   "provisions": [
+    {
+     "sid": "ITA-P08",
+     "pinpoint": "Annex III, s)",
+     "quote": "Cave e torbiere con più di 500.000 m 3 /a di materiale estratto o di un'area interessata superiore a 20 ettari.",
+     "translation": "Quarries and peat workings with more than 500,000 m3 a year of material extracted or an affected area of more than 20 hectares. (machine-assisted)",
+     "point": "Requires a regional EIA for large quarries."
+    },
+    {
+     "sid": "ITA-P09",
+     "pinpoint": "Annex IV, 8, i)",
+     "quote": "h) recupero di suoli dal mare per una superficie che superi i 10 ettari; i) cave e torbiere;",
+     "translation": "h) reclamation of land from the sea over an area exceeding 10 hectares; i) quarries and peat workings; (machine-assisted)",
+     "point": "Puts all other quarries through regional EIA screening."
+    },
+    {
+     "sid": "ITA-P05",
+     "pinpoint": "Art. 5, para. 1",
+     "quote": "compresi quelli di estrazione dei materiali litoidi dal demanio fluviale e lacuale, devono essere adottati sulla base di valutazioni preventive e studi di impatto",
+     "translation": "including those for extraction of stone materials from the river and lake domain, must be adopted on the basis of prior assessments and impact studies (machine-assisted)",
+     "point": "Requires impact studies before authorising extraction from the river domain."
+    },
+    {
+     "sid": "ITA-P05",
+     "pinpoint": "Art. 5, para. 1",
+     "quote": "che subordinino il rilascio delle autorizzazioni e delle concessioni al rispetto preminente del buon regime delle acque, alla tutela dell'equilibrio geostatico e geomorfologico dei terreni interessati",
+     "translation": "which make the grant of authorisations and concessions subject above all to the good regime of the waters and the protection of the geostatic and geomorphological balance of the land concerned (machine-assisted)",
+     "point": "Puts river regime and geomorphology first in extraction decisions."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 6, para. 7",
+     "quote": "Il PIAE è corredato da uno studio di bilancio ambientale che verifica la compatibilità ambientale dell'attività estrattiva sulla base delle normative vigenti.",
+     "translation": "The PIAE is accompanied by an environmental balance study verifying the environmental compatibility of quarrying under the rules in force. (machine-assisted)",
+     "point": "Requires an environmental study for each provincial quarry plan."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 8, para. 3, e)",
+     "quote": "la valutazione degli impatti ambientali, diretti o indiretti, a breve e a lungo termine, ivi compresi quelli insorgenti durante la fase di attuazione;",
+     "translation": "the assessment of environmental impacts, direct or indirect, short and long term, including those arising during implementation; (machine-assisted)",
+     "point": "Requires impact assessment in detailed quarry-area plans."
+    }
+   ],
+   "gaps": [
+    "No requirement for sediment-budget or replenishment studies was found beyond the impact studies of the 1994 law."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "In Emilia-Romagna the municipality supervises compliance with the quarry law, the authorisation and the agreement, and the region keeps a register (catasto) of quarrying activities, plants, firms and inspections. Piedmont sets up quarry supervision services of at least three members with environmental and geological skills, operators must give inspectors access and documents, and operators must report statistical data online by 30 aprile each year; the region publishes statistical elaborations of the data. No use of GPS, drones or satellite monitoring was found in the texts read.",
+   "provisions": [
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 20, para. 1",
+     "quote": "Le funzioni di vigilanza sull'applicazione delle disposizioni della presente legge, nonché di quelle contenute nell'autorizzazione di cui all'art. 11 e nella convenzione di cui all'art. 12, sono svolte dal Comune.",
+     "translation": "Supervision of the application of this law and of the authorisation and agreement is carried out by the municipality. (machine-assisted)",
+     "point": "Gives municipalities the supervisory role in Emilia-Romagna."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 28, para. 1",
+     "quote": "La Regione istituisce, nell'ambito del sistema informativo regionale, il catasto delle attività estrattive",
+     "translation": "The Region establishes, within the regional information system, the register of quarrying activities (machine-assisted)",
+     "point": "Creates a regional register of quarrying."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 36, para. 5",
+     "quote": "Ogni servizio di vigilanza sulle attività estrattive è costituito da almeno tre membri con competenze in ambito ambientale e geologico.",
+     "translation": "Each quarry supervision service consists of at least three members with environmental and geological skills. (machine-assisted)",
+     "point": "Staffs Piedmont quarry supervision services."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 28, para. 1",
+     "quote": "La mancata presentazione dei dati statistici entro il 30 aprile dell'anno successivo al quale i dati stessi sono riferiti comporta l'applicazione della sanzione",
+     "translation": "Failure to submit statistical data by 30 April of the following year leads to the penalty (machine-assisted)",
+     "point": "Makes annual data reporting compulsory and sanctioned."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 28, para. 3",
+     "quote": "La Regione cura l'elaborazione dei dati di cui al comma 1 e rende disponibili le elaborazioni statistiche relative alle industrie minerarie",
+     "translation": "The Region processes the data in paragraph 1 and makes available statistical elaborations on the extractive industries (machine-assisted)",
+     "point": "Requires the region to publish statistics."
+    }
+   ],
+   "gaps": [
+    "No technology-based monitoring (GPS on trucks or dredgers, satellite, weighbridges) was found in the texts read.",
+    "Monitoring of in-river removal under hydraulic works was not documented."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Penalties in quarry law are regional and administrative. In Emilia-Romagna, quarrying without authorisation incurs a fine of two to ten times the commercial value of the material dug, and not less than 2.582 Euro; digging beyond the authorised quantity, extent or depth costs two to five times the value, and not less than 1.549 Euro; the offender must restore the site or the municipality does so at their cost. In Piedmont, quarrying without authorisation incurs a fine of twenty to fifty times the excavation fee on the volume extracted, and not less than euro 20.000,00, plus an order to stop; breaches of permit conditions cost euro 3.000,00 to euro 30.000,00. Criminal prosecution of unauthorised removal from riverbeds and beaches runs through the theft provisions of the Criminal Code (see enforcement).",
+   "provisions": [
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 22, para. 1",
+     "quote": "Chiunque svolga le attività previste dal comma 1 dell'art. 3 senza autorizzazione o concessione è soggetto ad una sanzione amministrativa pecuniaria nella misura minima del doppio e massima del decuplo del valore commerciale del materiale abusivamente scavato e comunque non inferiore a 2.582 Euro.",
+     "translation": "Anyone carrying out the activities in art. 3(1) without authorisation or concession is liable to an administrative fine of at least twice and at most ten times the commercial value of the illegally dug material, and in any case not less than 2,582 euros. (machine-assisted)",
+     "point": "Sets the Emilia-Romagna fine for unauthorised quarrying."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 22, para. 2, a)",
+     "quote": "una sanzione amministrativa pecuniaria nella misura minima del doppio e massima del quintuplo del valore commerciale del materiale scavato in difformità e comunque non inferiore a 1.549 Euro",
+     "translation": "an administrative fine of at least twice and at most five times the commercial value of the material dug in breach, and in any case not less than 1,549 euros (machine-assisted)",
+     "point": "Fines digging beyond permitted quantity or depth."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 22, para. 5",
+     "quote": "è comunque fatto obbligo ai trasgressori di provvedere al ripristino; nell'ipotesi di inerzia da parte dell'obbligato, il Comune provvede d'ufficio a spese dell'inadempiente.",
+     "translation": "offenders are in any case obliged to restore the site; if they fail to act, the municipality does so at their expense. (machine-assisted)",
+     "point": "Requires restoration of illegally worked sites."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 37, para. 1",
+     "quote": "sanzione amministrativa pecuniaria nella misura minima di venti volte e massima di cinquanta volte l'onere per il diritto di escavazione vigente, riferita al volume di materiale estratto e, comunque, non inferiore ad euro 20.000,00.",
+     "translation": "an administrative fine of at least twenty and at most fifty times the excavation fee in force, applied to the volume extracted, and in any case not less than 20,000.00 euros. (machine-assisted)",
+     "point": "Sets the Piedmont fine for unauthorised quarrying."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 37, para. 2",
+     "quote": "Nel caso di inosservanza degli obblighi e delle prescrizioni contenute nel provvedimento di autorizzazione o di concessione è applicata una sanzione amministrativa pecuniaria da euro 3.000,00 a euro 30.000,00.",
+     "translation": "For breach of the obligations and conditions in the authorisation or concession, an administrative fine of 3,000.00 to 30,000.00 euros applies. (machine-assisted)",
+     "point": "Fines breaches of permit conditions in Piedmont."
+    }
+   ],
+   "gaps": [
+    "Penalties for breaching the hydraulic-police rules of the 1904 decree (riverbed extraction without a permit) are set by older laws that were not read.",
+    "Seizure and confiscation of machinery and vehicles were not found in the regional texts read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "Archive records show that unauthorised removal of sand and gravel from riverbeds and beaches is prosecuted as aggravated theft, with the Court of Cassation upholding such convictions; the Criminal Code sets the aggravated theft penalty at two to six years and a fine of euro 927 to euro 1.500. Many records from Calabria report arrests by the Carabinieri and seizures of machinery, riverbed areas and companies, and records from the Po describe night dredging convictions and earlier arrests. A law-enforcement report printed in the record of the parliamentary inquiry into the waste cycle describes sand quarries in coastal Caserta turned into artificial lakes, seizure orders against quarries, and an investigation into bribery at the civil engineering office quarries section of Naples. No national statistics on quarry inspections or sanctions were found.",
+   "provisions": [
+    {
+     "sid": "ITA-P14",
+     "pinpoint": "Art. 625, amendment note (277)",
+     "quote": "La pena per il fatto previsto dall'articolo 624 è della reclusione da due a sei anni e della multa da euro 927 a euro 1.500",
+     "translation": "The penalty for the offence in article 624 is imprisonment from two to six years and a fine of 927 to 1,500 euros (machine-assisted)",
+     "point": "Sets the aggravated theft penalty that courts have applied to unauthorised sand removal."
+    },
+    {
+     "sid": "ITA-P15",
+     "pinpoint": "p. 833",
+     "quote": "sfruttamento indiscriminato del sottosuolo a mezzo della coltivazione delle cave di sabbia attualmente trasformate in laghi artificiali",
+     "translation": "indiscriminate exploitation of the subsoil through the working of sand quarries now turned into artificial lakes (machine-assisted)",
+     "point": "Records the legacy of sand quarrying in coastal Caserta."
+    },
+    {
+     "sid": "ITA-P15",
+     "pinpoint": "Report",
+     "quote": "nr. 5 decreti di sequestro di cave e impianti di stoccaggio rifiuti e betonaggio.",
+     "translation": "five seizure orders for quarries and waste storage and concrete plants. (machine-assisted)",
+     "point": "Records court seizure orders against quarries."
+    }
+   ],
+   "records": [
+    "italy:ITA-004",
+    "italy:ITA-005",
+    "italy:ITA-025",
+    "italy:ITA-019",
+    "italy:ITA-022",
+    "italy:ITA-028",
+    "italy:ITA-031",
+    "italy:ITA-033",
+    "italy:ITA-015",
+    "italy:ITA-013",
+    "italy:ITA-006",
+    "italy:ITA-011"
+   ],
+   "gaps": [
+    "The Cassation judgments were read only through archive news records; the judgment texts were not fetched.",
+    "No official statistics on quarry inspections, fines or prosecutions were found."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "Quarry fees are regional. In Emilia-Romagna, quarry operators pay the municipality each year a sum set by tariffs of the regional executive according to the type and quantity of material extracted; the municipality passes on twenty per cent to the province and five per cent to the region, and the money goes to environmental restoration, planning and control. Extraction from the river domain for hydraulic works pays proceeds under the same tariffs, used for hydraulic defence, on top of the state charge for occupying the domain. In Piedmont the excavation fee for sand and gravel for concrete, asphalt and fill is euro 0,51 al metro cubo, updated every two years by the regional executive, and is shared among municipalities, the region, provinces and protected-area bodies. No export ban, quota or import rule for sand was found.",
+   "provisions": [
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 12, para. 2",
+     "quote": "una somma comisurata al tipo e alla quantità di materiale estratto nell'anno, in conformità alle tariffe stabilite dalla Giunta regionale",
+     "translation": "a sum based on the type and quantity of material extracted in the year, in line with the tariffs set by the regional executive (machine-assisted)",
+     "point": "Sets an annual extraction charge in Emilia-Romagna."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 12, para. 3",
+     "quote": "sono devolute nella misura del venti per cento alla Provincia territorialmente competente e nella misura del cinque per cento alla Regione.",
+     "translation": "are passed on as to twenty per cent to the competent province and as to five per cent to the region. (machine-assisted)",
+     "point": "Shares quarry charges between municipality, province and region."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 2, para. 4 ter",
+     "quote": "I proventi introitati dall'Amministrazione regionale per le estrazioni autorizzate sono destinati a contributo per le spese necessarie agli interventi pubblici di difesa e sistemazione idraulica e ambientale.",
+     "translation": "Proceeds collected by the regional administration for authorised extraction are used to fund public hydraulic and environmental defence works. (machine-assisted)",
+     "point": "Earmarks river-extraction proceeds for hydraulic works."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 26, para. 3, a)",
+     "quote": "sabbie e ghiaie per calcestruzzi, conglomerati bituminosi, tout-venant per riempimenti e sottofondi, materiali per pietrischi e sabbie da sottoporre a frantumazione, euro 0,51 al metro cubo;",
+     "translation": "sand and gravel for concrete, bituminous mixes, tout-venant for fill and sub-bases, materials for crushed stone and sand to be crushed, 0.51 euros per cubic metre; (machine-assisted)",
+     "point": "Sets the Piedmont fee for construction sand and gravel."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 26, para. 5",
+     "quote": "L'onere per il diritto di escavazione è aggiornato con deliberazione della Giunta regionale ogni due anni",
+     "translation": "The excavation fee is updated by decision of the regional executive every two years (machine-assisted)",
+     "point": "Indexes the Piedmont fee."
+    }
+   ],
+   "gaps": [
+    "The current Emilia-Romagna tariff amounts (set by regional executive decision) and the current indexed Piedmont fee were not read.",
+    "No national rule on sand exports or imports was found."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "Emilia-Romagna has a standing regional quarrying council (Consulta) where municipalities, provinces, unions, business and recognised environmental associations are consulted on quarry plans, studies and guidance; consultation on each provincial quarry plan takes place when the plan is deposited for observations. Landowners must sign the quarry agreement. In Piedmont, extraction of material from one's own land for one's own home or farm, without sale, needs no quarry authorisation. No provision on artisanal miners' livelihoods or a specific grievance route was found.",
+   "provisions": [
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 24, para. 1",
+     "quote": "È istituita la Consulta regionale per le attività estrattive quale sede permanente di confronto e partecipazione alle scelte regionali nel settore di enti, categorie ed associazioni interessate.",
+     "translation": "The regional quarrying council is established as a permanent forum for discussion and participation of interested bodies, sectors and associations in regional choices in the sector. (machine-assisted)",
+     "point": "Creates a standing consultation body on quarrying."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 6, para. 8",
+     "quote": "Le procedure di consultazione avvengono in sede di deposito ed osservazione del PIAE.",
+     "translation": "Consultation takes place when the PIAE is deposited and open to observations. (machine-assisted)",
+     "point": "Opens provincial quarry plans to public observations."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 12, para. 5",
+     "quote": "La convenzione si perfeziona con la sottoscrizione del proprietario dell'area.",
+     "translation": "The agreement is completed when the landowner signs it. (machine-assisted)",
+     "point": "Requires the landowner's signature on the quarry agreement."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 1, para. 7",
+     "quote": "L'estrazione dal proprio fondo di materiale da utilizzarsi esclusivamente per la propria abitazione",
+     "translation": "Extraction from one's own land of material to be used only for one's own home (machine-assisted)",
+     "point": "Exempts small own-use extraction from authorisation."
+    }
+   ],
+   "gaps": [
+    "Public participation in environmental impact assessment (D.Lgs. 152/2006, Part II) was not quoted.",
+    "No grievance or compensation mechanism for riverside communities was found."
+   ]
+  },
+  "alternatives": {
+   "status": "documented",
+   "summary": "Emilia-Romagna's quarry law aims to promote secondary raw materials as alternatives to quarried materials, requires provincial plans to count secondary materials when estimating needs, and directs the region to study and promote demolition materials, including through public works specifications. Piedmont aims to cut land take by recycling quarry waste, using recovered construction and demolition aggregates and encouraging alternatives to quarry products, and cuts the excavation fee by 10 per cento for quarries that recover inert waste as a substitute for quarry raw materials. No numeric target for recycled or manufactured sand was found.",
+   "provisions": [
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 1, para. 1",
+     "quote": "Promuove altresì la qualificazione produttiva e l'innovazione tecnologica del settore, il corretto utilizzo dei materiali e l'impiego delle materie prime secondarie alternative.",
+     "translation": "It also promotes the sector's productive quality and technological innovation, proper use of materials and the use of alternative secondary raw materials. (machine-assisted)",
+     "point": "Makes secondary raw materials a goal of the Emilia-Romagna law."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 6, para. 6",
+     "quote": "Il PIAE tiene conto, ai fini della quantificazione, dei materiali litoidi di cui all'art. 2 nonché delle materie prime secondarie alternative ai materiali di cui al comma 1 dell'art. 3.",
+     "translation": "For quantification, the PIAE takes account of stone materials under art. 2 and of secondary raw materials that are alternatives to the materials in art. 3(1). (machine-assisted)",
+     "point": "Counts river-works material and secondary materials in planned supply."
+    },
+    {
+     "sid": "ITA-P12",
+     "pinpoint": "Art. 27, para. 1, b)",
+     "quote": "individuare tra le materie prime secondarie quelle utilizzabili in alternativa ai materiali di cui al comma 1 dell'art. 3, con particolare riferimento ai materiali provenienti da demolizioni;",
+     "translation": "identify among secondary raw materials those usable as alternatives to the materials in art. 3(1), with particular reference to demolition materials; (machine-assisted)",
+     "point": "Directs research on demolition materials as substitutes."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 2, para. 2, b)",
+     "quote": "l'utilizzo degli aggregati inerti da recupero provenienti da attività di costruzione e demolizione e l'incentivazione dell'uso di materiali alternativi ai prodotti di cava;",
+     "translation": "the use of recovered inert aggregates from construction and demolition and incentives for materials alternative to quarry products; (machine-assisted)",
+     "point": "Makes recycled aggregates a Piedmont policy aim."
+    },
+    {
+     "sid": "ITA-P13",
+     "pinpoint": "Art. 26, para. 10",
+     "quote": "L'onere per il diritto di escavazione di cui al comma 3 è ridotto del 10 per cento nei seguenti casi",
+     "translation": "The excavation fee in paragraph 3 is reduced by 10 per cent in the following cases (machine-assisted)",
+     "point": "Gives a fee discount, including for quarries that recover inert waste."
+    }
+   ],
+   "gaps": [
+    "National rules on end-of-waste for construction and demolition aggregates were not read."
+   ]
+  }
+ }
+}

@@ -12,7 +12,7 @@ by = {s['sid']: dict(s, quotes=[], points=[]) for s in d['sources']}
 for dim, c in d['cells'].items():
     for p in c.get('provisions', []):
         s = by[p['sid']]; s['quotes'].append(p['quote']); s['points'].append(p['point'])
-def ascii_digits(t): return ''.join(str(int(ch)) if ch.isdigit() and not ch.isascii() else ch for ch in t)
+def ascii_digits(t): return ''.join(str(int(ch)) if ch.isdecimal() and not ch.isascii() else ch for ch in t)
 out = []
 for s in by.values():
     if not s['quotes'] and not s.get('date'): continue
