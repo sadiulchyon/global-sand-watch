@@ -247,12 +247,12 @@ function archivePage(params) {
   const open = EXTRA.some(k => f[k]);
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
   view.innerHTML = `<section class="archive wrap">
-    <header class="page-head split"><div><p class="eyebrow">Archive</p><h1>Explore the evidence</h1></div>
-      <div class="map-controls">
+    <header class="page-head"><p class="eyebrow">Archive</p><h1>Explore the evidence</h1></header>
+    <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div></figure>
+    <div class="map-controls below">
         <div class="seg" role="group" aria-label="Evidence">${LAYERS.map(([v, t]) => `<button type="button" data-layer="${esc(v)}">${t === 'All' ? 'All evidence' : t}</button>`).join('')}</div>
         <div class="seg" role="group" aria-label="Map view">${VIEW_NAMES.map(([v, t]) => `<button type="button" data-view="${v}"${SHORT_VIEW[v] ? ` aria-label="${esc(t)}"><span class="wide">${esc(t)}</span><span class="narrow">${esc(SHORT_VIEW[v])}</span>` : `>${esc(t)}`}</button>`).join('')}</div>
-      </div></header>
-    <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div></figure>
+      </div>
     <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
     <p class="legend"></p>
     <p class="map-note">Select a country or a river basin to filter the records below; select it again to clear. Boundaries: Natural Earth 1:110m (public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>

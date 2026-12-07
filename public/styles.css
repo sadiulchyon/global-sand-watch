@@ -132,6 +132,7 @@ select option { background: var(--bg-2); color: var(--text); }
 /* the archive search bar holds the sort menu */
 .sort-in select { border: 0; background: var(--panel-2); color: var(--text); font: 14px var(--sans); padding: 10px 12px; border-radius: 999px; cursor: pointer; }
 .archive .map-frame { margin-top: 8px; }
+.map-controls.below { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-top: 16px; }
 .archive .filters { margin-top: 40px; }
 .archive .arch-count { margin: 0 0 12px; }
 .hero-foot { position: relative; z-index: 2; margin: 64px auto 40px; }
