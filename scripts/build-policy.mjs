@@ -1,70 +1,27 @@
-// Builds the policy comparison from policy/countries/*.json: public/data/policy.json for the site's
-// Policies page, and docs/policy-report.md, the written comparative report. Both are generated; edit
-// the country files, then run: node scripts/build-policy.mjs (python3 -I tools/policy/check.py first).
+// Builds public/data/policy.json, the list of collected policy documents (laws, rules, guidelines, court
+// orders, audits) on sand and gravel extraction, from policy/documents/*.json. The comparative analysis
+// built on these documents is kept privately for now (owner, 7 December 2026); only the documents are public.
+// Run: node scripts/build-policy.mjs (it fails on a document without an ID, title or address, or a reused ID).
 import {readdirSync, readFileSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
-const read = f => JSON.parse(readFileSync(path.join(root, f), 'utf8'));
-const framework = read('policy/framework.json');
-const dir = 'policy/countries';
-const countries = readdirSync(path.join(root, dir)).filter(f => f.endsWith('.json')).sort()
-  .map(f => ({id: f.replace(/\.json$/, ''), ...read(`${dir}/${f}`)}))
-  .sort((a, b) => a.country.localeCompare(b.country));
-const updated = countries.map(c => c.updated || '').sort().pop() || '';
-
-writeFileSync(path.join(root, 'public/data/policy.json'), JSON.stringify({schemaVersion: 1, updated, framework, countries}) + '\n');
-
-// ---- written report ----
-const STATUS = {documented: 'Documented', partial: 'Partial', none: 'None', unknown: 'Unknown'};
-const cite = (c, p) => { const s = c.sources.find(x => x.sid === p.sid); return `[${p.sid}${p.pinpoint ? ', ' + p.pinpoint : ''}](${s.url})`; };
-const lines = [];
-const L = s => lines.push(s);
-L('# Sand and gravel extraction governance: a country comparison');
-L('');
-L(`_Generated from \`policy/countries/*.json\` by \`scripts/build-policy.mjs\`; do not edit by hand. Data updated ${updated}. ${countries.length} countries._`);
-L('');
-L('## Scope and method');
-L('');
-L('This report compares how countries govern the extraction of river, lake, coastal and marine sand and gravel. Each country is read against ten questions (below). Every statement rests on a primary document (statute, rules, guideline, court order or official report), cited by section and linked to the official text; each quoted passage and date has been re-downloaded and checked verbatim by `tools/literature/verify.py`. A cell marked Unknown means no primary source has been found or read: the answer is "I don\'t know", not "no rule". Quotes in languages other than English are given with machine-assisted translations unless an official translation is cited. Enforcement cells also point to records in the Global Sand Watch archive.');
-L('');
-L('| # | Dimension | Question | UNEP 2022 recommendations |');
-L('|---|---|---|---|');
-framework.dimensions.forEach((d, i) => L(`| ${i + 1} | ${d.label} | ${d.question} | ${d.unep.join(', ')} |`));
-L('');
-L('## Coverage');
-L('');
-L(`| Country | ${framework.dimensions.map(d => d.label).join(' | ')} |`);
-L(`|---|${framework.dimensions.map(() => '---').join('|')}|`);
-for (const c of countries) L(`| ${c.country} | ${framework.dimensions.map(d => STATUS[c.cells[d.id]?.status] || '').join(' | ')} |`);
-L('');
-for (const d of framework.dimensions) {
-  L(`## ${d.label}`);
-  L('');
-  L(`_${d.question}_`);
-  L('');
-  for (const c of countries) {
-    const cell = c.cells[d.id];
-    if (!cell) continue;
-    L(`### ${c.country} (${STATUS[cell.status].toLowerCase()})`);
-    L('');
-    L(cell.summary);
-    L('');
-    for (const p of cell.provisions || []) L(`- ${p.point} ${cite(c, p)}: “${p.quote}”${p.translation ? ` (${p.translation})` : ''}`);
-    if (cell.records?.length) L(`- Archive records: ${cell.records.map(g => `\`${g}\``).join(', ')}`);
-    if (cell.gaps) L(`- Gaps: ${cell.gaps}`);
-    L('');
+const dir = path.join(root, 'policy/documents');
+const errors = [], seen = new Set();
+const countries = readdirSync(dir).filter(f => f.endsWith('.json')).map(f => {
+  const c = JSON.parse(readFileSync(path.join(dir, f), 'utf8'));
+  for (const r of c.retiredIds || []) { if (seen.has(r.sid)) errors.push(`${f}: ${r.sid} reused`); seen.add(r.sid); }
+  for (const d of c.documents) {
+    if (!/^[A-Z]{3}-P\d{2,3}$/.test(d.sid || '')) errors.push(`${f}: bad ID ${d.sid}`);
+    if (seen.has(d.sid)) errors.push(`${f}: ${d.sid} reused`);
+    seen.add(d.sid);
+    for (const k of ['title', 'issuer', 'docType', 'url', 'language']) if (!d[k]) errors.push(`${f}: ${d.sid} has no ${k}`);
+    if (!/^https?:\/\//.test(d.url || '')) errors.push(`${f}: ${d.sid} address is not a web address`);
   }
-}
-L('## Sources by country');
-L('');
-for (const c of countries) {
-  L(`### ${c.country}`);
-  L('');
-  L(`Scope: ${c.scope}`);
-  L('');
-  for (const s of c.sources) L(`- **${s.sid}** ${s.issuer}, *${s.title}*${s.number ? `, ${s.number}` : ''}${s.date ? ` (${s.dateKind || 'dated'} ${s.date})` : ''}. ${s.status}. ${s.language}.${s.host ? ` ${s.host}.` : ''} <${s.url}>`);
-  L('');
-}
-writeFileSync(path.join(root, 'docs/policy-report.md'), lines.join('\n'));
-console.log(`Policy: ${countries.length} countries -> public/data/policy.json, docs/policy-report.md`);
+  const {retiredIds, schemaVersion, ...rest} = c;
+  return {id: f.replace(/\.json$/, ''), ...rest};
+}).sort((a, b) => a.country.localeCompare(b.country));
+if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+const updated = countries.map(c => c.updated || '').sort().pop() || '';
+writeFileSync(path.join(root, 'public/data/policy.json'), JSON.stringify({schemaVersion: 2, updated, countries}) + '\n');
+console.log(`Policy documents: ${countries.reduce((n, c) => n + c.documents.length, 0)} from ${countries.length} countries -> public/data/policy.json`);
