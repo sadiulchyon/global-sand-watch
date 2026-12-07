@@ -493,3 +493,31 @@ dialog::backdrop { background: rgba(2, 8, 7, .7); backdrop-filter: blur(4px); }
   .timeline:hover .yr:not(:hover) .stack { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* policies */
+.policies { padding-bottom: 120px; }
+.st-documented { --s: #0aac23; } .st-partial { --s: #d28e05; } .st-none { --s: #8d9c98; } .st-unknown { --s: #3a4f4a; }
+.g-legend i[class^="st-"] { background: var(--s); }
+.pmatrix { min-width: 1080px; }
+.pmatrix thead th { text-transform: none; letter-spacing: 0; font: 500 12.5px var(--sans); color: var(--muted); vertical-align: bottom; }
+.pcell { display: block; width: 100%; border: 1px solid transparent; border-radius: 8px; padding: 9px 4px; font: 500 12.5px var(--sans); cursor: pointer;
+  color: var(--text); background: color-mix(in srgb, var(--s) 32%, #0f2420); transition: box-shadow .2s; }
+.pcell.st-unknown { color: var(--dim); background: #0c1f1b; border-color: var(--line); }
+.pcell:hover, .pcell[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--text); }
+.pdetail { margin-top: 40px; scroll-margin-top: 100px; }
+.phead h2 { font-size: clamp(26px, 2.6vw, 36px); margin: 0; }
+.phead .link { margin-top: 10px; font-size: 14.5px; }
+.pcard { margin-top: 18px; padding: 24px 26px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); max-width: 900px; }
+.pcard h2 { margin: 4px 0 2px; font-size: 22px; }
+.pcard .pq { color: var(--dim); font-size: 14px; margin: 0 0 12px; }
+.pcard > p { color: var(--muted); }
+.pst { color: var(--s); filter: brightness(1.4); } .pst.st-unknown { color: var(--dim); filter: none; }
+.provs { padding-left: 20px; margin: 16px 0 0; display: grid; gap: 14px; }
+.provs li p { margin: 0; }
+.provs blockquote { margin: 6px 0; padding: 8px 14px; border-left: 2px solid var(--sand); background: var(--panel-2); border-radius: 0 10px 10px 0; font-size: 15px; }
+.provs .tr { color: var(--muted); font-size: 14px; font-style: italic; }
+.provs .src { color: var(--dim); font-size: 13px; margin-top: 4px; }
+.provs .src a { color: var(--sand); }
+.pcard h3 { font-size: 15px; margin: 20px 0 0; color: var(--text); }
+.pcard .rel { list-style: none; padding: 12px 0 0; display: grid; gap: 10px; }
+.gaps-note { font-size: 14px; color: var(--dim); margin-top: 16px; }
