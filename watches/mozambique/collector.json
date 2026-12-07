@@ -5,6 +5,10 @@
   "label": "Mozambique",
   "basins": [
     {
+      "id": "zambezi",
+      "name": "Zambezi"
+    },
+    {
       "id": "mz-other",
       "name": "Mozambique: coast, other rivers and national scope"
     }
@@ -13,6 +17,7 @@
     "Cabo Delgado",
     "Inhambane",
     "Maputo",
+    "Maputo City",
     "Maputo Province",
     "Nampula",
     "Nampula Province",
@@ -21,12 +26,14 @@
   "adminLabel": "province",
   "rivers": [
     "Beira coast",
+    "Chiveve River",
     "Incomati River",
     "Indian Ocean coast at Beira",
     "Muatala River",
     "Muhala River",
     "Nicutha River",
-    "Pemba Bay"
+    "Pemba Bay",
+    "Zambezi River"
   ],
   "categories": [
     "News",
@@ -46,6 +53,7 @@
     "extracção de areia Moçambique"
   ],
   "focusedSearches": [
+    "Zambezi sand mining",
     "Mozambique: coast, other rivers and national scope sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate|areeiros|extracção",

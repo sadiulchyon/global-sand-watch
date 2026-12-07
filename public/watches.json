@@ -444,7 +444,8 @@
       ],
       "defaultBasin": "za-other",
       "languages": [
-        "English"
+        "English",
+        "Afrikaans"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -661,6 +662,7 @@
       ],
       "defaultBasin": "cv-coast",
       "languages": [
+        "English",
         "Portuguese"
       ],
       "archiveUrl": null,
@@ -1644,6 +1646,7 @@
         "Mozambique"
       ],
       "basins": [
+        "zambezi",
         "mz-other"
       ],
       "defaultBasin": "mz-other",
@@ -1671,6 +1674,7 @@
       ],
       "basins": [
         "zambezi",
+        "limpopo",
         "zw-other"
       ],
       "defaultBasin": "zw-other",
@@ -1751,7 +1755,8 @@
       ],
       "defaultBasin": "et-rivers",
       "languages": [
-        "English"
+        "English",
+        "Amharic"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -1772,6 +1777,7 @@
         "Angola"
       ],
       "basins": [
+        "congo",
         "ao-other"
       ],
       "defaultBasin": "ao-other",
@@ -1975,6 +1981,7 @@
         "Togo"
       ],
       "basins": [
+        "volta",
         "tg-coast"
       ],
       "defaultBasin": "tg-coast",
@@ -4445,7 +4452,8 @@
       ],
       "covered": [
         "Ghana",
-        "Burkina Faso"
+        "Burkina Faso",
+        "Togo"
       ],
       "pin": [
         -0.9,
@@ -4576,7 +4584,8 @@
       ],
       "covered": [
         "South Africa",
-        "Botswana"
+        "Botswana",
+        "Zimbabwe"
       ],
       "pin": [
         30.1,
@@ -5334,7 +5343,8 @@
       "covered": [
         "DR Congo",
         "Zambia",
-        "Congo"
+        "Congo",
+        "Angola"
       ],
       "pin": [
         15.6,
@@ -6935,7 +6945,8 @@
         "Zimbabwe",
         "Malawi",
         "Zambia",
-        "Namibia"
+        "Namibia",
+        "Mozambique"
       ],
       "pin": [
         30.6,

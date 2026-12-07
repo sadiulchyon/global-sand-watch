@@ -5,19 +5,26 @@
   "label": "Togo",
   "basins": [
     {
+      "id": "volta",
+      "name": "Volta"
+    },
+    {
       "id": "tg-coast",
       "name": "Togo: coast, lagoons and rivers outside the Volta"
     }
   ],
   "counties": [
     "Centrale",
-    "Maritime"
+    "Maritime",
+    "Savanes"
   ],
   "adminLabel": "region",
   "rivers": [
+    "Atlantic coast",
     "Atlantic coast of Togo",
     "Bovoulèm",
     "Bè lagoon",
+    "Kpadjenta River",
     "Lake Togo",
     "Lomé lagoons",
     "Mono",
@@ -44,6 +51,7 @@
     "extraction de sable marin Togo"
   ],
   "focusedSearches": [
+    "Volta sand mining",
     "Togo: coast, lagoons and rivers outside the Volta sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate|carrières|exploitation|extraction",

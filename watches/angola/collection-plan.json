@@ -1,7 +1,7 @@
 {
  "watch": "angola",
  "name": "Angola",
- "status": "Seed collection: 4 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "status": "Seed collection: 19 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
  "recordSchema": "docs/record-schema.md (global-v1)",
  "idPrefix": "AGO",
  "interfaceLanguage": "English",
@@ -10,6 +10,10 @@
  ],
  "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
  "basins": [
+  {
+   "id": "congo",
+   "name": "Congo basin"
+  },
   {
    "id": "ao-other",
    "name": "Angola: coast, other rivers and national scope"
