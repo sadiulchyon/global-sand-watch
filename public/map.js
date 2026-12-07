@@ -23,12 +23,13 @@ export function tally(records, layer = '') {
   return {country, basin, rCountry, rBasin};
 }
 
-export function countryMap(host, {records, basins}, {layer = '', view = 'world', intro = false, tip = null, selected = null, onPick = null, keys = true} = {}) {
+export function countryMap(host, {records, basins}, {layer = '', view = 'world', intro = false, tip = null, selected = null, onPick = null, keys = true, filtered = false} = {}) {
   const t = tally(records, layer);
   const steps = layer === RESEARCH ? LEVELS.research : LEVELS.all;
   const level = n => n ? steps.filter(s => n >= s).length : 0;
-  // Research-only basins are drawn first, so the watched basins sit on top of them.
-  const pins = basins.filter(b => b.pin && (t.basin.get(b.id) || (!b.layer && layer !== RESEARCH))).sort((a, b) => (b.layer ? 1 : 0) - (a.layer ? 1 : 0));
+  // Research-only basins are drawn first, so the watched basins sit on top of them. When the records are filtered
+  // (a search, a theme, a year...), basins with no matching record are left out rather than drawn as 'in preparation'.
+  const pins = basins.filter(b => b.pin && (t.basin.get(b.id) || (!filtered && !b.layer && layer !== RESEARCH) || (selected?.kind === 'basin' && selected.id === b.id))).sort((a, b) => (b.layer ? 1 : 0) - (a.layer ? 1 : 0));
   const busiest = new Set(pins.filter(b => !b.layer).sort((a, b) => (t.basin.get(b.id) || 0) - (t.basin.get(a.id) || 0)).slice(0, 8).map(b => b.id));
   const vb = VIEWS[view] || VIEWS.world, zoom = Math.pow(vb[2] / WORLD.width, .7);   // pins keep a similar size on screen when zoomed in
   const tab = keys ? ' tabindex="0"' : '';

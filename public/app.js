@@ -331,7 +331,7 @@ function archivePage(params) {
   const drawMap = () => {
     const sel = f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
     const map = countryMap($('.the-map', view), {records: filterRecords(state.records, {...f, basin: '', country: '', layer: ''}), basins: state.registry.basins},
-      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel,
+      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel, filtered: FILTER_KEYS.some(k => f[k] && !['basin', 'country', 'layer'].includes(k)),
         onPick: s => { f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
     intro = false;
     $('.swipe', view).hidden = mview !== 'world';   /* shown on phones only, where the world map scrolls sideways */
