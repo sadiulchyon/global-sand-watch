@@ -39,7 +39,7 @@ function inside(pts, x, y) {
   return in_;
 }
 function labels(vb, pins, t, level) {
-  const [x0, y0, w, h] = vb, size = w * .0105, out = [];
+  const [x0, y0, w, h] = vb, size = w * (w >= WORLD.width ? .0085 : .0105), out = [];
   for (const [name, p] of Object.entries(countryShapes)) {
     const a = anchor(name, p), text = SHORT[name] || name;
     if (!a || a.area < (text.length * size * .62) * size * 2.2) continue;   // too small to hold its name
@@ -86,7 +86,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       const n = t.country.get(name) || 0;
       return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${t.rCountry.get(name) || 0}" style="--x:${(startX(p) / WORLD.width).toFixed(3)}"${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
     }).join('')}</g>
-    ${view !== 'world' ? `<g class="labels" aria-hidden="true">${labels(vb, pins.map(b => [...project(...b.pin), (b.layer ? 2.5 : 3 + Math.sqrt(t.basin.get(b.id) || 0) / 7) * zoom * 1.3]), t, level)}</g>` : ''}
+    <g class="labels" aria-hidden="true">${labels(vb, pins.map(b => [...project(...b.pin), (b.layer ? 2.5 : 3 + Math.sqrt(t.basin.get(b.id) || 0) / 7) * zoom * 1.3]), t, level)}</g>
     <g class="pins">${pins.map(b => {
       const [x, y] = project(...b.pin), n = t.basin.get(b.id) || 0;
       const r = (!n ? 2.6 : b.layer ? 1.6 + Math.sqrt(n) / 3 : 3 + Math.sqrt(n) / 7) * zoom;
