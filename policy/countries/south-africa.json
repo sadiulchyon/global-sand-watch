@@ -1,0 +1,917 @@
+{
+ "schemaVersion": 1,
+ "country": "South Africa",
+ "watch": "south-africa",
+ "scope": "National law only. Read: the Mineral and Petroleum Resources Development Act 2002 as enacted (copy on the environment department's State of the Environment site) and the Amendment Act 49 of 2008 (Government Gazette), with commencement from the gov.za record; the National Environmental Management Act consolidated to 17 March 2025 (FAOLEX copy); EIA Listing Notices 1 and 2 and the EIA Regulations as amended in 2017 (Government Gazette); the National Water Act 1998 as enacted and the 2016 general authorisation for section 21(c) and (i) water uses; the Integrated Coastal Management Act 2008 as enacted; the Mineral and Petroleum Resources Royalty Act 2008 as enacted; the Constitutional Court judgment in Maccsand v City of Cape Town (2012); a parliamentary committee statement, two ministerial written replies (PMG copies) and two water department statements. English is the official language of all texts. Not read: consolidated MPRDA and other Acts on SAFLII and lawlibrary.org.za (both refused automated requests, HTTP 403), the DWS Chapter 4 web page (HTTP 403), MPRDA Regulations, Listing Notice 3, provincial and municipal rules, later High Court judgments, and any Auditor-General report.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "ZAF-P01",
+   "title": "Mineral and Petroleum Resources Development Act, 2002 (as enacted; copy on the environment department's State of the Environment site)",
+   "issuer": "Parliament of South Africa",
+   "docType": "Statute",
+   "number": "Act No. 28 of 2002",
+   "jurisdiction": "National",
+   "date": "2002-10-03",
+   "dateKind": "assent",
+   "dateQuote": "ASSENTED TO 3 OCTOBER 2002",
+   "status": "Amended",
+   "url": "https://soer.environment.gov.za/soer/UploadLibraryImages/UploadDocuments/220218163826_Minerals-and-Petroleum-Resources-Development-Act-28-of-2002_Bbrb8.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P02",
+   "title": "Mineral and Petroleum Resources Development Amendment Act, 2008",
+   "issuer": "Parliament of South Africa",
+   "docType": "Amendment",
+   "number": "Act No. 49 of 2008 (Government Gazette No. 32151)",
+   "jurisdiction": "National",
+   "date": "2009-04-21",
+   "dateKind": "publication (Government Gazette)",
+   "dateQuote": "No. 437 21 April 2009",
+   "status": "In force",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201409/32151437.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P03",
+   "title": "Government record of the Mineral and Petroleum Resources Development Amendment Act 49 of 2008 (commencement details)",
+   "issuer": "South African Government (gov.za)",
+   "docType": "Report",
+   "number": "Act 49 of 2008",
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://www.gov.za/documents/mineral-and-petroleum-resources-development-amendment-act",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P04",
+   "title": "National Environmental Management Act, 1998, consolidated text updated to 17 March 2025 (FAOLEX copy)",
+   "issuer": "Parliament of South Africa",
+   "docType": "Statute",
+   "number": "Act No. 107 of 1998",
+   "jurisdiction": "National",
+   "date": "2025-03-17",
+   "dateKind": "date of the consolidated text",
+   "dateQuote": "Updated to 17 March 2025.",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/saf123691.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P05",
+   "title": "Environmental Impact Assessment Regulations Listing Notice 1 of 2014, as amended (full text with amendments, GN 327 of 2017)",
+   "issuer": "Minister of Environmental Affairs",
+   "docType": "Gazette notice",
+   "number": "GN 327, Government Gazette No. 40772 (amending GN R983 of 2014)",
+   "jurisdiction": "National",
+   "date": "2017-04-07",
+   "dateKind": "publication (Government Gazette)",
+   "dateQuote": "STAATSKOERANT, 7 APRIL 2017",
+   "status": "In force",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201704/40772gon327.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P06",
+   "title": "Environmental Impact Assessment Regulations Listing Notice 2 of 2014, as amended (full text with amendments, GN 325 of 2017)",
+   "issuer": "Minister of Environmental Affairs",
+   "docType": "Gazette notice",
+   "number": "GN 325, Government Gazette No. 40772 (amending GN R984 of 2014)",
+   "jurisdiction": "National",
+   "date": "2017-04-07",
+   "dateKind": "publication (Government Gazette)",
+   "dateQuote": "GOVERNMENT GAZETTE, 7 APRIL 2017",
+   "status": "In force",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201704/40772gon325.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P07",
+   "title": "Amendments to the Environmental Impact Assessment Regulations, 2014 (GN 326 of 2017)",
+   "issuer": "Minister of Environmental Affairs",
+   "docType": "Rules",
+   "number": "GN 326, Government Gazette No. 40772 (amending GN R982 of 2014)",
+   "jurisdiction": "National",
+   "date": "2017-04-07",
+   "dateKind": "publication (Government Gazette)",
+   "dateQuote": "STAATSKOERANT, 7 APRIL 2017",
+   "status": "In force",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201704/40772gon326.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P08",
+   "title": "National Water Act, 1998 (as enacted, Government Gazette No. 19182)",
+   "issuer": "Parliament of South Africa",
+   "docType": "Statute",
+   "number": "Act No. 36 of 1998",
+   "jurisdiction": "National",
+   "date": "1998-08-26",
+   "dateKind": "publication (Government Gazette)",
+   "dateQuote": "CAPE TOWN, 26 AUGUST 1998",
+   "status": "Amended",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a36-98.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P09",
+   "title": "General Authorisation in terms of section 39 of the National Water Act for water uses defined in section 21(c) or 21(i) (GN 509 of 2016)",
+   "issuer": "Department of Water and Sanitation",
+   "docType": "Gazette notice",
+   "number": "General Notice 509 of 2016, Government Gazette No. 40229",
+   "jurisdiction": "National",
+   "date": "2016-08-26",
+   "dateKind": "publication (Government Gazette)",
+   "dateQuote": "GOVERNMENT GAZETTE, 26 AUGUST 2016",
+   "status": "Unknown",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201608/40229gen509.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P10",
+   "title": "National Environmental Management: Integrated Coastal Management Act, 2008 (as enacted)",
+   "issuer": "Parliament of South Africa",
+   "docType": "Statute",
+   "number": "Act No. 24 of 2008",
+   "jurisdiction": "National",
+   "date": "2009-02-11",
+   "dateKind": "publication (Government Gazette)",
+   "dateQuote": "Vol. 524 Cape Town 11 February 2009 No. 31884",
+   "status": "Amended",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201409/31884138.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P11",
+   "title": "Mineral and Petroleum Resources Royalty Act, 2008 (as enacted)",
+   "issuer": "Parliament of South Africa",
+   "docType": "Statute",
+   "number": "Act No. 28 of 2008",
+   "jurisdiction": "National",
+   "date": "2008-11-24",
+   "dateKind": "publication (Government Gazette)",
+   "dateQuote": "No. 1260 24 November 2008",
+   "status": "Unknown",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201409/316351260.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P12",
+   "title": "Maccsand (Pty) Ltd v City of Cape Town and Others [2012] ZACC 7 (InforMEA judicial portal copy)",
+   "issuer": "Constitutional Court of South Africa",
+   "docType": "Court judgment",
+   "number": "Case CCT 103/11",
+   "jurisdiction": "National",
+   "date": "2012-04-12",
+   "dateKind": "decided",
+   "dateQuote": "Decided on : 12 April 2012",
+   "status": "In force",
+   "url": "https://judicialportal.informea.org/sites/default/files/court-case/COU-158473.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "ZAF-P13",
+   "title": "Media statement: Department must enforce zero tolerance for illegal sand mining, says Mineral and Petroleum Resources Committee",
+   "issuer": "Parliament of South Africa, Portfolio Committee on Mineral and Petroleum Resources",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2026-01-27",
+   "dateKind": "published",
+   "dateQuote": "Parliament, Tuesday, 27 January 2026",
+   "status": "Unknown",
+   "url": "https://www.parliament.gov.za/press-releases/media-statement-department-must-enforce-zero-tolerance-illegal-sand-mining-says-mineral-and-petroleum-resources-committee",
+   "language": "English",
+   "recordId": "south-africa:ZAF-009"
+  },
+  {
+   "sid": "ZAF-P14",
+   "title": "Written reply to National Assembly question NW2305 (illegal sand mining in Gauteng) (PMG copy)",
+   "issuer": "Minister of Mineral and Petroleum Resources",
+   "docType": "Report",
+   "number": "NW2305",
+   "jurisdiction": "National",
+   "date": "2025-01-06",
+   "dateKind": "published",
+   "dateQuote": "06 January 2025",
+   "status": "Unknown",
+   "url": "https://pmg.org.za/committee-question/27494/",
+   "language": "English",
+   "recordId": "south-africa:ZAF-043"
+  },
+  {
+   "sid": "ZAF-P15",
+   "title": "Written reply to National Assembly question NW3907 (illegal sand mining in Nelson Mandela Bay) (PMG copy)",
+   "issuer": "Minister of Mineral and Petroleum Resources",
+   "docType": "Report",
+   "number": "NW3907",
+   "jurisdiction": "National",
+   "date": "2026-07-24",
+   "dateKind": "published",
+   "dateQuote": "24 July 2026",
+   "status": "Unknown",
+   "url": "https://pmg.org.za/committee-question/39695/",
+   "language": "English",
+   "recordId": "south-africa:ZAF-045"
+  },
+  {
+   "sid": "ZAF-P16",
+   "title": "Water and Sanitation on illegal sand mining in KwaZulu-Natal (media statement)",
+   "issuer": "Department of Water and Sanitation",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "KwaZulu-Natal",
+   "date": "2017-10-22",
+   "dateKind": "published",
+   "dateQuote": "22 Oct 2017",
+   "status": "Unknown",
+   "url": "https://www.gov.za/news/media-statements/water-and-sanitation-illegal-sand-mining-kwazulu-natal-22-oct-2017",
+   "language": "English",
+   "recordId": "south-africa:ZAF-001"
+  },
+  {
+   "sid": "ZAF-P17",
+   "title": "Minister Nomvula Mokonyane: Sand River Mining Consultative Workshop with traditional leaders (speech)",
+   "issuer": "Minister of Water and Sanitation",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "KwaZulu-Natal",
+   "date": "2017-10-20",
+   "dateKind": "delivered",
+   "dateQuote": "20 Oct 2017",
+   "status": "Unknown",
+   "url": "https://www.gov.za/news/speeches/minister-nomvula-mokonyane-sand-river-mining-consultative-workshop-traditional",
+   "language": "English",
+   "recordId": "south-africa:ZAF-016"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Sand and gravel are minerals under the Mineral and Petroleum Resources Development Act (MPRDA): its definition of a mineral expressly includes sand, stone, rock, gravel, clay and soil, and \"land\" includes the sea where appropriate. Mineral resources are the common heritage of all South Africans with the State as custodian, so no one may mine sand without a right or permit under the Act; the amending Act replaced this prohibition with a new section that also requires an environmental authorisation and written notice to the landowner. Environmental law runs alongside: under the National Environmental Management Act (NEMA) a listed activity may not start without an environmental authorisation, and the minerals Minister is the competent authority for mining activities. Taking sand from a river or its banks is also a water use under the National Water Act (impeding or diverting flow, or altering the bed, banks, course or characteristics of a watercourse), which needs a licence or a general authorisation. On the coast, coastal public property (coastal waters, submerged land and the seashore) cannot be sold or acquired by prescription under the Integrated Coastal Management Act. The Constitutional Court has held that a mining permit or right does not displace municipal land-use planning law, so a sand miner may also need rezoning.",
+   "provisions": [
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 1, definition of \"mineral\"",
+     "quote": "occurring naturally in or on the earth or in or under water and which was formed by or subjected to a geological process, and includes sand, stone, rock, gravel, clay, soil",
+     "point": "Defines minerals to include sand and gravel, wherever they occur, including under water."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 1, definition of \"land\"",
+     "quote": "'land' includes the surface of the land and the sea, where appropriate;",
+     "point": "Extends \"land\" to the sea where appropriate."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 3(1)",
+     "quote": "Mineral and petroleum resources are the common heritage of all the people of South Africa and the State is the custodian thereof for the benefit of all South Africans.",
+     "point": "Makes the State custodian of all mineral resources, sand included."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 5(4) (original text)",
+     "quote": "No person may prospect for or remove, mine, conduct technical co-operation operations, reconnaissance operations, explore for and produce any mineral or petroleum or commence with any work incidental thereto on any area",
+     "point": "Original prohibition on mining without the required right or permit."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 5 (inserting section 5A of the MPRDA)",
+     "quote": "No person may prospect for or remove, mine, conduct technical co-operation operations, reconnaissance operations, explore for and produce any mineral or petroleum or commence with any work incidental thereto on any area without",
+     "point": "The replacement prohibition applies to removal or mining of any mineral."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 5 (section 5A(a) and (b) of the MPRDA)",
+     "quote": "(a) an environmental authorisation; (b) a reconnaissance permission, prospecting right, permission to remove, mining right, mining permit",
+     "point": "Requires both an environmental authorisation and a mineral right or permit."
+    },
+    {
+     "sid": "ZAF-P04",
+     "pinpoint": "Section 24F(1)(a)",
+     "quote": "commence an activity listed or specified in terms of section 24(2)(a) or (b) unless the competent authority or the Minister or Minerals and Energy, as the case may be, has granted an environmental authorisation for the activity",
+     "point": "No listed activity may start without an environmental authorisation."
+    },
+    {
+     "sid": "ZAF-P04",
+     "pinpoint": "Section 24C(2A)",
+     "quote": "The Minister responsible for mineral resources must be identified as the competent authority in terms of subsection (1) where the listed or specified activity a mining activity.",
+     "point": "The minerals Minister decides environmental authorisations for mining."
+    },
+    {
+     "sid": "ZAF-P09",
+     "pinpoint": "Title (National Water Act section 21(c) and (i))",
+     "quote": "IMPEDING OR DIVERTING THE FLOW OF WATER IN A WATERCOURSE (SECTION 21(C)), OR ALTERING THE BED, BANKS, COURSE OR CHARACTERISTICS OF A WATERCOURSE (SECTION 21(I))",
+     "point": "Names the two water uses that in-stream and bank sand mining involve."
+    },
+    {
+     "sid": "ZAF-P08",
+     "pinpoint": "Section 21(c)",
+     "quote": "impeding or diverting the flow of water in a watercourse",
+     "point": "Impeding or diverting flow in a watercourse is a water use."
+    },
+    {
+     "sid": "ZAF-P08",
+     "pinpoint": "Section 22(1)(b)",
+     "quote": "if the water use is authorised by a licence under this Act",
+     "point": "A water use needs a licence unless it is permitted otherwise (Schedule 1, existing lawful use, or a general authorisation)."
+    },
+    {
+     "sid": "ZAF-P10",
+     "pinpoint": "Section 11(2)",
+     "quote": "and cannot be sold, attached or acquired by prescription and rights over it cannot be acquired by prescription.",
+     "point": "Coastal public property is inalienable."
+    },
+    {
+     "sid": "ZAF-P12",
+     "pinpoint": "Paragraph 44",
+     "quote": "There is nothing in the MPRDA suggesting that LUPO will cease to apply to land upon the granting of a mining right or permit.",
+     "point": "A mining right or permit does not displace municipal land-use planning law."
+    },
+    {
+     "sid": "ZAF-P12",
+     "pinpoint": "Paragraph 48",
+     "quote": "The fact that in this case mining cannot take place until the land in question is appropriately rezoned is therefore permissible in our constitutional order.",
+     "point": "Sand mining on land zoned for other uses must wait for rezoning."
+    }
+   ],
+   "gaps": [
+    "A consolidated MPRDA text was not read: SAFLII and lawlibrary.org.za refused automated requests (HTTP 403). The file reads the Act as enacted together with the 2008 amending Act.",
+    "The MPRDA Amendment Bill and any amendments after the 2008 Act were not checked.",
+    "Provincial and municipal rules (land-use by-laws, traditional authority roles) were not read."
+   ]
+  },
+  "licensing": {
+   "status": "partial",
+   "summary": "The Minister of Mineral Resources (acting through Regional Managers) issues mining permits for small, short operations and mining rights for larger ones. As enacted, a permit could only be issued if the mineral can be mined optimally within two years and the area is no larger than 1,5 hectares; the amending Act changed the area limit to 5.0 hectares, required applicants to apply for an environmental authorisation at the same time, and bars granting more than one permit on the same or adjacent land. A permit is valid for up to two years and may be renewed three times for up to one year each; it cannot be transferred or let. A mining right lasts up to 30 years. Applications for the same mineral and land are handled in order of receipt; for applications received on the same day the Minister must prefer historically disadvantaged applicants. Organs of state can be exempted from the permit requirement by gazette notice for road building, dams and similar purposes, and landowners may take sand or gravel for farming, improvements or community development as long as it is not sold. Separately, in-stream sand mining needs a water use licence, or falls under a general authorisation only if it is low risk.",
+   "provisions": [
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 27(1)",
+     "quote": "(a) the mineral in question can be mined optimally within a period of two years; and (b) the mining area in question does not exceed 1,5 hectares in extent.",
+     "point": "Sets the original limits for a mining permit."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 23(a) (amending section 27(1)(b))",
+     "quote": "the mining area in question does not exceed [1.5] 5.0 hectares in extent.",
+     "point": "Raises the permit area limit to 5.0 hectares."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 23(b) (substituting section 27(2))",
+     "quote": "Any person who wishes to apply to the Minister for a mining permit must simultaneously apply for an environmental authorisation",
+     "point": "Permit applicants must apply for an environmental authorisation at the same time."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 23(c) (adding section 27(3)(c))",
+     "quote": "the granting of a permit will not result in the applicant being granted more than one mining permit on the same or adjacent land.",
+     "point": "Prevents stacking several permits on the same or adjacent land."
+    },
+    {
+     "sid": "ZAF-P03",
+     "pinpoint": "Commencement",
+     "quote": "7 June 2013 ( Gazette 36512 of 31 May 2013 ) except Section 11(1)",
+     "point": "The government portal records the commencement date of the amending Act."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 27(8)(a)",
+     "quote": "is valid for the period specified in the permit, which may not exceed a period of two years, and may be renewed for three periods each of which may not exceed one year;",
+     "point": "Limits permit duration and renewals."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 23(6)",
+     "quote": "is valid for the period specified in the right, which period may not exceed 30 years.",
+     "point": "Limits the duration of a mining right."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 9(1)(b)",
+     "quote": "different dates must be dealt with in order of receipt.",
+     "point": "Applications are processed first come, first served."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 9(2)",
+     "quote": "When the Minister considers applications received on the same date he or she must give preference to applications from historically disadvantaged persons.",
+     "point": "Same-day applications favour historically disadvantaged persons."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 106(1)",
+     "quote": "exempt any organ of state from the provisions of sections 16, 20, 22 and 27 in respect of any activity to remove any mineral for road construction, building of dams or other purpose",
+     "point": "Lets the Minister exempt organs of state from permit requirements for public works."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 106(3)",
+     "quote": "takes sand, stone, rock, gravel or clay for farming or for effecting improvements in connection with such land or community development purposes",
+     "point": "Exempts landowners who take sand for farming, improvements or community development."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 106(3)",
+     "quote": "as long as the sand, stone, rock, gravel or clay is not sold or disposed of.",
+     "point": "The landowner exemption ends once the sand is sold."
+    },
+    {
+     "sid": "ZAF-P09",
+     "pinpoint": "Appendix A (risk matrix note)",
+     "quote": "ONLY LOW RISK ACTIVITIES located within the regulated area of the watercourse will qualify for a GA according to this Notice.",
+     "point": "Only low-risk in-stream works qualify for the water general authorisation."
+    },
+    {
+     "sid": "ZAF-P09",
+     "pinpoint": "Appendix A (risk matrix note)",
+     "quote": "Medium and High risk activities will require a Section 21 (c) and (i) water use licence.",
+     "point": "Other in-stream works need a water use licence."
+    }
+   ],
+   "gaps": [
+    "No information was read on an electronic permit or transport-pass system (the DMRE online application system was not read).",
+    "Whether the general authorisation of 2016 has since been replaced was not checked.",
+    "A parliamentary question of 2025 still refers to a 1,5-hectare limit for sand permits; the reason for this difference from the amending Act was not resolved."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "National law limits sand mining mainly by size and time rather than by depth or distance: a mining permit covers a small area (1,5 hectares as enacted, 5.0 hectares after amendment) that can be mined within two years. Environmental listing thresholds act as de facto limits: removing more than 10 cubic metres of soil, sand, shells, pebbles or rock from a watercourse, or more than 5 cubic metres from the seashore, the littoral active zone, an estuary, a strip 100 metres inland of the high-water mark, or the sea, needs an environmental authorisation. For water uses, the general authorisation defines a regulated area around rivers (the 1 in 100 year flood line or riparian habitat, otherwise 100m from the edge of the watercourse) and around wetlands (a 500 m radius), and works must be backfilled. No national depth limits, setbacks from bridges, seasonal bans or equipment rules specific to sand mining were found in the texts read.",
+   "provisions": [
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 27(1)",
+     "quote": "(a) the mineral in question can be mined optimally within a period of two years; and (b) the mining area in question does not exceed 1,5 hectares in extent.",
+     "point": "Permit sites are small and short-lived."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 23(a)",
+     "quote": "the mining area in question does not exceed [1.5] 5.0 hectares in extent.",
+     "point": "Amended area limit."
+    },
+    {
+     "sid": "ZAF-P05",
+     "pinpoint": "Activity 19",
+     "quote": "dredging, excavation, removal or moving of soil, sand, shells, shell grit, pebbles or rock of more than [5] 10 cubic metres from [─(i)] a watercourse;",
+     "point": "Removing more than 10 cubic metres of sand from a watercourse is a listed activity."
+    },
+    {
+     "sid": "ZAF-P05",
+     "pinpoint": "Activity 19A",
+     "quote": "The infilling or depositing of any material of more than 5 cubic metres into, or the dredging, excavation, removal or moving of soil, sand, shells, shell grit, pebbles or rock of more than 5 cubic metres from",
+     "point": "Removing more than 5 cubic metres of sand from coastal areas is a listed activity."
+    },
+    {
+     "sid": "ZAF-P05",
+     "pinpoint": "Activity 19A(ii)-(iii)",
+     "quote": "(ii) the littoral active zone, an estuary or a distance of 100 metres inland of the high-water mark of the sea or an estuary, whichever distance is the greater; or (iii) the sea;",
+     "point": "Covers the littoral active zone, estuaries, a coastal strip and the sea."
+    },
+    {
+     "sid": "ZAF-P09",
+     "pinpoint": "Paragraph 2, definition of \"regulated area of a watercourse\"",
+     "quote": "(b) In the absence of a determined 1 in 100 year flood line or riparian area the area within 100m from the edge of a watercourse",
+     "point": "Defines a regulated area around rivers."
+    },
+    {
+     "sid": "ZAF-P09",
+     "pinpoint": "Paragraph 2, definition of \"regulated area of a watercourse\"",
+     "quote": "(c) A 500 m radius from the delineated boundary (extent) of any wetland or pan.",
+     "point": "Defines a regulated area around wetlands."
+    },
+    {
+     "sid": "ZAF-P09",
+     "pinpoint": "Conditions (g)",
+     "quote": "The water user must ensure that all material excavated from the bed or banks",
+     "point": "Requires material excavated from the bed or banks to be put back once work is complete."
+    }
+   ],
+   "gaps": [
+    "MPRDA Regulations (GN R527 of 2004 and later amendments) and standard permit conditions were not read; they may contain site rules.",
+    "No DMRE or DWS sand-mining guideline setting depths, setbacks or seasons was found or read.",
+    "Provincial guidance (for example in KwaZulu-Natal) was not read."
+   ]
+  },
+  "assessment": {
+   "status": "documented",
+   "summary": "Every mining permit needs an environmental authorisation under NEMA: an activity that requires a mining permit is listed in Listing Notice 1 (basic assessment), and an activity that requires a mining right is listed in Listing Notice 2 (scoping and environmental impact reporting). Removal of sand above the volume thresholds from watercourses and coastal areas is also listed. The minerals Minister is the competent authority for mining activities. As enacted, the MPRDA required permit applicants to submit an environmental management plan; after amendment they must submit the environmental reports required under NEMA. Any public participation process must run for at least 30 days. No requirement for replenishment, sediment-budget or district survey studies was found.",
+   "provisions": [
+    {
+     "sid": "ZAF-P05",
+     "pinpoint": "Paragraph 1 (purpose)",
+     "quote": "The purpose of this Notice is to identify activities that would require environmental authorisations prior to commencement of that activity",
+     "point": "Listing Notice 1 activities need an environmental authorisation before they start."
+    },
+    {
+     "sid": "ZAF-P05",
+     "pinpoint": "Activity 21",
+     "quote": "Any activity including the operation of that activity which requires a mining permit in terms of section 27 of the Mineral and Petroleum Resources Development Act",
+     "point": "Every mining-permit activity needs an environmental authorisation."
+    },
+    {
+     "sid": "ZAF-P05",
+     "pinpoint": "Activity 21(b)",
+     "quote": "the primary processing of a mineral resource including winning, extraction, classifying, concentrating, crushing, screening or washing;",
+     "point": "Includes winning, screening and washing of the mineral."
+    },
+    {
+     "sid": "ZAF-P06",
+     "pinpoint": "Activity 17",
+     "quote": "Any activity including the operation of that activity which requires a mining right as contemplated in section 22 of the Mineral and Petroleum Resources Development Act",
+     "point": "Mining-right operations need the fuller assessment of Listing Notice 2."
+    },
+    {
+     "sid": "ZAF-P04",
+     "pinpoint": "Section 24C(2A)",
+     "quote": "The Minister responsible for mineral resources must be identified as the competent authority in terms of subsection (1) where the listed or specified activity a mining activity.",
+     "point": "The minerals Minister decides."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 27(5)(a)",
+     "quote": "to submit an environmental management plan; and",
+     "point": "As enacted, permit applicants submitted an environmental management plan."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 23(e) (substituting section 27(5)(b))",
+     "quote": "submit the relevant environmental reports as required in terms of the National Environmental Management Act, 1998, within 60 days",
+     "point": "After amendment, applicants submit NEMA environmental reports."
+    },
+    {
+     "sid": "ZAF-P07",
+     "pinpoint": "Regulation 3(8) as amended",
+     "quote": "Any public participation process must be conducted for a period of at least 30 days.",
+     "point": "Sets a minimum public participation period."
+    }
+   ],
+   "gaps": [
+    "The principal EIA Regulations 2014 (GN R982) were read only through the 2017 amendments.",
+    "No requirement for replenishment or sediment-budget studies was found; DWS risk assessment under the water general authorisation is the nearest equivalent."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "Permit and right holders must keep records and submit prescribed monthly returns to the Director-General. The minerals Minister may designate environmental mineral and petroleum inspectors, and in a written reply to Parliament the minerals Minister said that a total of 20 inspectors handle illegal mining across the country, with at least 3 available for complaints at any time, and that enforcement relies on joint operations in hotspots and responses to complaints. A later reply described a special unit of these inspectors in the compliance and enforcement directorate and annual joint operations with the police and the environment department. The water department said it has a dedicated compliance, monitoring and enforcement team but asked communities to help it monitor. No GPS, drone, satellite, weighbridge or public data system for sand was found in the texts read.",
+   "provisions": [
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 28(2)(a)",
+     "quote": "prescribed monthly returns with accurate and correct information and data; and",
+     "point": "Requires monthly returns from permit and right holders."
+    },
+    {
+     "sid": "ZAF-P04",
+     "pinpoint": "Section 31BB(1)(a)",
+     "quote": "designate as an environmental mineral and petroleum inspector, any staff member of",
+     "point": "Creates environmental mineral and petroleum inspectors."
+    },
+    {
+     "sid": "ZAF-P14",
+     "pinpoint": "Reply, part (2)(b)",
+     "quote": "with a minimum of 3 inspectors allocated to attend to complaints at any given time. A total of 20 inspectors are dedicated to attend to matters relating to illegal mining across the country.",
+     "point": "Gives the national number of illegal-mining inspectors."
+    },
+    {
+     "sid": "ZAF-P14",
+     "pinpoint": "Reply, part (2)(a)",
+     "quote": "The plan of action entails amongst others joint operations within the hotspot areas and swift reaction to all known and reported complaints relating to illegal mining of any kind",
+     "point": "Monitoring is complaint-driven plus joint operations."
+    },
+    {
+     "sid": "ZAF-P15",
+     "pinpoint": "Reply",
+     "quote": "The Department has a special unit of Environmental Mineral and Petroleum Inspectors (EMPI’s) under the compliance and enforcement directorate.",
+     "point": "Describes the inspector unit."
+    },
+    {
+     "sid": "ZAF-P17",
+     "pinpoint": "Speech",
+     "quote": "we have a dedicated team for compliance, monitoring and enforcement to assist in bringing water users into compliance.",
+     "point": "The water department has a compliance team."
+    },
+    {
+     "sid": "ZAF-P17",
+     "pinpoint": "Speech",
+     "quote": "which in itself is a significant amount of users to monitor and we need the help of communities to support our monitoring work.",
+     "point": "The department relies on communities to help monitor."
+    }
+   ],
+   "gaps": [
+    "The prescribed form of monthly returns and whether sand production data are published were not read.",
+    "No satellite or remote monitoring programme was documented from a primary source (court papers reported in the archive mention satellite-flagged sites on the Wild Coast)."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Offences under the MPRDA are criminal. As enacted, contravening the prohibition on mining without a right or permit (section 5(4)) carried a fine of up to R100 000, imprisonment of up to two years, or both; breaching a directive, notice, order or condition carries a fine of up to R10 000; offences with no specified penalty carry a fine or up to six months in prison; and magistrates' courts may impose any of these penalties. Under NEMA, starting a listed activity without an environmental authorisation, or causing significant environmental degradation, is punishable by a fine of up to R10 million, up to 10 years in prison, or both. A person who started without authorisation may apply to have it rectified, but must first pay an administrative fine of up to R10 million and may be ordered to rehabilitate. Under the National Water Act, using water other than as permitted is an offence punishable by a fine or imprisonment of up to five years, and up to ten years for a second or later conviction.",
+   "provisions": [
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 98(a)(i)",
+     "quote": "(i) section 5 (4), 20 (2), 19 or 28;",
+     "point": "Lists the original mining prohibition among the main offences."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 99(1)(a)",
+     "quote": "in the case of an offence referred to in section 98 (a) (i), to a fine not exceeding R100 000 or to imprisonment for a period not exceeding two years",
+     "point": "Penalty for the main offences."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 99(1)(e)",
+     "quote": "in the case of an offence referred to in section 98 (a) (vi) and (vii), to a fine not exceeding R10 000;",
+     "point": "Penalty for breaching directives and conditions."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 99(1)(g)",
+     "quote": "in the case of any conviction of an offence in terms of this Act for which no penalty is expressly determined, to a fine or to imprisonment for a period not exceeding six months",
+     "point": "Residual penalty."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 99(2)",
+     "quote": "Despite anything to the contrary in any other law, a magistrate's court may impose any penalty provided for in this Act.",
+     "point": "Magistrates' courts may impose the full penalties."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 4(d)",
+     "quote": "(d) by the deletion of subsection (4).",
+     "point": "The amending Act deleted section 5(4) (and inserted section 5A)."
+    },
+    {
+     "sid": "ZAF-P04",
+     "pinpoint": "Section 49A(1)(a)",
+     "quote": "commences with an activity in contravention of section 24F(1);",
+     "point": "Starting a listed activity without authorisation is an offence."
+    },
+    {
+     "sid": "ZAF-P04",
+     "pinpoint": "Section 49B(1)",
+     "quote": "or (r) is liable to a fine not exceeding R10 million or imprisonment not exceeding 10 years, or to both such fine and such imprisonment.",
+     "point": "Sets the NEMA penalty."
+    },
+    {
+     "sid": "ZAF-P04",
+     "pinpoint": "Section 24G(4)",
+     "quote": "A person contemplated in subsection (1) must pay an administrative fine, which may not exceed R10 million and which must be determined by the competent authority",
+     "point": "Rectification requires an administrative fine."
+    },
+    {
+     "sid": "ZAF-P08",
+     "pinpoint": "Section 151(2)",
+     "quote": "offence and liable, on the first conviction, to a fine or",
+     "point": "Water offences carry fines or imprisonment."
+    },
+    {
+     "sid": "ZAF-P08",
+     "pinpoint": "Section 151(2)",
+     "quote": "for a period not exceeding five years, or to both a",
+     "point": "First-conviction prison term."
+    },
+    {
+     "sid": "ZAF-P08",
+     "pinpoint": "Section 151(2)",
+     "quote": "or subsequent conviction, to a fine or imprisonment for a period not exceeding ten years",
+     "point": "Repeat-conviction prison term."
+    }
+   ],
+   "gaps": [
+    "The amending Act deleted section 5(4) and inserted section 5A, but the amended offence list (section 98(a)(i)) as read still names section 5(4) and does not name section 5A. Which penalty applies to unlicensed mining after the amendment was not confirmed from a consolidated text or case law.",
+    "Seizure and forfeiture of vehicles is used in practice (archive records) under criminal asset-forfeiture law, which was not read."
+   ]
+  },
+  "enforcement": {
+   "status": "partial",
+   "summary": "In Maccsand the Constitutional Court dismissed a sand miner's appeal against the City of Cape Town, holding that mining on dunes under a mining permit and right could not proceed until the land was rezoned. The water department said in KwaZulu-Natal that community leaders permit sand miners to dig in rivers without environmental authorisations, and that offenders ignore administrative actions, criminal cases and court interdicts; the minister described mining permits issued without water use authorisation, miners challenging directives in court, false names on site and slow prosecutions. Parliament's minerals committee called the department's compliance in the Eastern Cape lax, described a sand miner whose licence conversion had taken seventeen years, and urged prosecution, administrative fines and suspensions. Ministerial replies describe warning letters and compliance notices under NEMA and rectification fines for illegal miners. Archive records show arrests and equipment seizures in Operation Vala Umgodi, a Hawks preservation order over a truck, a magistrate's court fine, a Limpopo High Court judgment finding that the minerals department and police failed in their duties, and litigation over illegal sand mining on the Wild Coast.",
+   "provisions": [
+    {
+     "sid": "ZAF-P12",
+     "pinpoint": "Paragraph 20",
+     "quote": "granted a mining permit to Maccsand. This permit authorised Maccsand to mine sand on the Rocklands dunes",
+     "point": "The case concerned sand mining on Cape Town dunes."
+    },
+    {
+     "sid": "ZAF-P12",
+     "pinpoint": "Paragraph 44",
+     "quote": "There is nothing in the MPRDA suggesting that LUPO will cease to apply to land upon the granting of a mining right or permit.",
+     "point": "The court refused to let the permit override zoning."
+    },
+    {
+     "sid": "ZAF-P16",
+     "pinpoint": "Statement",
+     "quote": "we as community leaders give permission to the sand miners to undertake sand mining activities in rivers without obtaining the necessary environmental authorisations",
+     "point": "Traditional leaders were allowing unauthorised river sand mining."
+    },
+    {
+     "sid": "ZAF-P16",
+     "pinpoint": "Statement",
+     "quote": "it has noted that the perpetrators disregard these enforcement actions and continue to benefit millions of rands by selling the river sand to construction and hardware companies.",
+     "point": "Offenders ignore enforcement actions."
+    },
+    {
+     "sid": "ZAF-P17",
+     "pinpoint": "Speech",
+     "quote": "The issue of a Mining Permit or Mining Right in the absence of a water use authorisation is a serious challenge.",
+     "point": "Mining and water authorisations are not aligned."
+    },
+    {
+     "sid": "ZAF-P17",
+     "pinpoint": "Speech",
+     "quote": "Some of the issued directives have been challenged at court by the sand miners, claiming that they have a mining permit or a mining right.",
+     "point": "Miners challenge water directives in court."
+    },
+    {
+     "sid": "ZAF-P17",
+     "pinpoint": "Speech",
+     "quote": "There is delay in prosecuting the offenders which have criminal charges laid against them by the department.",
+     "point": "Prosecutions are slow."
+    },
+    {
+     "sid": "ZAF-P13",
+     "pinpoint": "Statement",
+     "quote": "The committee considers it unacceptable that compliance has been lax, leading to the illegal mining of sand from estuaries, rivers and coastal areas.",
+     "point": "Parliament found enforcement lax."
+    },
+    {
+     "sid": "ZAF-P13",
+     "pinpoint": "Statement",
+     "quote": "This includes implementing the provisions of the MPRDA, such as criminal prosecution, administrative fines and the suspension of licences.",
+     "point": "Parliament urged prosecution, fines and suspensions."
+    },
+    {
+     "sid": "ZAF-P15",
+     "pinpoint": "Reply",
+     "quote": "Warning letters and Compliance Notices in terms of Section 31(L) of NEMA have been issued to illegal operators.",
+     "point": "Compliance notices have been issued."
+    },
+    {
+     "sid": "ZAF-P15",
+     "pinpoint": "Reply",
+     "quote": "Section 24(G) of NEMA also provides for payment of fines by illegal miners through a retrospective application approach.",
+     "point": "Illegal miners can pay rectification fines."
+    }
+   ],
+   "records": [
+    "south-africa:ZAF-075",
+    "south-africa:ZAF-003",
+    "south-africa:ZAF-013",
+    "south-africa:ZAF-010",
+    "south-africa:ZAF-022",
+    "south-africa:ZAF-074",
+    "south-africa:ZAF-072",
+    "south-africa:ZAF-070",
+    "south-africa:ZAF-026",
+    "south-africa:ZAF-052",
+    "south-africa:ZAF-009",
+    "south-africa:ZAF-043",
+    "south-africa:ZAF-045",
+    "south-africa:ZAF-040",
+    "south-africa:ZAF-001",
+    "south-africa:ZAF-016",
+    "south-africa:ZAF-057",
+    "south-africa:ZAF-047",
+    "south-africa:ZAF-068"
+   ],
+   "gaps": [
+    "The Limpopo High Court judgment of June 2025 (Musina sand mining) and other judgments on SAFLII could not be read: SAFLII refused automated requests (HTTP 403).",
+    "No Auditor-General report on sand mining was found or read."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "The State royalty is set by the Minister of Finance under an Act of Parliament. The Royalty Act charges a royalty on gross sales by formula; for unrefined minerals the rate may not exceed 7 per cent, and both sand and aggregates are listed as unrefined minerals transferred in bulk. Small producers are exempt in a year when their gross sales do not exceed R10 million and the royalty would not exceed R100 000, among other conditions. Permit applications carry a prescribed non-refundable fee. No export ban, quota or import rule for sand was found.",
+   "provisions": [
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 3 (substituting section 3(4) of the MPRDA)",
+     "quote": "The State royalty must be determined and levied by the Minister of Finance in terms of an Act of Parliament.",
+     "point": "Royalties are set by separate legislation."
+    },
+    {
+     "sid": "ZAF-P11",
+     "pinpoint": "Section 3(2)",
+     "quote": "The royalty mentioned in section 2 in respect of the transfer of an unrefined mineral resource is determined by multiplying the gross sales of the extractor",
+     "point": "Royalties are charged on gross sales."
+    },
+    {
+     "sid": "ZAF-P11",
+     "pinpoint": "Section 4(3)(b)",
+     "quote": "The percentage determined in terms of subsection (2) must not exceed 7 per cent.",
+     "point": "Caps the rate for unrefined minerals."
+    },
+    {
+     "sid": "ZAF-P11",
+     "pinpoint": "Schedule 2",
+     "quote": "Sand Bulk Silver 800g/t Ag in polymineralic base metal",
+     "point": "Lists sand as an unrefined mineral transferred in bulk."
+    },
+    {
+     "sid": "ZAF-P11",
+     "pinpoint": "Schedule 2",
+     "quote": "Aggregates Bulk Antimony 65% Sb content in the concentrate",
+     "point": "Lists aggregates as an unrefined mineral transferred in bulk."
+    },
+    {
+     "sid": "ZAF-P11",
+     "pinpoint": "Section 7(1)(a)",
+     "quote": "gross sales of that extractor in respect of all mineral resources transferred does not exceed R10 million during that year;",
+     "point": "Small business exemption threshold."
+    },
+    {
+     "sid": "ZAF-P11",
+     "pinpoint": "Section 7(1)(b)",
+     "quote": "would be imposed on the extractor for that year does not exceed R100 000;",
+     "point": "Second condition of the exemption."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 27(2)(c)",
+     "quote": "together with the prescribed non-refundable application fee.",
+     "point": "Permit applications carry a fee."
+    }
+   ],
+   "gaps": [
+    "Later amendments of the Royalty Act were not checked; the text read is the Act as enacted.",
+    "Fee amounts in the MPRDA Regulations were not read.",
+    "No export or import rules for sand were found."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "After accepting an application for a permit or right, the Regional Manager must publicise it and invite comments from interested and affected persons within 30 days; objections go to a regional committee that advises the Minister. Permit applicants must consult the landowner, lawful occupier and other affected parties, and the amending Act requires notice to the landowner before mining starts. Public participation under the EIA Regulations lasts at least 30 days. A community may apply for a preferent right to mine on its registered land. Parliament's minerals committee noted that many companies in rural areas believe sand mining is unregulated, and the water department asked traditional leaders to help with awareness campaigns. No programme addressing the livelihoods of informal sand miners was found.",
+   "provisions": [
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 10(1)(b)",
+     "quote": "call upon interested and affected persons to submit their comments regarding the application within 30 days from the date of the notice.",
+     "point": "Applications are open to public comment."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 10(2)",
+     "quote": "must refer the objection to the Regional Mining Development and Environmental Committee to consider the objections and to advise the Minister thereon.",
+     "point": "Objections are referred to a regional committee."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 27(5)(b)",
+     "quote": "to notify in writing and consult with the land owner and lawful occupier and any other affected parties and submit the result of the said consultation within 30 days from the date of the notice.",
+     "point": "Permit applicants must consult landowners and affected parties."
+    },
+    {
+     "sid": "ZAF-P02",
+     "pinpoint": "Section 5 (section 5A(c) of the MPRDA)",
+     "quote": "giving the landowner or lawful occupier of the land in question at least 21 days written notice.",
+     "point": "Landowners get written notice before mining."
+    },
+    {
+     "sid": "ZAF-P07",
+     "pinpoint": "Regulation 3(8) as amended",
+     "quote": "Any public participation process must be conducted for a period of at least 30 days.",
+     "point": "Minimum public participation period."
+    },
+    {
+     "sid": "ZAF-P01",
+     "pinpoint": "Section 104(1)",
+     "quote": "Any community who wishes to obtain the preferent right to prospect or mine in respect of any mineral and land which is registered or to be registered in the name of the community concerned",
+     "point": "Communities can seek preferent mining rights."
+    },
+    {
+     "sid": "ZAF-P13",
+     "pinpoint": "Statement",
+     "quote": "We are aware that many companies, especially in rural areas, believe that sand mining is not regulated and that no application process is required.",
+     "point": "Awareness of the rules is low."
+    },
+    {
+     "sid": "ZAF-P16",
+     "pinpoint": "Statement",
+     "quote": "Mokonyane called on traditional leaders to participate in door-to-door awareness campaigns in affected communities",
+     "point": "Traditional leaders were asked to help raise awareness."
+    }
+   ],
+   "gaps": [
+    "No livelihood or formalisation programme for informal sand miners was found.",
+    "The role of traditional authorities in permitting under customary land law was not read in primary law."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No national policy on manufactured sand, recycled aggregates or other substitutes was found or read."
+   ]
+  }
+ }
+}

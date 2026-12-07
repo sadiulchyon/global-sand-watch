@@ -1,0 +1,803 @@
+{
+ "schemaVersion": 1,
+ "country": "Uganda",
+ "watch": "uganda",
+ "scope": "National law. Read: the Constitution of 1995 (FAOLEX copy of the unamended text); the Mining and Minerals Act 2022 (FAOLEX scanned copy); the report of Parliament's environment committee on the Mining and Minerals Bill 2021 (Parliament bills portal); the National Environment Act 2019 as enacted (NEMA copy); the Wetlands, River Banks and Lake Shores Management Regulations 2000 (FAOLEX); the Environmental and Social Assessment Regulations 2020 (NEMA copy); and NEMA pages and press releases on sand mining permits, penalties and enforcement. English is the official language of all texts. Not read: ULII (403 to the fetcher), the revised Cap. 181 edition, the presidential directive suspending sand licences (no official text found), any Building Substances Bill text, NEMA sand or lake dredging guidelines (none found), and court judgments.",
+ "updated": "2026-12-07",
+ "sources": [
+  {
+   "sid": "UGA-P01",
+   "title": "National Environment Act, 2019",
+   "issuer": "Parliament of Uganda",
+   "docType": "Statute",
+   "number": "Act No. 5 of 2019 (Cap. 181 in the revised edition)",
+   "jurisdiction": "National",
+   "date": "2019-02-24",
+   "dateKind": "assent",
+   "dateQuote": "DATE OF ASSENT: 24th February, 2019.",
+   "status": "In force",
+   "url": "https://nema.go.ug/sites/all/themes/nema/docs/National%20Environment%20Act,%20No.%205%20of%202019.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P02",
+   "title": "National Environment (Wetlands, River Banks and Lake Shores Management) Regulations, 2000",
+   "issuer": "Minister responsible for the environment",
+   "docType": "Rules",
+   "number": "S.I. No. 3 of 2000",
+   "jurisdiction": "National",
+   "date": "1999-12-23",
+   "dateKind": "made",
+   "dateQuote": "these Regulations are made this 23rd day of December, 1999.",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/uga36500.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P03",
+   "title": "National Environment (Environmental and Social Assessment) Regulations, 2020",
+   "issuer": "Minister responsible for the environment",
+   "docType": "Rules",
+   "number": "S.I. No. 143 of 2020",
+   "jurisdiction": "National",
+   "date": "2020-12-21",
+   "dateKind": "publication (Gazette supplement)",
+   "dateQuote": "SUPPLEMENT No. 44 21st December, 2020",
+   "status": "In force",
+   "url": "https://www.nema.go.ug/en/wp-content/uploads/2025/01/National-Environment-Environmental-and-Social-Assessment-Regulations-S.I.-No.-143-of-2020.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P04",
+   "title": "Constitution of the Republic of Uganda, 1995",
+   "issuer": "Constituent Assembly",
+   "docType": "Statute",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "1995-10-08",
+   "dateKind": "commencement",
+   "dateQuote": "Commencement: 8 October, 1995.",
+   "status": "Amended",
+   "url": "https://faolex.fao.org/docs/pdf/uga132923.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P05",
+   "title": "Mining and Minerals Act, 2022",
+   "issuer": "Parliament of Uganda",
+   "docType": "Statute",
+   "number": null,
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "assent (not legible in the scanned copy)",
+   "dateQuote": "",
+   "status": "In force",
+   "url": "https://faolex.fao.org/docs/pdf/uga218635.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P06",
+   "title": "Report of the Committee on Environment and Natural Resources on the Mining and Minerals Bill, 2021",
+   "issuer": "Parliament of Uganda, Committee on Environment and Natural Resources",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2022-02",
+   "dateKind": "report date",
+   "dateQuote": "FEBRUARY 2022",
+   "status": "Unknown",
+   "url": "https://bills.parliament.ug/attachments/ENAR3-22-Report%20on%20the%20Mining%20and%20Minerals%20Bill,%202021%20(Including%20Minority%20Report).pdf",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P07",
+   "title": "Understanding Impacts, Challenges, and Laws [on/governing] Sand Mining in Uganda",
+   "issuer": "National Environment Management Authority (NEMA)",
+   "docType": "Guideline",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2024-03-15",
+   "dateKind": "publication",
+   "dateQuote": "March 15, 2024",
+   "status": "Unknown",
+   "url": "https://www.nema.go.ug/en/understanding-impacts-challenges-and-laws-on-governing-sand-mining-in-uganda/",
+   "language": "English",
+   "recordId": "uganda:UGA-016"
+  },
+  {
+   "sid": "UGA-P08",
+   "title": "Sand Mining Permit (NEMA service page)",
+   "issuer": "National Environment Management Authority (NEMA)",
+   "docType": "Guideline",
+   "number": null,
+   "jurisdiction": "National",
+   "date": null,
+   "dateKind": "undated web page",
+   "dateQuote": "",
+   "status": "Unknown",
+   "url": "https://www.nema.go.ug/en/sand-mining-permit-2/",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P09",
+   "title": "NEMA to Implement Express Penalty Scheme for environmental breaches (public notice)",
+   "issuer": "National Environment Management Authority (NEMA)",
+   "docType": "Gazette notice",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2023-02-08",
+   "dateKind": "notice date",
+   "dateQuote": "Wednesday, February 8, 2023",
+   "status": "Unknown",
+   "url": "https://www.nema.go.ug/en/nema-to-implement-express-penalty-scheme-for-environmental-breaches/",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P10",
+   "title": "NEMA registers a significant progress in the Prosecution of environment crimes (press release)",
+   "issuer": "National Environment Management Authority (NEMA)",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2024-03-06",
+   "dateKind": "release date",
+   "dateQuote": "KAMPALA, Wednesday, 6th. March, 2024",
+   "status": "Unknown",
+   "url": "https://www.nema.go.ug/en/media-statement/",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P11",
+   "title": "NEMA produces illegal sand mining suspects in Court (press release, Kabale)",
+   "issuer": "National Environment Management Authority (NEMA)",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2023-08-15",
+   "dateKind": "release date",
+   "dateQuote": "Kabale, 15th August, 2023",
+   "status": "Unknown",
+   "url": "https://www.nema.go.ug/en/nema-produces-illegal-sand-mining-suspects-in-court/",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P12",
+   "title": "NEMA Intensifies Crackdown on Illegal Sand Mining in Lwera (press release)",
+   "issuer": "National Environment Management Authority (NEMA)",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2026-04-16",
+   "dateKind": "release date",
+   "dateQuote": "KAMPALA, Thursday 16th April, 2026",
+   "status": "Unknown",
+   "url": "https://www.nema.go.ug/en/wp-content/uploads/2026/04/NEMA-Intensifies-Crackdown-on-Illegal-Sand-Mining-in-Lwera-Wetland.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P13",
+   "title": "NEMA Cracks Down on Illegal Sand Mining in Mayuge District (press release)",
+   "issuer": "National Environment Management Authority (NEMA)",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2026-04-21",
+   "dateKind": "release date",
+   "dateQuote": "KAMPALA, Tuesday 21st April, 2026",
+   "status": "Unknown",
+   "url": "https://www.nema.go.ug/en/wp-content/uploads/2026/06/NEMA-Cracks-Down-on-Illegal-Sand-Mining-in-Mayuge-District.pdf",
+   "language": "English"
+  },
+  {
+   "sid": "UGA-P14",
+   "title": "NEMA Leads Joint Operation to Stop Illegal Sand Mining in Lwera Wetland (press release)",
+   "issuer": "National Environment Management Authority (NEMA)",
+   "docType": "Report",
+   "number": null,
+   "jurisdiction": "National",
+   "date": "2026-07-24",
+   "dateKind": "release date",
+   "dateQuote": "KAMPALA, FRIDAY 24th July, 2026",
+   "status": "Unknown",
+   "url": "https://www.nema.go.ug/en/wp-content/uploads/2026/07/NEMA-Statement-on-Operations-against-Sand-Mining-in-Lwera-Wetland.pdf",
+   "language": "English"
+  }
+ ],
+ "cells": {
+  "legal_basis": {
+   "status": "documented",
+   "summary": "Sand is not a mineral in Uganda's Constitution: the minerals article excludes clay, murram, sand and any stone commonly used for building. The Mining and Minerals Act follows this: its definition of mineral leaves out the substances the Constitution excludes, and it applies only to minerals and geothermal resources. Parliament's environment committee had recommended deleting the Bill's licensing of building substances and regulating them in a separate law; no such law was found in force. Sand extraction is therefore governed through environmental law: the National Environment Act makes NEMA, with lead agencies, responsible for conserving natural lakes and rivers for the common good, bars excavating or disturbing a lake-bed or river-bed without NEMA approval, and protects riverbanks, lakeshores, natural beaches (defined to include sand and gravel) and wetlands; the Wetlands, River Banks and Lake Shores Management Regulations add permits and protection zones. Government and local governments may not lease out or otherwise alienate wetlands.",
+   "provisions": [
+    {
+     "sid": "UGA-P04",
+     "pinpoint": "Article 244(3) (numbering of the copy read)",
+     "quote": "For the purpose of this article, \"mineral\" does not include clay, murram, sand or any stone commonly used for building or similar purposes.",
+     "point": "Excludes sand, clay, murram and building stone from the constitutional meaning of mineral."
+    },
+    {
+     "sid": "UGA-P05",
+     "pinpoint": "Section 2 (interpretation), definition of mineral",
+     "quote": "or substances excluded from the definition of minerals under",
+     "point": "The Mining and Minerals Act's definition of mineral leaves out the substances the Constitution excludes (sand among them)."
+    },
+    {
+     "sid": "UGA-P05",
+     "pinpoint": "Section 2, application",
+     "quote": "This Act applies to- (a) all activities, operations and transactions related to the prospecting, exploration, mining, development, exploitation, research and beneficiation of minerals,",
+     "point": "Limits the mining law to minerals (and geothermal resources)."
+    },
+    {
+     "sid": "UGA-P06",
+     "pinpoint": "Paragraph 12.9.2 (Application), committee observation",
+     "quote": "regulated in a separate law rather than being lumped up in a",
+     "point": "The committee wanted building materials regulated in a separate law, not in the minerals law."
+    },
+    {
+     "sid": "UGA-P06",
+     "pinpoint": "Paragraph 12.9.2, committee recommendation",
+     "quote": "the licensing of building substances exploited for commercial purposes",
+     "point": "The committee recommended deleting the Bill's licensing of commercially exploited building substances."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 52(1)",
+     "quote": "The Authority shall, in collaboration with the relevant lead agency, ensure that natural lakes and rivers are conserved for the common good of the people of Uganda.",
+     "point": "Makes NEMA and lead agencies responsible for conserving lakes and rivers."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 52(2)(b)",
+     "quote": "excavate, drill, tunnel or disturb the lake-bed or river-bed;",
+     "point": "Lists excavating or disturbing a lake-bed or river-bed among the restricted activities."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 2, definition of natural beach",
+     "quote": "a water body which consists of loose particles, typically made from rock, such as sand, gravel, shingle, pebbles, or cobblestones",
+     "point": "Defines natural beaches to include sand and gravel."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 54(2)",
+     "quote": "Government or a local government shall not lease out or otherwise alienate any wetland.",
+     "point": "Bars leasing or alienating wetlands."
+    },
+    {
+     "sid": "UGA-P07",
+     "pinpoint": "Section \"Legal Status of Sand Mining in Uganda\"",
+     "quote": "In Uganda, sand mining is subject to strict regulations outlined in environmental and mining laws to protect natural resources and ecosystems.",
+     "point": "NEMA describes sand mining as regulated through environmental and mining laws."
+    }
+   ],
+   "gaps": [
+    "The Building Substances Bill (reported in the press as drafted by the minerals ministry) was not found as an official text.",
+    "The consolidated Constitution numbers the exclusion differently from the copy read (the Mining and Minerals Act refers to article 244(5)); the amended article, including any power to regulate building substances used commercially, was not read.",
+    "The revised National Environment Act (Cap. 181) was not read; the 2019 Act as enacted was used.",
+    "ULII (ulii.org) answered 403 to the fetcher, so no ULII text (statutes or judgments) was read."
+   ]
+  },
+  "licensing": {
+   "status": "documented",
+   "summary": "There is no mining licence for sand. Excavating or disturbing a lake-bed or river-bed needs NEMA authorisation, which NEMA may grant with conditions in collaboration with the relevant lead agency. Disturbing a wetland needs written approval of the lead agency given in consultation with NEMA, on written application; sand and clay mining is a regulated activity that may be permitted in partially protected wetlands. Under the Regulations, anyone who wants to excavate or disturb a riverbank or lakeshore applies to NEMA's Executive Director, who may grant a permit on conditions after consulting the lead agency. NEMA says extracting sand, murram and clay of 2m3 to 5m3 a day needs a NEMA permit, obtained online through its ELMIS platform. Lead agencies include local governments. No auction or tender system was found.",
+   "provisions": [
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 52(3)",
+     "quote": "The Authority may, in collaboration with the relevant lead agency, authorise any of the activities in subsection (2) subject to conditions prescribed by the Authority.",
+     "point": "Lets NEMA authorise lake-bed and river-bed works on conditions."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 55(1)",
+     "quote": "A person shall not, without the written approval of the relevant lead agency, given in consultation with the Authority",
+     "point": "Requires lead agency approval, in consultation with NEMA, for listed wetland activities."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 55(2)",
+     "quote": "A person who wishes to carry out an activity specified in subsection (1) and Schedule 6 shall apply to the lead agency in writing.",
+     "point": "Requires a written application for wetland activities."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Schedule 6 (regulated activities in wetlands), item 4",
+     "quote": "4. Sand and clay mining. 5. Drainage.",
+     "point": "Lists sand and clay mining as a regulated wetland activity."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 54(9)",
+     "quote": "A partially protected wetland shall be an area in which the regulated activities specified in Schedule 6 may be permitted.",
+     "point": "Allows Schedule 6 activities, including sand mining, in partially protected wetlands."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 23(1)(b)",
+     "quote": "excavate, drill, tunnel or otherwise disturb the riverbank or lakeshore;",
+     "point": "Requires a permit application to excavate or disturb a riverbank or lakeshore."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 23(2)",
+     "quote": "grant a permit in \"Form B\" set out in the First Schedule to these Regulations on such conditions as he or she may deem fit.",
+     "point": "Lets the Executive Director grant riverbank and lakeshore permits on conditions."
+    },
+    {
+     "sid": "UGA-P08",
+     "pinpoint": "Service page text",
+     "quote": "requires a permit from the National Environment Management Authority if it the extraction of sand, murram and clay is between 2m3 and 5m3 per day.",
+     "point": "NEMA requires a permit for sand extraction in the stated daily range."
+    },
+    {
+     "sid": "UGA-P08",
+     "pinpoint": "Service page text",
+     "quote": "You can obtain a permit through our online platform ELMIS.",
+     "point": "Permits are applied for online."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 2, definition of lead agency",
+     "quote": "means a ministry, department, agency, local government or public officer in which or in whom the functions of control or management of any segment of the environment are vested;",
+     "point": "Lead agencies include local governments."
+    }
+   ],
+   "gaps": [
+    "The official text of the presidential directive suspending sand mining licences, which the environment minister cited in Parliament (archive records UGA-054 and UGA-060), was not found.",
+    "Permit duration and the ELMIS procedure were not read.",
+    "District licensing and fee practice (district council resolutions) was not read as primary text."
+   ]
+  },
+  "extraction_rules": {
+   "status": "partial",
+   "summary": "The Regulations set protection zones: one hundred metres from the highest water mark for listed rivers (including the Nile from Lake Victoria to Lake Albert and the Katonga) and thirty metres for other rivers; two hundred metres from the low water mark for listed lakes (including Lake Victoria, Kyoga and Albert) and one hundred metres for other lakes. No activity is permitted in these zones without the Executive Director's written authority. Under the Act, no one may undertake activities in declared protected zones along riverbanks, lakeshores and natural beaches, though NEMA may permit sustainable uses; the Act defines lakeshore and riverbank as land up to 100 metres from the water. Fully protected wetlands allow only research, tourism and restoration. No depth, volume, seasonal or equipment limits for sand extraction were found.",
+   "provisions": [
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 29(1)",
+     "quote": "have a protection zone of one hundred metres from the highest water mark of the river.",
+     "point": "Sets a wide protection zone for listed rivers."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 29(2)",
+     "quote": "Rivers not specified in the Sixth Schedule shall have a protected zone of thirty metres from the highest water mark of the river.",
+     "point": "Sets a narrower zone for other rivers."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Sixth Schedule",
+     "quote": "R. Nile from Lake Victoria to Lake Albert. 2. R. Aswa. 3. R. Katonga.",
+     "point": "Lists the Nile, Aswa and Katonga among the protected rivers."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 30(1)",
+     "quote": "All shores of lakes specified in the Seventh Schedule to these Regulations shall have a protected zone of two hundred metres measured from the low water mark.",
+     "point": "Sets a wide protection zone for listed lakes."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 30(2)",
+     "quote": "protected zone of one hundred metres from the low water mark.",
+     "point": "Sets a narrower zone for other lakes."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Seventh Schedule",
+     "quote": "L. Victoria. 2. L. Kyoga. 3. L. Albert.",
+     "point": "Lists Lake Victoria, Kyoga and Albert among the protected lakes."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 29(3)",
+     "quote": "No activity shall be permitted within protected zones without the written authority of the Executive Director.",
+     "point": "Bars activity in protection zones without written authority."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 53(6)",
+     "quote": "a person shall not undertake activities in the protected zones along riverbanks, lakeshores and natural beaches.",
+     "point": "Bars activities in declared protected zones."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 53(5)",
+     "quote": "permit sustainable uses of the protected zones which do not adversely affect the river, lake or natural beach.",
+     "point": "Lets NEMA allow sustainable uses."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 53(8)(a)",
+     "quote": "\"lakeshore\" means the land not more than 100 metres adjacent to or bordering a lake;",
+     "point": "Defines the lakeshore by distance."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 54(8)",
+     "quote": "in which the following activities may be permitted- (a) research; (b) tourism; and (c) restoration or enhancement of the wetland.",
+     "point": "Limits fully protected wetlands to research, tourism and restoration."
+    }
+   ],
+   "gaps": [
+    "No depth, volume, distance-from-bridge, seasonal or equipment (dredger) rules were found; NEMA guidelines on lake sand dredging (Lake Victoria) were not found.",
+    "Whether any statutory instrument has declared protected zones under section 53(3) of the Act was not checked."
+   ]
+  },
+  "assessment": {
+   "status": "partial",
+   "summary": "Extracting sand, murram and clay is screened by daily volume. Less than 2m3 a day needs a project brief submitted to the lead agency; between 2m3 and 5m3 a day needs a project brief submitted to NEMA; at least 5m3 a day requires a full environmental and social impact assessment, as does dredging of a river or lake. The Act also requires an ESIA for all activities likely to harm wetlands, lets the lead agency require one for a wetland application, and requires no net loss to the affected wetland. NEMA may reject a project brief or require a full assessment. No requirement for replenishment, sediment-budget or district survey studies was found.",
+   "provisions": [
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Schedule 4, Part 2 (project briefs to the lead agency), item 8",
+     "quote": "Extraction of sand, murram and clay of less than 2m3 per day.",
+     "point": "Small extraction needs a project brief to the lead agency."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Schedule 4, Part 1 (project briefs to the Authority), item 12(a)",
+     "quote": "Extraction of sand, murram and clay of between 2m3 and 5m3 per day.",
+     "point": "Medium extraction needs a project brief to NEMA."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Schedule 5 (ESIA mandatory), item 20(a)",
+     "quote": "Extraction of sand, murram and clay of at least 5m3 per day.",
+     "point": "Larger extraction needs a full ESIA."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Schedule 5, water resources, item (d)",
+     "quote": "Dredging of a river or lake.",
+     "point": "River and lake dredging needs a full ESIA."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 112(1)",
+     "quote": "A developer of a project set out in Schedule 4 to this Act shall undertake an environmental and social impact assessment by way of project brief.",
+     "point": "Requires a project brief for Schedule 4 projects."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 113(1)(a)",
+     "quote": "conduct an environmental and social impact assessment by way of scoping;",
+     "point": "Schedule 5 projects go through scoping and a full study."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 112(6)",
+     "quote": "the Authority may reject the project or may require the developer to undertake an environmental and social impact assessment.",
+     "point": "Lets NEMA reject a brief or require a full ESIA."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 54(3)(b)",
+     "quote": "an environmental and social impact assessment shall be carried out for all activities that are likely to have an adverse impact on wetlands;",
+     "point": "Requires an ESIA for activities likely to harm wetlands."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 55(4)",
+     "quote": "The lead agency shall ensure that there is no net loss to the affected wetland from an activity for which an environmental and social impact assessment is undertaken",
+     "point": "Requires no net loss of wetland."
+    }
+   ],
+   "gaps": [
+    "No replenishment, sediment-budget or basin-level study requirement was found.",
+    "Sand-specific terms of reference or ESIA guidelines were not found."
+   ]
+  },
+  "monitoring": {
+   "status": "partial",
+   "summary": "The Act lets lead agencies, with NEMA, track project operation and compliance with permit conditions, and requires developers to monitor their projects. NEMA or a lead agency may carry out an enforcement audit or order a compliance audit where a project may harm health or the environment, and developers of ESIA-category projects must do compliance audits. Environmental inspectors may enter land, water and vessels without warrant. NEMA keeps an inventory and register of riverbanks and lakeshores under threat. NEMA says it relies on regular inspections, audits and surveillance with the minerals ministry and local governments; in one operation its teams recorded GPS coordinates and photographs as evidence. No vehicle tracking, satellite monitoring or published extraction data was found.",
+   "provisions": [
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 122(1)(c)",
+     "quote": "compliance with environmental laws, environmental standards and conditions in permits, licences and other approvals.",
+     "point": "Lead agencies and NEMA track compliance with permits."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 122(2)",
+     "quote": "A developer shall monitor the project and any environmental phenomena of the project",
+     "point": "Developers must monitor their projects."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 126(1)(a)",
+     "quote": "carry out an environmental enforcement audit; or",
+     "point": "NEMA or a lead agency may carry out enforcement audits."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 126(2)",
+     "quote": "A developer of a project listed in Schedule 5 and 10 shall undertake an environmental compliance audit in the manner prescribed by regulations.",
+     "point": "ESIA-category projects need compliance audits."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 128(1)(a)",
+     "quote": "enter on any land, including water, facilities, premises, vehicles or vessels, to conduct a search and to determine whether the provisions of this Act are being complied with;",
+     "point": "Inspectors may search land, water and vessels."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 22(1)",
+     "quote": "carry out an inventory and identify and monitor lake shores and river banks which are under threat from environmental degradation.",
+     "point": "NEMA inventories and monitors threatened shores and banks."
+    },
+    {
+     "sid": "UGA-P07",
+     "pinpoint": "Section \"Legal Compliance and Enforcement\"",
+     "quote": "Regular inspections, audits, and surveillance help identify and deter illegal sand mining activities",
+     "point": "NEMA describes inspections, audits and surveillance against illegal sand mining."
+    },
+    {
+     "sid": "UGA-P12",
+     "pinpoint": "Press release, paragraph 3",
+     "quote": "The enforcement teams also collected critical evidence, including GPS coordinates and photographic documentation, to support prosecution.",
+     "point": "NEMA teams record GPS coordinates and photographs as evidence."
+    }
+   ],
+   "gaps": [
+    "No GPS tracking of trucks or dredgers, satellite or drone monitoring, or public data on permitted volumes was found."
+   ]
+  },
+  "penalties": {
+   "status": "documented",
+   "summary": "Offences are criminal. Disturbing a lake-bed or river-bed without NEMA approval, working in protected riverbank or lakeshore zones, and disturbing a wetland without approval each carry a fine of up to thirty thousand currency points, up to twelve years in prison, or both; one currency point is twenty thousand shillings. NEMA states the fine as UGX 600 million with up to 12 years in prison. Starting an activity that needs an ESIA without approval carries up to one hundred thousand currency points or fifteen years for individuals and up to five hundred thousand currency points for companies. Inspectors may seize equipment, vehicles and vessels; courts may order forfeiture of equipment and of material recovered at the site, payment of its sale proceeds, community work and restoration. NEMA may impose administrative fines; its express penalty scheme lists fines of up to UGX 3,000,000 for disturbing a wetland. The older Wetlands Regulations provide at least three months in prison or a fine of up to three million shillings, or both.",
+   "provisions": [
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 52(5)",
+     "quote": "A person who undertakes an activity under subsection (2) without approval of the Authority commits an offence and is liable, on conviction, to a fine not exceeding thirty thousand currency points or",
+     "point": "Penalises unapproved lake-bed and river-bed works."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 53(7)",
+     "quote": "and is liable, on conviction, to a fine not exceeding thirty thousand currency points or imprisonment not exceeding twelve years or both.",
+     "point": "Sets the penalty for activities in protected riverbank and lakeshore zones."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 55(6)",
+     "quote": "A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding thirty thousand currency points or imprisonment not exceeding twelve years or both.",
+     "point": "Sets the penalty for unapproved wetland disturbance."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Schedule 1",
+     "quote": "One currency point is equivalent to twenty thousand shillings.",
+     "point": "Fixes the currency point."
+    },
+    {
+     "sid": "UGA-P14",
+     "pinpoint": "Notes to Editors",
+     "quote": "are liable to a fine of up to UGX 600 million, imprisonment for up to 12 years, or both.",
+     "point": "NEMA states the maximum in shillings."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 157(a)",
+     "quote": "undertakes an activity which requires an environmental and social impact assessment or environmental risk assessment to be conducted before obtaining a certificate of approval",
+     "point": "Makes working without ESIA approval an offence."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 157 (penalty)",
+     "quote": "in the case of an individual, to a fine not exceeding one hundred thousand currency points or imprisonment not exceeding fifteen years or both; or",
+     "point": "Sets the individual penalty for ESIA offences."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 157 (penalty)",
+     "quote": "in the case of a body corporate, to a fine not exceeding five hundred thousand currency points.",
+     "point": "Sets the corporate penalty."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 128(1)(h)",
+     "quote": "seize any plant, equipment, substance or other thing which he or she believes has been used in the commission of a violation of this Act",
+     "point": "Inspectors may seize equipment."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 143(b)",
+     "quote": "for the forfeiture of any material or substance obtained or recovered at the site of the offence",
+     "point": "Courts may forfeit material taken from the site."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 143(c)",
+     "quote": "for the payment by that person to the Government of an amount equal to the proceeds received from the sale of the material or substance",
+     "point": "Courts may order payment of sale proceeds."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 172(1)",
+     "quote": "the Authority, authorised officer or environmental inspector may impose an administrative fine and serve a notice on that person.",
+     "point": "Allows administrative fines."
+    },
+    {
+     "sid": "UGA-P09",
+     "pinpoint": "Notice, \"Wetlands River Banks and Lake Shores\"",
+     "quote": "Destroying, damaging or disturbing a wetland in a manner that has or is likely to have an adverse effect on any plant or animal attracts a fine of up to UGX 3,000,000",
+     "point": "Sets an express penalty for wetland disturbance."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 38(1)",
+     "quote": "liable on conviction to imprisonment of not less than three months or to a fine not exceeding three million or both.",
+     "point": "Sets the Regulations' penalty."
+    }
+   ],
+   "gaps": [
+    "The express penalty regulations themselves were not read; the NEMA public notice was used."
+   ]
+  },
+  "enforcement": {
+   "status": "documented",
+   "summary": "NEMA reported 147 environmental cases in six months, 15 of them for illegal sand mining. It has charged a sand miner along the River Kiruruma (Kabale) under the ESIA offence of the Act and the riverbank permit and protection-zone rules. Multi-agency operations with the army and environmental police in the Lwera wetland and Mayuge district impounded trucks and excavators, destroyed boats used for sand mining, arrested suspects and found operators working without a valid or current ESIA certificate. Archive records add the environment minister telling Parliament that all sand mining is illegal while a presidential suspension of licences stands, High Court awards to a Lwera sand company whose permits were cancelled after a parliamentary committee directive, district bans, and repeated evictions and arrests.",
+   "provisions": [
+    {
+     "sid": "UGA-P10",
+     "pinpoint": "Press release",
+     "quote": "Illegal sand mining (15); Lake shore encroachment (1)",
+     "point": "Fifteen cases concerned illegal sand mining."
+    },
+    {
+     "sid": "UGA-P10",
+     "pinpoint": "Press release",
+     "quote": "2023 to December 31st. 2023, NEMA registered 147 cases.",
+     "point": "NEMA registered 147 cases in the half-year."
+    },
+    {
+     "sid": "UGA-P11",
+     "pinpoint": "Press release",
+     "quote": "The suspect was charged contrary to Section 157 (a) (i) of the National Environment Act,",
+     "point": "A sand miner was charged with the ESIA offence of the Act."
+    },
+    {
+     "sid": "UGA-P11",
+     "pinpoint": "Press release",
+     "quote": "Regulation 23 and 29 of the National Environment (Wetland, River banks, and Lake Shores Management) Regulations, 2000.",
+     "point": "The charge also cited the riverbank permit and protection-zone rules."
+    },
+    {
+     "sid": "UGA-P12",
+     "pinpoint": "Press release",
+     "quote": "eight (8) Sino trucks used in illegal sand transportation were impounded",
+     "point": "Trucks were impounded in Lwera."
+    },
+    {
+     "sid": "UGA-P12",
+     "pinpoint": "Press release",
+     "quote": "fifty (50) boats used in illegal sand mining were impounded and destroyed on-site. Six (6) suspects were arrested",
+     "point": "Boats were destroyed and suspects arrested."
+    },
+    {
+     "sid": "UGA-P13",
+     "pinpoint": "Press release",
+     "quote": "excavators without a valid Environmental and Social Impact Assessment certificate as required by law.",
+     "point": "Mayuge operators lacked an ESIA certificate."
+    },
+    {
+     "sid": "UGA-P13",
+     "pinpoint": "Press release",
+     "quote": "Two trucks and two excavators were impounded",
+     "point": "Equipment was impounded in Mayuge."
+    },
+    {
+     "sid": "UGA-P14",
+     "pinpoint": "Press release",
+     "quote": "The company was found operating with an expired Environmental and Social Impact Assessment certificate.",
+     "point": "A Lwera company was working on an expired certificate."
+    },
+    {
+     "sid": "UGA-P14",
+     "pinpoint": "Press release",
+     "quote": "Thirty canoes used in illegal sand mining were demobilised.",
+     "point": "Canoes used for artisanal sand mining were taken out of use."
+    }
+   ],
+   "records": [
+    "uganda:UGA-054",
+    "uganda:UGA-060",
+    "uganda:UGA-055",
+    "uganda:UGA-010",
+    "uganda:UGA-033",
+    "uganda:UGA-009",
+    "uganda:UGA-030",
+    "uganda:UGA-058",
+    "uganda:UGA-048",
+    "uganda:UGA-046",
+    "uganda:UGA-053",
+    "uganda:UGA-065",
+    "uganda:UGA-044",
+    "uganda:UGA-022",
+    "uganda:UGA-035",
+    "uganda:UGA-073"
+   ],
+   "gaps": [
+    "The High Court judgment in DMW Uganda Ltd v Attorney General and NEMA was not read (ULII answered 403); only press records are listed.",
+    "Outcomes of the prosecutions (convictions, fines) were not found in official sources."
+   ]
+  },
+  "trade_revenue": {
+   "status": "partial",
+   "summary": "The Wetlands Regulations fix application fees for wetland use permits and for permits for regulated activities on riverbanks and lakeshores, and a fee for granting a permit. Because sand is excluded from minerals, the mineral royalty system of the Mining and Minerals Act does not cover it (see legal basis); no sand royalty, export ban or export rule was found.",
+   "provisions": [
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 12(3)",
+     "quote": "The application in sub-regulation (2) shall be accompanied by the fee specified in the Fourth Schedule.",
+     "point": "Wetland permit applications carry a fee."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Fourth Schedule, item 3",
+     "quote": "Grant of a permit for use of wetland, riverbank or lakeshore",
+     "point": "Sets a fee for granting a wetland, riverbank or lakeshore permit."
+    }
+   ],
+   "gaps": [
+    "Current NEMA permit fees, district fees on sand, and any environmental levy on sand exports were not read in a primary source."
+   ]
+  },
+  "communities": {
+   "status": "partial",
+   "summary": "During an ESIA the developer must consult stakeholders, communities likely to be affected and the public, giving at least seven days' notice, holding meetings and recording comments; NEMA decides whether a public hearing is needed. Lead agencies must identify riverbanks and lakeshores that have value to local communities. Local environment committees implement wetland management in their areas. A person aggrieved by a decision under the Wetlands Regulations may appeal to NEMA's Board. No livelihood or transition measures for manual sand miners were found.",
+   "provisions": [
+    {
+     "sid": "UGA-P03",
+     "pinpoint": "Regulation 16(1)",
+     "quote": "carry out consultations with relevant stakeholders, communities likely to be affected by the project and the public.",
+     "point": "Requires consultation of affected communities."
+    },
+    {
+     "sid": "UGA-P03",
+     "pinpoint": "Regulation 16(3)(b)",
+     "quote": "give advance notice of the proposed consultation, with a minimum notice of seven days;",
+     "point": "Sets minimum notice."
+    },
+    {
+     "sid": "UGA-P03",
+     "pinpoint": "Regulation 21(4)",
+     "quote": "determine whether a public hearing is necessary.",
+     "point": "NEMA decides on public hearings."
+    },
+    {
+     "sid": "UGA-P01",
+     "pinpoint": "Section 53(2)",
+     "quote": "The relevant lead agency shall identify the riverbanks and lakeshores within its jurisdiction which are at risk from environmental degradation or which have other value to the local communities",
+     "point": "Lead agencies identify banks and shores of value to communities."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 7(2)",
+     "quote": "The local environment committee shall be the implementing organ in conserving and managing wetland resources in its area of jurisdiction.",
+     "point": "Local committees implement wetland management."
+    },
+    {
+     "sid": "UGA-P02",
+     "pinpoint": "Regulation 39(1)",
+     "quote": "A person aggrieved by a decision of the Director under these Regulations may appeal to the Board.",
+     "point": "Provides an appeal route."
+    }
+   ],
+   "gaps": [
+    "No provisions for artisanal sand miners' livelihoods or formalisation were found (the Mining and Minerals Act's artisanal rules do not apply to sand)."
+   ]
+  },
+  "alternatives": {
+   "status": "unknown",
+   "summary": "I don't know.",
+   "provisions": [],
+   "gaps": [
+    "No policy on manufactured sand, recycled aggregates or other substitutes was found or read."
+   ]
+  }
+ }
+}
