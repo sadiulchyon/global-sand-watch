@@ -218,6 +218,7 @@ function basinsHtml() {
 const SHORT_VIEW = {asia: 'S & SE Asia'};   // phone labels
 // A zoomed map view also filters the records: those filed under a basin whose registry region the view covers.
 const VIEW_REGIONS = {asia: ['South Asia', 'Southeast Asia'], africa: ['East Africa'], europe: ['Europe']};
+const REGION_VIEW = {'South Asia': 'asia', 'Southeast Asia': 'asia', Europe: 'europe'};   // world regions the map can zoom to
 function inView(records, mview) {
   const regions = VIEW_REGIONS[mview];
   if (!regions) return records;
@@ -296,7 +297,12 @@ function archivePage(params) {
       const sel = form.elements[key];
       sel.innerHTML = `<option value="">${cfg.all}</option>` + opts.map(([v, n]) => `<option value="${esc(v)}">${esc(cfg.name ? cfg.name(v) : v)} (${fmt(n)})</option>`).join('');
       sel.value = f[key];
-      sel.closest('label').classList.toggle('on', Boolean(f[key]));
+      // A zoomed map view also shows in the region menu, as its own entry, unless a single region is chosen.
+      if (key === 'region' && VIEW_REGIONS[mview] && !f.region) {
+        sel.insertAdjacentHTML('afterbegin', `<option value="view:${mview}">${esc(VIEW_NAMES.find(([v]) => v === mview)[1])} (${fmt(current.length)})</option>`);
+        sel.value = `view:${mview}`;
+      }
+      sel.closest('label').classList.toggle('on', Boolean(f[key]) || sel.value.startsWith('view:'));
     }
     for (const key of ['from', 'to']) {
       const sel = form.elements[key];
@@ -357,6 +363,13 @@ function archivePage(params) {
     if (el.id === 'sort') return;
     if (!el.name || !(el.name in f)) return;
     clearTimeout(timer);
+    if (el.name === 'region') {   // keep the map view and the region menu in step
+      if (el.value.startsWith('view:')) return;
+      f.region = el.value;
+      mview = REGION_VIEW[el.value] || (el.value ? 'world' : (VIEW_REGIONS[mview] ? 'world' : mview));
+      update();
+      return;
+    }
     timer = setTimeout(() => { f[el.name] = el.value.trim(); update(); }, el.name === 'q' ? 220 : 0);
   });
   form.addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); f.q = form.elements.q.value.trim(); update(); });
@@ -366,6 +379,7 @@ function archivePage(params) {
     if (l) { f.layer = l.dataset.layer; update(); }
     if (v) {
       mview = v.dataset.view;
+      f.region = '';   // the view stands in for the region menu
       const regions = VIEW_REGIONS[mview];   // drop a basin or country selection the new view leaves out
       if (regions && f.basin && !regions.includes(state.basinById[f.basin]?.region)) f.basin = '';
       if (regions && f.country && !inView(state.records, mview).some(r => r.countries.includes(f.country))) f.country = '';
