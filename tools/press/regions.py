@@ -24,6 +24,17 @@ NG_STATES = ['Abia', 'Adamawa', 'Akwa Ibom', 'Anambra', 'Bauchi', 'Bayelsa', 'Be
 # id, name, short, region, countries, pin [lon, lat], note.
 # Listing a basin that the research layer already defines replaces its name, pin and note.
 BASINS = [
+ ("dk-baltic", "Denmark: Baltic Sea and island coasts", "Danish Baltic", "Europe", ["Denmark"], [12.57, 55.14], "Aggregate extraction on Danish Baltic coasts and in Baltic waters."),
+ ("si-adriatic", "Slovenia: Adriatic drainage", "Slovenian Adriatic", "Europe", ["Slovenia"], [13.74, 46.13], "Soča, Tolminka, Bača and other Adriatic drainages."),
+ ("lv-rivers", "Latvia: rivers and Baltic coast", "Latvia", "Europe", ["Latvia"], [24.65, 56.9], "Inland waters and coastal extraction in the Gulf of Riga and Baltic Sea."),
+ ("lt-rivers", "Lithuania: rivers and Baltic coast", "Lithuania", "Europe", ["Lithuania"], [23.95, 55.21], "Inland rivers and coastal and marine aggregate extraction."),
+ ("se-baltic", "Sweden: Baltic Sea coast", "Swedish Baltic", "Europe", ["Sweden"], [17.23, 57.57], "Marine aggregate extraction in Swedish Baltic waters."),
+ ("se-rivers", "Sweden: inland waters and other waters", "Sweden", "Europe", ["Sweden"], [15.45, 60.30], "Inland rivers and national records on fluvial and marine aggregate extraction."),
+ ("ch-rivers", "Switzerland: rivers and lakes", "Swiss rivers", "Europe", ["Switzerland"], [8.25, 46.8], "Alpine rivers and lakes outside named basin tags and federal policy."),
+ ("cz-rivers", "Czechia: rivers and floodplains", "Czech rivers", "Europe", ["Czechia"], [15.3, 49.8], "Floodplain aggregate operations in Czechia, including the Elbe and Morava systems."),
+ ("md-rivers", "Moldova: Dniester and other rivers", "Moldovan rivers", "Europe", ["Moldova"], [28.9, 47.04], "Dniester, Prut and other Moldovan waterways and floodplains."),
+ ("stp-coast", "São Tomé and Príncipe: rivers and coasts", "São Tomé and Príncipe", "West & Central Africa", ["São Tomé and Príncipe"], [6.64, 0.32], "Beach, coastal and river aggregate extraction in the Gulf of Guinea islands."),
+ ("ie-rivers", "Ireland: rivers and coastal waters", "Ireland", "Europe", ["Ireland"], [-8.0, 53.3], "Inland extraction, coastal sand borrow and island-wide or national reporting in Ireland."),
  ('in-western-ghats', 'India: west-flowing rivers of the Western Ghats', 'Western Ghats', 'South Asia', ['India'], [75.9, 11.6], 'Short west-flowing rivers of Kerala, coastal Karnataka, Goa and the Konkan coast of Maharashtra, with their estuaries, creeks and backwaters.'),
  ('in-godavari-krishna', 'India: Godavari, Krishna and rivers of Andhra Pradesh and Telangana', 'Godavari & Krishna', 'South Asia', ['India'], [79.6, 17.3], 'Godavari, Krishna, Tungabhadra, Bhima and Penna, across Telangana, Andhra Pradesh, inland Maharashtra and northern Karnataka.'),
  ('in-cauvery-south', 'India: Cauvery and Tamil Nadu rivers', 'Cauvery & Tamil Nadu', 'South Asia', ['India'], [78.7, 11.0], 'Cauvery (Kaveri) and Kollidam, Palar, Thenpennai, Vaigai and Thamirabarani, in Tamil Nadu, Puducherry and southern Karnataka.'),
@@ -560,5 +571,17 @@ REGIONS = {
  'comoros': region('Comoros', 'COM', 'East Africa', ['wio-islands'], 'wio-islands', 'island', [], languages=['French'], sources=['Al-Watwan', 'La Gazette des Comores', 'Comores Infos'], terms={'French': ['extraction de sable plage Comores']}),
  'mauritius': region('Mauritius', 'MUS', 'East Africa', ['wio-islands'], 'wio-islands', 'district', [], languages=['English', 'French'], sources=['lexpress.mu', 'Le Mauricien', 'Defimedia', 'News Moris'], terms={'French': ['extraction de sable lagon Maurice']}),
  'seychelles': region('Seychelles', 'SYC', 'East Africa', ['wio-islands'], 'wio-islands', 'district', [], languages=['English', 'French'], sources=['Seychelles Nation', 'Seychelles News Agency', 'Today in Seychelles'], terms={'English': ['sand mining Seychelles beach']}),
+ 'denmark': region('Denmark', 'DNK', 'Europe', ['north-sea', 'dk-baltic'], 'north-sea', 'region', [], rule='North Sea projects use north-sea and Baltic projects use dk-baltic.', languages=['Danish', 'English'], sources=['Miljøstyrelsen'], terms={'Danish': ['råstofindvinding sand grus', 'indvindingstilladelse havet']}),
+ 'ireland': region('Ireland', 'IRL', 'Europe', ['ie-rivers'], 'ie-rivers', 'county', [], rule='Irish rivers, coasts and national sources use ie-rivers.', languages=['English', 'Irish'], sources=['Government of Ireland'], terms={'English': ['marine aggregate extraction', 'river gravel extraction', 'coastal sand borrow']}),
+ 'sao-tome-and-principe': region('São Tomé and Príncipe', 'STP', 'West & Central Africa', ['stp-coast'], 'stp-coast', 'district', [], languages=['Portuguese'], sources=['Gleba TV'], terms={'Portuguese': ['extração de areia São Tomé', 'apanha de areia praia']}),
+ 'sweden': region('Sweden', 'SWE', 'Europe', ['north-sea', 'se-baltic', 'se-rivers'], 'se-rivers', 'county', [], languages=['Swedish', 'English'], sources=['Geological Survey of Sweden'], terms={'Swedish': ['marin sandutvinning', 'sand och grus täkt älv']}),
+ 'switzerland': region('Switzerland', 'CHE', 'Europe', ['nw-europe', 'rhone', 'ch-rivers'], 'ch-rivers', 'canton', [], languages=['French', 'German', 'Italian'], sources=['Federal Office for the Environment', 'Cantonal authorities'], terms={'French': ['extraction graviers rivière'], 'German': ['Kiesentnahme Fluss']}),
+ 'austria': region('Austria', 'AUT', 'Europe', ['danube'], 'danube', 'state', [], languages=['German'], sources=['State authorities'], terms={'German': ['Kiesentnahme Donau', 'Schotterabbau Auwald']}),
+ 'czechia': region('Czechia', 'CZE', 'Europe', ['cz-rivers', 'danube'], 'cz-rivers', 'region', [], languages=['Czech'], sources=['Czech Ministry of the Environment'], terms={'Czech': ['těžba štěrkopísku niva', 'těžba písku Labe']}),
+ 'moldova': region('Moldova', 'MDA', 'Europe', ['md-rivers'], 'md-rivers', 'district', [], languages=['Romanian'], sources=['Prosecutor General of Moldova'], terms={'Romanian': ['extragerea nisipului Nistru', 'extragerea pietrișului Prut']}),
+ 'latvia': region('Latvia', 'LVA', 'Europe', ['lv-rivers'], 'lv-rivers', 'municipality', [], languages=['Latvian'], sources=['State Environmental Service'], terms={'Latvian': ['smilšu ieguve jūrā', 'smilšu izņemšana upē']}),
+ 'lithuania': region('Lithuania', 'LTU', 'Europe', ['lt-rivers'], 'lt-rivers', 'municipality', [], languages=['Lithuanian'], sources=['Ministry of Environment', 'Delfi'], terms={'Lithuanian': ['smėlio gavyba jūroje', 'žvyro gavyba upėje']}),
+ 'slovenia': region('Slovenia', 'SVN', 'Europe', ['danube', 'si-adriatic'], 'danube', 'municipality', [], languages=['Slovenian'], sources=['Government of Slovenia'], terms={'Slovenian': ['odvzem proda Sava', 'koncesija pridobivanje proda Soča']}),
+ 'slovakia': region('Slovakia', 'SVK', 'Europe', ['danube'], 'danube', 'region', [], rule='Slovak Danube tributaries and associated floodplain extraction go to danube.', languages=['Slovak'], sources=['SITA'], terms={'Slovak': ['ťažba štrku Váh', 'ťažba piesku Dunaj']}),
 }
 BY_COUNTRY = {r['name']: k for k, r in REGIONS.items()}

@@ -1,0 +1,123 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-08",
+ "watch": "sao-tome-and-principe",
+ "records": [
+  {
+   "id": "STP-001",
+   "title": "Três ministros cerraram punho com areia",
+   "titleEn": "São Tomé and Príncipe ministers suspend sand permits and step up coastal patrols",
+   "publisher": "Téla Nón",
+   "authors": "Téla Nón",
+   "category": "News",
+   "date": "2017-01-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30 de Janeiro de 2017",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "basins": [
+    "stp-coast"
+   ],
+   "counties": [],
+   "location": "Praia Nazaré and Praia Lagarto, São Tomé",
+   "rivers": [
+    "Gulf of Guinea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Aggregate extraction",
+    "Local reporting",
+    "Beach"
+   ],
+   "summary": "Téla Nón reported that ministers signed a joint order prohibiting extraction and sale of sand and suspending extraction and transport authorizations. The article links the order to activity near Praia Nazaré and Praia Lagarto and describes an instruction for coast guard inspections. It also reports a limited possibility of exceptions for projects judged to be in the public interest. The report covers the case as it stood at the time of publication.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account of the project, decision or reported event. English headline and summary are machine-assisted translations.",
+   "url": "https://www.telanon.info/politica/2017/01/30/23678/tres-ministros-cerraram-punho-com-areia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "STP-002",
+   "title": "Extração ilegal de areia ameaça zona costeira e leva Governo a denunciar possível crime ambiental",
+   "titleEn": "São Tomé environment minister reports possible offence over coastal sand removal",
+   "publisher": "Gleba TV",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 07 Dec 2026",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "basins": [
+    "stp-coast"
+   ],
+   "counties": [],
+   "location": "Praia Emília, São Tomé",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Regulatory oversight",
+    "Local reporting"
+   ],
+   "summary": "São Tomé’s environment minister visited a coastal sand extraction site near Praia Emília and said competent authorities had not authorised the work. She described it as a possible environmental offence and announced a referral to the public prosecutor. The minister said the state-owned site was involved in a concession process and raised concerns about nearby infrastructure. The available account reports the allegations at the time of inspection.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://glebatv.st/todas-noticias/extracao-ilegal-de-areia-ameaca-zona-costeira-e-leva-governo-a-denunciar-possivel-crime-ambiental",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Téla Nón",
+   "url": "https://www.telanon.info/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gleba TV",
+   "url": "https://glebatv.st/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-08-1",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/sao-tome-and-principe/collection-runs/seed-2026-12-08-1-africa-europe.json"
+  }
+ ]
+}

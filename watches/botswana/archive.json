@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "botswana",
  "records": [
   {
@@ -806,6 +806,87 @@
     "In the district, he said there were about five licensed companies"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BWA-018",
+   "title": "Kgosi Joel calls for stiffer penalties for illegal sand mining",
+   "titleEn": "Mandunyane leader calls for stronger penalties over river sand extraction",
+   "publisher": "Mmegi",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-05-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Friday May 26, 2017",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Botswana"
+   ],
+   "basins": [
+    "bw-other"
+   ],
+   "counties": [],
+   "location": "Mandunyane",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Aggregate extraction",
+    "Local reporting",
+    "River"
+   ],
+   "summary": "Mmegi reported that a traditional leader in Mandunyane called for tougher penalties for unauthorized sand mining, saying existing fines did not discourage repeat offenders. He attributed degradation of local rivers to the practice, and the article reported that confiscated sand had been stored at the kgotla. The report also describes local views about incomes from selling sand. The report covers the case as it stood at the time of publication.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account of the project, decision or reported event.",
+   "url": "https://www.mmegi.bw/ampArticle/97191",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "BWA-019",
+   "title": "Identification and assessment of Industrial minerals",
+   "titleEn": "Geoscience institute identifies alternatives to Botswana’s river sand",
+   "publisher": "Botswana Geoscience Institute",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Botswana"
+   ],
+   "basins": [
+    "bw-other"
+   ],
+   "counties": [],
+   "location": "Greater Gaborone; Serowe–Palapye; Mahalapye; Francistown",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River sand depletion",
+    "Manufactured sand",
+    "Aggregate supply",
+    "Geological survey"
+   ],
+   "summary": "The Botswana Geoscience Institute describes a project to identify source rock for manufactured sand in response to pressure on river sand supplies. It says infrastructure demand has driven extraction from rivers, while low flows have limited replenishment in recent years. The institute assessed candidate rocks around Greater Gaborone and several other areas and identified quarries with potential to supply manufactured sand. It presents development of those sources as a way to reduce dependence on river deposits.",
+   "hasLocalSummary": false,
+   "limitations": "The programme description gives work milestones and anticipated benefits. It does not report how much river extraction was avoided.",
+   "url": "https://www.bgi.org.bw/identification-and-assessment-industrial-minerals",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -908,9 +989,37 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Mmegi",
+   "url": "https://www.mmegi.bw/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Botswana Geoscience Institute",
+   "url": "https://www.bgi.org.bw/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-4",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/botswana/collection-runs/seed-2026-12-08-4-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

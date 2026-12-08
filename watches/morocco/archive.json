@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "morocco",
  "records": [
   {
@@ -3173,6 +3173,90 @@
     "بعد الإفراج عنه مقابل كفالة بمبلغ 25 ألف درهم."
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "MAR-066",
+   "title": "Le pillage de sable détruit les plages de Safi",
+   "titleEn": "Moroccan report describes sand removal on the Safi coast",
+   "publisher": "Le Matin.ma",
+   "authors": "LE MATIN",
+   "category": "News",
+   "date": "2006-10-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2006-10-16",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Morocco"
+   ],
+   "basins": [
+    "ma-rivers"
+   ],
+   "counties": [],
+   "location": "Safi coast",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Regulatory oversight",
+    "Environmental impacts"
+   ],
+   "summary": "Le Matin reported that repeated sand theft was affecting beaches along the Safi coast. The newspaper described the situation as widespread across the area and presented removal as a threat to the physical condition of the beaches. The report documents local concern about unauthorised extraction from shoreline deposits and places it alongside the continuing problem of damage to the region’s coastal resources.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://lematin.ma/journal/2006/Enquete_Le-pillage-de-sable-detruit-les-plages-de-Safi/70299.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "MAR-067",
+   "title": "Le pillage du sable fait rage",
+   "titleEn": "Report documents unregulated extraction along Morocco’s Doukkala coast",
+   "publisher": "Le Matin.ma",
+   "authors": "LE MATIN",
+   "category": "News",
+   "date": "2007-06-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2007-06-17",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Morocco"
+   ],
+   "basins": [
+    "ma-rivers"
+   ],
+   "counties": [],
+   "location": "Doukkala coast",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Regulatory oversight",
+    "Local reporting"
+   ],
+   "summary": "Le Matin reported that informal sand extraction had become widespread on the Doukkala coast. It linked demand for building materials to activity along stretches of a shoreline also used for farming and tourism. The report describes concerns over weak control of removal and the resulting pressure on beaches. It documents a regional example of how aggregate demand affected the management of coastal deposits.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://lematin.ma/journal/2006/El-jadida_Le-pillage-du-sable-fait-rage/6406.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3395,9 +3479,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Le Matin.ma",
+   "url": "https://lematin.ma/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-6",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/morocco/collection-runs/seed-2026-12-08-6-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-5",
    "date": "2026-12-06",

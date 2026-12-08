@@ -1231,6 +1231,7 @@
       ],
       "defaultBasin": "fr-other",
       "languages": [
+        "English",
         "French"
       ],
       "archiveUrl": null,
@@ -1258,7 +1259,8 @@
       "defaultBasin": "nw-europe",
       "languages": [
         "English",
-        "Dutch"
+        "Dutch",
+        "French"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -1279,7 +1281,8 @@
         "Netherlands"
       ],
       "basins": [
-        "nw-europe"
+        "nw-europe",
+        "north-sea"
       ],
       "defaultBasin": "nw-europe",
       "languages": [
@@ -2922,7 +2925,8 @@
       ],
       "defaultBasin": "wio-islands",
       "languages": [
-        "English"
+        "English",
+        "French"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -3094,7 +3098,8 @@
         "Bosnia and Herzegovina"
       ],
       "basins": [
-        "danube"
+        "danube",
+        "ba-adriatic"
       ],
       "defaultBasin": "danube",
       "languages": [
@@ -3230,6 +3235,8 @@
       ],
       "defaultBasin": "de-other",
       "languages": [
+        "English",
+        "Dutch",
         "German"
       ],
       "archiveUrl": null,
@@ -3743,6 +3750,364 @@
       "hosted": true,
       "archivePath": "watches/qatar/archive.json",
       "region": "West Asia"
+    },
+    {
+      "id": "austria",
+      "name": "Austria",
+      "prefix": "AUT",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Austria"
+      ],
+      "basins": [
+        "danube"
+      ],
+      "defaultBasin": "danube",
+      "languages": [
+        "German"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/austria/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/austria/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "comoros",
+      "name": "Comoros",
+      "prefix": "COM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Comoros"
+      ],
+      "basins": [
+        "wio-islands"
+      ],
+      "defaultBasin": "wio-islands",
+      "languages": [
+        "French"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/comoros/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/comoros/archive.json",
+      "region": "East Africa"
+    },
+    {
+      "id": "czechia",
+      "name": "Czechia",
+      "prefix": "CZE",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Czechia"
+      ],
+      "basins": [
+        "cz-rivers",
+        "danube"
+      ],
+      "defaultBasin": "cz-rivers",
+      "languages": [
+        "Czech"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/czechia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/czechia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "eswatini",
+      "name": "Eswatini",
+      "prefix": "SWZ",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "eSwatini"
+      ],
+      "basins": [
+        "sz-rivers"
+      ],
+      "defaultBasin": "sz-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/eswatini/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/eswatini/archive.json",
+      "region": "Southern Africa"
+    },
+    {
+      "id": "denmark",
+      "name": "Denmark",
+      "prefix": "DNK",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Denmark"
+      ],
+      "basins": [
+        "north-sea",
+        "dk-baltic"
+      ],
+      "defaultBasin": "north-sea",
+      "languages": [
+        "Danish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/denmark/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/denmark/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "sao-tome-and-principe",
+      "name": "São Tomé and Príncipe",
+      "prefix": "STP",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "São Tomé and Príncipe"
+      ],
+      "basins": [
+        "stp-coast"
+      ],
+      "defaultBasin": "stp-coast",
+      "languages": [
+        "Portuguese"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/sao-tome-and-principe/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/sao-tome-and-principe/archive.json",
+      "region": "West & Central Africa"
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "prefix": "IRL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Ireland"
+      ],
+      "basins": [
+        "ie-rivers"
+      ],
+      "defaultBasin": "ie-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/ireland/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/ireland/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "latvia",
+      "name": "Latvia",
+      "prefix": "LVA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Latvia"
+      ],
+      "basins": [
+        "lv-rivers"
+      ],
+      "defaultBasin": "lv-rivers",
+      "languages": [
+        "Latvian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/latvia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/latvia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "lithuania",
+      "name": "Lithuania",
+      "prefix": "LTU",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Lithuania"
+      ],
+      "basins": [
+        "lt-rivers"
+      ],
+      "defaultBasin": "lt-rivers",
+      "languages": [
+        "Lithuanian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/lithuania/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/lithuania/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "moldova",
+      "name": "Moldova",
+      "prefix": "MDA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Moldova"
+      ],
+      "basins": [
+        "md-rivers"
+      ],
+      "defaultBasin": "md-rivers",
+      "languages": [
+        "English",
+        "Romanian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/moldova/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/moldova/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "slovakia",
+      "name": "Slovakia",
+      "prefix": "SVK",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Slovakia"
+      ],
+      "basins": [
+        "danube"
+      ],
+      "defaultBasin": "danube",
+      "languages": [
+        "Slovak"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/slovakia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/slovakia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "slovenia",
+      "name": "Slovenia",
+      "prefix": "SVN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Slovenia"
+      ],
+      "basins": [
+        "danube",
+        "si-adriatic"
+      ],
+      "defaultBasin": "danube",
+      "languages": [
+        "Slovenian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/slovenia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/slovenia/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "sweden",
+      "name": "Sweden",
+      "prefix": "SWE",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Sweden"
+      ],
+      "basins": [
+        "se-baltic",
+        "se-rivers"
+      ],
+      "defaultBasin": "se-rivers",
+      "languages": [
+        "Swedish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/sweden/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/sweden/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "switzerland",
+      "name": "Switzerland",
+      "prefix": "CHE",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Switzerland"
+      ],
+      "basins": [
+        "nw-europe",
+        "ch-rivers"
+      ],
+      "defaultBasin": "ch-rivers",
+      "languages": [
+        "English",
+        "French",
+        "German"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/switzerland/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/switzerland/archive.json",
+      "region": "Europe"
     },
     {
       "id": "literature",
@@ -5223,7 +5588,9 @@
         "United Kingdom",
         "France",
         "Belgium",
-        "Germany"
+        "Germany",
+        "Denmark",
+        "Netherlands"
       ],
       "pin": [
         2.6,
@@ -6116,7 +6483,8 @@
       ],
       "covered": [
         "Mauritius",
-        "Seychelles"
+        "Seychelles",
+        "Comoros"
       ],
       "pin": [
         55.5,
@@ -6477,6 +6845,227 @@
       "note": "Sand taken from beaches, wadis and rivers (Orontes, Litani, Jordan) and sand quarries."
     },
     {
+      "id": "cz-rivers",
+      "name": "Czechia: rivers and floodplains",
+      "short": "Czech rivers",
+      "region": "Europe",
+      "countries": [
+        "Czechia"
+      ],
+      "covered": [
+        "Czechia"
+      ],
+      "pin": [
+        15.3,
+        49.8
+      ],
+      "note": "Floodplain aggregate operations in Czechia, including the Elbe and Morava systems."
+    },
+    {
+      "id": "sz-rivers",
+      "name": "Eswatini rivers",
+      "short": "Eswatini",
+      "region": "Southern Africa",
+      "countries": [
+        "eSwatini"
+      ],
+      "covered": [
+        "eSwatini"
+      ],
+      "pin": [
+        31.5,
+        -26.5
+      ],
+      "note": "Sand mining on the Usuthu, Mbuluzi, Lusushwana and other rivers."
+    },
+    {
+      "id": "dk-baltic",
+      "name": "Denmark: Baltic Sea and island coasts",
+      "short": "Danish Baltic",
+      "region": "Europe",
+      "countries": [
+        "Denmark"
+      ],
+      "covered": [
+        "Denmark"
+      ],
+      "pin": [
+        12.57,
+        55.14
+      ],
+      "note": "Aggregate extraction on Danish Baltic coasts and in Baltic waters."
+    },
+    {
+      "id": "stp-coast",
+      "name": "São Tomé and Príncipe: rivers and coasts",
+      "short": "São Tomé and Príncipe",
+      "region": "West & Central Africa",
+      "countries": [
+        "São Tomé and Príncipe"
+      ],
+      "covered": [
+        "São Tomé and Príncipe"
+      ],
+      "pin": [
+        6.64,
+        0.32
+      ],
+      "note": "Beach, coastal and river aggregate extraction in the Gulf of Guinea islands."
+    },
+    {
+      "id": "ie-rivers",
+      "name": "Ireland: rivers and coastal waters",
+      "short": "Ireland",
+      "region": "Europe",
+      "countries": [
+        "Ireland"
+      ],
+      "covered": [
+        "Ireland"
+      ],
+      "pin": [
+        -8.0,
+        53.3
+      ],
+      "note": "Inland extraction, coastal sand borrow and island-wide or national reporting in Ireland."
+    },
+    {
+      "id": "lv-rivers",
+      "name": "Latvia: rivers and Baltic coast",
+      "short": "Latvia",
+      "region": "Europe",
+      "countries": [
+        "Latvia"
+      ],
+      "covered": [
+        "Latvia"
+      ],
+      "pin": [
+        24.65,
+        56.9
+      ],
+      "note": "Inland waters and coastal extraction in the Gulf of Riga and Baltic Sea."
+    },
+    {
+      "id": "lt-rivers",
+      "name": "Lithuania: rivers and Baltic coast",
+      "short": "Lithuania",
+      "region": "Europe",
+      "countries": [
+        "Lithuania"
+      ],
+      "covered": [
+        "Lithuania"
+      ],
+      "pin": [
+        23.95,
+        55.21
+      ],
+      "note": "Inland rivers and coastal and marine aggregate extraction."
+    },
+    {
+      "id": "md-rivers",
+      "name": "Moldova: Dniester and other rivers",
+      "short": "Moldovan rivers",
+      "region": "Europe",
+      "countries": [
+        "Moldova"
+      ],
+      "covered": [
+        "Moldova"
+      ],
+      "pin": [
+        28.9,
+        47.04
+      ],
+      "note": "Dniester, Prut and other Moldovan waterways and floodplains."
+    },
+    {
+      "id": "si-adriatic",
+      "name": "Slovenia: Adriatic drainage",
+      "short": "Slovenian Adriatic",
+      "region": "Europe",
+      "countries": [
+        "Slovenia"
+      ],
+      "covered": [
+        "Slovenia"
+      ],
+      "pin": [
+        13.74,
+        46.13
+      ],
+      "note": "Soča, Tolminka, Bača and other Adriatic drainages."
+    },
+    {
+      "id": "se-baltic",
+      "name": "Sweden: Baltic Sea coast",
+      "short": "Swedish Baltic",
+      "region": "Europe",
+      "countries": [
+        "Sweden"
+      ],
+      "covered": [
+        "Sweden"
+      ],
+      "pin": [
+        17.23,
+        57.57
+      ],
+      "note": "Marine aggregate extraction in Swedish Baltic waters."
+    },
+    {
+      "id": "se-rivers",
+      "name": "Sweden: inland waters and other waters",
+      "short": "Sweden",
+      "region": "Europe",
+      "countries": [
+        "Sweden"
+      ],
+      "covered": [
+        "Sweden"
+      ],
+      "pin": [
+        15.45,
+        60.3
+      ],
+      "note": "Inland rivers and national records on fluvial and marine aggregate extraction."
+    },
+    {
+      "id": "ch-rivers",
+      "name": "Switzerland: rivers and lakes",
+      "short": "Swiss rivers",
+      "region": "Europe",
+      "countries": [
+        "Switzerland"
+      ],
+      "covered": [
+        "Switzerland"
+      ],
+      "pin": [
+        8.25,
+        46.8
+      ],
+      "note": "Alpine rivers and lakes outside named basin tags and federal policy."
+    },
+    {
+      "id": "ba-adriatic",
+      "name": "Bosnia and Herzegovina: Neretva and Adriatic rivers",
+      "short": "Neretva",
+      "region": "Europe",
+      "countries": [
+        "Bosnia and Herzegovina"
+      ],
+      "covered": [
+        "Bosnia and Herzegovina"
+      ],
+      "pin": [
+        17.8,
+        43.3
+      ],
+      "note": "The Neretva, Trebišnjica and other rivers draining to the Adriatic."
+    },
+    {
       "id": "kh-coastal",
       "name": "Cambodia: Koh Kong coastal estuaries",
       "short": "Koh Kong",
@@ -6673,7 +7262,9 @@
         "Republic of Serbia",
         "Croatia",
         "Germany",
-        "Bulgaria"
+        "Bulgaria",
+        "Austria",
+        "Slovakia"
       ],
       "pin": [
         21.2,

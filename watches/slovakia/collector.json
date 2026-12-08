@@ -1,0 +1,50 @@
+{
+  "watch": "slovakia",
+  "country": "Slovakia",
+  "idPrefix": "SVK",
+  "label": "Slovakia",
+  "basins": [
+    {
+      "id": "danube",
+      "name": "Danube"
+    }
+  ],
+  "counties": [
+    "Bratislava Region",
+    "Prešov Region",
+    "Žilina Region"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Chotčianka",
+    "Danube",
+    "Ondava",
+    "Topľa",
+    "Váh"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Slovakia sand mining",
+    "illegal sand mining Slovakia river",
+    "ťažba štrku Váh",
+    "ťažba piesku Dunaj"
+  ],
+  "historicalSearches": [
+    "Slovakia sand mining river",
+    "ťažba štrku Váh"
+  ],
+  "focusedSearches": [
+    "Danube sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|ťažba",
+  "scope": "Only include sources substantively about sand and gravel extraction in Slovakia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "Slovak Danube tributaries and associated floodplain extraction go to danube.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "danube"
+}

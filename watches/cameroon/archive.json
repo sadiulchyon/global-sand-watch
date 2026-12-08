@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "cameroon",
  "records": [
   {
@@ -1322,6 +1322,48 @@
     "Mais par semaine tu peux avoir même 70000 FCFA quand il y’a les clients. Après avoir creusé cent vingt brouettes"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "CMR-028",
+   "title": "Upper Sanaga: Communities lament Lom Pangar Dam eroding livelihoods.",
+   "titleEn": "Downstream communities report changes to sand extraction after Lom Pangar dam",
+   "publisher": "Upper Sanaga: Communities lament Lom Pangar Dam eroding livelihoods",
+   "authors": "Not stated",
+   "category": "News",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Cameroon"
+   ],
+   "basins": [
+    "cm-rivers"
+   ],
+   "counties": [],
+   "location": "Upper Sanaga, Centre Region",
+   "rivers": [
+    "Sanaga"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Regulatory oversight",
+    "Local reporting"
+   ],
+   "summary": "People living downstream of the Lom Pangar Dam reported changes in access to resources along the Sanaga River. The newspaper interviewed sand extractors alongside fishers, farmers and civic representatives about how the dam influenced work and river conditions. The article identifies a series of affected communities in the Upper Sanaga and records sand extraction as a livelihood connected to sediment and flows downstream of the project.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://theguardianpostcameroon.com/post/8020/fr/homeupper-sanaga-communities-lament-lom-pangar-dam-eroding",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1474,9 +1516,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Upper Sanaga: Communities lament Lom Pangar Dam eroding livelihoods",
+   "url": "https://theguardianpostcameroon.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-4",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/cameroon/collection-runs/seed-2026-12-08-4-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

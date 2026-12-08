@@ -1,0 +1,44 @@
+{
+  "watch": "lithuania",
+  "country": "Lithuania",
+  "idPrefix": "LTU",
+  "label": "Lithuania",
+  "basins": [
+    {
+      "id": "lt-rivers",
+      "name": "Lithuania: rivers and Baltic coast"
+    }
+  ],
+  "counties": [
+    "Klaipėda County"
+  ],
+  "adminLabel": "municipality",
+  "rivers": [
+    "Baltic Sea"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Lithuania sand mining",
+    "illegal sand mining Lithuania river",
+    "smėlio gavyba jūroje",
+    "žvyro gavyba upėje"
+  ],
+  "historicalSearches": [
+    "Lithuania sand mining river",
+    "smėlio gavyba jūroje"
+  ],
+  "focusedSearches": [
+    "Lithuania: rivers and Baltic coast sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|smėlio|žvyro",
+  "scope": "Only include sources substantively about sand and gravel extraction in Lithuania. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under lt-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "lt-rivers"
+}

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "lesotho",
  "records": [
   {
@@ -45,6 +45,49 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "not stated"
+  },
+  {
+   "id": "LSO-002",
+   "title": "The Hidden Environment Toll of Sand Mining on Mohokare",
+   "titleEn": "The Hidden Environment Toll of Sand Mining on Mohokare",
+   "publisher": "Uncensored News",
+   "authors": "Pascalinah Kabi",
+   "category": "Context",
+   "date": "2023-10-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: October 27, 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Lesotho"
+   ],
+   "basins": [
+    "ls-rivers"
+   ],
+   "counties": [],
+   "location": "Mohokare River",
+   "rivers": [
+    "Mohokare River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Artisanal extraction",
+    "Construction aggregate",
+    "Livelihoods",
+    "River impacts"
+   ],
+   "summary": "Uncensored News profiled people who take coarse and fine construction sand from the Mohokare River. One miner described collecting sand by hand and selling it by the load, with activity stopping when the river runs too high. A Department of Water Affairs hydrobiologist told the reporter that river sand is valued by builders for its cleanliness and warned that extraction damages river ecosystems. The feature presents the trade as a source of income for workers as well as an environmental management problem.",
+   "hasLocalSummary": false,
+   "limitations": "The report presents interviews and local observations. It does not measure extraction across the river.",
+   "url": "https://www.uncensored.org.za/the-hidden-environmental-toll-of-sand-mining-on-mohokare/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -57,9 +100,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Uncensored News",
+   "url": "https://www.uncensored.org.za/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-2",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/lesotho/collection-runs/seed-2026-12-08-2-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

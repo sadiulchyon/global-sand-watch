@@ -1,0 +1,85 @@
+{
+  "watch": "czechia",
+  "country": "Czechia",
+  "idPrefix": "CZE",
+  "label": "Czechia",
+  "basins": [
+    {
+      "id": "cz-rivers",
+      "name": "Czechia: rivers and floodplains"
+    },
+    {
+      "id": "danube",
+      "name": "Danube"
+    }
+  ],
+  "counties": [
+    "Central Bohemian Region",
+    "Olomouc Region",
+    "Pardubice Region",
+    "South Moravian Region",
+    "Zlín Region",
+    "Ústí nad Labem Region"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Bakovský stream",
+    "Berounka",
+    "Bečva",
+    "Bystřice",
+    "Březový stream",
+    "Dyje",
+    "Elbe",
+    "Elbe mill channel",
+    "Jihlava",
+    "Jizera",
+    "Labe",
+    "Lomnice",
+    "Loučka",
+    "Lužnice",
+    "Malá Bečva",
+    "Morava",
+    "Morávka",
+    "Moštěnka",
+    "Ohře",
+    "Oskava",
+    "Otava",
+    "Ploučnice",
+    "Skašov Lake",
+    "Svratka",
+    "Tichá Orlice",
+    "Tisý stream",
+    "Třesický stream",
+    "Vltava",
+    "Úhlava",
+    "Čepel",
+    "Černavka",
+    "Řasnice"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Czechia sand mining",
+    "illegal sand mining Czechia river",
+    "těžba štěrkopísku niva",
+    "těžba písku Labe"
+  ],
+  "historicalSearches": [
+    "Czechia sand mining river",
+    "těžba štěrkopísku niva"
+  ],
+  "focusedSearches": [
+    "Czechia: rivers and floodplains sand mining",
+    "Danube sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|těžba",
+  "scope": "Only include sources substantively about sand and gravel extraction in Czechia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under cz-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "cz-rivers"
+}

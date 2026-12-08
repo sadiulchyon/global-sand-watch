@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "djibouti",
  "records": [
   {
@@ -102,6 +102,103 @@
     "Commission Technique du mercredi 19 janvier 2000"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "DJI-003",
+   "title": "Décision n° 50/CD définissant les sites autorisés pour l’extraction des matériaux dans le District de Djibouti.",
+   "titleEn": "Djibouti authorises limited sand extraction at Oued Wéa",
+   "publisher": "Journal Officiel de Djibouti",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2000-01-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12/01/2000",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Djibouti"
+   ],
+   "basins": [
+    "horn-africa"
+   ],
+   "counties": [
+    "Djibouti"
+   ],
+   "location": "Aad; Chebelley",
+   "rivers": [
+    "Oued Wéa"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Authorised sites",
+    "Manual extraction",
+    "Construction fill",
+    "Enforcement"
+   ],
+   "summary": "The official gazette published a decision specifying where fill and fine sand could be removed in the District of Djibouti. It authorised manual extraction of fine sand at Aad on Oued Wéa, with private truck operators expressly mentioned. It designated a separate location for fill in the Chebelley sector. The decision linked any breach to sanctions under an earlier order restricting extraction and reflects how the district divided sand supply and other fill between approved sites.",
+   "hasLocalSummary": false,
+   "limitations": "The decision is historical. It does not show how much sand was taken or how the restrictions were enforced. English headline and summary are machine-assisted translations.",
+   "url": "https://www.journalofficiel.dj/arabe/texte-juridique/decision-n50-cd-definissant-les-sites-autorises-pour-lextraction-des-materiaux-dans-le-district-de-djibouti/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "DJI-004",
+   "title": "Arrêté n° 2015-121/PR/MAEPERH portant interdiction d’extraction des matériaux dans les zones de captages de la Nappe de Djibouti.",
+   "titleEn": "Djibouti prohibits extracting sand from wadis in its aquifer catchment",
+   "publisher": "Journal Officiel de Djibouti",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2015-02-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15/02/2015",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Djibouti"
+   ],
+   "basins": [
+    "horn-africa"
+   ],
+   "counties": [
+    "Djibouti"
+   ],
+   "location": "Djibouti aquifer catchment; Barislé",
+   "rivers": [
+    "Oued Ambouli",
+    "Oued Douda weyn",
+    "Oued Douda yar",
+    "Oued Damerjog",
+    "Oued Deidei-atar",
+    "Oued Wéa",
+    "Oued Bouleh"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Extraction ban",
+    "Aquifer protection",
+    "Authorised sites",
+    "Penalties"
+   ],
+   "summary": "The Djibouti government ordered quarries in the Djibouti aquifer catchment to close and barred sand, fill and other alluvium extraction from named wadis and nearby land. The order cited deterioration of the aquifer attributed to disorderly extraction by private operators. It designated alternative extraction areas near Oued Bouleh and in the Djiboutian part of Barislé. The gazette sets out fines and vehicle immobilisation as possible penalties and replaces an earlier order governing extraction in the district.",
+   "hasLocalSummary": false,
+   "limitations": "The order gives legal boundaries and sanctions. It does not document later enforcement or aquifer recovery. English headline and summary are machine-assisted translations.",
+   "url": "https://www.journalofficiel.dj/texte-juridique/arrete-n2015-121-pr-maeperh-portant-interdiction-dextraction-des-materiaux-dans-les-zones-de-captages-de-la-nappe-de-djibouti/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -124,9 +221,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Journal Officiel de Djibouti",
+   "url": "https://www.journalofficiel.dj/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-2",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/djibouti/collection-runs/seed-2026-12-08-2-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

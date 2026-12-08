@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "spain",
  "records": [
   {
@@ -1548,6 +1548,51 @@
     "Una serie de sentencias del Tribunal Supremo (TS) se han puesto del lado de las empresas"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ESP-032",
+   "title": "HOJA INFORMATIVA SOBRE LA AUTORIZACIÓN PARA LA EXTRACCIÓN DE ÁRIDOS",
+   "titleEn": "Authorization guidance for aggregate extraction in the Duero basin",
+   "publisher": "Duero River Basin Authority",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Spain"
+   ],
+   "basins": [
+    "es-other"
+   ],
+   "counties": [
+    "Castile and León"
+   ],
+   "location": "Duero basin",
+   "rivers": [
+    "Duero River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "River extraction",
+    "Permit procedure",
+    "Water law"
+   ],
+   "summary": "The Duero River Basin Authority explains when an aggregate extraction permit is required for works in the public hydraulic domain or the regulated strip alongside a channel. It identifies the water commissioner’s office as the body handling applications in the basin and notes that extraction without the appropriate authorization or concession may be sanctioned. The guidance describes what applicants must submit, including project location and the information needed to characterize the extraction and how it would be carried out.",
+   "hasLocalSummary": false,
+   "limitations": "The guidance concerns permit applications across the Duero basin. English headline and summary are machine-assisted translations.",
+   "url": "https://www.chduero.es/documents/20126/604033/HI+EXTRACCI%C3%93N+DE+ARIDOS.pdf/959168a7-c9be-490a-4579-79d3d50931a6?version=1.0&t=1622111650323&download=true",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1780,9 +1825,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Duero River Basin Authority",
+   "url": "https://www.chduero.es/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-7",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/spain/collection-runs/seed-2026-12-08-7-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-6",
    "date": "2026-12-06",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "malawi",
  "records": [
   {
@@ -1540,6 +1540,134 @@
     "Storming Area 17, along Lilongwe River on Tuesday, August 13, 2024, the LCC Environmental Department uncovered deep wells"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "MWI-033",
+   "title": "Lying danger of sand mining along Malawi’s riverbanks",
+   "titleEn": "Lying danger of sand mining along Malawi’s riverbanks",
+   "publisher": "The Maravi Post",
+   "authors": "Burnett Munthali",
+   "category": "Opinion",
+   "date": "2023-02-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2023-02-04",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malawi"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [],
+   "location": "Mchesi",
+   "rivers": [
+    "Mchesi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbank extraction",
+    "Water security",
+    "Land degradation",
+    "Livelihoods"
+   ],
+   "summary": "A Maravi Post opinion article describes sand excavation along riverbanks in Malawi and singles out the Mchesi River as an area of concern. The author argues that income from the trade provides an immediate incentive to remove sand while the effects on riverbanks can persist. The article connects extraction to river degradation and asks authorities and communities to consider preventive measures. It treats local poverty and dependence on sales as part of the challenge of changing extraction practices.",
+   "hasLocalSummary": false,
+   "limitations": "The source is an opinion article. It does not quantify extraction, independently measure impacts or survey sites.",
+   "url": "https://www.maravipost.com/lying-danger-of-sand-mining-along-malawis-riverbanks/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "MWI-034",
+   "title": "Environmental and Social Management Plan for Construction and Operation of Classrooms, Female Teachers’ Houses and Sanitation Blocks in the Central East Education Division",
+   "titleEn": "Malawi schools programme sets controls on river sand sourcing",
+   "publisher": "Malawi Ministry of Education",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malawi"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [],
+   "location": "Central East Education Division",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "School construction",
+    "River sand sourcing",
+    "District permits",
+    "Extraction monitoring"
+   ],
+   "summary": "Malawi’s education ministry identified river sand extraction as a potential impact of a programme to build classrooms, teachers’ houses and sanitation facilities. Its management plan calls for permission from district environmental offices, limits on the concentration and depth of digging, and records of where and when sand is taken. It warns that removing sand along long stretches can destabilise banks and degrade aquatic habitat. The requirements are part of the ministry’s environmental controls for obtaining construction materials.",
+   "hasLocalSummary": false,
+   "limitations": "The cover gives February 2024 without a publication day. The plan sets out requirements and does not show whether individual contractors complied.",
+   "url": "https://documents1.worldbank.org/curated/en/099021524065041375/pdf/P1743291f4401d081b2f315458dbbda88e.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "MWI-035",
+   "title": "Community Level Field Study for Project Districts of Salima and Zomba, Malawi",
+   "titleEn": "Malawi fisheries governance field study documents a lake-shore sand mining prohibition",
+   "publisher": "Building Adaptive Fisheries Governance Capacity project",
+   "authors": "Mafaniso Hara; Judith Kamoto; Hawa Munganya; Rodrick Kalekeni; Friday Njaya",
+   "category": "Context",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malawi"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [
+    "Salima",
+    "Zomba"
+   ],
+   "location": "Salima and Zomba districts",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Lake-shore mining",
+    "Local bylaws",
+    "Community governance",
+    "Fisheries"
+   ],
+   "summary": "The fisheries governance field study documents how residents and committees in project districts viewed local bylaws on fishing and lake use. It records a prohibition on taking sand from lake shores and a fine for violations. Participants ranked sand mining among the least breached rules they considered, while interviewees discussed difficulties enforcing sanctions in practice. The study places shore sand protection among local fisheries safeguards and records how communities perceived compliance with those rules.",
+   "hasLocalSummary": false,
+   "limitations": "The cover gives August 2025 without a publication day. The findings report participant views and are not a count of mining incidents.",
+   "url": "https://www.gcbc.org.uk/wp-content/uploads/2026/11/Malawi-community-level-gov-assessment-report-Sept-2025.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -1722,9 +1850,37 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Malawi Ministry of Education",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Building Adaptive Fisheries Governance Capacity project",
+   "url": "https://www.gcbc.org.uk/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-4",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/malawi/collection-runs/seed-2026-12-08-4-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",
