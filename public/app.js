@@ -19,7 +19,7 @@ const state = {};
 
 async function load() {
   const [registry, archive] = await Promise.all(['watches.json', 'data/archive.json'].map(u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(u); return r.json(); })));
-  Object.assign(state, {registry, archive, records: archive.records});
+  Object.assign(state, {registry, archive, records: archive.records, benefits: archive.benefits?.categories || []});
   state.watchById = Object.fromEntries(registry.watches.map(w => [w.id, w]));
   state.basinById = Object.fromEntries(registry.basins.map(b => [b.id, b]));
   state.byGid = new Map(archive.records.map(r => [r.gid, r]));
@@ -235,13 +235,14 @@ const FACETS = {
   stage: {label: 'Stage', all: 'Any stage', values: r => r.stages || [], order: STAGES},
   domain: {label: 'Impact domain', all: 'Any impact domain', values: r => r.domains || [], order: DOMAINS},
   impact: {label: 'Reported impact', all: 'Any reported impact', values: r => r.impacts || [], order: IMPACT_NAMES},
+  benefit: {label: 'Reported benefit', all: 'Any reported benefit', values: r => r.benefits || []},
   unep: {label: 'UNEP 2026 front', all: 'Any front', values: r => (r.unep || []).map(String), order: UNEP.map(u => String(u.n)), name: v => `${v}. ${UNEP[v - 1]?.label || ''}`},
   list: {label: 'Research source list', all: 'Any source list', values: r => r.lists || []},
   language: {label: 'Language', all: 'All languages', values: r => [r.language]},
   river: {label: 'River', all: 'All rivers', values: r => r.rivers, limit: 150},
   review: {label: 'Review', all: 'Any review status', values: r => [r.review]}
 };
-const MAIN = ['basin', 'country', 'region', 'category'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+const MAIN = ['basin', 'country', 'region', 'category'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
 const LAYERS = [['', 'All'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']];
 let current = [];   // the records in view, for export
 
@@ -412,7 +413,7 @@ function download(text, type, name) {
 }
 
 /* ---------- insights ---------- */
-const SECTIONS = [['framework', 'Drivers to management'], ['impacts', 'Reported impacts'], ['enforcement', 'Enforcement and conflict'], ['rivers', 'River hotspots'], ['unep', 'UNEP fronts for action'], ['volumes', 'Extraction volumes'], ['gaps', 'Not yet watched'], ['compare', 'Themes by region'], ['timeline', 'Records by year']];
+const SECTIONS = [['framework', 'Drivers to management'], ['impacts', 'Reported impacts'], ['benefits', 'Reported benefits'], ['enforcement', 'Enforcement and conflict'], ['rivers', 'River hotspots'], ['unep', 'UNEP fronts for action'], ['volumes', 'Extraction volumes'], ['gaps', 'Not yet watched'], ['compare', 'Themes by region'], ['timeline', 'Records by year']];
 const legend = groups => `<p class="g-legend">${groups.map(g => `<span><i style="--c:${g.color}"></i>${esc(g.name)} <b>${fmt(g.records.length)}</b></span>`).join('')}</p>`;
 
 function insightsPage() {
@@ -443,6 +444,17 @@ function insightsPage() {
   const impactsHtml = `<div class="table-wrap"><table class="matrix plain">
     <thead><tr><th scope="col">Records from</th>${IMPACT_NAMES.map(v => `<th scope="col">${esc(v)}</th>`).join('')}</tr></thead>
     <tbody>${groups.map(g => `<tr><th scope="row"><i class="dot" style="--c:${g.color}"></i>${esc(g.name)} <span>${fmt(g.records.length)}</span></th>${IMPACT_NAMES.map(v => impactCell(g, v)).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+  // Reported benefits: a reviewed list, shown by kind of source.
+  const withBenefit = state.records.filter(r => r.benefits?.length);
+  const KINDS = [['news', 'news', r => r.category === 'News', {category: 'News'}], ['official', 'government', r => r.category === 'Official', {category: 'Official'}], ['research', 'research', r => r.layer === RESEARCH, {layer: RESEARCH}]];
+  const benefitsHtml = `<div class="ben-grid">${state.benefits.map(b => {
+    const list = withBenefit.filter(r => r.benefits.includes(b.name));
+    const parts = KINDS.map(([, label, test, f]) => { const n = list.filter(test).length; return n ? `<a href="${href('/archive', {benefit: b.name, ...f})}">${fmt(n)} ${label}</a>` : ''; }).filter(Boolean);
+    const other = list.filter(r => r.layer === WATCHED && !['News', 'Official'].includes(r.category)).length;
+    if (other) parts.push(`${fmt(other)} other`);
+    return `<article class="ben-card"><h3><a href="${href('/archive', {benefit: b.name})}">${esc(b.name)}</a> <span>${fmt(list.length)}</span></h3><p>${esc(b.description)}</p><p class="cnt">${parts.join(' · ')}</p></article>`;
+  }).join('')}</div>`;
 
   // Enforcement and conflict over time: share of each year's watch records carrying a theme. Shares, not counts,
   // so that years with more collected records do not look busier for that reason alone.
@@ -525,6 +537,9 @@ function insightsPage() {
       <p class="sec-note">Share of each region's watch records, and of the research layer, that mention each kind of damage in their topics or titles. Indexed by rule, so a record can name several and the shares are indicative. They show what sources report, not how often damage occurs.</p>
       <p class="swipe">Swipe the table sideways to see every column.</p>
       <div id="lens-impacts">${impactsHtml}</div></section>
+    <section class="block" id="benefits" data-reveal><h2>What extraction is reported to provide</h2>
+      <p class="sec-note">${fmt(withBenefit.length)} records report a benefit of sand or gravel extraction, as the source states it: a worker's earnings, an official's revenue figure, a study's finding. Candidates were found by keyword and each was read and kept or set aside by hand (reviewed ${esc(state.archive.benefits?.reviewed || '')}), so records added since then are not yet tagged. Many of the same records also report harm. Select a count for the records.</p>
+      <div id="lens-benefits">${benefitsHtml}</div></section>
     <section class="block" id="enforcement" data-reveal><h2>Illegal mining, enforcement and conflict over time</h2>
       <p class="sec-note">Share of each year's watch records that carry each theme, from 2010 (years with at least 25 dated records). Shares rather than counts, because collection effort differs between years. Each bar is scaled to that theme's peak year. Select a bar for that year's records.</p>
       <div id="lens-enforcement">${enforcement}</div></section>
@@ -668,6 +683,7 @@ function detail(gid) {
     ['Language', esc(r.language)],
     ['Stage', r.stages?.length ? `${esc(r.stages.join(', '))} <span class="how">(${esc(coding)})</span>` : ''],
     ['Impact domain', r.domains?.length ? `${esc(r.domains.join(', '))} <span class="how">(${esc(coding)})</span>` : ''],
+    ['Reported benefits', r.benefits?.length ? `${esc(r.benefits.join(', '))} <span class="how">(reviewed list)</span>` : ''],
     ['Reported impacts', r.impacts?.length ? `${esc(r.impacts.join(', '))} <span class="how">(indexed by rule)</span>` : ''],
     ['UNEP 2026 fronts', r.unep?.length ? `${r.unep.map(n => `${n}. ${esc(UNEP[n - 1]?.label || '')}`).join('; ')} <span class="how">(indexed by rule)</span>` : ''],
     ['Themes (derived)', esc(r.themes.join(', '))],

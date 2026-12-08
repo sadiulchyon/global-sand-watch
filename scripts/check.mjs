@@ -72,7 +72,7 @@ for (const r of archive.records) {
   ok(typeof r.title === 'string' && r.title.trim(), `${r.gid}: has title`);
   ok(typeof r.summary === 'string', `${r.gid}: summary is text`);
   ok(!r.url || safeUrl(r.url), `${r.gid}: url is http(s)`);
-  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep', 'impacts']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
+  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep', 'impacts', 'benefits']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
   ok(['Watch records', 'Research literature'].includes(r.layer), `${r.gid}: layer`);
   for (const g of r.alsoIn || []) ok(g !== r.gid, `${r.gid}: alsoIn does not point at itself`);
 }
@@ -100,6 +100,10 @@ ok(coded.stages.join() === 'Extent' && coded.domains.length === 0 && coded.frame
 ok(IMPACTS.map(x => x[0]).join('|') === IMPACT_NAMES.join('|'), 'impact names in the browser match the indexing rules');
 ok(lensesFor({topics: [], titleEn: 'Bridge pillars exposed as riverbank erodes; two boys drown'}).impacts.join('|') === 'Bank and coastal erosion|Bridges, roads and embankments|Deaths and injuries', 'reported impacts derived');
 ok(!lensesFor({topics: [], titleEn: 'Fishermen protest as well as farmers'}).impacts.some(x => /Water|Fish/.test(x)), 'fishermen and as well are not fish or wells');
+const benefitLens = JSON.parse(read('lenses/benefits.json'));
+const benefitNames = benefitLens.categories.map(c => c.name);
+for (const [gid, kinds] of Object.entries(benefitLens.records)) ok(archive.records.some(r => r.gid === gid) && kinds.length && kinds.every(k => benefitNames.includes(k)), `benefits: ${gid} exists and uses known kinds`);
+ok(archive.records.filter(r => r.benefits.length).length >= Object.keys(benefitLens.records).length && archive.benefits?.categories?.length === benefitNames.length, 'benefits merged into the archive');
 ok(UNEP_FRONTS.length === 6 && UNEP_FRONTS.every((x, i) => x[0] === i + 1), 'six UNEP 2026 fronts in order');
 ok(UNEP.every((u, i) => u.n === i + 1 && u.label === UNEP_FRONTS[i][1] && u.quote), 'UNEP labels in the browser match the indexing rules');
 
@@ -150,7 +154,7 @@ for (const w of registry.watches.filter(w => w.hosted && existsSync(path.join(ro
 // Static assets referenced by the page
 const html = read('public/index.html');
 const page = html + read('public/app.js');   // the views are drawn by app.js
-for (const id of ['lit-regions', 'lens-framework', 'lens-unep', 'lens-impacts', 'lens-enforcement', 'lens-rivers', 'lens-volumes', 'lens-gaps', 'export-ris', 'toast', 'detail']) ok(page.includes(`id="${id}"`), `page has #${id}`);
+for (const id of ['lit-regions', 'lens-framework', 'lens-unep', 'lens-impacts', 'lens-benefits', 'lens-enforcement', 'lens-rivers', 'lens-volumes', 'lens-gaps', 'export-ris', 'toast', 'detail']) ok(page.includes(`id="${id}"`), `page has #${id}`);
 for (const ref of ['styles.css', 'app.js', 'assets/mark.svg']) ok(html.includes(ref) && existsSync(path.join(root, 'public', ref)), `asset ${ref}`);
 for (const mod of ['core.js', 'map.js', 'util.js']) ok(existsSync(path.join(root, 'public', mod)), `module ${mod}`);
 ok(existsSync(path.join(root, 'public/world-shapes.js')), 'world shapes built');

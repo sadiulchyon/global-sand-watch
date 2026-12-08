@@ -90,6 +90,12 @@ const crossWatch = new Set([...linked.keys()].map(r => [r.gid, ...r.alsoIn].sort
 const regionOfBasin = Object.fromEntries(registry.basins.map(b => [b.id, worldRegion(b.region)]));
 for (const r of records) r.regions = [...new Set(r.basins.map(b => regionOfBasin[b]).filter(Boolean))];
 
+// Reported benefits: a reviewed list (lenses/benefits.json), not a rule, because keyword rules mistake lost jobs and
+// lost revenue for benefits.
+const benefitsFile = path.join(root, 'lenses/benefits.json');
+const benefitLens = existsSync(benefitsFile) ? JSON.parse(readFileSync(benefitsFile, 'utf8')) : {records: {}, categories: []};
+for (const r of records) r.benefits = benefitLens.records[r.gid] || [];
+
 records.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid));
 const archive = {
   schemaVersion: 1,
@@ -97,6 +103,7 @@ const archive = {
   syncedAt: now,
   watches: watchStatus,
   crossWatchDuplicates: crossWatch,
+  benefits: {about: benefitLens.about, reviewed: benefitLens.reviewed, categories: benefitLens.categories},
   records
 };
 mkdirSync(path.dirname(outFile), {recursive: true});
