@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {adapt, riverFacet, themesFor, lensesFor, listsFor, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_RECOMMENDATIONS} from './adapters.mjs';
+import {adapt, riverFacet, themesFor, lensesFor, listsFor, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS} from './adapters.mjs';
 import {UNEP, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -94,11 +94,11 @@ ok(!themesFor('Benthic community structure').includes('Livelihoods & community c
 ok(!themesFor('Impact of urban growth on a refined model').some(t => /Policy|Enforcement/.test(t)) && themesFor('Mining Act amended; court bans dredging').includes('Policy, law & courts'), 'impact, urban and refined are not Act, ban and fine');
 const lens = lensesFor({topics: ['Illegal extraction', 'Riverbank erosion'], materials: ['Sand'], titleEn: 'Mobile court fines dredger owners'});
 ok(lens.stages.includes('Impacts') && lens.stages.includes('Management') && lens.domains.includes('Hydrogeomorphic') && lens.frameworkSource === 'derived', 'stages and domains derived for watch records');
-ok(lens.unep.includes(9) && !lens.unep.includes(8), 'UNEP recommendation index');
+ok(lens.unep.includes(3) && !lens.unep.includes(5), 'UNEP front index');
 const coded = lensesFor({topics: ['erosion'], title: 'T', stages: ['Extent'], domains: [], frameworkSource: 'review table'});
 ok(coded.stages.join() === 'Extent' && coded.domains.length === 0 && coded.frameworkSource === 'review table', 'review coding is kept, not re-derived');
-ok(UNEP_RECOMMENDATIONS.length === 10 && UNEP_RECOMMENDATIONS.every((x, i) => x[0] === i + 1), 'ten UNEP recommendations in order');
-ok(UNEP.every((u, i) => u.n === i + 1 && u.label === UNEP_RECOMMENDATIONS[i][1]), 'UNEP labels in the browser match the indexing rules');
+ok(UNEP_FRONTS.length === 6 && UNEP_FRONTS.every((x, i) => x[0] === i + 1), 'six UNEP 2026 fronts in order');
+ok(UNEP.every((u, i) => u.n === i + 1 && u.label === UNEP_FRONTS[i][1] && u.quote), 'UNEP labels in the browser match the indexing rules');
 
 // Browser helpers
 const recs = archive.records;

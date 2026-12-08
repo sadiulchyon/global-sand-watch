@@ -277,13 +277,13 @@ label.on select { border-color: rgba(231, 195, 138, .55); color: var(--sand-2); 
 .matrix td a.hi { color: var(--bg); }
 .matrix td a:hover, .matrix td a:focus-visible { box-shadow: 0 0 0 2px var(--text); outline: none; }
 .matrix td span { color: var(--dim); background: #0c1f1b; }
-.unep section + section { margin-top: 22px; }
-.unep-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap: 12px; }
-.unep-card { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: start; padding: 18px 20px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); text-decoration: none; transition: border-color .2s, background .2s; }
+.unep-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 12px; }
+.unep-card { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto 1fr; gap: 4px 14px; align-items: start; padding: 18px 20px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); text-decoration: none; transition: border-color .2s, background .2s; }
 .unep-card:hover { border-color: rgba(231, 195, 138, .35); background: var(--panel-2); }
-.unep-card .num { grid-row: span 2; font: 500 30px/1 var(--display); color: var(--sand); min-width: 1.2em; }
+.unep-card .num { grid-row: span 3; font: 500 30px/1 var(--display); color: var(--sand); min-width: 1.2em; }
 .unep-card .lab { font-size: 15px; font-weight: 500; line-height: 1.35; }
-.unep-card .cnt { font-size: 12.5px; color: var(--dim); }
+.unep-card .quote { grid-column: 2; font-size: 13.5px; line-height: 1.5; color: var(--dim); quotes: '\201C' '\201D'; }
+.unep-card .cnt { grid-column: 2; align-self: end; padding-top: 6px; font-size: 12.5px; color: var(--dim); }
 .vol-bar { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 14px; font-size: 14px; color: var(--dim); }
 .volumes { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14px; }
 .volumes th { text-align: left; font: 500 12px var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); padding: 10px 14px; border-bottom: 1px solid var(--line-2); }
