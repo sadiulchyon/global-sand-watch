@@ -1,4 +1,4 @@
-import {FILTER_KEYS, CSV_COLUMNS, UNEP, UNEP_REPORT, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, ris, safeUrl, sortRecords} from './core.js';
+import {FILTER_KEYS, CSV_COLUMNS, UNEP, UNEP_REPORT, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, ris, safeUrl, sortRecords} from './core.js';
 import {countryMap, SHADES, VIEWS, VIEW_NAMES} from './map.js';
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
 
@@ -234,13 +234,14 @@ const FACETS = {
   theme: {label: 'Theme', all: 'All themes', values: r => r.themes},
   stage: {label: 'Stage', all: 'Any stage', values: r => r.stages || [], order: STAGES},
   domain: {label: 'Impact domain', all: 'Any impact domain', values: r => r.domains || [], order: DOMAINS},
+  impact: {label: 'Reported impact', all: 'Any reported impact', values: r => r.impacts || [], order: IMPACT_NAMES},
   unep: {label: 'UNEP 2026 front', all: 'Any front', values: r => (r.unep || []).map(String), order: UNEP.map(u => String(u.n)), name: v => `${v}. ${UNEP[v - 1]?.label || ''}`},
   list: {label: 'Research source list', all: 'Any source list', values: r => r.lists || []},
   language: {label: 'Language', all: 'All languages', values: r => [r.language]},
   river: {label: 'River', all: 'All rivers', values: r => r.rivers, limit: 150},
   review: {label: 'Review', all: 'Any review status', values: r => [r.review]}
 };
-const MAIN = ['basin', 'country', 'region', 'category'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+const MAIN = ['basin', 'country', 'region', 'category'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
 const LAYERS = [['', 'All'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']];
 let current = [];   // the records in view, for export
 
@@ -411,7 +412,7 @@ function download(text, type, name) {
 }
 
 /* ---------- insights ---------- */
-const SECTIONS = [['framework', 'Drivers to management'], ['unep', 'UNEP fronts for action'], ['volumes', 'Extraction volumes'], ['gaps', 'Not yet watched'], ['compare', 'Themes by region'], ['timeline', 'Records by year']];
+const SECTIONS = [['framework', 'Drivers to management'], ['impacts', 'Reported impacts'], ['enforcement', 'Enforcement and conflict'], ['rivers', 'River hotspots'], ['unep', 'UNEP fronts for action'], ['volumes', 'Extraction volumes'], ['gaps', 'Not yet watched'], ['compare', 'Themes by region'], ['timeline', 'Records by year']];
 const legend = groups => `<p class="g-legend">${groups.map(g => `<span><i style="--c:${g.color}"></i>${esc(g.name)} <b>${fmt(g.records.length)}</b></span>`).join('')}</p>`;
 
 function insightsPage() {
@@ -432,6 +433,52 @@ function insightsPage() {
     const studies = list.filter(r => r.layer === RESEARCH).length;
     return `<a class="unep-card" href="${href('/archive', {unep: u.n})}"><span class="num">${u.n}</span><span class="lab">${esc(u.label)}</span><q class="quote">${esc(u.quote)}</q><span class="cnt">${fmt(list.length - studies)} watch records · ${fmt(studies)} studies</span></a>`;
   }).join('')}</div>`;
+
+  // Reported impacts: share of each group's records naming each kind of damage.
+  const impactCell = (g, v) => {
+    const n = g.records.filter(r => (r.impacts || []).includes(v)).length, p = g.records.length ? n / g.records.length : 0;
+    const tip = `${g.name}: ${fmt(n)} of ${fmt(g.records.length)} records mention ${v.toLowerCase()}`;
+    return `<td>${n ? `<a href="${href('/archive', {...g.filter, impact: v})}" style="--p:${Math.min(1, p * 2.5).toFixed(3)}"${p > .17 ? ' class="hi"' : ''} title="${esc(tip)}" aria-label="${esc(tip)}">${(p * 100).toFixed(0)}%</a>` : '<span title="No records">0%</span>'}</td>`;
+  };
+  const impactsHtml = `<div class="table-wrap"><table class="matrix plain">
+    <thead><tr><th scope="col">Records from</th>${IMPACT_NAMES.map(v => `<th scope="col">${esc(v)}</th>`).join('')}</tr></thead>
+    <tbody>${groups.map(g => `<tr><th scope="row"><i class="dot" style="--c:${g.color}"></i>${esc(g.name)} <span>${fmt(g.records.length)}</span></th>${IMPACT_NAMES.map(v => impactCell(g, v)).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+  // Enforcement and conflict over time: share of each year's watch records carrying a theme. Shares, not counts,
+  // so that years with more collected records do not look busier for that reason alone.
+  const watchRecs = state.records.filter(r => r.layer === WATCHED && r.date);
+  const byYear = new Map();
+  for (const r of watchRecs) { const y = r.date.slice(0, 4); if (y >= '2010') (byYear.get(y) || byYear.set(y, []).get(y)).push(r); }
+  const eYears = [...byYear.keys()].filter(y => byYear.get(y).length >= 25).sort();
+  const E_THEMES = [['Illegal extraction', '#e76624'], ['Enforcement & penalties', '#338ced'], ['Livelihoods & community conflict', '#d28e05'], ['Violence & intimidation', '#d1495b']];
+  const enforcement = `<div class="trend-grid">${E_THEMES.map(([t, c]) => {
+    const pts = eYears.map(y => { const list = byYear.get(y), n = list.filter(r => r.themes.includes(t)).length; return {y, n, total: list.length, p: n / list.length}; });
+    const top = Math.max(.05, ...pts.map(d => d.p));
+    const all = watchRecs.filter(r => r.themes.includes(t)).length;
+    return `<figure class="trend"><figcaption><a href="${href('/archive', {theme: t, layer: WATCHED})}">${esc(t)}</a> <span>${fmt(all)} watch records</span></figcaption>
+      <div class="trend-bars" role="group" aria-label="${esc(t)}: share of each year's watch records">${pts.map(d => {
+        const tip = `${d.y}: ${fmt(d.n)} of ${fmt(d.total)} watch records (${(d.p * 100).toFixed(0)}%)`;
+        return `<a href="${href('/archive', {theme: t, layer: WATCHED, from: d.y, to: d.y})}" title="${esc(tip)}" aria-label="${esc(tip)}"><i style="height:${(d.p / top * 100).toFixed(1)}%;--c:${c}"></i></a>`;
+      }).join('')}</div>
+      <div class="trend-axis"><span>${eYears[0]}</span><span>peak ${(top * 100).toFixed(0)}%</span><span>${eYears.at(-1)}</span></div></figure>`;
+  }).join('')}</div>`;
+
+  // River hotspots: rivers named in the most watch records. Seas, coasts and lakes are left out.
+  const NOT_RIVER = /coast|ocean|\bsea\b|marine|lake|gulf|bay\b|beach|island|not named|unspecified|various/i;
+  const rivers = new Map();
+  for (const r of state.records) if (r.layer === WATCHED) for (const v of r.rivers) if (v && !NOT_RIVER.test(v)) (rivers.get(v) || rivers.set(v, []).get(v)).push(r);
+  const topRivers = [...rivers.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0])).slice(0, 20);
+  const rMax = topRivers[0]?.[1].length || 1;
+  const riversHtml = `<ol class="hot">${topRivers.map(([name, list]) => {
+    const countries = [...new Set(list.flatMap(r => r.countries))].slice(0, 3).join(', ');
+    const themes = themeShares(list).slice(0, 2).map(([t]) => t).join(' · ');
+    const color = GROUP_COLORS[groupOf(list[0])] || 'var(--sand)';
+    const years = list.map(r => r.date?.slice(0, 4)).filter(Boolean).sort();
+    const span = years.length ? (years[0] === years.at(-1) ? years[0] : `${years[0]}–${years.at(-1)}`) : '';
+    return `<li><a href="${href('/archive', {river: name, layer: WATCHED})}"><span class="hot-name">${esc(name)}<small>${esc(countries)}</small></span>
+      <span class="hot-bar"><i style="width:${(Math.sqrt(list.length / rMax) * 100).toFixed(1)}%;--c:${color}"></i></span>
+      <span class="hot-n">${fmt(list.length)}</span><span class="hot-meta">${esc(themes)}${span ? ` · ${span}` : ''}</span></a></li>`;
+  }).join('')}</ol>`;
 
   const watched = new Set(state.records.filter(r => r.layer !== RESEARCH).flatMap(r => r.countries));
   const gaps = new Map();
@@ -474,6 +521,16 @@ function insightsPage() {
       <p class="sec-note">Share of each region's watch records, and of the research layer, that touch a stage of the mining system and each kind of impact. Research studies carry the review's own coding, or an AI agent's coding of the abstract for studies published after the review. Watch records are indexed by rule from their topics and titles, so their shares are indicative.</p>
       <p class="swipe">Swipe the table sideways to see every column.</p>
       <div id="lens-framework">${matrix}</div></section>
+    <section class="block" id="impacts" data-reveal><h2>What extraction is reported to damage</h2>
+      <p class="sec-note">Share of each region's watch records, and of the research layer, that mention each kind of damage in their topics or titles. Indexed by rule, so a record can name several and the shares are indicative. They show what sources report, not how often damage occurs.</p>
+      <p class="swipe">Swipe the table sideways to see every column.</p>
+      <div id="lens-impacts">${impactsHtml}</div></section>
+    <section class="block" id="enforcement" data-reveal><h2>Illegal mining, enforcement and conflict over time</h2>
+      <p class="sec-note">Share of each year's watch records that carry each theme, from 2010 (years with at least 25 dated records). Shares rather than counts, because collection effort differs between years. Each bar is scaled to that theme's peak year. Select a bar for that year's records.</p>
+      <div id="lens-enforcement">${enforcement}</div></section>
+    <section class="block" id="rivers" data-reveal><h2>River hotspots</h2>
+      <p class="sec-note">The 20 rivers named in the most watch records, with the countries, the two leading themes and the years covered. Counts follow where watches collect and how much the press reports, so they are not a ranking of extraction. Bars use a square-root scale so that smaller rivers stay visible.</p>
+      <div id="lens-rivers">${riversHtml}</div></section>
     <section class="block" id="unep" data-reveal><h2>UNEP's six fronts for action (2026)</h2>
       <p class="sec-note">The report finds "two fundamental fault lines in global sand governance", strategic recognition and biodiversity mainstreaming, which "give rise to five persistent gaps"; "Closing them requires coordinated action across six fronts" (pp. XIII–XIV). Each card quotes the report's opening line for that front and counts the records whose topics or titles bear on it. This is a keyword index of relevant evidence. It does not assess whether any country acts on a front.</p>
       <div class="unep" id="lens-unep">${unep}</div></section>
@@ -611,6 +668,7 @@ function detail(gid) {
     ['Language', esc(r.language)],
     ['Stage', r.stages?.length ? `${esc(r.stages.join(', '))} <span class="how">(${esc(coding)})</span>` : ''],
     ['Impact domain', r.domains?.length ? `${esc(r.domains.join(', '))} <span class="how">(${esc(coding)})</span>` : ''],
+    ['Reported impacts', r.impacts?.length ? `${esc(r.impacts.join(', '))} <span class="how">(indexed by rule)</span>` : ''],
     ['UNEP 2026 fronts', r.unep?.length ? `${r.unep.map(n => `${n}. ${esc(UNEP[n - 1]?.label || '')}`).join('; ')} <span class="how">(indexed by rule)</span>` : ''],
     ['Themes (derived)', esc(r.themes.join(', '))],
     ['Topics', esc(r.topics.join(', '))],

@@ -12,7 +12,7 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'impact', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
 
 // World regions used to group collections on the site. Basin regions in the registry are finer (e.g. "East Africa").
 export const WORLD_REGIONS = ['South Asia', 'Southeast Asia', 'East Asia', 'West & Central Asia', 'Africa', 'Europe', 'Americas', 'Oceania'];
@@ -26,6 +26,9 @@ export function worldRegion(basinRegion) {
 // UNEP (2026), Sand and Sustainability: An Essential Resource for Nature and Development, Executive Summary p. XIV:
 // "Closing them requires coordinated action across six fronts." Labels are the report's headings; each quote is the
 // first sentence under the heading. The matching rules are in scripts/adapters.mjs.
+// Names of the reported-impact index; the matching rules are in scripts/adapters.mjs (IMPACTS).
+export const IMPACT_NAMES = ['Bank and coastal erosion', 'Bridges, roads and embankments', 'Flooding', 'Water supply and groundwater', 'Farmland and homes', 'Fish and wildlife', 'Deaths and injuries'];
+
 export const UNEP_REPORT = {
   title: 'Sand and Sustainability: An Essential Resource for Nature and Development',
   year: 2026, url: 'https://doi.org/10.59117/20.500.11822/49463'
@@ -59,6 +62,7 @@ export function matches(r, f, skip) {
     is('layer', v => r.layer === v) &&
     is('stage', v => (r.stages || []).includes(v)) &&
     is('domain', v => (r.domains || []).includes(v)) &&
+    is('impact', v => (r.impacts || []).includes(v)) &&
     is('unep', v => (r.unep || []).includes(Number(v))) &&
     is('list', v => (r.lists || []).includes(v)) &&
     is('region', v => (r.regions || []).includes(v)) &&
@@ -114,7 +118,7 @@ export const CSV_COLUMNS = [
   ['Publisher', r => r.publisher], ['Category', r => r.category], ['Date', r => r.date || ''],
   ['Date precision', r => r.date ? r.datePrecision || 'day' : ''], ['Date kind', r => r.dateKind], ['Language', r => r.language], ['Themes (derived)', r => r.themes.join('; ')],
   ['Stages', r => (r.stages || []).join('; ')], ['Impact domains', r => (r.domains || []).join('; ')], ['Stage and domain coding', r => r.frameworkSource || ''],
-  ['UNEP 2026 fronts (derived)', r => (r.unep || []).join('; ')], ['Reported extraction', r => r.reported?.amount || ''], ['Listed in', r => (r.evidenceBase || []).join('; ')],
+  ['Reported impacts (derived)', r => (r.impacts || []).join('; ')], ['UNEP 2026 fronts (derived)', r => (r.unep || []).join('; ')], ['Reported extraction', r => r.reported?.amount || ''], ['Listed in', r => (r.evidenceBase || []).join('; ')],
   ['Topics', r => r.topics.join('; ')], ['Materials', r => r.materials.join('; ')],
   ['English summary', r => r.summary], ['Limitations', r => r.limitations],
   ['Review status', r => r.review], ['URL', r => r.url], ['DOI', r => r.doi]
