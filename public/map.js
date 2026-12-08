@@ -84,6 +84,16 @@ function sitesOf(records, layer, country) {
   }
   return [...sites.values()].sort((a, b) => b.n - a.n);
 }
+// Records in the country that name a river but no place: the river line is drawn for them, since the text gives no point.
+const riverNames = new Set(rivers.map(r => r[1]));
+function riversOf(records, layer, country) {
+  const n = new Map();
+  for (const r of records) {
+    if (r.place || (layer && r.layer !== layer) || !r.countries.includes(country)) continue;
+    for (const v of new Set(r.rivers || [])) if (riverNames.has(v)) n.set(v, (n.get(v) || 0) + 1);
+  }
+  return n;
+}
 // A country selected with places shown: frame the country's main outline and its places.
 function countryBox(name, sites) {
   const a = anchor(name, countryShapes[name] || '');
@@ -107,6 +117,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const pins = basins.filter(b => b.pin && (t.basin.get(b.id) || (!filtered && !b.layer && layer !== RESEARCH) || (selected?.kind === 'basin' && selected.id === b.id))).sort((a, b) => (b.layer ? 1 : 0) - (a.layer ? 1 : 0));
   const busiest = new Set(pins.filter(b => !b.layer).sort((a, b) => (t.basin.get(b.id) || 0) - (t.basin.get(a.id) || 0)).slice(0, 8).map(b => b.id));
   const sites = places ? sitesOf(records, layer, country) : [];
+  const onRiver = places && country ? riversOf(records, layer, country) : new Map();
   const vb = (places && country && countryBox(country, sites)) || VIEWS[view] || VIEWS.world, zoom = Math.pow(vb[2] / WORLD.width, .7);   // pins keep a similar size on screen when zoomed in
   const zoomed = vb[2] < WORLD.width;
   const tab = keys ? ' tabindex="0"' : '';
@@ -116,6 +127,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${t.rCountry.get(name) || 0}" style="--x:${(startX(p) / WORLD.width).toFixed(3)}"${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
     }).join('')}</g>
     <g class="rivers" aria-hidden="true">${rivers.filter(([rank, name]) => rank <= (zoomed ? 5 : 3) || (zoomed && named.has(name))).map(([rank, , d]) => `<path d="${d}" class="r${Math.min(rank, 4)}"/>`).join('')}</g>
+    <g class="river-recs">${rivers.filter(([, name]) => onRiver.has(name)).map(([, name, d]) => `<path d="${d}" class="rrec" data-kind="river" data-id="${esc(name)}" data-name="${esc(name)}" data-n="${onRiver.get(name)}" data-r="0"${tab} role="button" aria-label="${esc(name)}: ${fmt(onRiver.get(name))} records name the river but no place"/>`).join('')}</g>
     <g class="labels" aria-hidden="true">${labels(vb, pins.map(b => [...project(...b.pin), (b.layer ? 2.5 : 3 + Math.sqrt(t.basin.get(b.id) || 0) / 7) * zoom * 1.3]), t, level)}</g>
     <g class="sites">${sites.map(s => {
       const [x, y] = project(s.lon, s.lat), r = (.55 + Math.sqrt(s.n) * .32) * zoom;
@@ -129,7 +141,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   </svg>`;
   const svg = host.querySelector('svg');
   if (svg.classList.contains('intro')) setTimeout(() => svg.classList.remove('intro'), 2600);   // a later re-ordering must not replay the fade
-  const target = el => el?.closest?.('.pin, .site, path.has');
+  const target = el => el?.closest?.('.pin, .site, .rrec, path.has');
   const label = el => el.dataset.kind === 'country' ? el.dataset.id : el.dataset.name;
   const pick = el => {
     svg.querySelectorAll('.sel').forEach(x => x.classList.remove('sel'));
@@ -139,7 +151,8 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   if (tip) {
     const show = (el, x, y) => {
       const n = +el.dataset.n, r = +el.dataset.r;
-      const what = el.dataset.kind === 'site' ? `${fmt(n)} ${n === 1 ? 'record' : 'records'} · ${esc(el.dataset.level)}, approximate` : !n ? 'Watch in preparation' : layer ? `${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : 'records'}` : `${fmt(n)} records${r ? ` · ${fmt(r)} research` : ''}`;
+      const what = el.dataset.kind === 'site' ? `${fmt(n)} ${n === 1 ? 'record' : 'records'} · ${esc(el.dataset.level)}, approximate` :
+        el.dataset.kind === 'river' ? `${fmt(n)} ${n === 1 ? 'record names' : 'records name'} the river but no place along it` : !n ? 'Watch in preparation' : layer ? `${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : 'records'}` : `${fmt(n)} records${r ? ` · ${fmt(r)} research` : ''}`;
       tip.innerHTML = `<strong>${esc(label(el))}</strong>${what}`;
       const frame = tip.parentElement.getBoundingClientRect();
       tip.style.left = `${x - frame.left}px`; tip.style.top = `${y - frame.top}px`; tip.hidden = false;

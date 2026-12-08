@@ -8,6 +8,7 @@ Inputs (not in the repository; see scripts/geo/README.md):
 Output: lenses/places.json  {gid: [lat, lon, level, matched name]}  and a report for review.
 
 Usage: python3 -I scripts/geo/match_places.py REPO GEO [--report FILE]
+Also reads lenses/place-hints.json (place read from each record's title and summary) where the location field gives no point.
 
 Rules, chosen to prefer no point over a wrong one:
 - Only names in the record's own country are considered.
@@ -45,14 +46,19 @@ ISO3 = {
  'South Sudan':'SSD','Spain':'ESP','Sri Lanka':'LKA','Suriname':'SUR','Taiwan':'TWN','Tajikistan':'TJK',
  'Tanzania':'TZA','Thailand':'THA','Togo':'TGO','Trinidad and Tobago':'TTO','Turkey':'TUR','Tuvalu':'TUV',
  'Uganda':'UGA','Ukraine':'UKR','United Arab Emirates':'ARE','United Kingdom':'GBR','United States':'USA',
- 'Uruguay':'URY','Uzbekistan':'UZB','Vanuatu':'VUT','Viet Nam':'VNM','Zambia':'ZMB','Zimbabwe':'ZWE'}
+ 'Uruguay':'URY','Uzbekistan':'UZB','Vanuatu':'VUT','Viet Nam':'VNM','Zambia':'ZMB','Zimbabwe':'ZWE',
+ 'Austria':'AUT','Comoros':'COM','Czechia':'CZE','Denmark':'DNK','eSwatini':'SWZ','Ireland':'IRL','Latvia':'LVA',
+ 'Lithuania':'LTU','Moldova':'MDA','São Tomé and Príncipe':'STP','Slovakia':'SVK','Slovenia':'SVN','Sweden':'SWE',
+ 'Switzerland':'CHE'}
 
 ADMIN_WORDS = r"""village|villages|union|unions|upazila|upazilas|district|districts|division|divisions|province|provinces|
  commune|communes|ward|wards|county|counties|sub-county|subcounty|sub county|sub-counties|constituency|tehsil|tehsils|taluka|taluk|
  mandal|block|blocks|municipality|municipalities|region|regions|state|sector|sectors|cell|cells|zone|locality|prefecture|regency|
  kabupaten|kecamatan|desa|barangay|moo|mouza|thana|police station|gram|panchayat|parish|department|departement|governorate|wilaya|
  oblast|rayon|raion|subdistrict|sub-district|quarter|neighbourhood|neighborhood|settlement|hamlet|lga|local government area|
- area|areas|tinh|huyen|xa|thanh pho|phuong|amphoe|tambon|khet|srok|khum|lga|arrondissement|comuna|municipio|freguesia|concelho"""
+ area|areas|tinh|huyen|xa|thanh pho|phuong|amphoe|tambon|khet|srok|khum|lga|arrondissement|comuna|municipio|freguesia|concelho|
+ township|townships|sub-location|sub location|sublocation|location|subdivision|sangkat|tract|lgas|lcda|divisional secretariat|vdc|
+ autonomous|community|enclave|hamlets|sitio|barangays|police|tp"""
 ADMIN_RE = re.compile(r'\b(' + '|'.join(w.strip() for w in ADMIN_WORDS.split('|') if w.strip()) + r')\b')
 # Words that turn a gazetteer name into a different unit than the bare name: "Kitui Rural", "Netrokona Sadar", "Batangas City".
 SUFFIX_RE = re.compile(r'\b(sadar|rural|urban|city|town|municipal|municipality|m corp|corp|metropolitan|cb|np|nn|np|m|ct|og|tp)\b')
@@ -62,13 +68,37 @@ BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4')
 # Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
 ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA'}
 FAR_KM, HOMONYM_KM = 60, 40
+# Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
+EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
 REVIEWED_WRONG = {'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
-                  'bangladesh:BSW-bdb198762c8e0ec6', 'mekong:MSW-190', 'liberia:LBR-014'}
+                  'bangladesh:BSW-bdb198762c8e0ec6', 'mekong:MSW-190', 'liberia:LBR-014',
+                  # run 4 (8 December 2026): several places or a river name read as one place
+                  'bangladesh:BSW-8299ef20a8cc5fa3', 'guinea:GIN-023', 'dominican-republic:DOM-016', 'mekong:MSW-1809',
+                  'mekong:MSW-1983', 'mekong:MSW-584', 'mexico:MEX-026', 'morocco:MAR-007', 'morocco:MAR-012', 'morocco:MAR-049',
+                  'morocco:MAR-050', 'philippines:PHL-031', 'viet-nam:VNM-012', 'viet-nam:VNM-019', 'united-states:USA-188',
+                  'mekong:MSW-566', 'indonesia:IDN-041'}
+# Current or common names that the place lists hold under an older spelling (checked against the lists, 8 December 2026).
+ALIASES = {
+ 'BGD': {'bogura': 'bogra', 'moulvibazar': 'maulvibazar', 'chattogram': 'chittagong', 'cumilla': 'comilla', 'jashore': 'jessore',
+         'barishal': 'barisal', 'chapainawabganj': 'nawabganj', 'chapai nawabganj': 'nawabganj'},
+ 'IND': {'trichy': 'tiruchirappalli', 'narmadapuram': 'hoshangabad', 'keonjhar': 'kendujhar', 'burdwan': 'barddhaman',
+         'bardhaman': 'barddhaman', 'kutch': 'kachchh', 'prayagraj': 'allahabad', 'balasore': 'baleshwar', 'belagavi': 'belgaum',
+         'kalaburagi': 'gulbarga', 'shivamogga': 'shimoga', 'mysuru': 'mysore', 'ballari': 'bellary', 'tumakuru': 'tumkur',
+         'gurugram': 'gurgaon', 'balodabazar-bhatapara': 'baloda bazar', 'balodabazar': 'baloda bazar'},
+}
+# Viet Nam merged its provinces on 1 July 2025 (63 to 34). The place lists hold the old provinces, so a new province
+# stands for all the old ones merged into it (Government of Viet Nam, en.baochinhphu.vn, 15 April 2025).
+VN_MERGED = {'tuyen quang': ['ha giang'], 'lao cai': ['yen bai'], 'thai nguyen': ['bac kan'], 'phu tho': ['vinh phuc', 'hoa binh'],
+ 'bac ninh': ['bac giang'], 'hung yen': ['thai binh'], 'hai phong': ['hai duong'], 'ninh binh': ['ha nam', 'nam dinh'],
+ 'quang tri': ['quang binh'], 'da nang': ['quang nam'], 'quang ngai': ['kon tum'], 'gia lai': ['binh dinh'], 'khanh hoa': ['ninh thuan'],
+ 'lam dong': ['dak nong', 'binh thuan'], 'dak lak': ['phu yen'], 'ho chi minh': ['ba ria-vung tau', 'ba ria vung tau', 'binh duong'],
+ 'dong nai': ['binh phuoc'], 'tay ninh': ['long an'], 'can tho': ['soc trang', 'hau giang'], 'vinh long': ['ben tre', 'tra vinh'],
+ 'dong thap': ['tien giang'], 'ca mau': ['bac lieu'], 'an giang': ['kien giang']}
 DIRECTION_ONLY = re.compile(r'^(north|south|east|west|northern|southern|eastern|western|central|upper|lower|n|s|e|w)( ?(east|west))?$')
 
 def norm(s):
-    s = unicodedata.normalize('NFKD', s.replace('đ', 'd').replace('Đ', 'D'))
+    s = unicodedata.normalize('NFKD', s.replace('đ', 'd').replace('Đ', 'D').replace('ð', 'd').replace('Ð', 'D'))
     s = ''.join(c for c in s if not unicodedata.combining(c)).lower()
     s = re.sub(r"[^a-z0-9' -]", ' ', s).replace("'", '')
     return re.sub(r'\s+', ' ', s).strip()
@@ -83,7 +113,7 @@ def clean(part):
 def skel(n):
     """Spelling-tolerant key: Goainghat = Gowainghat, Borhanuddin = Burhanuddin, Banaripara = Banari Para."""
     n = n.replace(' ', '').replace('-', '')
-    for a, b in (('ow', 'o'), ('w', ''), ('u', 'o'), ('y', 'i'), ('ee', 'i'), ('oo', 'o'), ('ph', 'f'), ('v', 'b'), ('kh', 'k'), ('gh', 'g'), ('th', 't'), ('dh', 'd'), ('bh', 'b'), ('sh', 's'), ('ch', 'c'), ('z', 'j')):
+    for a, b in (('ow', 'o'), ('u', 'o'), ('y', 'i'), ('ee', 'i'), ('oo', 'o'), ('ph', 'f'), ('v', 'b'), ('kh', 'k'), ('gh', 'g'), ('th', 't'), ('dh', 'd'), ('bh', 'b'), ('sh', 's'), ('ch', 'c'), ('z', 'j')):
         n = n.replace(a, b)
     return re.sub(r'(.)\1+', r'\1', n)
 
@@ -96,7 +126,8 @@ LEVELS = {'ADM5': 'village', 'ADM4': 'local unit', 'ADM3': 'sub-district', 'town
 RANK = {'ADM5': 5, 'ADM4': 4, 'ADM3': 3, 'town': 3, 'ADM2': 2, 'ADM1': 1}
 
 class Country:
-    def __init__(self):
+    def __init__(self, iso=''):
+        self.iso = iso
         self.exact, self.loose, self.sk, self.units = defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
     def add(self, e, name):
         n = norm(re.sub(r'\([^)]*\)', ' ', name))
@@ -104,11 +135,21 @@ class Country:
         self.exact[n].append(e)
         bare = re.sub(r'\s+', ' ', SUFFIX_RE.sub(' ', n)).strip()
         if bare and bare != n: self.loose[bare].append(e)
+        # "Yunnan Province", "Weixi Lisu Autonomous County": also file the bare name.
+        stripped = re.sub(r'\s+', ' ', ADMIN_RE.sub(' ', SUFFIX_RE.sub(' ', n))).strip()
+        keys = {stripped}
+        if 'autonomous' in n: keys.add(n.split()[0])   # "Shuangjiang Lahu, Va, Blang and Dai Autonomous County"
+        for k in {k for k in keys if len(k) >= 4} - {n, bare}:   # never a short leftover: "Ha Tinh" is not "ha"
+            self.loose[k].append(e)
+            if e[0] in ('ADM1', 'ADM2'): self.units[k].append(e)
         self.sk[skel(n)].append(e)
         if e[0] in ('ADM1', 'ADM2'): self.units[n].append(e); self.units[skel(n)].append(e)
 
 def load(geo):
-    idx = defaultdict(Country)
+    class Index(dict):
+        def __missing__(self, iso):
+            self[iso] = Country(iso); return self[iso]
+    idx = Index()
     with gzip.open(geo / 'admin_points.tsv.gz', 'rt', encoding='utf-8') as f:
         head = f.readline().rstrip('\n').split('\t'); col = {k: i for i, k in enumerate(head)}
         for line in f:
@@ -127,7 +168,7 @@ def load(geo):
                 try: lat, lon = float(v[col['latitude']]), float(v[col['longitude']])
                 except (ValueError, IndexError): continue
                 names = {v[col[k]] for k in ('name', 'nameascii') if k in col} | set(v[col['namealt']].split('|') if 'namealt' in col else [])
-                for nm in names:
+                for nm in sorted(names):
                     if nm.strip(): idx[v[col['adm0_a3']]].add(('town', lat, lon, norm(v[col['adm1name']]) if 'adm1name' in col else '', '', nm), nm)
     return idx
 
@@ -137,7 +178,13 @@ def similar(a, b):
 def split_parts(location):
     text = location.replace('(', ',').replace(')', ',')
     out = []
-    for raw in re.split(r'[,;/]|\band\b|&|\bincluding\b|\balso\b', text):
+    pieces = []
+    for chunk in re.split(r'[,;/]', text):   # "Nanjiang and Xijiang rivers" stays one part, so the feature word covers both
+        sub = re.split(r'\band\b|&', chunk)
+        whole = len(sub) > 1 and re.search(r'\b(rivers|lakes|islands|beaches|bridges|channels|creeks|dams|ghats|mines|quarries|estuaries)$', norm(sub[-1])) \
+            and all(len(norm(x).split()) <= 2 and not ADMIN_RE.search(norm(x)) for x in sub[:-1])
+        pieces += [chunk] if whole else re.split(r'\band\b|&|\bincluding\b|\balso\b', chunk)
+    for raw in pieces:
         r = norm(raw)
         if r and not DIRECTION_ONLY.match(r): out.append((r, clean(raw)))
     return out
@@ -154,33 +201,85 @@ def fuzzy(keys, p, cut=.88):
     sp = skel(p)
     return [k for k in keys if k[:1] == p[:1] and abs(len(k) - len(p)) <= 3 and difflib.SequenceMatcher(None, skel(k), sp).ratio() >= cut]
 
+def district_word(raw, iso):
+    if iso == 'CHN': raw = re.sub(r'\b(county|counties|district|districts|prefecture|prefectures|city)\b', ' ', raw)   # Chinese counties are third-level units here
+    return DISTRICT_WORD.search(raw)
+
 def wanted_level(raw, iso):
+    if iso == 'CHN': raw = re.sub(r'\b(county|counties|district|districts|prefecture|prefectures|city)\b', ' ', raw)
     if PROVINCE_WORD.search(raw) or (iso in ADM1_COUNTIES and re.search(r'\bcounty\b', raw)): return 'ADM1'
     if DISTRICT_WORD.search(raw): return 'ADM2'
     return None
 
 def place(location, C, iso):
-    parts = split_parts(location)
+    al = ALIASES.get(iso, {})
+    # An alias replaces a name only where the name is not itself a district, or is not found at all.
+    parts = [(raw, al[p] if p in al and p not in C.units and (DISTRICT_WORD.search(raw) or not (p in C.exact or p in C.loose)) else p)
+             for raw, p in split_parts(location)]
     # Scopes: parts that name a province or district of this country. Candidates must lie inside one of them.
-    scopes = []
+    scopes, explicit, weak = [], set(), set()
     for raw, p in parts:
         if not p: continue
-        units = C.units.get(p, []) or C.units.get(skel(p), [])
-        if not units and DISTRICT_WORD.search(raw) and len(p) >= 5:   # "Jagatsinghpur district" = Jagatsinghapur
+        if SUBDISTRICT_WORD.search(raw) or re.search(r'\b(village|villages|union|ward|commune|cell|barangay|mouza|sub-county)\b', raw): weak.add(p)
+        units = C.units.get(p, []) or (C.units.get(skel(p), []) if iso not in EXACT_SPELLING else [])
+        if not units and district_word(raw, iso) and len(p) >= 5:   # "Jagatsinghpur district" = Jagatsinghapur
             units = [e for k in fuzzy([k for k in C.units if ' ' in k or len(k) > 4], p) for e in C.units[k]]
         want = wanted_level(raw, iso)
         if want and any(e[0] == want for e in units): units = [e for e in units if e[0] == want]
-        if units and len({(round(e[1]), round(e[2])) for e in units}) <= 2: scopes += [(p, e) for e in units]
+        if units and len({(round(e[1]), round(e[2])) for e in units}) <= 2:
+            scopes += [(p, e) for e in units]
+            if want and p not in weak: explicit.add(p)
         elif want and len(p) >= 4: return None   # "Montgomery County", "Raigad district": a named district we cannot pin down
+    def inside(c, p, e):
+        if c is e or similar(c[3], p) or similar(c[4], p) or similar(c[3], norm(e[5])) or similar(c[4], norm(e[5])): return True
+        if iso == 'VNM':   # a 2025 province stands for the old provinces merged into it
+            olds = VN_MERGED.get(p, [])
+            return any(similar(c[3], o) or (c[0] == 'ADM1' and similar(norm(c[5]), o)) for o in olds)
+        return False
+    def fits(p, e, keep):
+        return any(inside(e, q, f) or inside(f, p, e) or km(e[1:3], f[1:3]) <= 50 for q, f in scopes if q in keep)
+    # A name that is also a district elsewhere does not override a named district: "Conway, Horry County" (Conway, Arkansas),
+    # "Nawabganj upazila, Dinajpur" (Nawabganj district). Sub-district and village parts give way first, then bare names.
+    names = {p for p, _ in scopes}
+    if weak & names and names - weak:
+        scopes = [(p, e) for p, e in scopes if p not in weak or fits(p, e, names - weak)]
+    # "Soc Trang, Tra Vinh and Bac Lieu provinces", "Patna, ... and Vaishali districts": a plural names a list, so every
+    # unit in it counts, and a list of places far apart gets no point below.
+    if re.search(r'\b(provinces|districts|counties|states|regions|divisions|regencies|prefectures)\b', norm(location)):
+        explicit |= {p for p, _ in scopes if p not in weak}
+    if explicit:
+        scopes = [(p, e) for p, e in scopes if p in explicit or p in weak or fits(p, e, explicit)]
+    # Two provinces, or two units named as such, that lie apart: a record about several places gets no point.
+    # (A bare district name may be a homonym of a place inside another unit; the candidate checks below handle it.)
+    byname = defaultdict(list)
+    for p, e in scopes: byname[p].append(e)
+    names = [p for p in byname if p in explicit or any(e[0] == 'ADM1' for e in byname[p])]
+    found_all = lambda: []
+    def holds(g, r, x):   # unit g (named r in the text) contains x, by g's own level
+        if x is g or RANK[x[0]] <= RANK[g[0]]: return False
+        own = norm(g[5])
+        if g[0] == 'ADM1':
+            return similar(x[3], own) or similar(x[3], r) or (iso == 'VNM' and any(similar(x[3], o) for o in VN_MERGED.get(r, [])))
+        return similar(x[4], own) or similar(x[4], r)
+    def holder(*_):   # "Cai Be and Tan Phu Dong districts, Tien Giang Province": one named unit holds every other place named
+        for r, g in scopes:
+            if g[0] == 'ADM1' and not (iso in ADM1_OK or iso in ADM1_COUNTIES): continue
+            if all(q == r or any(holds(g, r, x) for x in byname[q]) for q in byname):
+                if all(holds(g, r, c) or similar(norm(c[5]), r) for q, c in found_all()): return g
+    for i, p in enumerate(names):
+        for q in names[i + 1:]:
+            if all(not inside(e, q, f) and not inside(f, p, e) and km(e[1:3], f[1:3]) > FAR_KM for e in byname[p] for f in byname[q]):
+                return holder(byname[p][0], p, byname[q][0], q)
     scope_names = {p for p, _ in scopes}
     def in_scope(c, own):
         others = [(p, e) for p, e in scopes if p != own]
         if not others: return True
         for p, e in others:
-            if c is e or similar(c[3], p) or similar(c[4], p) or similar(c[3], norm(e[5])) or similar(c[4], norm(e[5])): return True
+            if inside(c, p, e) or inside(e, own, c): return True   # c lies in that unit, or that unit lies in c
             if not c[3] and not c[4] and km(c[1:3], e[1:3]) <= 50: return True
         return False
-    found, pending = [], []
+    found, pending, city_parts = [], [], set()
+    found_all = lambda: found
     for raw, p in parts:
         if not p: continue
         if SKIP_RE.search(raw) and p not in C.exact:
@@ -188,16 +287,26 @@ def place(location, C, iso):
             q = re.sub(r'\s+', ' ', SKIP_RE.sub(' ', p)).strip()
             if not (scopes and q and q in C.exact and any(in_scope(c, q) for c in C.exact[q])): continue
             p = q
-        if DISTRICT_WORD.search(raw) and p in scope_names:   # a district named as such stands for the district
+        if iso not in ADM1_OK and iso not in ADM1_COUNTIES and any(e[0] == 'ADM1' and norm(re.sub(r'\([^)]*\)', ' ', e[5])) in (p, p + ' province', p + ' state', p + ' region') for e in C.exact.get(p, []) + C.loose.get(p, [])) \
+                and not any(e[0] in ('ADM2', 'town') for e in C.exact.get(p, [])):
+            continue   # "Haryana", "Odisha", "Henan": a large province, never a village or county that shares its name.
+                       # A province that is also a district or town of that name ("Sylhet", "Shkoder") keeps those.
+        if district_word(raw, iso) and p in scope_names:   # a district named as such stands for the district
             cands = [e for q, e in scopes if q == p]
             if not cands: continue
         else:
-            cands = C.exact.get(p) or C.loose.get(p) or C.sk.get(skel(p)) or []
+            bare = re.sub(r'\s+', ' ', SUFFIX_RE.sub(' ', p)).strip()   # "Can Tho City", "TP Can Tho"
+            cands = C.exact.get(p) or C.loose.get(p) or (iso not in EXACT_SPELLING and C.sk.get(skel(p))) or (bare != p and (C.exact.get(bare) or C.loose.get(bare))) or []
             if not cands and scopes and len(p) >= 5:   # a spelling variant inside a named district
                 cands = [c for k in fuzzy(C.exact.keys(), p) for c in C.exact[k] if in_scope(c, p)]
-        cands = [c for c in cands if c[0] != 'ADM1' or iso in ADM1_OK]
+        cands = [c for c in cands if c[0] != 'ADM1' or iso in ADM1_OK or (iso in ADM1_COUNTIES and re.search(r'\bcounty\b', raw))]
         if p in scope_names:   # a name that is also a district means the district, not a town of that name
-            units = [c for c in cands if c[0] in ('ADM1', 'ADM2')]
+            units = [c for c in cands if c[0] in ('ADM1', 'ADM2')] or [e for q, e in scopes if q == p and (e[0] != 'ADM1' or iso in ADM1_OK)]
+            # A bare city name means the town when the unit carries another name ("Larache Province", "Ha Noi" for Hanoi)
+            # and a town of that name lies in it. A unit named exactly so ("Sylhet") stays the unit.
+            towns = [c for c in (C.exact.get(p, []) + C.sk.get(skel(p), [])) if c[0] == 'town' and any(km(c[1:3], u[1:3]) <= 50 for u in units)]
+            if towns and not DISTRICT_WORD.search(raw) and not SUBDISTRICT_WORD.search(raw) and not any(norm(u[5]) == p for u in units):
+                units = towns[:1]; city_parts.add(p)
             if units: cands = units
         if SUBDISTRICT_WORD.search(raw):
             sub = [c for c in cands if c[0] in ('ADM3', 'ADM4')]
@@ -212,14 +321,21 @@ def place(location, C, iso):
     # Same name in several places: keep the one that lies near another place the text names.
     for p, pool in pending:
         near = [c for c in pool if any(km(c[1:3], f[1:3]) <= 30 for _, f in found if RANK[f[0]] >= 3)]
+        if len(near) != 1:   # "huyen Chau Thanh, tinh Dong Thap": the old province of that name before the ones merged into it
+            near = [c for c in pool if any(similar(c[3], q) for q in scope_names)]
         if len(near) == 1: found.append((p, near[0]))
-    found = [(p, c) for p, c in found if c[0] != 'ADM1' or iso in ADM1_OK]
+    found = [(p, c) for p, c in found if c[0] != 'ADM1' or iso in ADM1_OK or iso in ADM1_COUNTIES]
     if not found: return None
-    top = max(found, key=lambda m: RANK[m[1][0]])
+    # A city that stands for its unit ("Phuc Tho district, Hanoi") gives way to the places named inside it.
+    # So does a town whose name is the province or district of another match ("Thot Not District, Can Tho City").
+    def container(m):
+        nm = norm(m[1][5])
+        return m[0] in city_parts or (m[1][0] == 'town' and any(f is not m and (similar(f[1][3], nm) or similar(f[1][4], nm)) for f in found))
+    top = max([m for m in found if not container(m)] or found, key=lambda m: RANK[m[1][0]])
     if REGION_RE.search(norm(location)) and not scopes: return None   # "Mekong Delta and Ha Noi", "multiple provinces"
     for p, c in found:   # another named place far away: a record about several places gets no point
-        if c is top[1] or similar(top[1][3], p) or similar(top[1][4], p): continue
-        if km(top[1][1:3], c[1:3]) > FAR_KM: return None
+        if c is top[1] or similar(top[1][3], p) or similar(top[1][4], p) or inside(top[1], p, c) or inside(c, top[0], top[1]): continue
+        if km(top[1][1:3], c[1:3]) > FAR_KM: return holder(top[1], top[0], c, p)
     return top[1]
 
 def main():
@@ -227,22 +343,28 @@ def main():
     report = Path(sys.argv[sys.argv.index('--report') + 1]) if '--report' in sys.argv else None
     archive = json.loads((repo / 'public/data/archive.json').read_text())
     idx = load(geo)
+    hints_file = repo / 'lenses/place-hints.json'
+    hints = json.loads(hints_file.read_text())['records'] if hints_file.exists() else {}
     out, stats, lines = {}, defaultdict(lambda: [0, 0]), []
     for r in archive['records']:
-        if r['layer'] != 'Watch records' or not (r.get('location') or '').strip() or not r['countries'] or r['gid'] in REVIEWED_WRONG: continue
+        loc, hint = (r.get('location') or '').strip(), hints.get(r['gid'])
+        if r['layer'] != 'Watch records' or not (loc or hint) or not r['countries'] or r['gid'] in REVIEWED_WRONG: continue
         iso = ISO3.get(r['countries'][0])
         if not iso: continue
         stats[iso][0] += 1
-        hit = place(r['location'], idx[iso], iso) if iso in idx else None
+        hit = place(loc, idx[iso], iso) if iso in idx and loc else None
+        if not hit and hint and iso in idx:   # the place read from the record's title and summary
+            hit, loc = place(hint, idx[iso], iso), 'HINT ' + hint
         if hit:
             stats[iso][1] += 1
-            out[r['gid']] = [round(hit[1], 4), round(hit[2], 4), LEVELS[hit[0]], hit[5]]
-            lines.append(f"{iso}\t{LEVELS[hit[0]]}\t{r['location'][:90]}\t=> {hit[5]} ({hit[4] or '-'}, {hit[3] or '-'})")
+            level = 'county' if hit[0] == 'ADM1' and iso in ADM1_COUNTIES else LEVELS[hit[0]]
+            out[r['gid']] = [round(hit[1], 4), round(hit[2], 4), level, hit[5]]
+            lines.append(f"{iso}\t{LEVELS[hit[0]]}\t{loc[:90]}\t=> {hit[5]} ({hit[4] or '-'}, {hit[3] or '-'})")
     (repo / 'lenses').mkdir(exist_ok=True)
     (repo / 'lenses/places.json').write_text(json.dumps({'about': 'Approximate point for each watch record, matched by name from its location text to geoBoundaries admin units (CC BY 4.0) and Natural Earth populated places (public domain) by scripts/geo/match_places.py. A point marks the named unit, not the exact site.', 'records': dict(sorted(out.items()))}, ensure_ascii=False, separators=(',', ':')) + '\n')
     lv = defaultdict(int)
     for v in out.values(): lv[v[2]] += 1
-    summary = [f"placed {len(out)} of {sum(s[0] for s in stats.values())} records with location text", 'by level: ' + ', '.join(f'{k} {v}' for k, v in sorted(lv.items(), key=lambda x: -x[1]))]
+    summary = [f"placed {len(out)} of {sum(s[0] for s in stats.values())} records with location text or a place read from the text", 'by level: ' + ', '.join(f'{k} {v}' for k, v in sorted(lv.items(), key=lambda x: -x[1]))]
     summary += [f"{k}\t{s[1]}/{s[0]}" for k, s in sorted(stats.items(), key=lambda x: -x[1][0])]
     print('\n'.join(summary[:40]))
     if report: report.write_text('\n'.join(summary) + '\n\n' + '\n'.join(lines) + '\n')

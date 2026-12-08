@@ -109,6 +109,14 @@ if (existsSync(placesPath)) {
   const placed = JSON.parse(read('lenses/places.json')).records;
   for (const [gid, p] of Object.entries(placed)) ok(Array.isArray(p) && Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180 && typeof p[2] === 'string' && typeof p[3] === 'string', `places: ${gid} has a point`);
   ok(archive.records.filter(r => r.place).length >= Object.keys(placed).length * .99, 'places merged into the archive');
+  if (existsSync(path.join(root, 'lenses/place-hints.json'))) {   // places read from each record's own text: every name must be in it
+    const byGid = new Map(archive.records.map(r => [r.gid, r]));
+    const plain = s => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ');
+    for (const [gid, hint] of Object.entries(JSON.parse(read('lenses/place-hints.json')).records)) {
+      const r = byGid.get(gid), text = r ? plain([r.location, r.titleEn || r.title, r.summary].join(' ')) : '';
+      ok(r && hint.split(',').every(part => text.includes(plain(part.trim()))), `place hints: ${gid} names only places in its own text`);
+    }
+  }
 }
 ok(UNEP_FRONTS.length === 6 && UNEP_FRONTS.every((x, i) => x[0] === i + 1), 'six UNEP 2026 fronts in order');
 ok(UNEP.every((u, i) => u.n === i + 1 && u.label === UNEP_FRONTS[i][1] && u.quote), 'UNEP labels in the browser match the indexing rules');
