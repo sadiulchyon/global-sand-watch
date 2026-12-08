@@ -38,6 +38,7 @@ Every record in `public/data/archive.json` has this shape. Every collection (cou
 | `domains` | string[] | `Hydrogeomorphic`, `Ecological`, `Socio-economic`. Same rule as `stages`. |
 | `frameworkSource` | string | `review table`, `AI agent coding of the abstract`, or `derived` (keyword rules). |
 | `benefits` | string[] | Set by the aggregator from the reviewed list `lenses/benefits.json`: kinds of benefit the source reports. Empty for records not yet reviewed. |
+| `place` | [lat, lon, level, name] | Set by the aggregator from `lenses/places.json` (watch records only): the admin unit or town the location text names, matched by `scripts/geo/match_places.py`. Approximate; absent when no place could be matched safely. |
 | `impacts` | string[] | Set by the aggregator: reported impacts (erosion, bridges and roads, flooding, water, farmland and homes, fish and wildlife, deaths and injuries) matched by keyword rules over topics and titles. |
 | `unep` | number[] | Set by the aggregator: the six fronts for action (1–6) of UNEP's 2026 *Sand and Sustainability* report, matched by keyword rules. |
 

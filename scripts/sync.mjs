@@ -96,6 +96,11 @@ const benefitsFile = path.join(root, 'lenses/benefits.json');
 const benefitLens = existsSync(benefitsFile) ? JSON.parse(readFileSync(benefitsFile, 'utf8')) : {records: {}, categories: []};
 for (const r of records) r.benefits = benefitLens.records[r.gid] || [];
 
+// Reported places: an approximate point per watch record, matched from its location text by scripts/geo/match_places.py.
+const placesFile = path.join(root, 'lenses/places.json');
+const places = existsSync(placesFile) ? JSON.parse(readFileSync(placesFile, 'utf8')).records : {};
+for (const r of records) { if (places[r.gid]) r.place = places[r.gid]; else delete r.place; }
+
 records.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid));
 const archive = {
   schemaVersion: 1,

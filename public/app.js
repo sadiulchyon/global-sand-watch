@@ -249,7 +249,7 @@ let current = [];   // the records in view, for export
 function archivePage(params) {
   const f = Object.fromEntries(FILTER_KEYS.map(k => [k, params[k] || '']));
   let sort = ['oldest', 'title'].includes(params.sort) ? params.sort : 'newest', shown = PAGE;
-  let mview = VIEWS[params.view] ? params.view : 'world';
+  let mview = VIEWS[params.view] ? params.view : 'world', showPlaces = params.places !== 'off';
   const open = EXTRA.some(k => f[k]);
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
   view.innerHTML = `<section class="archive wrap">
@@ -257,11 +257,12 @@ function archivePage(params) {
     <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div></figure>
     <div class="map-controls below">
         <div class="seg" role="group" aria-label="Evidence">${LAYERS.map(([v, t]) => `<button type="button" data-layer="${esc(v)}">${t === 'All' ? 'All evidence' : t}</button>`).join('')}</div>
+        <button type="button" class="places-toggle" aria-pressed="true">Reported places</button>
         <div class="seg" role="group" aria-label="Map view">${VIEW_NAMES.map(([v, t]) => `<button type="button" data-view="${v}"${SHORT_VIEW[v] ? ` aria-label="${esc(t)}"><span class="wide">${esc(t)}</span><span class="narrow">${esc(SHORT_VIEW[v])}</span>` : `>${esc(t)}`}</button>`).join('')}</div>
       </div>
     <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
     <p class="legend"></p>
-    <p class="map-note">Select a country, a river basin or a region view to filter the records below; select a country or basin again to clear. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Dots are approximate basin positions, not extraction sites. Shading counts sources, not mining events.</p>
+    <p class="map-note">Select a country, a river basin or a region view to filter the records below; select a country or basin again to clear. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Large dots are approximate basin positions. Small dots are the places records name (a village, union, commune, sub-district, town or district), matched by name to geoBoundaries (CC BY 4.0) and Natural Earth places; each marks the named unit, not the exact site. Select a country to zoom to its places, and a small dot to list its records. Shading counts sources, not mining events.</p>
     <form class="filters" id="filters" role="search">
       <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
@@ -340,14 +341,15 @@ function archivePage(params) {
   // The map shades what the other filters leave; a country or basin filter shows as the selection.
   let intro = true;
   const drawMap = () => {
-    const sel = f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
-    const map = countryMap($('.the-map', view), {records: filterRecords(state.records, {...f, basin: '', country: '', layer: ''}), basins: state.registry.basins},
-      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel, filtered: FILTER_KEYS.some(k => f[k] && !['basin', 'country', 'layer'].includes(k)),
-        onPick: s => { f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
+    const sel = f.site ? {kind: 'site', id: f.site} : f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
+    const map = countryMap($('.the-map', view), {records: filterRecords(state.records, {...f, basin: '', country: '', layer: '', site: ''}), basins: state.registry.basins},
+      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel, filtered: FILTER_KEYS.some(k => f[k] && !['basin', 'country', 'layer', 'site'].includes(k)), places: showPlaces, country: f.country,
+        onPick: s => { if (s?.kind === 'site') { f.site = s.id; update(); return; } if (!s && f.site) { f.site = ''; update(); return; } f.site = ''; f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
     intro = false;
     $('.swipe', view).hidden = mview !== 'world';   /* shown on phones only, where the world map scrolls sideways */
     $('.legend', view).innerHTML = map.steps.map((s, i) => `<span><i style="background:${SHADES[i]}"></i>${fmt(s)}${i === map.steps.length - 1 ? '+' : s === map.steps[i + 1] - 1 ? '' : '–' + fmt(map.steps[i + 1] - 1)}</span>`).join('') +
-      (f.layer === RESEARCH ? '' : '<span><i class="dot watched"></i>watched basin</span>') + (f.layer === WATCHED ? '' : '<span><i class="dot lit"></i>research only</span>');
+      (f.layer === RESEARCH ? '' : '<span><i class="dot watched"></i>watched basin</span>') + (f.layer === WATCHED ? '' : '<span><i class="dot lit"></i>research only</span>') + (showPlaces ? '<span><i class="dot site"></i>reported place</span>' : '');
+    $('.places-toggle', view).setAttribute('aria-pressed', String(showPlaces));
   };
   const update = () => {
     shown = PAGE;
@@ -355,7 +357,7 @@ function archivePage(params) {
     drawMap();
     drawFilters();
     drawResults();
-    history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort, view: mview === 'world' ? '' : mview}));
+    history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort, view: mview === 'world' ? '' : mview, places: showPlaces ? '' : 'off'}));
   };
 
   let timer;
@@ -376,6 +378,7 @@ function archivePage(params) {
   form.addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); f.q = form.elements.q.value.trim(); update(); });
   form.addEventListener('reset', e => { e.preventDefault(); for (const k of FILTER_KEYS) f[k] = ''; form.elements.q.value = ''; mview = 'world'; update(); });
   $('.map-controls', view).addEventListener('click', e => {
+    if (e.target.closest('.places-toggle')) { showPlaces = !showPlaces; if (!showPlaces) f.site = ''; update(); return; }
     const l = e.target.closest('[data-layer]'), v = e.target.closest('[data-view]');
     if (l) { f.layer = l.dataset.layer; update(); }
     if (v) {

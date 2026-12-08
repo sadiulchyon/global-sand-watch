@@ -24,6 +24,7 @@ Three kinds of source feed it:
 - `tools/literature/`: research-layer scripts and the shared page checker `verify.py`.
 - `collector/`: the daily collector (`.github/workflows/collect.yml`); needs API-key repository secrets.
 - `docs/record-schema.md`: record format.
+- `lenses/places.json`: approximate point per watch record (village, union, commune, sub-district, town or district named in `location`), built by `scripts/geo/match_places.py` from geoBoundaries and Natural Earth (see `scripts/geo/README.md`). Re-run it after imports; read a sample of its report before committing.
 - `lenses/benefits.json`: reviewed list of records reporting a benefit of extraction (Insights and the archive filter). After an import, run `node tools/benefits/candidates.mjs --new`, read each candidate and add only those whose source states a benefit.
 - Policy documents: `policy/documents/<id>.json` (one per country; format in `docs/policy-documents.md`), built into `public/data/policy.json` by `node scripts/build-policy.mjs` for the Policies page. The comparative analysis (framework, summaries, quotes, report, its tools) is kept privately in the project files, not in this repository (owner, 7 December 2026).
 

@@ -105,6 +105,12 @@ select option { background: var(--bg-2); color: var(--text); }
 .cmap .labels text.dark { fill: rgba(12, 22, 18, .72); stroke: rgba(240, 225, 195, .4); }
 @media (max-width: 720px) { .cmap .labels { display: none; } }   /* names would be too small to read */
 .pin { cursor: pointer; }
+.cmap.sites-on .pin .core { fill-opacity: .28; stroke-opacity: .5; } .cmap.sites-on .pin .ring { display: none; }
+.site { fill: var(--sand); fill-opacity: .72; stroke: var(--bg); stroke-width: .6px; vector-effect: non-scaling-stroke; cursor: pointer; transition: fill-opacity .2s; }
+.site:hover, .site:focus-visible { fill-opacity: 1; outline: none; stroke: var(--text); }
+.site.sel { fill: var(--text); fill-opacity: 1; stroke: var(--sand); stroke-width: 1.4px; }
+.places-toggle { font: inherit; font-size: 13.5px; color: var(--muted); background: var(--panel); border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+.places-toggle[aria-pressed="true"] { color: var(--bg); background: var(--sand); border-color: var(--sand); }
 .pin .core { fill: var(--cyan); stroke: var(--bg); stroke-width: 1.1px; vector-effect: non-scaling-stroke; transition: fill .2s; }
 .pin.lit .core { fill: var(--bg); stroke: var(--cyan); stroke-width: 1px; }
 .pin.planned { cursor: default; } .pin.planned .core { fill: var(--bg); stroke: var(--sand); stroke-width: 1.4px; stroke-dasharray: 2 2; }
@@ -174,7 +180,7 @@ select option { background: var(--bg-2); color: var(--text); }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 13px; color: var(--dim); margin: 16px 0 0; }
 .legend i { display: inline-block; width: 14px; height: 10px; border-radius: 3px; margin-right: 7px; vertical-align: 0; }
 .legend i.dot { width: 10px; height: 10px; border-radius: 50%; margin-right: 7px; }
-.legend i.watched { background: var(--cyan); } .legend i.lit { background: var(--bg); border: 1.5px solid var(--cyan); }
+.legend i.watched { background: var(--cyan); } .legend i.site { background: var(--sand); width: 7px; height: 7px; } .legend i.lit { background: var(--bg); border: 1.5px solid var(--cyan); }
 .map-note { margin: 6px 0 0; font-size: 12.5px; color: var(--dim); }
 .sel-card { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 36px; margin-top: 22px; padding: 18px 22px; min-height: 92px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); }
 .sel-card > * { animation: fade .35s ease-out; }
