@@ -90,8 +90,7 @@ function home() {
   const ways = [
     ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them, and export them as CSV or references.`],
     ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.'],
-    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.'],
-    ['/method', 'Method', 'How records are collected and checked, and what the counts can and cannot tell you.']
+    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.']
   ];
   view.innerHTML = `
     <section class="hero">
@@ -153,7 +152,6 @@ function themeShares(records) {
   for (const r of records) for (const t of r.themes) counts.set(t, (counts.get(t) || 0) + 1);
   return [...counts.entries()].sort((a, b) => b[1] - a[1]);
 }
-const planUrl = w => `${REPO}/blob/main/${w.collectionPlan || w.archivePath}`;
 const planLabel = w => w.collectionPlan ? 'collection plan' : 'data';
 
 function basinCard(b, recs, studies, hidden) {
@@ -544,7 +542,7 @@ async function drawPolicies(params) {
     </form>
     <p id="pcount" class="sec-note"></p>
     <div id="plist"></div>
-    <p class="sec-note">Data updated ${esc(dateLabel({date: updated}))}. Open data: <a href="data/policy.json">policy.json</a>. Each document's address was opened and its date checked against the page when it was collected; a status of Unknown means whether it is still in force was not established.</p>
+    <p class="sec-note">Data updated ${esc(dateLabel({date: updated}))}. Each document's address was opened and its date checked against the page when it was collected; a status of Unknown means whether it is still in force was not established.</p>
   </section>`;
   const form = $('.pfilter', view);
   form.country.value = countries.some(c => c.id === params.country) ? params.country : '';
@@ -567,18 +565,6 @@ async function drawPolicies(params) {
   };
   form.addEventListener('input', draw);
   draw();
-}
-
-/* ---------- method ---------- */
-function methodPage() {
-  view.replaceChildren($('#tpl-method').content.cloneNode(true));
-  const hosted = state.registry.watches.filter(w => w.hosted && w.kind !== 'literature');
-  const lit = state.registry.watches.find(w => w.kind === 'literature');
-  const r = state.records, shared = state.archive.crossWatchDuplicates;
-  $('#live-counts', view).textContent = `The archive holds ${fmt(r.length)} records, ${fmt(r.filter(x => x.category === 'Research').length)} of them research studies, from ${hosted.length} country and basin collections and the research literature. It was last updated on ${dateLabel({date: state.archive.updated})}.${shared ? ` ${fmt(shared)} sources are filed by more than one collection and counted in each.` : ''}`;
-  $('#collection-links', view).innerHTML = 'Collections: ' + hosted.map(w => `${esc(w.name)} (${w.collectionPlan ? `<a href="${esc(planUrl(w))}">collection plan</a>, ` : ''}<a href="${REPO}/blob/main/${esc(w.archivePath)}">data</a>)`).join(' · ') +
-    (lit ? ` · ${esc(lit.name)} (<a href="${REPO}/blob/main/${esc(lit.archivePath)}">data</a>, <a href="${REPO}/tree/main/tools/literature">tools</a>)` : '') +
-    '<br>Open data: <a href="data/archive.json">archive.json</a> holds every record shown here.';
 }
 
 /* ---------- record dialog ---------- */
@@ -659,9 +645,9 @@ function toast(text) {
 }
 
 /* ---------- pages and addresses ---------- */
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], method: [methodPage, 'Method and limits']};
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
-const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/method'};
+const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/'};
 function upgradeAddress() {
   const q = new URLSearchParams(location.search);
   if ([...q.keys()].some(k => FILTER_KEYS.includes(k) || k === 'record' || k === 'sort')) {
