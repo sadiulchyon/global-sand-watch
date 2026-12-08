@@ -141,10 +141,19 @@ def split_parts(location):
 DISTRICT_WORD = re.compile(r'\b(district|districts|county|counties|province|provinces|division|divisions|zila|zilla|state|states|region|regions|regency|prefecture|governorate|wilaya|department|departement|oblast|tinh)\b')
 SUBDISTRICT_WORD = re.compile(r'\b(upazila|upazilas|tehsil|tehsils|taluka|taluk|block|blocks|mandal|sub-county|subcounty|commune|communes|huyen|amphoe|srok|municipality|municipio|thana)\b')
 
+PROVINCE_WORD = re.compile(r'\b(province|provinces|tinh|state|states|region|regions|division|divisions|governorate|wilaya|oblast)\b')
+ADM1_COUNTIES = {'KEN', 'LBR'}   # counties are first-level units there
+REGION_RE = re.compile(r'\b(delta|multiple|several|various|nationwide|across|countrywide|basin-wide|other provinces|other districts)\b')
+
 def fuzzy(keys, p, cut=.88):
     import difflib
     sp = skel(p)
-    return [k for k in keys if abs(len(k) - len(p)) <= 3 and difflib.SequenceMatcher(None, skel(k), sp).ratio() >= cut]
+    return [k for k in keys if k[:1] == p[:1] and abs(len(k) - len(p)) <= 3 and difflib.SequenceMatcher(None, skel(k), sp).ratio() >= cut]
+
+def wanted_level(raw, iso):
+    if PROVINCE_WORD.search(raw) or (iso in ADM1_COUNTIES and re.search(r'\bcounty\b', raw)): return 'ADM1'
+    if DISTRICT_WORD.search(raw): return 'ADM2'
+    return None
 
 def place(location, C, iso):
     parts = split_parts(location)
@@ -155,8 +164,10 @@ def place(location, C, iso):
         units = C.units.get(p, []) or C.units.get(skel(p), [])
         if not units and DISTRICT_WORD.search(raw) and len(p) >= 5:   # "Jagatsinghpur district" = Jagatsinghapur
             units = [e for k in fuzzy([k for k in C.units if ' ' in k or len(k) > 4], p) for e in C.units[k]]
-        units = [e for e in units if e[0] == 'ADM2' or iso not in ADM1_OK or e[0] == 'ADM1']
+        want = wanted_level(raw, iso)
+        if want and any(e[0] == want for e in units): units = [e for e in units if e[0] == want]
         if units and len({(round(e[1]), round(e[2])) for e in units}) <= 2: scopes += [(p, e) for e in units]
+        elif want and len(p) >= 4: return None   # "Montgomery County", "Raigad district": a named district we cannot pin down
     scope_names = {p for p, _ in scopes}
     def in_scope(c, own):
         others = [(p, e) for p, e in scopes if p != own]
@@ -175,6 +186,7 @@ def place(location, C, iso):
             p = q
         if DISTRICT_WORD.search(raw) and p in scope_names:   # a district named as such stands for the district
             cands = [e for q, e in scopes if q == p]
+            if not cands: continue
         else:
             cands = C.exact.get(p) or C.loose.get(p) or C.sk.get(skel(p)) or []
             if not cands and scopes and len(p) >= 5:   # a spelling variant inside a named district
@@ -191,14 +203,16 @@ def place(location, C, iso):
         pool = scoped or cands
         if not pool: continue
         if any(km(pool[0][1:3], c[1:3]) > HOMONYM_KM for c in pool): pending.append((p, pool)); continue
+        if not scopes and all(c[0] in ('ADM4', 'ADM5') for c in pool): continue   # a village name with no district named: too risky
         found.append((p, max(pool, key=lambda c: RANK[c[0]])))
     # Same name in several places: keep the one that lies near another place the text names.
     for p, pool in pending:
-        near = [c for c in pool if any(km(c[1:3], f[1:3]) <= 30 for _, f in found)]
+        near = [c for c in pool if any(km(c[1:3], f[1:3]) <= 30 for _, f in found if RANK[f[0]] >= 3)]
         if len(near) == 1: found.append((p, near[0]))
     found = [(p, c) for p, c in found if c[0] != 'ADM1' or iso in ADM1_OK]
     if not found: return None
     top = max(found, key=lambda m: RANK[m[1][0]])
+    if REGION_RE.search(norm(location)) and not scopes: return None   # "Mekong Delta and Ha Noi", "multiple provinces"
     for p, c in found:   # another named place far away: a record about several places gets no point
         if c is top[1] or similar(top[1][3], p) or similar(top[1][4], p): continue
         if km(top[1][1:3], c[1:3]) > FAR_KM: return None
