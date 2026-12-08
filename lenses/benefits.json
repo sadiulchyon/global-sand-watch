@@ -1,0 +1,678 @@
+{
+ "about": "Records that report a benefit of sand or gravel extraction, as stated by the source (a claim by an official, operator, worker or study is still recorded as reported). Candidates were found by keyword rules (tools/benefits/candidates.mjs) and each was read and kept or set aside by hand. Records added later are not tagged until the list is reviewed again.",
+ "reviewed": "2026-12-08",
+ "categories": [
+  {
+   "name": "Jobs and income",
+   "description": "Work and earnings from digging, loading, diving, dredging, trading and hauling sand and gravel, including youth and women's income. UNEP 2026 (p. 12) calls it precarious income \"where formal opportunities are scarce\"."
+  },
+  {
+   "name": "Public revenue",
+   "description": "Royalties, lease and auction income, taxes and levies collected by national, provincial or local governments."
+  },
+  {
+   "name": "Construction materials and development",
+   "description": "Supply of sand and gravel for housing, roads and public works, including easing shortages or lowering prices. UNEP 2026 (p. 44): artisanal mining supplies \"essential materials for roads, housing, and public works\"."
+  },
+  {
+   "name": "Flood control, navigation and desilting",
+   "description": "Removal of sediment presented as reducing flood risk, restoring channel or reservoir capacity, or keeping waterways navigable."
+  },
+  {
+   "name": "Coastal protection with dredged sand",
+   "description": "Dredged or offshore sand used for beach nourishment, dune building and shoreline protection, and other beneficial use of dredged material."
+  },
+  {
+   "name": "Benefit sharing and community funds",
+   "description": "Shares of royalties or proceeds for landowners, cooperatives or communities. UNEP 2026 (p. 13) notes such funds can support public goods but are \"vulnerable to elite capture and misuse\"."
+  },
+  {
+   "name": "After-use of mined sites",
+   "description": "Former pits and quarries reused for flood storage, water supply, wetlands or wildlife."
+  }
+ ],
+ "records": {
+  "bangladesh:BSW-011": [
+   "Jobs and income"
+  ],
+  "bangladesh:BSW-02640722414c5e2e": [
+   "Flood control, navigation and desilting"
+  ],
+  "bangladesh:BSW-3828af52031653ef": [
+   "Jobs and income"
+  ],
+  "bangladesh:BSW-4e59cdfabb4eaba1": [
+   "Flood control, navigation and desilting"
+  ],
+  "bangladesh:BSW-89d1037986b1b281": [
+   "Coastal protection with dredged sand"
+  ],
+  "bangladesh:BSW-8bf1aa048bee4e11": [
+   "Jobs and income"
+  ],
+  "bangladesh:BSW-a85dcaa3140e634a": [
+   "Jobs and income"
+  ],
+  "bangladesh:BSW-b0120492880550d1": [
+   "Jobs and income"
+  ],
+  "bangladesh:BSW-b72e0df894a5487b": [
+   "Jobs and income"
+  ],
+  "bangladesh:BSW-bba82430103f0133": [
+   "Flood control, navigation and desilting"
+  ],
+  "bangladesh:BSW-c183b8682808d783": [
+   "Public revenue"
+  ],
+  "bangladesh:BSW-d2330f1f94062f28": [
+   "Flood control, navigation and desilting"
+  ],
+  "bhutan:BTN-002": [
+   "Construction materials and development"
+  ],
+  "bosnia:BIH-004": [
+   "Flood control, navigation and desilting"
+  ],
+  "brazil:BRA-054": [
+   "Coastal protection with dredged sand"
+  ],
+  "burkina-faso:BFA-004": [
+   "Jobs and income"
+  ],
+  "burkina-faso:BFA-008": [
+   "Jobs and income"
+  ],
+  "burkina-faso:BFA-010": [
+   "Jobs and income"
+  ],
+  "burkina-faso:BFA-016": [
+   "Jobs and income"
+  ],
+  "burundi:BDI-007": [
+   "Flood control, navigation and desilting"
+  ],
+  "cameroon:CMR-004": [
+   "Construction materials and development"
+  ],
+  "cameroon:CMR-007": [
+   "Jobs and income"
+  ],
+  "canada:CAN-029": [
+   "Jobs and income"
+  ],
+  "central-african-republic:CAF-001": [
+   "Jobs and income"
+  ],
+  "central-african-republic:CAF-008": [
+   "Jobs and income"
+  ],
+  "chad:TCD-001": [
+   "Jobs and income"
+  ],
+  "chile:CHL-026": [
+   "Jobs and income"
+  ],
+  "congo-brazzaville:COG-001": [
+   "Public revenue"
+  ],
+  "dominican-republic:DOM-006": [
+   "Flood control, navigation and desilting"
+  ],
+  "dr-congo:COD-001": [
+   "Jobs and income"
+  ],
+  "dr-congo:COD-012": [
+   "Jobs and income"
+  ],
+  "dr-congo:COD-019": [
+   "Jobs and income"
+  ],
+  "dr-congo:COD-039": [
+   "Jobs and income",
+   "Construction materials and development"
+  ],
+  "ecuador:ECU-017": [
+   "Flood control, navigation and desilting"
+  ],
+  "el-salvador:SLV-007": [
+   "Jobs and income"
+  ],
+  "ethiopia:ETH-008": [
+   "Jobs and income"
+  ],
+  "ethiopia:ETH-012": [
+   "Jobs and income"
+  ],
+  "ethiopia:ETH-013": [
+   "Jobs and income"
+  ],
+  "ethiopia:ETH-020": [
+   "Jobs and income",
+   "Benefit sharing and community funds"
+  ],
+  "gabon:GAB-003": [
+   "Jobs and income",
+   "Construction materials and development",
+   "Flood control, navigation and desilting"
+  ],
+  "gabon:GAB-010": [
+   "Public revenue",
+   "Flood control, navigation and desilting"
+  ],
+  "germany:DEU-003": [
+   "Coastal protection with dredged sand"
+  ],
+  "germany:DEU-004": [
+   "After-use of mined sites"
+  ],
+  "ghana:GHA-058": [
+   "Jobs and income"
+  ],
+  "greece:GRC-003": [
+   "Public revenue"
+  ],
+  "greece:GRC-030": [
+   "Public revenue"
+  ],
+  "india:IND-035": [
+   "Jobs and income"
+  ],
+  "india:IND-075": [
+   "Public revenue"
+  ],
+  "india:IND-1016": [
+   "Flood control, navigation and desilting"
+  ],
+  "india:IND-121": [
+   "Public revenue",
+   "Flood control, navigation and desilting"
+  ],
+  "india:IND-158": [
+   "Public revenue"
+  ],
+  "india:IND-177": [
+   "Flood control, navigation and desilting"
+  ],
+  "india:IND-1831": [
+   "Flood control, navigation and desilting"
+  ],
+  "india:IND-212": [
+   "Jobs and income"
+  ],
+  "india:IND-222": [
+   "Jobs and income"
+  ],
+  "india:IND-535": [
+   "Jobs and income"
+  ],
+  "india:IND-884": [
+   "Construction materials and development"
+  ],
+  "india:IND-914": [
+   "Jobs and income"
+  ],
+  "indonesia:IDN-014": [
+   "Jobs and income"
+  ],
+  "ivory-coast:CIV-004": [
+   "Construction materials and development"
+  ],
+  "kenya:KSW-012": [
+   "Jobs and income"
+  ],
+  "kenya:KSW-020": [
+   "Public revenue"
+  ],
+  "kenya:KSW-057": [
+   "Jobs and income"
+  ],
+  "kenya:KSW-061": [
+   "Flood control, navigation and desilting"
+  ],
+  "kenya:KSW-062": [
+   "Jobs and income"
+  ],
+  "kenya:KSW-086": [
+   "Jobs and income"
+  ],
+  "kenya:KSW-099": [
+   "Jobs and income"
+  ],
+  "kenya:KSW-117": [
+   "Benefit sharing and community funds"
+  ],
+  "kenya:KSW-146": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0007": [
+   "Benefit sharing and community funds"
+  ],
+  "literature:LIT-0017": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0054": [
+   "Flood control, navigation and desilting"
+  ],
+  "literature:LIT-0114": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0120": [
+   "Jobs and income",
+   "Construction materials and development"
+  ],
+  "literature:LIT-0141": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0145": [
+   "Jobs and income",
+   "Flood control, navigation and desilting"
+  ],
+  "literature:LIT-0146": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0147": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0151": [
+   "Construction materials and development"
+  ],
+  "literature:LIT-0180": [
+   "Construction materials and development"
+  ],
+  "literature:LIT-0189": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0191": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0203": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0212": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0227": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0298": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0299": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0318": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0325": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0344": [
+   "Public revenue"
+  ],
+  "literature:LIT-0377": [
+   "Jobs and income",
+   "Flood control, navigation and desilting"
+  ],
+  "literature:LIT-0379": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0380": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0385": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0397": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0400": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0405": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0413": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0423": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0425": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0435": [
+   "Coastal protection with dredged sand"
+  ],
+  "literature:LIT-0460": [
+   "Construction materials and development"
+  ],
+  "literature:LIT-0468": [
+   "Coastal protection with dredged sand"
+  ],
+  "literature:LIT-0500": [
+   "After-use of mined sites"
+  ],
+  "literature:LIT-0506": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0531": [
+   "Jobs and income"
+  ],
+  "literature:LIT-0537": [
+   "Jobs and income",
+   "Construction materials and development",
+   "After-use of mined sites"
+  ],
+  "madagascar:MDG-003": [
+   "Jobs and income"
+  ],
+  "malaysia:MYS-067": [
+   "Flood control, navigation and desilting"
+  ],
+  "mali:MLI-005": [
+   "Jobs and income"
+  ],
+  "mali:MLI-009": [
+   "Flood control, navigation and desilting"
+  ],
+  "mali:MLI-037": [
+   "Jobs and income"
+  ],
+  "mauritius:MUS-001": [
+   "Coastal protection with dredged sand"
+  ],
+  "mekong:MSW-1084": [
+   "Construction materials and development"
+  ],
+  "mekong:MSW-1250": [
+   "Construction materials and development"
+  ],
+  "mekong:MSW-1389": [
+   "Public revenue"
+  ],
+  "mekong:MSW-1554": [
+   "Construction materials and development"
+  ],
+  "mekong:MSW-354": [
+   "Construction materials and development"
+  ],
+  "mekong:MSW-491": [
+   "Construction materials and development"
+  ],
+  "morocco:MAR-024": [
+   "Public revenue"
+  ],
+  "morocco:MAR-042": [
+   "Jobs and income",
+   "Public revenue"
+  ],
+  "namibia:NAM-015": [
+   "Jobs and income"
+  ],
+  "new-zealand:NZL-011": [
+   "Construction materials and development"
+  ],
+  "niger:NER-002": [
+   "Jobs and income"
+  ],
+  "nigeria:NGA-011": [
+   "Jobs and income"
+  ],
+  "nigeria:NGA-026": [
+   "Jobs and income"
+  ],
+  "philippines:PHL-023": [
+   "Flood control, navigation and desilting"
+  ],
+  "philippines:PHL-028": [
+   "Flood control, navigation and desilting"
+  ],
+  "philippines:PHL-039": [
+   "Public revenue"
+  ],
+  "philippines:PHL-047": [
+   "Public revenue"
+  ],
+  "philippines:PHL-051": [
+   "Flood control, navigation and desilting"
+  ],
+  "philippines:PHL-066": [
+   "Flood control, navigation and desilting"
+  ],
+  "portugal:PRT-022": [
+   "Flood control, navigation and desilting"
+  ],
+  "portugal:PRT-024": [
+   "Coastal protection with dredged sand"
+  ],
+  "portugal:PRT-025": [
+   "Coastal protection with dredged sand"
+  ],
+  "portugal:PRT-026": [
+   "Coastal protection with dredged sand"
+  ],
+  "portugal:PRT-029": [
+   "Flood control, navigation and desilting",
+   "Coastal protection with dredged sand"
+  ],
+  "rwanda:RSW-002": [
+   "Jobs and income"
+  ],
+  "rwanda:RSW-023": [
+   "Flood control, navigation and desilting",
+   "Benefit sharing and community funds"
+  ],
+  "rwanda:RSW-038": [
+   "Jobs and income"
+  ],
+  "rwanda:RSW-049": [
+   "Jobs and income"
+  ],
+  "rwanda:RSW-080": [
+   "Jobs and income"
+  ],
+  "rwanda:RSW-093": [
+   "Jobs and income"
+  ],
+  "saint-vincent:VCT-003": [
+   "Public revenue"
+  ],
+  "senegal:SEN-026": [
+   "Public revenue"
+  ],
+  "senegal:SEN-028": [
+   "Jobs and income"
+  ],
+  "sierra-leone:SLE-001": [
+   "Jobs and income"
+  ],
+  "sierra-leone:SLE-004": [
+   "Jobs and income"
+  ],
+  "sierra-leone:SLE-006": [
+   "Jobs and income"
+  ],
+  "sierra-leone:SLE-007": [
+   "Jobs and income"
+  ],
+  "sierra-leone:SLE-012": [
+   "Jobs and income"
+  ],
+  "south-africa:ZAF-038": [
+   "Flood control, navigation and desilting"
+  ],
+  "spain:ESP-004": [
+   "Coastal protection with dredged sand"
+  ],
+  "tanzania:TZA-019": [
+   "Jobs and income"
+  ],
+  "tanzania:TZA-046": [
+   "Jobs and income",
+   "Flood control, navigation and desilting"
+  ],
+  "tanzania:TZA-068": [
+   "Jobs and income"
+  ],
+  "uganda:UGA-031": [
+   "Jobs and income"
+  ],
+  "uganda:UGA-042": [
+   "Public revenue"
+  ],
+  "united-states:USA-006": [
+   "After-use of mined sites"
+  ],
+  "united-states:USA-007": [
+   "After-use of mined sites"
+  ],
+  "united-states:USA-048": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-049": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-050": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-053": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-054": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-055": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-058": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-059": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-060": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-061": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-062": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-063": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-064": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-065": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-066": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-067": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-068": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-069": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-070": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-072": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-073": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-074": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-075": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-076": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-081": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-082": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-084": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-085": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-086": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-087": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-088": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-089": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-090": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-093": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-097": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-111": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-113": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-171": [
+   "Flood control, navigation and desilting"
+  ],
+  "united-states:USA-211": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-216": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-232": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-241": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-249": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-272": [
+   "After-use of mined sites"
+  ],
+  "united-states:USA-297": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-300": [
+   "Coastal protection with dredged sand"
+  ],
+  "united-states:USA-313": [
+   "Construction materials and development"
+  ],
+  "vanuatu:VUT-005": [
+   "Benefit sharing and community funds"
+  ],
+  "zambia:ZMB-008": [
+   "Jobs and income"
+  ]
+ }
+}

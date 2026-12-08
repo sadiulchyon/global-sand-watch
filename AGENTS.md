@@ -24,6 +24,7 @@ Three kinds of source feed it:
 - `tools/literature/`: research-layer scripts and the shared page checker `verify.py`.
 - `collector/`: the daily collector (`.github/workflows/collect.yml`); needs API-key repository secrets.
 - `docs/record-schema.md`: record format.
+- `lenses/benefits.json`: reviewed list of records reporting a benefit of extraction (Insights and the archive filter). After an import, run `node tools/benefits/candidates.mjs --new`, read each candidate and add only those whose source states a benefit.
 - Policy documents: `policy/documents/<id>.json` (one per country; format in `docs/policy-documents.md`), built into `public/data/policy.json` by `node scripts/build-policy.mjs` for the Policies page. The comparative analysis (framework, summaries, quotes, report, its tools) is kept privately in the project files, not in this repository (owner, 7 December 2026).
 
 ## Commands
