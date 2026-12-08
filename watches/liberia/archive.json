@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "liberia",
  "records": [
   {
@@ -1241,6 +1241,50 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "mixed"
+  },
+  {
+   "id": "LBR-027",
+   "title": "Gbarnga Residents Raise Alarm Over Flooding Linked to Sand Mining",
+   "titleEn": "Gbarnga Residents Raise Alarm Over Flooding Linked to Sand Mining",
+   "publisher": "Liberia Agricultural and Environmental Journalists Network",
+   "authors": "Nukanah Kollie",
+   "category": "News",
+   "date": "2026-05-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: May 26, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [
+    "Bong"
+   ],
+   "location": "Brooklyn Community, Gbarnga",
+   "rivers": [
+    "Jor Creek"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Flooding",
+    "Community concerns",
+    "Sand mining"
+   ],
+   "summary": "Residents of Brooklyn Community in Gbarnga raised concerns about flooding, erosion and open pits associated with sand mining near Jor Creek. The community chairman alleged that mining was damaging the area and asked environmental authorities to investigate water quality and possible impacts. The operator interviewed by the reporter denied that his activities were harming homes or contributing to flooding, and said he was working away from the main riverbank. The article describes the competing accounts and calls for an official investigation.",
+   "hasLocalSummary": false,
+   "limitations": "Alleged environmental effects and legal status are contested by the operator. The report does not establish a causal link between the mining and flooding.",
+   "url": "https://laejnet.org/gbarnga-residents-raise-alarm-over-flooding-linked-to-sand-mining",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "not stated"
   }
  ],
  "sources": [
@@ -1353,9 +1397,34 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Liberia Agricultural and Environmental Journalists Network",
+   "url": "https://laejnet.org/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-08-5",
+   "date": "2026-12-08",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 1,
+   "note": "1 records removed: Substantially duplicates an existing report about the same validation workshop."
+  },
+  {
+   "id": "seed-2026-12-08-4",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 source-verified records added to the collection."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",
