@@ -8,6 +8,7 @@ Inputs (not in the repository; see scripts/geo/README.md):
 Output: lenses/places.json  {gid: [lat, lon, level, matched name]}  and a report for review.
 
 Usage: python3 -I scripts/geo/match_places.py REPO GEO [--report FILE]
+Also reads lenses/place-hints.json (place read from each record's title and summary) where the location field gives no point.
 
 Rules, chosen to prefer no point over a wrong one:
 - Only names in the record's own country are considered.
@@ -67,6 +68,8 @@ BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4')
 # Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
 ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA'}
 FAR_KM, HOMONYM_KM = 60, 40
+# Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
+EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
 REVIEWED_WRONG = {'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
                   'bangladesh:BSW-bdb198762c8e0ec6', 'mekong:MSW-190', 'liberia:LBR-014',
@@ -110,7 +113,7 @@ def clean(part):
 def skel(n):
     """Spelling-tolerant key: Goainghat = Gowainghat, Borhanuddin = Burhanuddin, Banaripara = Banari Para."""
     n = n.replace(' ', '').replace('-', '')
-    for a, b in (('ow', 'o'), ('w', ''), ('u', 'o'), ('y', 'i'), ('ee', 'i'), ('oo', 'o'), ('ph', 'f'), ('v', 'b'), ('kh', 'k'), ('gh', 'g'), ('th', 't'), ('dh', 'd'), ('bh', 'b'), ('sh', 's'), ('ch', 'c'), ('z', 'j')):
+    for a, b in (('ow', 'o'), ('u', 'o'), ('y', 'i'), ('ee', 'i'), ('oo', 'o'), ('ph', 'f'), ('v', 'b'), ('kh', 'k'), ('gh', 'g'), ('th', 't'), ('dh', 'd'), ('bh', 'b'), ('sh', 's'), ('ch', 'c'), ('z', 'j')):
         n = n.replace(a, b)
     return re.sub(r'(.)\1+', r'\1', n)
 
@@ -218,7 +221,7 @@ def place(location, C, iso):
     for raw, p in parts:
         if not p: continue
         if SUBDISTRICT_WORD.search(raw) or re.search(r'\b(village|villages|union|ward|commune|cell|barangay|mouza|sub-county)\b', raw): weak.add(p)
-        units = C.units.get(p, []) or C.units.get(skel(p), [])
+        units = C.units.get(p, []) or (C.units.get(skel(p), []) if iso not in EXACT_SPELLING else [])
         if not units and district_word(raw, iso) and len(p) >= 5:   # "Jagatsinghpur district" = Jagatsinghapur
             units = [e for k in fuzzy([k for k in C.units if ' ' in k or len(k) > 4], p) for e in C.units[k]]
         want = wanted_level(raw, iso)
@@ -284,12 +287,16 @@ def place(location, C, iso):
             q = re.sub(r'\s+', ' ', SKIP_RE.sub(' ', p)).strip()
             if not (scopes and q and q in C.exact and any(in_scope(c, q) for c in C.exact[q])): continue
             p = q
+        if iso not in ADM1_OK and iso not in ADM1_COUNTIES and any(e[0] == 'ADM1' and norm(re.sub(r'\([^)]*\)', ' ', e[5])) in (p, p + ' province', p + ' state', p + ' region') for e in C.exact.get(p, []) + C.loose.get(p, [])) \
+                and not any(e[0] in ('ADM2', 'town') for e in C.exact.get(p, [])):
+            continue   # "Haryana", "Odisha", "Henan": a large province, never a village or county that shares its name.
+                       # A province that is also a district or town of that name ("Sylhet", "Shkoder") keeps those.
         if district_word(raw, iso) and p in scope_names:   # a district named as such stands for the district
             cands = [e for q, e in scopes if q == p]
             if not cands: continue
         else:
             bare = re.sub(r'\s+', ' ', SUFFIX_RE.sub(' ', p)).strip()   # "Can Tho City", "TP Can Tho"
-            cands = C.exact.get(p) or C.loose.get(p) or C.sk.get(skel(p)) or (bare != p and (C.exact.get(bare) or C.loose.get(bare))) or []
+            cands = C.exact.get(p) or C.loose.get(p) or (iso not in EXACT_SPELLING and C.sk.get(skel(p))) or (bare != p and (C.exact.get(bare) or C.loose.get(bare))) or []
             if not cands and scopes and len(p) >= 5:   # a spelling variant inside a named district
                 cands = [c for k in fuzzy(C.exact.keys(), p) for c in C.exact[k] if in_scope(c, p)]
         cands = [c for c in cands if c[0] != 'ADM1' or iso in ADM1_OK or (iso in ADM1_COUNTIES and re.search(r'\bcounty\b', raw))]
@@ -336,23 +343,28 @@ def main():
     report = Path(sys.argv[sys.argv.index('--report') + 1]) if '--report' in sys.argv else None
     archive = json.loads((repo / 'public/data/archive.json').read_text())
     idx = load(geo)
+    hints_file = repo / 'lenses/place-hints.json'
+    hints = json.loads(hints_file.read_text())['records'] if hints_file.exists() else {}
     out, stats, lines = {}, defaultdict(lambda: [0, 0]), []
     for r in archive['records']:
-        if r['layer'] != 'Watch records' or not (r.get('location') or '').strip() or not r['countries'] or r['gid'] in REVIEWED_WRONG: continue
+        loc, hint = (r.get('location') or '').strip(), hints.get(r['gid'])
+        if r['layer'] != 'Watch records' or not (loc or hint) or not r['countries'] or r['gid'] in REVIEWED_WRONG: continue
         iso = ISO3.get(r['countries'][0])
         if not iso: continue
         stats[iso][0] += 1
-        hit = place(r['location'], idx[iso], iso) if iso in idx else None
+        hit = place(loc, idx[iso], iso) if iso in idx and loc else None
+        if not hit and hint and iso in idx:   # the place read from the record's title and summary
+            hit, loc = place(hint, idx[iso], iso), 'HINT ' + hint
         if hit:
             stats[iso][1] += 1
             level = 'county' if hit[0] == 'ADM1' and iso in ADM1_COUNTIES else LEVELS[hit[0]]
             out[r['gid']] = [round(hit[1], 4), round(hit[2], 4), level, hit[5]]
-            lines.append(f"{iso}\t{LEVELS[hit[0]]}\t{r['location'][:90]}\t=> {hit[5]} ({hit[4] or '-'}, {hit[3] or '-'})")
+            lines.append(f"{iso}\t{LEVELS[hit[0]]}\t{loc[:90]}\t=> {hit[5]} ({hit[4] or '-'}, {hit[3] or '-'})")
     (repo / 'lenses').mkdir(exist_ok=True)
     (repo / 'lenses/places.json').write_text(json.dumps({'about': 'Approximate point for each watch record, matched by name from its location text to geoBoundaries admin units (CC BY 4.0) and Natural Earth populated places (public domain) by scripts/geo/match_places.py. A point marks the named unit, not the exact site.', 'records': dict(sorted(out.items()))}, ensure_ascii=False, separators=(',', ':')) + '\n')
     lv = defaultdict(int)
     for v in out.values(): lv[v[2]] += 1
-    summary = [f"placed {len(out)} of {sum(s[0] for s in stats.values())} records with location text", 'by level: ' + ', '.join(f'{k} {v}' for k, v in sorted(lv.items(), key=lambda x: -x[1]))]
+    summary = [f"placed {len(out)} of {sum(s[0] for s in stats.values())} records with location text or a place read from the text", 'by level: ' + ', '.join(f'{k} {v}' for k, v in sorted(lv.items(), key=lambda x: -x[1]))]
     summary += [f"{k}\t{s[1]}/{s[0]}" for k, s in sorted(stats.items(), key=lambda x: -x[1][0])]
     print('\n'.join(summary[:40]))
     if report: report.write_text('\n'.join(summary) + '\n\n' + '\n'.join(lines) + '\n')

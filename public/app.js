@@ -262,7 +262,7 @@ function archivePage(params) {
       </div>
     <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
     <p class="legend"></p>
-    <p class="map-note">Select a country, a river basin or a region view to filter the records below; select a country or basin again to clear. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Large dots are approximate basin positions. Small dots are the places records name (a village, union, commune, sub-district, town or district), matched by name to geoBoundaries (CC BY 4.0) and Natural Earth places; each marks the named unit, not the exact site. Select a country to zoom to its places, and a small dot to list its records. Shading counts sources, not mining events.</p>
+    <p class="map-note">Select a country, a river basin or a region view to filter the records below; select a country or basin again to clear. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Large dots are approximate basin positions. Small dots are the places records name (a village, union, commune, sub-district, town or district), matched by name to geoBoundaries (CC BY 4.0) and Natural Earth places; each marks the named unit, not the exact site. Where the location field is vague, the place was read from the record's own title and summary. Select a country to zoom to its places, and a small dot to list its records. In a selected country, dashed brown lines are rivers that records name without any place along them; select one to list those records. Shading counts sources, not mining events.</p>
     <form class="filters" id="filters" role="search">
       <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
@@ -341,14 +341,14 @@ function archivePage(params) {
   // The map shades what the other filters leave; a country or basin filter shows as the selection.
   let intro = true;
   const drawMap = () => {
-    const sel = f.site ? {kind: 'site', id: f.site} : f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
+    const sel = f.site ? {kind: 'site', id: f.site} : f.river && showPlaces && f.country ? {kind: 'river', id: f.river} : f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
     const map = countryMap($('.the-map', view), {records: filterRecords(state.records, {...f, basin: '', country: '', layer: '', site: ''}), basins: state.registry.basins},
       {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel, filtered: FILTER_KEYS.some(k => f[k] && !['basin', 'country', 'layer', 'site'].includes(k)), places: showPlaces, country: f.country,
-        onPick: s => { if (s?.kind === 'site') { f.site = s.id; update(); return; } if (!s && f.site) { f.site = ''; update(); return; } f.site = ''; f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
+        onPick: s => { if (s?.kind === 'site') { f.site = s.id; update(); return; } if (s?.kind === 'river') { f.river = s.id; update(); return; } if (!s && f.river && showPlaces && f.country) { f.river = ''; update(); return; } if (!s && f.site) { f.site = ''; update(); return; } f.site = ''; f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
     intro = false;
     $('.swipe', view).hidden = mview !== 'world';   /* shown on phones only, where the world map scrolls sideways */
     $('.legend', view).innerHTML = map.steps.map((s, i) => `<span><i style="background:${SHADES[i]}"></i>${fmt(s)}${i === map.steps.length - 1 ? '+' : s === map.steps[i + 1] - 1 ? '' : '–' + fmt(map.steps[i + 1] - 1)}</span>`).join('') +
-      (f.layer === RESEARCH ? '' : '<span><i class="dot watched"></i>watched basin</span>') + (f.layer === WATCHED ? '' : '<span><i class="dot lit"></i>research only</span>') + (showPlaces ? '<span><i class="dot site"></i>reported place</span>' : '');
+      (f.layer === RESEARCH ? '' : '<span><i class="dot watched"></i>watched basin</span>') + (f.layer === WATCHED ? '' : '<span><i class="dot lit"></i>research only</span>') + (showPlaces ? '<span><i class="dot site"></i>reported place</span>' : '') + (showPlaces && f.country ? '<span><i class="rline"></i>river named, no place</span>' : '');
     $('.places-toggle', view).setAttribute('aria-pressed', String(showPlaces));
   };
   const update = () => {

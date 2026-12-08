@@ -1,6 +1,9 @@
 # Record places
 
-`lenses/places.json` gives watch records an approximate point: the admin unit or town their `location` text names.
+`lenses/places.json` gives watch records an approximate point: the admin unit or town their `location` text names, or,
+where that gives none, the place in `lenses/place-hints.json` (the most specific place named in the record's own title and
+summary, read record by record on 8 December 2026; every name in it appears in the record, and nothing is added from
+outside knowledge). Province merges in Viet Nam (1 July 2025) are mapped to the old provinces in `VN_MERGED`.
 It is built by `match_places.py` from two open place lists that are not kept in the repository:
 
 - geoBoundaries simplified boundaries (CC BY 4.0, https://www.geoboundaries.org), reduced to one representative
