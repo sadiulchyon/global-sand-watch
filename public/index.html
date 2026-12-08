@@ -29,9 +29,7 @@
         <a href="#/archive" data-nav="archive">Archive</a>
         <a href="#/insights" data-nav="insights">Insights</a>
         <a href="#/policies" data-nav="policies">Policies</a>
-        <a href="#/method" data-nav="method">Method</a>
       </nav>
-      <a class="btn-glow" href="data/archive.json">Open data</a>
     </div>
   </header>
 
@@ -44,8 +42,6 @@
         <p>A public, source-backed archive of evidence on river and coastal sand and gravel extraction. Records link to their original publishers.</p>
         <ul>
           <li><a href="#/archive">Archive</a></li>
-          <li><a href="#/method">Method and limits</a></li>
-          <li><a href="data/archive.json">Open data (JSON)</a></li>
           <li><a href="https://github.com/sadiulchyon/global-sand-watch">Repository</a></li>
         </ul>
       </div>
@@ -58,46 +54,5 @@
     <div id="d-body"></div>
   </dialog>
 
-  <template id="tpl-method">
-    <section class="method wrap">
-      <header class="page-head"><p class="eyebrow">Method</p><h1>Method and limits</h1>
-        <p class="lede">How the records are collected and reviewed, and what the counts can and cannot tell you.</p></header>
-      <ul class="brief">
-        <li>Every record links to its original source and shows its review status and stated limitations.</li>
-        <li>Records come from countries and basins collected here, and from the research literature.</li>
-        <li>Counts are of sources, not of mining events, and coverage is uneven between countries.</li>
-        <li>Themes, stages, impact domains and UNEP recommendations are indexes that point to evidence. They are not judgements about a place or a policy.</li>
-      </ul>
-      <div class="prose">
-        <h2>How aggregation works</h2>
-        <p>Records come from two kinds of source. <strong>Country and basin collections</strong> (Bangladesh, the Mekong, Kenya, Rwanda and the countries added since) are kept in this repository in one shared record shape. Most start from a seed collection read by AI research agents, with each quoted date and figure checked against the source page; where a daily collector runs, it searches local publishers, reads each article, checks the quoted date and figures against the article text, and a second model pass reviews the draft before it is saved. The <strong>research literature</strong> layer is described below.</p>
-        <h2>The research literature layer</h2>
-        <p>Studies come from three places: the literature table of Park et al. (2026), <a href="https://doi.org/10.1029/2024RG000868">River Sand and Gravel Mining: Global Drivers, Impacts, and Pathways for Sustainable Management</a> (<cite>Reviews of Geophysics</cite>, CC BY); the reference lists of UNEP's <a href="https://unepgrid.ch/en/resource/2022SAND">2022</a> and <a href="https://unepgrid.ch/en/resource/2AD54533">2019</a> <cite>Sand and Sustainability</cite> reports; and an <a href="https://openalex.org/">OpenAlex</a> search for studies published since the review's January 2025 cut-off. Titles, journals, authors and dates come from Crossref. A date known only to the month or year is shown that way. Sources cited by the UNEP reports include official documents, industry reports, books and some press as well as studies, and cover marine aggregates and substitutes for river sand; each keeps its own type.</p>
-        <ul>
-          <li>Summaries were written by AI agents from each study's abstract and, for reviewed studies, the review's table entry. Every number in a summary was checked against that text. The full papers were not re-read, and each record says what its summary is based on.</li>
-          <li>Stage and impact-domain coding and the reported extraction figures for reviewed studies are taken from the review's table (authors' copy of 14 June 2025, 336 entries; the published review counts 411 works). Studies whose DOI could not be confirmed are left out.</li>
-          <li>Studies are filed under a river basin where the literature is dense and under a country group elsewhere. Global, laboratory and multi-region work has no map pin.</li>
-          <li>A study filed by both a watch and the research layer is kept in both and cross-linked.</li>
-        </ul>
-        <h2>The evidence lenses</h2>
-        <p>The stage, impact-domain and UNEP-recommendation indices on watch records are keyword rules applied to each record's topics and title, in the same way as themes. They point to relevant evidence and are not judgements about a place or a policy. UNEP recommendation titles are shortened from the 2022 report.</p>
-        <h2>Review status</h2>
-        <p>Every record is accepted by the editor. The review note on each record says how its source was read and checked. Acceptance is approval for inclusion and faithful source representation; it does not independently verify allegations.</p>
-        <h2>Reading the counts</h2>
-        <p id="live-counts"></p>
-        <ul>
-          <li>Counts are of sources, not of mining incidents. Several reports can describe one event; one study can cover many sites.</li>
-          <li>Coverage is uneven. In the Ganges–Brahmaputra–Meghna basin, Bangladesh has a long-running collection while India and Nepal start from seed collections; the Mekong collection leans toward Viet Nam; and every other country starts from a seed collection of a few dozen sources read by AI agents, weighted toward outlets that can be read without a subscription. The research layer follows what has been published in indexed journals, mostly in English, so it favours well-studied rivers. A country with no records may simply not be covered yet.</li>
-          <li>A research study and a news report are different kinds of evidence. Use the archive's evidence switch (Press &amp; official, Research) to read them separately.</li>
-          <li>Themes are a coarse, rule-based index added here. Record topics are kept as written.</li>
-          <li>Bangladesh records in the Karnaphuli, Halda, Sangu, Matamuhuri, Bakkhali, Naf and Maheshkhali systems are placed in a separate south-eastern basin by their named river. This assignment is a heuristic.</li>
-          <li>Map boundaries: Natural Earth 1:110m (public domain). Basin dots are approximate basin positions, not extraction sites.</li>
-        </ul>
-        <h2>Adding a country</h2>
-        <p>A new country is added as a hosted region: a collection plan, a collector configuration and an archive file under <code>watches/&lt;country&gt;/</code>, written directly in the shared record shape.</p>
-        <p class="sources" id="collection-links"></p>
-      </div>
-    </section>
-  </template>
 </body>
 </html>
