@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "algeria",
  "records": [
   {
@@ -3088,6 +3088,48 @@
     "Publié le 25 avril 2012 à 22:13"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "DZA-063",
+   "title": "Descente des gendarmes en veillée de ramadhan Plages sécurisées et pillage de sable ciblé",
+   "titleEn": "Gendarmes in Boumerdès target theft of sand from beaches",
+   "publisher": "Algerie360",
+   "authors": "saliha",
+   "category": "News",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Algeria"
+   ],
+   "basins": [
+    "dz-rivers"
+   ],
+   "counties": [],
+   "location": "Boumerdès coast",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Regulatory oversight",
+    "Local reporting"
+   ],
+   "summary": "The newspaper accompanied gendarmes in Boumerdès as they carried out checks during Ramadan. It describes efforts to monitor coastal sand theft alongside other duties and reports that officers considered collaboration with local administrative authorities necessary. The account places extraction in the setting of shoreline policing and identifies beach sand theft as a target of the operation. It attributes enforcement assessments to officers interviewed.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.algerie360.com/descente-des-gendarmes-en-veillee-de-ramadhan-plages-securisees-et-pillage-de-sable-cible/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3243,6 +3285,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-7",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/algeria/collection-runs/seed-2026-12-08-7-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-6",
    "date": "2026-12-06",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "togo",
  "records": [
   {
@@ -1400,6 +1400,48 @@
     "la Mairie aussi tire profit avec environ 3 millions de nos Francs qui renforcent les caisses de l’État chaque mois"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "TGO-030",
+   "title": "Exploitation du sable marin : Le dragage de la rivière Zio a démarré au niveau de Lébé Centre",
+   "titleEn": "Licensed dredging for construction sand begins at Lébé Centre",
+   "publisher": "togopresse.tg",
+   "authors": "Not stated",
+   "category": "News",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Togo"
+   ],
+   "basins": [
+    "tg-coast"
+   ],
+   "counties": [],
+   "location": "Lébé Centre, Canton of Abobo",
+   "rivers": [
+    "Zio River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Regulatory oversight",
+    "Local reporting"
+   ],
+   "summary": "A company began work under a permit for sand extraction from the Zio River at Lébé Centre. Mining officials and local authorities attended the start of operations. The report identifies the extraction reach in Abobo canton and explains that the dredged material is intended for construction use. It records commencement of a named operation and places it in the context of demand for building aggregates in Togo.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://togopresse.tg/exploitation-du-sable-marin-le-dragage-de-la-riviere-zio-a-demarre-au-niveau-de-lebe-centre/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1552,9 +1594,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "togopresse.tg",
+   "url": "https://togopresse.tg/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-4",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/togo/collection-runs/seed-2026-12-08-4-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

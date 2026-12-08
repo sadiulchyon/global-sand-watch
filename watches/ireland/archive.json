@@ -1,0 +1,73 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-08",
+ "watch": "ireland",
+ "records": [
+  {
+   "id": "IRL-001",
+   "title": "Appropriate Assessment Screening Determination - Donegal County Council foreshore licence application for dredging at Magheraroarty, Co. Donegal FS007084",
+   "titleEn": "Foreshore assessment for dredging and beach nourishment at Magheraroarty",
+   "publisher": "Department of Housing, Local Government and Heritage",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-09-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30/09/2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ireland"
+   ],
+   "basins": [
+    "ie-rivers"
+   ],
+   "counties": [
+    "Donegal"
+   ],
+   "location": "Magheraroarty Pier and Dooey Strand",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Foreshore licence",
+    "Habitat assessment"
+   ],
+   "summary": "Ireland’s housing and heritage department recorded a ministerial screening decision for a proposed dredging and beach nourishment operation at Magheraroarty in County Donegal. The papers describe sand accumulating near the harbour and the council’s proposal to dredge material and place it on the nearby beach. The department considered whether effects on protected habitats would require an appropriate assessment under European and Irish rules. The proposal links the removal of sand to local beach nourishment.",
+   "hasLocalSummary": false,
+   "limitations": "The document records a habitat screening decision within a wider licensing process.",
+   "url": "https://assets.gov.ie/static/documents/fs007084-aa-screening-submission.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Department of Housing, Local Government and Heritage",
+   "url": "https://assets.gov.ie/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-08-1",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/ireland/collection-runs/seed-2026-12-08-1-africa-europe.json"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-08",
+ "watch": "lithuania",
+ "records": [
+  {
+   "id": "LTU-001",
+   "title": "Smėlis iš jūros – vėl į jūrą",
+   "titleEn": "Palanga beach nourishment planned with sand dredged offshore from Juodkrantė",
+   "publisher": "Delfi naujienos - Pagrindinis žinių portalas Lietuvoje",
+   "authors": "Eglė Kasperavičiūtė",
+   "category": "News",
+   "date": "2008-03-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2008-03-14",
+   "studyPeriod": "Not specified",
+   "language": "Lithuanian",
+   "countries": [
+    "Lithuania"
+   ],
+   "basins": [
+    "lt-rivers"
+   ],
+   "counties": [
+    "Klaipėda County"
+   ],
+   "location": "Palanga and Juodkrantė",
+   "rivers": [
+    "Baltic Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Marine dredging",
+    "Coastal impact"
+   ],
+   "summary": "Delfi reported that a beach nourishment project at Palanga planned to use sand dredged offshore from Juodkrantė. Storms had delayed the work. The director of the Curonian Spit national park questioned whether the effects of offshore extraction on the spit’s beaches had been adequately investigated. A Klaipėda regional official said an expert group had assessed the works and did not expect them to damage the coastline.",
+   "hasLocalSummary": false,
+   "limitations": "The record reflects the publisher’s account. Claims and findings are attributed to the bodies or sources that made them. English headline and summary are machine-assisted translations.",
+   "url": "https://www.delfi.lt/delfi-mokslas/mokslas/smelis-is-juros-vel-i-jura-16308786",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "seabed"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Delfi naujienos - Pagrindinis žinių portalas Lietuvoje",
+   "url": "https://www.delfi.lt/",
+   "kind": "News",
+   "languages": [
+    "Lithuanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-08-1",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/lithuania/collection-runs/seed-2026-12-08-1-africa-europe.json"
+  }
+ ]
+}

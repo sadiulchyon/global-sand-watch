@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "mozambique",
  "records": [
   {
@@ -1601,6 +1601,96 @@
     "Os mais de 170 vendedores dizem que o espaço organizado pelo CMM alberga apenas 17 vendedores."
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "MOZ-035",
+   "title": "Plano de Maneio Integrado para o Parque Nacional do Bazaruto",
+   "titleEn": "Bazaruto archipelago management plan limits where beach sand can be extracted",
+   "publisher": "Mozambique Government",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Mozambique"
+   ],
+   "basins": [
+    "mz-other"
+   ],
+   "counties": [
+    "Inhambane"
+   ],
+   "location": "Bazaruto archipelago",
+   "rivers": [
+    "Bazaruto coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand extraction",
+    "National park management",
+    "Coastal erosion",
+    "Permit controls"
+   ],
+   "summary": "The Bazaruto National Park management plan addresses the removal of sand from islands in the archipelago as part of its rules for coastal habitats. It calls for extraction to take place carefully and at designated places so that it does not increase erosion, and requires permission from the park administration. The plan treats beach sand alongside other uses of island environments and records how management sought to reconcile permitted uses with the protection of beaches and dunes.",
+   "hasLocalSummary": false,
+   "limitations": "The cited management plan volume is historical and no complete publication date is shown. It does not report individual permits or compliance. English headline and summary are machine-assisted translations.",
+   "url": "https://biblioteca.biofund.org.mz/wp-content/uploads/2019/01/1548241989-PLNV2.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "MOZ-036",
+   "title": "Projecto de Reabilitação do Bloco I do Regadio da Moamba, Província de Maputo : Relatório do Estudo de Impacto Ambiental",
+   "titleEn": "Moamba irrigation assessment records construction sand extraction on the Incomáti River",
+   "publisher": "Mozambique Ministry of Agriculture and Food Security",
+   "authors": "Impacto, Lda",
+   "category": "Official",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Mozambique"
+   ],
+   "basins": [
+    "mz-other"
+   ],
+   "counties": [
+    "Maputo"
+   ],
+   "location": "Moamba irrigation area",
+   "rivers": [
+    "Incomáti River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Construction aggregate",
+    "River extraction",
+    "Irrigation",
+    "Public consultation"
+   ],
+   "summary": "The environmental assessment for rehabilitation of the Moamba irrigation block documents extraction of aggregates for construction along the Incomáti River, including close to the irrigation area. It describes criticism of extraction and records concern about inappropriate removal during project consultations. The report considers those existing activities alongside irrigation rehabilitation and records earlier use of locally excavated sand in nearby works. It provides a project-level account of sand supply and its potential interaction with farming and river uses.",
+   "hasLocalSummary": false,
+   "limitations": "The cover dates the report to December 2018 without a day. Statements from consultation are distinguished from findings. English headline and summary are machine-assisted translations.",
+   "url": "https://www.agricultura.gov.mz/wp-content/uploads/2019/06/EIA-Moamba-B1_PT.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1693,9 +1783,37 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Mozambique Government",
+   "url": "https://biblioteca.biofund.org.mz/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Mozambique Ministry of Agriculture and Food Security",
+   "url": "https://www.agricultura.gov.mz/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-5",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/mozambique/collection-runs/seed-2026-12-08-5-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-4",
    "date": "2026-12-06",

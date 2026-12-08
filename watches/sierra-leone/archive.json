@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "sierra-leone",
  "records": [
   {
@@ -1549,6 +1549,48 @@
     "an estimated 1.25 million cubic metres of sand are being extracted each year"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SLE-033",
+   "title": "SLURC Holds Stakeholders Meeting on Sustainability of Sand Extraction",
+   "titleEn": "SLURC Holds Stakeholders Meeting on Sustainability of Sand Extraction",
+   "publisher": "The Calabash Newspaper",
+   "authors": "The Calabash Newspaper",
+   "category": "News",
+   "date": "2023-09-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2023-09-20",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [],
+   "location": "Freetown",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Enforcement",
+    "Local reporting"
+   ],
+   "summary": "The Sierra Leone Urban Research Centre held a workshop in Freetown on sand extraction and its sustainability. The event brought together people from institutions in Sierra Leone and partner universities and aimed to hear local experience of extraction. The account places the meeting within a broader East and West African research collaboration and describes discussion of how the city could respond to problems associated with sand removal.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted.",
+   "url": "https://thecalabashnewspaper.com/archives/37068",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1664,6 +1706,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-4",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/sierra-leone/collection-runs/seed-2026-12-08-4-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

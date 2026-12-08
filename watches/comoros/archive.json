@@ -1,0 +1,131 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-08",
+ "watch": "comoros",
+ "records": [
+  {
+   "id": "COM-001",
+   "title": "La gendarmerie donne un coup de balai sur le littoral",
+   "titleEn": "Anjouan gendarmerie uses shoreline cleanup to discourage beach sand extraction",
+   "publisher": "La Gazette des Comores",
+   "authors": "Nabil Jaffar",
+   "category": "News",
+   "date": "2023-09-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25/09/2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Comoros"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Anjouan"
+   ],
+   "location": "Anjouan coast",
+   "rivers": [
+    "Anjouan coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Coastal sand removal",
+    "Public outreach",
+    "Coastal erosion",
+    "Gendarmerie"
+   ],
+   "summary": "La Gazette des Comores reported that the gendarmerie in Anjouan began a shoreline cleanup and used the operation to urge residents to stop removing beach sand. The officers framed the initiative as a response to erosion and the exposure of homes on the coast. The report describes public outreach alongside the cleanup and says the force sought the cooperation of residents in protecting the beaches. It records concern about the practice and an official response at island level.",
+   "hasLocalSummary": false,
+   "limitations": "The report does not document seizures, extraction volumes or a quantified change in erosion. English headline and summary are machine-assisted translations.",
+   "url": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/la-gendarmerie-donne-un-coup-de-balai-sur-le-littoral-.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "COM-002",
+   "title": "Lancement de l’observatoire participatif de la vulnérabilité à l’érosion des côtes d’Anjouan et de Mohéli",
+   "titleEn": "Comoros coastal monitoring project examines pressures from beach sand extraction",
+   "publisher": "DiDEM Project",
+   "authors": "Project",
+   "category": "Project",
+   "date": "2021-09-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21/09/2021",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Comoros"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Anjouan",
+    "Mohéli"
+   ],
+   "location": "Anjouan and Mohéli",
+   "rivers": [
+    "Anjouan coast",
+    "Mohéli coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand extraction",
+    "Coastal erosion",
+    "Participatory monitoring",
+    "Manufactured sand"
+   ],
+   "summary": "The DiDEM project described setting up coastal erosion monitoring on Anjouan and Mohéli, where beach sediment removal can reduce protection against waves. It identifies sand extraction on Anjouan as both a source of building material and a contributor to shoreline vulnerability. The project compares beach sand with crushed volcanic material and identifies production and transport barriers to switching supplies. It also explains how local teams would track beach profiles in protected areas to evaluate changes over time.",
+   "hasLocalSummary": false,
+   "limitations": "The project description draws on prior work and sets out a monitoring plan. It does not establish extraction volumes or the effect of later controls. English headline and summary are machine-assisted translations.",
+   "url": "https://www.didem-project.org/blog/4/lancement-de-l-observatoire-participatif-de-la-vulnerabilite-a-l-erosion-des-cotes-d-anjouan-et-de-moheli",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "La Gazette des Comores",
+   "url": "https://lagazettedescomores.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "DiDEM Project",
+   "url": "https://www.didem-project.org/",
+   "kind": "Project",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-08-1",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/comoros/collection-runs/seed-2026-12-08-1-africa-europe.json"
+  }
+ ]
+}

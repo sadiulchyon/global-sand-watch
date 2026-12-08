@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-08",
+ "watch": "austria",
+ "records": [
+  {
+   "id": "AUT-001",
+   "title": "LR Kaineder: Vermutung zu illegalem Schotterabbau auf gerodetem Waldgebiet in Ohlsdorf – Oö. Umweltanwalt fordert nachträgliche Prüfung einer möglichen UVP -Pflicht",
+   "titleEn": "Upper Austria investigates alleged unauthorized gravel extraction in Ohlsdorf",
+   "publisher": "Upper Austria State Government",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-03-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7. März 2022",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Austria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Upper Austria"
+   ],
+   "location": "Ohlsdorf, Ehrenfeld",
+   "rivers": [],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Gravel extraction",
+    "Environmental assessment",
+    "Enforcement inquiry"
+   ],
+   "summary": "Upper Austria’s environment authority opened an inquiry after residents reported possible unauthorized gravel extraction from land cleared for industrial development in Ohlsdorf. The state environmental advocate questioned whether removal of a substantial gravel layer should be treated as ordinary preparation for building and asked for a retrospective assessment of whether environmental review was required. The environmental councillor said officials would examine potential mineral and waste permit obligations and whether the works should be halted.",
+   "hasLocalSummary": false,
+   "limitations": "The authority reported allegations and the start of an inquiry. English headline and summary are machine-assisted translations.",
+   "url": "https://www.land-oberoesterreich.gv.at/275812.htm",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "land pit"
+  },
+  {
+   "id": "AUT-002",
+   "title": "Entnahme von Sand und Kies aus der Donau",
+   "titleEn": "Guidelines for extracting sand and gravel from the Danube",
+   "publisher": "Austrian Federal Ministry of Agriculture, Forestry, Environment and Water Management",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Austria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [],
+   "location": "Austrian Danube",
+   "rivers": [
+    "Danube River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Riverbed extraction",
+    "Application requirements",
+    "Monitoring"
+   ],
+   "summary": "The Austrian federal ministry issued guidelines on submissions for projects to extract Danube sand and gravel. The guide defines the activities it covers and sets out what proposed commercial dredging projects should document. It treats monitoring as part of project design and describes the programme of observations and evidence expected around the works. The publication is a ministry reference for riverbed extraction proposals and their review in Austria.",
+   "hasLocalSummary": false,
+   "limitations": "The guideline gives requirements for proposals and contains no site-level approval. English headline and summary are machine-assisted translations.",
+   "url": "https://www.bmluk.gv.at/dam/jcr%3Ad7ced1fb-f607-4ac0-a50b-545f63bdc53e/Richtlinien%20-%20Broschuere.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Upper Austria State Government",
+   "url": "https://www.land-oberoesterreich.gv.at/",
+   "kind": "Official",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Austrian Federal Ministry of Agriculture, Forestry, Environment and Water Management",
+   "url": "https://www.bmluk.gv.at/",
+   "kind": "Official",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-08-1",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/austria/collection-runs/seed-2026-12-08-1-africa-europe.json"
+  }
+ ]
+}

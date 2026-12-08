@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "zambia",
  "records": [
   {
@@ -1069,6 +1069,47 @@
     "residents are living in fear because over 15 lives lost in the quarry dam"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "ZMB-024",
+   "title": "Water Conversations: Quarterly Newsletter of the Water Resources Authority",
+   "titleEn": "Zambia's water authority identifies sand mining as a threat to river and recharge zones",
+   "publisher": "Zambia Water Resources Management Authority",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Zambia"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [],
+   "location": "Zambia",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riparian protection",
+    "River extraction",
+    "Water security",
+    "Catchment monitoring"
+   ],
+   "summary": "The Water Resources Management Authority described sand mining as one of the pressures on river margins and recharge zones in Zambia. Its newsletter discusses work to map vulnerable sources and designate protective zones, alongside efforts to engage local stakeholders. It notes that mining occurs in catchments also affected by farming, deforestation and encroachment. The document records how the water regulator identifies and discusses sand extraction in its wider river and groundwater protection work.",
+   "hasLocalSummary": false,
+   "limitations": "The newsletter identifies January to March 2025 as its issue period. Its discussion is national and does not quantify sand extraction.",
+   "url": "https://warma.org.zm/wp-content/uploads/2025/06/WARMA-Newsletter-1st-Quarter-2025-2.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1181,9 +1222,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Zambia Water Resources Management Authority",
+   "url": "https://warma.org.zm/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-4",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/zambia/collection-runs/seed-2026-12-08-4-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

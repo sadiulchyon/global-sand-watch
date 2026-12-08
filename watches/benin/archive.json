@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "benin",
  "records": [
   {
@@ -2138,6 +2138,48 @@
     "l’arrestation par les éléments de la police républicaine, de 10 personnes pour pollution environnementale."
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "BEN-046",
+   "title": "Fermeture des carrières de sable marin de Sèmè-Podji",
+   "titleEn": "Benin announces closure of coastal sand quarries at Sèmè-Podji",
+   "publisher": "La Nouvelle Tribune",
+   "authors": "Charly Hessoun",
+   "category": "Opinion",
+   "date": "2009-02-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2009-02-20",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Benin"
+   ],
+   "basins": [
+    "bj-rivers"
+   ],
+   "counties": [],
+   "location": "Sèmè-Podji",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Regulatory oversight",
+    "Environmental impacts"
+   ],
+   "summary": "Benin’s government set a date to stop coastal sand quarrying in Sèmè-Podji. This commentary supported the decision on erosion grounds and asked the government to address the effects on livelihoods. It describes shoreline retreat and concern about the Cotonou to Porto-Novo road. The piece records how the planned closure was debated locally, including the link made between protection of the coast and disruption of the sand trade.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://lanouvelletribune.info/2009/02/fermeture-des-carrieres-de-sable-marin-de-seme-podji/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2253,6 +2295,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-5",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/benin/collection-runs/seed-2026-12-08-5-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-4",
    "date": "2026-12-06",

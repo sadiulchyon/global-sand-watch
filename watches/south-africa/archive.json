@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "south-africa",
  "records": [
   {
@@ -3630,6 +3630,48 @@
     "she was in contempt of a 2020 court order requiring mediation with Turner"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "ZAF-076",
+   "title": "Appendix M1 Aquatic_Rhenosterkop Sand Mine.pdf",
+   "titleEn": "Aquatic assessment of the Rhenosterkop sand quarry proposal",
+   "publisher": "The Biodiversity Company",
+   "authors": "The Biodiversity Company",
+   "category": "Project",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "South Africa"
+   ],
+   "basins": [
+    "za-other"
+   ],
+   "counties": [],
+   "location": "Rhenosterkop, Western Cape",
+   "rivers": [
+    "Platdoring River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Aggregate extraction",
+    "Extraction project",
+    "Riverbank"
+   ],
+   "summary": "The Biodiversity Company carried out a field assessment for a proposed sand mine in the Western Cape. Its aquatic study reported that the quarry footprint would avoid the mapped watercourses it considered, but that the access road crosses the Platdoring River. The report describes its field survey and examines the exposure of freshwater resources to the proposed mining and access works.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account of the project, decision or reported event. No exact publication date was confirmed from the original source.",
+   "url": "https://www.greenmined.com/projects/CZ-Sand-Mine/Appendix%20M1%20Aquatic_Rhenosterkop%20Sand%20Mine.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -4012,9 +4054,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The Biodiversity Company",
+   "url": "https://www.greenmined.com/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-5",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/south-africa/collection-runs/seed-2026-12-08-5-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-4",
    "date": "2026-12-06",

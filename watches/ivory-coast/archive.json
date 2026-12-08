@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "ivory-coast",
  "records": [
   {
@@ -1704,6 +1704,46 @@
     "a pris effet dans toutes les carrières d’Abidjan, depuis le 12 août 2013."
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "CIV-036",
+   "title": "Grand-Bassam: Le préfet fait fermer toutes les carrières de sable et zones de dragage",
+   "titleEn": "Grand-Bassam prefect closes sand quarries and dredging areas",
+   "publisher": "linfodrome.com",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-11-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2019-11-21",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "basins": [
+    "ci-coast"
+   ],
+   "counties": [],
+   "location": "Modeste and Grand-Bassam",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand extraction",
+    "Regulatory oversight",
+    "Local reporting"
+   ],
+   "summary": "The prefect of Grand-Bassam ordered mining officers to close sand quarries and dredging areas around Modeste. The outlet reported that officers immobilised machinery and detained some people associated with operations. It identifies the closure as a district enforcement action affecting both extraction pits and dredging. The report records the official intervention in a coastal area with continuing demand for construction sand.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account and attributes claims to the parties quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.linfodrome.com/societe/52881-grand-bassam-le-prefet-fait-fermer-toutes-les-carrieres-de-sable-et-zones-de-dragage",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -1936,9 +1976,27 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "linfodrome.com",
+   "url": "https://www.linfodrome.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-4",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/ivory-coast/collection-runs/seed-2026-12-08-4-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "madagascar",
  "records": [
   {
@@ -276,6 +276,225 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "land pit"
+  },
+  {
+   "id": "MDG-007",
+   "title": "Plage de Morondava - Zizanie autour d’une extraction de sable",
+   "titleEn": "Morondava council leader denounces beach sand extraction at Nosy Kely",
+   "publisher": "L’Express de Madagascar",
+   "authors": "L’Express de Madagascar",
+   "category": "News",
+   "date": "2019-02-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14 février 2019",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [],
+   "location": "Nosy Kely, Morondava",
+   "rivers": [
+    "Mozambique Channel"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Aggregate extraction",
+    "Local reporting",
+    "Beach"
+   ],
+   "summary": "L’Express de Madagascar reported that a local tourism operator used machinery to remove sand from Nosy Kely beach to support hotel construction. The municipal council president objected, arguing that the sand came from public land and that its removal worsened coastal vulnerability. The newspaper also reported disagreement over the circumstances and responsibility for the operation. The report covers the case as it stood at the time of publication.",
+   "hasLocalSummary": false,
+   "limitations": "The entry reflects the source’s account of the project, decision or reported event. English headline and summary are machine-assisted translations.",
+   "url": "https://lexpress.mg/14/02/2019/plage-de-morondava-zizanie-autour-dune-extraction-de-sable/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "MDG-008",
+   "title": "RISQUE D'EFFONDREMENT - La digue d’Ikopa menacée",
+   "titleEn": "Residents warn of Ikopa River levee failure near sand digging in Andohatapenaka",
+   "publisher": "L’Express de Madagascar",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-08-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 31 août 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [
+    "Analamanga"
+   ],
+   "location": "Andohatapenaka II",
+   "rivers": [
+    "Ikopa River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbed extraction",
+    "Levee safety",
+    "Housing exposure",
+    "Flood risk"
+   ],
+   "summary": "L’Express de Madagascar reported that residents along an Ikopa River levee in Andohatapenaka feared a collapse and blamed riverbed sand extraction for worsening conditions. A hydraulic specialist told the paper that removal could add to existing instability from building on the embankment. The story describes cracks, retaining walls installed by residents and the flood authority’s plan to move or compensate households under a resilience project. It reports a risk at the stretch where extraction and settlement overlap.",
+   "hasLocalSummary": false,
+   "limitations": "The first publication date is taken from the visible date in the article. The claimed effects of extraction are attributed to residents and a specialist. English headline and summary are machine-assisted translations.",
+   "url": "https://lexpress.mg/31/08/2023/risque-deffondrement-la-digue-dikopa-menacee/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "MDG-009",
+   "title": "Le fleuve Matsiatra est à bout",
+   "titleEn": "A Matsiatra River fisher links sand extraction to declines in his catch",
+   "publisher": "ePOP Network",
+   "authors": "Jeanne Olivia Christine Ravelonandriana",
+   "category": "Project",
+   "date": "2026-05-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-05-06",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [],
+   "location": "Fianarantsoa",
+   "rivers": [
+    "Matsiatra River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Artisanal extraction",
+    "Fish habitat",
+    "Fishing livelihoods",
+    "Local testimony"
+   ],
+   "summary": "An ePOP Network short film presents testimony from a fisher who works on the Matsiatra River in Madagascar. He recalls seeing clearer water, more vegetation and plentiful aquatic life in the past. He attributes fish losses in part to sand extraction that he says damages fish habitat. He also identifies illegal fishing practices as another pressure and asks others to follow existing rules. The project gives a local account of changes perceived over time by someone who depends on the river.",
+   "hasLocalSummary": false,
+   "limitations": "The webpage has a later publication date than the film production year. The environmental effects are attributed to the fisher. English headline and summary are machine-assisted translations.",
+   "url": "https://epop.network/fr/fr-afrique/le-fleuve-matsiatra-est-a-bout/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "MDG-010",
+   "title": "Projet de Développement Urbain Intégré et de Résilience : Étude d’impact environnemental et social, version mise à jour",
+   "titleEn": "Antananarivo flood protection assessment includes Ikopa River sand collection and loading areas",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [
+    "Analamanga"
+   ],
+   "location": "Antananarivo",
+   "rivers": [
+    "Ikopa River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Urban resilience",
+    "River dredging",
+    "Aggregate supply",
+    "Riverbank access"
+   ],
+   "summary": "A publicly disclosed environmental assessment for Madagascar’s urban resilience project documents sand extraction and sales along the Ikopa River in Antananarivo. Its right-bank works describe ways to preserve access and create distinct loading and storage areas near established crossings. The report places those facilities alongside levee reinforcement and access for other river users. It records how local sand supply was considered during planning to rehabilitate drainage and flood protection infrastructure.",
+   "hasLocalSummary": false,
+   "limitations": "The assessment’s updated version is dated March 2019 without a day. It describes planned works and existing use of the river corridor. English headline and summary are machine-assisted translations.",
+   "url": "https://documents.worldbank.org/curated/en/446761553757868337/pdf/Etude-d-Impact-Environnemental-et-Social-pour-Travaux-de-Remise-en-etat-des-Infrastructures-de-Drainage-et-de-Protection-Contre-les-Inondations.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "MDG-011",
+   "title": "Plan de gestion environnementale et sociale : Entretien périodique de la RNP 4 entre Antananarivo et Mahajanga",
+   "titleEn": "Madagascar’s route maintenance plan assesses sand extraction along the Antananarivo–Mahajanga corridor",
+   "publisher": "Madagascar Ministry of Public Works",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": null,
+   "dateKind": "Publication date unverified",
+   "dateEvidence": "No publication date found on the source page",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [
+    "Analamanga"
+   ],
+   "location": "Ankazobe to Mahajanga road corridor",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Road construction",
+    "River sand sourcing",
+    "Riverbed scour",
+    "Environmental mitigation"
+   ],
+   "summary": "A final management plan for periodic maintenance of the main road from Ankazobe towards Mahajanga considers locally supplied construction sand. Its impact assessment separately identifies extraction from rivers and describes possible scouring of the channel bed. The document maps the wider road project and sets controls for managing impacts from borrow sites and extraction during work. It shows how river sand is considered in the material supply and environmental planning for a defined transport corridor.",
+   "hasLocalSummary": false,
+   "limitations": "The document describes anticipated impacts and proposed safeguards. It does not provide evidence that the listed extraction activities occurred. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099040924062513324/pdf/P1768111bf80360a018f5a1e6366ed595f4.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -288,9 +507,57 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "L’Express de Madagascar",
+   "url": "https://lexpress.mg/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "ePOP Network",
+   "url": "https://epop.network/",
+   "kind": "Project",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Madagascar Ministry of Public Works",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-2",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 5,
+   "note": "5 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/madagascar/collection-runs/seed-2026-12-08-2-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

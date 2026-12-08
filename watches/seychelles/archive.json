@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "seychelles",
  "records": [
   {
@@ -105,6 +105,139 @@
     "About 50 beaches in the three main granitic islands are eroding"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SYC-003",
+   "title": "Environmental and Social Impact Assessment Report: Proposed Hotel Development on Assomption Island, Seychelles",
+   "titleEn": "Draft Assomption Island resort assessment details sand extraction from coastal dunes",
+   "publisher": "Seychelles Ministry of Environment, Climate, Energy and Natural Resources",
+   "authors": "Island Conservation Society",
+   "category": "Official",
+   "date": "2024-05-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13 May 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Seychelles"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [],
+   "location": "Assomption Island",
+   "rivers": [
+    "Assomption Island coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Coastal dunes",
+    "Construction materials",
+    "Environmental consultation",
+    "Resort development"
+   ],
+   "summary": "A draft impact assessment prepared by the Island Conservation Society for a proposed resort on Assomption Island sets out plans to take sand from dunes previously used during runway construction and extension. It describes the proposed extraction as smaller than the earlier runway work and discusses dune disturbance as an issue for project planning. The assessment was released for public comment and makes the sand supply proposal visible as part of the broader development review.",
+   "hasLocalSummary": false,
+   "limitations": "The document is a public consultation draft. It does not establish that the resort or its sand extraction was approved or carried out.",
+   "url": "https://environment.gov.sc/wp-content/uploads/Assomption-Island-Proposed-Resort-Development-ESIA-Report.FINALv1.0.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "SYC-004",
+   "title": "East Coast Reclamation Project Environmental and Social Impact Report",
+   "titleEn": "Seychelles assessment sets out offshore sand sourcing for Mahé reclamation",
+   "publisher": "Seychelles Ministry of Environment, Climate, Energy and Natural Resources",
+   "authors": "Eco Sol Consulting Ltd",
+   "category": "Official",
+   "date": "2025-06-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09 June 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Seychelles"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Mahé"
+   ],
+   "location": "Île Aurore and Providence",
+   "rivers": [
+    "East coast of Mahé"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Land reclamation",
+    "Offshore dredging",
+    "Borrow areas",
+    "Environmental assessment"
+   ],
+   "summary": "An environmental assessment released for Seychelles’ East Coast reclamation project describes using offshore sand to create land near Île Aurore and Providence on Mahé. It discusses previously studied borrow areas and proposes a trailing suction hopper dredger for collection. The document describes how sand would be placed behind containment works and evaluates possible effects on marine habitats. It separates extraction and transport of fill from the subsequent placement work and records the proposed approach before construction.",
+   "hasLocalSummary": false,
+   "limitations": "The date comes from the latest revision listed on the report. The assessment describes planned work and potential impacts.",
+   "url": "https://environment.gov.sc/wp-content/uploads/East-Coast-ECP4-Reclamation-Project-Environmental-And-Social-Impact-Report.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SYC-005",
+   "title": "President Herminie Launches New Land Reclamation Project to Shape Seychelles' Future",
+   "titleEn": "President Herminie Launches New Land Reclamation Project to Shape Seychelles' Future",
+   "publisher": "State House Seychelles",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-10-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09 October 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Seychelles"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Mahé"
+   ],
+   "location": "Île Aurore and Providence",
+   "rivers": [
+    "East coast of Mahé"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Land reclamation",
+    "Marine extraction",
+    "Construction launch",
+    "Environmental monitoring"
+   ],
+   "summary": "State House Seychelles announced the start of a land reclamation project at Île Aurore and Providence on the east coast of Mahé. The government said work would first build containment and coastal protection structures and then place dredged sand to create new land. The announcement reports the arrival of the first dredger and says the subsequent sand removal and placement would be subject to environmental monitoring. It records a construction stage after the earlier environmental assessment.",
+   "hasLocalSummary": false,
+   "limitations": "The announcement gives the government’s plan and opening milestone. It does not confirm how much sand was ultimately removed or deposited.",
+   "url": "https://www.statehouse.gov.sc/news/7293/president-herminie-launches-new-land-reclamation-project-to-shape-seychelles-future",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -127,9 +260,37 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Seychelles Ministry of Environment, Climate, Energy and Natural Resources",
+   "url": "https://environment.gov.sc/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "State House Seychelles",
+   "url": "https://www.statehouse.gov.sc/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-2",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending.",
+   "discoveryReceipt": "watches/seychelles/collection-runs/seed-2026-12-08-2-africa-europe.json"
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",
