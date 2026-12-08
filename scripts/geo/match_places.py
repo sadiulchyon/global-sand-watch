@@ -62,6 +62,10 @@ BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4')
 # Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
 ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA'}
 FAR_KM, HOMONYM_KM = 60, 40
+# Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
+REVIEWED_WRONG = {'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
+                  'bangladesh:BSW-bdb198762c8e0ec6', 'mekong:MSW-190', 'liberia:LBR-014'}
+DIRECTION_ONLY = re.compile(r'^(north|south|east|west|northern|southern|eastern|western|central|upper|lower|n|s|e|w)( ?(east|west))?$')
 
 def norm(s):
     s = unicodedata.normalize('NFKD', s.replace('đ', 'd').replace('Đ', 'D'))
@@ -135,7 +139,7 @@ def split_parts(location):
     out = []
     for raw in re.split(r'[,;/]|\band\b|&|\bincluding\b|\balso\b', text):
         r = norm(raw)
-        if r: out.append((r, clean(raw)))
+        if r and not DIRECTION_ONLY.match(r): out.append((r, clean(raw)))
     return out
 
 DISTRICT_WORD = re.compile(r'\b(district|districts|county|counties|province|provinces|division|divisions|zila|zilla|state|states|region|regions|regency|prefecture|governorate|wilaya|department|departement|oblast|tinh)\b')
@@ -225,7 +229,7 @@ def main():
     idx = load(geo)
     out, stats, lines = {}, defaultdict(lambda: [0, 0]), []
     for r in archive['records']:
-        if r['layer'] != 'Watch records' or not (r.get('location') or '').strip() or not r['countries']: continue
+        if r['layer'] != 'Watch records' or not (r.get('location') or '').strip() or not r['countries'] or r['gid'] in REVIEWED_WRONG: continue
         iso = ISO3.get(r['countries'][0])
         if not iso: continue
         stats[iso][0] += 1

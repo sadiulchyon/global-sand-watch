@@ -110,7 +110,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const vb = (places && country && countryBox(country, sites)) || VIEWS[view] || VIEWS.world, zoom = Math.pow(vb[2] / WORLD.width, .7);   // pins keep a similar size on screen when zoomed in
   const zoomed = vb[2] < WORLD.width;
   const tab = keys ? ' tabindex="0"' : '';
-  host.innerHTML = `<svg class="cmap${intro && !REDUCED ? ' intro' : ''}" data-view="${esc(view)}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map: countries shaded by the number of records that name them, with a dot for each river basin">
+  host.innerHTML = `<svg class="cmap${intro && !REDUCED ? ' intro' : ''}${sites.length && country ? ' sites-on' : ''}" data-view="${esc(view)}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map: countries shaded by the number of records that name them, with a dot for each river basin">
     <g class="lands">${Object.entries(countryShapes).map(([name, p]) => {
       const n = t.country.get(name) || 0;
       return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${t.rCountry.get(name) || 0}" style="--x:${(startX(p) / WORLD.width).toFixed(3)}"${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;

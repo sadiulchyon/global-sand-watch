@@ -105,6 +105,7 @@ select option { background: var(--bg-2); color: var(--text); }
 .cmap .labels text.dark { fill: rgba(12, 22, 18, .72); stroke: rgba(240, 225, 195, .4); }
 @media (max-width: 720px) { .cmap .labels { display: none; } }   /* names would be too small to read */
 .pin { cursor: pointer; }
+.cmap.sites-on .pin .core { fill-opacity: .28; stroke-opacity: .5; } .cmap.sites-on .pin .ring { display: none; }
 .site { fill: var(--sand); fill-opacity: .72; stroke: var(--bg); stroke-width: .6px; vector-effect: non-scaling-stroke; cursor: pointer; transition: fill-opacity .2s; }
 .site:hover, .site:focus-visible { fill-opacity: 1; outline: none; stroke: var(--text); }
 .site.sel { fill: var(--text); fill-opacity: 1; stroke: var(--sand); stroke-width: 1.4px; }
