@@ -12,7 +12,7 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
 
 // World regions used to group collections on the site. Basin regions in the registry are finer (e.g. "East Africa").
 export const WORLD_REGIONS = ['South Asia', 'Southeast Asia', 'East Asia', 'West & Central Asia', 'Africa', 'Europe', 'Americas', 'Oceania'];
@@ -62,6 +62,7 @@ export function matches(r, f, skip) {
     is('layer', v => r.layer === v) &&
     is('stage', v => (r.stages || []).includes(v)) &&
     is('domain', v => (r.domains || []).includes(v)) &&
+    is('site', v => Boolean(r.place) && `${r.place[0]},${r.place[1]}` === v) &&
     is('benefit', v => (r.benefits || []).includes(v)) &&
     is('impact', v => (r.impacts || []).includes(v)) &&
     is('unep', v => (r.unep || []).includes(Number(v))) &&

@@ -14,8 +14,9 @@ Rules, chosen to prefer no point over a wrong one:
 - The location text is split at commas and semicolons; each part is cleaned of admin words (village, district...).
 - Parts are tried from the most specific (first) to the broadest. A name that occurs more than once in the country
   is used only if another part of the text names its province or district, or if all its occurrences lie within
-  40 km of each other.
-- Province-level (ADM1) matches are not kept: the country shape already shows that much.
+  40 km of each other. When the text names a province or district, every candidate must lie inside it.
+- Province-level (ADM1) matches are kept only where provinces are small (Mekong countries and a few others).
+- A name that is also a district means the district. A record naming places more than 60 km apart gets no point.
 """
 import gzip, json, math, re, sys, unicodedata
 from collections import defaultdict
@@ -45,30 +46,42 @@ ISO3 = {
  'Tanzania':'TZA','Thailand':'THA','Togo':'TGO','Trinidad and Tobago':'TTO','Turkey':'TUR','Tuvalu':'TUV',
  'Uganda':'UGA','Ukraine':'UKR','United Arab Emirates':'ARE','United Kingdom':'GBR','United States':'USA',
  'Uruguay':'URY','Uzbekistan':'UZB','Vanuatu':'VUT','Viet Nam':'VNM','Zambia':'ZMB','Zimbabwe':'ZWE'}
-# Natural Earth uses ISO2-like adm0 codes in some builds; we key towns by ISO3 too (column adm0_a3 / iso_a3).
 
-ADMIN_WORDS = r'''village|villages|union|unions|upazila|upazilas|sadar|district|districts|division|province|provinces|
- commune|communes|ward|wards|county|counties|sub-county|subcounty|sub county|constituency|tehsil|taluka|taluk|mandal|
- block|municipality|municipal|city|town|township|area|areas|region|state|sector|cell|zone|locality|prefecture|
- regency|kabupaten|kecamatan|desa|barangay|moo|ban|mouza|thana|police station|ps|gram|panchayat|parish|department|
- departement|governorate|wilaya|oblast|rayon|raion|subdistrict|sub-district|quarter|neighbourhood|neighborhood|
- settlement|hamlet|metropolitan|urban|rural|lga|local government area|ward no|no'''
+ADMIN_WORDS = r"""village|villages|union|unions|upazila|upazilas|district|districts|division|divisions|province|provinces|
+ commune|communes|ward|wards|county|counties|sub-county|subcounty|sub county|sub-counties|constituency|tehsil|tehsils|taluka|taluk|
+ mandal|block|blocks|municipality|municipalities|region|regions|state|sector|sectors|cell|cells|zone|locality|prefecture|regency|
+ kabupaten|kecamatan|desa|barangay|moo|mouza|thana|police station|gram|panchayat|parish|department|departement|governorate|wilaya|
+ oblast|rayon|raion|subdistrict|sub-district|quarter|neighbourhood|neighborhood|settlement|hamlet|lga|local government area|
+ area|areas|tinh|huyen|xa|thanh pho|phuong|amphoe|tambon|khet|srok|khum|lga|arrondissement|comuna|municipio|freguesia|concelho"""
 ADMIN_RE = re.compile(r'\b(' + '|'.join(w.strip() for w in ADMIN_WORDS.split('|') if w.strip()) + r')\b')
-SKIP_RE = re.compile(r'\b(national|nationwide|countrywide|various|several|unspecified|not named|not stated|offshore|coast|beach|bridge|river|rivers|delta|lake|sea|island|islands|basin|channel|estuary|bay|gulf|mine|quarry|plant|pit|ghat|road|highway|expressway|port|dam|reservoir|forest|park|reserve|wetland|marsh)\b')
+# Words that turn a gazetteer name into a different unit than the bare name: "Kitui Rural", "Netrokona Sadar", "Batangas City".
+SUFFIX_RE = re.compile(r'\b(sadar|rural|urban|city|town|municipal|municipality|m corp|corp|metropolitan|cb|np|nn|np|m|ct|og|tp)\b')
+SKIP_RE = re.compile(r'\b(national|nationwide|countrywide|various|several|unspecified|not named|not stated|offshore|coasts?|coastline|beach(es)?|bridges?|rivers?|delta|deltas|lakes?|seas?|islands?|islets?|basins?|channels?|estuar(y|ies)|bay|bays|gulf|mines?|quarr(y|ies)|plants?|pits?|ghats?|roads?|highways?|expressways?|ports?|dams?|reservoirs?|forests?|parks?|reserves?|wetlands?|marsh(es)?|waters|watershed|sanctuary|creek|canal|stream|tributar(y|ies)|floodplain|legislature|assembly|ministry|office|court|headquarters)\b')
+# Unit names in these geoBoundaries layers do not match their shapes (checked against Natural Earth towns), so they are not used.
+BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4')}
+# Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
+ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA'}
+FAR_KM, HOMONYM_KM = 60, 40
 
 def norm(s):
     s = unicodedata.normalize('NFKD', s.replace('đ', 'd').replace('Đ', 'D'))
     s = ''.join(c for c in s if not unicodedata.combining(c)).lower()
-    s = re.sub(r'\([^)]*\)', ' ', s)
     s = re.sub(r"[^a-z0-9' -]", ' ', s).replace("'", '')
     return re.sub(r'\s+', ' ', s).strip()
 
 def clean(part):
     n = norm(part)
-    n = re.sub(r'^(near|in front of|around|outside|opposite|behind|beside|along|at|in|of|the|upper|lower|north|south|east|west|northern|southern|eastern|western|central)\s+', '', n)
+    n = re.sub(r'^((near|in front of|around|outside|opposite|behind|beside|along|at|in|of|the|upper|lower|greater|north|south|east|west|northern|southern|eastern|western|central|municipality of|district of|province of|city of|town of|county of)\s+)+', '', n)
     n = ADMIN_RE.sub(' ', n)
     n = re.sub(r'\b\d+\b', ' ', n)
     return re.sub(r'\s+', ' ', n).strip(' -')
+
+def skel(n):
+    """Spelling-tolerant key: Goainghat = Gowainghat, Borhanuddin = Burhanuddin, Banaripara = Banari Para."""
+    n = n.replace(' ', '').replace('-', '')
+    for a, b in (('ow', 'o'), ('w', ''), ('u', 'o'), ('y', 'i'), ('ee', 'i'), ('oo', 'o'), ('ph', 'f'), ('v', 'b'), ('kh', 'k'), ('gh', 'g'), ('th', 't'), ('dh', 'd'), ('bh', 'b'), ('sh', 's'), ('ch', 'c'), ('z', 'j')):
+        n = n.replace(a, b)
+    return re.sub(r'(.)\1+', r'\1', n)
 
 def km(a, b):
     dlat, dlon = math.radians(b[0] - a[0]), math.radians(b[1] - a[1])
@@ -78,60 +91,118 @@ def km(a, b):
 LEVELS = {'ADM5': 'village', 'ADM4': 'local unit', 'ADM3': 'sub-district', 'town': 'town', 'ADM2': 'district', 'ADM1': 'province'}
 RANK = {'ADM5': 5, 'ADM4': 4, 'ADM3': 3, 'town': 3, 'ADM2': 2, 'ADM1': 1}
 
+class Country:
+    def __init__(self):
+        self.exact, self.loose, self.sk, self.units = defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
+    def add(self, e, name):
+        n = norm(re.sub(r'\([^)]*\)', ' ', name))
+        if not n: return
+        self.exact[n].append(e)
+        bare = re.sub(r'\s+', ' ', SUFFIX_RE.sub(' ', n)).strip()
+        if bare and bare != n: self.loose[bare].append(e)
+        self.sk[skel(n)].append(e)
+        if e[0] in ('ADM1', 'ADM2'): self.units[n].append(e); self.units[skel(n)].append(e)
+
 def load(geo):
-    idx = defaultdict(lambda: defaultdict(list))
+    idx = defaultdict(Country)
     with gzip.open(geo / 'admin_points.tsv.gz', 'rt', encoding='utf-8') as f:
         head = f.readline().rstrip('\n').split('\t'); col = {k: i for i, k in enumerate(head)}
         for line in f:
             v = line.rstrip('\n').split('\t')
+            if len(v) < len(head) or (v[col['iso3']], v[col['level']]) in BAD_LAYERS: continue
             try: lat, lon = float(v[col['lat']]), float(v[col['lon']])
             except ValueError: continue
             e = (v[col['level']], lat, lon, norm(v[col['adm1_name']]), norm(v[col['adm2_name']]), v[col['shapeName']])
-            n = clean(v[col['shapeName']]) or norm(v[col['shapeName']])
-            if n: idx[v[col['iso3']]][n].append(e)
+            idx[v[col['iso3']]].add(e, v[col['shapeName']])
     towns = geo / 'populated_places.tsv.gz'
     if towns.exists():
         with gzip.open(towns, 'rt', encoding='utf-8') as f:
             head = f.readline().rstrip('\n').split('\t'); col = {k: i for i, k in enumerate(head)}
-            iso = next((k for k in ('adm0_a3', 'iso_a3', 'ADM0_A3', 'ISO_A3', 'iso3') if k in col), None)
-            name_cols = [k for k in ('name', 'NAME', 'nameascii', 'NAMEASCII', 'namealt', 'NAMEALT', 'name_alt') if k in col]
-            lat_k = next(k for k in ('latitude', 'LATITUDE', 'lat') if k in col); lon_k = next(k for k in ('longitude', 'LONGITUDE', 'lon') if k in col)
-            adm1_k = next((k for k in ('adm1name', 'ADM1NAME', 'adm1') if k in col), None)
             for line in f:
                 v = line.rstrip('\n').split('\t')
-                try: lat, lon = float(v[col[lat_k]]), float(v[col[lon_k]])
-                except ValueError: continue
-                for k in name_cols:
-                    for nm in v[col[k]].split('|'):
-                        n = norm(nm)
-                        if n: idx[v[col[iso]]][n].append(('town', lat, lon, norm(v[col[adm1_k]]) if adm1_k else '', '', nm))
+                try: lat, lon = float(v[col['latitude']]), float(v[col['longitude']])
+                except (ValueError, IndexError): continue
+                names = {v[col[k]] for k in ('name', 'nameascii') if k in col} | set(v[col['namealt']].split('|') if 'namealt' in col else [])
+                for nm in names:
+                    if nm.strip(): idx[v[col['adm0_a3']]].add(('town', lat, lon, norm(v[col['adm1name']]) if 'adm1name' in col else '', '', nm), nm)
     return idx
 
-def close(a, b):
-    return a == b or (len(a) >= 5 and len(b) >= 5 and (a.startswith(b) or b.startswith(a)))
+def similar(a, b):
+    return a == b or skel(a) == skel(b) or (len(a) >= 6 and len(b) >= 6 and (a.startswith(b) or b.startswith(a)))
 
-def place(location, names):
-    parts = [clean(p) for p in re.split(r'[,;/]| and | & ', location)]
-    raw = [norm(p) for p in re.split(r'[,;/]| and | & ', location)]
-    parts = [p for p, r in zip(parts, raw) if p and not (SKIP_RE.search(r) and not names.get(p))]
-    best = None
-    for i, p in enumerate(parts):
-        cands = names.get(p) or []
-        if not cands: continue
-        others = [q for j, q in enumerate(parts) if j != i]
-        scoped = [c for c in cands if any(close(c[3], q) or close(c[4], q) for q in others if q)]
+def split_parts(location):
+    text = location.replace('(', ',').replace(')', ',')
+    out = []
+    for raw in re.split(r'[,;/]|\band\b|&|\bincluding\b|\balso\b', text):
+        r = norm(raw)
+        if r: out.append((r, clean(raw)))
+    return out
+
+DISTRICT_WORD = re.compile(r'\b(district|districts|county|counties|province|provinces|division|divisions|zila|zilla|state|states|region|regions|regency|prefecture|governorate|wilaya|department|departement|oblast|tinh)\b')
+SUBDISTRICT_WORD = re.compile(r'\b(upazila|upazilas|tehsil|tehsils|taluka|taluk|block|blocks|mandal|sub-county|subcounty|commune|communes|huyen|amphoe|srok|municipality|municipio|thana)\b')
+
+def fuzzy(keys, p, cut=.88):
+    import difflib
+    sp = skel(p)
+    return [k for k in keys if abs(len(k) - len(p)) <= 3 and difflib.SequenceMatcher(None, skel(k), sp).ratio() >= cut]
+
+def place(location, C, iso):
+    parts = split_parts(location)
+    # Scopes: parts that name a province or district of this country. Candidates must lie inside one of them.
+    scopes = []
+    for raw, p in parts:
+        if not p: continue
+        units = C.units.get(p, []) or C.units.get(skel(p), [])
+        if not units and DISTRICT_WORD.search(raw) and len(p) >= 5:   # "Jagatsinghpur district" = Jagatsinghapur
+            units = [e for k in fuzzy([k for k in C.units if ' ' in k or len(k) > 4], p) for e in C.units[k]]
+        units = [e for e in units if e[0] == 'ADM2' or iso not in ADM1_OK or e[0] == 'ADM1']
+        if units and len({(round(e[1]), round(e[2])) for e in units}) <= 2: scopes += [(p, e) for e in units]
+    scope_names = {p for p, _ in scopes}
+    def in_scope(c, own):
+        others = [(p, e) for p, e in scopes if p != own]
+        if not others: return True
+        for p, e in others:
+            if c is e or similar(c[3], p) or similar(c[4], p) or similar(c[3], norm(e[5])) or similar(c[4], norm(e[5])): return True
+            if not c[3] and not c[4] and km(c[1:3], e[1:3]) <= 50: return True
+        return False
+    found, pending = [], []
+    for raw, p in parts:
+        if not p: continue
+        if SKIP_RE.search(raw) and p not in C.exact:
+            # "Alipingal ghat": the name before a feature word counts only inside a named district.
+            q = re.sub(r'\s+', ' ', SKIP_RE.sub(' ', p)).strip()
+            if not (scopes and q and q in C.exact and any(in_scope(c, q) for c in C.exact[q])): continue
+            p = q
+        if DISTRICT_WORD.search(raw) and p in scope_names:   # a district named as such stands for the district
+            cands = [e for q, e in scopes if q == p]
+        else:
+            cands = C.exact.get(p) or C.loose.get(p) or C.sk.get(skel(p)) or []
+            if not cands and scopes and len(p) >= 5:   # a spelling variant inside a named district
+                cands = [c for k in fuzzy(C.exact.keys(), p) for c in C.exact[k] if in_scope(c, p)]
+        cands = [c for c in cands if c[0] != 'ADM1' or iso in ADM1_OK]
+        if p in scope_names:   # a name that is also a district means the district, not a town of that name
+            units = [c for c in cands if c[0] in ('ADM1', 'ADM2')]
+            if units: cands = units
+        if SUBDISTRICT_WORD.search(raw):
+            sub = [c for c in cands if c[0] in ('ADM3', 'ADM4')]
+            if sub: cands = sub
+        scoped = [c for c in cands if in_scope(c, p)]
+        if scope_names - {p} and not scoped: continue
         pool = scoped or cands
-        if len(pool) > 1 and not scoped:
-            top = max(RANK[c[0]] for c in pool)
-            pool2 = [c for c in pool if RANK[c[0]] == top]
-            if all(km(pool2[0][1:3], c[1:3]) <= 40 for c in pool2): pool = pool2
-            else: continue
-        pool.sort(key=lambda c: -RANK[c[0]])
-        c = pool[0]
-        if c[0] == 'ADM1': continue
-        if best is None or RANK[c[0]] > RANK[best[0]]: best = c
-        if RANK[best[0]] >= 3: break
-    return best
+        if not pool: continue
+        if any(km(pool[0][1:3], c[1:3]) > HOMONYM_KM for c in pool): pending.append((p, pool)); continue
+        found.append((p, max(pool, key=lambda c: RANK[c[0]])))
+    # Same name in several places: keep the one that lies near another place the text names.
+    for p, pool in pending:
+        near = [c for c in pool if any(km(c[1:3], f[1:3]) <= 30 for _, f in found)]
+        if len(near) == 1: found.append((p, near[0]))
+    found = [(p, c) for p, c in found if c[0] != 'ADM1' or iso in ADM1_OK]
+    if not found: return None
+    top = max(found, key=lambda m: RANK[m[1][0]])
+    for p, c in found:   # another named place far away: a record about several places gets no point
+        if c is top[1] or similar(top[1][3], p) or similar(top[1][4], p): continue
+        if km(top[1][1:3], c[1:3]) > FAR_KM: return None
+    return top[1]
 
 def main():
     repo, geo = Path(sys.argv[1]), Path(sys.argv[2])
@@ -144,7 +215,7 @@ def main():
         iso = ISO3.get(r['countries'][0])
         if not iso: continue
         stats[iso][0] += 1
-        hit = place(r['location'], idx.get(iso, {}))
+        hit = place(r['location'], idx[iso], iso) if iso in idx else None
         if hit:
             stats[iso][1] += 1
             out[r['gid']] = [round(hit[1], 4), round(hit[2], 4), LEVELS[hit[0]], hit[5]]

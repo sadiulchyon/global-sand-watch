@@ -104,6 +104,12 @@ const benefitLens = JSON.parse(read('lenses/benefits.json'));
 const benefitNames = benefitLens.categories.map(c => c.name);
 for (const [gid, kinds] of Object.entries(benefitLens.records)) ok(archive.records.some(r => r.gid === gid) && kinds.length && kinds.every(k => benefitNames.includes(k)), `benefits: ${gid} exists and uses known kinds`);
 ok(archive.records.filter(r => r.benefits.length).length >= Object.keys(benefitLens.records).length && archive.benefits?.categories?.length === benefitNames.length, 'benefits merged into the archive');
+const placesPath = path.join(root, 'lenses/places.json');
+if (existsSync(placesPath)) {
+  const placed = JSON.parse(read('lenses/places.json')).records;
+  for (const [gid, p] of Object.entries(placed)) ok(Array.isArray(p) && Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180 && typeof p[2] === 'string' && typeof p[3] === 'string', `places: ${gid} has a point`);
+  ok(archive.records.filter(r => r.place).length >= Object.keys(placed).length * .99, 'places merged into the archive');
+}
 ok(UNEP_FRONTS.length === 6 && UNEP_FRONTS.every((x, i) => x[0] === i + 1), 'six UNEP 2026 fronts in order');
 ok(UNEP.every((u, i) => u.n === i + 1 && u.label === UNEP_FRONTS[i][1] && u.quote), 'UNEP labels in the browser match the indexing rules');
 
