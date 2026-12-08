@@ -1,4 +1,4 @@
-import {FILTER_KEYS, CSV_COLUMNS, UNEP, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, ris, safeUrl, sortRecords} from './core.js';
+import {FILTER_KEYS, CSV_COLUMNS, UNEP, UNEP_REPORT, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, ris, safeUrl, sortRecords} from './core.js';
 import {countryMap, SHADES, VIEWS, VIEW_NAMES} from './map.js';
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
 
@@ -234,7 +234,7 @@ const FACETS = {
   theme: {label: 'Theme', all: 'All themes', values: r => r.themes},
   stage: {label: 'Stage', all: 'Any stage', values: r => r.stages || [], order: STAGES},
   domain: {label: 'Impact domain', all: 'Any impact domain', values: r => r.domains || [], order: DOMAINS},
-  unep: {label: 'UNEP recommendation', all: 'Any recommendation', values: r => (r.unep || []).map(String), order: UNEP.map(u => String(u.n)), name: v => `${v}. ${UNEP[v - 1]?.label || ''}`},
+  unep: {label: 'UNEP 2026 front', all: 'Any front', values: r => (r.unep || []).map(String), order: UNEP.map(u => String(u.n)), name: v => `${v}. ${UNEP[v - 1]?.label || ''}`},
   list: {label: 'Research source list', all: 'Any source list', values: r => r.lists || []},
   language: {label: 'Language', all: 'All languages', values: r => [r.language]},
   river: {label: 'River', all: 'All rivers', values: r => r.rivers, limit: 150},
@@ -411,7 +411,7 @@ function download(text, type, name) {
 }
 
 /* ---------- insights ---------- */
-const SECTIONS = [['framework', 'Drivers to management'], ['unep', 'UNEP recommendations'], ['volumes', 'Extraction volumes'], ['gaps', 'Not yet watched'], ['compare', 'Themes by region'], ['timeline', 'Records by year']];
+const SECTIONS = [['framework', 'Drivers to management'], ['unep', 'UNEP fronts for action'], ['volumes', 'Extraction volumes'], ['gaps', 'Not yet watched'], ['compare', 'Themes by region'], ['timeline', 'Records by year']];
 const legend = groups => `<p class="g-legend">${groups.map(g => `<span><i style="--c:${g.color}"></i>${esc(g.name)} <b>${fmt(g.records.length)}</b></span>`).join('')}</p>`;
 
 function insightsPage() {
@@ -427,12 +427,11 @@ function insightsPage() {
     <tr>${STAGES.map(v => `<th scope="col">${v}</th>`).join('')}${DOMAINS.map((v, i) => `<th scope="col"${i ? '' : ' class="gap"'}>${v}</th>`).join('')}</tr></thead>
     <tbody>${groups.map(g => `<tr><th scope="row"><i class="dot" style="--c:${g.color}"></i>${esc(g.name)} <span>${fmt(g.records.length)}</span></th>${STAGES.map(v => cell(g, 'stage', v)).join('')}${DOMAINS.map(v => cell(g, 'domain', v)).join('')}</tr>`).join('')}</tbody></table></div>`;
 
-  const levels = [...new Set(UNEP.map(u => u.level))];
-  const unep = levels.map(level => `<section><h3 class="h-mini">${esc(level)}</h3><div class="unep-grid">${UNEP.filter(u => u.level === level).map(u => {
+  const unep = `<div class="unep-grid">${UNEP.map(u => {
     const list = state.records.filter(r => (r.unep || []).includes(u.n));
     const studies = list.filter(r => r.layer === RESEARCH).length;
-    return `<a class="unep-card" href="${href('/archive', {unep: u.n})}"><span class="num">${u.n}</span><span class="lab">${esc(u.label)}</span><span class="cnt">${fmt(list.length - studies)} watch records · ${fmt(studies)} studies</span></a>`;
-  }).join('')}</div></section>`).join('');
+    return `<a class="unep-card" href="${href('/archive', {unep: u.n})}"><span class="num">${u.n}</span><span class="lab">${esc(u.label)}</span><q class="quote">${esc(u.quote)}</q><span class="cnt">${fmt(list.length - studies)} watch records · ${fmt(studies)} studies</span></a>`;
+  }).join('')}</div>`;
 
   const watched = new Set(state.records.filter(r => r.layer !== RESEARCH).flatMap(r => r.countries));
   const gaps = new Map();
@@ -469,14 +468,14 @@ function insightsPage() {
 
   view.innerHTML = `<section class="insights wrap">
     <header class="page-head"><p class="eyebrow">Insights</p><h1>What the evidence shows</h1>
-      <p class="lede">Two published frameworks are used to read the archive: the drivers–extent–impacts–management sequence of the 2026 <a href="https://doi.org/10.1029/2024RG000868"><cite>Reviews of Geophysics</cite> review of river sand and gravel mining</a>, and the ten recommendations of UNEP's 2022 report <a href="https://unepgrid.ch/en/resource/2022SAND"><cite>Sand and Sustainability</cite></a>. Select any figure to open the records behind it.</p></header>
+      <p class="lede">Two published frameworks are used to read the archive: the drivers–extent–impacts–management sequence of the 2026 <a href="https://doi.org/10.1029/2024RG000868"><cite>Reviews of Geophysics</cite> review of river sand and gravel mining</a>, and the six fronts for action of UNEP's ${UNEP_REPORT.year} report <a href="${UNEP_REPORT.url}"><cite>${esc(UNEP_REPORT.title)}</cite></a>, which estimates that "around 50 billion tonnes of sand are extracted every year" (p. 2). Select any figure to open the records behind it.</p></header>
     <nav class="subnav" aria-label="On this page">${SECTIONS.map(([id, t]) => `<a href="#/insights/${id}" data-jump="${id}">${t}</a>`).join('')}</nav>
     <section class="block" id="framework" data-reveal><h2>From drivers to management</h2>
       <p class="sec-note">Share of each region's watch records, and of the research layer, that touch a stage of the mining system and each kind of impact. Research studies carry the review's own coding, or an AI agent's coding of the abstract for studies published after the review. Watch records are indexed by rule from their topics and titles, so their shares are indicative.</p>
       <p class="swipe">Swipe the table sideways to see every column.</p>
       <div id="lens-framework">${matrix}</div></section>
-    <section class="block" id="unep" data-reveal><h2>UNEP's ten recommendations</h2>
-      <p class="sec-note">Records whose topics or titles bear on each recommendation. This is a keyword index of relevant evidence. It does not assess whether any country follows a recommendation.</p>
+    <section class="block" id="unep" data-reveal><h2>UNEP's six fronts for action (2026)</h2>
+      <p class="sec-note">The report finds "two fundamental fault lines in global sand governance", strategic recognition and biodiversity mainstreaming, which "give rise to five persistent gaps"; "Closing them requires coordinated action across six fronts" (pp. XIII–XIV). Each card quotes the report's opening line for that front and counts the records whose topics or titles bear on it. This is a keyword index of relevant evidence. It does not assess whether any country acts on a front.</p>
       <div class="unep" id="lens-unep">${unep}</div></section>
     <section class="block" id="volumes" data-reveal><h2>Reported extraction volumes</h2>
       <p class="sec-note">Extraction figures as reported by individual studies, with the method each used. Periods, units, materials and methods differ, so the figures should not be added up or ranked. Select a study for its summary and source.</p>
@@ -612,7 +611,7 @@ function detail(gid) {
     ['Language', esc(r.language)],
     ['Stage', r.stages?.length ? `${esc(r.stages.join(', '))} <span class="how">(${esc(coding)})</span>` : ''],
     ['Impact domain', r.domains?.length ? `${esc(r.domains.join(', '))} <span class="how">(${esc(coding)})</span>` : ''],
-    ['UNEP recommendations', r.unep?.length ? `${r.unep.map(n => `${n}. ${esc(UNEP[n - 1].label)}`).join('; ')} <span class="how">(indexed by rule)</span>` : ''],
+    ['UNEP 2026 fronts', r.unep?.length ? `${r.unep.map(n => `${n}. ${esc(UNEP[n - 1]?.label || '')}`).join('; ')} <span class="how">(indexed by rule)</span>` : ''],
     ['Themes (derived)', esc(r.themes.join(', '))],
     ['Topics', esc(r.topics.join(', '))],
     ['Review', esc([r.review, r.reviewDetail].filter(Boolean).join(' — '))],

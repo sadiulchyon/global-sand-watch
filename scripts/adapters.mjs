@@ -56,7 +56,8 @@ export function themesFor(...texts) {
 // Evidence lenses. Two more coarse, rule-based indices sit beside the themes:
 //  - the Drivers -> Extent -> Impacts -> Management stages and the three impact domains used by the
 //    2026 Reviews of Geophysics review of river sand and gravel mining (doi:10.1029/2024RG000868);
-//  - the ten recommendations of UNEP's 2022 "Sand and Sustainability" report.
+//  - the six fronts for action of UNEP's 2026 report "Sand and Sustainability: An Essential Resource for Nature and
+//    Development" (Executive Summary, p. XIV; doi:10.59117/20.500.11822/49463).
 // Research-literature records carry the review's own coding (or an agent's coding of the abstract) and keep it;
 // every other record gets the rule-based version, marked frameworkSource: 'derived'.
 export const STAGES = [
@@ -70,17 +71,13 @@ export const DOMAINS = [
   ['Ecological', /ecolog|biodivers|\bfish\b|fisher(y|ies)|habitat|wetland|mangrove|dolphin|\bbirds?\b|turtle|species|water quality|pollut|turbid|vegetation|riparian|wildlife|spawning|aquatic/i],
   ['Socio-economic', /livelihood|farm|\bcrops?\b|fisher(s|men|folk)|displac|conflict|clash|protest|violence|attack|killed|death|drown|injur|health|income|\bjobs?\b|employment|revenue|corrupt|(?<!(benthic|fish|macroinvertebrate|invertebrate|plant|microbial|bacterial|phytoplankton|zooplankton|ecological|biological|species|bird|aquatic|vegetation|biotic) )communit|residents|women|child|poverty|labou?r|\bhouses?\b|\bhomes?\b|school|road damage/i]
 ];
-export const UNEP_RECOMMENDATIONS = [
-  [1, 'Recognise sand as a strategic resource', /strategic|demand|supply|shortage|scarc|\bprices?\b|market|\btrade|\bexports?\b|\bimports?\b|consumption|material flow|urbani[sz]|construction boom|revenue|royalt/i],
-  [2, 'Include place-based perspectives for just sand transitions', /livelihood|(?<!(benthic|fish|macroinvertebrate|invertebrate|plant|microbial|bacterial|phytoplankton|zooplankton|ecological|biological|species|bird|aquatic|vegetation|biotic) )communit|indigenous|gender|women|youth|artisanal|conflict|protest|displac|resident|farmer|fisher(s|men|folk)|labou?r|child|health|safety|violence|social|perception|just transition/i],
-  [3, 'Enable a paradigm shift to a regenerative and circular future', /circularity|circular (econom|future|construction|materials?|use)|regenerat|nature-based|paradigm|decoupl|sufficien|green (building|construction|infrastructure)|low-carbon|sustainab\w+ (transition|transformation|future|pathway)/i],
-  [4, 'Adopt strategic and integrated policy and legal frameworks', /polic(y|ies)|\blaws?\b|legal|legislat|regulat|governance|framework|\bact\b|decree|court|strategy|institution|ministry|parliament|moratorium|\bban(s|ned)?\b/i],
-  [5, 'Establish ownership and access through mineral rights and consenting', /lease|licen[sc]|permit|concession|tender|auction|royalt|tenure|mineral right|ownership|consent|quota|mahal|cooperative/i],
-  [6, 'Map, monitor and report sand resources', /monitor|mapping|\bmaps?\b|remote sensing|satellite|bathymetr|inventor|sediment budget|(volume|extraction|sand|sediment|mining) estimat|estimat\w+ (of |the )*(sand|volume|extraction|sediment|mining)|quantif|detect|\bgis\b|tracking|drone|audit|transparen|\bdata\b/i],
-  [7, 'Establish best practices, national standards and a coherent international framework', /standard|guideline|best practice|impact assessment|\beia\b|code of practice|certif|transboundary|international|cooperation|treaty|cross-border/i],
-  [8, 'Promote resource efficiency and circularity', /recycl|alternative|substitut|manufactured sand|m-sand|crushed (rock|stone|sand)|by-product|fly ash|slag|\bwaste\b|reuse|secondary (material|aggregate)|efficien|quarry dust|desert sand/i],
-  [9, 'Source responsibly', /illegal|unauthori[sz]ed|unlicen[sc]ed|smuggl|enforce|crackdown|\braids?\b|arrest|seiz|penalt|\bfine[sd]?\b|supply chain|procure|responsible sourc|traceab|due diligence|corrupt|mafia|cartel|syndicate/i],
-  [10, 'Restore ecosystems and compensate for remaining losses', /restor|rehabilit|compensat|replenish|remediat|\brecovery\b|offset|mitigat|nourish|replant|backfill/i]
+export const UNEP_FRONTS = [
+  [1, 'Strategic governance and planning', /strategic|polic(y|ies)|\blaws?\b|(?<!il)legal|legislat|regulat|governance|framework|\bact\b|decree|strategy|roadmap|institution|ministry|parliament|moratorium|\bban(s|ned)?\b|planning|inventor|demand|(sand|aggregate|material|construction) supply|supply (of sand|shortage|crisis|gap)|shortage|scarc|consumption|alternative|substitut|manufactured sand|m-sand|recycl|crushed (rock|stone|sand)|desert sand|quarry dust|fly ash|slag/i],
+  [2, 'Mainstream biodiversity in sand management and governance', /biodivers|ecolog|ecosystem|habitat|species|\bfish\b|dolphin|turtle|crocodil|gharial|\bbirds?\b|wildlife|mangrove|coral|seagrass|wetland|riparian|spawning|aquatic|protected area|sanctuary|nature reserve|national park|restor|rehabilit|replant|land-sea|marine spatial/i],
+  [3, 'Governance across scales: Artisanal to industrial extraction', /artisanal|small-scale|informal|formali[sz]|cooperative|illegal|unauthori[sz]ed|unlicen[sc]ed|smuggl|mafia|cartel|syndicate|enforce|crackdown|\braids?\b|arrest|seiz|penalt|\bfine[sd]?\b|lease|licen[sc]|permit|concession|quota|mahal|corporate|transnational|multinational|\bexports?\b|\bimports?\b|cross-border|human rights/i],
+  [4, 'System-level environmental assessment at ecologically meaningful scales', /impact assessment|\beias?\b|environmental (clearance|approval|assessment|compliance|management plan)|cumulative|transboundary|basin[- ](scale|wide|level)|catchment|sediment budget|sediment (deficit|starv|load|transport|supply|flux|loss)|upstream|downstream|precaution/i],
+  [5, 'Financial system reform', /financ|banking|(development|world|central|commercial) bank|lend(er|ing)|\bloans?\b|investment|investor|insur|guarantee|royalt|revenue|\btax|levy|\bfees?\b|tender|procure|auction|\bprices?\b|pricing|subsid|\bfund(s|ing|ed)?\b|due diligence|supply chain|responsible sourc|traceab|purchas/i],
+  [6, 'Data, transparency, accountability & social justice', /monitor|mapping|\bmaps?\b|remote sensing|satellite|drone|\bgis\b|geospatial|tracking|\bgps\b|cctv|\bdata\b|transparen|disclos|accountab|corrupt|audit|right to information|court|petition|livelihood|(?<!(benthic|fish|macroinvertebrate|invertebrate|plant|microbial|bacterial|phytoplankton|zooplankton|ecological|biological|species|bird|aquatic|vegetation|biotic) )communit|indigenous|gender|women|child|fisher(s|men|folk)|farmer|displac|resident|protest|conflict|violence|attack|killed|death|drown|journalist|activist|whistleblow|tenure|compensat|health|safety|labou?r/i]
 ];
 const tagsFor = (rules, corpus) => rules.filter(r => r.at(-1).test(corpus)).map(r => r[0]);
 export function lensesFor(record) {
@@ -90,7 +87,7 @@ export function lensesFor(record) {
     stages: coded ? record.stages : tagsFor(STAGES, corpus),
     domains: coded ? record.domains : tagsFor(DOMAINS, corpus),
     frameworkSource: coded ? record.frameworkSource : 'derived',
-    unep: tagsFor(UNEP_RECOMMENDATIONS, corpus)
+    unep: tagsFor(UNEP_FRONTS, corpus)
   };
 }
 

@@ -23,19 +23,20 @@ export function worldRegion(basinRegion) {
   return WORLD_REGIONS.includes(name) ? name : '';   // "Global" and unknown names have no world region
 }
 
-// UNEP (2022), Sand and Sustainability: 10 strategic recommendations to avert a crisis. Titles shortened;
-// the three levels are the report's own grouping. The matching rules are in scripts/adapters.mjs.
+// UNEP (2026), Sand and Sustainability: An Essential Resource for Nature and Development, Executive Summary p. XIV:
+// "Closing them requires coordinated action across six fronts." Labels are the report's headings; each quote is the
+// first sentence under the heading. The matching rules are in scripts/adapters.mjs.
+export const UNEP_REPORT = {
+  title: 'Sand and Sustainability: An Essential Resource for Nature and Development',
+  year: 2026, url: 'https://doi.org/10.59117/20.500.11822/49463'
+};
 export const UNEP = [
-  {n: 1, label: 'Recognise sand as a strategic resource', level: 'Setting the overarching agenda'},
-  {n: 2, label: 'Include place-based perspectives for just sand transitions', level: 'Setting the overarching agenda'},
-  {n: 3, label: 'Enable a paradigm shift to a regenerative and circular future', level: 'Setting the overarching agenda'},
-  {n: 4, label: 'Adopt strategic and integrated policy and legal frameworks', level: 'Institutional and legal structure'},
-  {n: 5, label: 'Establish ownership and access through mineral rights and consenting', level: 'Institutional and legal structure'},
-  {n: 6, label: 'Map, monitor and report sand resources', level: 'Implementation'},
-  {n: 7, label: 'Establish best practices, national standards and a coherent international framework', level: 'Implementation'},
-  {n: 8, label: 'Promote resource efficiency and circularity', level: 'Implementation'},
-  {n: 9, label: 'Source responsibly', level: 'Implementation'},
-  {n: 10, label: 'Restore ecosystems and compensate for remaining losses', level: 'Implementation'}
+  {n: 1, label: 'Strategic governance and planning', page: 33, quote: 'Governments must recognise sand as a strategic asset and establish national inventories that capture its multiple values.'},
+  {n: 2, label: 'Mainstream biodiversity in sand management and governance', page: 61, quote: 'Biodiversity mainstreaming requires better indicators and data, shared tools, and cross-sector collaboration to measure and monitor impacts.'},
+  {n: 3, label: 'Governance across scales: Artisanal to industrial extraction', page: 43, quote: 'Formalising artisanal mining through cooperative structures, phased and scale-appropriate regulation, and targeted community oversight, while tightening corporate accountability with binding international standards and full transparency of environmental and human rights data.'},
+  {n: 4, label: 'System-level environmental assessment at ecologically meaningful scales', page: 48, quote: 'Environmental governance must shift from project-based approvals to system-level assessments that capture cumulative, transboundary, and long-term effects across river basins and coastal zones.'},
+  {n: 5, label: 'Financial system reform', page: 53, quote: 'Clear biodiversity and social safeguards need to be embedded in lending and guarantee processes.'},
+  {n: 6, label: 'Data, transparency, accountability & social justice', page: null, quote: 'Greater transparency and community engagement are needed to strengthen sand governance.'}
 ];
 
 const searchCache = new WeakMap();
@@ -113,7 +114,7 @@ export const CSV_COLUMNS = [
   ['Publisher', r => r.publisher], ['Category', r => r.category], ['Date', r => r.date || ''],
   ['Date precision', r => r.date ? r.datePrecision || 'day' : ''], ['Date kind', r => r.dateKind], ['Language', r => r.language], ['Themes (derived)', r => r.themes.join('; ')],
   ['Stages', r => (r.stages || []).join('; ')], ['Impact domains', r => (r.domains || []).join('; ')], ['Stage and domain coding', r => r.frameworkSource || ''],
-  ['UNEP recommendations (derived)', r => (r.unep || []).join('; ')], ['Reported extraction', r => r.reported?.amount || ''], ['Listed in', r => (r.evidenceBase || []).join('; ')],
+  ['UNEP 2026 fronts (derived)', r => (r.unep || []).join('; ')], ['Reported extraction', r => r.reported?.amount || ''], ['Listed in', r => (r.evidenceBase || []).join('; ')],
   ['Topics', r => r.topics.join('; ')], ['Materials', r => r.materials.join('; ')],
   ['English summary', r => r.summary], ['Limitations', r => r.limitations],
   ['Review status', r => r.review], ['URL', r => r.url], ['DOI', r => r.doi]
