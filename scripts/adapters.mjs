@@ -79,6 +79,17 @@ export const UNEP_FRONTS = [
   [5, 'Financial system reform', /financ|banking|(development|world|central|commercial) bank|lend(er|ing)|\bloans?\b|investment|investor|insur|guarantee|royalt|revenue|\btax|levy|\bfees?\b|tender|procure|auction|\bprices?\b|pricing|subsid|\bfund(s|ing|ed)?\b|due diligence|supply chain|responsible sourc|traceab|purchas/i],
   [6, 'Data, transparency, accountability & social justice', /monitor|mapping|\bmaps?\b|remote sensing|satellite|drone|\bgis\b|geospatial|tracking|\bgps\b|cctv|\bdata\b|transparen|disclos|accountab|corrupt|audit|right to information|court|petition|livelihood|(?<!(benthic|fish|macroinvertebrate|invertebrate|plant|microbial|bacterial|phytoplankton|zooplankton|ecological|biological|species|bird|aquatic|vegetation|biotic) )communit|indigenous|gender|women|child|fisher(s|men|folk)|farmer|displac|resident|protest|conflict|violence|attack|killed|death|drown|journalist|activist|whistleblow|tenure|compensat|health|safety|labou?r/i]
 ];
+// Reported impacts: what a record says extraction damaged, matched by rule over topics and titles. Coarser than the
+// review's coding and meant for comparing regions on the Insights page; it says nothing about cause or scale.
+export const IMPACTS = [
+  ['Bank and coastal erosion', /erosion|bank collapse|riverbank|landslide|sạt lở|subsid|cave-in|caving/i],
+  ['Bridges, roads and embankments', /bridges?|embankment|\bdykes?\b|\bdikes?\b|levees?|culvert|\bpillars?\b|\broads?\b|irrigation (canal|scheme|infrastructure)|water intake/i],
+  ['Flooding', /flood/i],
+  ['Water supply and groundwater', /groundwater|water table|aquifer|drinking water|water (supply|shortage|scarcity|level)|\bwells\b|tube ?wells?|boreholes?|salin/i],
+  ['Farmland and homes', /farmland|farm land|agricultur|\bcrops?\b|paddy|orchard|plantation|\bhomes?\b|\bhouses?\b|displac|relocat|landless/i],
+  ['Fish and wildlife', /\bfish(es|eries|ery|ing grounds?| stocks?| breeding)?\b|dolphin|turtle|gharial|crocodil|\bbirds?\b|wildlife|habitat|biodivers|mangrove|coral|seagrass|spawning/i],
+  ['Deaths and injuries', /drown|killed|\bdeaths?\b|\bdead\b|\bdied\b|\bdies\b|injur|buried alive|crushed (to death|by|under)/i]
+];
 const tagsFor = (rules, corpus) => rules.filter(r => r.at(-1).test(corpus)).map(r => r[0]);
 export function lensesFor(record) {
   const corpus = [record.topics, record.titleEn || record.title].flat().filter(Boolean).join(' | ');
@@ -87,7 +98,8 @@ export function lensesFor(record) {
     stages: coded ? record.stages : tagsFor(STAGES, corpus),
     domains: coded ? record.domains : tagsFor(DOMAINS, corpus),
     frameworkSource: coded ? record.frameworkSource : 'derived',
-    unep: tagsFor(UNEP_FRONTS, corpus)
+    unep: tagsFor(UNEP_FRONTS, corpus),
+    impacts: tagsFor(IMPACTS, corpus)
   };
 }
 

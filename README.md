@@ -96,11 +96,12 @@ Rebuild with `python3 -I tools/literature/import_literature.py . WORKDIR`, where
 ## Evidence lenses
 
 - **Drivers → Extent → Impacts → Management**, and the hydrogeomorphic, ecological and socio-economic impact domains, follow the review above. Research records keep the review's coding (`frameworkSource: "review table"`) or an agent's coding; watch records are indexed by keyword rules (`frameworkSource: "derived"`).
+- **Reported impacts** (`impacts`) record what a source says extraction damaged: bank and coastal erosion; bridges, roads and embankments; flooding; water supply and groundwater; farmland and homes; fish and wildlife; deaths and injuries. Matched by keyword rules over topics and titles; indicative only.
 - **UNEP's six fronts for action** (2026) are matched to records by keyword rules over topics and titles (`unep: [numbers]`). The fronts are the headings in the Executive Summary (p. XIV) of [*Sand and Sustainability: An Essential Resource for Nature and Development*](https://doi.org/10.59117/20.500.11822/49463), which builds on UNEP's ten recommendations of 2022. The index points to relevant evidence. It is not an assessment of any country.
 - The site also lists reported extraction volumes with each study's estimation method, and the countries with the most research and no watch.
 - Research records can be filtered by the list they came from (`lists`, read from `evidenceBase`): the review's literature table, its reference lists, either UNEP report, or the post-review search.
 
-The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `UNEP_FRONTS`).
+The rules are in `scripts/adapters.mjs` (`STAGES`, `DOMAINS`, `IMPACTS`, `UNEP_FRONTS`).
 
 ## Deployment
 

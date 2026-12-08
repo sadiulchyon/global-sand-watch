@@ -37,6 +37,7 @@ Every record in `public/data/archive.json` has this shape. Every collection (cou
 | `stages` | string[] | `Drivers`, `Extent`, `Impacts`, `Management`. Kept if the record supplies them with `frameworkSource`; otherwise set by rule. |
 | `domains` | string[] | `Hydrogeomorphic`, `Ecological`, `Socio-economic`. Same rule as `stages`. |
 | `frameworkSource` | string | `review table`, `AI agent coding of the abstract`, or `derived` (keyword rules). |
+| `impacts` | string[] | Set by the aggregator: reported impacts (erosion, bridges and roads, flooding, water, farmland and homes, fish and wildlife, deaths and injuries) matched by keyword rules over topics and titles. |
 | `unep` | number[] | Set by the aggregator: the six fronts for action (1–6) of UNEP's 2026 *Sand and Sustainability* report, matched by keyword rules. |
 
 Research-literature records (`watches/literature/archive.json`) also carry:
