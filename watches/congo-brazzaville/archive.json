@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "congo-brazzaville",
  "records": [
   {
@@ -196,6 +196,49 @@
     "une carrière de sable Fluviatile à Mpila, arrondissement 6 Talangaï"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "COG-005",
+   "title": "Young Congolese illegally toil for meagre wages",
+   "titleEn": "Young Congolese illegally toil for meagre wages",
+   "publisher": "Africanews",
+   "authors": "Africanews, AFP",
+   "category": "News",
+   "date": "2024-08-13",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Last updated: 13/08/2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [],
+   "location": "Brazzaville",
+   "rivers": [
+    "Congo River",
+    "Pool Malebo"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Livelihoods",
+    "Labour",
+    "River sand mining"
+   ],
+   "summary": "Africanews and AFP describe young men extracting sand on the Congo River bank downstream of Pool Malebo, near Brazzaville. Workers describe difficult, seasonal labour and say their earnings help them meet family expenses. A quarry manager says demand depends on customer orders and that sand is sold mainly to people building houses. The report characterizes the extraction as illegal and describes workers concerns about limited government support.",
+   "hasLocalSummary": false,
+   "limitations": "The article presents workers accounts and does not establish the scale of extraction across the country.",
+   "url": "https://www.africanews.com/2016/03/29/young-congolese-illegally-toil-for-meagre-wages/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -218,9 +261,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Africanews",
+   "url": "https://www.africanews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-2",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 source-verified record added to the collection."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

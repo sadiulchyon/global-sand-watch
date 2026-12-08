@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "watch": "central-african-republic",
  "records": [
   {
@@ -392,6 +392,48 @@
     "a commencé le métier de transporteur de sable communément appelé « Tô mboutou », depuis 2010"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "CAF-009",
+   "title": "CAR: Sand mining, a job provider for former militiamen",
+   "titleEn": "CAR: Sand mining, a job provider for former militiamen",
+   "publisher": "Africanews",
+   "authors": "Rédaction Africanews, Serge Leger Kokpakpa and Joël Kouam",
+   "category": "News",
+   "date": "2024-08-13",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Last updated: 13/08/2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Central African Republic"
+   ],
+   "basins": [
+    "cf-rivers"
+   ],
+   "counties": [],
+   "location": "Bangui",
+   "rivers": [
+    "Oubangui River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Livelihoods",
+    "Labour",
+    "Health and safety"
+   ],
+   "summary": "Africanews reports that sand mining along the Oubangui River provides work for former fighters and other residents in the Central African Republic. A miner describes how the income supports his family, while a quarry owner says the work has helped former militiamen return to civilian life. A University of Bangui researcher describes employment as a benefit but says workers are not organized and their earnings may not cover illness. The report also describes a lack of guarantees for workers’ health, safety and income.",
+   "hasLocalSummary": false,
+   "limitations": "The report gives workers’ and an employer’s accounts and does not establish the total number of sand miners or their working conditions across the country.",
+   "url": "https://www.africanews.com/2024/06/24/car-sand-mining-a-job-provider-for-former-militiamen/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-08",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -414,9 +456,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Africanews",
+   "url": "https://www.africanews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-08-2",
+   "date": "2026-12-08",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 source-verified record added to the collection."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",
