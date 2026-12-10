@@ -64,9 +64,17 @@ ADMIN_RE = re.compile(r'\b(' + '|'.join(w.strip() for w in ADMIN_WORDS.split('|'
 SUFFIX_RE = re.compile(r'\b(sadar|rural|urban|city|town|municipal|municipality|m corp|corp|metropolitan|cb|np|nn|np|m|ct|og|tp)\b')
 SKIP_RE = re.compile(r'\b(national|nationwide|countrywide|various|several|unspecified|not named|not stated|offshore|coasts?|coastline|beach(es)?|bridges?|rivers?|delta|deltas|lakes?|seas?|islands?|islets?|basins?|channels?|estuar(y|ies)|bay|bays|gulf|mines?|quarr(y|ies)|plants?|pits?|ghats?|roads?|highways?|expressways?|ports?|dams?|reservoirs?|forests?|parks?|reserves?|wetlands?|marsh(es)?|waters|watershed|sanctuary|creek|canal|stream|tributar(y|ies)|floodplain|legislature|assembly|ministry|office|court|headquarters)\b')
 # Unit names in these geoBoundaries layers do not match their shapes (checked against Natural Earth towns), so they are not used.
-BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4')}
+BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4'),
+              # letters with diacritics lost in the source ("Kri63nky", "Doln  Srnie"), checked 9 December 2026
+              ('CZE', 'ADM3'), ('CZE', 'ADM4'), ('SVK', 'ADM2'), ('SVK', 'ADM3'), ('SVK', 'ADM4')}
 # Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
-ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA'}
+ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA', 'CZE'}
+# "Olomouc region" means the region (kraj), which the place lists name differently from its capital city's district.
+REGION_ALIASES = {'CZE': {'usti nad labem': 'ustecky kraj', 'hradec kralove': 'kralovehradecky kraj', 'pardubice': 'pardubicky kraj',
+    'liberec': 'liberecky kraj', 'olomouc': 'olomoucky kraj', 'zlin': 'zlinsky kraj', 'south moravia': 'jihomoravsky kraj',
+    'south moravian': 'jihomoravsky kraj', 'brno': 'jihomoravsky kraj', 'central bohemia': 'stredocesky kraj', 'central bohemian': 'stredocesky kraj',
+    'plzen': 'plzensky kraj', 'pilsen': 'plzensky kraj', 'south bohemia': 'jihocesky kraj', 'south bohemian': 'jihocesky kraj',
+    'vysocina': 'kraj vysocina', 'moravian-silesian': 'moravskoslezsky kraj', 'ostrava': 'moravskoslezsky kraj', 'karlovy vary': 'karlovarsky kraj'}}
 FAR_KM, HOMONYM_KM = 60, 40
 # Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
@@ -145,20 +153,32 @@ class Country:
         self.sk[skel(n)].append(e)
         if e[0] in ('ADM1', 'ADM2'): self.units[n].append(e); self.units[skel(n)].append(e)
 
+def unmangle(s):
+    """UTF-8 read twice in the source ("Ã–jaby" for "Öjaby", Swedish units): decode once more where that works."""
+    if 'Ã' in s or 'Â' in s:
+        for enc in ('latin-1', 'cp1252'):   # "Ã…hus" needs cp1252
+            try: return s.encode(enc).decode('utf-8')
+            except (UnicodeEncodeError, UnicodeDecodeError): pass
+    return s
+
 def load(geo):
     class Index(dict):
         def __missing__(self, iso):
             self[iso] = Country(iso); return self[iso]
     idx = Index()
-    with gzip.open(geo / 'admin_points.tsv.gz', 'rt', encoding='utf-8') as f:
-        head = f.readline().rstrip('\n').split('\t'); col = {k: i for i, k in enumerate(head)}
-        for line in f:
-            v = line.rstrip('\n').split('\t')
-            if len(v) < len(head) or (v[col['iso3']], v[col['level']]) in BAD_LAYERS: continue
-            try: lat, lon = float(v[col['lat']]), float(v[col['lon']])
-            except ValueError: continue
-            e = (v[col['level']], lat, lon, norm(v[col['adm1_name']]), norm(v[col['adm2_name']]), v[col['shapeName']])
-            idx[v[col['iso3']]].add(e, v[col['shapeName']])
+    rows = []
+    for name in ('admin_points.tsv.gz', 'admin_points_extra.tsv.gz'):   # the second file: countries added later
+        if (geo / name).exists():
+            with gzip.open(geo / name, 'rt', encoding='utf-8') as f:
+                head = f.readline().rstrip('\n').split('\t'); col = {k: i for i, k in enumerate(head)}
+                rows += [line.rstrip('\n').split('\t') for line in f]
+    for v in rows:
+        v = [unmangle(x) for x in v]
+        if len(v) < len(head) or (v[col['iso3']], v[col['level']]) in BAD_LAYERS: continue
+        try: lat, lon = float(v[col['lat']]), float(v[col['lon']])
+        except ValueError: continue
+        e = (v[col['level']], lat, lon, norm(v[col['adm1_name']]), norm(v[col['adm2_name']]), v[col['shapeName']])
+        idx[v[col['iso3']]].add(e, v[col['shapeName']])
     towns = geo / 'populated_places.tsv.gz'
     if towns.exists():
         with gzip.open(towns, 'rt', encoding='utf-8') as f:
@@ -216,6 +236,8 @@ def place(location, C, iso):
     # An alias replaces a name only where the name is not itself a district, or is not found at all.
     parts = [(raw, al[p] if p in al and p not in C.units and (DISTRICT_WORD.search(raw) or not (p in C.exact or p in C.loose)) else p)
              for raw, p in split_parts(location)]
+    ra = REGION_ALIASES.get(iso, {})
+    parts = [(raw, ra[p] if p in ra and (PROVINCE_WORD.search(raw) or p in ('south moravia', 'central bohemia', 'south bohemia', 'vysocina')) else p) for raw, p in parts]
     # Scopes: parts that name a province or district of this country. Candidates must lie inside one of them.
     scopes, explicit, weak = [], set(), set()
     for raw, p in parts:
