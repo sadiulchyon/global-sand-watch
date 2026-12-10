@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "hungary",
  "records": [
   {
@@ -733,6 +733,98 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "floodplain"
+  },
+  {
+   "id": "HUN-016",
+   "title": "Az egész testület belebukott, hogy kavicsbányát akartak nyitni Pilismaróton",
+   "titleEn": "The whole council fell over plans to open a gravel mine at Pilismarót",
+   "publisher": "444",
+   "authors": "Herczeg Márk",
+   "category": "News",
+   "date": "2020-08-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2020. augusztus 6. 14:37",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Komárom-Esztergom"
+   ],
+   "location": "Pilismarót",
+   "rivers": [],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "local opposition",
+    "municipal politics",
+    "zoning",
+    "referendum"
+   ],
+   "summary": "The outlet reported that the Pilismarót council held an extraordinary meeting and resigned by a unanimous roll-call vote of 7, citing the planned gravel mine. Quoting HVG, it said the councillors did not want to take any decision on changing the zoning plan needed to open the mine or call a village assembly, leaving that to a new mayor and council after a by-election. The mayor, who had backed the project and argued the village would gain from it, had already resigned after local protests. Residents had collected signatures and sought a local referendum, fearing heavy trucks and falling property values.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on the mayor's statement and HVG; the Danube Bend location of the planned pit is described in other coverage, not in this item, so the basin tag is assumed. English headline and summary are machine-assisted translations.",
+   "url": "https://444.hu/2020/08/06/az-egesz-testulet-belebukott-hogy-kavicsbanyat-akartak-nyitni-pilismaroton",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "név szerinti szavazással, 7 igen egyhangú szavazat mellett lemondott Pilismarót képviselő-testülete"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "HUN-017",
+   "title": "Sikerült megakadályoznia a helyieknek a bányanyitást Pilismaróton",
+   "titleEn": "Locals succeed in blocking the opening of a mine at Pilismarót",
+   "publisher": "HVG",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-09-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2023-09-27T14:47:00.0000000Z",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Komárom-Esztergom"
+   ],
+   "location": "Pilismarót, Danube Bend",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "local opposition",
+    "zoning",
+    "referendum",
+    "court case"
+   ],
+   "summary": "HVG reported that after more than three years of dispute, the Pilismarót council voted unanimously not to change its zoning plan or local building rules, so the area designated for a surface gravel mine in the Danube Bend could not be reclassified and the project could not go ahead. The outlet recounted that the developer had obtained an environmental permit, that the government office later revoked it, and that the company challenged this up to the Kúria, where it eventually won a favourable ruling. A local referendum held in August was invalid for low turnout, but more than 87 percent of the 781 participants voted against the mine, which the council then accepted.",
+   "hasLocalSummary": false,
+   "limitations": "Draws on a campaign Facebook page and an Átlátszó article; the company's response is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://hvg.hu/itthon/20230927_Sikerult_megakadalyoznia_a_helyieknek_a_banyanyitast_Pilismaroton",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "a 781 résztvevő elsöprő többsége (több mint 87 százaléka) a bányanyitás ellen voksolt"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -818,6 +910,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-4",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-3",
    "date": "2026-12-08",

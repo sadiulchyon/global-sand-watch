@@ -1,0 +1,45 @@
+{
+  "watch": "solomon-islands",
+  "country": "Solomon Islands",
+  "idPrefix": "SLB",
+  "label": "Solomon Islands",
+  "basins": [
+    {
+      "id": "sb-coast",
+      "name": "Solomon Islands: beaches, reefs and rivers"
+    }
+  ],
+  "counties": [
+    "Guadalcanal"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Lunga River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Solomon Islands sand mining",
+    "illegal sand mining Solomon Islands river",
+    "sand mining Solomon Islands",
+    "beach sand Honiara",
+    "gravel extraction Guadalcanal river"
+  ],
+  "historicalSearches": [
+    "Solomon Islands sand mining river",
+    "sand mining Solomon Islands"
+  ],
+  "focusedSearches": [
+    "Solomon Islands: beaches, reefs and rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Solomon Islands. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under sb-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "sb-coast"
+}

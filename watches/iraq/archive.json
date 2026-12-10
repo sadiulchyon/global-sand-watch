@@ -550,6 +550,103 @@
     "the Waterkeeper found 15 gravel mine sites (4 posing very high threats"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "IRQ-012",
+   "title": "اغلاق 15 مقلعا متجاوزاً للحصى والرمل على نهر ديالى",
+   "titleEn": "15 encroaching gravel and sand quarries on the Diyala River closed",
+   "publisher": "Baghdad Today",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-04-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22-04-2021, 16:59",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Iraq"
+   ],
+   "basins": [
+    "tigris-euphrates"
+   ],
+   "counties": [
+    "Diyala"
+   ],
+   "location": "Sudur irrigation barrage, north of Muqdadiyah district",
+   "rivers": [
+    "Diyala River"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "quarry closures",
+    "dam safety",
+    "Ministry of Water Resources",
+    "security forces"
+   ],
+   "summary": "The district commissioner of Muqdadiyah in Diyala told Baghdad Today that Diyala Operations forces, working with the Ministry of Water Resources, closed 15 gravel and sand quarries operating inside the protected zone of the Sudur irrigation barrage north of the district. He said the barrage distributes water to 70% of Diyala's areas and that closing the encroaching quarries removed a threat to perhaps 700 thousand people should the structure collapse. The closures followed official technical studies on the danger the quarries posed to the barrage, which regulates flow into several rivers including the Khurasan, Mahrut and Khalis.",
+   "hasLocalSummary": false,
+   "limitations": "Based on one official's statements; the technical studies are not published, and the quarry operators are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://baghdadtoday.news/151710--.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "اغلاق 15 مقلعا للحصى والرمل تقع ضمن محرمات سدة الصدور الاروائية",
+    "تعتبر شريانا لتوزيع المياه في 70% من مناطق ديالى",
+    "يعني وضع نهاية لخطر يهدد ربما 700 الف نسمة"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "IRQ-013",
+   "title": "بالصور.. إزالة 29 معملاً متجاوزاً على نهر الفرات في الرمادي",
+   "titleEn": "In pictures: 29 encroaching plants removed from the Euphrates in Ramadi",
+   "publisher": "Alsumaria News",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-03-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2019-03-06 | 10:30",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Iraq"
+   ],
+   "basins": [
+    "tigris-euphrates"
+   ],
+   "counties": [
+    "Anbar"
+   ],
+   "location": "Ramadi district",
+   "rivers": [
+    "Euphrates"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand plants",
+    "demolition",
+    "riverbank encroachment",
+    "Anbar environment directorate"
+   ],
+   "summary": "The district commissioner of Ramadi in Anbar told Alsumaria News that 29 sand plants built on both banks of the Euphrates within the district had been removed because they were causing damage to the river. He said the removal was carried out jointly with the Anbar environment directorate and the water resources directorate, under the protection of a security force. The short report gives no details on who owned the plants, how long they had operated, or what penalties, if any, followed.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on one official's statement; the nature of the damage is not described and the operators are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.alsumaria.tv/news/economy/262716/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%A5%D8%B2%D8%A7%D9%84%D8%A9-29-%D9%85%D8%B9%D9%85%D9%84%D8%A7%D9%8B-%D9%85%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%A7%D9%8B-%D8%B9%D9%84%D9%89-%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "تم إزالة 29 معملاً من معامل الرمل المشيدة على جانبي نهر الفرات"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -632,9 +729,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Baghdad Today",
+   "url": "https://baghdadtoday.news/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Alsumaria News",
+   "url": "https://www.alsumaria.tv/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-4",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

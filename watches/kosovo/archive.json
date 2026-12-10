@@ -529,6 +529,58 @@
     "nga neni 338 i KPRK-së"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "XKX-012",
+   "title": "A Flowing Landfill: Once Pristine, Kosovo River Turned into Pollution Exporter",
+   "titleEn": "A Flowing Landfill: Once Pristine, Kosovo River Turned into Pollution Exporter",
+   "publisher": "Prishtina Insight (BIRN)",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2025-10-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-10-22T17:05:31+01:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kosovo"
+   ],
+   "basins": [
+    "xk-rivers"
+   ],
+   "counties": [
+    "Prizren",
+    "Peja"
+   ],
+   "location": "White Drin from Radavc to the Albanian border; Prizren Basic Court",
+   "rivers": [
+    "White Drin",
+    "Lumbardh"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "flood risk",
+    "weak sentencing",
+    "river pollution"
+   ],
+   "summary": "This BIRN feature on the White Drin describes illegal gravel extraction as a major threat alongside sewage. It says hundreds of unauthorised operators have dug into the riverbanks since the 1998-99 war, with about 110 illegal gravel sites leaving damaged farmland, eroded banks and greater flood risk, and cites Ministry of Environment data that 123 square kilometres near the river are now flood-prone because of these interventions. Prizren Basic Court figures show most environmental crime cases ended in fines or suspended sentences: of 33 cases, 25 brought fines and 7 suspended sentences. A Peja prosecutor said some confiscated trucks and bulldozers were returned to offenders by court order, which he said lets them reoffend.",
+   "hasLocalSummary": false,
+   "limitations": "Feature combining official data, court figures and interviews; the extraction figures are cumulative and undated, and no extractors are quoted.",
+   "url": "https://prishtinainsight.com/a-flowing-landfill-once-pristine-kosovo-river-turned-into-pollution-exporter-mag/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "around 110 illegal gravel sites operated along the river",
+    "123 square kilometres of land near the river are now at risk of flooding",
+    "Out of 33 cases, 7 ended with suspended sentences and 25 with fines",
+    "Since after the 1998-99 Kosovo war, hundreds of unauthorised operators"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -621,9 +673,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Prishtina Insight (BIRN)",
+   "url": "https://prishtinainsight.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-5",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-4",
    "date": "2026-12-09",

@@ -1301,6 +1301,53 @@
     "una supuesta transgresión de la Ley n.º 716/96 de Medio Ambiente"
    ],
    "siteType": "reservoir"
+  },
+  {
+   "id": "PRY-028",
+   "title": "Imputan a dos personas por presunto daño ambiental en el río Tebicuarymí",
+   "titleEn": "Two people charged over alleged environmental damage in the Tebicuarymí River",
+   "publisher": "OviedoPress",
+   "authors": "Lucia Paniagua",
+   "category": "News",
+   "date": "2026-09-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Sep 30, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [
+    "Guairá"
+   ],
+   "location": "Hugua Po'i, Coronel Martínez district",
+   "rivers": [
+    "Tebicuarymí River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Criminal charges",
+    "Bank erosion",
+    "Riparian vegetation",
+    "Licence conditions"
+   ],
+   "summary": "The environmental crimes unit of the prosecutor's office in Villarrica charged two people over sand extraction from the bed of the Tebicuarymí River at Hugua Po'i, Coronel Martínez district. Prosecutors say that between 2024 and September 2026 sand was extracted, washed and stockpiled and soil moved on the left bank without respecting the environmental licence and management plan approved by the environment ministry, causing bank erosion, changes to the channel and damage to protective vegetation. The prosecutor asked the court to suspend extraction immediately, order removal of dredges, boats and machinery, bar entry to the site, and require a restoration plan subject to ministry approval.",
+   "hasLocalSummary": false,
+   "limitations": "Charges only; the accused are not named here and the court had not ruled. Headline and summary are machine-assisted translations from Spanish.",
+   "url": "https://oviedopress.com/imputan-a-dos-personas-por-presunto-dano-ambiental-en-el-rio-tebicuarymi/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "entre 2024 y septiembre de 2026 se habrían realizado trabajos de extracción de arena"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1343,9 +1390,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "OviedoPress",
+   "url": "https://oviedopress.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

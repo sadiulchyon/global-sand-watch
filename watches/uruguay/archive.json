@@ -297,6 +297,104 @@
     "La sanción a las empresas no está aplicada sino notificada y es de 2000 UR ($ 3,1 millones o US$ 79 mil)"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "URY-007",
+   "title": "Resolución MA S/N: Aprobación de formulario e instructivos relativos a la solicitud de autorización ambiental de extracción de áridos subacuáticos en álveos públicos",
+   "titleEn": "Environment Ministry resolution approving the form and instructions for environmental authorisation of underwater aggregate extraction in public riverbeds",
+   "publisher": "IMPO (Diario Oficial), Ministerio de Ambiente de Uruguay",
+   "authors": "Ministro de Ambiente",
+   "category": "Official",
+   "date": "2025-03-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicación: 07/03/2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [],
+   "location": "National (Santa Lucía, Yí, Negro, Cebollatí, Río de la Plata and Uruguay basins)",
+   "rivers": [
+    "Santa Lucía River",
+    "Yí River",
+    "Negro River",
+    "Cebollatí River",
+    "Río de la Plata",
+    "Uruguay River"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "Environmental authorisation",
+    "Regulation",
+    "Underwater aggregate extraction",
+    "Permit duration"
+   ],
+   "summary": "Uruguay's Environment Ministry approved an application form and instructions for the environmental authorisation required to extract underwater aggregates from public riverbeds. The resolution implements article 282 of Law 20.212 of November 2023, which requires ministry authorisation for underwater aggregate extraction above fifty cubic metres a month in the basins of the Santa Lucía, Yí, Negro, Cebollatí, Río de la Plata and Uruguay rivers. Following a legal report, authorisations are to run for no more than 3 years and may set a maximum volume of material. The power to decide applications is delegated to the national director of environmental quality and assessment.",
+   "hasLocalSummary": false,
+   "limitations": "Legal text only; it does not report how many authorisations exist or how extraction is monitored. English headline and summary are machine-assisted translations.",
+   "url": "https://impo.com.uy/bases/resoluciones-ma/SN20250307001-2025",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "el artículo 282 de la Ley N° 20.212, de 6 de noviembre de 2023",
+    "cuyo plazo no deberá superar los 3 (tres) años"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "URY-008",
+   "title": "Ley N° 20212, Artículo 282",
+   "titleEn": "Law No. 20212, article 282: environmental authorisation required for extraction from public riverbeds",
+   "publisher": "IMPO (Centro de Información Oficial)",
+   "authors": "Parliament of Uruguay",
+   "category": "Official",
+   "date": "2023-11-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicación: 17/11/2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "National"
+   ],
+   "location": "Uruguay (public riverbeds, national)",
+   "rivers": [
+    "Public watercourse beds"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "Extraction permits",
+    "Environmental authorisation",
+    "Royalties",
+    "National Hydrography Directorate"
+   ],
+   "summary": "Article 282 of Uruguay's budget accountability law sets rules for permits to extract material from public riverbeds issued by the National Hydrography Directorate of the transport and public works ministry. In its current wording, permits for three hundred cubic metres or more per calendar quarter may only be granted if the applicant first obtains environmental authorisation from the Ministry of Environment. The royalty (canon) revenue from these permits is earmarked and split equally between the Hydrography Directorate and the National Environment Fund.",
+   "hasLocalSummary": false,
+   "limitations": "The page shows the text as amended by a later law of December 2025. The original 2023 wording used a lower threshold (more than fifty cubic metres a month, as cited in the 2025 ministry resolution held in this batch). Headline and summary are machine-assisted translations from Spanish.",
+   "url": "https://www.impo.com.uy/bases/leyes/20212-2023/282",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -319,9 +417,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "IMPO (Diario Oficial), Ministerio de Ambiente de Uruguay",
+   "url": "https://impo.com.uy/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "IMPO (Centro de Información Oficial)",
+   "url": "https://www.impo.com.uy/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

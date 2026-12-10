@@ -2267,7 +2267,8 @@
         "Ukraine"
       ],
       "basins": [
-        "ua-rivers"
+        "ua-rivers",
+        "danube"
       ],
       "defaultBasin": "ua-rivers",
       "languages": [
@@ -4187,6 +4188,56 @@
       "hosted": true,
       "archivePath": "watches/egypt/archive.json",
       "region": "North Africa"
+    },
+    {
+      "id": "papua-new-guinea",
+      "name": "Papua New Guinea",
+      "prefix": "PNG",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Papua New Guinea"
+      ],
+      "basins": [
+        "pg-rivers"
+      ],
+      "defaultBasin": "pg-rivers",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/papua-new-guinea/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-09 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/papua-new-guinea/archive.json",
+      "region": "Oceania"
+    },
+    {
+      "id": "solomon-islands",
+      "name": "Solomon Islands",
+      "prefix": "SLB",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Solomon Islands"
+      ],
+      "basins": [
+        "sb-coast"
+      ],
+      "defaultBasin": "sb-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/solomon-islands/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-09 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/solomon-islands/archive.json",
+      "region": "Oceania"
     },
     {
       "id": "literature",
@@ -7164,6 +7215,40 @@
       "note": "Sand and gravel taken from rivers and beaches."
     },
     {
+      "id": "pg-rivers",
+      "name": "Papua New Guinea rivers and coasts",
+      "short": "Papua New Guinea",
+      "region": "Oceania",
+      "countries": [
+        "Papua New Guinea"
+      ],
+      "covered": [
+        "Papua New Guinea"
+      ],
+      "pin": [
+        145.5,
+        -6.5
+      ],
+      "note": "River gravel and beach sand extraction."
+    },
+    {
+      "id": "sb-coast",
+      "name": "Solomon Islands: beaches, reefs and rivers",
+      "short": "Solomon Islands",
+      "region": "Oceania",
+      "countries": [
+        "Solomon Islands"
+      ],
+      "covered": [
+        "Solomon Islands"
+      ],
+      "pin": [
+        160.0,
+        -9.5
+      ],
+      "note": "Beach sand, coral and river gravel taken around Honiara and other islands."
+    },
+    {
       "id": "kh-coastal",
       "name": "Cambodia: Koh Kong coastal estuaries",
       "short": "Koh Kong",
@@ -7362,7 +7447,8 @@
         "Germany",
         "Bulgaria",
         "Austria",
-        "Slovakia"
+        "Slovakia",
+        "Ukraine"
       ],
       "pin": [
         21.2,

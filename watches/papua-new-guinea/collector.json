@@ -1,0 +1,47 @@
+{
+  "watch": "papua-new-guinea",
+  "country": "Papua New Guinea",
+  "idPrefix": "PNG",
+  "label": "Papua New Guinea",
+  "basins": [
+    {
+      "id": "pg-rivers",
+      "name": "Papua New Guinea rivers and coasts"
+    }
+  ],
+  "counties": [
+    "Eastern Highlands",
+    "Morobe"
+  ],
+  "adminLabel": "province",
+  "rivers": [
+    "Kamaliki River",
+    "Singsing Creek",
+    "Young Creek"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Papua New Guinea sand mining",
+    "illegal sand mining Papua New Guinea river",
+    "gravel extraction river Papua New Guinea",
+    "sand mining PNG beach"
+  ],
+  "historicalSearches": [
+    "Papua New Guinea sand mining river",
+    "gravel extraction river Papua New Guinea"
+  ],
+  "focusedSearches": [
+    "Papua New Guinea rivers and coasts sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Papua New Guinea. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under pg-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "pg-rivers"
+}

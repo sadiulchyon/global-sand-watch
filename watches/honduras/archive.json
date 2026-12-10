@@ -497,6 +497,103 @@
     "El proyecto se inició hace unos 10 años extrayendo piedra"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HND-011",
+   "title": "Pobladores bloquean la CA-11 en Copán para exigir obras de infraestructura",
+   "titleEn": "Residents block the CA-11 in Copán to demand infrastructure works",
+   "publisher": "El Heraldo",
+   "authors": "Redacción",
+   "category": "News",
+   "date": "2025-09-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado: 24 de septiembre de 2025 a las 11:25",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Copán"
+   ],
+   "location": "Copán Ruinas",
+   "rivers": [
+    "Copán River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Protest",
+    "Indigenous communities",
+    "Municipal permits",
+    "Flood risk"
+   ],
+   "summary": "Maya Chortí communities in Copán Ruinas blocked the CA-11 international highway to demand that the infrastructure ministry start promised protection works on the Copán River and that the municipality stop granting permits to extract materials from the river. Protesters said the continued extraction permits issued by the Copán Ruinas municipal council increase the communities' exposure to floods. The national Maya Chortí council said recent rains had caused deaths, damaged the road and cut off 11 communities, and that the area had been fragile since hurricanes Eta and Iota.",
+   "hasLocalSummary": false,
+   "limitations": "The link between extraction permits and flood vulnerability is the protesters' claim; the municipality's response is not reported, and the materials extracted are not specified beyond 'materiales'. English headline and summary are machine-assisted translations.",
+   "url": "https://www.elheraldo.hn/honduras/pobladores-bloquean-ca-11-copan-exigir-obras-infraestructura-FI27495572",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "daños en la vía y 11 comunidades incomunicadas"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "HND-012",
+   "title": "Prisión para funcionario municipal acusado por abuso de autoridad",
+   "titleEn": "Prison for municipal official accused of abuse of authority",
+   "publisher": "La Prensa (Honduras)",
+   "authors": "Redacción",
+   "category": "News",
+   "date": "2015-10-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado: 28 octubre 2015",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Atlántida"
+   ],
+   "location": "La Ceiba, between the Saopín and Reino de Suecia bridges",
+   "rivers": [
+    "Cangrejal River"
+   ],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "Abuse of authority",
+    "Prosecution",
+    "Municipal environment unit",
+    "Illegal extraction"
+   ],
+   "summary": "A court in La Ceiba ordered pre-trial detention for the head of the municipal environment unit on a charge of abuse of authority. The environmental prosecutor's office brought the case after a complaint about extraction of material from a prohibited stretch of the Cangrejal River between the Saopín and Reino de Suecia bridges. According to prosecutors, the official authorised the extraction of 40 truckloads of stone and sand from the river without having the power to do so; the complaint was filed on 13 March 2015. Prosecutors sought detention because he had already received alternative measures in an earlier case.",
+   "hasLocalSummary": false,
+   "limitations": "The official is accused, not convicted, and is not named here; the account is the prosecution's. The outcome of the case is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.laprensa.hn/sucesos/prision-para-funcionario-municipal-acusado-por-abuso-de-autoridad-IELP895379",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "la extracción de 40 viajes de piedra y arena del río cangrejal",
+    "según consta en la denuncia hecha el pasado 13 de marzo de 2015"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -529,9 +626,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Heraldo",
+   "url": "https://www.elheraldo.hn/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

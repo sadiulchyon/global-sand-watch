@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "saudi-arabia",
  "records": [
   {
@@ -102,6 +102,53 @@
     "The new rules ban the removal of rocks, pebbles, beach sand and marine sediment"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "SAU-003",
+   "title": "ضبط مخالف تسبب في نهل رمال واقتلاع أشجار أم الدوم بالمويه",
+   "titleEn": "Offender caught after taking sand and uprooting trees at Umm al-Doum in Al-Muwayh",
+   "publisher": "Okaz",
+   "authors": "Abdullah Al-Dahas",
+   "category": "News",
+   "date": "2021-04-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22 أبريل 2021 - 13:46",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Makkah"
+   ],
+   "location": "Wadi Abu Salal, Umm al-Doum, Al-Muwayh governorate",
+   "rivers": [
+    "Wadi Abu Salal"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "wadi sand",
+    "illegal extraction",
+    "tree destruction",
+    "enforcement"
+   ],
+   "summary": "The Taif office of the Ministry of Environment, Water and Agriculture, working with the Special Forces for Environmental Security, caught an offender who had taken sand and uprooted a number of trees in Wadi Abu Salal at Umm al-Doum in Al-Muwayh governorate. The office director said staff went to the site urgently after images of the damage circulated on social media, recorded the violation and completed legal procedures against the offender. Okaz notes that Umm al-Doum lies about 200 kilometres north-east of Taif and is named after its doum palms.",
+   "hasLocalSummary": false,
+   "limitations": "Official account relayed by the paper; the quantity of sand taken and the penalty imposed are not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://www.okaz.com.sa/news/local/2066196",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "تقع على بعد 200 كيلومتر تقريباً شمال شرق مدينة الطائف"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -127,6 +174,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

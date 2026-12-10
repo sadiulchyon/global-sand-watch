@@ -128,6 +128,51 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "LCA-004",
+   "title": "Digging Into Sand Mining",
+   "titleEn": "Digging into sand mining",
+   "publisher": "The STAR (St Lucia)",
+   "authors": "Ed Kennedy",
+   "category": "Context",
+   "date": "2020-03-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 24, 2020",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Vieux Fort"
+   ],
+   "location": "Vieux Fort",
+   "rivers": [
+    "Vieux Fort river mouth"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand theft",
+    "Coastal erosion",
+    "Sand rights",
+    "Vieux Fort"
+   ],
+   "summary": "A business feature in The STAR argues that Caribbean states have long struggled to set a sand management policy, and that beach sand is an easy target for theft because surveillance is low. Turning to Saint Lucia, it describes Vieux Fort, where sand was mined for the Desert Star Holdings horse-racing track project. Residents allege that excavation near the river mouth exposed the rock barrier protecting homes from sea flooding, cut off passage between the sea and the river to the highway, and left properties at risk of damage in heavy rain. The author calls for 'sand rights' that make those who remove sand responsible for preventing or repairing damage.",
+   "hasLocalSummary": false,
+   "limitations": "Feature article; the Vieux Fort allegations come from residents and are not tested, and the developer is not quoted. Most of the piece concerns other countries.",
+   "url": "https://stluciastar.com/digging-into-sand-mining/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [],
+   "siteType": "river mouth"
   }
  ],
  "sources": [
@@ -150,9 +195,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The STAR (St Lucia)",
+   "url": "https://stluciastar.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

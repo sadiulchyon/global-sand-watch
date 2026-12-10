@@ -339,6 +339,107 @@
     "le gravier est revendu 80 000 Fcfa aux commerçants"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TCD-008",
+   "title": "Tchad : la détermination des travailleurs du fleuve Chari pour gagner leur vie",
+   "titleEn": "Chad: the determination of Chari river workers to earn a living",
+   "publisher": "Alwihda Info",
+   "authors": "Mbainaissem Gédéon",
+   "category": "News",
+   "date": "2023-03-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Mbainaissem Gédéon 01 mars 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Chad"
+   ],
+   "basins": [
+    "td-rivers"
+   ],
+   "counties": [
+    "N'Djamena"
+   ],
+   "location": "Gassi, opposite the National Assembly, N'Djamena",
+   "rivers": [
+    "Chari"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand diving",
+    "livelihoods",
+    "prices",
+    "informal payments",
+    "Ministry of Mines"
+   ],
+   "summary": "Alwihda Info describes a sand-working site on the Chari at Gassi in N'Djamena where more than a hundred people aged 15 to 35, and some older, work in teams: some dive for fine sand and carry it in canoes, others load trucks on the shore. A worker said a six-wheel truckload sells for 13 500 FCFA and a ten-wheel load for 30 000 FCFA, shared after paying canoe hire. The site delegate said the group moved there after being driven from the riverbank near the old bridge at Chaoua in 2008. Workers complained that the Ministry of Mines asks them for money without issuing receipts.",
+   "hasLocalSummary": false,
+   "limitations": "Based on workers' own accounts; the Ministry of Mines' response to the complaint about unreceipted payments is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.alwihdainfo.com/tchad-la-determination-des-travailleurs-du-fleuve-chari-pour-gagner-leur-vie-a121679/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Plus d'une centaine de jeunes âgés de 15 à 35 ans",
+    "ils peuvent la vendre pour 13 500 FCFA, tandis qu'une benne de 10 roues se vend pour 30 000 FCFA",
+    "après avoir été chassés du bord du fleuve du côté du vieux pont à Chaoua en 2008"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "TCD-009",
+   "title": "Société : la digue de Walia démolie par endroit par des riverains",
+   "titleEn": "Walia flood dike partly dug away by residents",
+   "publisher": "Tchadinfos",
+   "authors": "La rédaction",
+   "category": "News",
+   "date": "2024-08-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le 14/08/2024",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Chad"
+   ],
+   "basins": [
+    "td-rivers"
+   ],
+   "counties": [
+    "N'Djamena"
+   ],
+   "location": "Walia, 9th arrondissement, N'Djamena",
+   "rivers": [
+    "Chari",
+    "Logone"
+   ],
+   "materials": [
+    "Sand",
+    "Earth"
+   ],
+   "topics": [
+    "flood dike",
+    "infrastructure damage",
+    "household extraction",
+    "brick-making"
+   ],
+   "summary": "Tchadinfos reports that the reinforced-concrete flood dike under construction since 2023 along the Chari and Logone at Walia, in N'Djamena's ninth arrondissement, was deteriorating in the rains. The project, launched in November 2022, covers 30 kilometres at an estimated 22 billion CFA francs. The outlet says that in places the dike has become a quarry where residents take sand or beaten earth for their houses and yards, while others use its soil to make bricks for sale. It urges residents to protect the structure, whose completion was running late.",
+   "hasLocalSummary": false,
+   "limitations": "An editorial-style report; it gives no estimate of how much material was removed and the contractor and authorities are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://tchadinfos.com/2024/08/14/societe-la-digue-de-walia-demolie-par-endroit-par-des-riverains/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "En construction depuis 2023 par la société ANDA",
+    "sur une longueur de 30 kilomètres, le tout d’un montant estimé à 22 milliards de francs CFA",
+    "Lancé en novembre 2022"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -374,6 +475,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

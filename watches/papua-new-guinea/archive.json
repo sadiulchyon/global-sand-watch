@@ -1,0 +1,128 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-09",
+ "watch": "papua-new-guinea",
+ "records": [
+  {
+   "id": "PNG-001",
+   "title": "Diversion of Kamaliki River threatening local residents",
+   "titleEn": "Diversion of Kamaliki River threatening local residents",
+   "publisher": "The National",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-03-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 24, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "basins": [
+    "pg-rivers"
+   ],
+   "counties": [
+    "Eastern Highlands"
+   ],
+   "location": "Kamaliki, near Goroka town (Sefoluga community)",
+   "rivers": [
+    "Kamaliki River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "riverbank erosion",
+    "road construction",
+    "environmental permit",
+    "displacement",
+    "flooding"
+   ],
+   "summary": "A community spokesman for Sefoluga, along the Kamaliki River near Goroka, said more than 20,000 riverside residents face flooding and erosion after a State-engaged contractor diverted the river while extracting gravel from its banks and bed for road projects in Eastern Highlands. He said the community has lost garden land, that a disaster relief and relocation claim has been pending since 2008, and that the environment authority (Cepa) never issued an environmental permit for extraction of river material under the Sustainable Highlands Highway Improvement Programme, which he called a breach of the Environment Act. He cited a June 2021 lands department survey that put land lost to erosion at some 2,000 hectares.",
+   "hasLocalSummary": false,
+   "limitations": "Claims are those of a community spokesman; the contractor, Cepa and the highway programme are not quoted in response. Figures on population and land lost are as reported by him.",
+   "url": "https://www.thenational.com.pg/diversion-of-kamaliki-river-threatening-local-residents/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "MORE than 20,000 people living along the banks of Kamaliki River near Goroka town",
+    "A disaster relief support claim and need of relocation were lodged since 2008",
+    "survey by the Department of Lands and Physical Planning in June 2021 some 2,000 hectares had been lost to erosion"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "PNG-002",
+   "title": "Houses and gardens affected as flood displaces 200 families",
+   "titleEn": "Houses and gardens affected as flood displaces 200 families",
+   "publisher": "The National",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-01-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: January 22, 2018",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "basins": [
+    "pg-rivers"
+   ],
+   "counties": [
+    "Morobe"
+   ],
+   "location": "Marazabwang and Marawasa, Umi-Atzera area, near Waterais Junction",
+   "rivers": [
+    "Singsing Creek",
+    "Young Creek"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "flooding",
+    "river course change",
+    "road construction",
+    "community impacts"
+   ],
+   "summary": "Floods from the Singsing and Young creeks in Morobe displaced more than 200 families at Marazabwang after heavy rain, damaging food gardens, houses and sections of the highway near Waterais Junction. The president of the Umi-Atzera local government said gravel extraction had changed the river's course and may have contributed to the flooding. He said three companies had been extracting and crushing gravel there for the highway, and called on them and the Works Department to supply relief to those affected and to have the National Disaster Office survey the damage. A villager said six houses in Marawasa were flooded.",
+   "hasLocalSummary": false,
+   "limitations": "The link between gravel extraction and the floods is the local government president's view ('may have contributed'); no technical assessment is cited and the companies are not named or quoted.",
+   "url": "https://www.thenational.com.pg/houses-gardens-affected-flood-displaces-200-families/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "displacing more than 200 families at Marazabwang, in Morobe",
+    "three companies had been extracting and crushing gravels there for use on the highway",
+    "six houses in Marawasa were flooded and now covered in mud"
+   ],
+   "siteType": "river"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The National",
+   "url": "https://www.thenational.com.pg/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-09-1",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

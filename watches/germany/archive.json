@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "germany",
  "records": [
   {
@@ -746,6 +746,57 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "lake"
+  },
+  {
+   "id": "DEU-017",
+   "title": "Gemeinsame Einwendung zum Antrag der Heidelberger Sand und Kies GmbH, Kieswerk Forchheim: Erweiterung und Vertiefung der Kiesgrube (Epple-See)",
+   "titleEn": "Joint objection by BUND, LNV and NABU to the expansion and deepening of the Epple-See gravel pit at Forchheim",
+   "publisher": "BUND Regionalverband Mittlerer Oberrhein (with LNV, NABU and NaturFreunde)",
+   "authors": "Hartmut Weinrebe",
+   "category": "Context",
+   "date": "2017-07-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4.7.2017",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Germany"
+   ],
+   "basins": [
+    "nw-europe"
+   ],
+   "counties": [
+    "Baden-Württemberg"
+   ],
+   "location": "Kieswerk Forchheim, Rheinstetten-Mörsch (Gewann Rotheck), Karlsruhe district",
+   "rivers": [],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "gravel pit expansion",
+    "nature reserve",
+    "environmental impact assessment",
+    "NGO objection",
+    "water-law planning approval"
+   ],
+   "summary": "Recognised nature conservation groups submitted a joint objection to the Karlsruhe district office on a water-law planning application by a sand and gravel company to enlarge its Forchheim pit lake by almost seven hectares to the south-west and deepen it by 16 metres. The groups questioned the company's claim that encroaching on a nature reserve was sustainable, criticised an average annual output of about 260 thousand cubic metres and warned that the pit lake could eventually cover well over 50 percent of the Forchheim and Mörsch Hardt woodland. They said species surveys were outdated, largely from 2012, missed small mammals and protected plants, and relied on an angling club's fish list, and demanded updated surveys and a lower annual extraction volume.",
+   "hasLocalSummary": false,
+   "limitations": "Advocacy submission by objecting NGOs in a permit procedure; the company's application and the authority's decision are not included. The Rhine is not named in the excerpt read; the Upper Rhine plain location supports the nw-europe tag, which is assumed. English headline and summary are machine-assisted translations.",
+   "url": "https://rheinstetten.bund.net/fileadmin/rheinstetten/Stellungnahmen/2017-07-04_Stellungnahme__Erweiterung_und_Vertiefung_Epple-See_Forchheim.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "zur Erweiterung der bestehenden Kiesgrube um ca. 6,7 ha nach Südwesten",
+    "Kiesgrube um 16 m von 68 m + NN auf 52 m +NN",
+    "jährliche Rohstofffördermenge von ca. 260.000",
+    "über weit über 50 % der Forchheimer und Mörscher Hardt erstreckt",
+    "Die Daten wurden ganz vorwiegend 2012 erhoben"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -858,9 +909,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "BUND Regionalverband Mittlerer Oberrhein (with LNV, NABU and NaturFreunde)",
+   "url": "https://rheinstetten.bund.net/",
+   "kind": "Context",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

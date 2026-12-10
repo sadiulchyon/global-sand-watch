@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "denmark",
  "records": [
   {
@@ -719,6 +719,59 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "seabed"
+  },
+  {
+   "id": "DNK-018",
+   "title": "På piratjagt i Øresund",
+   "titleEn": "Pirate hunting in the Øresund",
+   "publisher": "Greenpeace Denmark",
+   "authors": "Greenpeace Denmark",
+   "category": "Context",
+   "date": "2018-03-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13. marts 2018",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "dk-baltic"
+   ],
+   "counties": [
+    "Capital Region of Denmark"
+   ],
+   "location": "Øresund; Nordhavn, Copenhagen",
+   "rivers": [
+    "Øresund"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "seabed habitat",
+    "NGO campaign",
+    "ban proposal",
+    "Danish-Swedish relations"
+   ],
+   "summary": "Greenpeace Denmark argued that sand dredging is one of the main threats to the Øresund seabed, saying large areas have been dug up, in places by several metres, for Copenhagen building projects, especially the Nordhavn development. It urged a Danish ban, noting that Sweden banned sand extraction in its part of the sound 35 years earlier and that the Swedish environment minister had criticised Danish dredging. Citing a 2015 Niras analysis for the Danish Nature Agency, it said extra costs of sourcing sand elsewhere would range from one point four million kroner a year for a 25 percent cut to almost thirteen million for a full ban, about 0.03 percent of construction costs, and compared this with fish landings worth 43 million kroner a year.",
+   "hasLocalSummary": false,
+   "limitations": "Advocacy press release by an NGO campaigning for an Øresund marine reserve; cost figures are its reading of a government-commissioned analysis. English headline and summary are machine-assisted translations.",
+   "url": "https://www.greenpeace.org/denmark/vi-arbejder-med/hav/paa-piratjagt-i-oeresund/",
+   "doi": "",
+   "evidenceUrl": "https://www.greenpeace.org/denmark/pressemeddelelse/natur/paa-piratjagt-i-oeresund/",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Allerede for 35 år siden forbød svenskerne sandsugning i de svenske dele af Øresund",
+    "mellem 1,4 mio. kr ved en 25% reduktion af råstofudvindingen i Øresund",
+    "til 12,8 mio. kr. årligt ved et totalt forbud mod råstofudvindingen (Niras, Naturstyrelsen oktober 2015",
+    "vil ligge på kun 0.03 % ved et totalt forbud mod råstofudvinding i Øresund",
+    "lander fisk fra Øresund til en salgsværdi af 43 mio. kroner"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -761,9 +814,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Greenpeace Denmark",
+   "url": "https://www.greenpeace.org/",
+   "kind": "Context",
+   "languages": [
+    "Danish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

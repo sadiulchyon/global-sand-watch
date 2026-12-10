@@ -187,6 +187,107 @@
     "Zudem liege die Abbaufläche in einem Natura-2000-Schutzgebiet"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "AUT-005",
+   "title": "Trinkwasser ist für Bürgerinitiative in Gefahr",
+   "titleEn": "Citizens' initiative sees drinking water at risk from gravel pit in Feldkirchen an der Donau",
+   "publisher": "Tips",
+   "authors": "Andreas Hamedinger",
+   "category": "News",
+   "date": "2019-01-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21.01.2019 13:13",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Austria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Upper Austria"
+   ],
+   "location": "former state estate at Bergheim, Feldkirchen an der Donau; northern Eferding Basin",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "groundwater",
+    "drinking water",
+    "citizen initiative",
+    "permitting",
+    "water protection area"
+   ],
+   "summary": "The regional weekly reports that the state administrative court ruled in December on the municipality's appeal against a district authority permit for gravel extraction on the former state estate at Bergheim in Feldkirchen an der Donau. The initiator of a citizens' initiative against the project says the group was denied party status and that a possible environmental impact assessment was dismissed. He disputes the permit's finding that the pit will not affect the municipality's water supply, arguing that the regional water association already draws more and more water from the northern Eferding Basin because of drought, and that the pit, inside a water protection area, would permanently destroy one of the few untouched groundwater abstraction areas there.",
+   "hasLocalSummary": false,
+   "limitations": "Mostly the initiative's view; the court's decision itself is not described. The Danube is inferred from the place name and the Eferding Basin. English headline and summary are machine-assisted translations.",
+   "url": "https://www.tips.at/nachrichten/feldkirchen-donau/land-leute/453166-trinkwasser-ist-fuer-buergerinitiative-in-gefahr",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Letzten Dezember entschied das Landesverwaltungsgericht über die Beschwerde der Marktgemeinde",
+    "eine der wenigen noch unberührten relevanten Grundwasserentnahmeflächen dauerhaft zerstört und unbrauchbar"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "AUT-006",
+   "title": "Treul möchte Abbaugebiet erweitern, Bürgerinitiative sieht Arten gefährdet",
+   "titleEn": "Gravel firm wants to expand extraction area at Stadl-Paura; citizens' initiative sees species at risk",
+   "publisher": "Tips",
+   "authors": "Gertrude Paltinger",
+   "category": "News",
+   "date": "2021-04-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15.04.2021 16:05",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Austria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Upper Austria"
+   ],
+   "location": "Stadl-Paura and Gunskirchen, Wels-Land district",
+   "rivers": [
+    "Ager"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "pit expansion",
+    "protected species",
+    "citizen initiative",
+    "heavy traffic",
+    "restoration"
+   ],
+   "summary": "Treul Welser Kieswerke, which has extracted gravel at Stadl-Paura for over 60 years, applied to enlarge its extraction area by about 46 hectares (46,2 in the source), securing supply for 50 to 60 years, the regional weekly reports. The company says it clears forest in small sections and replants after extraction. The municipality considers the period too long and the area too large because 20 hectares approved in 2018 are not yet worked, and the mayor wants a works bridge over the Ager, also approved in 2018, to take heavy trucks out of town; the firm says the bridge only pays if the expansion goes ahead. A citizens' initiative gathered 450 signatures, above the 200 needed for party status, citing a strictly protected butterfly.",
+   "hasLocalSummary": false,
+   "limitations": "Pit lies in the Traun valley terraces; the article names the Ager only for the planned bridge. English headline and summary are machine-assisted translations.",
+   "url": "https://www.tips.at/nachrichten/wels/land-leute/531630-treul-moechte-abbaugebiet-erweitern-buergerinitiative-sieht-arten-gefaehrdet",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "ihr dortiges Abbaugebiet um 46,2 Hektar zu erweitern",
+    "den Schotterabbau für die nächsten 50 bis 60 Jahre sichern",
+    "die seit über 60 Jahren auch Kies in Stadl-Paura abbaut",
+    "die schon in einem Verfahren 2018 genehmigten Flächen (20 Hektar) noch nicht abgebaut sind",
+    "Für die Parteistellung im Verfahren braucht es 200 Unterschriften, Huss hat 450 gesammelt"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -229,9 +330,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Tips",
+   "url": "https://www.tips.at/",
+   "kind": "News",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

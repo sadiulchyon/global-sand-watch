@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "lesotho",
  "records": [
   {
@@ -88,6 +88,53 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "LSO-003",
+   "title": "NUL Student Creates Clean Sand from Sandstone to Make High-Strength Concrete!",
+   "titleEn": "NUL student creates clean sand from sandstone to make high-strength concrete",
+   "publisher": "National University of Lesotho",
+   "authors": "CBSSupport (NUL communications)",
+   "category": "Context",
+   "date": "2025-08-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: CBSSupport August 13, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Lesotho"
+   ],
+   "basins": [
+    "ls-rivers"
+   ],
+   "counties": [
+    "Berea"
+   ],
+   "location": "Lekokoaneng sandstone waste sites",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Manufactured sand"
+   ],
+   "topics": [
+    "manufactured sand",
+    "alternatives",
+    "research",
+    "construction materials"
+   ],
+   "summary": "The National University of Lesotho describes research by a former student, with colleagues at NUL and the University of Johannesburg, on turning waste from sandstone cutting at Lekokoaneng into manufactured sand as a substitute for river sand, which the university says is getting harder and more expensive to find in Lesotho. The waste was crushed and purified, attrition scrubbing working best; the sandstone is about 75% quartz and yielded up to 84% usable sand. Mortar blocks made with the manufactured sand were reported as more than twice as strong as river-sand blocks. The article presents this as a way to avoid mining more river sand or importing materials.",
+   "hasLocalSummary": false,
+   "limitations": "A university promotional article about a published study; it gives no data on river-sand extraction in Lesotho. Admin area inferred from Lekokoaneng near Teyateyaneng (TY), which the article mentions; the first-level area is not named in the source.",
+   "url": "https://nul.ls/nul-student-creates-clean-sand-from-sandstone-to-make-high-strength-concrete/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "The sandstone was made up of about 75% quartz",
+    "The sandstone waste produced up to 84% usable sand"
+   ],
+   "siteType": "not stated"
   }
  ],
  "sources": [
@@ -110,9 +157,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "National University of Lesotho",
+   "url": "https://nul.ls/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

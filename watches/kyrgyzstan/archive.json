@@ -887,6 +887,54 @@
     "ущерб государству оценивается более чем в 14,2 миллиона сомов"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "KGZ-019",
+   "title": "В Кара-Кульджинском районе двух человек оштрафовали за незаконную добычу ПГС",
+   "titleEn": "Two people fined for illegal sand and gravel extraction in Kara-Kulja district",
+   "publisher": "Economist.kg",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-08-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20 августа 2026",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Osh"
+   ],
+   "location": "Kara-Kulja district",
+   "rivers": [
+    "Kara-Darya"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "fines",
+    "inspection raid"
+   ],
+   "summary": "Inspectors from the Osh regional office of Kyrgyzstan's environmental and technical supervision service found two people extracting sand and gravel without a permit on the bank of the Kara-Darya River in Kara-Kulja district during a raid, the Ministry of Natural Resources said. Each was fined 13 thousand soms under the Code of Offences, a total of 26 thousand soms. Inspectors also explained subsoil-use rules to them and warned against illegal extraction, and the ministry said such raids would continue.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a ministry press release; offenders are not named and volumes are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://economist.kg/novosti/2026/08/20/kara-kulja-nezakonnaya-dobycha-pgs/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "каждому назначили административный штраф в размере 13 тысяч сомов",
+    "Общая сумма штрафов составила 26 тысяч сомов"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -929,9 +977,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Economist.kg",
+   "url": "https://economist.kg/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-4",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "bahrain",
  "records": [
   {
@@ -403,6 +403,52 @@
     "وشفط الرمال تسببت بها على البيئة البحرية والمخزون السمكي البحريني"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "BHR-009",
+   "title": "في برنامج الوسط لايف ...المغني: مقبلون على كارثة... مهنة الصيد تنهار بسبب شفط الرمال في بحر البحرين",
+   "titleEn": "On Al Wasat Live, Al-Mughani: 'We face a catastrophe' as fishing collapses because of sand suction in Bahrain's sea",
+   "publisher": "Al Wasat (Bahrain)",
+   "authors": "Reem Khalifa",
+   "category": "News",
+   "date": "2010-06-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16 يونيو 2010",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Bahrain"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [],
+   "location": "Bahrain coastal waters (national)",
+   "rivers": [
+    "Gulf coast of Bahrain"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "seabed sand suction",
+    "land reclamation",
+    "fisheries collapse",
+    "fishers' livelihoods",
+    "regulation gaps"
+   ],
+   "summary": "In an Al Wasat online interview programme, the secretary of the Professional Fishermen's Society, Abdulamir al-Mughani, said Bahrain's fishing trade was close to collapse because officials ignored the destruction of the marine environment. He claimed coastal reclamation had wiped out roughly 85 to 90 percent of fish habitats along the shores, and that sand-suction vessels were working day and night on the seabed without controls, while there was no real fisheries strategy. He described sit-ins, seminars and appeals to both chambers of parliament by fishers' associations, and said fish had become hard to afford even for the well-off.",
+   "hasLocalSummary": false,
+   "limitations": "Interview with a fishers' association official; the habitat-loss share is his own estimate, and no official data or response is given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.alwasatnews.com/news/435136.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "ما يقارب حوالي 85 إلى 90 في المئة إذا ما كنت مبالغ"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -448,6 +494,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

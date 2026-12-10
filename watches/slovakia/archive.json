@@ -367,6 +367,55 @@
     "v zmysle § 6 ods. 5 zákona č. 543/2002 Z. z. o ochrane prírody a krajiny"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SVK-009",
+   "title": "Kradli nám z Dunaja! Chýbajú časti brehu...",
+   "titleEn": "They stole from our Danube! Parts of the bank are missing",
+   "publisher": "Noviny.sk (TV JOJ)",
+   "authors": "Drahu Dobrovicsová",
+   "category": "News",
+   "date": "2011-09-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27.9.2011 o 9:38",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Nitra"
+   ],
+   "location": "Chľaba near Štúrovo",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "bank damage",
+    "criminal complaint",
+    "conservation project"
+   ],
+   "summary": "TV JOJ reported that works on the Danube bank at Chľaba near Štúrovo, requested by conservationists as small adjustments under an EU-funded bird protection project, went far beyond the agreed scope. Water managers called it simply illegal gravel extraction: soil, trees and gravel disappeared from more than 100 metres of bank, and trucks carried about five thousand cubic metres, some 500 truckloads, to a site one and a half kilometres outside the village, reportedly bound for a concrete plant. Nobody claimed responsibility. The river administrator halted the works and filed a criminal complaint, and police opened an investigation into suspected theft. Residents feared a field road along the dug-out bank could collapse; the conservationists' spokesman said works were suspended once irregularities were reported.",
+   "hasLocalSummary": false,
+   "limitations": "Television report; the contractor was not named and the final use of the gravel was not confirmed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.noviny.sk/slovensko/95166-kradli-nam-z-dunaja-chybaju-casti-brehu-",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Z viac ako 100-metrového úseku brehu totiž zmizli nielen nánosy zeminy a stromy, ale aj štrk",
+    "Tisíce kubíkov štrku vozili tatrovky len 1,5 kilometra za dedinu",
+    "asi 5-tisíc kubíkov stavebného materiálu, čo je 500 tatroviek"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -439,9 +488,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Noviny.sk (TV JOJ)",
+   "url": "https://www.noviny.sk/",
+   "kind": "News",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",
