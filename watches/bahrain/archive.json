@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "bahrain",
  "records": [
   {
@@ -449,6 +449,53 @@
     "ما يقارب حوالي 85 إلى 90 في المئة إذا ما كنت مبالغ"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "BHR-010",
+   "title": "قانون رقم (37) لسنة 2014 بشأن تنظيم عملية استخراج الرمال البحرية وبيعها",
+   "titleEn": "Law No. 37 of 2014 on regulating the extraction and sale of marine sand",
+   "publisher": "Kingdom of Bahrain (text hosted by FAOLEX, FAO)",
+   "authors": "King Hamad bin Isa Al Khalifa (issuer)",
+   "category": "Official",
+   "date": "2014-08-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: صدر في قصر الرفاع: 11بتاريخ: 1435شوال (Hijri date 11 Shawwal 1435 on the page (7 August 2014); confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Bahrain"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [],
+   "location": "Bahrain territorial waters (national)",
+   "rivers": [
+    "Bahrain seabed"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "law",
+    "licensing",
+    "export ban",
+    "fees",
+    "penalties"
+   ],
+   "summary": "Bahrain's 2014 marine sand law bans extracting sea sand without a licence from the minister responsible for fisheries, issued after consulting the relevant agencies and the municipality, and bars exporting extracted sand without Cabinet approval. The Cabinet sets an annual licence fee of between ten thousand and fifty thousand dinars. A committee of ministries, the environment council, planning and port authorities proposes sea sites for extraction that protect marine life; extraction elsewhere is prohibited. Sand is priced at market value per cubic metre and proceeds go to the treasury, with a small share allowed for fisheries and environment funds. Excess extraction is forfeited, licensees must compensate damage, and violations carry prison and fines of thirty thousand to one hundred thousand dinars.",
+   "hasLocalSummary": false,
+   "limitations": "Text of the law as hosted by FAOLEX (not the official gazette); implementing regulations and enforcement are not shown. Date converted from the Hijri issue date (11 Shawwal 1435). English headline and summary are machine-assisted translations.",
+   "url": "https://faolex.fao.org/docs/pdf/bah165479.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "يحظر استخراج الرمال البحرية دون الحصول على ترخيص من الوزير المسؤول عن تنظيم صيد",
+    "يحظر تصدير الرمال المستخرجة خارج مملكة البحرين إلا بموافقة مجلس الوزراء"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -491,9 +538,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kingdom of Bahrain (text hosted by FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/",
+   "kind": "Official",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

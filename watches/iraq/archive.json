@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "iraq",
  "records": [
   {
@@ -647,6 +647,58 @@
     "تم إزالة 29 معملاً من معامل الرمل المشيدة على جانبي نهر الفرات"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "IRQ-014",
+   "title": "دجلة يختنق بمياه المجاري في الموصل ونصف مليون متر مكعب تُلقى يومياً!",
+   "titleEn": "The Tigris is choking on sewage in Mosul, with half a million cubic metres dumped daily",
+   "publisher": "Al-Mada",
+   "authors": "Saif al-Din al-Obaidi",
+   "category": "News",
+   "date": "2026-11-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: نشر في: 3 نوفمبر, 2026: 11:45 ص",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Iraq"
+   ],
+   "basins": [
+    "tigris-euphrates"
+   ],
+   "counties": [
+    "Nineveh",
+    "Mosul"
+   ],
+   "location": "Tigris within Mosul city",
+   "rivers": [
+    "Tigris"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "gravel and sand quarries",
+    "riverbed pits",
+    "bank erosion",
+    "sewage pollution",
+    "river management"
+   ],
+   "summary": "Al-Mada reports that the Nineveh Future Centre for Strategic Studies says the Tigris along 26 kilometres inside Mosul is under growing pressure, mainly from untreated sewage discharged through 32 unofficial outfalls, but also from haphazard dredging at gravel and sand quarries. The centre's director warned that the quarries spread along the river's course take sediment faster than it is naturally replaced, digging pits, changing the river's capacity, eroding soil and disturbing its hydraulic behaviour. He said surveys were under way to define an equilibrium cross-section for the 26-kilometre stretch ahead of regulated dredging, and that the centre had studied a submerged weir at the fourth bridge.",
+   "hasLocalSummary": false,
+   "limitations": "Sand and gravel quarrying is one of several pressures discussed; the article focuses mainly on sewage. Claims come from a research centre, not from the authorities. English headline and summary are machine-assisted translations.",
+   "url": "https://almadapaper.net/459579/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "على امتداد 26 كيلومتراً داخل مدينة الموصل",
+    "عبر 32 مصباً غير نظامي",
+    "مقالع الحصى والرمل المنتشرة على مجرى دجلة تمثل تهديداً إضافياً"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -749,9 +801,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Al-Mada",
+   "url": "https://almadapaper.net/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-4",
    "date": "2026-12-09",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "saudi-arabia",
  "records": [
   {
@@ -149,6 +149,55 @@
     "تقع على بعد 200 كيلومتر تقريباً شمال شرق مدينة الطائف"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SAU-004",
+   "title": "Half Moon Bay's sand thieves nabbed",
+   "titleEn": "Half Moon Bay's sand thieves nabbed",
+   "publisher": "MENAFN (from Arab News)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2014-05-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date: 2014-05-08 06:17:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Eastern Province"
+   ],
+   "location": "Half Moon Bay beach; sites west of Dammam and on King Fahd International Road",
+   "rivers": [
+    "Half Moon Bay"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand theft",
+    "truck seizure",
+    "municipal raids",
+    "fines",
+    "illegal quarries"
+   ],
+   "summary": "Dhahran police and the local municipality seized 30 trucks and arrested several drivers accused of stealing sand from Half Moon Bay beach, a popular Eastern Province tourist spot, according to the Dhahran mayor. He said raids had targeted sites west of Dammam and along King Fahd International Road, that seized vehicles were impounded for a month, and that drivers faced fines of up to SR90000 per load. The mayor described the sand as a national asset and said the illegal quarries were causing considerable environmental damage. Arrests were made on several roads after investigations, and police operations extended to other parts of the province.",
+   "hasLocalSummary": false,
+   "limitations": "Aggregator republication of an Arab News report (original not checked); relies on the mayor's statement. Some raid sites named are inland roads, so not every seizure is shown to involve beach sand.",
+   "url": "https://menafn.com/1093829260/Half-Moon-Bays-sand-thieves-nabbed",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "have seized 30 trucks and arrested several drivers for stealing sand from half moon bay beach",
+    "the drivers face fines of up to sr90000 for each load"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -171,9 +220,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "MENAFN (from Arab News)",
+   "url": "https://menafn.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

@@ -1187,6 +1187,62 @@
    "collectedAt": "2026-12-10",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "TUR-025",
+   "title": "Tarihi coğrafyanın metreküpü sadece 10 TL!",
+   "titleEn": "A cubic metre of historic landscape for just 10 lira: sand and gravel pits on the Kızılırmak",
+   "publisher": "soL Haber",
+   "authors": "Yusuf Yavuz",
+   "category": "News",
+   "date": "2021-11-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Yayın Tarihi: 08.11.2021 , 16:50",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Kayseri"
+   ],
+   "location": "Burunören village, Sarıoğlan district",
+   "rivers": [
+    "Kızılırmak"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "sand and gravel pits",
+    "environmental impact assessment",
+    "heritage",
+    "groundwater",
+    "community resistance",
+    "court case"
+   ],
+   "summary": "soL reports on sand and gravel pits along the Kızılırmak at Burunören village in Kayseri's Sarıoğlan district. According to ministry data cited by the outlet, 4 pits there have received impact-assessment decisions or started the process since 2014; one run by the Sarıoğlan municipality was licensed in 2017 and only later submitted a project file, which valued the material at 10 lira per cubic metre and yearly income at 490 thousand lira. Villagers say machines work in the middle of the river despite a pledge not to take material from the bed. A resident who has sued says pits left holes 8-10 metres deep, groundwater fell and a neighbour lost 300 fruit trees, and warns the historic Şahruh bridge is at risk.",
+   "hasLocalSummary": false,
+   "limitations": "Claims of damage, groundwater loss and bridge risk come from a villager who is a party to a lawsuit; the court outcome is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://haber.sol.org.tr/haber/tarihi-cografyanin-metrekupu-sadece-10-tl-317878",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ya da ÇED süreci başlatılmış olan 4 ayrı kum ocağı bulunuyor",
+    "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı’nın verilerine göre, 2014’ten bu yana Burunören köyünde",
+    "Belediyenin aldığı 21 Eylül 2017 tarihli ruhsata göre 6 ayrı noktada",
+    "bir metreküp kum ve çakılın 10 TL olduğu belirtilerek",
+    "yıllık 490 bin TL gelir elde edileceği savunuluyor",
+    "bazı noktalarda çukurların yüksekliğinin 8-10 metreyi bulduğunu belirterek",
+    "Bir komşumuzun 300 meyve ağacı kurudu"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1302,6 +1358,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "uae",
  "records": [
   {
@@ -105,6 +105,55 @@
     "We will spread some 300,000 cubic metres of sand on Jumeirah beach"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "ARE-003",
+   "title": "The real cost of building on the coast",
+   "titleEn": "The real cost of building on the coast",
+   "publisher": "Gulf News",
+   "authors": "Manal Ismail",
+   "category": "Context",
+   "date": "2014-04-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2014-04-01T18:20:00+05:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Dubai"
+   ],
+   "location": "Palm Jumeirah, Palm Jebel Ali and Dubai Waterfront, Dubai",
+   "rivers": [
+    "Arabian Gulf coast"
+   ],
+   "materials": [
+    "Sand",
+    "Silt"
+   ],
+   "topics": [
+    "land reclamation",
+    "dredging and filling",
+    "coral loss",
+    "seagrass",
+    "developer practices"
+   ],
+   "summary": "A feature on the environmental cost of the UAE's island and waterfront projects. Marine biologists say dredging and filling, taking sand and silt from one area and dumping it on another, can leave water cloudy for months and kill seagrass and corals. One notes that Palm Jebel Ali was built over prime coral habitat, most of which is gone, while Palm Jumeirah sits on soft sediment. Developer Nakheel says it monitors contractors, uses silt curtains, screens the hoses that pull material from the seabed and limits fine particles to no more than 5 per cent of reclamation sand. The piece also covers artificial breakwaters as new coral habitat.",
+   "hasLocalSummary": false,
+   "limitations": "Feature built on expert interviews and the developer's account; it gives no volumes of dredged sand. Page shows a last-updated date of September 15, 2018; the original publication date is from the page metadata.",
+   "url": "https://gulfnews.com/general/the-real-cost-of-building-on-the-coast-1.1312498",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "make up more than 5 per cent of the volume of the sand"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -130,6 +179,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-2",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

@@ -269,6 +269,111 @@
     "学 識 経 験 者 ：5名（海岸・材料工学及び環境）"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "JPN-006",
+   "title": "河川内の砂利を採取したい企業や団体等を募集します！",
+   "titleEn": "Okayama Prefecture invites firms to dig gravel from six river sites under its public-recruitment excavation scheme",
+   "publisher": "Okayama Prefecture, River Division",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-08-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 令和８年８月26 日",
+   "studyPeriod": "Not specified",
+   "language": "Japanese",
+   "countries": [
+    "Japan"
+   ],
+   "basins": [
+    "jp-rivers"
+   ],
+   "counties": [
+    "Okayama Prefecture"
+   ],
+   "location": "Bizen, Soja, Takahashi, Tsuyama, Maniwa and Mimasaka",
+   "rivers": [
+    "Ofuji River",
+    "Niimoto River",
+    "Nariwa River",
+    "Yoshii River",
+    "Asahi River",
+    "Ohara River"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "river gravel extraction",
+    "public recruitment",
+    "permits",
+    "channel excavation"
+   ],
+   "summary": "Okayama Prefecture's river division announced that it was again seeking companies and groups wishing to extract gravel from riverbeds and river land it has selected, under a public-recruitment channel excavation scheme. Six sites were offered, ranging from about 500 cubic metres on the Nariwa River at Takahashi to about 10,000 cubic metres of sandy soil and cobbles on the Yoshii River at Tsuyama. Applications were open from 26 August into early October; selected applicants must then obtain permits under the River Act and related law, and extraction may continue until 31 March of Reiwa 10 at the latest. Applicants must be registered gravel extraction operators.",
+   "hasLocalSummary": false,
+   "limitations": "An official notice; it does not report how much gravel was ultimately taken. Reiwa 10 corresponds to the 2027 fiscal year ending in March 2028. English headline and summary are machine-assisted translations.",
+   "url": "https://www.pref.okayama.jp/uploaded/life/1051820_10189430_misc.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "令和８年８月26日（水）から10月９日（金）まで",
+    "約500㎥ 玉石交じり土",
+    "許可書等発行後、最長で令和10年３月31日（金）まで",
+    "約10,000㎥ 砂質土、玉石交じり土"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "JPN-007",
+   "title": "海砂利採取に係る海域環境フォローアップ調査結果について",
+   "titleEn": "Hiroshima Prefecture follow-up survey: seabed has not recovered to pre-extraction state since 1998 sea-gravel ban",
+   "publisher": "Hiroshima Prefecture, Port Promotion Division",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-07-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 掲載日 2024年7月30日",
+   "studyPeriod": "Not specified",
+   "language": "Japanese",
+   "countries": [
+    "Japan"
+   ],
+   "basins": [
+    "jp-coast"
+   ],
+   "counties": [
+    "Hiroshima Prefecture"
+   ],
+   "location": "Central Hiroshima waters of the Seto Inland Sea",
+   "rivers": [
+    "Seto Inland Sea"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "sea gravel ban",
+    "seabed recovery",
+    "fisheries",
+    "monitoring"
+   ],
+   "summary": "Hiroshima Prefecture published results of a follow-up environmental survey, carried out over fiscal Heisei 26 to 28 (about a decade earlier), of the central Hiroshima waters of the Seto Inland Sea affected by sea sand and gravel extraction, which the prefecture banned entirely in February of Heisei 10, more than two decades earlier. The survey found that seabed conditions and sediment had not returned to their pre-extraction state, although water and sediment quality were not worsening. Seaweed beds, benthic animals and fish were broadly stable, but sand lance and fish eggs and larvae had declined both at former extraction sites and in control areas, possibly because of wider changes in sea temperature and primary production.",
+   "hasLocalSummary": false,
+   "limitations": "Official summary; the full report is in linked PDFs. Survey years are given on the page in Heisei years (26 to 28 = 2014 to 2016; Heisei 10 = 1998). English headline and summary are machine-assisted translations.",
+   "url": "https://www.pref.hiroshima.lg.jp/soshiki/102/h28umijari.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "平成10年2月に海砂利採取を全面禁止しており",
+    "平成26年度から平成28年度に実施しました海砂利採取に係る海域環境フォローアップ調査結果"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -321,9 +426,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Okayama Prefecture, River Division",
+   "url": "https://www.pref.okayama.jp/",
+   "kind": "Official",
+   "languages": [
+    "Japanese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Hiroshima Prefecture, Port Promotion Division",
+   "url": "https://www.pref.hiroshima.lg.jp/",
+   "kind": "Official",
+   "languages": [
+    "Japanese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-2",
    "date": "2026-12-10",

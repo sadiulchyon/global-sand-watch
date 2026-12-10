@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "kyrgyzstan",
  "records": [
   {
@@ -935,6 +935,60 @@
     "Общая сумма штрафов составила 26 тысяч сомов"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "KGZ-020",
+   "title": "В Кеминском районе выявили нарушения при добыче песчано-гравийной смеси",
+   "titleEn": "Violations found in sand and gravel extraction in Kemin district",
+   "publisher": "Kabar",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-01-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 января 2026 13:52",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "kg-other",
+    "aral"
+   ],
+   "counties": [
+    "Chuy",
+    "Kemin district"
+   ],
+   "location": "Chu river bed south of Altymysh village",
+   "rivers": [
+    "Chu"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "permit violations",
+    "channel narrowing",
+    "bed erosion",
+    "flood risk",
+    "inspection"
+   ],
+   "summary": "The state news agency Kabar reports that the presidential envoy to Chuy region inspected a site in the bed of the Chu river south of Altymysh village in Kemin district where sand and gravel were being extracted. The company held a permit for a tenth of a hectare, but actual digging covered about 4 hectares, and it lacked the required permits, citing instead a contract to clean the reservoir in front of the Chakan hydropower dam about 800 metres away. The emergencies ministry concluded the river bed had been damaged: an embankment blocked more than two thirds of the roughly 200-metre-wide channel, pushing the flow against the opposite bank and causing bed erosion, with pits up to 4 metres deep against a limit of two. Homes, gardens and a cemetery lie in the potential flood zone.",
+   "hasLocalSummary": false,
+   "limitations": "Based on an official inspection statement; the company is not named and further action is not reported in the excerpt read. English headline and summary are machine-assisted translations.",
+   "url": "https://ru.kabar.kg/news/v-keminskom-rajone-vyyavili-narusheniya-pri-dobyche-peschano-gravijnoj-smesi/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "фактическая площадь добычи составила около 4 гектаров",
+    "расположенной на расстоянии около 800 метров от места проведения работ",
+    "ширина русла реки на данном участке составляет около 200 метров",
+    "Глубина выемки в русле реки достигала 3–4 метров"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -987,9 +1041,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kabar",
+   "url": "https://ru.kabar.kg/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-4",
    "date": "2026-12-09",
