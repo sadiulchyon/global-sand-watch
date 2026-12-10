@@ -5,12 +5,16 @@ Usage: python3 -I tools/press/import_press.py REPO WORKDIR [--date YYYY-MM-DD]
 WORKDIR/press/*.json          candidate records written by research agents (schema in tools/press/brief.md)
 WORKDIR/press/reports/*.json  verify.py reports with the same file names; only records with status "ok" are imported
 
-For every country in tools/press/regions.py that has records, this writes or updates the archive, a collector
+Bangladesh candidates go to watches/bangladesh/ and candidates tagged with the mekong basin (or from Cambodia or Laos) to
+watches/mekong/: these two collections were copied in on 7 December 2026, are not in regions.py and keep their own id schemes
+(BSW- plus the first 16 hex digits of the SHA-256 of the URL; MSW- plus the next number). Only their archives and the watch's
+language list are changed.
+For every other country in tools/press/regions.py that has records, this writes or updates the archive, a collector
 config and a collection plan under watches/<id>/, and the watch and basin entries in public/watches.json.
 Existing records are never changed or renumbered; a URL already in a country's archive is skipped, and so is one listed
 in watches/<id>/removed.json (see remove.py), whose ids are not reused.
 """
-import sys, json, re, datetime, unicodedata, urllib.parse
+import sys, json, re, datetime, unicodedata, urllib.parse, hashlib
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import regions as R
@@ -26,6 +30,20 @@ LANG = {'bahasa indonesia': 'Indonesian', 'bahasa': 'Indonesian', 'bahasa malays
         'oriya': 'Odia', 'bangla': 'Bengali', 'sinhalese': 'Sinhala', 'mandarin': 'Chinese', 'mandarin chinese': 'Chinese', 'chinese (simplified)': 'Chinese', 'chinese (traditional)': 'Chinese',
         'simplified chinese': 'Chinese', 'traditional chinese': 'Chinese', 'tagalog': 'Filipino', 'português': 'Portuguese', 'español': 'Spanish', 'italiano': 'Italian', 'français': 'French', 'tiếng việt': 'Vietnamese'}
 problems = []
+# Collections not in regions.py (see the docstring).
+SPECIAL = {
+    'bangladesh': dict(name='Bangladesh', label='Bangladesh', prefix='BSW', basins=['gbm', 'se-bangladesh-hill-rivers'], national='gbm', admin=[], adminLabel='division',
+                       remap={}, ids='sha256', lang={'Bengali': 'Bangla'}, countries={'Bangladesh': 'Bangladesh'}),
+    'mekong': dict(name='Mekong', label='Mekong', prefix='MSW', basins=['mekong'], national='mekong', admin=[], adminLabel='province', remap={}, ids='seq', lang={},
+                   countries={'Lao PDR': 'Lao PDR', 'Laos': 'Lao PDR', 'Cambodia': 'Cambodia', 'Thailand': 'Thailand', 'Viet Nam': 'Viet Nam', 'Vietnam': 'Viet Nam',
+                              'China': 'China', 'Myanmar': 'Myanmar'}),
+}
+def target(c):
+    country = clean(c.get('country'))
+    if country == 'Bangladesh': return 'bangladesh'
+    if 'mekong' in (c.get('basins') or []) or country in ('Cambodia', 'Laos', 'Lao PDR'):
+        return 'mekong' if country in SPECIAL['mekong']['countries'] else None
+    return R.BY_COUNTRY.get(country)
 
 def clean(s): return re.sub(r'\s+', ' ', str(s or '')).strip()
 def canon(u):
@@ -71,7 +89,7 @@ for f in sorted((work / 'press').glob('*.json')):
         url = clean(c.get('url'))
         st = status.get(c.get('url'))
         if st != 'ok': problems.append(('unverified', f.name, url[:100], st)); continue
-        key = R.BY_COUNTRY.get(clean(c.get('country')))
+        key = target(c)
         if not key: problems.append(('unknown-country', f.name, url[:100], c.get('country'))); continue
         if any(h in url for h in BAD_HOSTS) or any(h in clean(c.get('evidenceUrl')) for h in BAD_HOSTS): problems.append(('mirror-host', f.name, url[:100], '')); continue
         if c.get('url') in confirmed: c = {**c, 'dateConfirmed': confirmed[c['url']]}
@@ -82,16 +100,18 @@ reg_basins = {b['id']: b for b in reg['basins']}
 added_total = 0
 
 for key, cands in by_region.items():
-    cfg = R.REGIONS[key]
+    cfg = SPECIAL.get(key) or R.REGIONS[key]
     wdir = repo / 'watches' / key; wdir.mkdir(parents=True, exist_ok=True)
     arc_path = wdir / 'archive.json'
     arc = json.loads(arc_path.read_text()) if arc_path.exists() else {'schemaVersion': 1, 'updated': TODAY, 'watch': key, 'records': [], 'sources': [], 'runs': []}
-    for r in arc['records']: r['rivers'] = river_names(r['rivers'])
+    if key not in SPECIAL:     # the copied collections keep their records exactly as copied
+        for r in arc['records']: r['rivers'] = river_names(r['rivers'])
     seen = {canon(r['url']) for r in arc['records']}
     titles = {(clean(r['titleEn']).lower(), r['date']) for r in arc['records']}
     removed = json.loads((wdir / 'removed.json').read_text()) if (wdir / 'removed.json').exists() else []
     gone = {canon(x['url']) for x in removed}
-    n = max([0] + [int(r['id'].split('-')[-1]) for r in arc['records'] + removed])
+    n = max([0] + [int(r['id'].split('-')[-1]) for r in arc['records'] + removed if re.match(r'^[A-Z]+-\d+$', r['id'])])
+    taken = {r['id'] for r in arc['records'] + removed}
     admin_ok = {a.lower(): a for a in cfg['admin']}
     new = []
     for fname, c in cands:
@@ -126,17 +146,24 @@ for key, cands in by_region.items():
         if bad: notes.append(f"Unrecognised {cfg['adminLabel']} names omitted: {', '.join(bad)}.")
         language = clean(c.get('language')) or 'English'
         language = LANG.get(language.lower(), language)
+        language = cfg.get('lang', {}).get(language, language)
         limitations = clean(c.get('limitations'))
         if language != 'English' and 'translation' not in limitations.lower(): notes.append('English headline and summary are machine-assisted translations.')
         cat = clean(c.get('category')).split('|')[0].strip()
         ev = clean(c.get('evidenceUrl'))
-        n += 1
+        if cfg.get('ids') == 'sha256':
+            rid = f"{cfg['prefix']}-{hashlib.sha256(url.encode()).hexdigest()[:16]}"
+            if rid in taken: problems.append(('id-taken', fname, url[:100], rid)); continue
+        else:
+            n += 1; rid = f"{cfg['prefix']}-{n:03d}"
+        taken.add(rid)
+        countries = [cfg['countries'][clean(c.get('country'))]] if 'countries' in cfg else [cfg['name']]
         rec = {
-            'id': f"{cfg['prefix']}-{n:03d}", 'title': orig, 'titleEn': title, 'publisher': clean(c.get('publisher')), 'authors': clean(c.get('authors')) or 'Not stated',
+            'id': rid, 'title': orig, 'titleEn': title, 'publisher': clean(c.get('publisher')), 'authors': clean(c.get('authors')) or 'Not stated',
             'category': cat if cat in CATEGORIES else 'News',
             'date': date, 'dateKind': (clean(c.get('dateKind')) or 'Published') if date else 'Publication date unverified',
             'dateEvidence': f"Source page: {clean(c.get('dateQuote'))}{date_note}" if date else 'No publication date found on the source page',
-            'studyPeriod': 'Not specified', 'language': language, 'countries': [cfg['name']], 'basins': bs, 'counties': list(dict.fromkeys(admin)),
+            'studyPeriod': 'Not specified', 'language': language, 'countries': countries, 'basins': bs, 'counties': list(dict.fromkeys(admin)),
             'location': clean(c.get('location')), 'rivers': river_names(c.get('rivers')),
             'materials': [clean(x) for x in c.get('materials') or ['Sand'] if clean(x)] or ['Sand'], 'topics': [clean(t) for t in c.get('topics') or [] if clean(t)][:6],
             'summary': summary, 'hasLocalSummary': False, 'limitations': ' '.join([limitations] + notes).strip(),
@@ -154,13 +181,18 @@ for key, cands in by_region.items():
         arc['runs'].insert(0, {'id': f"seed-{TODAY}-{len(arc['runs']) + 1}", 'date': TODAY, 'kind': 'Seed collection', 'added': len(new),
                                'note': f"{len(new)} records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."})
     known = {s['name'] for s in arc['sources']}
-    for r in arc['records']:
+    for r in (new if key in SPECIAL else arc['records']):
         if r['publisher'] and r['publisher'] not in known:
             p = urllib.parse.urlsplit(r['url']); known.add(r['publisher'])
             arc['sources'].append({'name': r['publisher'], 'url': f'{p.scheme}://{p.netloc}/', 'kind': r['category'], 'languages': [r['language']], 'status': 'Page read',
                                    'note': 'Selected pages read during the seed collection; source-wide coverage has not been measured.'})
     arc_path.write_text(json.dumps(arc, ensure_ascii=False, indent=1) + '\n')
     added_total += len(new)
+    if key in SPECIAL:
+        w = next(w for w in reg['watches'] if w['id'] == key)
+        w['languages'] = sorted(set(w['languages']) | {r['language'] for r in arc['records']}, key=lambda x: (x != 'English', x))
+        print(f"{key}: +{len(new)} records, {len(arc['records'])} in archive")
+        continue
 
     # ---- registry: basins ----
     used = list(dict.fromkeys([b for r in arc['records'] for b in r['basins']] + [cfg['national']]))
