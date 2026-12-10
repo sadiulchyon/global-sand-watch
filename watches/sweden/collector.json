@@ -5,6 +5,10 @@
   "label": "Sweden",
   "basins": [
     {
+      "id": "north-sea",
+      "name": "North Sea and neighbouring seas: marine aggregates"
+    },
+    {
       "id": "se-baltic",
       "name": "Sweden: Baltic Sea coast"
     },
@@ -14,12 +18,15 @@
     }
   ],
   "counties": [
+    "Skåne",
     "Skåne County"
   ],
   "adminLabel": "county",
   "rivers": [
     "Baltic Sea",
-    "Hanö Bay"
+    "Hanö Bay",
+    "Skälderviken",
+    "Öresund"
   ],
   "categories": [
     "News",
@@ -38,6 +45,7 @@
     "marin sandutvinning"
   ],
   "focusedSearches": [
+    "North Sea and neighbouring seas: marine aggregates sand mining",
     "Sweden: Baltic Sea coast sand mining",
     "Sweden: inland waters and other waters sand mining"
   ],

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "comoros",
  "records": [
   {
@@ -94,6 +94,53 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "COM-003",
+   "title": "Bangacharini en péril : La plus grande mangrove des Comores rongée par l’extraction de sable",
+   "titleEn": "Bangacharini in danger: the largest mangrove in the Comoros eaten away by sand extraction",
+   "publisher": "La Gazette des Comores / HZK-Presse",
+   "authors": "Riwad",
+   "category": "News",
+   "date": "2026-04-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 02/04/2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Comoros"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Mohéli"
+   ],
+   "location": "Nioumachoi, Bangacharini mangrove",
+   "rivers": [
+    "Bangacharini mangrove coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "mangrove damage",
+    "municipal authorisation",
+    "protected area",
+    "community concern"
+   ],
+   "summary": "La Gazette des Comores reports that sand extraction is threatening the Bangacharini mangrove at Nioumachoi on Mohéli, described as the largest in the country and covering 65 hectares. According to the paper, the extraction happens regularly with the approval of the town hall; repeated truck traffic and heavy removal destabilise the soil and expose mangrove roots. Residents speaking anonymously say trucks carry sand away continuously and that a municipal agent records loads on the beach every day. The director of Mohéli National Park has tried awareness work and talks with local authorities and operators without visible results, and residents call for strict control or a ban.",
+   "hasLocalSummary": false,
+   "limitations": "Based on anonymous residents and the newspaper's own account; the town hall's view is not given and no volumes are stated. The date is shown as 02/04/2026 and read as 2 April 2026 (day/month order). English headline and summary are machine-assisted translations.",
+   "url": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/bangacharini-en-p%C3%A9ril-la-plus-grande-mangrove-des-comores-rong%C3%A9e-par-l%E2%80%99extraction-de-sable-.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "véritable poumon écologique couvrant 65 hectares"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -116,9 +163,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "La Gazette des Comores / HZK-Presse",
+   "url": "https://lagazettedescomores.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "gabon",
  "records": [
   {
@@ -479,6 +479,102 @@
     "acquise pour un montant d’environ 300 millions FCFA"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GAB-011",
+   "title": "Kougouleu : raréfaction de l’eau de la rivière devenue impropre à la consommation",
+   "titleEn": "Kougouleu: river water grows scarce and unfit to drink",
+   "publisher": "Gabonactu",
+   "authors": "Sydney Ivembi",
+   "category": "News",
+   "date": "2026-09-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7 septembre 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Gabon"
+   ],
+   "basins": [
+    "ga-coast"
+   ],
+   "counties": [
+    "Estuaire"
+   ],
+   "location": "Kougouleu village, Komo-Kango department",
+   "rivers": [
+    "Kougouleu"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "water quality",
+    "community grievance",
+    "environmental impact assessment",
+    "company operations"
+   ],
+   "summary": "Gabonactu reports that residents of Kougouleu, a village about 60 km from Libreville in Estuaire province, say their river has nearly dried up and turned muddy since an economic operator began a sand extraction project there. The village chief says the water can no longer be used even for washing dishes, crops can no longer be watered, and people now depend on an unreliable village pump. Residents say a public consultation was held before the company arrived but they never saw the conclusions of the environmental impact study. They say they do not oppose development but want concrete measures to secure clean and sufficient water.",
+   "hasLocalSummary": false,
+   "limitations": "Based on statements by the village chief and residents; the company is not named and its response is not reported. Basin tag is the national one; the river is a small Estuaire stream. English headline and summary are machine-assisted translations.",
+   "url": "https://gabonactu.com/blog/2026/09/07/kougouleu-rarefaction-de-leau-de-la-riviere-devenue-impropre-a-la-consommation/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "(60 km de Libreville)"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "GAB-012",
+   "title": "’Système D’’ : Pour les jeunes de Mouila Mangondo, la rentrée se prépare sur les bords de la Ngounié",
+   "titleEn": "\"Système D\": for the young people of Mouila Mangondo, the school year is prepared on the banks of the Ngounié",
+   "publisher": "Gabonactu",
+   "authors": "Elliott Ana Merveille",
+   "category": "News",
+   "date": "2024-07-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20 juillet 2024",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Gabon"
+   ],
+   "basins": [
+    "ga-coast"
+   ],
+   "counties": [
+    "Ngounié"
+   ],
+   "location": "Mouila (Mangondo)",
+   "rivers": [
+    "Ngounié"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "artisanal extraction",
+    "student labour",
+    "livelihoods",
+    "prices"
+   ],
+   "summary": "Gabonactu describes school pupils and students in Mouila who spend the holidays diving for sand in the Ngounié river with canoes, shovels and buckets from dawn to late afternoon, working mostly in the dry season when the water is shallower. A truckload sells for 25.000 to 40. 000 CFA francs depending on quantity, with coarse sand taken mid-river and finer sand near the banks. An 18-year-old says he returns to Libreville with at least 300. 000 CFA francs at the end of the holidays. Food and drink sellers have set up beside the sites, and a municipal agent says sand dug by young people has largely built the town and calls for support for the activity.",
+   "hasLocalSummary": false,
+   "limitations": "Feature based on interviews with young extractors and a municipal agent; no information on permits or river impacts. English headline and summary are machine-assisted translations.",
+   "url": "https://gabonactu.com/blog/2024/07/20/systeme-d-pour-les-jeunes-de-mouila-mangondo-la-rentree-se-prepare-sur-les-bords-de-la-ngounie/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Le coût du camion, selon les quantités, est de 25.000, 35. 000 et 40. 000 Francs CFA",
+    "avec moins de 300. 000 Francs CFA à la fin des vacances",
+    "comme Melchior, à peine 18 ans"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -514,6 +610,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

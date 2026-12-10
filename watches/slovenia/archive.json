@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "slovenia",
  "records": [
   {
@@ -134,6 +134,107 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "SVN-004",
+   "title": "Žalostne podobe popoplavnega urejanja rek: \"Dobivamo na stotine klicev ljudi\"",
+   "titleEn": "Sad images of post-flood river works: 'We get hundreds of calls from people'",
+   "publisher": "N1 Slovenija",
+   "authors": "Sarah Neubauer",
+   "category": "News",
+   "date": "2024-04-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 08. apr 2024. 10:01",
+   "studyPeriod": "Not specified",
+   "language": "Slovenian",
+   "countries": [
+    "Slovenia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Savinja"
+   ],
+   "location": "Upper Savinja valley; Arja vas business zone (Žalec); Radmirje",
+   "rivers": [
+    "Savinja"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "post-flood works",
+    "gravel removal",
+    "private use of river gravel",
+    "inspection complaint"
+   ],
+   "summary": "Reporting on emergency river works after the previous August floods, N1 describes huge heaps of gravel being dug from riverbeds and trucked away. The water directorate said most material removed from the Savinja was used to repair water infrastructure and the rest was stored, but it was unaware of builders apparently taking Savinja gravel for their own needs. The Žalec municipality reported two companies to inspectors after, according to the mayor, more than 100 thousand cubic metres of gravel was brought into the Arja vas business zone; one company's director said only six thousand cubic metres had been deposited, for its own building. The directorate said the gravel does not belong to the builder. Experts warned that deepened channels speed flows and raise flood peaks downstream.",
+   "hasLocalSummary": false,
+   "limitations": "Volumes are the mayor's and the company director's competing statements; the inspection outcome is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://n1info.si/novice/slovenija/zalostne-podobe-popoplavnega-urejanja-rek-dobivamo-na-stotine-klicev-ljudi/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "v cono navozili več kot 100.000 kubičnih metrov proda",
+    "je bilo poškodovanih kar 4.000 kilometrov vodotokov"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SVN-005",
+   "title": "Gramoznica, iz katere se skuša izkopati večmilijonsko državno nadomestilo",
+   "titleEn": "The gravel pit from which a multi-million state compensation payment is being sought",
+   "publisher": "RTV SLO (MMC)",
+   "authors": "Miha Zavrtanik",
+   "category": "News",
+   "date": "2019-02-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22. februar 2019 ob 6.32",
+   "studyPeriod": "Not specified",
+   "language": "Slovenian",
+   "countries": [
+    "Slovenia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Lower Sava"
+   ],
+   "location": "Stari Grad gravel pit, Krško municipality; Brežice hydropower plant area",
+   "rivers": [
+    "Sava"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "gravel concession",
+    "state compensation",
+    "hydropower infrastructure",
+    "public spending"
+   ],
+   "summary": "RTV SLO investigated a proposed state purchase of land at the Stari Grad gravel pit in Krško, near the Brežice hydropower plant on the lower Sava. In 2017 the state infrastructure company Infra, relying on a court-appointed valuer, proposed paying more than 3 million euros: 430 thousand euros to the landowner and two point six million euros in compensation to a construction company holding the mining right to extract sand and gravel there. The valuation counted all minerals the company expected to extract until 2033, although its concession was due to expire on 3 February 2019 and had been granted to excavate replacement habitats for the plant. The environment ministry rejected the first proposal, but a revised attempt was emerging.",
+   "hasLocalSummary": false,
+   "limitations": "Concerns a floodplain gravel pit and compensation dispute rather than in-channel extraction; RTV SLO later published a counter-statement from the parties. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rtvslo.si/gospodarstvo/gramoznica-iz-katere-se-skusa-izkopati-vecmilijonsko-drzavno-nadomestilo/480418",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Slovenijo lahko stal 3 milijone evrov",
+    "Odkupnino v višini 430 tisoč evrov",
+    "nadomestilo za škodo v višini 2,6 milijona evrov",
+    "ki bi jo družba Kostak predvidoma izčrpala do leta 2033",
+    "koncesija, ki bi se Kostaku iztekla 3. februarja 2019",
+    "okoli HE Brežice, se je zgodil že v letu 2017"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -156,9 +257,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "N1 Slovenija",
+   "url": "https://n1info.si/",
+   "kind": "News",
+   "languages": [
+    "Slovenian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RTV SLO (MMC)",
+   "url": "https://www.rtvslo.si/",
+   "kind": "News",
+   "languages": [
+    "Slovenian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

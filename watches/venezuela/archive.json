@@ -1,0 +1,79 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-09",
+ "watch": "venezuela",
+ "records": [
+  {
+   "id": "VEN-001",
+   "title": "#EdiciónAniversaria:Crisis ambiental amenaza los cuerpos de agua de Miranda",
+   "titleEn": "Anniversary edition: Environmental crisis threatens Miranda's water bodies",
+   "publisher": "Diario La Voz",
+   "authors": "Luís Guillermo Valera",
+   "category": "Context",
+   "date": "2014-07-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 04/07/2014",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Venezuela"
+   ],
+   "basins": [
+    "ve-rivers"
+   ],
+   "counties": [
+    "Miranda"
+   ],
+   "location": "Valles del Tuy and Barlovento; Paparo at the mouth of the Tuy",
+   "rivers": [
+    "Tuy River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "sand pits (areneras)",
+    "river dredging",
+    "farmland loss",
+    "housing programme demand",
+    "official tolerance"
+   ],
+   "summary": "A Diario La Voz feature reports that peasant groups have complained since 2009 to various authorities about companies dredging gravel and sand deposits from the Tuy River and other Miranda rivers. According to the Ezequiel Zamora peasant council, the dredging has raised flooding, eroded and depleted soils, harmed groundwater and damaged about 20 hectares of farmland. Environmental adviser Herman Papaterra warns the sand pits could cause floods that damage roads and bridges, and alleges that authorities tolerate the activity because the sand goes to the government's Misión Vivienda housing programme. He estimates the damage to the Tuy and the Miranda coast would take at least 10 years to recover. The piece also covers sewage and solid waste.",
+   "hasLocalSummary": false,
+   "limitations": "Claims come from a peasant council and one environmental adviser; no response from the companies or the environment ministry is given, and much of the feature is about sewage and garbage. English headline and summary are machine-assisted translations.",
+   "url": "https://diariolavoz.net/2014/07/04/edicionaniversariacrisis-ambiental-amenaza-los-cuerpos-de-agua-de-miranda/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Desde el año 2009 se ha venido denunciando, ante distintos entes",
+    "cerca de 20 hectáreas de tierra destinada a la agricultura",
+    "tardaran al menos 10 años en recuperarse"
+   ],
+   "siteType": "river"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Diario La Voz",
+   "url": "https://diariolavoz.net/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-09-1",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

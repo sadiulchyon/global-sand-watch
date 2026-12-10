@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "guyana",
  "records": [
   {
@@ -314,6 +314,61 @@
     "payments must be made by the 14th day of the next month"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "GUY-008",
+   "title": "Puran Brothers to invest $300M to join sand, loam mining in Essequibo",
+   "titleEn": "Puran Brothers to invest $300M to join sand, loam mining in Essequibo",
+   "publisher": "Kaieteur News",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-08-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Aug 14, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Guyana"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Essequibo Islands-West Demerara"
+   ],
+   "location": "Ampa Bay, right bank of the Essequibo River; Parika",
+   "rivers": [
+    "Essequibo River"
+   ],
+   "materials": [
+    "Sand",
+    "Loam"
+   ],
+   "topics": [
+    "new sand mine proposal",
+    "EPA project summary",
+    "barge transport",
+    "construction boom",
+    "oil and gas demand"
+   ],
+   "summary": "A waste-disposal company submitted a project summary to Guyana's Environmental Protection Agency to mine sand and loam on about 500 acres on the right bank of the Essequibo River at Ampa Bay, Kaieteur News reports. The summary proposes extracting about 30,000 cubic yards of sand and 10,000 cubic yards of loam a month, carried by a 1,200-cubic-yard barge to the Parika outfall, over an estimated 45 to 50 years, employing about 30 people. Buyers would include the state housing authority, private builders and oil and gas contractors. The paper links the project to construction growth, which the finance minister put at 29.8 percent over 2020.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the company's project summary before EPA approval; environmental effects on the river are not discussed and the headline's $300M figure is not explained in the text.",
+   "url": "https://kaieteurnewsonline.com/2022/08/14/puran-brothers-to-invest-300m-to-join-sand-loam-mining-in-essequibo/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "The area, Kaieteur News understands, consists of approximately 500 acres.",
+    "about 30,000 cubic yards (CYD) of sand will be extracted from the site on a monthly basis",
+    "10,000 CYD of loam will be mined during the same period",
+    "using a 1,200 CYD capacity barge",
+    "likely to be conducted over a 45 to 50 years time span",
+    "It is estimated that about 30 employees will be hired",
+    "the construction sector grew by 29.8 percent when compared with 2020"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -329,6 +384,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

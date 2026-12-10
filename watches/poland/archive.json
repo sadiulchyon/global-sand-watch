@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "poland",
  "records": [
   {
@@ -431,6 +431,252 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "POL-010",
+   "title": "Hydrolog: kopalnie piasku obniżają koryto Wisły, potrzeba działań \"na wczoraj\"",
+   "titleEn": "Hydrologist: sand mines are lowering the Vistula's bed and action is needed 'yesterday'",
+   "publisher": "TVN Warszawa (TVN24)",
+   "authors": "Not stated (PAP material)",
+   "category": "News",
+   "date": "2025-08-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25.08.2025, 21:47",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "vistula"
+   ],
+   "counties": [
+    "Masovian"
+   ],
+   "location": "Warsaw; Warszawa-Bulwary gauge; Siekierki combined heat and power plant",
+   "rivers": [
+    "Vistula"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "riverbed incision",
+    "low water",
+    "infrastructure",
+    "environmental permits"
+   ],
+   "summary": "As the Vistula in Warsaw fell to a record low at the Bulwary gauge, hydrologist Piotr Bednarek of the Jagiellonian University and the Wolne Rzeki foundation told the outlet that sand mines operating upstream of the city trap the sediment carried by the river, and that together with channel regulation this causes the bed to deepen steadily. He linked the Siekierki power plant's difficulty drawing cooling water to the mines, citing a newspaper report that its intake channel held water for only 10 days in 2024. He said the city was deciding whether the mines would receive environmental consent to keep operating, and called for an end to river regulation and dredging.",
+   "hasLocalSummary": false,
+   "limitations": "Claims about the mines' effect are the hydrologist's assessment; no mine operator or authority responds. English headline and summary are machine-assisted translations.",
+   "url": "https://tvn24.pl/tvnwarszawa/wawer/warszawa-niski-poziom-wody-w-wisle-ekspert-o-przyczynach-st8615731",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "w 2024 roku był wypełniony wodą przez 10 dni"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "POL-011",
+   "title": "Nielegalny pobór żwiru z koryt rzek",
+   "titleEn": "Illegal gravel taking from riverbeds",
+   "publisher": "Państwowe Gospodarstwo Wodne Wody Polskie, RZGW Kraków",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2019-11-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Utworzono: 27 listopad 2019",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "vistula"
+   ],
+   "counties": [
+    "Lesser Poland"
+   ],
+   "location": "Nowy Sącz catchment management area",
+   "rivers": [
+    "Dunajec",
+    "Białka",
+    "Biała Tarnowska",
+    "Biały Dunajec",
+    "Kamienica Zabrzeska",
+    "Łososina"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "illegal gravel extraction",
+    "theft",
+    "police reports",
+    "water-law permits"
+   ],
+   "summary": "Poland's state water authority said it was fighting illegal removal of gravel from riverbeds, above all from the Dunajec. Since the start of 2019 its Nowy Sącz catchment office had notified law enforcement 10 times of gravel thefts found on the Dunajec, Białka, Biała Tarnowska, Biały Dunajec, Kamienica Zabrzeska and Łososina. The authority stressed that taking gravel from riverbeds is a special use of water requiring a water-law permit, which in turn requires an analysis of the stream's hydrodynamic equilibrium. It called illegal taking a breach of the Water Law and plain theft that must be prosecuted, and said areas exposed to the practice are regularly inspected.",
+   "hasLocalSummary": false,
+   "limitations": "Agency statement; it gives no volumes, offenders or case outcomes. Original page now redirects to the national portal; read from an Internet Archive capture. English headline and summary are machine-assisted translations.",
+   "url": "https://krakow.wody.gov.pl/aktualnosci/976-nielegalny-pobor-zwiru-z-koryt-rzek",
+   "doi": "",
+   "evidenceUrl": "https://web.archive.org/web/20220810212547/https://krakow.wody.gov.pl/aktualnosci/976-nielegalny-pobor-zwiru-z-koryt-rzek",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Od początku roku 2019 na obszarze Zarządu Zlewni w Nowym Sączy",
+    "zawiadamiały organy ścigania 10 razy o kradzieżach żwiru"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "POL-012",
+   "title": "Nielegalny pobór żwiru z koryta rzeki Soły",
+   "titleEn": "Illegal gravel taking from the bed of the Soła river",
+   "publisher": "Państwowe Gospodarstwo Wodne Wody Polskie, RZGW Kraków",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-02-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Utworzono: 26 luty 2021",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "vistula"
+   ],
+   "counties": [
+    "Silesian"
+   ],
+   "location": "Węgierska Górka (Żywiec area); Grzegorzków stream",
+   "rivers": [
+    "Soła",
+    "Grzegorzków"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "illegal gravel extraction",
+    "bank damage",
+    "inspection",
+    "police report"
+   ],
+   "summary": "Poland's state water authority reported that an inspection by its Żywiec water supervision staff on 22-24 February found numerous irregularities during construction of a pedestrian and cycle path in Węgierska Górka. Inspectors recorded illegal removal of gravel from the bed of the Soła, damage to the river's left bank where an access ramp into the channel had been made, and damage to stone revetment. They also found the Grzegorzków stream and two unnamed watercourses had been piped without permits, with damage to the stream's banks. The authority said it reported the matter to the police and to the regional environmental protection directorate.",
+   "hasLocalSummary": false,
+   "limitations": "Short agency notice; volumes, the contractor and any outcome are not given. Original page now redirects; read from an Internet Archive capture. English headline and summary are machine-assisted translations.",
+   "url": "https://krakow.wody.gov.pl/aktualnosci/1660-nielegalny-pobor-zwiru-z-koryta-rzeki-soly",
+   "doi": "",
+   "evidenceUrl": "https://web.archive.org/web/20210415230553/https://krakow.wody.gov.pl/aktualnosci/1660-nielegalny-pobor-zwiru-z-koryta-rzeki-soly",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "W trakcie kontroli w dniach 22 – 24 luty pracownicy Nadzoru Wodnego w Żywcu"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "POL-013",
+   "title": "Wywożą żwir z rzek, sprawę bada prokuratura. \"Okolica przypomina już krajobraz księżycowy\"",
+   "titleEn": "Gravel hauled from rivers, prosecutors investigate: 'the area looks like a lunar landscape'",
+   "publisher": "TVN24",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2015-07-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17.07.2015, 08:05",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "vistula"
+   ],
+   "counties": [
+    "Lesser Poland"
+   ],
+   "location": "Limanowa area: Tymbark, Słopnice, Zamieście",
+   "rivers": [
+    "Łososina",
+    "Słopniczanka"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "prosecutor investigation",
+    "post-flood gravel removal",
+    "permits",
+    "anglers' complaint"
+   ],
+   "summary": "Prosecutors in Limanowa opened proceedings into whether the head of the local water supervision office failed in his duties by issuing permits to haul gravel from rivers and streams after the previous year's flood, the broadcaster reports. Anglers who notified prosecutors said gravel continued to be removed long after flood damage was repaired, that heavy machinery in the channels was devastating fish habitat and leaving a 'lunar landscape', and suspected private firms were selling the gravel at a large profit; a small van load costs about 250 zł, according to the regional anglers' association. The water office said municipalities had permits to take aggregate for road repairs. The case concerns several localities and streams including the Łososina.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations by anglers at the start of an investigation; no outcome is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://tvn24.pl/krakow/wywoza-zwir-z-rzek-sprawe-bada-prokuratura-okolica-przypomina-juz-krajobraz-ksiezycowy-ra560641-ls3306961",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "kosztuje około 250 zł"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "POL-014",
+   "title": "Białka Tatrzańska. Do pięciu lat więzienia za kradzież kamieni z rzeki",
+   "titleEn": "Białka Tatrzańska: up to five years in prison for stealing stones from the river",
+   "publisher": "TVN24",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-07-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16.07.2019, 14:16",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "vistula"
+   ],
+   "counties": [
+    "Lesser Poland"
+   ],
+   "location": "Groń, Bukowina Tatrzańska area",
+   "rivers": [
+    "Białka"
+   ],
+   "materials": [
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "theft",
+    "police investigation",
+    "mountain river",
+    "Water Law"
+   ],
+   "summary": "Police in Bukowina Tatrzańska investigated a man suspected of removing stones from the bed of the Białka river, a mountain river from whose channel extraction of aggregate is banned under water protection law. Officers found a tractor with a trailer holding seven cubic metres of stone and gravel at his home, another 10 cubic metres of stones already unloaded on the property, and stone-extraction machinery in the riverbed. Police said such actions cause irreversible damage to the aquatic environment and riverbanks. The national water management authority was assessing the environmental loss, including the value of the stones and gravel taken, before charges, most likely of theft punishable by up to five years, were decided.",
+   "hasLocalSummary": false,
+   "limitations": "Police statements at the investigation stage; no charges had been filed. Material is mostly cobbles and stone with some gravel. English headline and summary are machine-assisted translations.",
+   "url": "https://tvn24.pl/krakow/bialka-tatrzanska-do-pieciu-lat-wiezienia-za-kradziez-kamieni-z-rzeki-ra953258-ls2285728",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "kolejne 10 metrów sześciennych kamieni już rozładowanych na posesji"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -513,9 +759,46 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TVN Warszawa (TVN24)",
+   "url": "https://tvn24.pl/",
+   "kind": "News",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Państwowe Gospodarstwo Wodne Wody Polskie, RZGW Kraków",
+   "url": "https://krakow.wody.gov.pl/",
+   "kind": "Official",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TVN24",
+   "url": "https://tvn24.pl/",
+   "kind": "News",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 5,
+   "note": "5 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

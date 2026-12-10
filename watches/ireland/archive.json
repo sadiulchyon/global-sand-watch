@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "ireland",
  "records": [
   {
@@ -46,6 +46,58 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "IRL-002",
+   "title": "Farmer fined over removal of gravel from River Nore",
+   "titleEn": "Farmer fined over removal of gravel from River Nore",
+   "publisher": "RTÉ News",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-05-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Wednesday, 24 May 2023 11:45",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ireland"
+   ],
+   "basins": [
+    "ie-rivers"
+   ],
+   "counties": [
+    "Laois"
+   ],
+   "location": "Delour River near Mountrath, Co Laois",
+   "rivers": [
+    "Delour",
+    "Nore"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "prosecution",
+    "fisheries law",
+    "spawning beds",
+    "farm works"
+   ],
+   "summary": "A Co Laois farmer was found guilty of two breaches of fisheries legislation after destructive gravel removal on an 80m stretch of the Delour River, a Nore tributary near Mountrath, Inland Fisheries Ireland said. The works, on 30 September 2022, damaged spawning beds and disturbed spawn or fry. The farmer pleaded guilty at Portlaoise District Court on 21 April and was fined €4,000 plus €1,500 costs under Section 173 of the Fisheries (Consolidation) Act 1959. An IFI director called it a serious crime against the environment that threatens trout and salmon in the wider Nore catchment, and urged landowners to seek advice before working near watercourses.",
+   "hasLocalSummary": false,
+   "limitations": "Small-scale on-farm gravel removal rather than commercial extraction; the farmer is not named in the article.",
+   "url": "https://www.rte.ie/news/leinster/2023/0524/1385378-river-nore/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "gravel removal works carried out on an 80m stretch of the Delour River",
+    "the incident took place on 30 September 2022",
+    "pleaded guilty to the offences at Portlaoise District Court on 21 April",
+    "was fined €4,000 and ordered to pay a further €1,500",
+    "Section 173 of the Fisheries (Consolidation) Act 1959"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -58,9 +110,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RTÉ News",
+   "url": "https://www.rte.ie/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

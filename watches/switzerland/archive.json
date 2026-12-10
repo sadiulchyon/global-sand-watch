@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "switzerland",
  "records": [
   {
@@ -265,6 +265,55 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "CHE-007",
+   "title": "Ostschweiz - Ein regionaler Bauunternehmer darf am Gäsi Kies abbauen",
+   "titleEn": "Eastern Switzerland: a regional builder may extract gravel at Gäsi",
+   "publisher": "SRF (Regionaljournal Ostschweiz und Graubünden)",
+   "authors": "brem",
+   "category": "News",
+   "date": "2014-09-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10.09.2014, 07:51",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Switzerland"
+   ],
+   "basins": [
+    "nw-europe"
+   ],
+   "counties": [
+    "Glarus",
+    "St. Gallen"
+   ],
+   "location": "Gäsi, Escherkanal delta at Lake Walen (Walensee)",
+   "rivers": [
+    "Linth",
+    "Escherkanal"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "gravel concession",
+    "bedload management",
+    "delta protection"
+   ],
+   "summary": "SRF reports that gravel is regularly taken from the bed of the Linth canal to reduce bedload, and that the Linth Commission has awarded a new concession for extraction at Gäsi to a regional construction firm after a public tender in spring 2014. When the Linth works passed from the federal government to the cantons ten years earlier, transitional rules moved the extraction point from the Escherkanal delta at Lake Walen to about 100 metres upstream, so that the delta could be left to develop naturally. Construction of the new extraction site was finished and the old installations, fences and floating dredgers had been removed.",
+   "hasLocalSummary": false,
+   "limitations": "Short regional news item based on a commission statement; volumes and concession terms are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.srf.ch/news/ostschweiz-ein-regionaler-bauunternehmer-darf-am-gaesi-kies-abbauen",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "sondern rund 100 Meter flussaufwärts",
+    "im Frühling 2014 öffentlich ausgeschrieben wurde"
+   ],
+   "siteType": "delta"
   }
  ],
  "sources": [
@@ -307,9 +356,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "SRF (Regionaljournal Ostschweiz und Graubünden)",
+   "url": "https://www.srf.ch/",
+   "kind": "News",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

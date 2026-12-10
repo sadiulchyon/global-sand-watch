@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "kosovo",
  "records": [
   {
@@ -482,6 +482,53 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "XKX-011",
+   "title": "Prokuroria Themelore në Gjakovë, sekuestron mjetet me të cilat është Degraduar dhe Shkatërruar Mjedisi",
+   "titleEn": "Gjakova Basic Prosecution seizes equipment used to degrade the environment along the White Drin",
+   "publisher": "Indeksonline",
+   "authors": "k.v",
+   "category": "News",
+   "date": "2024-05-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: E Premte, 17 Maj 2024",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Kosovo"
+   ],
+   "basins": [
+    "xk-rivers"
+   ],
+   "counties": [
+    "Rahovec"
+   ],
+   "location": "Several villages of Rahovec municipality",
+   "rivers": [
+    "White Drin"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "prosecution",
+    "seizure of machinery",
+    "illegal gravel extraction",
+    "environmental crime"
+   ],
+   "summary": "The Basic Prosecution in Gjakova announced that an inspection by the Ministry of Environment and Spatial Planning together with Kosovo Police found environmental degradation in several villages of Rahovec municipality caused by illegal gravel extraction along the bed of the White Drin. The prosecutor coordinating environmental crime investigations opened a case for pollution, degradation or destruction of the environment under article 338 of the Criminal Code and ordered the seizure of a transport truck and an excavator used in the offence. Police were working to identify and arrest the perpetrators, and the prosecution called on citizens to help combat such illegal activities.",
+   "hasLocalSummary": false,
+   "limitations": "Prosecution press statement at the start of a case; no suspects are named and the outcome is not reported. A record already held reports a seizure of trucks and excavators in Rahovec three days later, which may be a related action. English headline and summary are machine-assisted translations.",
+   "url": "https://indeksonline.net/prokuroria-themelore-ne-gjakove-sekuestron-mjetet-me-te-cilat-eshte-degraduar-dhe-shkaterruar-mjedisi/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "nga neni 338 i KPRK-së"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -564,9 +611,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Indeksonline",
+   "url": "https://indeksonline.net/",
+   "kind": "News",
+   "languages": [
+    "Albanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-4",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-3",
    "date": "2026-12-08",

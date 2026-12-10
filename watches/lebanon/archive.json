@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "lebanon",
  "records": [
   {
@@ -189,6 +189,54 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "LBN-005",
+   "title": "مصلحة الليطاني: للتحفظ على نقل ستوكات البحص والرمل",
+   "titleEn": "Litani authority: hold back transport of gravel and sand stockpiles",
+   "publisher": "Al Modon",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-02-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: الخميس 2025/02/13",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Lebanon"
+   ],
+   "basins": [
+    "levant"
+   ],
+   "counties": [
+    "South Lebanon",
+    "Nabatieh"
+   ],
+   "location": "Lower Litani basin; Jabal al-Rihan and Aishiyeh",
+   "rivers": [
+    "Litani"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "sand pits",
+    "permit abuse",
+    "riverbed cleaning",
+    "quarry regulation",
+    "municipal oversight"
+   ],
+   "summary": "Lebanon's Litani River Authority sent several letters to the interior and municipalities minister about threats to the river, Al Modon reports. The authority warned that agricultural land-reclamation permits were being used to open sand pits and excavations, and proposed that the ministry withhold permits to transport the output. It asked that approvals to move gravel and sand stockpiles from pits halted or closed by administrative decision, especially in Jabal al-Rihan and Aishiyeh, be treated as breaches of the quarries decree and as cover for new extraction. It also asked municipalities in the lower basin to coordinate before any riverbed cleaning so the work does not end up benefiting sand contractors, and to protect the river banks.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the river authority's requests, not findings on specific violations or volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://www.almodon.com/economy/2025/02/13/%D9%85%D8%B5%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D8%B7%D8%A7%D9%86%D9%8A-%D9%84%D9%84%D8%AA%D8%AD%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D9%86%D9%82%D9%84-%D8%B3%D8%AA%D9%88%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%B5-%D9%88%D8%A7%D9%84%D8%B1%D9%85%D9%84",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -211,9 +259,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Al Modon",
+   "url": "https://www.almodon.com/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

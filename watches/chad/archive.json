@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "chad",
  "records": [
   {
@@ -238,6 +238,107 @@
     "une partie du site est actuellement exploitée pour l’extraction de remblai"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "TCD-006",
+   "title": "Tchad: Marie Thérèse sur la trace de son prédécesseur",
+   "titleEn": "Chad: Marie Thérèse follows in her predecessor's footsteps",
+   "publisher": "Alwihda Info",
+   "authors": "Abba fils",
+   "category": "Opinion",
+   "date": "2010-09-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 sept. 2010",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Chad"
+   ],
+   "basins": [
+    "td-rivers"
+   ],
+   "counties": [
+    "N'Djamena"
+   ],
+   "location": "N'Djamena, Sabangali quarry and 3rd arrondissement",
+   "rivers": [
+    "Chari"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand trucking",
+    "municipal regulation",
+    "quarry tax",
+    "alleged extortion",
+    "quarry closure"
+   ],
+   "summary": "A point-of-view piece in Alwihda gives the complaints of sand truck drivers in N'Djamena after the city hall agreed with transporters to bar sand tippers from the city centre. Drivers say no signs were put up and that agents of the 3rd arrondissement seized two trucks and charged 100.000 CFA francs without receipts, and a former driver says the same agents also collected 120.000 francs CFA as a quarry exploitation tax. Another driver recalls that municipal agents recently closed the Sabangali sand quarry and let work resume after negotiations, since when drivers pay 2000 francs CFA per trip. The author urges the mayor to involve those affected in decisions.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion piece built on drivers' accusations against municipal agents; the city hall's response is not given. The Sabangali quarry is on the Chari in N'Djamena (river named from context of the quarry, not in the text). English headline and summary are machine-assisted translations.",
+   "url": "https://www.alwihdainfo.com/tchad-marie-therese-sur-la-trace-de-son-predecesseur-a3610/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Ils nous ont fait payer 100.000 francs CFA avant de libérer ces bennes",
+    "nous ont fait payer 120.000 francs CFA pour la taxe",
+    "nous versons une somme de 2000 francs CFA par voyage",
+    "les agents de la mairie du 3 ème arrondissement ont arrêté deux bennes"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "TCD-007",
+   "title": "A la découverte des “pêcheurs de graviers” de Laï",
+   "titleEn": "Discovering the \"gravel fishermen\" of Laï",
+   "publisher": "Journal Le Pays (Chad)",
+   "authors": "Abgué Boukar Christophe",
+   "category": "News",
+   "date": "2024-01-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 janvier 2024",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Chad"
+   ],
+   "basins": [
+    "td-rivers"
+   ],
+   "counties": [
+    "Tandjilé"
+   ],
+   "location": "Laï, Yila neighbourhood",
+   "rivers": [
+    "Logone"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "artisanal extraction",
+    "livelihoods",
+    "prices",
+    "road construction",
+    "safety risks"
+   ],
+   "summary": "A reporter in Laï describes young men and former fishermen who dive to the bed of the Logone with small conical nets to collect gravel, letting the sand wash out, and ferry it ashore by canoe. One worker, who switched from fishing because fish have become scarce, says a team of four fills 5 to 6 canoe loads a day and needs about five days for a truckload. Once a truckload is gathered it is sold for 80 000 CFA francs to traders who supply builders, including the Chinese firm building the Djoumane-Laï road; local sites rely almost entirely on river gravel. The work exposes divers to hippos, and a teacher says some youths leave school and spend their earnings on alcohol.",
+   "hasLocalSummary": false,
+   "limitations": "Reportage based on a few workers and one teacher; no official data on volumes, licensing or river impacts. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lepaystchad.com/les-pecheurs-de-graviers-de-lai/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "A quatre, nous faisons 5 à 6 pirogues par jour.",
+    "le gravier est revendu 80 000 Fcfa aux commerçants"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -260,9 +361,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Journal Le Pays (Chad)",
+   "url": "https://www.lepaystchad.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

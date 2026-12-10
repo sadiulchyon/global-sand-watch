@@ -2322,7 +2322,8 @@
       ],
       "defaultBasin": "am-rivers",
       "languages": [
-        "English"
+        "English",
+        "Armenian"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -4067,6 +4068,7 @@
         "Sweden"
       ],
       "basins": [
+        "north-sea",
         "se-baltic",
         "se-rivers"
       ],
@@ -4110,6 +4112,81 @@
       "hosted": true,
       "archivePath": "watches/switzerland/archive.json",
       "region": "Europe"
+    },
+    {
+      "id": "venezuela",
+      "name": "Venezuela",
+      "prefix": "VEN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Venezuela"
+      ],
+      "basins": [
+        "ve-rivers"
+      ],
+      "defaultBasin": "ve-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/venezuela/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-09 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/venezuela/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "antigua-and-barbuda",
+      "name": "Antigua and Barbuda",
+      "prefix": "ATG",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Antigua and Barbuda"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/antigua-and-barbuda/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-09 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/antigua-and-barbuda/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "prefix": "EGY",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Egypt"
+      ],
+      "basins": [
+        "nile"
+      ],
+      "defaultBasin": "nile",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/egypt/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-09 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/egypt/archive.json",
+      "region": "North Africa"
     },
     {
       "id": "literature",
@@ -6738,7 +6815,8 @@
         "Saint Lucia",
         "Barbados",
         "Saint Kitts and Nevis",
-        "Dominica"
+        "Dominica",
+        "Antigua and Barbuda"
       ],
       "pin": [
         -61.5,
@@ -6791,7 +6869,8 @@
         "South Sudan"
       ],
       "covered": [
-        "South Sudan"
+        "South Sudan",
+        "Egypt"
       ],
       "pin": [
         31.2,
@@ -7066,6 +7145,23 @@
         43.3
       ],
       "note": "The Neretva, Trebišnjica and other rivers draining to the Adriatic."
+    },
+    {
+      "id": "ve-rivers",
+      "name": "Venezuela rivers",
+      "short": "Venezuela",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Venezuela"
+      ],
+      "covered": [
+        "Venezuela"
+      ],
+      "pin": [
+        -66.6,
+        8.0
+      ],
+      "note": "Sand and gravel taken from rivers and beaches."
     },
     {
       "id": "kh-coastal",

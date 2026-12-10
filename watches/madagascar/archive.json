@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "madagascar",
  "records": [
   {
@@ -495,6 +495,54 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "MDG-012",
+   "title": "Maroala - Un gouffre menace les habitations",
+   "titleEn": "Maroala: a chasm threatens homes",
+   "publisher": "L'Express de Madagascar",
+   "authors": "Vero Andrianarisoa",
+   "category": "News",
+   "date": "2019-12-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le Mercredi 11 décembre 2019",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [
+    "Boeny"
+   ],
+   "location": "Maroala, fokontany Amborovy secteur II, Mahajanga",
+   "rivers": [
+    "not stated"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand quarry",
+    "land subsidence",
+    "residents' complaints",
+    "regional authority",
+    "prices"
+   ],
+   "summary": "Residents of Maroala in Amborovy, Mahajanga, say a sand quarry operating despite bans by the Boeny region has turned into a lake-filled chasm whose rim now exceeds five hundred metres and whose depth is more than twelve metres, with digging reaching their doorsteps. A neighbour said thousands of tonnes of sand had been removed in five years. The acting regional head met quarry owners, truck drivers and residents, who demanded that digging stay more than eight metres from homes, but trucks kept loading. Sand sells for seventy thousand ariary per pickup trip and one hundred and twenty thousand ariary for a heavy truck.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' and reporter's account; quarry owners are not quoted. Inland sand pit, not a river site. An earlier stage of a site already held (Amborovy, 2026). English headline and summary are machine-assisted translations.",
+   "url": "https://lexpress.mg/11/12/2019/maroala-un-gouffre-menace-les-habitations/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Le coût du sable s’élève à 70 000 ariary par voyage pour une camionnette contre 120 000 ariary pour un grand poids-lourd"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -550,6 +598,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

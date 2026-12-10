@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "latvia",
  "records": [
   {
@@ -45,6 +45,53 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "LVA-002",
+   "title": "Daugavas gultne prasa tīrīšanu",
+   "titleEn": "The Daugava riverbed needs cleaning",
+   "publisher": "TVNET (Latvijas Avīze)",
+   "authors": "Andris Grīnbergs",
+   "category": "News",
+   "date": "2006-04-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2006. gada 20. aprīlis 07:29",
+   "studyPeriod": "Not specified",
+   "language": "Latvian",
+   "countries": [
+    "Latvia"
+   ],
+   "basins": [
+    "lv-rivers"
+   ],
+   "counties": [
+    "Jēkabpils",
+    "Aizkraukle"
+   ],
+   "location": "Daugava between Pļaviņas and Jēkabpils and below Līvāni; Klintaine parish",
+   "rivers": [
+    "Daugava"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "riverbed cleaning",
+    "flood prevention",
+    "reuse of river sand and gravel",
+    "ice jams"
+   ],
+   "summary": "Latvijas Avīze reports on calls from residents and local officials in the Jēkabpils area to clean sand and gravel deposits from the Daugava riverbed, which they blame for ice jams and recurring floods between Pļaviņas and Jēkabpils and below Līvāni. A resident proposed that private construction firms be allowed to remove the deposits, as was done in Soviet times when sand and gravel were dredged and taken by barge for building and road works. The head of the district civil protection service said the material had served road builders well and would still be valuable to firms with state support. The article notes that the government's short-term flood measures did not mention deepening the river by removing sand and gravel deposits.",
+   "hasLocalSummary": false,
+   "limitations": "Proposals and recollections by local residents and officials; no extraction plan, permit or volume is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.tvnet.lv/5055483/daugavas-gultne-prasa-tirisanu",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -57,9 +104,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TVNET (Latvijas Avīze)",
+   "url": "https://www.tvnet.lv/",
+   "kind": "News",
+   "languages": [
+    "Latvian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

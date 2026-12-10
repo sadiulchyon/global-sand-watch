@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "central-african-republic",
  "records": [
   {
@@ -434,6 +434,102 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "CAF-010",
+   "title": "Profanation du cimetière des musulmans à Bangui : la communauté musulmane en colère",
+   "titleEn": "Desecration of the Muslim cemetery in Bangui: the Muslim community is angry",
+   "publisher": "Corbeaunews Centrafrique",
+   "authors": "Prisca Vickos",
+   "category": "News",
+   "date": "2023-11-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 novembre 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Central African Republic"
+   ],
+   "basins": [
+    "cf-rivers"
+   ],
+   "counties": [
+    "Ombella-M'Poko"
+   ],
+   "location": "Boeing neighbourhood, Bimbo 3, Bangui area",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "company conduct",
+    "cemetery damage",
+    "community grievance",
+    "calls for enforcement"
+   ],
+   "summary": "Corbeaunews reports anger in Bangui's Muslim community after a viral video in which a neighbourhood chief accused SAGI, a road-repair company that also extracts and transports sand around Bimbo 3, of digging into the Muslim cemetery in the Boeing area. According to the chief, the land has belonged to the community for more than 40 years and graves were disturbed, leaving families unsure where relatives are buried. The outlet says the company has done similar things before and calls on the Boeing town hall and the authorities to stop the works and restore the site.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations made by a neighbourhood chief in a video and by the outlet in a strongly worded piece; the company's response is not reported, and it is not stated whether sand was taken from the cemetery itself. Admin area assumed from Bimbo location. English headline and summary are machine-assisted translations.",
+   "url": "http://corbeaunews-centrafrique.org/profanation-du-cimetiere-des-musulmans-a-bangui-la-communaute-musulmane-en-colere/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "qui est la propriété de la communauté musulmane depuis plus de 40 ans",
+    "situé dans le quartier Boeing à Bimbo 3"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "CAF-011",
+   "title": "Centrafrique: Les « pêcheurs de sable » à bout de souffle",
+   "titleEn": "Central African Republic: \"sand fishermen\" at the end of their tether",
+   "publisher": "Corbeaunews Centrafrique",
+   "authors": "Corbeaunews",
+   "category": "Context",
+   "date": "2014-06-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 juin 2014",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Central African Republic"
+   ],
+   "basins": [
+    "cf-rivers"
+   ],
+   "counties": [
+    "Bangui"
+   ],
+   "location": "Bangui riverbank",
+   "rivers": [
+    "Ubangi"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "artisanal extraction",
+    "livelihoods",
+    "health and safety",
+    "conflict economy",
+    "prices"
+   ],
+   "summary": "A feature from Bangui, written during the civil conflict, follows young men who free-dive in the Ubangi to fill buckets with fine sand and gravel, loading wooden canoes and carrying 30 kg baskets up the bank to buyers. Divers say the trade has passed from father to son, that demand fell with the war and picked up a little when violence eased, and that a cubic metre of good gravel sells for 14 000 CFA francs. Canoe owners describe hernias, malaria, burst eardrums and drownings, and overloaded canoes that can capsize on the way back from the Congolese side of the river.",
+   "hasLocalSummary": false,
+   "limitations": "Appears to reproduce an agency feature (the photo is credited to AFP); based on interviews with a few divers and canoe owners. English headline and summary are machine-assisted translations.",
+   "url": "https://corbeaunews-centrafrique.org/centrafrique-les-pecheurs-de-sable-a-bout-de-souffle/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Un mètre cube de bon gravier (plus cher que le sable) se vend 14 000 francs CFA",
+    "paniers de 30 kg sur la tête, gravissent silencieusement sous l"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -466,9 +562,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Corbeaunews Centrafrique",
+   "url": "http://corbeaunews-centrafrique.org/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

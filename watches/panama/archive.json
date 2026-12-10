@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "panama",
  "records": [
   {
@@ -467,6 +467,98 @@
     "el área que comprende desde el Río Pacora hasta la 24 de Diciembre"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PAN-010",
+   "title": "Ministerio de Ambiente atiende denuncias ciudadanas y paraliza obra por posible afectación ambiental en Punta Chame",
+   "titleEn": "Environment Ministry responds to citizen complaints and halts works over possible environmental damage in Punta Chame",
+   "publisher": "Ministerio de Ambiente de Panamá (MiAMBIENTE)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-01-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado el 20 enero, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Panamá Oeste"
+   ],
+   "location": "Punta Chame, Chame district",
+   "rivers": [
+    "Pacific coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "alleged illegal sand extraction",
+    "beach fill for tourism project",
+    "work stoppage",
+    "inter-agency inspection",
+    "social media complaints"
+   ],
+   "summary": "Panama's environment ministry said it had completely halted works and activities in Punta Chame after complaints on social media about possible illegal sand extraction there. The complaints alleged that sand was being extracted to fill a beach along roughly 2.5 linear kilometres as part of a tourism project under construction on the coast. The ministry ordered the immediate stoppage of activities linked to extracting and moving material until technical and administrative checks are complete, in order to determine responsibility and fines. Police intelligence and judicial investigation units, the environmental police and ministry verification staff took part in an inspection that began at 7:00 a.m.",
+   "hasLocalSummary": false,
+   "limitations": "Official statement at the start of an investigation; the project and developer are not named and the extraction was alleged, not yet confirmed. English headline and summary are machine-assisted translations.",
+   "url": "https://miambiente.gob.pa/ministerio-de-ambiente-atiende-denuncias-ciudadanas-y-paraliza-obra-por-posible-afectacion-ambiental-en-punta-chame/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "en un tramo aproximado de 2.5 kilómetros lineales",
+    "realizada desde las 7:00 a.m. de hoy en Punta Chame"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "PAN-011",
+   "title": "Desconocidos afectan playas de Colón por extracción de arena",
+   "titleEn": "Unknown persons damage Colón beaches by extracting sand",
+   "publisher": "Panamá América",
+   "authors": "Diómedes Sánchez",
+   "category": "News",
+   "date": "2016-12-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16 de Diciembre de 2016",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Colón"
+   ],
+   "location": "Miramar and Palenque beaches, Costa Arriba; Santa Isabel and Chagres districts",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal beach sand extraction",
+    "unknown extractors",
+    "complaint to MiAmbiente and ARAP",
+    "municipal councils"
+   ],
+   "summary": "The regional head of Panama's Ministry of Commerce on the Atlantic coast said unscrupulous people were extracting sand indiscriminately from beaches along the Costa Abajo and Costa Arriba of Colón province, harming the environment, Panamá América reports. She said holes showing uncontrolled extraction could be seen on beaches such as Miramar and Palenque, and that the matter had been raised with the environment ministry, the aquatic resources authority and the municipal councils of Santa Isabel and Chagres. According to her, neither residents of the affected communities nor local magistrates knew who was taking the sand, and residents were not reporting it.",
+   "hasLocalSummary": false,
+   "limitations": "A single official's account; no volumes, culprits or enforcement outcome are reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.panamaamerica.com.pa/provincias/desconocidos-afectan-playas-de-colon-por-extraccion-de-arena-1036492",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -512,6 +604,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "sweden",
  "records": [
   {
@@ -135,6 +135,106 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "seabed"
+  },
+  {
+   "id": "SWE-004",
+   "title": "Dom M 5978-22: Ansökan om tillstånd enligt miljöbalken att utvinna sand m.m. inom allmänt vattenområde i Helsingborgs och Höganäs kommuner",
+   "titleEn": "Land and Environment Court of Appeal refuses Ängelholm's bid to extract sand from Skälderviken",
+   "publisher": "Svea hovrätt, Mark- och miljööverdomstolen",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-10-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: DOM 2023-10-09",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Inner Skälderviken bay; beaches Havsbaden and Vejbystrand (Ängelholm)",
+   "rivers": [
+    "Skälderviken"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "beach nourishment",
+    "Natura 2000",
+    "court ruling",
+    "harbour porpoise"
+   ],
+   "summary": "Sweden's Land and Environment Court of Appeal rejected Ängelholm municipality's appeal for a permit to take 75 000 cubic metres of sand from the seabed of inner Skälderviken for nourishing the Havsbaden and Vejbystrand beaches. The county board and the neighbouring municipalities of Helsingborg and Höganäs opposed it, citing underwater noise affecting porpoises and lasting damage to the seabed. The court found that the dredging site lies in the Natura 2000 area of north-western Skåne, where sublittoral sandbanks lack favourable conservation status, that there was a clear risk the protected habitat would shrink, and that evidence was insufficient to show the site would recover. Ängelholm was ordered to pay the county board's costs of 11 200 kronor.",
+   "hasLocalSummary": false,
+   "limitations": "Court judgment; the lower court's earlier ruling is referred to but not reproduced here. Basin assigned as north-sea because Skälderviken opens to the Kattegat. English headline and summary are machine-assisted translations.",
+   "url": "https://www.domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2023/m-5978-22-dom-2023-10-09.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "ta ut 75 000 kubikmeter sand från Skälderviken",
+    "rättegångskostnader i Mark- och miljööverdomstolen med 11 200 kr",
+    "Natura 2000-området Nordvästra Skånes havsområde"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-005",
+   "title": "Miljöministern kritisk till Danmarks sandsugning",
+   "titleEn": "Environment minister critical of Denmark's sand dredging",
+   "publisher": "SVT Nyheter",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-11-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicerad 27 november 2017",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Öresund; proposed sand banks off Falsterbo, Ystad, Karlskrona and in the Bothnian Bay",
+   "rivers": [
+    "Öresund",
+    "Baltic Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "cross-border dispute",
+    "ban",
+    "geological survey proposals"
+   ],
+   "summary": "Sweden's environment minister Karolina Skog told SVT she was strongly critical of Denmark continuing marine sand dredging in the Öresund despite known consequences. The report notes that sand dredging was banned in Sweden in 1982 while it continued on the Danish side, and that the Öresund foundation organised an open letter, signed by 13 environmental organisations and 14 coastal municipalities, demanding that the strait be protected. Denmark's environment minister rejected the demand, saying rules were tightened in 2015. At the same time the Geological Survey of Sweden, on government commission, had proposed sand banks off Falsterbo, Ystad, Karlskrona and in the Bothnian Bay as possible Swedish extraction sites.",
+   "hasLocalSummary": false,
+   "limitations": "Statements by ministers and campaigners; the minister's position on the Swedish proposals is only partly reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.svt.se/nyheter/lokalt/skane/miljoministern-kritisk-till-danmarks-sandsugning",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "1982 förbjöds sandsugningen i Sverige.",
+    "13 miljöorganisationer och 14 kustkommuner på båda sidor sundet skrev under brevet",
+    "reglerna för sandsugningen skärptes 2015"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -157,9 +257,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Svea hovrätt, Mark- och miljööverdomstolen",
+   "url": "https://www.domstol.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "SVT Nyheter",
+   "url": "https://www.svt.se/",
+   "kind": "News",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

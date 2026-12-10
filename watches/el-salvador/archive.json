@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "el-salvador",
  "records": [
   {
@@ -357,6 +357,104 @@
     "exigen al gobierno encontrar una solución que les permita seguir trabajando"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "SLV-008",
+   "title": "No hay levantamiento de bordas en Santa Fidelia, sino que las están rompiendo, señalan habitantes",
+   "titleEn": "Embankments in Santa Fidelia are not being raised but broken, residents say",
+   "publisher": "El Diario de Hoy (elsalvador.com)",
+   "authors": "Jacqueline Mejía",
+   "category": "News",
+   "date": "2025-05-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado el 05 de mayo de 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "San Miguel"
+   ],
+   "location": "Caserío Santa Fidelia, Cantón La Canoa, San Miguel Centro",
+   "rivers": [
+    "Río Grande de San Miguel"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "flood embankment damage",
+    "municipal contractor",
+    "sand removal as payment",
+    "flood risk",
+    "Carretera Litoral"
+   ],
+   "summary": "Residents of Santa Fidelia say a company hired by the San Miguel Centro municipality to clear debris and sand from the Río Grande de San Miguel, and allowed to keep the material in return, broke the flood embankment in three places to extract sand, El Diario de Hoy reports. They say 7 kilometres of embankment remain damaged, sand piles inside the channel are narrowing the river, and one breach was resealed with white stone they believe will not hold. The local civil protection coordinator said a previous contractor had kept floods off the coastal highway for about four years, and fears flooding of farms, homes and the road this rainy season.",
+   "hasLocalSummary": false,
+   "limitations": "Claims are from residents and a community coordinator; the company is not named and neither it nor the municipality is quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.elsalvador.com/h-noticias/h-nacional/canton-la-canoa-obras-de-mitigacion-danos-causados-por-lluvias-san-miguel-centro-inundaciones-/1216812/2025/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Aseguran que son 7 kilómetros de borda dañada que no ha sido reparada para este año",
+    "desde hace ya al menos unos cuatro años no se han registrado desbordamientos"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SLV-009",
+   "title": "Bukele militariza río en Soyapango por \"cobros excesivos\" de alcaldía",
+   "titleEn": "Bukele sends troops to Las Cañas River in Soyapango over municipal sand-truck fees",
+   "publisher": "El Diario de Hoy (elsalvador.com)",
+   "authors": "Jorge Beltrán Luna",
+   "category": "News",
+   "date": "2023-02-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado el 05 de febrero de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "San Salvador"
+   ],
+   "location": "Las Cañas River, Soyapango",
+   "rivers": [
+    "Las Cañas River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "army deployment",
+    "municipal fees on sand trucks",
+    "extraction ban",
+    "gully erosion"
+   ],
+   "summary": "After a video circulated in which a man complained that the Soyapango municipality had raised its charge on trucks buying sand from a stretch of the Las Cañas River from one dollar to twenty, El Salvador's armed forces said the president had ordered troops to the site, El Diario de Hoy reports. The armed forces said neither the fee nor the sand extraction itself was permitted, that such irregular exploitation can create large gullies, and that no more sand would be extracted. According to the unnamed complainant, between 50 and 60 trucks entered daily, giving the municipality about 35 mil dollars a month since mid-2022, while promised road and mitigation works were never carried out.",
+   "hasLocalSummary": false,
+   "limitations": "Based on an anonymous social-media complaint and an armed forces statement; the municipality's response is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.elsalvador.com/h-noticias/h-nacional/bukele-militariza-sector-rio-las-canas-soyapango/1037503/2023/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "entraban entre 50 y 60 camiones cada día",
+    "la comuna habría percibido unos 35 mil dólares por mes",
+    "desde junio o julio del 2022"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -399,9 +497,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Diario de Hoy (elsalvador.com)",
+   "url": "https://www.elsalvador.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

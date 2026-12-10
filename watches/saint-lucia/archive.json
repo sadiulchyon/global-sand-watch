@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "saint-lucia",
  "records": [
   {
@@ -45,6 +45,89 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "LCA-002",
+   "title": "Sand mining again cause for concern",
+   "titleEn": "Sand mining again cause for concern",
+   "publisher": "Government Information Service, Saint Lucia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2007-05-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Wednesday, May 9, 2007",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [],
+   "location": "Grand Anse and Petite Anse beaches, north-eastern coast",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal beach sand mining",
+    "storm surge exposure",
+    "turtle and iguana nesting",
+    "monitoring"
+   ],
+   "summary": "Saint Lucia's Government Information Service reported renewed concern about indiscriminate sand mining on remote, eco-sensitive beaches, naming Grand Anse and Petite Anse on the north-east coast as constantly affected by the illegal activity. After visiting the beaches, the Permanent Secretary in the Ministry of Physical Development warned that, if not curtailed, the practice would let the sea move inland during storms and threaten the island's sustainability, and said the area could serve as an educational example. She said her ministry and other agencies would keep monitoring beaches and follow up with responsible departments. The release added that vehicles used in the mining were disrupting turtle and iguana nesting.",
+   "hasLocalSummary": false,
+   "limitations": "Government press release; the scale of mining is not quantified and no enforcement action is reported.",
+   "url": "https://archive.stlucia.gov.lc/pr2007/may/sand_mining_again_cause_for_concern.htm",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "LCA-003",
+   "title": "National beach policy recommended to deal with illegal sand mining",
+   "titleEn": "National beach policy recommended to deal with illegal sand mining",
+   "publisher": "Government Information Service, Saint Lucia",
+   "authors": "Shannon Lebourne (contact)",
+   "category": "Official",
+   "date": "2010-02-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Tuesday, February 11, 2010",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [],
+   "location": "Not stated (island-wide beaches)",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "national beach policy",
+    "illegal sand mining trend",
+    "beach access",
+    "coastal erosion",
+    "Crown Lands"
+   ],
+   "summary": "Public, private and non-governmental representatives met to discuss a national beach policy to address illegal sand mining in Saint Lucia, according to the Government Information Service. The director of the Saint Lucia National Trust said such a policy would guide sustainable management of beaches and set limits on development, balancing tourism with traditional uses and environmental integrity. The Commissioner of Crown Lands welcomed the idea, saying recent trends showed an increase in illegal sand mining around the island and that, if they continued, beach access, use and coastal erosion problems would grow. He said existing mechanisms had failed and new ones were needed.",
+   "hasLocalSummary": false,
+   "limitations": "Government press release about a consultation; the trend in illegal mining is asserted but not quantified.",
+   "url": "https://archive.stlucia.gov.lc/pr2010/february/national_beach_policy_recommended_to_deal_with_illegal_sand_mining.htm",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -57,9 +140,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government Information Service, Saint Lucia",
+   "url": "https://archive.stlucia.gov.lc/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

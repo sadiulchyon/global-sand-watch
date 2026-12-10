@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "congo-brazzaville",
  "records": [
   {
@@ -239,6 +239,56 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "COG-006",
+   "title": "Le sable extrait de la rivière vendu par des jeunes désœuvrés",
+   "titleEn": "Sand dug from the river sold by jobless young people",
+   "publisher": "Vox Congo",
+   "authors": "Lydie Mireille Bouilama",
+   "category": "News",
+   "date": "2023-01-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le 6 janvier 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Brazzaville"
+   ],
+   "location": "Makazu (Mfilou, 7th arrondissement) and Diata (Makélékélé), Brazzaville",
+   "rivers": [
+    "Mfilou stream"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "artisanal extraction",
+    "youth labour",
+    "prices",
+    "health risks",
+    "construction"
+   ],
+   "summary": "In the Makazu and Diata neighbourhoods of Brazzaville, residents use yellow sand dug from local streams to build cheaply. Unemployed young men aged between 17 and 25 shovel sand from the water, leave it to dry on the banks and carry it away the next day in empty cement sacks. One said he sells a wheelbarrow of sand, equal to two sacks, for 400 CFA francs, with delivery to building sites costing around five thousand CFA francs or more. The diggers work barefoot in polluted water strewn with rusty metal and broken glass.",
+   "hasLocalSummary": false,
+   "limitations": "Reporter's observation and one worker's statements; no official data. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vox.cg/le-sable-extrait-de-la-riviere-vendu-par-des-jeunes-desoeuvres/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "dont l’âge varie entre 17 et 25 ans",
+    "Je vends la brouette de sable à 400 francs",
+    "moyennant un 5.000 frs CFA sinon un peu plus"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -271,9 +321,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Vox Congo",
+   "url": "https://www.vox.cg/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

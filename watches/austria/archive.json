@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "austria",
  "records": [
   {
@@ -87,6 +87,106 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "AUT-003",
+   "title": "Anfrage betreffend Nassbaggerungen in Kirchberg am Wagram - Auswirkungen auf das Grundwasser",
+   "titleEn": "Inquiry on wet gravel dredging in Kirchberg am Wagram and its effects on groundwater",
+   "publisher": "Landtag von Niederösterreich",
+   "authors": "Helga Krismer-Huber (member of the Landtag)",
+   "category": "Official",
+   "date": "2024-05-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Eing.: 28.05.2024",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Austria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Lower Austria"
+   ],
+   "location": "Kirchberg am Wagram, cadastral community Winkl; Tullnerfeld",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "wet dredging permits",
+    "groundwater",
+    "drinking water",
+    "regional planning"
+   ],
+   "summary": "A Green member of the Lower Austrian parliament asks the responsible state councillor why wet sand and gravel dredging has now been granted a water-rights permit in Kirchberg am Wagram on the same plots where it was refused in 2000, with extensions onto further plots. The inquiry quotes experts from the refusal of 11 September 2000 who called such interventions practically irreversible and warned that exposing groundwater would harm its quality. It notes that a 2001 federal framework order protecting Tullnerfeld groundwater for drinking supply was repealed by the state in 2013, says the area already has very many dredged lakes, and asks about groundwater trends, evaporation losses and climate projections.",
+   "hasLocalSummary": false,
+   "limitations": "A parliamentary question setting out one member's concerns; it does not contain the government's answer or the permit itself. The Danube basin is assigned because the Tullnerfeld is the Danube plain. English headline and summary are machine-assisted translations.",
+   "url": "https://noe-landtag.gv.at/fileadmin/gegenstaende/20/04/442/0442_Anfrage.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "auf welchen sie bereits im Jahr 2000 versagt wurden",
+    "Auszug aus den Stellungnahmen diverser Sachverständiger im abweisenden Bescheid vom 11. September 2000",
+    "wurde allerdings 2013 von der Landesregierung aufgehoben",
+    "2001 vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eine Verordnung"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "AUT-004",
+   "title": "Schottergrube sorgt für Unmut",
+   "titleEn": "Gravel pit causes discontent in Grafenwörth",
+   "publisher": "ORF Niederösterreich",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2008-03-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29.03.2008",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Austria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Lower Austria"
+   ],
+   "location": "Grafenwörth, Tulln district; Danube bridge at Traismauer",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "gravel pit",
+    "groundwater",
+    "Natura 2000",
+    "bridge construction",
+    "local opposition"
+   ],
+   "summary": "ORF Lower Austria reports that a gravel pit planned in Grafenwörth to supply construction of the Danube bridge at Traismauer met local opposition. Gravel was to be extracted over an area of 18 hectares; residents feared harm to groundwater and noted the site lies in a Natura 2000 protected area. The mayor called the project a contribution to environmental protection because the gravel would be dug close to the building site rather than trucked long distances, said the municipality was not the permitting authority, and stated there would be no pit if groundwater were endangered. A water-law permit had already been granted, but other approvals, including a nature protection decision, were still pending.",
+   "hasLocalSummary": false,
+   "limitations": "A dry-land pit in the Danube floodplain rather than in-channel extraction; the outcome of the permitting is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://noev1.orf.at/stories/266932",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "auf einer Fläche von 18 Hektar Schotter abgebaut werden",
+    "Zudem liege die Abbaufläche in einem Natura-2000-Schutzgebiet"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -109,9 +209,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Landtag von Niederösterreich",
+   "url": "https://noe-landtag.gv.at/",
+   "kind": "Official",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "ORF Niederösterreich",
+   "url": "https://noev1.orf.at/",
+   "kind": "News",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

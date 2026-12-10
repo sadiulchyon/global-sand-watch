@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-09",
+ "watch": "egypt",
+ "records": [
+  {
+   "id": "EGY-001",
+   "title": "Lotus Village: When “Shore Protection” Becomes Beach Erosion",
+   "titleEn": "Lotus Village: when \"shore protection\" becomes beach erosion",
+   "publisher": "Zawia3",
+   "authors": "Shimaa Hamdy",
+   "category": "Context",
+   "date": "2026-06-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30 June, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Egypt"
+   ],
+   "basins": [
+    "nile"
+   ],
+   "counties": [
+    "Matrouh"
+   ],
+   "location": "Lotus Village resort, North Coast (Marina, El-Alamein area)",
+   "rivers": [
+    "Mediterranean coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand removal",
+    "shore protection works",
+    "prosecution",
+    "coastal erosion",
+    "court case"
+   ],
+   "summary": "Zawia3 investigates complaints by owners at Lotus Village, a resort on Egypt's North Coast, who link coastal erosion to the dredging and transport of beach sand during a stone-groyne project meant to protect the shore. Citing seizure reports by the Shore Protection Authority and prosecution inspections, the outlet says sand was removed from areas classed as shore reserve and environmental no-go zones; the reports estimated about 21,600 cubic meters of white beach sand were affected, valued at about 10,800,000 Egyptian pounds. A misdemeanour court acquitted the accused, the prosecution appealed, and the court appointed an expert to determine how much sand was moved and where it went; the case is unresolved.",
+   "hasLocalSummary": false,
+   "limitations": "Investigative piece relying on owners' testimony and official documents seen by the outlet; the accused were acquitted at first instance and the appeal is pending, so the allegations are unproven. The site is on the Mediterranean coast, not the Nile; the national tag \"nile\" is used because it is the only basin tag given for Egypt. Admin area (Matrouh) is taken from the Matrouh authorities named in the article.",
+   "url": "https://zawia3.com/en/sea-slaughte/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "about 21,600 cubic meters of white beach sand",
+    "with an estimated value of around 10,800,000 Egyptian pounds"
+   ],
+   "siteType": "beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zawia3",
+   "url": "https://zawia3.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-09-1",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

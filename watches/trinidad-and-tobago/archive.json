@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "trinidad-and-tobago",
  "records": [
   {
@@ -187,6 +187,98 @@
     "The largest deposits of red sand reside on what was formerly known as Caroni (1975) Ltd lands"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "TTO-005",
+   "title": "Bestcrete denied permission to mine sand and gravel",
+   "titleEn": "Bestcrete denied permission to mine sand and gravel",
+   "publisher": "Trinidad Express",
+   "authors": "Kim Boodram",
+   "category": "News",
+   "date": "2013-03-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Mar 6, 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Trinidad and Tobago"
+   ],
+   "basins": [
+    "tt-coast"
+   ],
+   "counties": [
+    "Sangre Grande"
+   ],
+   "location": "Pine Road, Matura, Melajo Forest Reserve",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "environmental clearance refused",
+    "EIA deficiencies",
+    "groundwater threat",
+    "forest reserve",
+    "quarry rehabilitation"
+   ],
+   "summary": "Trinidad's Environmental Management Authority refused a Certificate of Environmental Clearance to Bestcrete Aggregates, a major block maker, to mine sand and gravel at Pine Road, Matura, inside the Melajo Forest Reserve, the Trinidad Express reports. The company had applied in October 2011 and was told to carry out an environmental impact assessment, which reviewers found deficient. The EMA said outstanding issues included threats to groundwater from the proposed mining depth and doubts about the rehabilitation plan. Its chief executive said quarrying is particularly devastating to the environment and the company had been given sufficient opportunity to address shortcomings. The parent conglomerate did not immediately respond.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the EMA statement; the company's response is not included. Admin area (Sangre Grande region) inferred from Matura's location.",
+   "url": "https://trinidadexpress.com/news/local/bestcrete-denied-permission-to-mine-sand-and-gravel/article_a4962e00-97c0-5bd2-8f37-94ca71844964.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Bestcrete applied for a CEC for the project in October, 2011"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "TTO-006",
+   "title": "WASA to get tough on illegal quarrying",
+   "titleEn": "WASA to get tough on illegal quarrying",
+   "publisher": "Trinidad Express",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2013-08-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Aug 27, 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Trinidad and Tobago"
+   ],
+   "basins": [
+    "tt-coast"
+   ],
+   "counties": [],
+   "location": "Not stated (State lands and watersheds nationwide); speech at Chandernagore",
+   "rivers": [],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "illegal quarrying",
+    "watershed and river protection",
+    "value of stolen material",
+    "security forces",
+    "water supply"
+   ],
+   "summary": "Environment and Water Resources Minister Ganga Singh said illegal quarrying is an impediment to river protection and that integrated water resource management cannot succeed if it continues unabated, according to a release from the Water and Sewerage Authority reported by the Trinidad Express. He said $400 million worth of material is extracted illegally from State lands every year and that security forces would act to stamp out the activity to preserve watersheds and water resources. His ministry and the energy and national security ministries were in ongoing talks on the problem. He spoke at the commissioning of a pipeline project that improved supply to 720 households.",
+   "hasLocalSummary": false,
+   "limitations": "Ministerial statement; the type of material (sand, gravel or rock) and the sites are not specified, and the $400 million figure is not sourced.",
+   "url": "https://trinidadexpress.com/news/local/wasa-to-get-tough-on-illegal-quarrying/article_7657c447-bf7b-5281-888f-bdaa170b52d5.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "$400 million worth of material is extracted illegally from State lands every year",
+    "720 households benefitting from an improvement in supply"
+   ],
+   "siteType": "not stated"
   }
  ],
  "sources": [
@@ -202,6 +294,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

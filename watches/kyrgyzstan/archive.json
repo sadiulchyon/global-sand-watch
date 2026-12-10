@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "kyrgyzstan",
  "records": [
   {
@@ -794,6 +794,99 @@
     "Парламентарии заслушают правительство по поводу освоения зарубежными инвесторами отечественных недр."
    ],
    "siteType": "river"
+  },
+  {
+   "id": "KGZ-017",
+   "title": "В Таласе выявили незаконную добычу песчано-гравийной смеси",
+   "titleEn": "Illegal extraction of sand-gravel mix found in Talas",
+   "publisher": "Vecherny Bishkek",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-11-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 ноября 2025 14:30",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "kg-other"
+   ],
+   "counties": [
+    "Talas"
+   ],
+   "location": "Bakai-Ata and Talas districts",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "night-time extraction",
+    "raid",
+    "administrative fine",
+    "inspection"
+   ],
+   "summary": "The Talas regional office of the Environmental and Technical Inspectorate, together with police, carried out raids in the Bakai-Ata and Talas districts aimed mainly at illegal hunting and unauthorised use of natural resources. According to the natural resources ministry, inspectors detained people who were extracting sand-gravel mix at night without a permit, and one man was fined 13 000 soms under the administrative offences code. The ministry said the fight against illegal activity would continue and environmental enforcement would be tightened. The report does not name the river or site.",
+   "hasLocalSummary": false,
+   "limitations": "Ministry release relayed by the paper; the extraction site and quantities are not stated, and the river basin is assumed from the Talas region. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vb.kg/doc/452460_v_talase_vyiavili_nezakonnyu_dobychy_peschano_graviynoy_smesi.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "наложен штраф в размере 13 000 сомов"
+   ],
+   "siteType": "not stated"
+  },
+  {
+   "id": "KGZ-018",
+   "title": "Нанес ущерб свыше 14 миллионов сомов: задержан экс-замглавы Ак-Суйского района",
+   "titleEn": "Damage of over 14 million soms: former deputy head of Ak-Suu district detained",
+   "publisher": "24.kg",
+   "authors": "Darya Nesterova",
+   "category": "News",
+   "date": "2026-06-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17:14, 18 июня 2026",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "kg-other"
+   ],
+   "counties": [
+    "Issyk-Kul"
+   ],
+   "location": "Ak-Suu district",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Loam"
+   ],
+   "topics": [
+    "corruption",
+    "illegal permits",
+    "arrest",
+    "soil damage"
+   ],
+   "summary": "Kyrgyzstan's State Committee for National Security detained a former first deputy head of the Ak-Suu district administration in a case over the unlawful issue of permit documents for extracting sand-gravel mix and loam in Issyk-Kul region. According to the security service, officials issued certificates in breach of the law, on the basis of which businesses obtained subsoil use documents, and extraction took place outside the permitted plots, damaging the fertile soil layer. Preliminary damage to the state is put at more than 14,2 million soms. The investigation into other participants continues.",
+   "hasLocalSummary": false,
+   "limitations": "Security-service account of an ongoing investigation; the suspect is not named here and no charges or verdict are reported. Sites are not named. English headline and summary are machine-assisted translations.",
+   "url": "https://24.kg/proisshestvija/378531_nanes_uscherb_svyishe_14millionov_somov_zaderjan_eks-zamglavyi_ak-suyskogo_rayona/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "ущерб государству оценивается более чем в 14,2 миллиона сомов"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -826,9 +919,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Vecherny Bishkek",
+   "url": "https://www.vb.kg/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-3",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-2",
    "date": "2026-12-06",

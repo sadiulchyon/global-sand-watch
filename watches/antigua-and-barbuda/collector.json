@@ -1,0 +1,44 @@
+{
+  "watch": "antigua-and-barbuda",
+  "country": "Antigua and Barbuda",
+  "idPrefix": "ATG",
+  "label": "Antigua and Barbuda",
+  "basins": [
+    {
+      "id": "caribbean-small",
+      "name": "Smaller Caribbean islands: beaches and rivers"
+    }
+  ],
+  "counties": [
+    "Barbuda"
+  ],
+  "adminLabel": "parish",
+  "rivers": [
+    "River (unnamed)"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Antigua and Barbuda sand mining",
+    "illegal sand mining Antigua and Barbuda river",
+    "sand mining Barbuda",
+    "sand mining Antigua"
+  ],
+  "historicalSearches": [
+    "Antigua and Barbuda sand mining river",
+    "sand mining Barbuda"
+  ],
+  "focusedSearches": [
+    "Smaller Caribbean islands: beaches and rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Antigua and Barbuda. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under caribbean-small.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "caribbean-small"
+}

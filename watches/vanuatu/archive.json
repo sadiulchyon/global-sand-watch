@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "vanuatu",
  "records": [
   {
@@ -293,6 +293,53 @@
     "by July 2015 the price of sand will go up from Vt3,000 per cubic to Vt6,000 per cubic"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "VUT-007",
+   "title": "Mele Bay sand removal",
+   "titleEn": "Mele Bay sand removal",
+   "publisher": "Vanuatu Daily Post",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-04-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Apr 13, 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Vanuatu"
+   ],
+   "basins": [
+    "vu-coast"
+   ],
+   "counties": [
+    "Shefa"
+   ],
+   "location": "Mele shoreline, near the road to Devil's Point, Efate",
+   "rivers": [
+    "Mele Bay"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand removal",
+    "coastal erosion",
+    "cyclone Pam",
+    "reader photograph"
+   ],
+   "summary": "A reader's photograph published by the Daily Post showed sand mining continuing on the shore at Mele, with sand packed in bags and a large gap left in the beach. The paper said there were concerns that continuous removal of sand along the Mele shoreline could cause further coastal erosion, recalling that when cyclone Pam struck the year before, rough seas dug away the road leading to Devil's Point. It noted that the bagged sand might not be for commercial use but that the quantity removed was large.",
+   "hasLocalSummary": false,
+   "limitations": "Photo caption based on a reader's picture; who removed the sand and for what purpose is not established. Related to later Mele Bay items already held.",
+   "url": "https://www.dailypost.vu/news/mele-bay-sand-removal/article_60df5553-18a0-59c3-bbbb-9fb42d18df93.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Sand mining continues in Mele as shown in this photograph taken by a Daily Post reader"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -308,6 +355,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

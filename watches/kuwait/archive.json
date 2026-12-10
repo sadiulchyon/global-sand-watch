@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "kuwait",
  "records": [
   {
@@ -140,6 +140,96 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "land pit"
+  },
+  {
+   "id": "KWT-004",
+   "title": "Syrian fined $3.63bn for sand theft in Kuwait",
+   "titleEn": "Syrian fined $3.63bn for sand theft in Kuwait",
+   "publisher": "Gulf News",
+   "authors": "Tawfiq Nasrallah",
+   "category": "News",
+   "date": "2021-12-20",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Last updated: December 20, 2021 | 13:25",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kuwait"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Jahra"
+   ],
+   "location": "Subiya and Salmi areas",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "court ruling",
+    "record fine",
+    "forged licences",
+    "public funds",
+    "corruption"
+   ],
+   "summary": "Citing local media, Gulf News reports the arrest of a Syrian businessman sentenced in absentia to seven years in jail with hard labour and fined more than KD1.1 billion ($3.63 billion) in Kuwait's sand theft case, described as the largest fine in the country's history. A second suspect, a director at Kuwait Municipality, was said to have left the country. The case surfaced when the Environment Public Authority's inspectors found sand being taken without licence or approval. Prosecutors accused the businessman of facilitating the appropriation of public funds worth KD370 million, forging licences for a company working in the Subiya and Salmi areas, and seizing and selling sand while deceiving inspectors that the company was carrying out major projects.",
+   "hasLocalSummary": false,
+   "limitations": "Second-hand report based on local media; accounts differ on which defendant was arrested (Arab Times reported it was the municipality official). Accusations are the prosecution's; the defendants are not named here.",
+   "url": "https://gulfnews.com/world/gulf/kuwait/syrian-fined-363bn-for-sand-theft-in-kuwait-1.84520635",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "more than KD1.1 billion ($3.63 billion) in fines over the infamous sand theft case",
+    "appropriation of public funds worth KD370 million, forging licences for"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "KWT-005",
+   "title": "Watch: Expat arrested for stealing sand in Kuwait",
+   "titleEn": "Watch: Expat arrested for stealing sand in Kuwait",
+   "publisher": "Gulf News",
+   "authors": "Ramadan Al Sherbini",
+   "category": "News",
+   "date": "2022-05-07",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Last updated: May 07, 2022 | 15:01",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kuwait"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Ahmadi"
+   ],
+   "location": "Al Wafra",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand theft",
+    "arrest",
+    "video evidence",
+    "citizen report"
+   ],
+   "summary": "Kuwaiti police working with municipal officials in Al Ahmadi governorate arrested an African expatriate who appeared with others in a video clip loading sand illegally in the Al Wafra area, according to the Interior Ministry as relayed by Gulf News. Police were searching for the accomplices, and a misdemeanour case of sand theft was registered. The ministry thanked a Kuwaiti man who reported the incident, citing the principle that every citizen is a watchman. The report gives no figures on quantities or penalties.",
+   "hasLocalSummary": false,
+   "limitations": "Brief report of a ministry statement relayed from local media; the suspect is not named and no outcome is reported.",
+   "url": "https://gulfnews.com/world/gulf/kuwait/watch-expat-arrested-for-stealing-sand-in-kuwait-1.87691893",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -172,9 +262,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gulf News",
+   "url": "https://gulfnews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

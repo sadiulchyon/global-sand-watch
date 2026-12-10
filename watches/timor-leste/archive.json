@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "timor-leste",
  "records": [
   {
@@ -243,6 +243,52 @@
     "komunidade presiza tebes ekipamentu hodi buka moris liuhosi piñeira rai-henek"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TLS-006",
+   "title": "Karreta baskulante tula rai-henek no fatuk tenke taka ho lona",
+   "titleEn": "Dump trucks carrying sand and stones must be covered with tarpaulins",
+   "publisher": "TATOLI",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-06-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 Juñu 2025",
+   "studyPeriod": "Not specified",
+   "language": "Tetum",
+   "countries": [
+    "East Timor"
+   ],
+   "basins": [
+    "tl-rivers"
+   ],
+   "counties": [
+    "Dili"
+   ],
+   "location": "Dili; Caltech company site at Beduku",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "transport rules",
+    "river sand",
+    "fines",
+    "urban regulation"
+   ],
+   "summary": "The Secretary of State for Toponymy and Urban Organisation warned drivers of dump trucks that carry sand and stones taken from riverbeds into Dili that loads must be covered with tarpaulins, must not be overfilled and tailgates must be locked, under rules issued to drivers in recent months. He said drivers who do not comply will be fined. A truck driver said drivers had received letters and attended a meeting on the rules, and admitted they usually did not cover loads when carrying moderate amounts.",
+   "hasLocalSummary": false,
+   "limitations": "Concerns transport of river sand rather than the extraction itself; rivers are not named and fine amounts are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://tatoli.tl/2025/06/24/karreta-baskulante-tula-rai-henek-no-fatuk-tenke-taka-ho-lona/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "tula rai-henek no fatuk iha mota-laran atu taka ho lona"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -255,9 +301,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TATOLI",
+   "url": "https://tatoli.tl/",
+   "kind": "News",
+   "languages": [
+    "Tetum"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

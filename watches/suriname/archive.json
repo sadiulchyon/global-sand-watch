@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "suriname",
  "records": [
   {
@@ -275,6 +275,103 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "SUR-007",
+   "title": "Coronie maakt zich zorgen: ‘Zandafgravingen funest voor natuurlijke bescherming tegen zwampwater’",
+   "titleEn": "Coronie worried: 'Sand excavations disastrous for natural protection against swamp water'",
+   "publisher": "de Ware Tijd",
+   "authors": "Euritha Tjan A Way",
+   "category": "Context",
+   "date": "2024-12-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: zaterdag 21 december 2024",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Coronie"
+   ],
+   "location": "Coppename area, along the East-West road, Coronie",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Shell sand"
+   ],
+   "topics": [
+    "shell ridge excavation",
+    "coastal and swamp flooding",
+    "concession oversight",
+    "district commissioner complaints",
+    "GMD monitoring"
+   ],
+   "summary": "De Ware Tijd reviews a decade of back-and-forth over sand and shell-sand excavation in Coronie, from a possible ban mooted in 2015 to renewed permits in 2017. The natural resources minister confirmed new concessions for building materials had been issued and others extended, and said the Geology and Mining Service checks compliance. District commissioner Maikel Winter said he is often not consulted, does not know how many concession holders are active, and lacks a car and fuel to monitor the Coppename area; he wants mining inspectors in the district twice a month. Residents fear excavation of the shell ridges south of the road has weakened the natural barrier against swamp water and could endanger the road and the district.",
+   "hasLocalSummary": false,
+   "limitations": "Concerns are those of residents and the district commissioner; no figures on excavated volumes or concessions are given. English headline and summary are machine-assisted translations.",
+   "url": "https://dwtonline.com/coronie-maakt-zich-zorgen-zandafgravingen-funest-voor-natuurlijke-bescherming-tegen-zwampwater/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "In november 2015 luidt een krantenkop",
+    "Vervolgens volgt in 2017 dat zandafgravingen weer zijn toegestaan",
+    "ten minste twee keer per maand in het district komt"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SUR-008",
+   "title": "Grankreek eist intrekken vergunning voor zandafgraving",
+   "titleEn": "Grankreek demands revocation of sand excavation permit",
+   "publisher": "de Ware Tijd",
+   "authors": "Edwien Bodjie",
+   "category": "News",
+   "date": "2026-09-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: woensdag 23 september 2026",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Saramacca"
+   ],
+   "location": "Grankreek indigenous village, Saramacca River",
+   "rivers": [
+    "Saramacca River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "indigenous land rights",
+    "sand excavation permit",
+    "unrestored pits",
+    "court case by operator",
+    "environment authority findings"
+   ],
+   "summary": "The indigenous village of Grankreek on the Saramacca River, with about five hundred residents, wants the government to revoke a sand excavation permit issued by the natural resources ministry, de Ware Tijd reports. The village head said digging that began about a year earlier had ruined land used for hunting, fishing and farming; the government halted work after the community acted, but the operator has gone to court and sought to lift the stop. On 3 September village leaders met and the association of indigenous village heads delivered an objection letter to the district commissioner. The reporter saw large unrestored pits, some filled with water, oil drums and tyres; the national environment authority found the operator had not met permit conditions, including restoring the land.",
+   "hasLocalSummary": false,
+   "limitations": "Mainly the community's account; the operator's view is not given. The pits are on land near the river; whether sand is taken from the riverbed is not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://dwtonline.com/grankreek-eist-intrekken-vergunning-voor-zandafgraving/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Ze hebben op 3 september zelfs spoedoverleg gevoerd"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -297,9 +394,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "de Ware Tijd",
+   "url": "https://dwtonline.com/",
+   "kind": "Context",
+   "languages": [
+    "Dutch"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

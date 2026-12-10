@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "australia",
  "records": [
   {
@@ -548,6 +548,105 @@
     "In December 2020, Boral Resources won approval from the state"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "AUS-012",
+   "title": "Deputy premier caught own officials by surprise with retrospective law change preventing possible prosecution of LNP donor",
+   "titleEn": "Deputy premier caught own officials by surprise with retrospective law change preventing possible prosecution of LNP donor",
+   "publisher": "ABC News",
+   "authors": "Mark Solomons; Mark Willacy",
+   "category": "News",
+   "date": "2014-12-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted Thu 4 Dec 2014 at 8:41am",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-southeast"
+   ],
+   "counties": [
+    "Queensland"
+   ],
+   "location": "Harlin, Upper Brisbane River, north-west of Brisbane",
+   "rivers": [
+    "Brisbane River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "retrospective legalisation",
+    "political donations",
+    "riverbank erosion",
+    "Water Act amendment",
+    "alleged illegal quarrying"
+   ],
+   "summary": "Documents obtained by the ABC show that Queensland Deputy Premier Jeff Seeney surprised his own officials when he ordered a last-minute Water Act amendment that stopped a possible prosecution of Karreman Quarries, a major LNP donor, for what senior bureaucrats considered illegal sand and gravel extraction from the bed of the Upper Brisbane River at Harlin. The company had given $50,000 to the party in 2011-12. The state later allocated $1.6 million to restore slumped river banks on properties whose owners had blamed quarrying for 20 years. The company cited a consultant saying impacts were minimal; Mr Seeney denied acting inappropriately.",
+   "hasLocalSummary": false,
+   "limitations": "Follow-up to a story already held (June 2014); illegality is the view of officials cited in documents, and no court ruled on it.",
+   "url": "https://www.abc.net.au/news/2014-12-04/seeney-law-change-caught-own-officials-off-guard/5935504",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "Karreman Quarries gave $50,000 to the Queensland LNP in 2011-12",
+    "allocated $1.6 million of taxpayer funds to restoring the slumped river banks",
+    "where for 20 years the owners have blamed quarrying for the damage"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "AUS-013",
+   "title": "Karreman Quarries objects to competitor's quarry over environmental concerns",
+   "titleEn": "Karreman Quarries objects to competitor's quarry over environmental concerns",
+   "publisher": "ABC News",
+   "authors": "Eric Tlozek",
+   "category": "News",
+   "date": "2014-07-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted Fri 25 Jul 2014 at 2:03pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-southeast"
+   ],
+   "counties": [
+    "Queensland"
+   ],
+   "location": "Harlin and Gregors Creek, Upper Brisbane River",
+   "rivers": [
+    "Brisbane River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "planning appeal",
+    "farm erosion",
+    "river bed extraction",
+    "competition"
+   ],
+   "summary": "Karreman Quarries, whose $15 million operation in the bed of the upper Brisbane River escaped prosecution for unlawful sand and gravel extraction after the state retrospectively legalised it, appealed in the Planning and Environment Court against approval of a competitor's quarry at Gregors Creek, arguing it would cause loss of good agricultural land and that its own Harlin quarry could meet demand for gravel. Upstream farmers have said Karreman's activities erode their land. The rival developer said his quarry would extract a different rock away from the river bed and would not add to river erosion.",
+   "hasLocalSummary": false,
+   "limitations": "Positions of competing quarry operators; erosion claims are farmers' allegations.",
+   "url": "https://www.abc.net.au/news/2014-07-25/dick-karreman-quarries-objects-to-brisbane-river-quarry/5623952",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "avoided legal action against its $15 million operation in the upper Brisbane River"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -573,6 +672,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

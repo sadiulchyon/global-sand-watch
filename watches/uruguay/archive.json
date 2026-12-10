@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "watch": "uruguay",
  "records": [
   {
@@ -199,6 +199,104 @@
     "implicaría sanciones a pagar por alrededor $ 3 millones"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "URY-005",
+   "title": "¿En el Santa Lucía o en el arroyo Vejiga? Jerarca de Canelones le respondió a Amarilla",
+   "titleEn": "In the Santa Lucía or in the Vejiga stream? Canelones official answers Amarilla",
+   "publisher": "Montevideo Portal",
+   "authors": "Montevideo Portal",
+   "category": "News",
+   "date": "2023-02-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 07.02.2023 15:18",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Canelones"
+   ],
+   "location": "Land parcels 2777 and 2779, Vejiga stream, Santa Lucía basin",
+   "rivers": [
+    "Santa Lucía River",
+    "Vejiga stream"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "national-departmental dispute",
+    "channel diversion",
+    "drinking water supply",
+    "municipal sanctions"
+   ],
+   "summary": "Deputy environment minister Gerardo Amarilla said a ministry inspection found no change of course or damming on the Santa Lucía River, saying the diversion caused by sand movements was on the Vejiga stream instead. Canelones environment director Leonardo Herou replied that the department's complaint had specified the Vejiga, a fundamental part of the Santa Lucía basin, and that inspectors had found heavy machinery and two trucks extracting aggregates from its bed on parcels 2777 and 2779, a branch that in that stretch carries the river's flow. He said Canelones had already sanctioned a private company and the landowners, pending appeals, and that the water utility OSE warned of medium- and long-term supply risks.",
+   "hasLocalSummary": false,
+   "limitations": "Presents conflicting official positions; the companies are not named or quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.montevideo.com.uy/Noticias/-En-el-Santa-Lucia-o-en-el-arroyo-Vejiga-Jerarca-de-Canelones-le-respondio-a-Amarilla-uc845170",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "constataron en los padrones 2777 y 2779, en el álveo del arroyo Vejiga",
+    "el trabajo de extracción de áridos por parte de maquinaria pesada y dos camiones"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "URY-006",
+   "title": "La Intendencia de Canelones realiza vigilancia aérea para detectar delitos ambientales",
+   "titleEn": "Canelones government uses aerial surveillance to detect environmental offences",
+   "publisher": "La Mañana",
+   "authors": "Redacción",
+   "category": "News",
+   "date": "2023-03-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 de marzo de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Canelones"
+   ],
+   "location": "Santa Lucía River basin, Canelones",
+   "rivers": [
+    "Santa Lucía River",
+    "Vejiga stream"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "aerial surveillance",
+    "sand companies blocking watercourses",
+    "departmental fines",
+    "drought context"
+   ],
+   "summary": "Canelones environment director Leonardo Herou told La Mañana that cuts to watercourses on the Santa Lucía River by two sand companies were detected in October through flights arranged with an aero club, and that the department now runs a wider aerial surveillance plan. Canelones applies stricter rules than national law to rural watercourses in the Santa Lucía basin. The two companies were notified of a fine of 2000 UR, given by the paper as $ 3,1 million pesos or US$ 79 thousand, which could be confirmed or revised at the end of the administrative process. Herou said photos and videos clearly show the impact, whether on the river or the Vejiga branch, at a time of drought.",
+   "hasLocalSummary": false,
+   "limitations": "Official's account; the companies are not named and the fine was not final. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xn--lamaana-7za.uy/actualidad/la-intendencia-de-canelones-realiza-vigilancia-aerea-para-detectar-delitos-ambientales/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "La sanción a las empresas no está aplicada sino notificada y es de 2000 UR ($ 3,1 millones o US$ 79 mil)"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -211,9 +309,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "La Mañana",
+   "url": "https://www.xn--lamaana-7za.uy/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

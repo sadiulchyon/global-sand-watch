@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "watch": "lithuania",
  "records": [
   {
@@ -46,6 +46,105 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "seabed"
+  },
+  {
+   "id": "LTU-002",
+   "title": "Aplinkos ministerija įtaria, jog vietoje Nemuno valymo Alytuje upė buvo pagilinta",
+   "titleEn": "Environment ministry suspects the Nemunas at Alytus was deepened rather than cleaned",
+   "publisher": "LRT (BNS)",
+   "authors": "Vakaris Vingilis, BNS",
+   "category": "News",
+   "date": "2025-02-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025.02.19 11:32",
+   "studyPeriod": "Not specified",
+   "language": "Lithuanian",
+   "countries": [
+    "Lithuania"
+   ],
+   "basins": [
+    "lt-rivers"
+   ],
+   "counties": [
+    "Alytus County"
+   ],
+   "location": "Alytus",
+   "rivers": [
+    "Nemunas"
+   ],
+   "materials": [
+    "Gravel",
+    "Stones"
+   ],
+   "topics": [
+    "riverbed excavation",
+    "waterway works",
+    "environmental impact assessment",
+    "administrative proceedings"
+   ],
+   "summary": "At a parliamentary environment committee meeting, an adviser to Lithuania's environment ministry said works carried out by the state inland waterways directorate on the Nemunas in Alytus, presented as channel cleaning, had in fact deepened the river without an environmental impact assessment. She said gravel, shingle, stones and boulders were dug out, which the ministry does not regard as accumulated sediment. The protected areas service said the directorate had earlier broken rules in the Curonian Lagoon by building islands in a nature reserve. The Environmental Protection Department opened administrative proceedings; its director said the directorate could be fined from 1 550 to 2 200 euros, or from 2200 to 3150 euros for a repeat offence, and that a damage assessment would take about four months.",
+   "hasLocalSummary": false,
+   "limitations": "Concerns waterway works rather than commercial extraction; the source does not say whether the excavated gravel was sold. Claims are those of officials at a committee hearing; the directorate's response is not given here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/2491996/aplinkos-ministerija-itaria-jog-vietoje-nemuno-valymo-alytuje-upe-buvo-pagilinta",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "direkcijai gali užtraukti baudą nuo 1 550 iki 2 200 eurų",
+    "nuo 2200 iki 3150 eurų"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "LTU-003",
+   "title": "Dėl VVKD darbų Nemune – dar vienas ikiteisminis tyrimas: užkliuvo įrengtas pylimas",
+   "titleEn": "Another pre-trial investigation over Nemunas works: an embankment built from dredged material",
+   "publisher": "LRT (BNS)",
+   "authors": "BNS",
+   "category": "News",
+   "date": "2025-12-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025.12.22 09:42",
+   "studyPeriod": "Not specified",
+   "language": "Lithuanian",
+   "countries": [
+    "Lithuania"
+   ],
+   "basins": [
+    "lt-rivers"
+   ],
+   "counties": [
+    "Alytus County"
+   ],
+   "location": "Sudvajai village, Alytus district; Alytus; Druskininkai municipality",
+   "rivers": [
+    "Nemunas"
+   ],
+   "materials": [
+    "Gravel",
+    "Soil"
+   ],
+   "topics": [
+    "criminal investigation",
+    "riverbed deepening",
+    "embankment fill",
+    "environmental damage"
+   ],
+   "summary": "Kaunas regional prosecutors opened a pre-trial investigation into an embankment possibly formed illegally in the Nemunas near Sudvajai village while the riverbed was being deepened. A prosecution spokeswoman said investigators were establishing whether the embankment was lawful, what material it contained and how much. The article recalls that the Environmental Protection Department concluded the inland waterways directorate had deepened the river in 2023-2024 without an impact assessment, causing environmental damage of 8 million euros, and that scientists found significant declines in fish, invertebrates and molluscs at the dredged sites. An earlier investigation was opened under the Criminal Code article on breaches of environmental rules. The directorate disputed the findings and its director was dismissed.",
+   "hasLocalSummary": false,
+   "limitations": "Waterway deepening by a state company rather than commercial extraction; no one has been charged. Damage figures are the environmental department's and are contested by the directorate. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lrt.lt/naujienos/eismas/7/2783070/del-vvkd-darbu-nemune-dar-vienas-ikiteisminis-tyrimas-uzkliuvo-irengtas-pylimas",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-09",
+   "figureQuotes": [
+    "2023–2024 metais Vidaus vandens kelių direkcija (VVKD) atliko ne Nemuno vandenkelio valymą",
+    "taip sukeliant 8 mln. eurų žalą aplinkai",
+    "pagal Baudžiamojo kodekso 270 straipsnį"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -58,9 +157,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "LRT (BNS)",
+   "url": "https://www.lrt.lt/",
+   "kind": "News",
+   "languages": [
+    "Lithuanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-09-2",
+   "date": "2026-12-09",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",
