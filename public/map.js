@@ -131,7 +131,7 @@ function cluster(pins, count, reach, alone) {
 }
 const RING_STEPS = [[100, 6.4], [10, 4.6], [1, 3]];   // records with no place in a country: ring radius in three steps
 
-export function countryMap(host, {records, basins}, {layer = '', view = 'world', intro = false, tip = null, selected = null, onPick = null, keys = true, filtered = false, places = false, country = '', showBasins = true, showNoPlace = false, box = null} = {}) {
+export function countryMap(host, {records, basins}, {layer = '', view = 'world', intro = false, tip = null, selected = null, onPick = null, keys = true, filtered = false, places = false, country = '', showBasins = true, showNoPlace = false, box = null, onFrame = null} = {}) {
   const t = tally(records, layer), named = new Set(records.flatMap(r => r.rivers || []));   // smaller rivers are drawn when zoomed in if a record names them
   const steps = layer === RESEARCH ? LEVELS.research : LEVELS.all;
   const level = n => n ? steps.filter(s => n >= s).length : 0;
@@ -215,6 +215,61 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     svg.addEventListener('focusout', () => { tip.hidden = true; });
   }
   const choose = el => { if (el && !el.classList.contains('planned')) pick(el.classList.contains('sel') ? null : el); };
+  // Free zoom: the frame is moved on the drawn map straight away, then handed to onFrame, which redraws the markers
+  // for the new scale (null: back to the whole world). Buttons, Ctrl or ⌘ + scroll, a trackpad or two-finger pinch,
+  // a double click, and dragging to pan.
+  let cur = [...vb], dragged = false, timer;
+  const MIN_W = 9;
+  const commit = now => { clearTimeout(timer); const send = () => onFrame?.(cur[2] >= WORLD.width - .5 ? null : cur.map(v => +v.toFixed(2))); if (now) send(); else timer = setTimeout(send, 220); };
+  const setFrame = ([x, y, w, h]) => {
+    x = Math.min(Math.max(x, -w * .35), WORLD.width - w * .65); y = Math.min(Math.max(y, -h * .35), WORLD.height - h * .65);   // some of the map stays in the frame
+    cur = [x, y, w, h]; svg.setAttribute('viewBox', cur.join(' ')); if (tip) tip.hidden = true;
+  };
+  const toMap = (cx, cy) => { const b = svg.getBoundingClientRect(), s = Math.max(cur[2] / b.width, cur[3] / b.height);   // the frame is centred in the element
+    return [cur[0] + cur[2] / 2 + (cx - b.left - b.width / 2) * s, cur[1] + cur[3] / 2 + (cy - b.top - b.height / 2) * s, s]; };
+  const zoomAt = (factor, mx = cur[0] + cur[2] / 2, my = cur[1] + cur[3] / 2) => {
+    if (factor > 1 && (cur[2] * factor >= WORLD.width || cur[3] * factor >= WORLD.height * 1.1)) { cur = [...VIEWS.world]; return; }
+    const w = Math.max(cur[2] * factor, MIN_W), k = w / cur[2];
+    setFrame([mx - (mx - cur[0]) * k, my - (my - cur[1]) * k, w, cur[3] * k]);
+  };
+  if (onFrame) {
+    svg.addEventListener('wheel', e => {
+      if (!e.ctrlKey && !e.metaKey) return;   // a plain scroll moves the page
+      e.preventDefault();
+      const [mx, my] = toMap(e.clientX, e.clientY);
+      zoomAt(Math.exp(Math.max(-100, Math.min(100, e.deltaY)) * .004), mx, my); commit();
+    }, {passive: false});
+    svg.addEventListener('dblclick', e => { if (target(e.target)?.matches('.pin, .noplace, .site, .rrec')) return; const [mx, my] = toMap(e.clientX, e.clientY); zoomAt(.5, mx, my); commit(true); });
+    const touches = new Map(); let last = null, gap = 0;
+    const spread = () => { const [a, b] = [...touches.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
+    svg.addEventListener('pointerdown', e => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      touches.set(e.pointerId, {x: e.clientX, y: e.clientY}); last = {x: e.clientX, y: e.clientY}; dragged = false;
+      if (touches.size === 2) gap = spread();
+    });
+    svg.addEventListener('pointermove', e => {
+      if (!touches.has(e.pointerId)) return;
+      touches.set(e.pointerId, {x: e.clientX, y: e.clientY});
+      if (touches.size === 2) {
+        const now = spread(), [a, b] = [...touches.values()], [mx, my] = toMap((a.x + b.x) / 2, (a.y + b.y) / 2);
+        if (gap && Math.abs(now - gap) > 2) { zoomAt(gap / now, mx, my); gap = now; dragged = true; }
+        return;
+      }
+      if (e.pointerType !== 'mouse' && svg.dataset.view === 'world') return;   // on a phone the whole-world map scrolls sideways instead
+      const dx = e.clientX - last.x, dy = e.clientY - last.y;
+      if (!dragged && Math.hypot(dx, dy) < 5) return;
+      if (!dragged) { dragged = true; svg.setPointerCapture?.(e.pointerId); svg.classList.add('dragging'); }
+      const s = toMap(0, 0)[2];
+      setFrame([cur[0] - dx * s, cur[1] - dy * s, cur[2], cur[3]]); last = {x: e.clientX, y: e.clientY};
+    });
+    const lift = e => {
+      if (!touches.delete(e.pointerId)) return;
+      svg.classList.remove('dragging');
+      if (dragged && !touches.size && cur.some((v, i) => Math.abs(v - vb[i]) > .01)) commit(true);
+    };
+    svg.addEventListener('pointerup', lift); svg.addEventListener('pointercancel', lift);
+    svg.addEventListener('click', e => { if (dragged) { e.stopImmediatePropagation(); dragged = false; } }, true);
+  }
   svg.addEventListener('click', e => choose(target(e.target)));
   svg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(target(e.target)); } });
   if (selected) {
@@ -227,6 +282,6 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     host.scrollLeft = (b ? b.left - frame.left + b.width / 2 : host.scrollWidth * .62) - host.clientWidth / 2;
   }
   const inLayer = records.filter(r => !layer || r.layer === layer);
-  return {steps, clear: () => pick(null), stats: {placed: inLayer.filter(r => r.place).length, places: new Set(inLayer.filter(r => r.place).map(siteKey)).size,
+  return {steps, clear: () => pick(null), zoom: factor => { zoomAt(factor); commit(true); }, stats: {placed: inLayer.filter(r => r.place).length, places: new Set(inLayer.filter(r => r.place).map(siteKey)).size,
     noPlace: inLayer.filter(r => !r.place).length, basins: pins.filter(b => t.basin.get(b.id)).length, hiddenRings: showNoPlace ? [...t.noPlace.keys()].filter(c => countryShapes[c]).length - rings.length : 0}};
 }

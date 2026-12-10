@@ -254,7 +254,8 @@ function archivePage(params) {
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
   view.innerHTML = `<section class="archive wrap">
     <header class="page-head"><p class="eyebrow">Archive</p><h1>Explore the evidence</h1></header>
-    <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div></figure>
+    <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div>
+      <div class="zoomer" role="group" aria-label="Zoom the map"><button type="button" data-zoom="in" aria-label="Zoom in" title="Zoom in">+</button><button type="button" data-zoom="out" aria-label="Zoom out" title="Zoom out">−</button><button type="button" data-zoom="reset" aria-label="Reset the map view" title="Reset the map view" hidden>⟲</button></div></figure>
     <div class="map-controls below">
         <div class="seg" role="group" aria-label="Evidence">${LAYERS.map(([v, t]) => `<button type="button" data-layer="${esc(v)}">${t === 'All' ? 'All evidence' : t}</button>`).join('')}</div>
         <div class="seg" role="group" aria-label="Map view">${VIEW_NAMES.map(([v, t]) => `<button type="button" data-view="${v}"${SHORT_VIEW[v] ? ` aria-label="${esc(t)}"><span class="wide">${esc(t)}</span><span class="narrow">${esc(SHORT_VIEW[v])}</span>` : `>${esc(t)}`}</button>`).join('')}</div>
@@ -269,7 +270,7 @@ function archivePage(params) {
         <span><b>River basins</b><em data-count="basins"></em><small>A diamond near the middle of each basin. Selecting it lists every record filed under that basin, with or without a place. Stacked diamonds are basins close together: select to zoom in.</small></span></button>
     </div>
     <p class="legend"></p>
-    <p class="map-note">Select a country, a marker or a region view to filter the records below; select it again to clear. The same record can appear in all three counts: once in its country's shading, once at its place or in its country's ring, and once under its basin. On the whole world only rings of 10 records or more are drawn, and a ring that would cover a larger one is left out until you zoom in<span class="ring-note"></span>. Places are matched by name to geoBoundaries (CC BY 4.0) and Natural Earth places; where the location field is vague, the place was read from the record's own title and summary. In a selected country, dashed brown lines are rivers that records name without any place along them. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Shading counts sources, not mining events.</p>
+    <p class="map-note">Select a country, a marker or a region view to filter the records below; select it again to clear. To zoom, use the + and − buttons, pinch, hold Ctrl or ⌘ while scrolling, or double-click; drag to move the map. Zooming changes what the map shows, not the records listed. The same record can appear in all three counts: once in its country's shading, once at its place or in its country's ring, and once under its basin. On the whole world only rings of 10 records or more are drawn, and a ring that would cover a larger one is left out until you zoom in<span class="ring-note"></span>. Places are matched by name to geoBoundaries (CC BY 4.0) and Natural Earth places; where the location field is vague, the place was read from the record's own title and summary. In a selected country, dashed brown lines are rivers that records name without any place along them. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Shading counts sources, not mining events.</p>
     <form class="filters" id="filters" role="search">
       <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
@@ -346,14 +347,16 @@ function archivePage(params) {
     $('#export', view).disabled = $('#export-ris', view).disabled = !list.length;
   };
   // The map shades what the other filters leave; a country or basin filter shows as the selection.
-  let intro = true;
+  let intro = true, theMap = null;
   const drawMap = () => {
     const sel = f.site === 'none' && f.country ? {kind: 'noplace', id: f.country} : f.site ? {kind: 'site', id: f.site} : f.river && showPlaces && f.country ? {kind: 'river', id: f.river} : f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
-    const map = countryMap($('.the-map', view), {records: filterRecords(state.records, {...f, basin: '', country: '', layer: '', site: ''}), basins: state.registry.basins},
-      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel, filtered: FILTER_KEYS.some(k => f[k] && !['basin', 'country', 'layer', 'site'].includes(k)), places: showPlaces, country: f.country, showBasins, showNoPlace, box: mbox,
+    const map = theMap = countryMap($('.the-map', view), {records: filterRecords(state.records, {...f, basin: '', country: '', layer: '', site: ''}), basins: state.registry.basins},
+      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel, filtered: FILTER_KEYS.some(k => f[k] && !['basin', 'country', 'layer', 'site'].includes(k)), places: showPlaces, country: f.country, showBasins, showNoPlace, box: mbox, onFrame: b => { if (!b && mview !== 'world') { mbox = null; mview = 'world'; update(); return; } mbox = b; drawMap(); },
         onPick: s => { if (s?.kind === 'stack') { mbox = s.box; update(); return; } if (s?.kind === 'noplace') { f.country = s.id; f.site = 'none'; f.basin = ''; f.river = ''; mbox = null; update(); return; } if (s?.kind === 'country') mbox = null; if (s?.kind === 'site') { f.site = s.id; update(); return; } if (s?.kind === 'river') { f.river = s.id; update(); return; } if (!s && f.river && showPlaces && f.country) { f.river = ''; update(); return; } if (!s && f.site) { f.site = ''; update(); return; } f.site = ''; f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
     intro = false;
-    $('.swipe', view).hidden = mview !== 'world';   /* shown on phones only, where the world map scrolls sideways */
+    $('.zoomer [data-zoom="reset"]', view).hidden = !mbox;
+    view.querySelectorAll('.archive [data-view]').forEach(b => b.setAttribute('aria-pressed', String(!mbox && b.dataset.view === mview)));
+    $('.swipe', view).hidden = mview !== 'world' || Boolean(mbox);   /* shown on phones only, where the world map scrolls sideways */
     $('.legend', view).innerHTML = map.steps.map((s, i) => `<span><i style="background:${SHADES[i]}"></i>${fmt(s)}${i === map.steps.length - 1 ? '+' : s === map.steps[i + 1] - 1 ? '' : '–' + fmt(map.steps[i + 1] - 1)}</span>`).join('') +
       '<span class="l-what">records naming the country</span>' + (showBasins && f.layer !== WATCHED ? '<span><i class="dia lit"></i>basin with research only</span>' : '') + (showPlaces && f.country ? '<span><i class="rline"></i>river named, no place</span>' : '');
     const st = map.stats, on = {places: showPlaces, noplace: showNoPlace, basins: showBasins};
@@ -387,6 +390,10 @@ function archivePage(params) {
   });
   form.addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); f.q = form.elements.q.value.trim(); update(); });
   form.addEventListener('reset', e => { e.preventDefault(); for (const k of FILTER_KEYS) f[k] = ''; form.elements.q.value = ''; mview = 'world'; mbox = null; update(); });
+  $('.zoomer', view).addEventListener('click', e => {
+    const z = e.target.closest('[data-zoom]')?.dataset.zoom;
+    if (z === 'reset') { mbox = null; drawMap(); } else if (z) theMap?.zoom(z === 'in' ? .5 : 2);
+  });
   $('.map-key', view).addEventListener('click', e => {
     const k = e.target.closest('.key')?.dataset.key;
     if (k === 'places') { showPlaces = !showPlaces; if (!showPlaces && f.site !== 'none') f.site = ''; }

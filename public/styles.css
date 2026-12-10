@@ -197,6 +197,11 @@ select option { background: var(--bg-2); color: var(--text); }
 .k-site { fill: var(--sand); fill-opacity: .8; } .k-ring { fill: rgba(8, 20, 17, .5); stroke: var(--sand-2); stroke-width: 1.6; stroke-dasharray: 3.2 2.6; } .k-pin { fill: var(--cyan); }
 @media (max-width: 860px) { .map-key { grid-template-columns: 1fr; } }
 .legend i.rline { display: inline-block; width: 16px; height: 0; border-top: 3px dashed #b07a33; vertical-align: middle; background: none; border-radius: 0; }
+.zoomer { position: absolute; right: clamp(14px, 2vw, 30px); top: clamp(14px, 2vw, 30px); z-index: 4; display: flex; flex-direction: column; gap: 6px; }
+.zoomer button { width: 36px; height: 36px; border-radius: 12px; border: 1px solid var(--line-2); background: rgba(10, 29, 26, .88); backdrop-filter: blur(8px); color: var(--text); font: 500 20px/1 var(--sans); cursor: pointer; transition: border-color .2s, color .2s; }
+.zoomer button:hover { border-color: var(--sand); color: var(--sand); }
+.cmap { cursor: grab; } .cmap.dragging { cursor: grabbing; } .cmap.dragging * { pointer-events: none; }
+.cmap:not([data-view="world"]) { touch-action: pan-y; }
 .map-note { margin: 6px 0 0; font-size: 12.5px; color: var(--dim); }
 .sel-card { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 36px; margin-top: 22px; padding: 18px 22px; min-height: 92px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); }
 .sel-card > * { animation: fade .35s ease-out; }
@@ -473,6 +478,7 @@ dialog::backdrop { background: rgba(2, 8, 7, .7); backdrop-filter: blur(4px); }
 
   /* map */
   .map-frame { padding: 8px; }
+  .zoomer { right: 12px; top: 12px; gap: 4px; } .zoomer button { width: 30px; height: 30px; border-radius: 10px; font-size: 17px; }
   .the-map { overflow-x: auto; scrollbar-width: none; }   /* the world keeps a readable size and scrolls sideways */
   .the-map .cmap[data-view="world"] { width: 640px; max-width: none; }
   .swipe { display: block; margin: 10px 0 0; font-size: 13px; color: var(--muted); }
