@@ -2398,6 +2398,103 @@
     "The flood submerged the treatment plant, which caters water to 80 percent of the residents"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BTN-049",
+   "title": "New boulder containment zone expected to boost export",
+   "titleEn": "New boulder containment zone expected to boost export",
+   "publisher": "Bhutan Broadcasting Service",
+   "authors": "Sonam Penjor",
+   "category": "News",
+   "date": "2020-12-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2020-12-19T12:49:49+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Bhutan"
+   ],
+   "basins": [
+    "gbm"
+   ],
+   "counties": [
+    "Chhukha"
+   ],
+   "location": "Amochhu area, Phuentshogling",
+   "rivers": [
+    "Amochhu"
+   ],
+   "materials": [
+    "Boulders",
+    "Stone aggregates"
+   ],
+   "topics": [
+    "boulder export",
+    "trade facilities",
+    "COVID-19",
+    "Bangladesh and India markets"
+   ],
+   "summary": "BBS reports that a boulder export containment zone opened in the Amochhu area of Phuentshogling to revive exports of boulders, stone aggregates and minerals, which had resumed in mid-September after the March border closure but had not picked up without such a facility. The president of the Bhutan Exporters Association said His Majesty granted eight acres of land for it, that it houses customs, forest and clearing offices and a weighbridge, can hold 250-300 vehicles and cost Nu 16.5 M to build, with COVID-19 safeguards for foreign drivers. Since September, boulders, aggregates and minerals worth over USD 10 M had gone to Bangladesh and more than Nu 48 M to India.",
+   "hasLocalSummary": false,
+   "limitations": "Trade-focused report; it does not describe extraction sites or their environmental effects beyond placing the trade in the Amochhu area. Figures come from the exporters' association.",
+   "url": "https://www.bbs.bt/141055/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "capacity to house 250-300 vehicles and we spent Nu 16.5 M to develop it",
+    "worth over USD 10 M were exported to Bangladesh",
+    "the export to India accounted for worth more than Nu 48 M"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "BTN-050",
+   "title": "Boulder export from Samtse remains uninterrupted",
+   "titleEn": "Boulder export from Samtse remains uninterrupted",
+   "publisher": "Bhutan Broadcasting Service",
+   "authors": "Sherub Dorji",
+   "category": "News",
+   "date": "2020-12-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2020-12-25T11:11:25+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Bhutan"
+   ],
+   "basins": [
+    "gbm"
+   ],
+   "counties": [
+    "Samtse"
+   ],
+   "location": "Samtse",
+   "rivers": [],
+   "materials": [
+    "Boulders",
+    "Riverbed materials"
+   ],
+   "topics": [
+    "boulder export",
+    "riverbed materials",
+    "COVID-19 lockdown",
+    "trade to India and Bangladesh"
+   ],
+   "summary": "BBS reports that exports of boulders and riverbed materials from Samtse continued during Bhutan's nationwide COVID-19 lockdown, helped by a containment area and dry port. On the first day of the lockdown 37 trucks carrying boulders and riverbed materials left for India and Bangladesh, and another 193 left the following day. Mandarin exports also continued, after checkpoint problems were sorted out with dzongkhag officials and police, while imports were limited to essential items.",
+   "hasLocalSummary": false,
+   "limitations": "Short trade report; no extraction sites, rivers or volumes are named beyond truck counts.",
+   "url": "https://www.bbs.bt/141351/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "37 trucks ferrying boulders and riverbed materials left for India and Bangladesh",
+    "Additional 193 trucks left yesterday"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2443,6 +2540,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-7",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-6",
    "date": "2026-12-10",
