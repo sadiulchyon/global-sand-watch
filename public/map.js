@@ -1,5 +1,8 @@
-// World map: countries shaded by the number of records that name them, a dot for every river basin.
-// Hovering shows a country's or basin's counts; selecting one keeps it highlighted.
+// World map: countries shaded by the number of records that name them. Three kinds of marker sit on top:
+// a dot for each place records name, a dashed ring per country for its records that name no place,
+// and a diamond for each river basin. Markers of one kind never overlap: basins that would are drawn as one
+// stacked diamond that zooms in when selected, and a ring that would cover a larger one is left for a closer view.
+// On the whole world only rings of 10 records or more are drawn; zoomed in, every ring is, with its count inside.
 import {WORLD, countryShapes} from './world-shapes.js';
 import {rivers} from './world-rivers.js';
 import {esc, fmt, RESEARCH, REDUCED} from './util.js';
@@ -62,14 +65,14 @@ function labels(vb, pins, t, level) {
 const startX = p => +(/M\s*(-?[\d.]+)/.exec(p)?.[1] || 0);
 
 export function tally(records, layer = '') {
-  const country = new Map(), basin = new Map(), rCountry = new Map(), rBasin = new Map(), bump = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+  const country = new Map(), basin = new Map(), rCountry = new Map(), rBasin = new Map(), noPlace = new Map(), bump = (m, k) => m.set(k, (m.get(k) || 0) + 1);
   for (const r of records) {
     if (layer && r.layer !== layer) continue;
     const research = r.layer === RESEARCH;
-    for (const c of r.countries) { bump(country, c); if (research) bump(rCountry, c); }
+    for (const c of r.countries) { bump(country, c); if (research) bump(rCountry, c); if (!r.place) bump(noPlace, c); }
     for (const b of r.basins) { bump(basin, b); if (research) bump(rBasin, b); }
   }
-  return {country, basin, rCountry, rBasin};
+  return {country, basin, rCountry, rBasin, noPlace};
 }
 
 // Reported places: records placed at the admin unit or town their location text names (lenses/places.json).
@@ -108,50 +111,99 @@ function countryBox(name, sites) {
   return [x0, y0, x1 - x0, y1 - y0];
 }
 
-export function countryMap(host, {records, basins}, {layer = '', view = 'world', intro = false, tip = null, selected = null, onPick = null, keys = true, filtered = false, places = false, country = ''} = {}) {
+// The frame's shape is kept, so a box drawn round a few markers fills the map the way the fixed views do.
+function fit(x0, y0, x1, y1, min = 0) {
+  const ratio = WORLD.width / WORLD.height;
+  let w = Math.max(x1 - x0, min), h = Math.max(y1 - y0, min / ratio);
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  if (w / h < ratio) w = h * ratio; else h = w / ratio;
+  return [cx - w / 2, cy - h / 2, w, h];
+}
+// Basins whose diamonds would touch at this zoom share one stacked diamond, placed on the busiest of them.
+function cluster(pins, count, reach, alone) {
+  const groups = [];
+  for (const b of [...pins].sort((a, b) => count(b) - count(a))) {
+    const [x, y] = project(...b.pin);
+    const g = b.id === alone ? null : groups.find(g => !g.alone && Math.hypot(g.x - x, g.y - y) < reach);
+    if (g) g.items.push(b); else groups.push({x, y, items: [b], alone: b.id === alone});
+  }
+  return groups;
+}
+const RING_STEPS = [[100, 6.4], [10, 4.6], [1, 3]];   // records with no place in a country: ring radius in three steps
+
+export function countryMap(host, {records, basins}, {layer = '', view = 'world', intro = false, tip = null, selected = null, onPick = null, keys = true, filtered = false, places = false, country = '', showBasins = true, showNoPlace = false, box = null} = {}) {
   const t = tally(records, layer), named = new Set(records.flatMap(r => r.rivers || []));   // smaller rivers are drawn when zoomed in if a record names them
   const steps = layer === RESEARCH ? LEVELS.research : LEVELS.all;
   const level = n => n ? steps.filter(s => n >= s).length : 0;
   // Research-only basins are drawn first, so the watched basins sit on top of them. When the records are filtered
   // (a search, a theme, a year...), basins with no matching record are left out rather than drawn as 'in preparation'.
   const pins = basins.filter(b => b.pin && (t.basin.get(b.id) || (!filtered && !b.layer && layer !== RESEARCH) || (selected?.kind === 'basin' && selected.id === b.id))).sort((a, b) => (b.layer ? 1 : 0) - (a.layer ? 1 : 0));
-  const busiest = new Set(pins.filter(b => !b.layer).sort((a, b) => (t.basin.get(b.id) || 0) - (t.basin.get(a.id) || 0)).slice(0, 8).map(b => b.id));
   const sites = places ? sitesOf(records, layer, country) : [];
   const onRiver = places && country ? riversOf(records, layer, country) : new Map();
-  const vb = (places && country && countryBox(country, sites)) || VIEWS[view] || VIEWS.world, zoom = Math.pow(vb[2] / WORLD.width, .7);   // pins keep a similar size on screen when zoomed in
+  const vb = box || (places && country && countryBox(country, sites)) || VIEWS[view] || VIEWS.world, zoom = Math.pow(vb[2] / WORLD.width, .7);   // pins keep a similar size on screen when zoomed in
   const zoomed = vb[2] < WORLD.width;
   const tab = keys ? ' tabindex="0"' : '';
-  host.innerHTML = `<svg class="cmap${intro && !REDUCED ? ' intro' : ''}${sites.length && country ? ' sites-on' : ''}" data-view="${esc(view)}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map: countries shaded by the number of records that name them, with a dot for each river basin">
+  const D = 2.7 * zoom;   // half the width of a basin diamond
+  const groups = showBasins ? cluster(pins, b => t.basin.get(b.id) || 0, D * 2.25, selected?.kind === 'basin' ? selected.id : '') : [];
+  const diamond = r => `M0,${(-r).toFixed(2)}L${r.toFixed(2)},0L0,${r.toFixed(2)}L${(-r).toFixed(2)},0Z`;
+  // Rings: the largest counts first; one that would touch a ring already drawn is tried at the smallest size, then left out.
+  const rings = [];
+  if (showNoPlace) for (const [name, n] of [...t.noPlace.entries()].sort((a, b) => b[1] - a[1])) {
+    const a = anchor(name, countryShapes[name] || '');
+    const chosen = selected?.kind === 'noplace' && selected.id === name;
+    if (!a || (!zoomed && n < 10 && !chosen)) continue;
+    const want = RING_STEPS.find(([min]) => n >= min)[1] * zoom, small = RING_STEPS[2][1] * zoom;
+    const free = (r, x = a.x, y = a.y) => !rings.some(o => Math.hypot(o.x - x, o.y - y) < o.r + r + .6 * zoom);
+    const r = free(want) || chosen ? want : free(small) ? small : 0;
+    if (!r) continue;
+    // Step off a basin diamond the ring would sit on, staying inside the country and clear of other rings.
+    const clear = (x, y) => !groups.some(g => Math.hypot(g.x - x, g.y - y) < r + D * 1.3), step = r + D * 1.6;
+    const spot = clear(a.x, a.y) ? [a.x, a.y] : [[step, 0], [-step, 0], [0, step], [0, -step], [step * .7, step * .7], [-step * .7, step * .7], [step * .7, -step * .7], [-step * .7, -step * .7]]
+      .map(([dx, dy]) => [a.x + dx, a.y + dy]).find(([x, y]) => clear(x, y) && free(r, x, y) && inside(a.pts, x, y)) || [a.x, a.y];
+    rings.push({name, n, x: spot[0], y: spot[1], r});
+  }
+  const marks = [...groups.map(g => [g.x, g.y, D * 1.5]), ...rings.map(o => [o.x, o.y, o.r])];
+  host.innerHTML = `<svg class="cmap${intro && !REDUCED ? ' intro' : ''}${sites.length && country ? ' sites-on' : ''}" data-view="${box ? 'box' : esc(view)}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map: countries shaded by the number of records that name them, with dots for named places, rings for records with no place and diamonds for river basins">
     <g class="lands">${Object.entries(countryShapes).map(([name, p]) => {
       const n = t.country.get(name) || 0;
-      return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${t.rCountry.get(name) || 0}" style="--x:${(startX(p) / WORLD.width).toFixed(3)}"${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
+      return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${t.rCountry.get(name) || 0}" data-u="${t.noPlace.get(name) || 0}" style="--x:${(startX(p) / WORLD.width).toFixed(3)}"${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
     }).join('')}</g>
     <g class="rivers" aria-hidden="true">${rivers.filter(([rank, name]) => rank <= (zoomed ? 5 : 3) || (zoomed && named.has(name))).map(([rank, , d]) => `<path d="${d}" class="r${Math.min(rank, 4)}"/>`).join('')}</g>
     <g class="river-recs">${rivers.filter(([, name]) => onRiver.has(name)).map(([, name, d]) => `<path d="${d}" class="rrec" data-kind="river" data-id="${esc(name)}" data-name="${esc(name)}" data-n="${onRiver.get(name)}" data-r="0"${tab} role="button" aria-label="${esc(name)}: ${fmt(onRiver.get(name))} records name the river but no place"/>`).join('')}</g>
-    <g class="labels" aria-hidden="true">${labels(vb, pins.map(b => [...project(...b.pin), (b.layer ? 2.5 : 3 + Math.sqrt(t.basin.get(b.id) || 0) / 7) * zoom * 1.3]), t, level)}</g>
+    <g class="labels" aria-hidden="true">${labels(vb, marks, t, level)}</g>
     <g class="sites">${sites.map(s => {
       const [x, y] = project(s.lon, s.lat), r = (.55 + Math.sqrt(s.n) * .32) * zoom;
       return `<circle class="site" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${r.toFixed(2)}" data-kind="site" data-id="${s.k}" data-name="${esc(s.name)}" data-level="${esc(s.level)}" data-n="${s.n}" data-r="0"${tab} role="button" aria-label="${esc(s.name)}: ${fmt(s.n)} records"/>`;
     }).join('')}</g>
-    <g class="pins">${pins.map(b => {
-      const [x, y] = project(...b.pin), n = t.basin.get(b.id) || 0;
-      const r = (!n ? 2.6 : b.layer ? 1.6 + Math.sqrt(n) / 3 : 3 + Math.sqrt(n) / 7) * zoom;
-      return `<g class="pin${b.layer ? ' lit' : ''}${n ? '' : ' planned'}" data-kind="basin" data-id="${esc(b.id)}" data-name="${esc(b.name)}" data-n="${n}" data-r="${t.rBasin.get(b.id) || 0}" style="--x:${(x / WORLD.width).toFixed(3)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"${tab} role="button" aria-label="${esc(b.name)}: ${n ? `${fmt(n)} records` : 'watch in preparation'}">${busiest.has(b.id) ? `<circle class="ring" r="${r.toFixed(2)}"/>` : ''}<circle class="core" r="${r.toFixed(2)}"/></g>`;
+    <g class="rings">${rings.map(o => `<g class="noplace" data-kind="noplace" data-id="${esc(o.name)}" data-name="${esc(o.name)}" data-n="${o.n}" data-r="0" transform="translate(${o.x.toFixed(1)} ${o.y.toFixed(1)})"${tab} role="button" aria-label="${esc(o.name)}: ${fmt(o.n)} records name no place"><circle class="hit" r="${o.r.toFixed(2)}"/><circle class="ring" r="${o.r.toFixed(2)}"/>${zoomed ? `<text font-size="${(o.r * (o.n > 999 ? .58 : o.n > 99 ? .72 : o.n > 9 ? .9 : 1.05)).toFixed(2)}">${o.n}</text>` : ''}</g>`).join('')}</g>
+    <g class="pins">${groups.map(g => {
+      const b = g.items[0], many = g.items.length > 1, n = g.items.reduce((sum, x) => sum + (t.basin.get(x.id) || 0), 0), lit = g.items.every(x => x.layer);
+      const names = g.items.slice(0, 3).map(x => x.short || x.name).join(', ') + (g.items.length > 3 ? ` and ${g.items.length - 3} more` : '');
+      const xs = g.items.map(x => project(...x.pin)[0]), ys = g.items.map(x => project(...x.pin)[1]), pad = D * 5;
+      const zoomTo = many ? fit(Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) + pad, Math.max(...ys) + pad, Math.min(vb[2] * .45, 60)).map(v => v.toFixed(1)).join(' ') : '';
+      return many
+        ? `<g class="pin stack${lit ? ' lit' : ''}" data-kind="stack" data-id="${esc(g.items.map(x => x.id).join(' '))}" data-name="${g.items.length} river basins" data-names="${esc(names)}" data-box="${zoomTo}" data-n="${n}" data-r="0" style="--x:${(g.x / WORLD.width).toFixed(3)}" transform="translate(${g.x.toFixed(1)} ${g.y.toFixed(1)})"${tab} role="button" aria-label="${g.items.length} river basins close together (${esc(names)}): select to zoom in"><path class="under" d="${diamond(D * 1.25)}" transform="translate(${(D * .55).toFixed(2)} ${(-D * .55).toFixed(2)})"/><path class="core" d="${diamond(D * 1.25)}"/></g>`
+        : `<g class="pin${b.layer ? ' lit' : ''}${n ? '' : ' planned'}" data-kind="basin" data-id="${esc(b.id)}" data-name="${esc(b.name)}" data-n="${n}" data-r="${t.rBasin.get(b.id) || 0}" style="--x:${(g.x / WORLD.width).toFixed(3)}" transform="translate(${g.x.toFixed(1)} ${g.y.toFixed(1)})"${tab} role="button" aria-label="${esc(b.name)}: ${n ? `${fmt(n)} records` : 'watch in preparation'}"><path class="core" d="${diamond(D)}"/></g>`;
     }).join('')}</g>
   </svg>`;
   const svg = host.querySelector('svg');
   if (svg.classList.contains('intro')) setTimeout(() => svg.classList.remove('intro'), 2600);   // a later re-ordering must not replay the fade
-  const target = el => el?.closest?.('.pin, .site, .rrec, path.has');
+  const target = el => el?.closest?.('.pin, .noplace, .site, .rrec, path.has');
   const label = el => el.dataset.kind === 'country' ? el.dataset.id : el.dataset.name;
   const pick = el => {
     svg.querySelectorAll('.sel').forEach(x => x.classList.remove('sel'));
+    if (el?.dataset.kind === 'stack') { onPick?.({kind: 'stack', box: el.dataset.box.split(' ').map(Number)}); return; }
     if (el) { el.classList.add('sel'); el.parentNode.append(el); }   // drawn last, so its outline shows
     onPick?.(el ? {kind: el.dataset.kind, id: el.dataset.id, name: label(el)} : null);
   };
   if (tip) {
     const show = (el, x, y) => {
-      const n = +el.dataset.n, r = +el.dataset.r;
-      const what = el.dataset.kind === 'site' ? `${fmt(n)} ${n === 1 ? 'record' : 'records'} · ${esc(el.dataset.level)}, approximate` :
+      const n = +el.dataset.n, r = +el.dataset.r, u = +el.dataset.u, kind = el.dataset.kind, recs = n === 1 ? 'record' : 'records';
+      const what = kind === 'noplace' ? `${fmt(n)} ${recs} with no place named · country level only` :
+        kind === 'stack' ? `${esc(el.dataset.names)} · ${fmt(n)} records · select to zoom in` :
+        kind === 'country' && places && layer !== RESEARCH ? `${fmt(n)} ${recs}${!layer && r ? ` · ${fmt(r)} research` : ''}<br>${fmt(n - u)} at named places · ${fmt(u)} with no place named` :
+        kind === 'basin' && n ? `River basin · ${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : recs}${!layer && r ? ` · ${fmt(r)} research` : ''}` :
+        el.dataset.kind === 'site' ? `${fmt(n)} ${n === 1 ? 'record' : 'records'} · ${esc(el.dataset.level)}, approximate` :
         el.dataset.kind === 'river' ? `${fmt(n)} ${n === 1 ? 'record names' : 'records name'} the river but no place along it` : !n ? 'Watch in preparation' : layer ? `${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : 'records'}` : `${fmt(n)} records${r ? ` · ${fmt(r)} research` : ''}`;
       tip.innerHTML = `<strong>${esc(label(el))}</strong>${what}`;
       const frame = tip.parentElement.getBoundingClientRect();
@@ -174,5 +226,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     const el = svg.querySelector('.sel'), b = el?.getBoundingClientRect(), frame = host.getBoundingClientRect();
     host.scrollLeft = (b ? b.left - frame.left + b.width / 2 : host.scrollWidth * .62) - host.clientWidth / 2;
   }
-  return {steps, clear: () => pick(null)};
+  const inLayer = records.filter(r => !layer || r.layer === layer);
+  return {steps, clear: () => pick(null), stats: {placed: inLayer.filter(r => r.place).length, places: new Set(inLayer.filter(r => r.place).map(siteKey)).size,
+    noPlace: inLayer.filter(r => !r.place).length, basins: pins.filter(b => t.basin.get(b.id)).length, hiddenRings: showNoPlace ? [...t.noPlace.keys()].filter(c => countryShapes[c]).length - rings.length : 0}};
 }

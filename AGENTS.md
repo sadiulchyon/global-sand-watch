@@ -17,7 +17,7 @@ Three kinds of source feed it:
 ## Layout
 
 - `public/watches.json`: registry of watches and basins. `public/data/archive.json`: generated, never edit by hand.
-- Site: `public/app.js` (views: home, archive with the map, insights, policies; the Method page and the Open data links are hidden for now, owner 8 December 2026, with copies in the project files under `private-site/`), `map.js`, `core.js`, `styles.css`. Map data: `world-shapes.js` and `world-rivers.js`, built by `scripts/map/`. Home field strip: `public/media.json` and `public/media/` (owner's field photos and clips, web copies).
+- Site: `public/app.js` (views: home, archive with the map, insights, policies; the map draws dots for named places, a dashed ring per country for records naming no place, and diamonds for basins, each switched from the key under it; the Method page and the Open data links are hidden for now, owner 8 December 2026, with copies in the project files under `private-site/`), `map.js`, `core.js`, `styles.css`. Map data: `world-shapes.js` and `world-rivers.js`, built by `scripts/map/`. Home field strip: `public/media.json` and `public/media/` (owner's field photos and clips, web copies).
 - `scripts/`: `sync.mjs` (build the archive), `check.mjs` (validate), `serve.mjs` (local preview, port 4173), `build-pages.mjs`.
 - `watches/<id>/`: `archive.json`, `collector.json`, `collection-plan.json`, and `removed.json` where records were taken out.
 - `tools/press/`: country config (`regions.py`), agent brief (`brief.md`), `import_press.py`, `robots.py`, `exclude.py`, `remove.py`, `known_urls.py`.

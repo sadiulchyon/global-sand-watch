@@ -249,7 +249,7 @@ let current = [];   // the records in view, for export
 function archivePage(params) {
   const f = Object.fromEntries(FILTER_KEYS.map(k => [k, params[k] || '']));
   let sort = ['oldest', 'title'].includes(params.sort) ? params.sort : 'newest', shown = PAGE;
-  let mview = VIEWS[params.view] ? params.view : 'world', showPlaces = params.places !== 'off';
+  let mview = VIEWS[params.view] ? params.view : 'world', showPlaces = params.places !== 'off', showNoPlace = params.noplace !== 'off', showBasins = params.basins !== 'off', mbox = null;   // mbox: a frame zoomed to by selecting stacked basins
   const open = EXTRA.some(k => f[k]);
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
   view.innerHTML = `<section class="archive wrap">
@@ -257,12 +257,19 @@ function archivePage(params) {
     <figure class="map-frame"><div class="the-map"></div><div class="tip" hidden></div></figure>
     <div class="map-controls below">
         <div class="seg" role="group" aria-label="Evidence">${LAYERS.map(([v, t]) => `<button type="button" data-layer="${esc(v)}">${t === 'All' ? 'All evidence' : t}</button>`).join('')}</div>
-        <button type="button" class="places-toggle" aria-pressed="true">Reported places</button>
         <div class="seg" role="group" aria-label="Map view">${VIEW_NAMES.map(([v, t]) => `<button type="button" data-view="${v}"${SHORT_VIEW[v] ? ` aria-label="${esc(t)}"><span class="wide">${esc(t)}</span><span class="narrow">${esc(SHORT_VIEW[v])}</span>` : `>${esc(t)}`}</button>`).join('')}</div>
       </div>
     <p class="swipe" hidden>Swipe the map sideways to see the rest of the world.</p>
+    <div class="map-key" role="group" aria-label="Map key: what each marker shows. Select one to show or hide it.">
+      <button type="button" class="key" data-key="places" aria-pressed="true"><svg viewBox="0 0 28 28" aria-hidden="true"><circle class="k-site" cx="9" cy="17" r="3"/><circle class="k-site" cx="17" cy="10" r="5"/><circle class="k-site" cx="21" cy="20" r="2"/></svg>
+        <span><b>Named places</b><em data-count="places"></em><small>A dot on each village, town or district that records name. It marks the named unit, not the exact pit; a larger dot holds more records.</small></span></button>
+      <button type="button" class="key" data-key="noplace" aria-pressed="true"><svg viewBox="0 0 28 28" aria-hidden="true"><circle class="k-ring" cx="14" cy="14" r="9"/></svg>
+        <span><b>No place named</b><em data-count="noplace"></em><small>One dashed ring per country for its records that give only the country or a river. Three sizes: 1–9, 10–99, 100 or more; zoomed in, the count is written inside.</small></span></button>
+      <button type="button" class="key" data-key="basins" aria-pressed="true"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="k-pin" d="M14,5L23,14L14,23L5,14Z"/></svg>
+        <span><b>River basins</b><em data-count="basins"></em><small>A diamond near the middle of each basin. Selecting it lists every record filed under that basin, with or without a place. Stacked diamonds are basins close together: select to zoom in.</small></span></button>
+    </div>
     <p class="legend"></p>
-    <p class="map-note">Select a country, a river basin or a region view to filter the records below; select a country or basin again to clear. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Large dots are approximate basin positions. Small dots are the places records name (a village, union, commune, sub-district, town or district), matched by name to geoBoundaries (CC BY 4.0) and Natural Earth places; each marks the named unit, not the exact site. Where the location field is vague, the place was read from the record's own title and summary. Select a country to zoom to its places, and a small dot to list its records. In a selected country, dashed brown lines are rivers that records name without any place along them; select one to list those records. Shading counts sources, not mining events.</p>
+    <p class="map-note">Select a country, a marker or a region view to filter the records below; select it again to clear. The same record can appear in all three counts: once in its country's shading, once at its place or in its country's ring, and once under its basin. On the whole world only rings of 10 records or more are drawn, and a ring that would cover a larger one is left out until you zoom in<span class="ring-note"></span>. Places are matched by name to geoBoundaries (CC BY 4.0) and Natural Earth places; where the location field is vague, the place was read from the record's own title and summary. In a selected country, dashed brown lines are rivers that records name without any place along them. Boundaries: Natural Earth 1:110m; rivers: Natural Earth 1:50m (both public domain). Shading counts sources, not mining events.</p>
     <form class="filters" id="filters" role="search">
       <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
@@ -313,7 +320,7 @@ function archivePage(params) {
       sel.closest('label').classList.toggle('on', Boolean(f[key]));
     }
     view.querySelectorAll('.archive [data-layer]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.layer === f.layer)));
-    view.querySelectorAll('.archive [data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === mview)));
+    view.querySelectorAll('.archive [data-view]').forEach(b => b.setAttribute('aria-pressed', String(!mbox && b.dataset.view === mview)));
     const extra = EXTRA.filter(k => f[k]).length;
     $('.toggle b', view).textContent = extra ? `(${extra})` : '';
   };
@@ -341,15 +348,18 @@ function archivePage(params) {
   // The map shades what the other filters leave; a country or basin filter shows as the selection.
   let intro = true;
   const drawMap = () => {
-    const sel = f.site ? {kind: 'site', id: f.site} : f.river && showPlaces && f.country ? {kind: 'river', id: f.river} : f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
+    const sel = f.site === 'none' && f.country ? {kind: 'noplace', id: f.country} : f.site ? {kind: 'site', id: f.site} : f.river && showPlaces && f.country ? {kind: 'river', id: f.river} : f.basin ? {kind: 'basin', id: f.basin} : f.country ? {kind: 'country', id: f.country} : null;
     const map = countryMap($('.the-map', view), {records: filterRecords(state.records, {...f, basin: '', country: '', layer: '', site: ''}), basins: state.registry.basins},
-      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel, filtered: FILTER_KEYS.some(k => f[k] && !['basin', 'country', 'layer', 'site'].includes(k)), places: showPlaces, country: f.country,
-        onPick: s => { if (s?.kind === 'site') { f.site = s.id; update(); return; } if (s?.kind === 'river') { f.river = s.id; update(); return; } if (!s && f.river && showPlaces && f.country) { f.river = ''; update(); return; } if (!s && f.site) { f.site = ''; update(); return; } f.site = ''; f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
+      {layer: f.layer, view: mview, intro, tip: $('.map-frame .tip', view), selected: sel, filtered: FILTER_KEYS.some(k => f[k] && !['basin', 'country', 'layer', 'site'].includes(k)), places: showPlaces, country: f.country, showBasins, showNoPlace, box: mbox,
+        onPick: s => { if (s?.kind === 'stack') { mbox = s.box; update(); return; } if (s?.kind === 'noplace') { f.country = s.id; f.site = 'none'; f.basin = ''; f.river = ''; mbox = null; update(); return; } if (s?.kind === 'country') mbox = null; if (s?.kind === 'site') { f.site = s.id; update(); return; } if (s?.kind === 'river') { f.river = s.id; update(); return; } if (!s && f.river && showPlaces && f.country) { f.river = ''; update(); return; } if (!s && f.site) { f.site = ''; update(); return; } f.site = ''; f.basin = s?.kind === 'basin' ? s.id : ''; f.country = s?.kind === 'country' ? s.id : ''; update(); }});
     intro = false;
     $('.swipe', view).hidden = mview !== 'world';   /* shown on phones only, where the world map scrolls sideways */
     $('.legend', view).innerHTML = map.steps.map((s, i) => `<span><i style="background:${SHADES[i]}"></i>${fmt(s)}${i === map.steps.length - 1 ? '+' : s === map.steps[i + 1] - 1 ? '' : '–' + fmt(map.steps[i + 1] - 1)}</span>`).join('') +
-      (f.layer === RESEARCH ? '' : '<span><i class="dot watched"></i>watched basin</span>') + (f.layer === WATCHED ? '' : '<span><i class="dot lit"></i>research only</span>') + (showPlaces ? '<span><i class="dot site"></i>reported place</span>' : '') + (showPlaces && f.country ? '<span><i class="rline"></i>river named, no place</span>' : '');
-    $('.places-toggle', view).setAttribute('aria-pressed', String(showPlaces));
+      '<span class="l-what">records naming the country</span>' + (showBasins && f.layer !== WATCHED ? '<span><i class="dia lit"></i>basin with research only</span>' : '') + (showPlaces && f.country ? '<span><i class="rline"></i>river named, no place</span>' : '');
+    const st = map.stats, on = {places: showPlaces, noplace: showNoPlace, basins: showBasins};
+    const counts = {places: `${fmt(st.placed)} records at ${fmt(st.places)} places`, noplace: `${fmt(st.noPlace)} records`, basins: `${fmt(st.basins)} basins with records`};
+    view.querySelectorAll('.map-key .key').forEach(b => { b.setAttribute('aria-pressed', String(on[b.dataset.key])); $('em', b).textContent = counts[b.dataset.key]; });
+    $('.ring-note', view).textContent = st.hiddenRings ? ` (${fmt(st.hiddenRings)} in this view)` : '';
   };
   const update = () => {
     shown = PAGE;
@@ -357,7 +367,7 @@ function archivePage(params) {
     drawMap();
     drawFilters();
     drawResults();
-    history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort, view: mview === 'world' ? '' : mview, places: showPlaces ? '' : 'off'}));
+    history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort, view: mview === 'world' ? '' : mview, places: showPlaces ? '' : 'off', noplace: showNoPlace ? '' : 'off', basins: showBasins ? '' : 'off'}));
   };
 
   let timer;
@@ -376,13 +386,20 @@ function archivePage(params) {
     timer = setTimeout(() => { f[el.name] = el.value.trim(); update(); }, el.name === 'q' ? 220 : 0);
   });
   form.addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); f.q = form.elements.q.value.trim(); update(); });
-  form.addEventListener('reset', e => { e.preventDefault(); for (const k of FILTER_KEYS) f[k] = ''; form.elements.q.value = ''; mview = 'world'; update(); });
+  form.addEventListener('reset', e => { e.preventDefault(); for (const k of FILTER_KEYS) f[k] = ''; form.elements.q.value = ''; mview = 'world'; mbox = null; update(); });
+  $('.map-key', view).addEventListener('click', e => {
+    const k = e.target.closest('.key')?.dataset.key;
+    if (k === 'places') { showPlaces = !showPlaces; if (!showPlaces && f.site !== 'none') f.site = ''; }
+    else if (k === 'noplace') { showNoPlace = !showNoPlace; if (!showNoPlace && f.site === 'none') f.site = ''; }
+    else if (k === 'basins') { showBasins = !showBasins; if (!showBasins) mbox = null; }
+    else return;
+    update();
+  });
   $('.map-controls', view).addEventListener('click', e => {
-    if (e.target.closest('.places-toggle')) { showPlaces = !showPlaces; if (!showPlaces) f.site = ''; update(); return; }
     const l = e.target.closest('[data-layer]'), v = e.target.closest('[data-view]');
     if (l) { f.layer = l.dataset.layer; update(); }
     if (v) {
-      mview = v.dataset.view;
+      mview = v.dataset.view; mbox = null;
       f.region = '';   // the view stands in for the region menu
       const regions = VIEW_REGIONS[mview];   // drop a basin or country selection the new view leaves out
       if (regions && f.basin && !regions.includes(state.basinById[f.basin]?.region)) f.basin = '';

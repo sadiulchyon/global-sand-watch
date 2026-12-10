@@ -62,7 +62,7 @@ export function matches(r, f, skip) {
     is('layer', v => r.layer === v) &&
     is('stage', v => (r.stages || []).includes(v)) &&
     is('domain', v => (r.domains || []).includes(v)) &&
-    is('site', v => Boolean(r.place) && `${r.place[0]},${r.place[1]}` === v) &&
+    is('site', v => v === 'none' ? !r.place : Boolean(r.place) && `${r.place[0]},${r.place[1]}` === v) &&   // 'none': records that name no place
     is('benefit', v => (r.benefits || []).includes(v)) &&
     is('impact', v => (r.impacts || []).includes(v)) &&
     is('unep', v => (r.unep || []).includes(Number(v))) &&
