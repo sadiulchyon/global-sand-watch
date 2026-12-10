@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "gabon",
  "records": [
   {
@@ -1061,6 +1061,107 @@
     "du décret 539/PR/MEFPN du 15 juillet 2005"
    ],
    "siteType": "estuary"
+  },
+  {
+   "id": "GAB-023",
+   "title": "Gestion du littoral : L'exploitation du sable des plages refait surface",
+   "titleEn": "Coastal management: beach sand extraction resurfaces",
+   "publisher": "L'Union",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-07-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 July 2024",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Gabon"
+   ],
+   "basins": [
+    "ga-coast"
+   ],
+   "counties": [
+    "Estuaire"
+   ],
+   "location": "Pointe Bokoué, Cap Estérias, near the buffer zone of Akanda National Park",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal beach mining",
+    "coastal erosion",
+    "ban not enforced",
+    "land fill",
+    "protected area"
+   ],
+   "summary": "Gabon's state daily reports that sand is again being dug from the shore at Pointe Bokoué, Cap Estérias, north of Libreville and close to the buffer zone of Akanda National Park, even though extraction on the coast is banned. The head of the geomatics laboratory at the national forestry school, who spotted the pit during a month of field visits, recalled a June 2006 cabinet decision banning quarry materials on the coast around Libreville and Port-Gentil. According to the paper's observations, the sand was being used by a business operator to fill a plot and was taken from the coastal sand bank that slows the sea. The expert said the sea had advanced nearly 15 metres along the shoreline in under a month. The bulldozer driver declined to comment.",
+   "hasLocalSummary": false,
+   "limitations": "Shoreline retreat figure is the expert's estimate. The operator is not named and did not respond. The page notes the full article is in the paper's digital edition; the online text is an excerpt. English headline and summary are machine-assisted translations.",
+   "url": "https://www.union.sonapresse.com/fr/gestion-du-littoral-lexploitation-du-sable-des-plages-refait-surface",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "par conseil des ministres du juin 2006, de l’interdiction d’exploitation des matériaux de carrière",
+    "la mer a déjà gagné, en moins d’un mois, près de 15 m sur la ligne de côte"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "GAB-024",
+   "title": "Protection de l’environnement : Carrières interdites",
+   "titleEn": "Environmental protection: quarries banned",
+   "publisher": "L'Union",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-07-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 8 July 2024",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Gabon"
+   ],
+   "basins": [
+    "ga-coast"
+   ],
+   "counties": [
+    "Estuaire",
+    "Ogooué-Maritime"
+   ],
+   "location": "Coast north of Libreville; Mandji island (Port-Gentil)",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand",
+    "Laterite",
+    "Fill sand"
+   ],
+   "topics": [
+    "ban",
+    "coastal erosion",
+    "quarry regulation",
+    "mines ministry"
+   ],
+   "summary": "L'Union reports that mines minister Christian Magnagna confirmed, in three communiqués, a ban on working quarry materials in risk zones, notably in Estuaire province north of Libreville and in Ogooué-Maritime. For Estuaire the aim is to protect Libreville's seafront from beach erosion; the paper recalls that the government had already decided in April 2011 to halt all sand extraction in that part of the capital. The ban covers all substances classed under the quarry regime, including sand, laterite, sandstone, limestone and fill sand, within 350 metres of the shoreline. The same ban has applied on Mandji island, Port-Gentil, since 2015. The government says it wants to end both illegal operations and their damaging methods.",
+   "hasLocalSummary": false,
+   "limitations": "The page gives only an excerpt; the communiqués are dated only as the previous 3 November. English headline and summary are machine-assisted translations.",
+   "url": "https://www.union.sonapresse.com/index.php/fr/protection-de-lenvironnement-carrieres-interdites",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "avait déjà décidé, en avril 2011, d’arrêter toute activité d’exploitation de sable",
+    "les zones situées dans un rayon de 350 mètres du littoral",
+    "Et l'interdiction reste identique sur l'Île Mandji (Port Gentil), depuis 2015."
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1116,6 +1217,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

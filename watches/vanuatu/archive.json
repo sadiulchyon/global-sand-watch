@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "vanuatu",
  "records": [
   {
@@ -340,6 +340,51 @@
     "Sand mining continues in Mele as shown in this photograph taken by a Daily Post reader"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "VUT-008",
+   "title": "Deplorable state of Mele Road",
+   "titleEn": "Deplorable state of Mele Road",
+   "publisher": "Vanuatu Daily Post",
+   "authors": "Concerned Citizen (letter to the editor)",
+   "category": "Opinion",
+   "date": "2024-06-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jun 14, 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Vanuatu"
+   ],
+   "basins": [
+    "vu-coast"
+   ],
+   "counties": [
+    "Shefa"
+   ],
+   "location": "Mele Road and Mele Beach, Efate",
+   "rivers": [
+    "Mele Beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "road damage",
+    "trucks",
+    "accountability"
+   ],
+   "summary": "A reader's letter to the Vanuatu Daily Post blames the poor condition of Mele Road near Port Vila on heavy dump trucks overloaded with wet sand from a sand mining operation on Mele Beach. The writer says the road was not built to carry such loads several times a day, that the operation's owners should be held responsible for the damage and pay for a new sealed road, and that it is unfair for the Public Works Department to keep patching the road while the trucks use it for free.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion letter from an anonymous reader; no evidence, operator name or official response is given.",
+   "url": "https://www.dailypost.vu/opinion/deplorable-state-of-mele-road/article_17a27259-ed1c-5534-a183-47bdc9e9928d.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -355,6 +400,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

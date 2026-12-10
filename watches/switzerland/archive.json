@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "switzerland",
  "records": [
   {
@@ -314,6 +314,56 @@
     "im Frühling 2014 öffentlich ausgeschrieben wurde"
    ],
    "siteType": "delta"
+  },
+  {
+   "id": "CHE-008",
+   "title": "Débordement du Rhône… évité?",
+   "titleEn": "Rhône overflow... avoidable?",
+   "publisher": "Le Nouvelliste",
+   "authors": "Jean-Louis Pitteloud",
+   "category": "Opinion",
+   "date": "2026-12-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4 déc. 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Switzerland"
+   ],
+   "basins": [
+    "rhone"
+   ],
+   "counties": [
+    "Valais"
+   ],
+   "location": "Sierre and the Noës gravel pit",
+   "rivers": [
+    "Rhône"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "river dredging",
+    "flood risk",
+    "gravel concession",
+    "Third Rhône Correction",
+    "regulation"
+   ],
+   "summary": "In a reader's letter to Le Nouvelliste, the writer argues that the 2024 Rhône overflow at Sierre could probably have been avoided. He claims safety officials let a railway bridge that should have been liftable become fixed, creating the first jam, and that dredging of the river by the Noës gravel pit was sharply cut from 2021, from 33'000 to 4'000 m3, on the officials' orders. According to the letter, in 2024 the concession holder asked to revisit the quantities and was refused, so it had to truck gravel in from France. The writer says the bridge was later dismantled and river dredging authorised again. He also criticises the long-running Third Rhône Correction project.",
+   "hasLocalSummary": false,
+   "limitations": "Reader's opinion letter; the figures and claims about the authorities are the writer's own and are not verified by the newspaper. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lenouvelliste.ch/courrier-des-lecteurs/debordement-du-rhone-evite-1524300",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "il passa de 33’000 à 4’000 m3",
+    "le débit du fleuve en 2024 n’était que très légèrement supérieur",
+    "Le curage du fleuve par la gravière de Noës fut considérablement diminué dès 2021"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -366,9 +416,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Le Nouvelliste",
+   "url": "https://www.lenouvelliste.ch/",
+   "kind": "Opinion",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

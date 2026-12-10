@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "timor-leste",
  "records": [
   {
@@ -332,6 +332,103 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "TLS-008",
+   "title": "Governu define área konsesaun tolu hala’o atividade mineira",
+   "titleEn": "Government defines three concession areas for mining activity",
+   "publisher": "TATOLI Agência Noticiosa de Timor-Leste",
+   "authors": "Antónia Gusmão",
+   "category": "Official",
+   "date": "2022-11-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: DILI, 16 novembru 2022",
+   "studyPeriod": "Not specified",
+   "language": "Tetum",
+   "countries": [
+    "East Timor"
+   ],
+   "basins": [
+    "tl-rivers"
+   ],
+   "counties": [
+    "Liquiçá",
+    "Manatuto"
+   ],
+   "location": "Loes River (Liquiçá); Laclo and Laleia rivers (Manatuto)",
+   "rivers": [
+    "Loes",
+    "Laclo",
+    "Laleia"
+   ],
+   "materials": [
+    "Construction aggregates"
+   ],
+   "topics": [
+    "mining concessions",
+    "construction materials",
+    "tender",
+    "Mining Code"
+   ],
+   "summary": "The state news agency reports that the Council of Ministers approved a draft decree-law opening areas for mining activity and the terms of reference for a tender to award mineral rights for exploration and production of construction materials in three authorised concession areas: the Loes River in Liquiçá and the Laclo and Laleia rivers in Manatuto. The draft was presented by the Minister of Petroleum and Minerals. The agency notes that the Mining Code, promulgated by the President, entered into force on 01 January 2022 and classes construction materials within the mineral industry category.",
+   "hasLocalSummary": false,
+   "limitations": "Headline and summary machine-assisted from Tetum. Government announcement; volumes, operators and environmental conditions are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://tatoli.tl/2022/11/16/governu-define-area-konsesaun-tolu-halao-atividade-mineira/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ne’ebé tama vigór iha loron 01 janeiru 2022"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "TLS-009",
+   "title": "PAM Bobonaro dúvida ho rai-henek neʼebé Hutama Karya uza ba projetu dreinajen iha Maliana",
+   "titleEn": "Bobonaro municipal president doubts the sand Hutama Karya is using for the Maliana drainage project",
+   "publisher": "TATOLI Agência Noticiosa de Timor-Leste",
+   "authors": "Sérgio da Cruz",
+   "category": "News",
+   "date": "2024-04-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: BOBONARO, 05 abril 2024",
+   "studyPeriod": "Not specified",
+   "language": "Tetum",
+   "countries": [
+    "East Timor"
+   ],
+   "basins": [
+    "tl-rivers"
+   ],
+   "counties": [
+    "Bobonaro"
+   ],
+   "location": "Soso River, Tapo-Memo, Maliana",
+   "rivers": [
+    "Soso"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand digging",
+    "construction quality",
+    "road project",
+    "municipal intervention"
+   ],
+   "summary": "The president of Bobonaro's municipal authority told reporters he had inspected a drainage project on Maliana's urban road and found that contractor PT Hutama Karya was digging sand from the muddy Soso River, which he considered poor quality. He said he ordered a temporary halt so the firm would use cleaner sand from Batugade and Cailaco that the National Development Agency had rated as good, and suspected some people of backing the company. Public works staff had taken Soso sand samples for laboratory testing. The company did not comment. The agency says the project is the first phase of a nine-kilometre road.",
+   "hasLocalSummary": false,
+   "limitations": "Headline and summary machine-assisted from Tetum. The concern is mainly sand quality rather than environmental impact; the company did not respond. English headline and summary are machine-assisted translations.",
+   "url": "https://tatoli.tl/2024/04/05/pam-bobonaro-duvida-ho-rai-henek-neebe-hutama-karya-uza-ba-projetu-dreinajen-iha-maliana/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ho distánsia kilometru sia no projetu ne’e sei gasta orsamentu $21,228.762.00"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -367,6 +464,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

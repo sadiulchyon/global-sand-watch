@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "kosovo",
  "records": [
   {
@@ -581,6 +581,55 @@
     "Since after the 1998-99 Kosovo war, hundreds of unauthorised operators"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "XKX-013",
+   "title": "VIDEO: Kompania e dyshuar për eksploatim ilegal fitoi tender 1.7 milion euro",
+   "titleEn": "VIDEO: Company suspected of illegal extraction won a 1.7 million euro tender",
+   "publisher": "KALLXO.com",
+   "authors": "Behar Mustafa",
+   "category": "News",
+   "date": "2020-05-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15.5.2020 - 22:17",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Kosovo"
+   ],
+   "basins": [
+    "xk-rivers"
+   ],
+   "counties": [
+    "Mitrovica District"
+   ],
+   "location": "Broboniq village, Mitrovica municipality",
+   "rivers": [
+    "Ibër"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "public procurement",
+    "river regulation",
+    "mining inspectorate",
+    "criminal reports"
+   ],
+   "summary": "KALLXO's 'Drejtësia në Kosovë' programme reported on a 1.7 million euro river-bed regulation project on the Ibër in Mitrovica, financed by the Ministry of Infrastructure and Environment. The contractor carrying out the works had, according to the chief mines inspector, been fined at least three times for illegal extraction, and the Independent Commission for Mines and Minerals (KPMM) had filed criminal reports against its two owners. The suspicion was that gravel taken illegally in the village of Broboniq was used to fill the Ibër river bed. One owner denied working illegally and said the Broboniq gravel was too poor to be used in the river works. The municipality, which supervises the project, said it did not know where the material came from.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations by the mines inspectorate and KPMM; the company denies them and the article reports no court outcome. Extraction site location is given only as a village. English headline and summary are machine-assisted translations.",
+   "url": "https://kallxo.com/lajm/video-kompania-e-dyshuar-per-eksploatim-ilegal-fitoi-tender-1-7-milion-euro/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "vlera e të cilit arrin 1.7 milion euro",
+    "ndërmarrja me se paku i ka 3 dënime të shfrytëzimit ilegal"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -683,9 +732,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "KALLXO.com",
+   "url": "https://kallxo.com/",
+   "kind": "News",
+   "languages": [
+    "Albanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-6",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-5",
    "date": "2026-12-09",

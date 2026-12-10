@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "japan",
  "records": [
   {
@@ -218,6 +218,57 @@
     "沿岸11府県と連携し、自然海浜保全地区の指定状況"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "JPN-005",
+   "title": "沖縄県における海砂採取のあり方に関する懇談会",
+   "titleEn": "Okinawa Prefecture expert council on how sea-sand extraction should be managed",
+   "publisher": "Okinawa Prefectural Government, Coastal Disaster Prevention Division",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-12-07",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: 更新日 2026年12月7日",
+   "studyPeriod": "Not specified",
+   "language": "Japanese",
+   "countries": [
+    "Japan"
+   ],
+   "basins": [
+    "jp-coast"
+   ],
+   "counties": [
+    "Okinawa"
+   ],
+   "location": "Okinawa Prefecture coastal waters",
+   "rivers": [
+    "Okinawa coast"
+   ],
+   "materials": [
+    "Sea sand",
+    "Sea gravel"
+   ],
+   "topics": [
+    "sea sand regulation",
+    "expert council",
+    "fisheries and environment",
+    "aggregate supply",
+    "island economy"
+   ],
+   "summary": "Okinawa Prefecture's coastal disaster prevention division set up an expert council on the future management of sea-gravel extraction. The page explains that, as an island prefecture, Okinawa faces high costs to bring aggregate from elsewhere, unlike other prefectures that can draw on varied sources, so balancing environmental protection with sustainable supply needs careful study. The first meeting was held on 26 March 2026 and the second on 2 October 2026, each with 5 academic experts in coastal engineering, materials and environment, plus the prefecture's fisheries, environment and civil engineering departments. Minutes and explanatory materials from both meetings are posted.",
+   "hasLocalSummary": false,
+   "limitations": "Official page announcing the council; the debate itself is in linked PDFs (minutes) that carry no date and are not cited here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.pref.okinawa.jp/machizukuri/kaigankasen/1013605/1013607/1039724.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "開催日時：2026年3月26日（木曜日）10時00分～12時00分",
+    "開催日時：2026年10月2日（金曜日）14時00分～16時00分",
+    "学 識 経 験 者 ：5名（海岸・材料工学及び環境）"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -260,9 +311,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Okinawa Prefectural Government, Coastal Disaster Prevention Division",
+   "url": "https://www.pref.okinawa.jp/",
+   "kind": "Official",
+   "languages": [
+    "Japanese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-2",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

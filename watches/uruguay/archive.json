@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "uruguay",
  "records": [
   {
@@ -395,6 +395,58 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "URY-009",
+   "title": "Ministerio de Ambiente aguarda informes para determinar sanción a empresa arenera",
+   "titleEn": "Environment Ministry awaits reports to decide sanction on sand company",
+   "publisher": "La Mañana",
+   "authors": "Redacción",
+   "category": "News",
+   "date": "2023-02-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 de febrero de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Canelones"
+   ],
+   "location": "Vejigas and Pilatos streams, upstream of San Ramón",
+   "rivers": [
+    "Santa Lucía River",
+    "Vejigas stream",
+    "Pilatos stream"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Closure",
+    "River diversion",
+    "Drinking water",
+    "Inter-agency dispute"
+   ],
+   "summary": "After inspections prompted by a complaint from the Canelones government, Uruguay's mining and geology directorate (Dinamige) closed a sand company for illegal mining because it lacked permits to extract sand from the Pilatos and Vejigas streams, La Mañana reports. Municipal technicians had found heavy machinery extracting aggregates in the stream bed, a dam for truck access and a diverted channel; the intendant said a two-metre embankment had blocked the river course a few kilometres from the OSE water intake at San Ramón, on a river supplying almost 2 million people. The national hydrography director said the Santa Lucía had changed course years earlier and now flows through those streams. The environment deputy minister said no damming was confirmed, though sand movements could affect downstream areas, and that a sanction awaited reports.",
+   "hasLocalSummary": false,
+   "limitations": "Follows the same 2023 Santa Lucía case covered in other held records; this report adds the Dinamige closure and the hydrography director's account. The company is not named. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xn--lamaana-7za.uy/actualidad/ministerio-de-ambiente-aguarda-informes-para-determinar-sancion-a-empresa-arenera/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "la construcción de un terraplén de dos metros de altura",
+    "que después abastece a casi 2 millones de personas",
+    "denunciados a fines de octubre de 2022 por la Intendencia de Canelones"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -440,6 +492,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

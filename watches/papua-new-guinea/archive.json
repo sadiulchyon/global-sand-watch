@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "papua-new-guinea",
  "records": [
   {
@@ -102,6 +102,98 @@
     "six houses in Marawasa were flooded and now covered in mud"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PNG-003",
+   "title": "Severe flooding destroys properties in Morobe’s Wampar",
+   "titleEn": "Severe flooding destroys properties in Morobe's Wampar",
+   "publisher": "The National",
+   "authors": "Jacinta Cohlee",
+   "category": "News",
+   "date": "2025-03-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 5, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "basins": [
+    "pg-rivers"
+   ],
+   "counties": [
+    "Morobe"
+   ],
+   "location": "Wampar, Huon Gulf District; Gabensis ward three",
+   "rivers": [],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "flooding",
+    "river gravel digging",
+    "construction companies",
+    "disaster relief"
+   ],
+   "summary": "After heavy rain flooded parts of Wampar in Huon Gulf, Morobe, the local level government president said the disaster followed human actions, accusing construction companies of digging river gravel there without considering the impact on the community, alongside careless logging on the mountains. He said similar flooding hit in 2017 without long-term support from district and provincial authorities, that the flood contaminated water and destroyed gardens and cash crops affecting 100-plus people, and asked for river walls and relief. A ward youth leader said about 60 houses were affected and six washed away.",
+   "hasLocalSummary": false,
+   "limitations": "The link between gravel digging and the flood is the local president's claim; no companies are named or quoted, and the river is not named.",
+   "url": "https://www.thenational.com.pg/severe-flooding-destroys-properties-in-morobes-wampar/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "such flooding was not the first because it happened in 2017",
+    "affecting 100-plus persons",
+    "He said about 60 houses were affected, of which six were washed away"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PNG-004",
+   "title": "Peace talk puts an end to fighting",
+   "titleEn": "Peace talk puts an end to fighting",
+   "publisher": "The National",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-06-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 27, 2018",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "basins": [
+    "pg-rivers"
+   ],
+   "counties": [
+    "Chimbu"
+   ],
+   "location": "Kup-Gamar area, Kerowagi District",
+   "rivers": [],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "clan conflict",
+    "resource ownership",
+    "violence",
+    "peace settlement"
+   ],
+   "summary": "Two clans of the Kumai tribe in the Kup-Gamar area of Kerowagi, Chimbu, agreed to make peace after a fight that the paper says started some years earlier over the ownership of river gravel. The conflict, which included a gun battle, left four people dead and destroyed property and food gardens, affecting five council wards in the Kup local level government area. Kerowagi MP Bari Palma persuaded both sides to reconcile, saying tribal fighting kept children out of school and blocked services, and promised to revive the local police station and health facilities.",
+   "hasLocalSummary": false,
+   "limitations": "Short report; it does not say which river, who was extracting the gravel or how the ownership dispute arose.",
+   "url": "https://www.thenational.com.pg/peace-talk-puts-an-end-to-fighting/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "TWO groups involved in a fighting resulting in four deaths and destruction to properties"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -117,6 +209,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-2",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-1",
    "date": "2026-12-09",

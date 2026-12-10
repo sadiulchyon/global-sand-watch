@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "paraguay",
  "records": [
   {
@@ -1348,6 +1348,105 @@
     "entre 2024 y septiembre de 2026 se habrían realizado trabajos de extracción de arena"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PRY-029",
+   "title": "Inician trabajos de refulado hidráulico, fase clave de la defensa costera en Concepción",
+   "titleEn": "Hydraulic sand-fill dredging begins, a key phase of Concepción's river defence",
+   "publisher": "Agencia IP (state news agency)",
+   "authors": "Santiago Gonzalez",
+   "category": "Official",
+   "date": "2026-06-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18 de junio de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [
+    "Concepción"
+   ],
+   "location": "Concepción city riverfront, between Primero de Marzo street and Zanja León, and between Coronel Martínez and the Desvars shipyard",
+   "rivers": [
+    "Paraguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand fill",
+    "Flood defence",
+    "Dredging",
+    "Public works"
+   ],
+   "summary": "Hydraulic sand-fill works started on the northern section of Concepción's river defence, Paraguay's state news agency reports. The works consist of extracting sand from the bed of the Paraguay River to widen and strengthen the flood wall along almost four kilometres, after which 2 km of riverside avenue and a linear park are to be built. The area is split into a northern section of about two and a half kilometres and a southern section of one and a half kilometres, both with a 12-month deadline, and a second dredge was being installed in the southern section. The project is carried out by a private contractor.",
+   "hasLocalSummary": false,
+   "limitations": "Government news release; sand volumes and environmental assessment are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ip.gov.py/ip/2026/06/18/inician-trabajos-de-refulado-hidraulico-fase-clave-de-la-defensa-costera-en-concepcion/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "con una dimensión de 3,9 km a trabajar",
+    "la construcción de 2 km de la Avenida Costanera",
+    "el sector norte con 2,4 km",
+    "el sector sur de 1,5 kilómetros",
+    "en un plazo de 12 meses en ambos frentes"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PRY-030",
+   "title": "Draga de la ANNP inicia trabajo de refulado en puerto de Pilar",
+   "titleEn": "Port authority dredge begins sand extraction at Pilar port",
+   "publisher": "Agencia IP (state news agency)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2019-05-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 de mayo de 2019",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [
+    "Ñeembucú"
+   ],
+   "location": "Pilar port and Manufactura Pilar area",
+   "rivers": [
+    "Paraguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand fill",
+    "Flood emergency",
+    "Dredging",
+    "Flood wall"
+   ],
+   "summary": "During high water on the Paraguay River, a dredge of the national navigation and ports administration, sent to Pilar on the president's orders, began extracting river sand to reinforce the flood wall protecting the city. A board member said an initial two thousand cubic metres had been set, taken from a large sand bank in front of the port among three sites identified by specialists, with the sand to be bagged and placed on threatened sections of the wall and a reserve left for a future wall. A larger dredge with a capacity of ten thousand cubic metres of sand per hour was due to arrive to work near Manufactura Pilar, where water was close to overtopping the wall.",
+   "hasLocalSummary": false,
+   "limitations": "Government news release during a flood emergency; no information on environmental effects of the extraction. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ip.gov.py/ip/2019/05/27/draga-de-la-annp-inicia-trabajo-de-refulado-en-puerto-de-pilar/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Ayer se definió un refulado de 2.000 m3 que inicia hoy",
+    "con una capacidad de refulado de 10.000 m3/hora de arena"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1400,9 +1499,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Agencia IP (state news agency)",
+   "url": "https://www.ip.gov.py/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "bulgaria",
  "records": [
   {
@@ -1234,6 +1234,57 @@
     "Проверен и 10 км. участък от реката"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BGR-028",
+   "title": "Съдът спря прочистване на р. Марица и спаси местообитания",
+   "titleEn": "Court halts Maritsa river cleaning and saves habitats",
+   "publisher": "Mediapool.bg",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-02-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 06 февруари 2023 13:50",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Plovdiv Province"
+   ],
+   "location": "near Stamboliyski",
+   "rivers": [
+    "Maritsa"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "court ruling",
+    "river cleaning as cover",
+    "Natura 2000",
+    "riparian forest",
+    "environmental impact assessment"
+   ],
+   "summary": "Mediapool reported, citing WWF, that after a two-year court battle a ruling on WWF's complaint stopped a Maritsa riverbed cleaning near Stamboliyski undertaken by the Plovdiv regional administration without an environmental impact assessment. WWF had challenged a permit from the regional environment inspectorate to remove 200 thousand cubic metres of sand and gravel from the river bottom, arguing it breached EU impact assessment and habitats directives and would destroy a riparian forest WWF has been restoring since 2019 on 28 decares of a former dump inside the Maritsa protected zone. WWF cited the Water Act ban on removing alluvial deposits except under a direct flood threat, and urged a strategic approach covering all settlements along the river.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a WWF statement; the regional administration's position is not given and the court is not named. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mediapool.bg/sadat-sprya-prochistvane-na-r-maritsa-i-spasi-mestoobitaniya-news344611.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "за отнемането на 200 хил. куб. м пясък и чакъл от дъното не реката",
+    "възниква през есента на 2019 г.",
+    "Залесени са 28 декара крайречни гори"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1379,6 +1430,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-4",
    "date": "2026-12-09",

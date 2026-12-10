@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "cuba",
  "records": [
   {
@@ -157,6 +157,51 @@
     "quedó establecida legalmente en el Artículo 16, inciso b) del Decreto Ley 212"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "CUB-004",
+   "title": "¿Cuáles son los delitos contra los recursos naturales en Cuba?",
+   "titleEn": "What are the crimes against natural resources in Cuba?",
+   "publisher": "Periodismo de Barrio",
+   "authors": "Olivia Marín Álvarez",
+   "category": "Context",
+   "date": "2021-03-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: marzo 30, 2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Cuba"
+   ],
+   "basins": [
+    "cu-coast"
+   ],
+   "counties": [],
+   "location": "Nationwide",
+   "rivers": [
+    "River deltas and beaches"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Environmental crime",
+    "Government plan",
+    "Informal construction market",
+    "Coastal erosion"
+   ],
+   "summary": "Periodismo de Barrio explains Resolution 365/2021, published in Cuba's Official Gazette, which approves communication actions for the government plan to prevent and combat crimes against natural resources. The resolution lists unauthorised extraction of sand from rivers and beaches among the main problems, alongside illegal logging, fishing and hunting, river diversion and artisanal mining. According to the resolution, sand taken without authorisation from river deltas and beaches mainly supplies the island's informal construction market, increasing coastal erosion, lowering the water table, reducing sediment supply, destroying habitats and potentially affecting drinking-water supply in some communities. The article notes the resolution's own view that Cuba lacks a legal basis for effective control of private use of natural resources.",
+   "hasLocalSummary": false,
+   "limitations": "Explainer covering several environmental crimes; the sand section is one part. It summarises the resolution rather than reporting specific cases or volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://periodismodebarrio.org/cuales-son-los-delitos-contra-los-recursos-naturales-en-cuba/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "explica la Resolución No. 365/2021, publicada en la Gaceta Oficial No. 5 Extraordinaria"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -179,9 +224,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Periodismo de Barrio",
+   "url": "https://periodismodebarrio.org/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-2",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

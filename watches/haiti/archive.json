@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "haiti",
  "records": [
   {
@@ -146,6 +146,53 @@
     "las autoridades haitianas habían mantenido la prohibición de extracción de agregados"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "HTI-004",
+   "title": "Hugue CÉLESTIN : « Rivières volées, vies dérobées »",
+   "titleEn": "Hugue Célestin: \"Stolen rivers, stolen lives\"",
+   "publisher": "Rezo Nòdwès",
+   "authors": "Hugue Célestin",
+   "category": "Opinion",
+   "date": "2026-04-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4 avril 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Haiti"
+   ],
+   "basins": [
+    "ht-rivers"
+   ],
+   "counties": [
+    "Nord"
+   ],
+   "location": "Quartier Morin (Nan Sable, Kayimit A Tòzen, Bwa Gradis, Oma, Matchoke, Janbèna)",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Uncontrolled extraction",
+    "Farmland loss",
+    "Flooding",
+    "Armed groups",
+    "Regulatory failure"
+   ],
+   "summary": "In an opinion piece written from Grand Pré, Quartier Morin, a member of a civic federation describes heavy machinery digging sand and gravel from a riverbed and farmland in Quartier Morin, Nord department, from Nan Sable to Kayimit A Tòzen and onwards to several other localities, where fruit trees and food crops once grew. He says three companies drive the extraction, that armed groups levy payments on each truckload, and that the environment ministry looks away with no control action. According to the author, the river has lost its course, floods now invade homes, the dug land can no longer be farmed and some families are leaving. He writes that most of the country's rivers suffer the same fate.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion piece; the claims about companies, armed groups and the ministry are the author's and are not independently confirmed. The river is not named. English headline and summary are machine-assisted translations.",
+   "url": "https://rezonodwes.com/2026/04/hugue-celestin-rivieres-volees-vies-derobees/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Grand Pré, Quartier Morin, 2 avril 2026"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -168,9 +215,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Rezo Nòdwès",
+   "url": "https://rezonodwes.com/",
+   "kind": "Opinion",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-2",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

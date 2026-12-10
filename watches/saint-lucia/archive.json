@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "saint-lucia",
  "records": [
   {
@@ -173,6 +173,51 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "river mouth"
+  },
+  {
+   "id": "LCA-005",
+   "title": "Illegal Sand Mining Discovered at Grande Anse Beach Wildlife Nesting Sites Damaged",
+   "titleEn": "Illegal Sand Mining Discovered at Grande Anse Beach Wildlife Nesting Sites Damaged",
+   "publisher": "Ministry of Agriculture, Fisheries, Food Security and Sustainable Development (Saint Lucia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-05-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-05-09T11:17:54+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Gros Islet"
+   ],
+   "location": "Grande Anse Beach and mangrove marine reserve, north-east coast",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Protected area",
+    "Wildlife habitat",
+    "Inter-agency assessment"
+   ],
+   "summary": "Saint Lucia's agriculture ministry said illegal sand mining was found at Grande Anse Beach during a routine wildlife monitoring visit by the Department of Forestry, followed by an assessment with fisheries, infrastructure, the National Conservation Authority and the police. The beach and mangrove are a nesting ground for the endemic Saint Lucian iguana and leatherback turtles. The assistant chief forestry officer said significant areas had been mined for sand during the February to May iguana nesting season, sea grape had been cut back with a chainsaw to reach the sand, and all 10 known iguana nesting sites had been tampered with and destroyed. The deputy chief fisheries officer noted the site is a marine reserve under the Fisheries Act.",
+   "hasLocalSummary": false,
+   "limitations": "Government release. The same discovery was also reported by St Lucia Times, already held (\"Alarm raised over sand theft\"); this release adds the inter-agency assessment and the count of destroyed nesting sites. The dateQuote is the page's publication timestamp.",
+   "url": "https://moaslu.govt.lc/illegal-sand-mining-discovered-at-grande-anse-beach-wildlife-nesting-sites-damaged/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "So we have 10, all of them have been tampered with, All of them have been destroyed"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -205,9 +250,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Agriculture, Fisheries, Food Security and Sustainable Development (Saint Lucia)",
+   "url": "https://moaslu.govt.lc/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "new-zealand",
  "records": [
   {
@@ -1519,6 +1519,110 @@
     "35-year consent to mine 8 million cubic metres of sand"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "NZL-031",
+   "title": "More than 1000 expected to protest Pakiri seabed sand mining ahead of consent hearings",
+   "titleEn": "More than 1000 expected to protest Pakiri seabed sand mining ahead of consent hearings",
+   "publisher": "RNZ (Local Democracy Reporting, Northern Advocate)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-06-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 June 2022, 8:35pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Northland",
+    "Auckland"
+   ],
+   "location": "Mangawhai Heads; Pakiri and Te Arai coast",
+   "rivers": [
+    "Pakiri-Mangawhai coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "protest",
+    "resource consent",
+    "seabed sand mining",
+    "coastal sandspit",
+    "councils"
+   ],
+   "summary": "Organisers expected more than 1000 people at a protest on Mangawhai Heads Beach on 10 July 2022, ahead of eleven days of hearings on McCallum Bros' applications to keep dredging seabed sand in the near-shore and new mid-shore zones off Pakiri. Save Our Sands said about 400 attended a similar event the year before, that its coalition has about 30,000 members, and that it delivered a 15,000-signature petition to Auckland Council in April. The company wants more than eight million tonnes over 35 years from 8.2 square kilometres of sea floor and is also appealing the refusal of its offshore zone. Northland Regional Council raised concern about a lack of research on effects north of the Auckland boundary, including on Mangawhai spit.",
+   "hasLocalSummary": false,
+   "limitations": "Attendance and membership numbers are the campaign group's estimates; McCallum Bros is not quoted. The national basin tag is used because this is a coastal site. Year 2022 for the protest is inferred from the article date.",
+   "url": "https://www.rnz.co.nz/news/regions_local-democracy-reporting/469195/more-than-1000-expected-to-protest-pakiri-seabed-sand-mining-ahead-of-consent-hearings",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "More than 1000 Pakiri seabed sand mining protesters are expected",
+    "The 10 July event on Mangawhai Heads Beach",
+    "Rayward said 400 people had turned out to a similar event last year",
+    "SOS has about 30,000 members across a coalition of groups",
+    "It delivered a 15,000-signature petition in opposition to the offshore sand mining",
+    "harvest more than eight million tonnes of sand over 35 years from 8.2 square kilometres",
+    "Eleven days of resource consent renewal application hearings"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "NZL-032",
+   "title": "Pakiri sandmining protesters gear up for fresh fight with McCallum Bros",
+   "titleEn": "Pakiri sandmining protesters gear up for fresh fight with McCallum Bros",
+   "publisher": "RNZ",
+   "authors": "Katie Todd",
+   "category": "News",
+   "date": "2022-07-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 July 2022, 5:48pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Auckland",
+    "Northland"
+   ],
+   "location": "Pakiri Beach and Mangawhai Beach",
+   "rivers": [
+    "Pakiri coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "seabed sand mining",
+    "resource consents",
+    "coastal erosion concerns",
+    "protest"
+   ],
+   "summary": "Hundreds of people met at Mangawhai Beach to oppose two further resource consent renewals sought by McCallum Bros, which RNZ says has dredged sand off Pakiri Beach for more than 75 years. Residents said dunes had lost sand and rocks were being exposed, and one called for mining to pause until its effects were understood. The company says its sand is plentiful, sustainable and needed for Auckland concrete and beach top-ups. Auckland Council had earlier refused its bid to take another two million cubic metres from the far shore between 2023 and 2043, a decision the company is appealing. The Kaipara mayor suggested mining only on the west coast.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' observations of erosion are not scientifically linked to the mining in this report; the company's position is summarised from its statements.",
+   "url": "https://www.rnz.co.nz/news/business/470736/pakiri-sandmining-protesters-gear-up-for-fresh-fight-with-mccallum-bros",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "which has been operating off Pakiri Beach for more than 75 years",
+    "It had applied to take another two million cubic metres of sand from the far shore between March 2023 to March 2043"
+   ],
+   "siteType": "nearshore seabed"
   }
  ],
  "sources": [
@@ -1561,9 +1665,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RNZ (Local Democracy Reporting, Northern Advocate)",
+   "url": "https://www.rnz.co.nz/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

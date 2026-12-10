@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "suriname",
  "records": [
   {
@@ -464,6 +464,59 @@
     "Voor de ongeveer twintig kuub schelpzand moest SRD 8.000 worden neergeteld"
    ],
    "siteType": "coastal ridge"
+  },
+  {
+   "id": "SUR-011",
+   "title": "Natuurgebied in de uitverkoop",
+   "titleEn": "Nature reserve up for sale",
+   "publisher": "de Ware Tijd",
+   "authors": "Euritha Tjan A Way",
+   "category": "Context",
+   "date": "2025-01-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: dinsdag 21 januari 2025",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Coronie"
+   ],
+   "location": "Peruvia nature reserve, opposite Kalebaskreek village; between kilometre 90 and 100",
+   "rivers": [
+    "Coppename River",
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand",
+    "Shell sand"
+   ],
+   "topics": [
+    "Protected area",
+    "Land allocation",
+    "Sand export",
+    "Groundwater",
+    "Weak enforcement"
+   ],
+   "summary": "De Ware Tijd reports that more than two thousand four hundred hectares in and around the Peruvia nature reserve in Coronie district had been surveyed into plots, most of them issued in January 2023, including an eighteenth plot of almost a hundred hectares on the Coppename River assigned to a foundation that sources linked to a sand export company. Forestry service sources said another businessman had been digging sand in the reserve for years and was politically well connected; the Kalebaskreek village head said her husband hears machines from the river. The nature management director said no permission had been given for economic activity in the reserve. The paper notes that the environment institute Nimos advised against new sand and shell digging in Coronie in 2012 and that continued shell digging could pollute drinking-water sources.",
+   "hasLocalSummary": false,
+   "limitations": "Investigative feature relying partly on unnamed sources; the link between the plot holder and a sand export company is the paper's sources' claim, not confirmed. Individuals and companies are not named here. English headline and summary are machine-assisted translations.",
+   "url": "https://dwtonline.com/natuurgebied-in-de-uitverkoop/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "een gebied van ruim 2.400 hectare voorzien van perceel identificatienummers",
+    "zijn allemaal uitgegeven in januari 2023",
+    "het achttiende perceel dat bijna honderd hectare groot is opgemeten",
+    "Nimos adviseerde in 2012 al tegen nieuwe zand- en schelpafgravingen in Coronie"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -499,6 +552,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

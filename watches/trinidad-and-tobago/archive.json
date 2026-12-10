@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "trinidad-and-tobago",
  "records": [
   {
@@ -279,6 +279,114 @@
     "720 households benefitting from an improvement in supply"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "TTO-007",
+   "title": "SAND AND GRAVEL GANGSTERS",
+   "titleEn": "Sand and gravel gangsters: illegal quarry operators rob State of billions",
+   "publisher": "Trinidad and Tobago Guardian",
+   "authors": "Marc de Verteuil",
+   "category": "Context",
+   "date": "2019-10-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20191027",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Trinidad and Tobago"
+   ],
+   "basins": [
+    "tt-coast"
+   ],
+   "counties": [
+    "Sangre Grande"
+   ],
+   "location": "Orosco Road quarry, Matura; Valencia and Wallerfield",
+   "rivers": [
+    "Matura Beach"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal quarrying",
+    "Lost royalties",
+    "Corruption allegations",
+    "Turtle-nesting beach",
+    "Water pollution"
+   ],
+   "summary": "A two-month Guardian Media investigation reported that most sand and gravel quarries in Trinidad and Tobago operate illegally or without licences: only eight of the 131 quarries known to the energy ministry were licensed, and licensed quarries owed $196,432,478 in royalties as of March 2018. Drone footage showed an illegal quarry on Orosco Road, Matura, intruding on the 500-metre reserve zone protecting Matura's leatherback turtle-nesting beach. The paper estimated that at least 30 trucks a day haul gravel from the site, selling at about $2,500 a load, and alleged that organised crime and police protection rackets are involved. It said runoff from quarries muddies rivers and damages water supply equipment. The energy minister said the ministry was working with police to stop illegal quarrying.",
+   "hasLocalSummary": false,
+   "limitations": "Investigative feature; allegations of corruption and organised crime are the newspaper's and unnamed sources'. Royalty and revenue figures are the paper's estimates or ministry data it cites. The quarry is inland gravel extraction next to a protected beach, not beach sand mining. Date taken from a numeric date stamp on the page.",
+   "url": "https://www.guardian.co.tt/news/sand-and-gravel-gangsters-6.2.971687.e743c3164d",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "On­ly eight out of 131 quar­ries known to the Min­istry are li­cenced",
+    "li­cenced quar­ries owed the trea­sury out­stand­ing roy­al­ties of $196,432,478",
+    "As of March 31, 2018",
+    "in­trudes on the 500-me­tre re­serve zone which pro­tects Matu­ra's tur­tle-nest­ing beach",
+    "A 20-tonne truck­load of the Cu­napo grav­el sells for about $2,500",
+    "At least 30 trucks haul away grav­el from the site each day"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "TTO-008",
+   "title": "Death threats for landowner, illegal quarry operator rakes out millions in aggregate",
+   "titleEn": "Death threats for landowner, illegal quarry operator rakes out millions in aggregate",
+   "publisher": "CNC3",
+   "authors": "Joshua Seemungal",
+   "category": "Context",
+   "date": "2021-09-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: September 5, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Trinidad and Tobago"
+   ],
+   "basins": [
+    "tt-coast"
+   ],
+   "counties": [
+    "Couva-Tabaquite-Talparo"
+   ],
+   "location": "Central Trinidad; Ravine Sable village and Old Trainline Road",
+   "rivers": [
+    "Caparo River"
+   ],
+   "materials": [
+    "Red sand",
+    "Sea sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal quarrying",
+    "Lost royalties",
+    "Mining law",
+    "Land subsidence",
+    "Organised crime"
+   ],
+   "summary": "A Guardian Media investigation carried by CNC3 says Trinidad and Tobago has at least 90 known quarries extracting materials including sea sand, red sand and gravel, of which only eight were licensed by the energy ministry as of September 2020. It cites the Minerals Act penalties for unlicensed mining and a transparency initiative report that the state is owed $193 million in mining royalties dating back to 2005. One illegal red sand operation in central Trinidad was found to earn as much as $250,000 a week. The piece recalls that in 2010 the drainage director blamed quarrying combined with flooding from the Caparo River for a giant canyon threatening Ravine Sable village, and reports death threats against a landowner whose land was quarried.",
+   "hasLocalSummary": false,
+   "limitations": "Investigative report; claims about the illegal operator and threats come from the landowner and the reporters' observations. Most quarries described are inland pits; the river link is the Caparo River canyon case. Regional corporation for Ravine Sable assumed.",
+   "url": "https://www.cnc3.co.tt/death-threats-for-landowner-illegal-quarry-operator-rakes-out-millions-in-aggregate/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "there are at least 90 known quarries where millions of dollars in aggregate",
+    "only eight were licenced by the Ministry of Energy and Energy Industries as of September 29, 2020",
+    "the Government is owed $193 million in royalties from mining operations dating back to 2005",
+    "is earning as much as $250,000 per week, untaxed",
+    "he said in 2010"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -291,9 +399,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Trinidad and Tobago Guardian",
+   "url": "https://www.guardian.co.tt/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "CNC3",
+   "url": "https://www.cnc3.co.tt/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

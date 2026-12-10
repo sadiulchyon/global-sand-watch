@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "watch": "seychelles",
  "records": [
   {
@@ -238,6 +238,58 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "seabed"
+  },
+  {
+   "id": "SYC-006",
+   "title": "Vijay acquires own dredger",
+   "titleEn": "Vijay acquires own dredger",
+   "publisher": "Seychelles Nation",
+   "authors": "Laura Pillay",
+   "category": "News",
+   "date": "2019-11-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05 November 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Seychelles"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Mahé"
+   ],
+   "location": "Providence Industrial Estate, Mahé",
+   "rivers": [
+    "Mahé coast"
+   ],
+   "materials": [
+    "Sand",
+    "Coral"
+   ],
+   "topics": [
+    "dredging equipment",
+    "land reclamation",
+    "local contractors",
+    "coastal development"
+   ],
+   "summary": "Vijay Construction launched what the paper calls the first dredger owned in Seychelles, a vessel built in China to excavate sand, coral and other material from the sea for land reclamation and coastal development. The 40-metre dredger cost R35 million, expected to rise to R50 million once fully equipped, and has a pump capacity of 5000 cubic metres per hour, of which at least 10 percent is solid material, digging up to 15 metres deep. The company's founder argued that local dredging would cut the cost of reclamation, previously done only by foreign dredgers, while the investment principal secretary said reclamation was the only viable way to create space for growth given the islands' limited land.",
+   "hasLocalSummary": false,
+   "limitations": "Launch report based on company and government statements; no specific dredging sites, permits or environmental assessments are discussed.",
+   "url": "https://www.nation.sc/articles/2238/vijay-acquires-own-dredger",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "at a cost of R35 million, although it is expected to total in at R50 million",
+    "The 40-metre long by 15-metre wide vessel",
+    "has a pump capacity of 5000 cubic metres per hour",
+    "at least 10 percent is solid materials which are being extracted",
+    "an arm allowing it to excavate up to 15 metres deep"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -280,9 +332,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Seychelles Nation",
+   "url": "https://www.nation.sc/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

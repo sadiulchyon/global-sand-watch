@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "mauritania",
  "records": [
   {
@@ -735,6 +735,54 @@
     "أن الحكومة كانت قد اتخذت قرارا في العام 2019 بمنع استغلال رمال البحر"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "MRT-016",
+   "title": "نواكشوط على موعد مع الغرق في 2050",
+   "titleEn": "Nouakchott faces submersion by 2050",
+   "publisher": "Noon Post",
+   "authors": "إلهام محمد",
+   "category": "Context",
+   "date": "2017-01-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: نشر في ١١ يناير ,٢٠١٧",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Mauritania"
+   ],
+   "basins": [
+    "mr-coast"
+   ],
+   "counties": [
+    "Nouakchott"
+   ],
+   "location": "Nouakchott coastline and port area",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal dune barrier",
+    "flood risk",
+    "construction sand",
+    "coastal protection law"
+   ],
+   "summary": "This feature on Nouakchott's flood risk quotes Mauritanian environmental expert Ahmed Ould Sanhouri as saying the main reason the city is in danger is the degradation of the sand barrier between the ocean and the city, which residents have exploited for decades for building and construction work, with the barrier worn away around the capital's port. The article says the government responded in 2009 with measures to protect the barrier, including a law banning vehicles and construction on it, especially in 11 weak zones identified by the authorities, and a plan to raise the barrier by two to three metres within a year.",
+   "hasLocalSummary": false,
+   "limitations": "Secondary feature drawing on earlier statements and studies; the expert's view is reported, not tested. The 2050 date in the headline is the outlet's framing. English headline and summary are machine-assisted translations.",
+   "url": "https://www.noonpost.com/16129/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "وأعلنت عام 2009 جملة من الإجراءات الوقائية الهادفة إلى حماية الحاجز الرملي",
+    "خاصة المناطق الضعيفة فيه والتي حددتها السلطات المختصة بـ11 منطقة"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -857,9 +905,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Noon Post",
+   "url": "https://www.noonpost.com/",
+   "kind": "Context",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

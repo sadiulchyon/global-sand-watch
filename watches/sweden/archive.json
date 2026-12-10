@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "sweden",
  "records": [
   {
@@ -235,6 +235,55 @@
     "reglerna för sandsugningen skärptes 2015"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "SWE-006",
+   "title": "Kungörelse: Ansökan i miljömål M 4145-25",
+   "titleEn": "Court notice: Trelleborg applies for an environmental permit to extract 370,000 m3 of sand from Sandhammar bank",
+   "publisher": "Växjö District Court, Land and Environment Court",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-06-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: KUNGÖRELSE 2026-06-24",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne County"
+   ],
+   "location": "Sandhammar bank, Ystad municipality; beach works in Trelleborg",
+   "rivers": [
+    "Baltic Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "environmental permit application",
+    "beach nourishment",
+    "flood protection",
+    "public consultation"
+   ],
+   "summary": "The Land and Environment Court at Växjö District Court announced that Trelleborg municipality has applied for a permit under the Environmental Code to extract sand from public waters on Sandhammar bank in the Baltic Sea, off Ystad municipality. The application covers a total of 370 000 cubic metres of seabed sand, to be used to build a new sandy beach by nourishment in Trelleborg, together with a flood-protection ridge, removal of existing stone rows and hard defences, and land raising for a park. An environmental impact statement was submitted, and the court invited written comments and compensation claims by 1 September 2026, with documents available at the court and at the municipality.",
+   "hasLocalSummary": false,
+   "limitations": "A court notice of an application, not a decision; it does not report environmental effects or the outcome. English headline and summary are machine-assisted translations.",
+   "url": "https://www.domstol.se/globalassets/filer/domstol/vaxjo_tingsratt/kungorelser-mmd/kungorelse-ansokan-i-miljomal-m-4145-25-ab-46.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Ansökt verksamhet omfattar ett uttag av sammanlagt 370 000 m3 sand från havsbotten",
+    "ska ges in skriftligen senast den 1 september 2026"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -277,9 +326,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Växjö District Court, Land and Environment Court",
+   "url": "https://www.domstol.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

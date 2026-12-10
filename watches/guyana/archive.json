@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "guyana",
  "records": [
   {
@@ -369,6 +369,57 @@
     "the construction sector grew by 29.8 percent when compared with 2020"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "GUY-009",
+   "title": "Guyanese remigrant supporting local construction boom with $600M sand/loam mining pit",
+   "titleEn": "Guyanese remigrant supporting local construction boom with $600M sand/loam mining pit",
+   "publisher": "Kaieteur News",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-08-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Aug 02, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Guyana"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Essequibo Islands-West Demerara"
+   ],
+   "location": "Region 3, near the Hubudebu River and Labba Creek",
+   "rivers": [
+    "Hubudebu River",
+    "Labba Creek"
+   ],
+   "materials": [
+    "Sand",
+    "Loam"
+   ],
+   "topics": [
+    "Licensing",
+    "Construction demand",
+    "Investment",
+    "GGMC"
+   ],
+   "summary": "A US-based Guyanese businessman's company said it had obtained a licence from the Guyana Geology and Mines Commission, after an application process lasting several years, to operate a sand and loam pit in Region 3 near the Hubudebu River and Labba Creek. According to the company's statement, reported by Kaieteur News, it plans to invest up to $600 million, start a feasibility study, be fully operational in 2023 and hire about 30 Guyanese, supplying sand and loam to meet rising demand from infrastructure projects in Region 3 amid the construction boom.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a company statement; no environmental assessment or licence terms are given, and the pit's exact distance from the river and creek is not stated.",
+   "url": "https://kaieteurnewsonline.com/2022/08/02/guyanese-remigrant-supporting-local-construction-boom-with-600m-sand-loam-mining-pit/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "to invest up to $600 million to operationalise the modern Sand and Loam mining operation",
+    "our intention is to be in full operations by 2023",
+    "we will eventually hire approximately 30 Guyanese"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -384,6 +435,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

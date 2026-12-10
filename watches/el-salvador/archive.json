@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "el-salvador",
  "records": [
   {
@@ -598,6 +598,158 @@
     "la PNC les ha comenzado poner multas de $365 a $400"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "SLV-013",
+   "title": "Transportistas de carga piden abrir nuevamente areneras",
+   "titleEn": "Freight haulers ask for sand pits to be reopened",
+   "publisher": "Diario Co Latino",
+   "authors": "Alma Vilches",
+   "category": "News",
+   "date": "2023-03-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21 marzo, 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "San Salvador",
+    "Cuscatlán",
+    "La Paz"
+   ],
+   "location": "Bulevar El Jabalí, Soyapango; sand sites at San Pedro Perulapán, San Pedro Masahuat, Ilopango and Suchitoto",
+   "rivers": [
+    "Jiboa River",
+    "Las Cañas River",
+    "Chalapán River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Closures",
+    "Livelihoods",
+    "Protest",
+    "Fines",
+    "Erosion"
+   ],
+   "summary": "Truck owners who extract and haul sand gathered in Soyapango to ask President Bukele and the environment ministry to reopen sand extraction sites that they said had been closed for two months. Their representative said the closures affect about 35,000 people who live off the trade and had cut haulers' income by up to 50%. Sites listed as closed included Cujuapa and San Agustín in San Pedro Perulapán, the Chalapán River, the Jiboa River at San Pedro Masahuat, sites in Ilopango and Suchitoto, and the Las Cañas River. He said the San Pedro Perulapán municipality has police impound trucks found at the pits and fines range from $57.14 to $2,700. The public works ministry said uncontrolled extraction had caused gullies along the Las Cañas River.",
+   "hasLocalSummary": false,
+   "limitations": "Figures on affected people, income and fines come from the haulers' representative and were not independently checked; the authorities' reasons for the closures are only partly given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariocolatino.com/transportistas-de-carga-piden-abrir-nuevamente-areneras/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "afectando a un promedio de 35,000 personas quienes sobreviven de esta actividad",
+    "sus ingresos han disminuido considerablemente hasta en un 50%",
+    "les ponen una multa que va desde $57.14 hasta $2,700"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SLV-014",
+   "title": "Multas de $200 para quien extraiga arena o piedra del río San Buenaventura en Usulután",
+   "titleEn": "$200 fines for anyone extracting sand or stone from the San Buenaventura River in Usulután",
+   "publisher": "El Diario de Hoy (elsalvador.com)",
+   "authors": "Iliana Ávila",
+   "category": "News",
+   "date": "2022-03-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado el 19 de marzo de 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "Usulután"
+   ],
+   "location": "San Buenaventura; bridge to caserío Agua Caliente; Jalapa bridge",
+   "rivers": [
+    "San Buenaventura River"
+   ],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "Fines",
+    "Municipal ordinance",
+    "Bridge damage",
+    "Gullies"
+   ],
+   "summary": "The municipality said it will fine people $200 for extracting sand or stone from the San Buenaventura River or its banks in Usulután, a practice it says is banned and environmentally harmful. During a river clean-up on 16 March, municipal staff found that sand and stone extraction by local people and others had formed a gully at the foundations of the bridge to the hamlet of Agua Caliente. The municipal environment officer said the ordinance allows police or the environment division to fine anyone found with even two wheelbarrows or sacks of sand, though no one had yet been fined, and that people keep returning despite police interventions. He warned the gully could damage the bridge, which floods can overtop in the rainy season.",
+   "hasLocalSummary": false,
+   "limitations": "Based on statements by a municipal official; no data on volumes extracted or on enforcement since. The page is served from a test subdomain of the publisher's site. English headline and summary are machine-assisted translations.",
+   "url": "https://test.elsalvador.com/h-noticias/h-nacional/medio-ambiente-usulutan/938018/2022/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "La multa es de $200 por extracción de piedra y arena",
+    "El miércoles 16 de marzo, personal de esa municipalidad"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SLV-015",
+   "title": "Alcaldía regulará extracción de arena y piedra del río Paz",
+   "titleEn": "Municipality will regulate extraction of sand and stone from the Paz River",
+   "publisher": "El Diario de Hoy (elsalvador.com)",
+   "authors": "Cristian Díaz",
+   "category": "News",
+   "date": "2015-08-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2015-08-11 5:46:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "Ahuachapán"
+   ],
+   "location": "San Francisco Menéndez (La Hachadura); El Jobo bridge, Las Chinamas",
+   "rivers": [
+    "Paz River"
+   ],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "Municipal ordinance",
+    "Flooding",
+    "Livelihoods",
+    "Border river"
+   ],
+   "summary": "The municipality of San Francisco Menéndez in Ahuachapán planned an ordinance to regulate excessive extraction of stony material from the Paz River, which forms the border with Guatemala, because 60 families make a living from it, the mayor said. He and civil protection officials said stone and sand on the bed and banks slow the water and their removal causes the floods that hit the municipality in the rainy season; the municipality had built a wall costing a million dollars to protect La Hachadura. The mayor acknowledged that in the lower reaches extraction helps counter siltation. About 12 people also extract near the El Jobo bridge in Las Chinamas, and agencies inspected protection works on the lower river.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on the mayor and civil protection; the ordinance's adoption is not confirmed. The archive page drops accented characters. English headline and summary are machine-assisted translations.",
+   "url": "https://historico.elsalvador.com/historico/159234/alcaldia-regulara-extraccion-de-arena-y-piedra-del-rio-paz.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "son 60 familias las que se dedican a dicha",
+    "son 12 personas, aproximadamente las que extraen ambos materiales"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -653,6 +805,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

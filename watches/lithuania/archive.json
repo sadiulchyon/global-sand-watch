@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "lithuania",
  "records": [
   {
@@ -145,6 +145,105 @@
     "pagal Baudžiamojo kodekso 270 straipsnį"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "LTU-004",
+   "title": "Iš uosto – į paplūdimius: Klaipėdoje pilamas smėlis, tikintis turėti platesnius krantus",
+   "titleEn": "From the port to the beaches: sand poured off Klaipėda in hope of wider shores",
+   "publisher": "LRT",
+   "authors": "Jovita Gaižauskaitė",
+   "category": "News",
+   "date": "2026-01-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026.01.19 23:27",
+   "studyPeriod": "Not specified",
+   "language": "Lithuanian",
+   "countries": [
+    "Lithuania"
+   ],
+   "basins": [
+    "lt-rivers"
+   ],
+   "counties": [
+    "Klaipėda"
+   ],
+   "location": "Second Melnragė and Giruliai, Klaipėda",
+   "rivers": [],
+   "materials": [
+    "Marine sand"
+   ],
+   "topics": [
+    "port dredging",
+    "beach nourishment",
+    "coastal erosion",
+    "fisheries"
+   ],
+   "summary": "LRT reported that sand dredged while deepening the Klaipėda port entrance channel was being sprayed from a ship about half a kilometre offshore at Second Melnragė to widen the city's beaches. The port director said sand accumulates in the channel every year, carried from the Nemunas and the Curonian Lagoon, and that material meeting quality requirements is placed where waves carry it ashore, mostly off Melnragė and Giruliai, at sites chosen by scientists; protected underwater areas are off limits. He said a further 60-80 thousand cubic metres would be placed about 500 m from shore. A Klaipėda University researcher said a 10 cm rise in water level costs about 1 metre of beach. Fishers complained they could not fish during the works.",
+   "hasLocalSummary": false,
+   "limitations": "Sand is a by-product of port maintenance dredging used for beach nourishment, not commercial extraction; total volumes and costs are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/2811048/is-uosto-i-papludimius-klaipedoje-pilamas-smelis-tikintis-tureti-platesnius-krantus",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Bus išpilta dar apie 60–80 tūkst. kubų smėlio",
+    "maždaug 500 m nuo kranto",
+    "10 cm vandens lygio pakilimo mums kainuoja 1 metrą paplūdimio"
+   ],
+   "siteType": "coast"
+  },
+  {
+   "id": "LTU-005",
+   "title": "Uosto darbai pajūryje kursto nerimą: baiminamasi išaugsiančių nelaimių vandenyje, įtarimų kelia ir pilamo smėlio spalva",
+   "titleEn": "Port works on the coast stir concern: fears of more water accidents, and the colour of the poured sand raises suspicion",
+   "publisher": "LRT",
+   "authors": "Radvilė Rumšienė",
+   "category": "News",
+   "date": "2022-08-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2022.08.05 07:55",
+   "studyPeriod": "Not specified",
+   "language": "Lithuanian",
+   "countries": [
+    "Lithuania"
+   ],
+   "basins": [
+    "lt-rivers"
+   ],
+   "counties": [
+    "Klaipėda"
+   ],
+   "location": "First Melnragė beach, Klaipėda",
+   "rivers": [],
+   "materials": [
+    "Marine sand"
+   ],
+   "topics": [
+    "port dredging",
+    "beach nourishment",
+    "public concern",
+    "safety",
+    "environmental impact assessment"
+   ],
+   "summary": "LRT reported that beachgoers and surfers at First Melnragė in Klaipėda were alarmed by dark sand being sprayed close to shore from a ship, with surfers fearing that new underwater berms would make swimming dangerous. The port authority director said the sand, dredged in the outer harbour as part of a channel deepening and realignment project, had been tested by 4 companies with laboratory work in the Netherlands and was cleaner than the beach sand. Returning it to the coast was a compensation measure set in the environmental assessment. A berm 700-750 metres long was being formed at 2-3,5 metres depth with about 180 thousand cubic metres of marine sand. He put the deepening project at 27 million euros and the cost of dredging and spraying one cubic metre at 17 euros, or about 3 million euros for this work.",
+   "hasLocalSummary": false,
+   "limitations": "Sand comes from port deepening and is used for nourishment; safety and quality concerns are those of residents and surfers, and the port's assurances are not independently verified here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/1753340/uosto-darbai-pajuryje-kursto-nerima-baiminamasi-isaugsianciu-nelaimiu-vandenyje-itarimu-kelia-ir-pilamo-smelio-spalva",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "jį tyrė 4 tyrimų bendrovės",
+    "formuojamas pylimas, kurio ilgis sieks 700–750 metrų",
+    "2–3,5 metro gylyje po vandeniu",
+    "Iš viso bus supilta apie 180 tūkstančių kubinių metrų jūrinio smėlio",
+    "Uosto kanalo gilinimo projekto vertė – 27 mln. eurų",
+    "vieno kubo iškasimas ir išpurškimas yra 17 eurų",
+    "apie 3 mln. eurų yra šio darbo vertė"
+   ],
+   "siteType": "coast"
   }
  ],
  "sources": [
@@ -167,9 +266,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "LRT",
+   "url": "https://www.lrt.lt/",
+   "kind": "News",
+   "languages": [
+    "Lithuanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "sao-tome-and-principe",
  "records": [
   {
@@ -903,6 +903,52 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "STP-020",
+   "title": "Da areia ao vidro, do vidro ao pó e do pó à construção",
+   "titleEn": "From sand to glass, from glass to powder and from powder to construction",
+   "publisher": "Téla Nón",
+   "authors": "Simão Dias",
+   "category": "Context",
+   "date": "2011-10-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted on 14 de Outubro de 2011",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "basins": [
+    "stp-coast"
+   ],
+   "counties": [
+    "Água Grande"
+   ],
+   "location": "Penha dump, São Tomé; Trindade church glass-grinding project",
+   "rivers": [
+    "Not stated"
+   ],
+   "materials": [
+    "Sand",
+    "Recycled glass"
+   ],
+   "topics": [
+    "alternatives",
+    "recycled glass",
+    "waste management",
+    "sand substitution"
+   ],
+   "summary": "Written for an NGO project converting São Tomé's Penha dump into a controlled landfill, this article argues that ground waste glass can replace sand in construction in São Tomé and Príncipe, which has no glass recycling plant. It notes that glass is among the most common waste types in the country and that the Trindade church has for years collected and milled glass for use in building, including blocks. The author presents the use of glass in construction as a double benefit given what he calls the well-known problem of abusive sand extraction: it substitutes for sand and cuts the waste sent to final disposal. Testing the quality of blocks made with processed glass and promoting them to builders could increase demand, the article says.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion-style piece produced under an NGO waste project funded by AusAID; it gives no data on sand extraction or on glass volumes used. English headline and summary are machine-assisted translations.",
+   "url": "https://www.telanon.info/sociedade/2011/10/14/8732/da-areia-ao-vidro-do-vidro-ao-po-e-do-po-a-construcao/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [],
+   "siteType": "not stated"
   }
  ],
  "sources": [
@@ -948,6 +994,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

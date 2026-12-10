@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "croatia",
  "records": [
   {
@@ -668,6 +668,59 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "HRV-015",
+   "title": "Koga štiti Ministarstvo kulture – rijetke i ugrožene vrste ili interese Hrvatskih voda?",
+   "titleEn": "Whom does the Ministry of Culture protect: rare and endangered species or the interests of Croatian Waters?",
+   "publisher": "Zelena akcija (Friends of the Earth Croatia)",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2010-12-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09.12.2010.",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Međimurje County",
+    "Koprivnica-Križevci County"
+   ],
+   "location": "Mura–Drava confluence near Legrad, river km 236",
+   "rivers": [
+    "Mura",
+    "Drava"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "protest",
+    "gravel removal project",
+    "protected species",
+    "overriding public interest",
+    "river confluence"
+   ],
+   "summary": "Activists from five environmental groups protested outside Croatia's Ministry of Culture against a Croatian Waters project to remove gravel deposits from the Mura riverbed at its confluence with the Drava, at river kilometre 236. The groups said Croatian Waters had planned to 'regulate' the confluence since 1996 and had been refused by the ministry in May 2010 because of impacts on gravel-bar habitats, but then sought a finding of overriding public interest from the government. They warned the works would wipe out a rare protected plant and feeding grounds of two tern species, and said taxpayers would pay 2,1 million kuna (as written in the release). The groups also alleged that some Croatian Waters directors co-own construction firms that are its main contractors.",
+   "hasLocalSummary": false,
+   "limitations": "Advocacy press release by NGOs; claims about conflicts of interest are the groups' allegations. Croatian Waters' position is presented only as described by the NGOs. English headline and summary are machine-assisted translations.",
+   "url": "https://zelena-akcija.hr/en/news/koga-stiti-ministarstvo-kulture-rijetke-i-ugrozene-vrste-ili-interese-hrvatskih-voda",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Vađenje šljunčanog nanosa iz korita rijeke Mure, na lokaciji ušća Mure u Dravu na rkm 236",
+    "Hrvatske vode još od 1996. godine planiraju",
+    "dobili su u svibnju 2010. odbijenicu od Ministarstva kulture",
+    "porezni obveznici u iznosu od 2,1 milijuna kuna"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -790,9 +843,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Zelena akcija (Friends of the Earth Croatia)",
+   "url": "https://zelena-akcija.hr/",
+   "kind": "Context",
+   "languages": [
+    "Croatian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",
