@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "afghanistan",
  "records": [
   {
@@ -52,6 +52,59 @@
     "a three-year contract about extraction of sand, gravel and rocks"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "AFG-002",
+   "title": "Ten Years’ Hard Labor, Feels Like One Hundred",
+   "titleEn": "Ten years' hard labor, feels like one hundred",
+   "publisher": "Alive in Afghanistan",
+   "authors": "Shabana Farahmand",
+   "category": "Context",
+   "date": "2022-12-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Dec 23, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Afghanistan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Badakhshan"
+   ],
+   "location": "Ab Dara-e Juzgon valley, outskirts of Faizabad",
+   "rivers": [
+    "Juzgon stream"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "livelihoods",
+    "manual extraction",
+    "flood risk",
+    "poverty",
+    "seasonal work"
+   ],
+   "summary": "A 'One Day in Afghanistan' feature follows a 28 year-old man who has spent 10 years shovelling sand, gravel and rock from the riverbed in the Juzgon valley outside Faizabad, Badakhshan, and selling it as construction material. He is one of dozens of workers in the valley, which the article says has 26 villages and 4,800 people and faces high flood risk. He works barefoot in the water from dawn to evening, separates and washes the sand by damming part of the stream, and loads it onto customers' trucks. Work is possible for only six months a year, flash floods sometimes wash away his stockpiles, and he says his daily earnings have fallen to 200 to 400 Afghanis since the change of government.",
+   "hasLocalSummary": false,
+   "limitations": "Human-interest profile of one worker; it does not discuss licensing, volumes or environmental effects. Basin assigned as the Kokcha (Amu Darya) catchment around Faizabad, which the article does not state.",
+   "url": "https://www.alive-in.org/ten-years-hard-labor-feels-like-one-hundred/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "a 28 year-old man who supports himself by selling sand, gravel, and rocks",
+    "He has been a salesman specializing in construction materials in Ab Dara-e Juzgon valley for the last 10 years",
+    "houses 26 villages hosting a population of 4,800 people",
+    "Zumarai earns 200 to 400 Afghanis a day"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -64,9 +117,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Alive in Afghanistan",
+   "url": "https://www.alive-in.org/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-2",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",
