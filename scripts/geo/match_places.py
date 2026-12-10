@@ -68,7 +68,13 @@ BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4')
               # letters with diacritics lost in the source ("Kri63nky", "Doln  Srnie"), checked 9 December 2026
               ('CZE', 'ADM3'), ('CZE', 'ADM4'), ('SVK', 'ADM2'), ('SVK', 'ADM3'), ('SVK', 'ADM4')}
 # Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
-ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA'}
+ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA', 'CZE'}
+# "Olomouc region" means the region (kraj), which the place lists name differently from its capital city's district.
+REGION_ALIASES = {'CZE': {'usti nad labem': 'ustecky kraj', 'hradec kralove': 'kralovehradecky kraj', 'pardubice': 'pardubicky kraj',
+    'liberec': 'liberecky kraj', 'olomouc': 'olomoucky kraj', 'zlin': 'zlinsky kraj', 'south moravia': 'jihomoravsky kraj',
+    'south moravian': 'jihomoravsky kraj', 'brno': 'jihomoravsky kraj', 'central bohemia': 'stredocesky kraj', 'central bohemian': 'stredocesky kraj',
+    'plzen': 'plzensky kraj', 'pilsen': 'plzensky kraj', 'south bohemia': 'jihocesky kraj', 'south bohemian': 'jihocesky kraj',
+    'vysocina': 'kraj vysocina', 'moravian-silesian': 'moravskoslezsky kraj', 'ostrava': 'moravskoslezsky kraj', 'karlovy vary': 'karlovarsky kraj'}}
 FAR_KM, HOMONYM_KM = 60, 40
 # Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
@@ -150,8 +156,9 @@ class Country:
 def unmangle(s):
     """UTF-8 read twice in the source ("Ã–jaby" for "Öjaby", Swedish units): decode once more where that works."""
     if 'Ã' in s or 'Â' in s:
-        try: return s.encode('latin-1').decode('utf-8')
-        except (UnicodeEncodeError, UnicodeDecodeError): return s
+        for enc in ('latin-1', 'cp1252'):   # "Ã…hus" needs cp1252
+            try: return s.encode(enc).decode('utf-8')
+            except (UnicodeEncodeError, UnicodeDecodeError): pass
     return s
 
 def load(geo):
@@ -229,6 +236,8 @@ def place(location, C, iso):
     # An alias replaces a name only where the name is not itself a district, or is not found at all.
     parts = [(raw, al[p] if p in al and p not in C.units and (DISTRICT_WORD.search(raw) or not (p in C.exact or p in C.loose)) else p)
              for raw, p in split_parts(location)]
+    ra = REGION_ALIASES.get(iso, {})
+    parts = [(raw, ra[p] if p in ra and (PROVINCE_WORD.search(raw) or p in ('south moravia', 'central bohemia', 'south bohemia', 'vysocina')) else p) for raw, p in parts]
     # Scopes: parts that name a province or district of this country. Candidates must lie inside one of them.
     scopes, explicit, weak = [], set(), set()
     for raw, p in parts:
