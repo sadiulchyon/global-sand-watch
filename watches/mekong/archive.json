@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "watch": "mekong",
  "records": [
   {
@@ -53315,10 +53315,3273 @@
    "review": "Accepted",
    "reviewDetail": "Imported from Gemini. Accepted by the editor on 7 December 2026.",
    "collectedAt": "2026-11-18"
+  },
+  {
+   "id": "MSW-1986",
+   "title": "Cambodian Villagers Protest Sand-Dredging Operation in Protected Zone",
+   "titleEn": "Cambodian Villagers Protest Sand-Dredging Operation in Protected Zone",
+   "publisher": "Radio Free Asia",
+   "authors": "RFA Khmer Service; written in English by Richard Finney",
+   "category": "News",
+   "date": "2018-11-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Protected Zone 2018.11.26 At least 10 ethnic Phnorng villagers",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Mondulkiri"
+   ],
+   "location": "Pou Toeut village, Bou Sra commune, Pech Chreada district; Phnom Nam Lyr (Phnom Naim Lea) wildlife sanctuary",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Unlicensed dredging",
+    "Protected area",
+    "Indigenous community",
+    "Protest",
+    "Fisheries"
+   ],
+   "summary": "At least 10 ethnic Phnorng villagers in Mondulkiri's Bou Sra commune protested against a sand-dredging operation inside the Phnom Nam Lyr wildlife sanctuary, local sources told RFA. Villagers said the operation started in secret without a licence, that they had seized its dredging machines, and that the operator had blocked the upper end of the stream being dredged, cutting the fish catch and disturbing religious practice in the community forest. A provincial mines and energy official said he had only just learned of the site and would send staff to inspect it, noting residents had long dug sand there by hand. A local ADHOC coordinator warned that indigenous residents depend on local water and called for consultation before such projects are authorised.",
+   "hasLocalSummary": false,
+   "limitations": "Claims about the absence of a licence and the stream blockage come from villagers; the business owner and commune chief could not be reached. The stream is not named. The page does not report the outcome of the promised inspection.",
+   "url": "https://www.rfa.org/english/news/cambodia/dredging-11262018150858.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "At least 10 ethnic Phnorng villagers protested on Monday in Cambodia"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1987",
+   "title": "សមត្ថកិច្ចឃាត់ខ្លួនមនុស្ស៣នាក់ ក្រោយបើកសាឡង់ដឹកខ្សាច់បុកស្ពានបាឡេ",
+   "titleEn": "Authorities detain three people after a sand barge hits the Ballé bridge",
+   "publisher": "VOD Khmer",
+   "authors": "Nath Sopheap",
+   "category": "News",
+   "date": "2022-11-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: ២៣ វិច្ឆិកា ២០២២ ម៉ោង ១៦:០៤",
+   "studyPeriod": "Not specified",
+   "language": "Khmer",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Phnom Penh"
+   ],
+   "location": "Ballé bridge, Russey Keo commune, Russey Keo district",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand barge accident",
+    "Infrastructure damage",
+    "Detention",
+    "Sand transport"
+   ],
+   "summary": "Water police in Phnom Penh detained three workers for questioning after the sand barge they were operating capsized against the Ballé bridge in Russey Keo district, tilting one of the bridge's pillars, the district governor told VOD. Authorities closed the bridge to traffic. According to the report, the heavily loaded barge was travelling north against the current when it overturned onto the bridge foundation; nobody was hurt. The barge owner's representative was negotiating its removal with the provincial public works department and engineers from the developer OCIC, and officials said the barge would stay in place until technical experts had studied the site. The Phnom Penh police spokesman declined to comment.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the district governor's account; police declined comment. The page does not name the river or the barge owner, or say where the sand came from or was going. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vodkhmer.news/2022/11/23/police-arrest-3-people-after-sand-barge-hit-the-ballet-bridge/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "គេឃាត់អ្នកបើកសាឡង់បូមខ្សាច់ទាំង៣នាក់ហ្នឹងទៅសួរនាំហើយ"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1988",
+   "title": "ពលរដ្ឋ​មួយ​ចំនួន​នៅ​សង្កាត់​ព្រែកប្រា​ចោទ​ក្រុម​ហ៊ុន​មួយ​ថា​បាន​បូម​ខ្សាច់​លុប​បឹង​ធ្វើ​ឱ្យ​ទឹក​លិច​ផ្ទះ​ពួក​គាត់",
+   "titleEn": "Prek Pra residents accuse a company of pumping sand into a lake and flooding their homes",
+   "publisher": "VOD Khmer",
+   "authors": "Khut Sokun",
+   "category": "News",
+   "date": "2021-11-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: ១៨ វិច្ឆិកា ២០២១ ម៉ោង ១៦:៥៨",
+   "studyPeriod": "Not specified",
+   "language": "Khmer",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Phnom Penh"
+   ],
+   "location": "Ou Andoung 1 village, Prek Pra commune, Chbar Ampov district",
+   "rivers": [
+    "Bassac River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Lake infilling",
+    "Flooding",
+    "Complaint",
+    "Wetland loss",
+    "Urban development"
+   ],
+   "summary": "About forty residents of Prek Pra commune in Phnom Penh's Chbar Ampov district thumbprinted a complaint to the commune office, saying an unidentified company had pumped sand into a nearby lake, pushing water out and flooding their homes for more than four months. Residents told VOD that some houses were under water to knee height or uninhabitable, that children could not get to school, and that they feared drowning and electrocution. The commune chief said he had inspected the site and was draining water from the village, but declined to name the company or the purpose of the infill. The report recalls an earlier joint NGO study warning that most lakes in Meanchey district would be filled if development continued.",
+   "hasLocalSummary": false,
+   "limitations": "The company is unnamed and the claims come from residents; the commune chief gave only a partial response. The report's photo shows a dredger on the Bassac, but the page does not state the source of the fill sand. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vodkhmer.news/2021/11/18/some-residents-in-prek-pra-commune-accuse-a-company-of-dredging-their-homes/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "អ្នកភូមិប្រមាណ ៤០នាក់ នាំគ្នាផ្តិតមេដៃ និងដាក់​​ពាក្យបណ្តឹង"
+   ],
+   "siteType": "lake"
+  },
+  {
+   "id": "MSW-1989",
+   "title": "ក្រសួង​រ៉ែ​ ​ផ្អាក​​អាជីវកម្ម​​រ៉ែ​​ថ្ម​ និង​​ខ្សាច់​​ចំនួន​​៦​ ​ដោយ​ថា​​ជា​​ការ​​ព្រមាន​ដែល​មិន​គោរព​​ការ​ណែនាំ​​",
+   "titleEn": "Mines ministry suspends six stone and sand businesses as a warning for ignoring its instructions",
+   "publisher": "VOD Khmer",
+   "authors": "Hun Sirivadh",
+   "category": "News",
+   "date": "2019-03-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: ០៥ មីនា ២០១៩ ម៉ោង ១៧:០០",
+   "studyPeriod": "Not specified",
+   "language": "Khmer",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kampong Speu"
+   ],
+   "location": "Phnom Sruoch district",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "Licence suspension",
+    "Enforcement",
+    "Stream sand dredging",
+    "Regulation"
+   ],
+   "summary": "Cambodia's Ministry of Mines and Energy suspended the licences of six extraction businesses in Phnom Sruoch district, Kampong Speu province, for one week as a warning for failing to follow ministry instructions, according to a ministry Facebook post reported by VOD. Of the six, two were construction-stone quarries, one pumped land sand, and three were companies dredging sand from streams. The suspension followed an inspection of extraction sites in the district by ministry officials the previous day. The article reports the ministry's statement on the conditions the companies had failed to meet.",
+   "hasLocalSummary": false,
+   "limitations": "Relies on the ministry's own Facebook statement; the companies' responses are not reported and the streams are not named. Kampong Speu streams drain to the Prek Thnot and Bassac (Mekong basin); the basin is assumed from the district. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vodkhmer.news/2019/03/05/mom-subspent-6-mining-company/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "៣​ជា​ក្រុម​ហ៊ុន​បូម​ខ្សាច់​ស្ទឹង"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1990",
+   "title": "Fishing Boat Crashes With Sand Barge in Phnom Penh's Busy Waters",
+   "titleEn": "Fishing Boat Crashes With Sand Barge in Phnom Penh's Busy Waters",
+   "publisher": "VOD",
+   "authors": "Mech Dara and Michael Dickison",
+   "category": "News",
+   "date": "2021-07-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Mon Jul 12, 2021 5:36 pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Phnom Penh",
+    "Kandal"
+   ],
+   "location": "Tonle Sap between the Royal Palace and Chroy Changva peninsula; Akrei Khsat, Kandal",
+   "rivers": [
+    "Tonle Sap River",
+    "Mekong River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand barge accident",
+    "Fishers",
+    "Compensation",
+    "Landfill",
+    "River traffic"
+   ],
+   "summary": "A fisherman living on a boat at Phnom Penh's Chroy Changva peninsula told VOD he faced about $3,000 in damage after a sand barge turned into his boat on the Tonle Sap, throwing him into the water; nearby fishing boats rescued his family. He was waiting for officials from an unidentified sand-dredging company to discuss compensation. Other fishers said barges had previously torn their nets, sometimes compensating them with a canister of fuel. VOD counted about a dozen barges on the river amid dredging that supplies landfill for Boeng Tamok, the Koh Norea and Akrei Khsat satellite cities and Boeng Tompun. The fishing families had also faced eviction from the riverfront the previous month.",
+   "hasLocalSummary": false,
+   "limitations": "Damage figures and the account of the crash come from the fisherman; the company was not identified and the commune police chief said he had received no report.",
+   "url": "https://vodenglish.news/fishing-boat-crashes-with-sand-barge-in-phnom-penhs-busy-waters/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Saman Kosim, 60, is staring down $3,000 in damage to his boat"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1991",
+   "title": "Khai thác cát ở ĐBSCL",
+   "titleEn": "Sand mining in the Mekong Delta",
+   "publisher": "Radio Free Asia (Vietnamese service)",
+   "authors": "Quỳnh Như",
+   "category": "Context",
+   "date": "2009-09-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Quỳnh Như, phóng viên đài RFA 2009.09.13",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Cần Thơ",
+    "Vĩnh Long"
+   ],
+   "location": "Hau River from Vam Bo Ot to Cai Cui; Thot Not district, Can Tho",
+   "rivers": [
+    "Hau River",
+    "Tien River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand exports",
+    "Tax losses",
+    "Riverbank erosion",
+    "Licensing",
+    "Weak oversight"
+   ],
+   "summary": "RFA's Vietnamese service compiles domestic reporting on a surge in sand extraction and export from the Tien and Hau rivers in 2009 after Cambodia halted its own sand exports. Can Tho customs reported that sand exports in the first half of the year were seven times the previous year's total. Can Tho had licensed 10 mines covering more than 558 ha of the Hau riverbed between Vam Bo Ot and Cai Cui, yet officials said they could not tell how much was actually taken; about 300 dredgers worked the river's sand market day and night. Tax officials said resource tax yielded only a few hundred million dong a year and many licensees declared nothing. A geologist warned that unchecked dredging undermines riverbanks and dikes.",
+   "hasLocalSummary": false,
+   "limitations": "A compilation of other outlets' reporting and officials' quotes rather than original fieldwork; export volumes are given only as ratios. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rfa.org/vietnamese/in_depth/Exploiting-sand-in-mekong-delta-qnhu-09132009135835.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "dài khoảng 60 cây số nhưng có đến 10 mỏ cát, rộng hơn 558 ha lòng sông",
+    "luôn có khoảng 300 chiếc xáng cạp, tàu kéo khai thác cát ngày đêm"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1992",
+   "title": "Khai thác cát ở ĐBSCL: thức tỉnh bây giờ hay là chết trong dài hạn?",
+   "titleEn": "Sand mining in the Mekong Delta: wake up now or die in the long term?",
+   "publisher": "Radio Free Asia (Vietnamese service)",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2023-03-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: thức tỉnh bây giờ hay là chết trong dài hạn? 2023.03.24",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Mekong Delta (multiple provinces)"
+   ],
+   "location": "Mekong Delta",
+   "rivers": [
+    "Mekong River",
+    "Tien River",
+    "Hau River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Expressway sand demand",
+    "Licensing policy",
+    "Expert interview",
+    "Sand trade",
+    "Governance"
+   ],
+   "summary": "RFA's Vietnamese service examines a Government Office notice (No. 79/TB-VPCP) that asked Mekong Delta authorities to simplify licensing of fill-sand mines, raise output at operating river-sand mines by 50 percent, relicense expired mines and open new ones dedicated to expressway projects. The piece questions whether fast-tracking extraction without a basin-wide strategy is sound, citing a UNEP official's warning that development policies ignore where sand comes from. In an interview, Brian Eyler of the Stimson Center says setting targets and issuing licences is better than the unreported mining common across the lower Mekong, and argues that demand from industrial areas such as Ba Ria - Vung Tau, reached by barge through the delta's canals, has long driven Mekong sand extraction.",
+   "hasLocalSummary": false,
+   "limitations": "Commentary and interview format; views are those of the outlet and the interviewee. The page does not give extraction volumes or name specific mines. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rfa.org/vietnamese/in_depth/sand-miningin-mekong-delta-wake-up-now-or-die-in-the-long-term-03242023142051.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "phát đi thông báo Số: 79/TB-VPCP",
+    "nâng ngay công suất 50% ở các mỏ cát đang khai thác"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1993",
+   "title": "កម្មករបូមខ្សាច់ម្នាក់ ត្រូវម៉ាស៊ីនបូមខ្សាច់ស្រូបចូលក្នុងទុយយោស្លាប់ភ្លាមៗ​",
+   "titleEn": "Sand-pumping worker sucked into a dredging pipe and killed",
+   "publisher": "Kampuchea Thmey Daily",
+   "authors": "Sokhom Khon",
+   "category": "News",
+   "date": "2021-06-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: ថ្ងៃសុក្រ ៤ មិថុនា ២០២១",
+   "studyPeriod": "Not specified",
+   "language": "Khmer",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Phnom Penh"
+   ],
+   "location": "Sand-pumping site along National Road 2, Chak Angre Leu commune, Meanchey district",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Worker death",
+    "Labour safety",
+    "Sand pumping",
+    "Accident"
+   ],
+   "summary": "A young sand-pumping worker died after slipping into the water beside a sand-pumping pipe at a roadside site in Phnom Penh's Chak Angre Leu commune and being sucked into the pipe by the pump, Kampuchea Thmey reported. According to sources at the scene, the man, who lived at the site and came from Takeo province, was walking near the pipe early in the morning when he lost his footing. Local police went to the scene and contacted specialist officers after the incident. The report gives no information on safety measures at the site or on the operator.",
+   "hasLocalSummary": false,
+   "limitations": "Short incident report based on sources at the scene; the operating company and the river are not named (the Bassac is inferred from the location). English headline and summary are machine-assisted translations.",
+   "url": "https://www.kampucheathmey.com/local-news/134833",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "អាយុ​២២​ឆ្នាំ ជា​កម្មករ​បូម​ខ្សាច់ ស្នាក់នៅ​កន្លែង​កើតហេតុ"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1994",
+   "title": "ខេត្តកណ្តាលប្រកាសផ្អាកការដឹកជញ្ជូនខ្សាច់តាមដងទន្លេមេគង្គ ចាប់ពី ថ្ងៃទី៦ វិច្ឆិកានេះ",
+   "titleEn": "Kandal suspends sand transport on the Mekong from 6 November",
+   "publisher": "Kampuchea Thmey Daily",
+   "authors": "KC Virak",
+   "category": "News",
+   "date": "2022-11-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: ថ្ងៃអាទិត្យ ៦ វិច្ឆិកា ២០២២",
+   "studyPeriod": "Not specified",
+   "language": "Khmer",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kandal"
+   ],
+   "location": "Khsach Kandal and Mukh Kampoul districts",
+   "rivers": [
+    "Mekong River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Temporary suspension",
+    "Sand transport",
+    "Barges",
+    "Provincial order"
+   ],
+   "summary": "Kandal provincial administration ordered all sand-transport businesses in Khsach Kandal and Mukh Kampoul districts to stop moving sand along the Mekong for more than a week in November, Kampuchea Thmey reported. According to the provincial notice, the halt was imposed because Cambodia, as ASEAN chair, was about to host the ASEAN summits and related meetings in Phnom Penh, and Kandal, which surrounds the capital, wanted to help maintain safety, order and the city's appearance for national and international visitors. The report shows how much sand-barge traffic passes the capital on the Mekong, but says nothing about extraction itself or enforcement.",
+   "hasLocalSummary": false,
+   "limitations": "Reports only the provincial notice; no data on the number of barges affected or on compliance. English headline and summary are machine-assisted translations.",
+   "url": "https://www.kampucheathmey.com/local-news/409508",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ផ្អាកការដឹកជញ្ជូនខ្សាច់តាមដងទន្លេមេគង្គ ចាប់ពីថ្ងៃទី៦ ដល់ថ្ងៃទី១៤ ខែវិច្ឆិកា ឆ្នាំ២០២២នេះតទៅ"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1995",
+   "title": "ដេប៉ូខ្សាច់តាម​ផ្លូវជាតិលេខ ៧៣A ស្រុក​ចិត្របុរី រំលោភចំណីផ្លូវ ធ្វើឱ្យប៉ះពាល់ដល់ផ្លូវសាធារណៈ",
+   "titleEn": "Sand depot on National Road 73A in Chetr Borei encroaches on the road reserve and affects public road",
+   "publisher": "Kampuchea Thmey Daily",
+   "authors": "Dy Bunnara",
+   "category": "News",
+   "date": "2025-07-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: ថ្ងៃព្រហស្បតិ៍ ១៧ កក្កដា ២០២៥",
+   "studyPeriod": "Not specified",
+   "language": "Khmer",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kratie"
+   ],
+   "location": "Bos Leav commune, Chetr Borei district, along National Road 73A",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand depot",
+    "Road safety",
+    "Licensing",
+    "Provincial oversight"
+   ],
+   "summary": "A sand depot in Bos Leav commune, Chetr Borei district, Kratie province, which pumps sand from the river and stockpiles it on site, was spilling sand and standing water onto National Road 73A, creating a hazard for travellers, Kampuchea Thmey reported after observing the site. The deputy director of the provincial mines and energy department told reporters the depot was licensed and that he had already told its owner to fix the spillage days earlier, but the owner was absent; he said his team would intervene again. The provincial public works director also commented on the encroachment on the road reserve.",
+   "hasLocalSummary": false,
+   "limitations": "Concerns road impacts of a licensed depot rather than the extraction itself; the river is described only as the river (the Mekong runs through Chetr Borei). English headline and summary are machine-assisted translations.",
+   "url": "https://www.kampucheathmey.com/security/953148",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "បាន​ធ្វើឱ្យប៉ះពាល់ដល់ផ្លូវសាធារណៈនិងការធ្វើដំណើររបស់ប្រជាពលរដ្ឋ"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "MSW-1996",
+   "title": "Gia Lai đề nghị Kon Tum phối hợp xử lý khai thác cát trái phép",
+   "titleEn": "Gia Lai asks Kon Tum to coordinate action against illegal sand mining",
+   "publisher": "Báo Gia Lai",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-11-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22/11/2023 18:47",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Gia Lai",
+    "Kon Tum"
+   ],
+   "location": "Ia Ly (Yali) hydropower reservoir, border area of Gia Lai and Kon Tum",
+   "rivers": [
+    "Sesan River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Reservoir dredging",
+    "Inter-provincial coordination",
+    "Illegal mining",
+    "Enforcement"
+   ],
+   "summary": "Gia Lai's provincial People's Committee sent Official Letter 3210/UBND-CNXD asking Kon Tum's provincial government and police to help prevent and handle illegal mineral extraction in the Ia Ly hydropower reservoir, which straddles the two provinces. According to the letter, several units hold Ministry of Industry and Trade permits to dredge the reservoir, and press reports indicated illegal extraction there had become complicated, with moored vessels hard to monitor. Citing a 2017 coordination agreement on mineral resources in border areas, Gia Lai proposed a joint working group or enforcement plan and told its own police to lead the effort. Photos show steel-hulled boats dredging sand and gravel and a sand stockpile at the reservoir.",
+   "hasLocalSummary": false,
+   "limitations": "Reports an administrative letter; it does not quantify illegal extraction or name the permitted dredging units. English headline and summary are machine-assisted translations.",
+   "url": "https://baogialai.com.vn/gia-lai-de-nghi-kon-tum-phoi-hop-xu-ly-khai-thac-cat-trai-phep-post256475.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "vừa có Công văn số 3210/UBND-CNXD gửi UBND tỉnh Kon Tum",
+    "thực hiện quy chế phối hợp ký kết năm 2017"
+   ],
+   "siteType": "lake"
+  },
+  {
+   "id": "MSW-1997",
+   "title": "Một cá nhân bị phạt 29 triệu đồng vì khai thác, tập kết cát trái phép",
+   "titleEn": "Individual fined 29 million dong for illegal sand extraction and stockpiling",
+   "publisher": "Báo Gia Lai",
+   "authors": "Thiên Di, Hồng Thương",
+   "category": "News",
+   "date": "2023-12-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 08/12/2023 06:26",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Gia Lai"
+   ],
+   "location": "Yom village ferry landing and Ech village, Ia Khai commune, Ia Grai district",
+   "rivers": [
+    "Sesan River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Administrative fine",
+    "Illegal dredging",
+    "Unlicensed stockpile",
+    "Enforcement"
+   ],
+   "summary": "Authorities in Ia Grai district, Gia Lai, fined an individual from Pleiku a total of 29 million dong over sand on the Sesan River, Báo Gia Lai reported. The Ia Khai commune chair said the commune fined him 4 million dong for an unauthorised sand stockpile of 233,8 m3 at a landing in Ech village, found by inspectors in June 2023 with sheds and a steel boat moored nearby, and ordered everything removed. The district fined him a further 25 million dong for using a steel boat to dredge sand illegally from the Sesan riverbed at the Yom village ferry landing the same day, when 2,85m3 of sand was seized. The man said the stockpiled sand had a legal origin.",
+   "hasLocalSummary": false,
+   "limitations": "Administrative penalties reported from local officials; small volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://baogialai.com.vn/mot-ca-nhan-bi-phat-29-trieu-dong-vi-khai-thac-tap-ket-cat-trai-phep-post258190.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "số tiền 4 triệu đồng vì hành vi tập kết cát trái phép",
+    "xử phạt ông Khương số tiền 25 triệu đồng về hành vi khai thác cát trái phép",
+    "bến cao su non thuộc làng Ếch với khối lượng cát 233,8 m3",
+    "lúc 13 giờ 40 phút ngày 28-6-2023",
+    "khối lượng cát khai thác trái phép là 2,85m3"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-1998",
+   "title": "Cần giải pháp cấp bách ngăn chặn sạt lở sông Krông Nô",
+   "titleEn": "Urgent solutions needed to stop erosion of the Krông Nô River",
+   "publisher": "Báo Đắk Lắk",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-11-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 00:00, 07/11/2025",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Đắk Lắk",
+    "Lâm Đồng"
+   ],
+   "location": "Nam Ka and Ea R'bin communes (former Lắk district); Buôn Krái, Buôn Buốc and Buôn Plao Siêng",
+   "rivers": [
+    "Krông Nô River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbank erosion",
+    "Farmland loss",
+    "Mine closure",
+    "Inter-provincial coordination",
+    "Embankments"
+   ],
+   "summary": "Báo Đắk Lắk reports that since 2013 about 20 erosion sites covering roughly 80 ha have been recorded along the Krông Nô River in Nam Ka and Ea R'bin communes, wiping out rice and coffee land. Eleven companies are licensed to explore or mine sand along the stretch shared by Lâm Đồng and Đắk Lắk, and officials say over-extraction that ignores permitted locations and depths has altered the river's hydraulics and destabilised its bed and banks, alongside floods, geology and hydropower releases. Đắk Lắk asked Lâm Đồng to investigate erosion on a 16 km stretch below the Buôn Tua Srah dam, and on 5 September 2025 the provincial agriculture and environment department ordered one company to stop mining, close its mine and restore the site. Nam Ka has proposed about 3.6 km of embankments.",
+   "hasLocalSummary": false,
+   "limitations": "Erosion is attributed to several causes; the share due to sand mining is the authorities' assessment, not a measured figure. English headline and summary are machine-assisted translations.",
+   "url": "https://baodaklak.vn/kinh-te/202511/can-giai-phap-cap-bach-ngan-chan-sat-lo-song-krong-no-ee200dd/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ghi nhận khoảng 20 điểm sạt lở với diện tích khoảng 80 ha",
+    "Từ năm 2013 đến nay, tại các xã Nam Ka và Ea R’bin",
+    "có 11 doanh nghiệp được cấp phép thăm dò, khai thác cát",
+    "với chiều dài khoảng 16 km (thuộc địa phận tỉnh Lâm Đồng)",
+    "Công văn số 01960/SNNMT-ĐCKS ngày 5/9/2025",
+    "dọc sông Krông Nô với chiều dài 3.620 m"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "MSW-1999",
+   "title": "Khoanh vùng cấm khai thác cát: Mạnh tay để bảo vệ bờ sông (Kỳ 2)",
+   "titleEn": "Zoning bans on sand mining: firm action to protect riverbanks (Part 2)",
+   "publisher": "Báo Đắk Lắk",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-04-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09:16, 24/04/2018",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Đắk Lắk"
+   ],
+   "location": "Krông Bông, Cư Kuin, Lắk and Krông Ana districts; Cư Păm and Giang Sơn bridges",
+   "rivers": [
+    "Krông Ana River",
+    "Krông Nô River",
+    "Krông Bông River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Licence revocation",
+    "No-mining zones",
+    "Riverbank erosion",
+    "Bridge safety",
+    "Enforcement"
+   ],
+   "summary": "Báo Đắk Lắk describes how Đắk Lắk province tightened control of river sand mining. The provincial government revoked the licences of a building-materials company on the Krông Ana in Krông Bông, which had let others mine illegally near the Cư Păm bridge and caused bank erosion, and of a cooperative that let another cooperative work its licensed area, causing tax losses. A 2016 provincial letter (4447/UBND-NNMT) banned sand and gravel extraction on eroding reaches of the Krông Nô and Krông Ana, later extended, so that 25 reaches totalling more than 15 km were closed to mining. Cư Kuin district marked 19 no-mining sites on the Krông Ana and seized 3 boats in the banned zone in March 2018; Lắk district asked for bans at 24 eroding sites.",
+   "hasLocalSummary": false,
+   "limitations": "Second part of a series drawing on official measures; companies' responses are not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://baodaklak.vn/channel/3483/201804/khoanh-vung-cam-khai-thac-cat-manh-tay-de-bao-ve-bo-song-ky-2-5578919/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Công văn số 4447/UBND-NNMT ban hành ngày 7-6-2016",
+    "toàn tỉnh có 25 đoạn sông sạt lở và có nguy cơ sạt lở bị cấm khai thác cát, sỏi với tổng chiều dài 15.611 mét",
+    "biển báo cấm khai thác tại 19 khu vực trên sông Krông Ana",
+    "bắt và xử lý 3 tàu (2 tàu của huyện Kông Bông và 1 tàu của huyện Cư Kuin)",
+    "kiến nghị cấm khai thác cát lòng sông tại 24 khu vực bị sạt lở",
+    "(cuối tháng 3-2018)"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2000",
+   "title": "Huyện Lắk: Cần sớm xác định nguyên nhân sạt lở và ngập úng dọc sông Krông Nô để gắn trách nhiệm bồi thường",
+   "titleEn": "Lắk district: causes of erosion and flooding along the Krông Nô must be identified so responsibility for compensation can be assigned",
+   "publisher": "Báo Đắk Lắk",
+   "authors": "Thiện Nhân",
+   "category": "News",
+   "date": "2024-08-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09:59, 05/08/2024",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Đắk Lắk"
+   ],
+   "location": "Nam Ka and Ea R'bin communes, Lắk district",
+   "rivers": [
+    "Krông Nô River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbank erosion",
+    "Compensation dispute",
+    "Hydropower",
+    "Licensed sand mining",
+    "Farmland loss"
+   ],
+   "summary": "Lắk district reported that erosion along the Krông Nô had reached about 11 sites over more than 4 km in Ea R'bin commune, affecting 50 households, and 3 sites over more than 2 km in Nam Ka affecting 54 households, plus a waterlogged stretch affecting 15 families. In early August 2024 the district met the hydropower and sand-mining companies operating on the river; the firms offered views on the causes and on support, but no basis for compensation existed because the cause had not been established. The district asked the province to have its agencies determine who caused the erosion and flooding. Along the 35 km stretch through the two communes, Đắk Lắk and Đắk Nông had licensed 7 companies to mine riverbed sand, alongside 2 operating hydropower plants.",
+   "hasLocalSummary": false,
+   "limitations": "District report; the companies' positions are summarised only briefly and the cause of erosion was unresolved. English headline and summary are machine-assisted translations.",
+   "url": "https://baodaklak.vn/kinh-te/202408/huyen-lak-can-som-xac-dinh-nguyen-nhan-sat-lo-va-ngap-ung-doc-song-krong-no-de-gan-trach-nhiem-boi-thuong-fa21634/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "có khoảng 11 vị trí, tổng chiều dài gần 4,4 km",
+    "ảnh hưởng đến 50 hộ dân",
+    "Tại xã Nam Ka có 3 vị trí chiều dài 2,4 km",
+    "ảnh hưởng đến 54 hộ dân",
+    "ảnh hưởng đến 15 gia đình",
+    "Đầu tháng 8/2024, UBND huyện đã có buổi làm việc",
+    "có tổng chiều dài 35 km",
+    "cấp phép khai thác cát lòng sông cho 7 DN và có 2 nhà máy thủy điện"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "MSW-2001",
+   "title": "Cát tặc cày xới sông Pô Kô",
+   "titleEn": "Sand thieves churn up the Pô Kô River",
+   "publisher": "Báo Thanh tra",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-07-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Thứ bảy, 01/07/2017 - 22:02",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kon Tum"
+   ],
+   "location": "Nông Nội and Kà Nhảy villages, Đắk Nông commune, Ngọc Hồi district",
+   "rivers": [
+    "Pô Kô River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Riverbank erosion",
+    "Farmland loss",
+    "Road damage",
+    "Weak enforcement"
+   ],
+   "summary": "Báo Thanh tra reports continuous illegal sand extraction on the Pô Kô River near Nông Nội and Kà Nhảy villages in Ngọc Hồi district, Kon Tum, close to the commune headquarters. Residents said the miners now pump sand straight from the river into dump trucks to avoid being caught with stockpiles, that lookouts warn the operators when inspectors approach, and that each flood season tens of metres of rubber, cassava and coffee land along the river collapse. A worker said about 6 trucks shuttled sand from the site, and villagers complained that overloaded trucks damage village roads. The head of the district natural resources office acknowledged the problem and said the district wanted to auction mining points, but bidders were deterred by the cost.",
+   "hasLocalSummary": false,
+   "limitations": "Based on residents' and a worker's accounts and a district official's comments; operators are not identified and no volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://thanhtra.com.vn/moi-truong-9DBF44B9E/cat-tac-cay-xoi-song-po-ko-0FF493A5.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Bình quân mỏ cát này có khoảng 6 chiếc xe ben ra vào liên tục"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2002",
+   "title": "Mỏ cát hết hạn vẫn hoạt động trái phép: Kon Tum chỉ đạo ‘nóng’",
+   "titleEn": "Expired sand mines still operating illegally: Kon Tum issues urgent instructions",
+   "publisher": "VTC News",
+   "authors": "Hoàng Giang, An Yên",
+   "category": "News",
+   "date": "2025-01-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Xuất bản ngày 11/01/2025 12:18 PM",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kon Tum"
+   ],
+   "location": "Mine points 16 and 17, Ngọc Hồi and Đăk Tô districts",
+   "rivers": [
+    "Pô Kô River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Expired licence",
+    "Illegal extraction",
+    "Press-triggered inspection",
+    "Enforcement"
+   ],
+   "summary": "After VTC News reported on 7 January 2025 that a local company was still extracting sand from mine points 16 and 17 on the Pô Kô River after its licences (issued in August 2018) had expired, Kon Tum's Department of Natural Resources and Environment asked Ngọc Hồi and Đăk Tô districts to inspect the sites. The Ngọc Hồi district natural resources chief said an inspection team had told the company not to use machinery on the riverbed until its licence was renewed, and the firm signed a commitment to stop mining and transporting sand. On 10 January reporters saw equipment removed and the suction dredger hauled ashore; only 460 m3 of declared, tax-paid stockpiled sand was still being moved.",
+   "hasLocalSummary": false,
+   "limitations": "Follow-up by the outlet on its own earlier report; the company's side is given only through officials. English headline and summary are machine-assisted translations.",
+   "url": "https://vtcnews.vn/mo-cat-het-han-van-ngang-nhien-hoat-dong-ngay-dem-kon-tum-chi-dao-nong-ar919420.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Ngày 7/1/2025, Báo điện tử VTC News có bài viết",
+    "Giấy phép số 837/GP-UBND ngày 14/8/2018",
+    "lượng cát tồn trên bãi là 460m3 đã kê khai nộp thuế",
+    "tại 2 điểm mỏ 16 và 17",
+    "Cũng trong ngày 10/1, theo ghi nhận của phóng viên"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2003",
+   "title": "“Cát tặc” hoành hành ở Kon Tum: Sông Đăk Bla kêu lời ai oán...",
+   "titleEn": "Sand thieves run rampant in Kon Tum: the Đăk Bla River cries out",
+   "publisher": "Doanhnhan.vn (Báo Pháp luật Việt Nam)",
+   "authors": "Du Nghĩa",
+   "category": "News",
+   "date": "2017-04-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Thứ Tư 12/04/2017 10:05 (GMT+7)",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kon Tum"
+   ],
+   "location": "Kon H'Reng Ktu village, Chư H'Reng commune, Kon Tum city; near the Chư H'Reng iron bridge",
+   "rivers": [
+    "Đăk Bla River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "No-mining zone",
+    "Riverbank erosion",
+    "Weak enforcement",
+    "Investigative report"
+   ],
+   "summary": "Reporters from Doanhnhan.vn spent several days observing sand extraction on the Đăk Bla River beside the Chư H'Reng iron bridge in Kon Tum city, where city signs warn of dangerous bank erosion and ban sand and gravel mining. They saw 4 large barges pumping sand to a fenced stockpile yard, with trucks hauling it away, and 3 more barges working about 300 m away; workers stopped when the reporters appeared and said they did not know who owned the site. The commune chair said that after the southern Kon Tum embankment project the province had licensed no one to mine or dredge that stretch, and that the commune had fined the operator twice in 2015 and 2016 and confiscated pipes, but mining resumed.",
+   "hasLocalSummary": false,
+   "limitations": "Investigative report based on reporters' observation and the commune chair's account; the operator is not identified and gave no response. English headline and summary are machine-assisted translations.",
+   "url": "https://doanhnhan.baophapluat.vn/cat-tac-hoanh-hanh-o-kon-tum-song-dak-bla-keu-loi-ai-oan-1474.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "4 chiếc xà lan cỡ lớn đang hút cát từ xà lan lên trên bờ",
+    "Cách điểm khai thác này khoảng 300m",
+    "3 cỗ máy xà lan hạng lớn cũng đang thực hiện việc hút cát",
+    "Thời điểm năm 2015 và 2016, UBND xã cũng đã tiến hành kiểm tra và xử phạt 2 lần"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2004",
+   "title": "ពលរដ្ឋ​ខេត្ត​កំពង់ធំ​ទាមទារ​ឱ្យ​អាជ្ញាធរ​បញ្ឈប់​អាជីវកម្ម​បូម​ខ្សាច់​នៅ​ដង​ស្ទឹង​ស្ទោង",
+   "titleEn": "Kampong Thom residents demand authorities stop sand pumping along the Stung Staung",
+   "publisher": "Radio Free Asia (RFA Khmer)",
+   "authors": "Muong Naret",
+   "category": "News",
+   "date": "2020-01-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: ដោយ មួង ណារ៉េត 2020.01.22",
+   "studyPeriod": "Not specified",
+   "language": "Khmer",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kampong Thom"
+   ],
+   "location": "Sakream commune, Prasat Balang district; Kantreak village",
+   "rivers": [
+    "Stung Staung"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Community complaint",
+    "Riverbank erosion",
+    "Licensing dispute",
+    "Local consultation"
+   ],
+   "summary": "Residents of Sakream commune in Kampong Thom's Prasat Balang district asked authorities to halt large-scale sand pumping on the Stung Staung, a Tonle Sap tributary, fearing bank collapse would destroy rice fields, riverside crops and homes, RFA reported. A resident said pumps and many trucks were working the site and accused officials of serving companies rather than villagers. The commune's second deputy chief, from an opposition party, said private companies kept returning to pump sand illegally despite efforts to stop them, that the commune and state saw no revenue, and that a pagoda and Kantreak village sit beside the bank. The commune chief said the operation had a study and a permit from the provincial mines department, though he had not seen the licences; the provincial governor promised an inspection.",
+   "hasLocalSummary": false,
+   "limitations": "Conflicting accounts on whether the pumping was licensed; the companies are not named and did not comment. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rfa.org/khmer/news/environment/dredging-kg-thom-01222020001854.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ពលរដ្ឋ​នៅ​ឃុំ​សាគ្រាម ស្រុក​ប្រាសាទបល្ល័ង្គ លើកឡើង​ថា អាជីវកម្ម​បូម​ខ្សាច់​នៅ​តាម​ដងស្ទឹង​ស្ទោង កំពុង​កើត​មាន​អនាធិបតេយ្យ"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2005",
+   "title": "ពលរដ្ឋ​ខេត្ត​កណ្ដាល​បារម្ភ​ខ្លាច​បាក់​ដី​ភូមិ​និង​ផ្ទះ​ចូល​ទន្លេ​ដោយសារ​សាឡង់​បូម​ខ្សាច់",
+   "titleEn": "Kandal residents fear village land and homes will collapse into the river because of sand-pumping barges",
+   "publisher": "Radio Free Asia (RFA Khmer)",
+   "authors": "Den Ayuthya",
+   "category": "News",
+   "date": "2014-05-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: ដោយ ដែន អយុធ្យា 2014.05.06",
+   "studyPeriod": "Not specified",
+   "language": "Khmer",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kandal"
+   ],
+   "location": "Pouk Russey commune, Khsach Kandal district; Prek Anhchanh commune, Mukh Kampoul district",
+   "rivers": [
+    "Mekong River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbank erosion",
+    "Community petition",
+    "Licence revocation demand",
+    "Night dredging"
+   ],
+   "summary": "Hundreds of riverside families in Kandal's Khsach Kandal and Mukh Kampoul districts feared their homes and farmland would collapse into the river because barges of a company named Hero King were pumping sand day and night, RFA reported. A Pouk Russey representative appealed to the head of government to stop the barges. Residents of Prek Anhchanh commune asked the government to cancel the company's licence. Prek Anhchanh's first deputy commune chief confirmed that many barges were pumping day and night, said he checked almost nightly and saw them move close to the bank after dark, and agreed the residents' fears were justified. The Mukh Kampoul district governor hung up without comment; a Khsach Kandal deputy governor said his district had not licensed the barges and had asked the province to intervene.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' allegations and local officials' comments; the company's response is not reported. The river is not named but these districts lie along the Mekong. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rfa.org/khmer/news/land/people-concerns-about-land-collapse-in-kandal-province-05062014001347.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "សរុប​ទាំងអស់ ១១​សាឡង់​សម្រាប់​ដឹក​ជញ្ជូន​ខ្សាច់ គឺ​ក្បាល​បូម​៤"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2006",
+   "title": "Riverbank Collapse Highlights Danger for Villagers",
+   "titleEn": "Riverbank Collapse Highlights Danger for Villagers",
+   "publisher": "Cambodianess",
+   "authors": "Moeun Chhean Nariddh",
+   "category": "Context",
+   "date": "2025-07-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: July 23, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kandal"
+   ],
+   "location": "Prek Krabao commune; Krabao Ti 3 village",
+   "rivers": [
+    "Mekong River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbank collapse",
+    "Disputed causes",
+    "Household loss"
+   ],
+   "summary": "Cambodianess reports that a journalist's house in Prek Krabao commune, Kandal, which also served as a media union headquarters, collapsed into the Mekong after the evening of July 18, 2025; he said he had spent around $50,000 on it. Neighbours described long-running bank losses that took houses, a road and a temple. The village chief attributed the collapses to strong currents and heavy rain and said rock reinforcement funded by a pagoda had helped. The article contrasts this with researchers who link Mekong bank instability in Cambodia to excessive sand mining, citing a 2020 University of Southampton study which found that lowering the riverbed by about two metres can make many banks collapse.",
+   "hasLocalSummary": false,
+   "limitations": "Cause of this collapse is disputed: local officials say it was natural, and the sand-mining link is drawn from general research, not from evidence at this site.",
+   "url": "https://www.cambodianess.com/article/riverbank-collapse-highlights-danger-for-villagers",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "he had spent around $50,000 to build his house eight years ago",
+    "In a 2020 report by The Science Times, a research team from the University of Southampton",
+    "had been traveling from an event far from home when his car broke down on the evening of July 18"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2007",
+   "title": "Mất đất vì sạt lở bờ sông",
+   "titleEn": "Losing land to riverbank erosion",
+   "publisher": "Báo Đắk Lắk",
+   "authors": "Tuyết Mai",
+   "category": "News",
+   "date": "2017-08-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09:52, 28/08/2017",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Đắk Lắk"
+   ],
+   "location": "Self-governing group 3, Ea R'bin commune, Lắk district",
+   "rivers": [
+    "Krông Nô River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbank erosion",
+    "Illegal sand mining",
+    "Hydropower operations",
+    "Household relocation"
+   ],
+   "summary": "Báo Đắk Lắk reports that bank collapses on the Krông Nô River in Ea R'bin commune, Lắk district, had since the start of 2017 affected 18 households, with 9 homes only 5-7 metres from the edge and needing urgent relocation. Residents blamed water-level swings from the Buôn Tua Srah hydropower plant, whose operator has paid compensation in several rounds since it began operating. An official of the hydropower company also pointed to weak sandy soils and regular sand extraction: at least 5 firms are licensed along a 50 km stretch, and residents and Krông Nô district authorities said 10-15 boats regularly mine sand illegally along both banks, even digging into farmland. The article says excessive, unplanned mining has deepened the riverbed and lowered water levels.",
+   "hasLocalSummary": false,
+   "limitations": "Causes are attributed to residents and a hydropower company official; the illegal mining claim comes from residents and the neighbouring district. English headline and summary are machine-assisted translations.",
+   "url": "https://www.baodaklak.vn/channel/3501/201708/mat-dat-vi-sat-lo-bo-song-5547702/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "gây ảnh hưởng trực tiếp đến 18 hộ dân",
+    "9 hộ có nhà cách bờ sông chỉ từ 5-7 mét",
+    "Hiện có ít nhất 5 đơn vị, doanh nghiệp được cấp giấy phép khai thác trên 50 km đường sông này",
+    "thường xuyên có 10-15 tàu vẫn tổ chức khai thác cát trái phép 2 bên bờ sông",
+    "Từ đầu năm đến nay, bờ sông tại khu vực này đã bị sạt lở"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2008",
+   "title": "Bị bắt quả tang khai thác cát trái phép, 6 người nhảy sông bỏ trốn",
+   "titleEn": "Caught illegally mining sand, six people jump into the river and flee",
+   "publisher": "Báo Bảo vệ pháp luật",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-08-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Cập nhật lúc 08:32, Thứ năm, 28/08/2025",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Vĩnh Long"
+   ],
+   "location": "Phú Thành ferry landing, Lục Sĩ Thành commune",
+   "rivers": [
+    "Hậu River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Police enforcement",
+    "Seizure"
+   ],
+   "summary": "Báo Bảo vệ pháp luật reports, citing Vĩnh Long provincial police, that economic and environmental crime officers patrolling near the Phú Thành ferry landing in Lục Sĩ Thành commune caught a group mining sand illegally from the Hậu River. Officers found 3 unregistered wooden boats fitted with home-made suction pumps drawing sand straight from the riverbed into their holds, next to an iron boat loaded with sand. When ordered to stop for inspection, 6 people on the boats refused and jumped into the river to escape. Police seized the boats and the sand, recorded a violation report with the two people who stayed on the iron boat, and said the case was under investigation.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a police statement; the people involved are not identified and the case outcome is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://baovephapluat.vn/cong-to-kiem-sat-tu-phap/an-ninh-trat-tu/bi-bat-qua-tang-khai-thac-cat-trai-phep-6-doi-tuong-nhay-song-bo-tron-183405.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "phát hiện 3 ghe gỗ không gắn biển kiểm soát, trang bị hệ thống bơm hút cát tự chế",
+    "6 người trên các phương tiện không chấp hành, nhảy sông bỏ trốn",
+    "làm việc với hai người còn lại trên tàu sắt",
+    "Ngày 28/8/2025, Công an tỉnh Vĩnh Long cho biết"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2009",
+   "title": "Cấp phép khai thác cát tràn lan-Dân cầu cứu Thủ tướng",
+   "titleEn": "Sand mining licences handed out freely: residents appeal to the Prime Minister",
+   "publisher": "Radio Free Asia (RFA Vietnamese)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-01-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: RFA 2020.01.15",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "An Giang"
+   ],
+   "location": "Vĩnh Trường commune, An Phú district",
+   "rivers": [
+    "Hậu River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Licensing irregularities",
+    "Riverbank erosion",
+    "Community complaint",
+    "Alleged cross-border sale"
+   ],
+   "summary": "RFA's correspondents in Viet Nam report on a long-running complaint by residents of Vĩnh Trường commune, An Phú district, An Giang, who blame sand extraction on the Hậu River for bank collapses that took their land. According to documents residents provided, the district licensed a private firm in October 2011 to mine sand there; after complaints in October 2011 the provincial environment department found the licence improper and the district fined the firm and withdrew it, but in November 2011 two firms were allowed to take 10,000 m3 more, which residents allege was sold in Cambodia. Residents say 65 households petitioned the province in May 2015 without a clear answer, that one complainant was assaulted at a commune police office, and they appealed to the Prime Minister.",
+   "hasLocalSummary": false,
+   "limitations": "Based on residents' accounts and documents they supplied; the allegations of sale to Cambodia and of assault are unverified, and officials' responses are not included. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rfa.org/vietnamese/news/reportfromvn/illegal-sand-exploitation-in-Mekong-people-need-PM-help-01152020095755.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "được khai thác cát với số lượng là 10,000m3 (Mười ngàn mét khối)",
+    "ngày 08 tháng 05 năm 2015, 65 hộ dân với đại diện là ông Mong và ông Bé",
+    "ngày 24 tháng 10 năm 2011, ông và ông Lê Ngọc Bé đã phản ánh lên sở Tài nguyên môi trường tỉnh An Giang",
+    "Ngày 31/10/2011, UBND huyện An Phú đã buộc phải xử phạt doanh nghiệp NNY và thu hồi giấy phép"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2010",
+   "title": "Cambodian Authorities Block Villagers From Second Day of Park Protest (section: Ratanakiri villagers accuse district governor over Sesan sand dredging)",
+   "titleEn": "Cambodian Authorities Block Villagers From Second Day of Park Protest (section: Ratanakiri villagers accuse district governor over Sesan sand dredging)",
+   "publisher": "Radio Free Asia",
+   "authors": "Ratha Visal; Joshua Lipes",
+   "category": "News",
+   "date": "2015-01-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2015.01.21",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Ratanakiri"
+   ],
+   "location": "Veun Sai district",
+   "rivers": [
+    "Sesan River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal dredging allegation",
+    "Riverbank collapse",
+    "Water quality",
+    "Licensing dispute",
+    "Community complaint"
+   ],
+   "summary": "In a section of a wider news report, RFA says villagers in Ratanakiri accused the Veun Sai district governor of cooperating with companies they said were illegally dredging sand from the Sesan River, a Mekong tributary, causing bank collapses, murky water and constant machine noise. An anonymous villager said at least two companies had dredged near his village for years and that farmers were afraid to complain. The governor said the businesses operated with provincial permission, were awaiting a ministry response, and had been dredging for three years on a small scale. A week earlier, a mines and energy official had said the ministry had issued no dredging licences in the province and that all operations there were illegal. A local NGO called for impact studies and villager consent.",
+   "hasLocalSummary": false,
+   "limitations": "Short section of a longer article on other topics; the allegation against the governor is unelaborated, and the companies are not named.",
+   "url": "https://www.rfa.org/english/news/cambodia/protest-01212015175207.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "said at least two companies had been illegally dredging sand near his village for years",
+    "They have been dredging sand for the past three years already"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2011",
+   "title": "Villagers in Western Cambodia Protest Against Sand-Dredging Company",
+   "titleEn": "Villagers in Western Cambodia Protest Against Sand-Dredging Company",
+   "publisher": "Radio Free Asia",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2015-05-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2015.05.18",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Battambang",
+    "Pursat"
+   ],
+   "location": "Thmei village, Kantueu Muoy commune, Banan district (Battambang); Eam Phal village, Lolok Sar area (Pursat)",
+   "rivers": [
+    "Pursat River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Protest",
+    "Riverbank collapse",
+    "Farmland impact",
+    "Truck dust and road damage",
+    "Licensing"
+   ],
+   "summary": "RFA reports that about 70 of 100 protesting villagers in Banan district, Battambang, blocked a dirt road to stop a sand-dredging company's trucks, saying dredging that began about 20 days earlier had collapsed the bank of a stream they used for fresh water and prevented them from farming. A district deputy governor said the small company had government permission and denied harm; police promised to keep trucks off the road but said they could not halt the dredging. In neighbouring Pursat, residents said at least five companies had dredged day and night for about three years, with sand trucks causing dust, lung problems and road damage. The provincial mines director said 24 companies were dredging the stream that runs through the province, only 19 with renewed licences.",
+   "hasLocalSummary": false,
+   "limitations": "Villagers' accounts are anonymous for Battambang; companies are not named. The Pursat river is described as the stream that runs through the province.",
+   "url": "https://www.rfa.org/english/news/cambodia/villagers-protest-against-sand-dredging-company-05182015165504.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "About 70 of the 100 villagers who protested the company’s sand-dredging activities",
+    "the company had started dredging in the village about 20 days ago",
+    "there were at least five sand-dredging companies operating day and night",
+    "24 companies were dredging sand from the stream that runs through the province, but only 19"
+   ],
+   "siteType": "stream"
+  },
+  {
+   "id": "MSW-2012",
+   "title": "Cambodian Official Urges Provincial Government to Shutter Illegal Gold Mine (section: Stung Sen sand dredging in Kampong Thom)",
+   "titleEn": "Cambodian Official Urges Provincial Government to Shutter Illegal Gold Mine (section: Stung Sen sand dredging in Kampong Thom)",
+   "publisher": "Radio Free Asia",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2015-09-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2015.09.23",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Kampong Thom"
+   ],
+   "location": "Ampous village, Krapoeur commune, Santuk district",
+   "rivers": [
+    "Stung Sen"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Community complaint",
+    "Erosion",
+    "Water pollution",
+    "Road damage",
+    "Consultation"
+   ],
+   "summary": "In a section of a wider RFA report, villagers in Santuk district, Kampong Thom, urged authorities to act against two sand-dredging companies, one named as VDB Co., which they said had dredged the Stung Sen day and night since late the previous year, causing erosion, water pollution and road damage. A villager said residents were never shown impact studies or consulted before licences were granted. The deputy chief of Ampous village said local authorities first refused licences but relented after the companies agreed to build roads, and that the firms were extracting at least 200 cubic metres a day. The Krapoeur commune chief said the companies held provincial licences issued after environmental studies.",
+   "hasLocalSummary": false,
+   "limitations": "Section of an article mainly about a gold mine (not used here). The second company is not named; the start date is given as late last year, i.e. late 2014.",
+   "url": "https://www.rfa.org/english/news/cambodia/mine-09232015163105.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "are now extracting at least 200 cubic meters (7,060 cubic feet) of sand from the stream every day",
+    "have been dredging both day and night in Stung Sen stream since late last year"
+   ],
+   "siteType": "stream"
+  },
+  {
+   "id": "MSW-2013",
+   "title": "UN Raises ‘Serious Concerns’ Over Lake Project, Gov’t Offers Response",
+   "titleEn": "UN Raises ‘Serious Concerns’ Over Lake Project, Gov’t Offers Response",
+   "publisher": "VOD English",
+   "authors": "Michael Dickison",
+   "category": "News",
+   "date": "2021-02-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Thu Feb 25, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cambodia"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Phnom Penh"
+   ],
+   "location": "Boeng Tompun / Cheung Ek wetlands, southern Phnom Penh",
+   "rivers": [
+    "Boeng Tompun wetlands"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Wetland infilling",
+    "Sand supply",
+    "UN special procedures",
+    "Flood risk",
+    "Displacement"
+   ],
+   "summary": "VOD reports on a letter from several UN representatives to the Cambodian government raising serious concerns about the landfilling of the Boeng Tompun wetlands in southern Phnom Penh for the ING City development. The UN said 77.6 million cubic metres of sand would be needed for the infilling, that more than 30 percent of the wetlands had already been destroyed, and that about 1,000 families' homes and livelihoods were threatened, along with a higher risk of sewage-contaminated flooding. It named two dredging companies, Hero King and Global Green Energy Development, as sand suppliers. In reply the government said the wetlands cover 2,572 hectares, that only part is approved for development, and that impacts were well assessed with no forced evictions.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the UN letter and the government's response; where the sand was dredged is not stated in the article.",
+   "url": "https://vodenglish.news/un-raises-serious-concerns-over-lake-project-govt-offers-response/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "It says 77.6 million cubic meters of sand will be required for the infilling, and more than 30 percent",
+    "1,000 families’ homes and livelihoods were threatened",
+    "It says the wetlands area is 2,572 hectares, not 1,500 hectares"
+   ],
+   "siteType": "wetland"
+  },
+  {
+   "id": "MSW-2014",
+   "title": "Siết chặt khai thác cát",
+   "titleEn": "Tightening control of sand mining",
+   "publisher": "Sài Gòn Giải Phóng",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2009-09-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28/09/2009 08:21",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Cần Thơ",
+    "Đồng Tháp"
+   ],
+   "location": "Hậu River through Cần Thơ (Thốt Nốt); Hồng Ngự district, Đồng Tháp",
+   "rivers": [
+    "Hậu River",
+    "Tiền River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Inspection campaign",
+    "Illegal sand mining",
+    "Sand export",
+    "Navigation safety",
+    "Export ban loophole"
+   ],
+   "summary": "SGGP reports that central and provincial inspection teams checked sand extraction, transport and trade in the Mekong Delta from early September 2009 and found many violations. Cần Thơ waterway police said that at the peak more than 300 large barges and over 70 grab dredgers worked the Hậu River through the city day and night, often in navigation channels; from 5 to 20 September officials caught 13 dredging barges and 7 sand transport barges operating illegally. Đồng Tháp found 78 cases of illegal river sand mining in the first eight months of 2009, with Hồng Ngự a hotspot. The article says a 2008 directive suspending river sand exports let firms honour contracts signed before 30 November 2008, one of them for 150 million tonnes.",
+   "hasLocalSummary": false,
+   "limitations": "Figures come from police, customs and environment officials as reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.sggp.org.vn/siet-chat-khai-thac-cat-118467.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "đoạn sông này tập trung trên 300 sà lan vận tải cỡ lớn",
+    "hơn 70 xáng cạp để khai thác cát suốt ngày đêm",
+    "Từ ngày 5 đến 20-9 vừa qua, cơ quan chức năng của TP Cần Thơ phát hiện 13 sà lan xáng cạp và 7 sà lan vận chuyển cát trái phép",
+    "8 tháng đầu năm 2009, tỉnh Đồng Tháp phát hiện 78 trường hợp khai thác cát sông trái phép",
+    "đã ký hợp đồng xuất cát trước ngày 30-11-2008 với khối lượng lên đến 150 triệu tấn"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2015",
+   "title": "Đắk Lắk: Phòng Cảnh sát giao thông phát hiện 2 vụ việc khai thác cát trái phép",
+   "titleEn": "Đắk Lắk: Traffic police detect two cases of illegal sand mining",
+   "publisher": "Báo Lâm Đồng",
+   "authors": "Hoàng Tuyết",
+   "category": "News",
+   "date": "2025-05-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11/05/2025 07:53",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Đắk Lắk"
+   ],
+   "location": "Ia JLơi commune, Ea Súp district; Liêng Krắk village, Krông Nô commune, Lắk district",
+   "rivers": [
+    "Ea H'leo River",
+    "Krông Nô River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Waterway police",
+    "Small-scale pumping"
+   ],
+   "summary": "Đắk Lắk's provincial waterway police found 2 cases of suspected illegal sand mining since early March 2025, one on the Ea H'leo River in Ia JLơi commune, Ea Súp district, on 24 March, and one on the Krông Nô River in Liêng Krắk village, Lắk district, on 8 May. Police said the miners typically mount small pumps on home-made rafts to suck sand from the riverbed to the bank for sale or own use, and choose remote stretches to avoid detection. The equipment from the Krông Nô case was held at the commune police station. The article, carried by Báo Lâm Đồng, does not report penalties.",
+   "hasLocalSummary": false,
+   "limitations": "Short police-sourced item; outcomes and volumes are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://baolamdong.vn/dak-lak-phong-canh-sat-giao-thong-phat-hien-2-vu-viec-khai-thac-cat-trai-phep-252151.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "phát hiện 2 vụ việc có dấu hiệu khai thác cát trái phép tại khu vực sông Ea H’leo",
+    "vào lúc 9 giờ 30, ngày 24/3/2025, tại khu vực bờ sông Ea H’leo",
+    "Ngày 8/5/2025, tại khu vực bờ sông Krông Nô thuộc buôn Liêng Krắk",
+    "Từ đầu tháng 3/2025 đến nay"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2016",
+   "title": "Thượng nguồn sông Sêrêpôk tan hoang vì \"cát tặc\"!",
+   "titleEn": "Upper Sêrêpốk ravaged by sand thieves",
+   "publisher": "Báo Pháp luật Việt Nam",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-12-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Thứ Sáu 24/12/2021 14:28 (GMT+7)",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Đắk Nông",
+    "Đắk Lắk"
+   ],
+   "location": "Nâm N'Đir commune, Krông Nô district (Đắk Nông); Nam Ka - Ea R'Bin road, Lắk district (Đắk Lắk)",
+   "rivers": [
+    "Krông Nô River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Licence subdivision",
+    "Riverbank erosion",
+    "Truck traffic"
+   ],
+   "summary": "Báo Pháp luật Việt Nam reports that dozens of large steel dredgers pump sand day and night on the Krông Nô, the upper Sêrêpốk, along the Đắk Nông-Đắk Lắk border. It says licence holders for more than ten kilometres of river split their stretches and resold them to others, and that besides 6 licensed firms with 7 mine points covering about 20 km there are dozens of illegal sites. Riverside farmland is shrinking from bank collapses, a stretch of the Nam Ka - Ea R'Bin road has been undercut, and a resident of Nâm N'Đir commune said houses had been washed away and oversized sand trucks endanger children. Reporters saw sand yards lit all night and questioned how the trucks evade traffic police.",
+   "hasLocalSummary": false,
+   "limitations": "Investigative report based on reporters' observation and residents; firms and officials are not quoted in the portion read. English headline and summary are machine-assisted translations.",
+   "url": "https://baophapluat.vn/thuong-nguon-song-serepok-tan-hoang-vi-cat-tac-post427725.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Không chỉ 6 doanh nghiệp với 7 điểm mỏ (tổng chiều dài khoảng 20km) được cấp phép"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2017",
+   "title": "Khai thác trộm cát trên sông Hậu",
+   "titleEn": "Sand stolen from the Hậu River",
+   "publisher": "Tiền Phong",
+   "authors": "Diệu Hiền",
+   "category": "News",
+   "date": "2012-08-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14/08/2012 08:51",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Trà Vinh"
+   ],
+   "location": "Cầu Kè district: Hòa Tân commune, An Lộc and Tân Qui islets, Bần Chát sandbar",
+   "rivers": [
+    "Hậu River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Weak enforcement",
+    "Fines",
+    "Cross-provincial boats"
+   ],
+   "summary": "Tiền Phong reports that many small boats of 40-60 tonnes were stealing sand from sandbars near the banks of the Hậu River in Cầu Kè district, Trà Vinh. Hòa Tân commune had fined 10 unlicensed miners a total of 50 million dong, and the district found 8 violations and fined 3. Local officials said they had no patrol boats and had to borrow villagers' craft, that the river runs nearly 50 km through the district, and that there was no policy yet allowing seizure of equipment, so operators paid fines and moved elsewhere. Most boats came from neighbouring provinces and worked at low tide or at night; the Hòa Tân chair said 5-10 boats lurked daily around the Bần Chát sandbar.",
+   "hasLocalSummary": false,
+   "limitations": "Based on local officials' accounts; offenders are not identified. English headline and summary are machine-assisted translations.",
+   "url": "https://tienphong.vn/ban-doc/588235/Khai-thac-trom-cat-tren-song-Hau-tpp.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "nhiều ghe nhỏ (tải trọng 40 - 60 tấn) khai thác trộm các bãi cát nổi gần bờ",
+    "đã xử phạt 10 trường hợp khai thác cát không phép, với số tiền 50 triệu đồng",
+    "cũng phát hiện 8 trường hợp vi phạm, phạt hành chính 3 trường hợp",
+    "dài gần 50 km, địa bàn khá rộng lớn",
+    "mỗi ngày có 5 - 10 phương tiện túc trực"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2018",
+   "title": "Nóng bỏng chuyện cát ở ĐBSCL",
+   "titleEn": "The heated issue of sand in the Mekong Delta",
+   "publisher": "Tiền Phong",
+   "authors": "Sáu Nghệ, Diệu Hiền",
+   "category": "Context",
+   "date": "2013-05-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 03/05/2013 07:30",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Trà Vinh",
+    "Đồng Tháp",
+    "Vĩnh Long",
+    "Cần Thơ"
+   ],
+   "location": "Duyên Hải district coast (Trà Vinh); Tiền and Hậu rivers in Đồng Tháp; Hậu River near Cần Thơ Bridge",
+   "rivers": [
+    "Tiền River",
+    "Hậu River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Coastal sand suspension",
+    "Fill for power plant",
+    "Riverbank erosion",
+    "Border-zone management",
+    "Bridge safety"
+   ],
+   "summary": "Tiền Phong reports that from 24 April 2013 Trà Vinh suspended all coastal sand extraction for filling the Duyên Hải power centre site to reassess environmental impacts, allowing approved extraction only 300-500 m offshore; the fill need was estimated at over 26 million m3. In Đồng Tháp, river sand mining was named among the causes of more than 100 erosion sites totalling 56 km in 36 communes and wards, and the province was reviewing district leaders over protection of illegal miners in Hồng Ngự. Vĩnh Long, which mines 4-6 million m3 a year, asked for guidance on licensing mines on provincial borders, and the Cần Thơ Bridge operator said it manages only 150 m either side, while Vĩnh Long bars mining within 1 km of the bridge.",
+   "hasLocalSummary": false,
+   "limitations": "Round-up of several provincial issues; figures are officials' estimates as reported. English headline and summary are machine-assisted translations.",
+   "url": "https://tienphong.vn/ban-doc/625191/Nong-bong-chuyen-cat-o-DBSCL-tpp.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Từ ngày 24/4, UBND tỉnh Trà Vinh tạm ngừng việc khai thác cát ven biển",
+    "cách bờ biển trở ra 300 - 500m thì mới được khai thác",
+    "tổng lượng cát san lấp mặt bằng Trung tâm Điện lực Duyên Hải hơn 26 triệu m 3",
+    "hơn 100 điểm sạt lở bờ sông, tổng chiều dài 56 km ở 36 xã, phường, thị trấn",
+    "Trữ lượng cát khai thác hàng năm của Vĩnh Long 4-6 triệu m 3",
+    "Cty chỉ quản lý rộng ra mỗi bên 150 m",
+    "phải cách xa cầu Cần Thơ từ 1 km trở lên"
+   ],
+   "siteType": "coast"
+  },
+  {
+   "id": "MSW-2019",
+   "title": "西双版纳州水利局开展景洪市勐罕镇澜沧江河道采砂管理工作督导检查",
+   "titleEn": "Xishuangbanna water bureau inspects sand-mining management on the Lancang at Menghan, Jinghong",
+   "publisher": "Xishuangbanna Prefecture Water Resources Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-02-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间： 2022-02-17 17:53",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Menghan town, Jinghong city, Xishuangbanna",
+   "rivers": [
+    "Lancang River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "licensed sand mining",
+    "inspection",
+    "dust control",
+    "vessel tracking",
+    "environmental inspection follow-up"
+   ],
+   "summary": "The Xishuangbanna prefecture water bureau reports an on-site inspection of riverbed sand-mining management on the Lancang River at Menghan town in Jinghong. Inspectors checked sand and gravel stockpiles, dust control, and BeiDou satellite positioning on sand-mining and transport vessels. They told the operators and local officials to cover stockpiles fully and damp down roads, post safety warnings and signs naming the four people responsible for the reach, keep ledgers and numbering for mining and transport boats, and complete corrective measures required by the central environmental protection inspection, with follow-up supervision and self-checks elsewhere in the area.",
+   "hasLocalSummary": false,
+   "limitations": "Short official notice; it gives no volumes, operators or findings of violations. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xsbn.gov.cn/zhongdianlingyu/zdjsxmxxgk/12840947.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2020",
+   "title": "西双版纳州水利局开展全州河道采砂严格执法 专项整治工作检查督导",
+   "titleEn": "Xishuangbanna checks county enforcement against illegal riverbed sand mining",
+   "publisher": "Xishuangbanna Prefecture Water Resources Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-01-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2021-01-08 08:45",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Jinghong city, Menghai county (Bulangshan, Manguo) and Mengla county, Xishuangbanna",
+   "rivers": [
+    "Rivers of Xishuangbanna"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "enforcement",
+    "illegal sand mining",
+    "equipment destroyed",
+    "special campaign"
+   ],
+   "summary": "Following a provincial ecological inspection, the Xishuangbanna water bureau checked enforcement against illegal riverbed sand mining in its three counties in mid-December 2020. It reports that by 30 November Jinghong's water enforcement team had patrolled 96 times, opened 8 illegal sand-mining cases, issued 18 stop orders, destroyed 31 pieces of mining equipment and closed 15 illegal sites. Menghai county issued 6 stop orders, 2 of them for sand mining, and destroyed 11 machines in a campaign at a mining area in Bulangshan township's Manguo village. Mengla county issued 24 stop orders and opened 2 sand-mining cases. The bureau says it will press counties to keep up patrols and prosecutions.",
+   "hasLocalSummary": false,
+   "limitations": "Official self-report; individual rivers are not named, so the Mekong (Lancang) basin tag is assumed from the prefecture's location. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xsbn.gov.cn/slj/fdzdgknr/hzz/10794685.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "共立案查处非法采砂案件 8 起，下发责令停止违法行为通知书 18 份，销毁采砂设备 31 台，取缔非法采砂点 15 处",
+    "开展巡查工作共计 96 次",
+    "发出责令停止违法行为通知书 6 份，其中违法采砂 2 起",
+    "现场强制销毁采砂设备 11 台",
+    "发出责令停止违法行为通知书 24 份 ， 对河道采砂立案查处 2 起",
+    "州水利局于 2020 年 12 月中旬分别对一市两县开展了河道非法采砂严格执法行专项整治工作检查督导",
+    "截至 11 月 30 日"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2021",
+   "title": "西双版纳州水利局河道采砂领域公开征集涉黑涉恶违法犯罪线索公告",
+   "titleEn": "Xishuangbanna water bureau calls for tip-offs on gang crime and 'sand tyrants' in riverbed sand mining",
+   "publisher": "Xishuangbanna Prefecture Water Resources Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-09-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2026-09-07 18:16",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Xishuangbanna prefecture",
+   "rivers": [
+    "Rivers and reservoirs of Xishuangbanna"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "organised crime",
+    "sand mafia",
+    "corruption",
+    "public reporting",
+    "anti-gang campaign"
+   ],
+   "summary": "The Xishuangbanna prefecture water bureau publicly invites reports of gang-related crime in riverbed sand mining and in the reuse of dredged sand across rivers and reservoirs in the prefecture. The notice lists the conduct it wants reported: 'sand tyrant' groups using violence or threats to seize mining spots, mine illegally and fix sand prices; obstruction of government-planned sand projects; violent resistance to enforcement and retaliation against officers or informants; and officials or staff acting as a 'protective umbrella' by colluding with such groups in licensing, tenders, supervision or case handling. The bureau frames the call as part of routine anti-gang work in the water sector.",
+   "hasLocalSummary": false,
+   "limitations": "A call for information; it does not describe specific cases. Rivers are not named, so the Mekong (Lancang) basin tag is assumed from the prefecture's location. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xsbn.gov.cn/slj/fdzdgknr/tzgg/13007789.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2022",
+   "title": "关于严禁非法采砂的公告",
+   "titleEn": "Jinghong notice strictly prohibits illegal sand mining along the Lancang, Liusha and Nanao rivers",
+   "publisher": "Jinghong Municipal People's Government (posted by Gasa sub-district office)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-03-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 景洪市人民政府 2017年3月24日",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Jinghong city, Xishuangbanna",
+   "rivers": [
+    "Lancang River",
+    "Liusha River",
+    "Nanao River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "prohibition notice",
+    "special campaign",
+    "criminal liability",
+    "public reporting"
+   ],
+   "summary": "Jinghong's city government issued a notice renewing its ban on unlicensed sand mining along the Lancang, Liusha and Nanao rivers, first set out in a circular of 18 March 2013. It says that despite progress, a small number of offenders continued mining for high profits. Citing the supreme court and procuratorate interpretation on illegal mining crimes, the notice bans illegal sand mining in and along the three rivers and announces a two-month special campaign from 24 March 2017, after which routine control and prosecution would continue. It lists hotlines at the maritime, environment, land, water and police bureaus for public reports.",
+   "hasLocalSummary": false,
+   "limitations": "Notice dated 24 March 2017 in its signature; the web page shows a later posting time (2017-12-20). It gives no enforcement figures. English headline and summary are machine-assisted translations.",
+   "url": "https://www.jhs.gov.cn/gsz/fdzdgknr/tzgg/120000027.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "景洪市人民政府已于2013年3月18日下发了《关于禁止在一江两河沿岸非法采砂的通告》",
+    "从2017年3月24日起，景洪市人民政府将组织为期两个月的非法采砂专项整治行动"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "MSW-2023",
+   "title": "景洪市人民政府督查室关于开展打击勐龙片区非法采砂清理整顿综合执法",
+   "titleEn": "Jinghong joint enforcement dismantles 24 illegal sand-mining sites on the Nan'a River in Menglong",
+   "publisher": "Jinghong Municipal People's Government Supervision Office",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-08-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间： 2014-08-25 10:40",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Menglong area, Jinghong; Manlongkou, Ganan, Manbie and Mankangwan village committees",
+   "rivers": [
+    "Nan'a River",
+    "Nanbeilong River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "enforcement",
+    "illegal sand mining",
+    "dredging boats dismantled",
+    "joint operation"
+   ],
+   "summary": "Jinghong's government supervision office reports that after education and persuasion failed, a joint team of more than 30 officials from the water and land bureaus and Menglong town acted against illegal sand-mining yards on the lower Nan'a and Nanbeilong rivers on 19 and 20 August 2014. Lacking manpower to remove all machinery, the team dismantled parts of sand-mining boats and destroyed engines on site. It covered 24 large illegal sand yards in four village committees along the Nan'a River, destroying some on the spot while others began dismantling themselves or signed pledges to do so; one site could not be reached because floodwater covered the road.",
+   "hasLocalSummary": false,
+   "limitations": "Official account of the government's own operation; no information on operators or later prosecution. English headline and summary are machine-assisted translations.",
+   "url": "https://www.jhs.gov.cn/lszl/zfdcxx/20001624.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "2014 年 8 月 19 日和 20 日两天",
+    "共完成南阿河沿岸 4 个村委会 24 家大型非法采砂场的执法",
+    "组成 联合 执法工作组 ， 共 30 余人"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2024",
+   "title": "景洪市人民政府办公室关于印发河道耕地内非法采砂清理整顿工作实施方案的通知",
+   "titleEn": "Jinghong issues plan to clean up illegal sand mining in riverways and farmland",
+   "publisher": "Jinghong Municipal People's Government Office",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2016-11-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间： 2016-11-30 05:14",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Jinghong city, Xishuangbanna",
+   "rivers": [
+    "Lancang River",
+    "Liusha River",
+    "Nanao River",
+    "Nan'a River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "implementation plan",
+    "illegal sand mining",
+    "flood safety",
+    "farmland protection",
+    "licensing"
+   ],
+   "summary": "Jinghong's government office issued an implementation plan for clearing illegal sand mining in riverways and farmland, under a prefecture notice on river sand clean-up. The plan cites flood safety, river stability and ecology, and targets unlicensed mining, indiscriminate digging, mining beyond permitted boundaries or periods, illegal structures and dumping, damage to embankments, obstruction of flood flows and destruction of farmland. Its scope covers the Lancang, Liusha, Nanao and Nan'a rivers and other river protection zones and farmland in the city, prioritising large-volume operations that threaten flood safety or have drawn public and media attention. Unlicensed yards are to be closed and their equipment seized.",
+   "hasLocalSummary": false,
+   "limitations": "A policy plan; it does not report results. English headline and summary are machine-assisted translations.",
+   "url": "https://www.jhs.gov.cn/zfxxgk/zcwj/qtwj/jzbf/20006986.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [],
+   "siteType": "mixed"
+  },
+  {
+   "id": "MSW-2025",
+   "title": "西双版纳州河长办联合开展2020年度澜沧江第三次联合执法",
+   "titleEn": "Fifteen agencies' joint patrol finds suspected illegal sand dredging in the Jinghong reservoir on the Lancang",
+   "publisher": "Xishuangbanna Prefecture Water Resources Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-05-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2020-05-22 08:28",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Jinghong hydropower station reservoir area, Jinghong and Menghai",
+   "rivers": [
+    "Lancang River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "joint enforcement",
+    "illegal sand dredging",
+    "reservoir",
+    "river chief system"
+   ],
+   "summary": "On 26 April 2020 the Xishuangbanna river-chief office led a joint enforcement patrol with 15 bodies, including the procuratorate, police, natural resources, environment, maritime and water agencies and the Jinghong hydropower plant, in the Jinghong power station reservoir on the Lancang. The patrol found suspected illegal deforestation for banana planting and suspected illegal sand extraction, and stopped the activity on site. It told the Jinghong water bureau and the Xishuangbanna maritime bureau to step up action against a named sand-dredging vessel, and required the responsible units to set out corrective measures and deadlines.",
+   "hasLocalSummary": false,
+   "limitations": "Short official report; the sand extraction is described as suspected and no outcome of the case is given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xsbn.gov.cn/slj/fdzdgknr/hzz/10794446.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "2020年4月26日州河长办联合州检察院",
+    "景洪水电厂等15个部门，对澜沧江景洪电站库区开展2020年第三次联合执法"
+   ],
+   "siteType": "lake"
+  },
+  {
+   "id": "MSW-2026",
+   "title": "对州十四届人大五次会议第68号建议的答复",
+   "titleEn": "Xishuangbanna reply to deputy's proposal on Lancang protection clarifies who polices illegal sand mining and dredger berthing",
+   "publisher": "Xishuangbanna Prefecture Ecology and Environment Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-06-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间： 2025-06-24 15:48",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Lancang River from below the Jinghong hydropower reservoir to boundary marker 244, Xishuangbanna",
+   "rivers": [
+    "Lancang River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "people's congress proposal",
+    "sand-mining management",
+    "dredger berthing",
+    "enforcement statistics",
+    "institutional responsibility"
+   ],
+   "summary": "Answering a people's congress deputy who raised problems caused by sand mining on the natural reach of the Lancang between the Jinghong hydropower reservoir and boundary marker 244, the Xishuangbanna ecology and environment bureau sets out responsibilities: water authorities supervise illegal riverbed sand mining in the basin, while transport authorities handle illegal berthing by sand-mining vessels, and licensed dredgers must register designated berths. The deputy had asked that these roles be made explicit. The bureau reports that since the start of 2025 the prefecture has carried out 60 enforcement actions against illegal sand mining, sent out 181 officer trips, patrolled 1768 kilometres of river, closed 1 illegal mining site and destroyed 1 set of equipment.",
+   "hasLocalSummary": false,
+   "limitations": "Government reply summarising its own work; the deputy's description of sand-mining impacts is not detailed on the page. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xsbn.gov.cn/zfxxgk/jyhtabl/12966251.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "澜沧江景洪电站库区下游 到 244 界 河自然河段受采砂的影响形成弊端",
+    "2025 年以来全州开展非法采砂执法活动 60 次，出动执法人员 181 人次，巡查河道 1768 公里，取缔非法采砂点 1 处，销毁非法采砂设备 1 套"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2027",
+   "title": "景洪市勐罕镇南扬砂场 “4·01”触电事故调查报告",
+   "titleEn": "Investigation report on fatal electrocution at the Nanyang sand yard on the Lancang at Menghan, Jinghong",
+   "publisher": "Jinghong Emergency Management Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2019-07-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2019-07-25 10:33",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Nanyang sand and gravel yard, Mantin village committee, Menghan town, Jinghong",
+   "rivers": [
+    "Lancang River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "worker death",
+    "occupational safety",
+    "sand barge",
+    "fines",
+    "accident investigation"
+   ],
+   "summary": "Jinghong's emergency management bureau published its investigation of an electrocution at the Nanyang sand yard beside the Lancang in Menghan town on 1 April 2019. A crewman on a bulk barge that hauled sand and gravel from the river channel to the yard was killed while connecting the boat to a shore power box to run its conveyor and pump; the investigators found he worked without qualifications and without cutting the main switch, and that the yard's leakage protection had failed. The mining right at the site had been passed between two companies under a 2016 contract. The report puts direct economic losses at 126.8 ten-thousand yuan (wan) and recommends fines of 450,000 yuan on the operating company and 18,000 yuan on its manager.",
+   "hasLocalSummary": false,
+   "limitations": "Official accident report; fines are recommendations to the bureau, and the page does not confirm they were imposed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.jhs.gov.cn/ajj/zwxxgk/aqsc/scaqsg/60000442.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "2019年4月1日下午18时59分许，在景洪市勐罕镇南扬砂场发生一起触电事故，造成一人死亡，造成直接经济损失126.8万元",
+    "给予西双版纳南扬商贸有限责任公司罚款 45万元人民币（￥ 450000 .00元）的行政处罚",
+    "处1.8万元人民币（￥18000.00）行政处罚",
+    "2016年8月6日，西双版纳富力建材有限公司与西双版纳南扬商贸有限责任公司签订了投资合作生产经营合同"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "MSW-2028",
+   "title": "勐腊县水务局关于南腊河关累镇曼岗段滞留采砂船处理的公告",
+   "titleEn": "Mengla water bureau seeks owner of abandoned sand dredger stuck under a bridge on the Nanla River at Guanlei",
+   "publisher": "Mengla County Water Affairs Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-08-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2025-08-14 18:03",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Nanbang group, Mangang village committee, Guanlei town, Mengla county",
+   "rivers": [
+    "Nanla River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "abandoned dredger",
+    "riverbed sand mining",
+    "enforcement",
+    "bridge safety"
+   ],
+   "summary": "The Mengla county water bureau published a notice about an unattended sand-mining boat stranded on the Nanla River, a Lancang tributary, at Guanlei town. In June more than two years earlier, the Mangang village committee reported that the boat had drifted down from upstream and lodged in the opening of the village access bridge at Nanbang. The bureau says it questioned sand-mining operators and nearby residents but has been unable to establish ownership for more than two years. It gives owners or interested parties 7 days to claim the vessel with proof of identity and submit to investigation; otherwise it will be dismantled as an unregistered 'three-no' vessel.",
+   "hasLocalSummary": false,
+   "limitations": "Official notice; it does not say how the boat came loose or whether it had been mining legally. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ynml.gov.cn/swj/fdzdgknr/tzgg/41512945.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "向 勐腊县水务局 （地址： 勐腊县南路 7号",
+    "请上述船舶的所有人、权利人或权利相关人自本公告发布之日起 7日内"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2029",
+   "title": "勐腊县水务局关于2026年度河道采砂公开拍卖中拍单位申请变更采砂许可对象的公示",
+   "titleEn": "Mengla publishes transfers of auctioned 2026 river sand-mining rights at Yiwu and Guanlei",
+   "publisher": "Mengla County Water Affairs Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-07-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2026-07-06 16:54",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Mengla county: Yiwu Manla, Guanlei Mandiu, Guanlei Mangang and Guanlei Manxiu mining areas",
+   "rivers": [
+    "Nanla River",
+    "Rivers of Mengla county"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "auction",
+    "sand-mining licences",
+    "transfer of rights",
+    "public notice"
+   ],
+   "summary": "The Mengla county water bureau gives public notice that it has accepted requests, received in May and July 2026, to change the licence holder for four river sand-mining sites won at the county's 2026 public auction. Rights at a Yiwu site and at Guanlei's Mandiu area pass from an individual bidder to a local new-energy company; the Mangang area (coded NNGL, on the Nanla River) passes from one construction company to a trading company; and the Manxiu area from another construction firm to a different trading company. The notice opens a 10-working-day comment period ending 17 July, after which complaints will not be accepted.",
+   "hasLocalSummary": false,
+   "limitations": "Administrative notice; it does not give auction prices, volumes or reasons for the transfers. Rivers other than the Nanla are not named, so the basin is assumed from the county's location. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ynml.gov.cn/swj/fdzdgknr/sgs/41535624.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "勐腊县水务局分别于 2026年5月、7月收到四个采砂点位的申请变更法人的申请",
+    "公示期为 10个工作日（至7月17日截止）"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2030",
+   "title": "关于对象明乡大河边回岗河河道违法采砂清理整治情况汇报",
+   "titleEn": "Mengla water bureau orders a halt to unlicensed sand mining on the Huigang River at Xiangming",
+   "publisher": "Mengla County Water Affairs Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-03-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2017-03-24 17:19",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Dahebian village group, Xiangming Yi ethnic township, Mengla county",
+   "rivers": [
+    "Huigang River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand mining",
+    "stop order",
+    "township complaint",
+    "enforcement"
+   ],
+   "summary": "In a report to the Mengla county government, the county water bureau says that after Xiangming township asked it on 20 December 2016 to deal with illegal riverbed sand mining, three enforcement officers inspected the site with township officials on 26 December. They found a contractor mining sand without a licence in the Huigang River channel at the Dahebian village group and served a notice ordering the activity to stop pending further handling. The bureau reports that the sand yard had stopped mining. The report is signed 5 January 2017.",
+   "hasLocalSummary": false,
+   "limitations": "Brief official report; it does not say what penalty followed. The Huigang River's place in the Lancang basin is assumed from the county's location. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ynml.gov.cn/swj/fdzdgknr/41078575.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "2016年12月20日，水务局接到象明彝族乡人民政府",
+    "2016年12月26日，我局水行政执法人员一行3人到达象明乡人民政府",
+    "勐腊县水务局 2017年1月5日"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2031",
+   "title": "勐海县水务局水行政处罚公示（海水罚字〔2026〕3号）",
+   "titleEn": "Menghai water bureau fines an individual 12,000 yuan for unauthorised sand mining in a riverway",
+   "publisher": "Menghai County Water Affairs Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-11-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2026-11-04 10:42",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Menghai county, Xishuangbanna",
+   "rivers": [
+    "Rivers of Menghai county"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "administrative penalty",
+    "fine",
+    "unlicensed sand mining",
+    "river management regulations"
+   ],
+   "summary": "The Menghai county water bureau published an administrative penalty decision dated 2 November 2026 against an individual (named only by surname) for mining sand within a river management zone without approval. The bureau imposed a fine of 12000 yuan, citing the national River Course Management Regulations and Yunnan's discretionary standards for water administrative penalties. The notice gives no location, volume or river name.",
+   "hasLocalSummary": false,
+   "limitations": "Bare penalty notice; the river is not named, so the Mekong (Lancang) basin tag is assumed from the county's location. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ynmh.gov.cn/mhxswj/fdzdgknr/xzqlsx/520001181.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "处罚决定日期 2026年11月2日 处罚结果 罚款12000元",
+    "违反了《中华人民共和国河道管理条例》第二十五条第一款的规定"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2032",
+   "title": "督察整改进行时‖澜沧江橄榄坝河段采砂问题，最新回应来了",
+   "titleEn": "Jinghong responds to complaints of rampant sand mining on the Ganlanba reach of the Lancang",
+   "publisher": "Xishuangbanna Prefecture Ecology and Environment Bureau (from Jinghong Release)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-05-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2021-05-04 17:18",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Ganlanba reach, Menghan town, Jinghong",
+   "rivers": [
+    "Lancang"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "central environmental inspection",
+    "public complaint",
+    "over-extraction",
+    "wastewater",
+    "illegal processing site"
+   ],
+   "summary": "After the central environmental inspection team forwarded public complaints about rampant sand mining on the Ganlanba reach of the Lancang, residents said the follow-up was too shallow: permits allowed 30 万吨 a year but 300 万吨 were allegedly taken, six firms worked where three sites were auctioned, and most discharged wastewater into the river. Jinghong's inspection on 29 April found the complaints partly true. The city says it issued 6 decisions on mining beyond permitted areas in April with fines totalling 30 万 yuan, commissioned a survey of extracted volumes, ordered settling ponds, and is demolishing one illegal processing site. It rejected the claim of serious riverbed damage.",
+   "hasLocalSummary": false,
+   "limitations": "Government response to complaints; the extraction volumes are the complainants' allegation and were still to be surveyed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xsbn.gov.cn/hbj/fdzdgknr/hjbh/hjbhdcxsbnzt/12171641.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "批准年开采 30 万吨，实际开采 300 万吨",
+    "对许可方下发 6 份范围超采决定书，罚款金额共计 30 万",
+    "4 月 29 日，副市长李文武带领市水务局"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2033",
+   "title": "以案释法 | 岩某未经批准在河道管理范围内非法采砂",
+   "titleEn": "Case explained: villager fined 30,000 yuan for unauthorised sand mining on the Nanpi River",
+   "publisher": "Xishuangbanna Prefecture Water Resources Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-10-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2026-10-20 17:52",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Mengban section of the Nanpi River (county not named)",
+   "rivers": [
+    "Nanpi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "administrative penalty",
+    "illegal sand mining",
+    "case study",
+    "county-township enforcement"
+   ],
+   "summary": "The prefecture water bureau published an anonymised case study. On 12 December 2025 a county water bureau received a township request to investigate illegal sand mining and stockpiling on the Mengban section of the Nanpi River. Inspectors found a drum sand screen and a sand pile, and the individual responsible, identified only by a part-name, was found to have mined within the river management zone without approval. On 15 January 2026 the bureau ordered the equipment removed and the bank restored, and fined him 3 万元, set at one and a half times the illegal gains. The bureau says the fine was paid and the site restored.",
+   "hasLocalSummary": false,
+   "limitations": "Anonymised case summary; the county, village and volumes are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.xsbn.gov.cn/slj/fdzdgknr/xzcf/13012638.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "2025 年 12 月 12 日， 某县水务局 收到 某 镇人民政府关于请求对南披河（勐板段）非法采砂",
+    "2026 年 1 月 15 日 ，经过法制审核及集体讨论后",
+    "恢复河岸原状，并处 3 万元罚款的 水行政处罚决定"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2034",
+   "title": "勐腊县水务局水行政处罚决定书 腊水罚字〔2020〕7号",
+   "titleEn": "Mengla water bureau fines a village group 10,000 yuan for illegal sand mining on the Nanla River",
+   "publisher": "Mengla County People's Government (Water Affairs Bureau)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-12-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2020-12-28 16:01",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Manna group, Mengpeng village, Mengpeng town, Mengla county",
+   "rivers": [
+    "Nanla River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "administrative penalty",
+    "illegal sand mining",
+    "village collective",
+    "river restoration order"
+   ],
+   "summary": "Mengla county's water bureau published a penalty decision against a village group in Mengpeng village for suspected illegal sand mining on its section of the Nanla River, a Mekong tributary. Citing interview records, an inspection record and photographs, the bureau found the group had breached Yunnan's rules implementing the Water Law. It ordered the group to remove its sand-mining equipment within 3 days and restore the river channel, and imposed a fine of 10000 yuan, with daily surcharges of 3 per cent for late payment.",
+   "hasLocalSummary": false,
+   "limitations": "Bare penalty decision; no volume, duration or site detail beyond the village group. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ynml.gov.cn/zhengfuxinxigongkai/xzcfhxzqz/40042107.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "责令限期（ 3天）拆除、撤出违法采砂设施、设备，恢复河道原状",
+    "处人民币壹万元（￥10000元）罚款",
+    "每日按罚款数额的百分之三加处罚款"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2035",
+   "title": "勐捧镇曼赛龙沙场“7·02”一般事故调查报告",
+   "titleEn": "Investigation report: worker drowns at an auctioned Nanla River sand-mining yard in Mengpeng",
+   "publisher": "Mengla County Emergency Management Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-05-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 发布时间 : 2023-05-29 17:04",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Yunnan"
+   ],
+   "location": "Mansailong sand yard, Mengpeng town, Mengla county",
+   "rivers": [
+    "Nanla River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "worker death",
+    "sand yard",
+    "auctioned mining rights",
+    "safety failings",
+    "subcontracting"
+   ],
+   "summary": "Mengla's emergency management bureau reports on a fatal accident at a sand yard serving Nanla River sand-mining site No. 5 in Mengpeng town. The site's contract allowed annual extraction of 1 万立方米 to a depth of 1 metre, under rights auctioned in June 2022. On 2 July 2022 a worker went down to the riverbank to repair a pump hose used to clear silted sand and was found face down in water 2.24 metres deep; a forensic report gave heart failure, drowning and asphyxia as joint causes. Investigators blamed missing risk controls and subcontracting to people without safety qualifications, and criticised the yard's managers.",
+   "hasLocalSummary": false,
+   "limitations": "Accident report centred on workplace safety; it says little about the river impacts of the mining. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ynml.gov.cn/ajj/fdzdgknr/tzgg/41468689.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "年度控制开采量 1 万立方米，承包开采量 0.58 万立方米，开采深度 1 米",
+    "案发当日，死者所处位置水深 2.24 米",
+    "勐捧镇南腊河段 5 号 采砂场",
+    "7 月 2 日下午，砂石场在进行生产经营活动",
+    "于 2022 年 6 月 21 日，组织勐捧镇南腊河段 5 号 采砂场承包权公开拍卖"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2036",
+   "title": "Laos Plans Mekong Shipping Route Linking Vientiane to Cambodia",
+   "titleEn": "Laos plans Mekong shipping route linking Vientiane to Cambodia, with crackdown on illegal sand and gravel dredging",
+   "publisher": "Laotian Times",
+   "authors": "Phoudasack Vongsay",
+   "category": "News",
+   "date": "2026-12-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: December 4, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Lao PDR"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Vientiane Capital"
+   ],
+   "location": "Vientiane Capital; Lao-Thai border reaches",
+   "rivers": [
+    "Mekong River",
+    "Heuang River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "enforcement",
+    "riverbank erosion",
+    "protected river stretch",
+    "navigation"
+   ],
+   "summary": "Reporting on Lao waterway plans, the Laotian Times says the Ministry of Public Works and Transport is also working to curb illegal sand and gravel extraction along the Mekong and Nam Heuang rivers alongside riverbank repairs. Authorities have reinforced 233 kilometres of riverbank, about 45 percent of the 514 kilometres judged severely eroded in a 2015 assessment. The ministry says it will step up enforcement against illegal sand and gravel dredging, which officials say damages river ecosystems and endangers boat traffic. Plans include marking a 182-kilometre protected stretch of the Mekong in Vientiane Capital and continuing cooperation with Thailand on managing shared waterways.",
+   "hasLocalSummary": false,
+   "limitations": "Sand and gravel dredging is one section of a wider article on shipping and riverbank works; it reports official plans and gives no enforcement figures.",
+   "url": "https://laotiantimes.com/2026/12/04/laos-plans-mekong-shipping-route-linking-vientiane-to-cambodia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Authorities have reinforced 233 kilometers of riverbank, covering 45 percent of the 514 kilometers identified as severely eroded in a 2015 assessment.",
+    "marking a 182-kilometer protected stretch of the Mekong in Vientiane Capital"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2037",
+   "title": "ເຫດເດັກນ້ອຍຈົມນ້ຳເສຍຊີວິດ ຢູ່ບ້ານໜອງດາ",
+   "titleEn": "Two children drown at Ban Nong Da in a Mekong spot left deep by a former sand-dredging concession",
+   "publisher": "Laopost",
+   "authors": "ນຸຖາພອນ",
+   "category": "News",
+   "date": "2023-05-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published on 25/05/2023",
+   "studyPeriod": "Not specified",
+   "language": "Lao",
+   "countries": [
+    "Lao PDR"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Vientiane Capital"
+   ],
+   "location": "Ban Nong Da landing, Sikhottabong district",
+   "rivers": [
+    "Mekong River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "drowning",
+    "deaths",
+    "dredging pits",
+    "public safety"
+   ],
+   "summary": "Laopost reports that two schoolgirls, aged 13 and 12, drowned in the Mekong at the Ban Nong Da landing in Sikhottabong district, Vientiane Capital, on 22 May 2023. According to witnesses, five children went to the riverside and three entered the water about five metres from the bank, at a place the outlet says had previously been a sand-dredging concession, leaving uneven shallow and deep spots. One girl who could not swim slipped into a hole about 5-6 metres deep; her friend and a boy tried to help, and a woman working a nearby garden rescued only the boy. Both girls. bodies were later recovered.",
+   "hasLocalSummary": false,
+   "limitations": "The link between the deep spot and past sand dredging is stated by the outlet from witness accounts; no official investigation is cited. English headline and summary are machine-assisted translations.",
+   "url": "https://laopost.com/archives/144863",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ນາງແພວາ ອາຍຸ13 ປີ ແລະ ນາງ ປູ ອາຍຸ12 ປີ",
+    "ໃນວັນຈັນ ທີ 22/05/2023 ຜ່ານມາ, ເວາລາ 12:30 ໂມງວ່າມີເດັກນ້ອຍຈົມນ້ຳຢູ່ທີ່ ບ້ານຫນອງດາ",
+    "ຫມື່ນລົງຈຸດເລີກປະມານ 5-6 ແມັດ ແລະ ນ້ອງລອຍນ້ຳບໍ່ເປັນ"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "MSW-2038",
+   "title": "Attapeu Province Intensifies Enforcement Against Illegal Mining, Destructive Fishing",
+   "titleEn": "Attapeu's Samakkhixay district bans unauthorised sand, gravel and gold extraction along rivers",
+   "publisher": "Laotian Times",
+   "authors": "Thongsavanh Souvannasane",
+   "category": "News",
+   "date": "2026-02-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: February 12, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Lao PDR"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Attapeu"
+   ],
+   "location": "Samakkhixay district",
+   "rivers": [
+    "Rivers of Attapeu"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "prohibition notice",
+    "illegal river mining",
+    "penalties",
+    "prime minister's directive",
+    "enforcement"
+   ],
+   "summary": "The Laotian Times reports that Samakkhixay district, Attapeu's provincial capital, issued a notice on 5 February banning unauthorised extraction of gravel, sand and gold ore along rivers, together with destructive fishing methods. The penalties it cites are set out mainly for gold mining: first offences draw fines of LAK 5 million to 15 million, and repeat, organised or seriously damaging cases two to five years' imprisonment and fines up to LAK 20 million. The measures follow a national directive issued by the prime minister in March 2025 calling for closer monitoring of gold, stone and sand extraction along rivers. Local task forces have been strengthened and residents urged to report illegal activity.",
+   "hasLocalSummary": false,
+   "limitations": "Short report on a district notice; it gives no enforcement figures, and the penalties described are those for gold mining. No river is named; the Sekong basin is assumed from the district's location.",
+   "url": "https://laotiantimes.com/2026/02/12/attapeu-province-intensifies-enforcement-against-illegal-mining-destructive-fishing/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "on 5 February issued an official notice announcing strict prohibitions on unauthorized extraction of gravel, sand, and gold ore along rivers",
+    "will be fined between LAK 5 million and LAK 15 million",
+    "fines up to LAK 20 million",
+    "a national directive issued by Prime Minister Sonexay Siphandone in March 2025"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2039",
+   "title": "เซาดูดสาเถ้าแก่ นาผู้ข้าพังเบิดแล้ว การดูดทรายในลุ่มน้ำมูน ผลกระทบจากท้องถิ่นสู่ปัญหาระดับชาติ",
+   "titleEn": "Stop dredging, boss, my rice field has collapsed: sand dredging in the Mun basin, from local impacts to a national problem",
+   "publisher": "The Isaan Record",
+   "authors": "อนุรัตน์ แสนสิน",
+   "category": "Context",
+   "date": "2024-03-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7 มีนาคม 2024",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Surin"
+   ],
+   "location": "Rattanaburi district, Surin; also Tha Uthen, Nakhon Phanom",
+   "rivers": [
+    "Mun River",
+    "Mekong River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "riverbank collapse",
+    "farmland loss",
+    "licensing",
+    "community impacts"
+   ],
+   "summary": "A feature in The Isaan Record examines commercial sand dredging in the Mun River basin. In Rattanaburi district of Surin, the writer describes trucks carrying sand daily from Mun River dredging piers over the past five years, with banks collapsing at several points near the piers and paddy fields and an oxbow tributary subsiding; farmers without land titles say they are losing fields. The piece also recalls earlier complaints in Tha Uthen, Nakhon Phanom, about dust, damaged roads and dredging near the Tha Uthen stupa, where law requires dredging to be at least 500 metres from communities, and notes that licensed operators pay local fees of 28 baht per cubic metre.",
+   "hasLocalSummary": false,
+   "limitations": "Feature based on the writer's own observation and local interviews; no official measurements of bank loss. English headline and summary are machine-assisted translations.",
+   "url": "https://theisaanrecord.co/2024/03/07/sand-industry-affects-environment/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ต้องห่างจากชุมชนไม่น้อยกว่า 500 เมตร",
+    "ค่าธรรมเนียมดูดทรายคิวละ 28 บาทให้กับท้องถิ่น",
+    "ปลายเดือนเมษายน 2562 ท่าทรายในเขต อ.ท่าอุเทน จ.นครพนม"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2040",
+   "title": "“วังปลา” คืนชีวิตลำน้ำมูล ทีเด็ดของชุมชนบ้านฮ่องอ้อ",
+   "titleEn": "Fish sanctuary revives the Mun River: Ban Hong O community's answer to sand dredging",
+   "publisher": "MGR Online",
+   "authors": "MGR Online",
+   "category": "Context",
+   "date": "2008-07-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: เผยแพร่: 9 ก.ค. 2551 06:43 (Thai Buddhist calendar date on the page; Gregorian date converted by the research agent)",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Ubon Ratchathani"
+   ],
+   "location": "Ban Hong O, Tha Chang subdistrict, Sawang Wirawong district",
+   "rivers": [
+    "Mun River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "community resistance",
+    "fish conservation zone",
+    "riverbank collapse",
+    "sand concession"
+   ],
+   "summary": "MGR Online profiles how fishing households at Ban Hong O in Ubon Ratchathani used a community fish sanctuary to push sand dredgers out of a stretch of the Mun River. According to a local project leader, a sand-pier concession about one kilometre from the village between 2542 and 2546 (Buddhist Era) triggered bank collapse, declining fish catches and dredging outside the concession area. Complaints to agencies failed, so villagers declared a conservation zone, beginning in 2547 after a study visit. The village head says the zone met opposition from residents who had benefited, including the burning of artificial reefs, before a community hearing kept it; he says dredging boats could no longer enter and eventually left.",
+   "hasLocalSummary": false,
+   "limitations": "Community-perspective feature; claims about dredging impacts come from villagers and a project leader and are not independently measured. English headline and summary are machine-assisted translations.",
+   "url": "https://mgronline.com/qol/detail/9510000080357",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ระหว่างปี พ.ศ. 2542-2546 มีการสัมปทานท่าทรายเกิดขึ้น ซึ่งห่างจากชุมชนฮ่องอ้อประมาณ 1 กิโลเมตร",
+    "เริ่มต้นขึ้นในปี พ.ศ.2547 จากการไปดูงานการทำวังปลา"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2041",
+   "title": "นรข.หนองคายขับไล่เรือดูดหิน-ทรายจากลาว",
+   "titleEn": "Nong Khai Mekong river patrol drives away Lao stone and sand dredgers",
+   "publisher": "Sanook",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2015-10-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 04 ต.ค. 58 (17:25 น.) (Thai Buddhist Era date with two-digit year on the page (04 ต.ค. 58 = 4 October 2558 BE = 2015); confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Nong Khai"
+   ],
+   "location": "Wiang Khuk and Pa Kho subdistricts, Mueang Nong Khai district",
+   "rivers": [
+    "Mekong River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "cross-border dredging",
+    "river patrol",
+    "fish cages",
+    "Thai-Lao agreement",
+    "riverbank collapse"
+   ],
+   "summary": "The Mekong Riverine Unit in Nong Khai sent patrols to find dredgers from Laos that residents said were pumping stone and sand close to the Thai bank near fish-cage farms in Wiang Khuk and Pa Kho, causing noise and pollution; officers warned the boats and drove them off. The report says illegal stone and sand dredging along the Mekong in Nong Khai was a growing problem, with operators exploiting high water. A navy officer said an agreement made in 2551 (Buddhist Era) between the two sides bans dredging from July to October because of flood-season bank collapse, but operators, mostly Thai investors holding Lao concessions, often ignore it.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on statements by the river patrol; operators are not identified or quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.sanook.com/news/1876410/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ถึงแม้จะมีการตกลงกันระหว่างทั้งสองฝ่าย เมื่อปี 2551 ว่าห้ามดูดหินทรายในห่วงเดือน ก.ค. ถึง ต.ค."
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2042",
+   "title": "ค้านเอกชนขยายพื้นที่ “ดูดทราย” แม่น้ำมูลอุบลราชธานี",
+   "titleEn": "Ubon Ratchathani villagers oppose expansion of a private sand-dredging area on the Mun River",
+   "publisher": "Thai PBS",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-02-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2 ก.พ. 60 16:32 (Thai Buddhist Era date with two-digit year on the page (2 ก.พ. 60 = 2 February 2560 BE = 2017); confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Ubon Ratchathani"
+   ],
+   "location": "Kut Lat subdistrict, Mueang Ubon Ratchathani; also Krasop and Tha Chang (Sawang Wirawong)",
+   "rivers": [
+    "Mun River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "community opposition",
+    "sand concession",
+    "riverbank collapse",
+    "fish conservation zone",
+    "heritage site"
+   ],
+   "summary": "More than 200 villagers from Ubon Ratchathani petitioned the provincial Damrongdhama complaint centre on 2 February against a decision by the Kut Lat subdistrict council to let a construction partnership extend its sand-dredging zone in the Mun River closer to their communities. Their representative said dredging was causing banks to collapse and harming a community fish conservation zone they had looked after for more than 20 years, and that a nearly 100-year-old stupa in the river and Si Phirom beach lay less than a kilometre from the proposed site. The centre's head said the provincial sand-dredging permit subcommittee had ordered further checks and would not approve the extension until review ended, though dredging in the existing concession could continue.",
+   "hasLocalSummary": false,
+   "limitations": "Impacts are the villagers' claims; the operator's response is not reported. The page gives the extension as 3 km in the summary and 3 rai in the body. English headline and summary are machine-assisted translations.",
+   "url": "https://www.thaipbs.or.th/news/content/259968",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ชาวบ้าน จ.อุบลราชธานี กว่า 200 รวมตัวยื่นหนังสือคัดค้าน",
+    "วันนี้(2 ก.พ.2560)",
+    "แหล่งอนุรักษ์พันธุ์สัตว์น้ำ ที่ชาวบ้านร่วมกันดูแลมากว่า 20 ปี",
+    "เป็นที่ตั้งของเจดีย์โบราณกลางน้ำอายุเกือบ 100 ปี"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MSW-2043",
+   "title": "เตือนดูด \"ทราย\" แม่น้ำโขงกระทบระบบนิเวศ",
+   "titleEn": "Warning that Mekong sand dredging harms the river ecosystem, while Sangkhom suspension covers only three days",
+   "publisher": "Nation TV",
+   "authors": "กองบรรณาธิการเนชั่นออนไลน์",
+   "category": "News",
+   "date": "2018-03-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 มี.ค. 2561 (Thai Buddhist calendar date on the page; Gregorian date converted by the research agent)",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "mekong"
+   ],
+   "counties": [
+    "Nong Khai"
+   ],
+   "location": "Sangkhom district",
+   "rivers": [
+    "Mekong River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "ecosystem impacts",
+    "riverbank collapse",
+    "licence suspension",
+    "distance rules",
+    "NGO comment"
+   ],
+   "summary": "Following up its reports on sand-dredging piers in Sangkhom district, Nation TV says its team found the Mekong bank subsiding along an 11-kilometre stretch with 4 dredging piers, which it attributes mainly to dredging. An International Rivers campaigner said Mekong sand extraction is rising across several countries with almost no control mechanism, and that slow ecosystem damage, such as disrupted fish movements and sinking natural levees, becomes irreversible. The report says the district chief's order suspending 3 of the 4 operators' permits covered only 3 days, from 26 to 28 March. A river patrol source cited rules requiring dredging to be at least 1,000 metres from bridges, piers and key structures and 500 metres from homes, temples and schools.",
+   "hasLocalSummary": false,
+   "limitations": "Follow-up to earlier Nation TV reports on the same Sangkhom dust complaints; adds the suspension period, expert comment and distance rules. The cause of bank subsidence is the outlet's assessment. English headline and summary are machine-assisted translations.",
+   "url": "https://www.nationtv.tv/main/content/378611367",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "ซึ่งมีถึง 4 ท่าเรือ ตลอดระยะทางริมฝั่งแม่น้ำโขง 11 กิโลเมตร",
+    "ให้ผู้ประกอบการดูดทราย 3 รายจาก 4 ราย ระงับการดูดทรายชั่วคราว",
+    "กินเวลาแค่ 3 วันเท่านั้น คือตั้งแต่วันที่ 26 มีนาคม ถึงวันที่ 28 มีนาคม",
+    "หรือสิ่งก่อสร้างสำคัญไม่น้อยกว่า 1,000 เมตร",
+    "ศาสนสถาน และโรงเรียน ไม่น้อยกว่า 500 เมตรด้วย"
+   ],
+   "siteType": "riverbank"
   }
  ],
- "sources": [],
+ "sources": [
+  {
+   "name": "Radio Free Asia",
+   "url": "https://www.rfa.org/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "VOD Khmer",
+   "url": "https://www.vodkhmer.news/",
+   "kind": "News",
+   "languages": [
+    "Khmer"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "VOD",
+   "url": "https://vodenglish.news/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Radio Free Asia (Vietnamese service)",
+   "url": "https://www.rfa.org/",
+   "kind": "Context",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kampuchea Thmey Daily",
+   "url": "https://www.kampucheathmey.com/",
+   "kind": "News",
+   "languages": [
+    "Khmer"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Báo Gia Lai",
+   "url": "https://baogialai.com.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Báo Đắk Lắk",
+   "url": "https://baodaklak.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Báo Thanh tra",
+   "url": "https://thanhtra.com.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "VTC News",
+   "url": "https://vtcnews.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Doanhnhan.vn (Báo Pháp luật Việt Nam)",
+   "url": "https://doanhnhan.baophapluat.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Radio Free Asia (RFA Khmer)",
+   "url": "https://www.rfa.org/",
+   "kind": "News",
+   "languages": [
+    "Khmer"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Cambodianess",
+   "url": "https://www.cambodianess.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Báo Bảo vệ pháp luật",
+   "url": "https://baovephapluat.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Radio Free Asia (RFA Vietnamese)",
+   "url": "https://www.rfa.org/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "VOD English",
+   "url": "https://vodenglish.news/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sài Gòn Giải Phóng",
+   "url": "https://www.sggp.org.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Báo Lâm Đồng",
+   "url": "https://baolamdong.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Báo Pháp luật Việt Nam",
+   "url": "https://baophapluat.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Tiền Phong",
+   "url": "https://tienphong.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Xishuangbanna Prefecture Water Resources Bureau",
+   "url": "https://www.xsbn.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Jinghong Municipal People's Government (posted by Gasa sub-district office)",
+   "url": "https://www.jhs.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Jinghong Municipal People's Government Supervision Office",
+   "url": "https://www.jhs.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Jinghong Municipal People's Government Office",
+   "url": "https://www.jhs.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Xishuangbanna Prefecture Ecology and Environment Bureau",
+   "url": "https://www.xsbn.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Jinghong Emergency Management Bureau",
+   "url": "https://www.jhs.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Mengla County Water Affairs Bureau",
+   "url": "https://www.ynml.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Menghai County Water Affairs Bureau",
+   "url": "https://www.ynmh.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Xishuangbanna Prefecture Ecology and Environment Bureau (from Jinghong Release)",
+   "url": "https://www.xsbn.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Mengla County People's Government (Water Affairs Bureau)",
+   "url": "https://www.ynml.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Mengla County Emergency Management Bureau",
+   "url": "https://www.ynml.gov.cn/",
+   "kind": "Official",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Laotian Times",
+   "url": "https://laotiantimes.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Laopost",
+   "url": "https://laopost.com/",
+   "kind": "News",
+   "languages": [
+    "Lao"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The Isaan Record",
+   "url": "https://theisaanrecord.co/",
+   "kind": "Context",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "MGR Online",
+   "url": "https://mgronline.com/",
+   "kind": "Context",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sanook",
+   "url": "https://www.sanook.com/",
+   "kind": "News",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Thai PBS",
+   "url": "https://www.thaipbs.or.th/",
+   "kind": "News",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Nation TV",
+   "url": "https://www.nationtv.tv/",
+   "kind": "News",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-2",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 58,
+   "note": "58 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "snapshot-2026-12-07",
    "date": "2026-12-07",
