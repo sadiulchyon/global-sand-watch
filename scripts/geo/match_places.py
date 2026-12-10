@@ -64,7 +64,9 @@ ADMIN_RE = re.compile(r'\b(' + '|'.join(w.strip() for w in ADMIN_WORDS.split('|'
 SUFFIX_RE = re.compile(r'\b(sadar|rural|urban|city|town|municipal|municipality|m corp|corp|metropolitan|cb|np|nn|np|m|ct|og|tp)\b')
 SKIP_RE = re.compile(r'\b(national|nationwide|countrywide|various|several|unspecified|not named|not stated|offshore|coasts?|coastline|beach(es)?|bridges?|rivers?|delta|deltas|lakes?|seas?|islands?|islets?|basins?|channels?|estuar(y|ies)|bay|bays|gulf|mines?|quarr(y|ies)|plants?|pits?|ghats?|roads?|highways?|expressways?|ports?|dams?|reservoirs?|forests?|parks?|reserves?|wetlands?|marsh(es)?|waters|watershed|sanctuary|creek|canal|stream|tributar(y|ies)|floodplain|legislature|assembly|ministry|office|court|headquarters)\b')
 # Unit names in these geoBoundaries layers do not match their shapes (checked against Natural Earth towns), so they are not used.
-BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4')}
+BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4'),
+              # letters with diacritics lost in the source ("Kri63nky", "Doln  Srnie"), checked 9 December 2026
+              ('CZE', 'ADM3'), ('CZE', 'ADM4'), ('SVK', 'ADM2'), ('SVK', 'ADM3'), ('SVK', 'ADM4')}
 # Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
 ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA'}
 FAR_KM, HOMONYM_KM = 60, 40
@@ -145,20 +147,31 @@ class Country:
         self.sk[skel(n)].append(e)
         if e[0] in ('ADM1', 'ADM2'): self.units[n].append(e); self.units[skel(n)].append(e)
 
+def unmangle(s):
+    """UTF-8 read twice in the source ("Ã–jaby" for "Öjaby", Swedish units): decode once more where that works."""
+    if 'Ã' in s or 'Â' in s:
+        try: return s.encode('latin-1').decode('utf-8')
+        except (UnicodeEncodeError, UnicodeDecodeError): return s
+    return s
+
 def load(geo):
     class Index(dict):
         def __missing__(self, iso):
             self[iso] = Country(iso); return self[iso]
     idx = Index()
-    with gzip.open(geo / 'admin_points.tsv.gz', 'rt', encoding='utf-8') as f:
-        head = f.readline().rstrip('\n').split('\t'); col = {k: i for i, k in enumerate(head)}
-        for line in f:
-            v = line.rstrip('\n').split('\t')
-            if len(v) < len(head) or (v[col['iso3']], v[col['level']]) in BAD_LAYERS: continue
-            try: lat, lon = float(v[col['lat']]), float(v[col['lon']])
-            except ValueError: continue
-            e = (v[col['level']], lat, lon, norm(v[col['adm1_name']]), norm(v[col['adm2_name']]), v[col['shapeName']])
-            idx[v[col['iso3']]].add(e, v[col['shapeName']])
+    rows = []
+    for name in ('admin_points.tsv.gz', 'admin_points_extra.tsv.gz'):   # the second file: countries added later
+        if (geo / name).exists():
+            with gzip.open(geo / name, 'rt', encoding='utf-8') as f:
+                head = f.readline().rstrip('\n').split('\t'); col = {k: i for i, k in enumerate(head)}
+                rows += [line.rstrip('\n').split('\t') for line in f]
+    for v in rows:
+        v = [unmangle(x) for x in v]
+        if len(v) < len(head) or (v[col['iso3']], v[col['level']]) in BAD_LAYERS: continue
+        try: lat, lon = float(v[col['lat']]), float(v[col['lon']])
+        except ValueError: continue
+        e = (v[col['level']], lat, lon, norm(v[col['adm1_name']]), norm(v[col['adm2_name']]), v[col['shapeName']])
+        idx[v[col['iso3']]].add(e, v[col['shapeName']])
     towns = geo / 'populated_places.tsv.gz'
     if towns.exists():
         with gzip.open(towns, 'rt', encoding='utf-8') as f:
