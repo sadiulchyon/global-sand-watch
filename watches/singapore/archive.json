@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "singapore",
  "records": [
   {
@@ -1310,6 +1310,103 @@
     "routinely under-reporting the total tonnage of sand exports to Singapore between 2007 and 2016"
    ],
    "siteType": "estuary"
+  },
+  {
+   "id": "SGP-029",
+   "title": "S'pore has stopped buying sand from Cambodia, for now",
+   "titleEn": "S'pore has stopped buying sand from Cambodia, for now",
+   "publisher": "Mothership",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-01-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: January 25, 2017, 06:55 PM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Singapore"
+   ],
+   "basins": [
+    "sg-imports"
+   ],
+   "counties": [
+    "Singapore"
+   ],
+   "location": "Singapore (imports from Cambodia's coast)",
+   "rivers": [
+    "Cambodian estuaries and coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand imports",
+    "trade data discrepancy",
+    "export suspension",
+    "Ministry of National Development",
+    "mangroves and fishers"
+   ],
+   "summary": "Mothership reports, citing The Cambodia Daily, that Singapore had stopped importing sand from Cambodia since the previous November and that Cambodia had suspended its sand exports. The story followed reports that a Singapore law firm had been hired by the Cambodian NGO Mother Nature to investigate discrepancies between the two countries' sand trade figures compiled by the United Nations, amid concern over destroyed mangroves and fishers' livelihoods. A Ministry of National Development spokesperson attributed the gaps to different calculation methods and said Singapore does not condone sand trade or extraction that breaches source countries' laws. Cambodian officials acknowledged loopholes in export procedures and promised shipment inspections.",
+   "hasLocalSummary": false,
+   "limitations": "Secondary report relying on The Cambodia Daily and The Phnom Penh Post; no trade volumes are given here. The NGO's investigation is reported in a separate Mothership story.",
+   "url": "https://mothership.sg/2017/01/spore-and-cambodia-have-stopped-buying-and-selling-sand-from-each-other-for-now/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Singapore has reportedly stopped importing sand from Cambodia since last November."
+   ],
+   "siteType": "coast"
+  },
+  {
+   "id": "SGP-030",
+   "title": "Development of Tuas mega port proceeds despite sand ban",
+   "titleEn": "Development of Tuas mega port proceeds despite sand ban",
+   "publisher": "Mothership",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-07-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: July 05, 2019, 09:25 AM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Singapore"
+   ],
+   "basins": [
+    "sg-imports"
+   ],
+   "counties": [
+    "Singapore"
+   ],
+   "location": "Tuas Terminal Phase 2 reclamation, western Singapore",
+   "rivers": [
+    "Malaysian sea sand"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "land reclamation",
+    "Tuas port",
+    "Malaysian sea sand export ban",
+    "sand supply"
+   ],
+   "summary": "Mothership reports that reclamation for Phase 2 of the Tuas Next-Generation Port, the largest of four phases at 387 hectares, began with the installation of its first caisson, days after Reuters reported that Malaysia had banned sea sand exports to Singapore in October 2018. Malaysia's environment minister said the ban covered all sand exports and was made for environmental reasons, and the prime minister's press secretary said it targeted illegal smuggling rather than Singapore. Singapore's Ministry of National Development said it had multiple sand sources and was encouraging the industry to use less. The article notes a New Straits Times claim that 97 per cent of Singapore's sand imports came from Malaysia.",
+   "hasLocalSummary": false,
+   "limitations": "Commentary-style news piece drawing on Reuters, The Star and the New Straits Times; the 97 per cent share is a newspaper claim, not an official figure. The sand source for Tuas Phase 2 is not stated.",
+   "url": "https://mothership.sg/2019/07/tuas-mega-port-sand-ban-reclamation/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Mega port Phase 2 is the largest of four planned phases, clocking in at 387 hectares.",
+    "Malaysia had banned exports of sea sand to Singapore in October 2018",
+    "given that 97 per cent of our sand imports comes from Malaysia"
+   ],
+   "siteType": "coast"
   }
  ],
  "sources": [
@@ -1475,6 +1572,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

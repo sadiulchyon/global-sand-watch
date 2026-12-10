@@ -429,6 +429,113 @@
     "ho distánsia kilometru sia no projetu ne’e sei gasta orsamentu $21,228.762.00"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TLS-010",
+   "title": "Moras bele moras, suru nafatin rai-henek",
+   "titleEn": "Sick or not, still scooping sand",
+   "publisher": "TATOLI Agência Noticiosa de Timor-Leste",
+   "authors": "Arminda Fonseca",
+   "category": "Context",
+   "date": "2021-03-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: DILI, 06 marsu 2021 (TATOLI)",
+   "studyPeriod": "Not specified",
+   "language": "Tetum",
+   "countries": [
+    "East Timor"
+   ],
+   "basins": [
+    "tl-rivers"
+   ],
+   "counties": [
+    "Dili"
+   ],
+   "location": "Aldeia Mate Lahotu, Suku Madohi, Don Aleixo, Dili",
+   "rivers": [
+    "Comoro River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "livelihoods",
+    "manual sand scooping",
+    "informal labour",
+    "prices",
+    "ageing workers"
+   ],
+   "summary": "A TATOLI feature profiles an elderly man who scoops and sieves sand by hand in the bed of the Comoro River in Dili's Don Aleixo administrative post. He told the agency he is 76 and has done this work since 2006, and that because of age and illness it can take him a week or more to sieve enough for one small truckload, which neighbouring workers help him load. He said a truckload of grade-two sand sells for $25, money that pays for his children's schooling and household needs. One of his sons now works alongside him because the family has no other income. The piece illustrates manual riverbed sand winning as a subsistence livelihood in the capital.",
+   "hasLocalSummary": false,
+   "limitations": "A single worker's account; no data on overall extraction volumes, licensing or environmental effects on the Comoro River. English headline and summary are machine-assisted translations.",
+   "url": "https://tatoli.tl/2021/03/06/moras-bele-moras-suru-nafatin-rai-henek/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Hermínio Maria dos Santos, idade 76, hateten ba Agência TATOLI iha Mota Comoro",
+    "Nia hahú suru rai-henek ne’e hahú hosi tinan 2006 to’o ohin loron.",
+    "númeru dois kada kamioneta ida ho folin $25."
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "TLS-011",
+   "title": "Resolução do Governo N.º 35 /2022 de 16 de Dezembro: Aprova a abertura de áreas para a realização de atividades mineiras e aprova os termos de referência do concurso para atribuição de direitos mineiros para exploração e produção de materiais de construção",
+   "titleEn": "Government Resolution No. 35/2022 opens areas on the Loes, Laclo and Laleia rivers to tender for sand and gravel extraction for export",
+   "publisher": "Jornal da República (Government of Timor-Leste)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-12-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Sexta-Feira, 16 de Dezembro de 2022",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "East Timor"
+   ],
+   "basins": [
+    "tl-rivers"
+   ],
+   "counties": [
+    "Bobonaro",
+    "Liquiçá",
+    "Manatuto"
+   ],
+   "location": "Loes, Laclo and Laleia river concession blocks, north coast",
+   "rivers": [
+    "Loes River",
+    "Laclo River",
+    "Laleia River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "concessions",
+    "public tender",
+    "sand export",
+    "mining code",
+    "river sediment"
+   ],
+   "summary": "Timor-Leste's Council of Ministers resolution, published in the official gazette, notes that the mining regulator ANPM had received several applications for concessions over sand deposits in river tributaries for export. It approves opening areas for construction-material mining and terms of reference for a public tender for mining rights in three concession areas. Its annex, a geological and river-system synopsis, names the Loes, Laclo and Laleia rivers on the north coast as selected for prospecting and extraction of sand and gravel for export. It puts the Loes block at about 834 hectares and describes the Laclo concession as two zones separated by a bridge and a 500 m buffer zone. The resolution was approved on 16 November 2022.",
+   "hasLocalSummary": false,
+   "limitations": "Gazette text sets out the tender framework; it does not show whether concessions were awarded or how much sand was exported. The archive already holds a TATOLI report on the Council of Ministers decision; this is the published legal text with the annex on rivers. Admin areas inferred from the river locations described in the annex. English headline and summary are machine-assisted translations.",
+   "url": "https://mj.gov.tl/jornal/public/docs/2022/serie_1/SERIE_I_NO_50_B.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Resolução do Governo N.º 35 /2022 de 16 de Dezembro",
+    "exploração e produção de materiais de construção em três áreas de concessão",
+    "A área total estimada para o bloco do rio Loes em oferta é de aproximadamente 834 Ha",
+    "separadas pela ponte e pela sua zona-tampão de 500 m",
+    "Aprovado em Conselho de Ministros em 16 de novembro de 2022."
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -461,9 +568,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Jornal da República (Government of Timor-Leste)",
+   "url": "https://mj.gov.tl/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

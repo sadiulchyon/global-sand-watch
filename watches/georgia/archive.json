@@ -2263,6 +2263,56 @@
     "Since December 2018, under public pressure, the issuance of licenses for the extraction of river ballast has been suspended"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "GEO-046",
+   "title": "ინერტული მასალის უკანონო მოპოვების ბრალდებით 4 პირი დააკავეს",
+   "titleEn": "Four detained over unlicensed extraction of inert materials from the Mtkvari in Kvemo Kartli",
+   "publisher": "Batumelebi (citing the Investigation Service of the Ministry of Finance)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-08-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 04.08.2026",
+   "studyPeriod": "Not specified",
+   "language": "Georgian",
+   "countries": [
+    "Georgia"
+   ],
+   "basins": [
+    "ge-rivers"
+   ],
+   "counties": [
+    "Kvemo Kartli"
+   ],
+   "location": "Kvemo Kartli region",
+   "rivers": [
+    "Mtkvari"
+   ],
+   "materials": [
+    "Inert materials (sand and gravel)"
+   ],
+   "topics": [
+    "arrests",
+    "illegal business",
+    "money laundering",
+    "environmental damage",
+    "criminal case"
+   ],
+   "summary": "Batumelebi, citing the Finance Ministry's Investigation Service, reported that four people had been detained and charges brought against three more individuals and three companies for illegal entrepreneurship and laundering of illegal income. Investigators said the accused had, without a licence, systematically extracted inert materials from the Mtkvari river in Kvemo Kartli and sold them to various businesses. According to the service, 343 608 cubic metres were taken, worth 2 138 771 lari, with environmental damage put at 2 235 507 lari, and the same sum of proceeds was laundered. The charges carry sentences of 9 to 12 years in prison. The investigation was continuing.",
+   "hasLocalSummary": false,
+   "limitations": "Based solely on the investigating agency's statement; the accused are not named and have not been convicted; exact sites on the river are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://batumelebi.netgazeti.ge/slideshow/632054/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "343 608 კუბური მეტრი ინერტული მასალა, რომლის ღირებულება 2 138 771 ლარს შეადგენს",
+    "გარემოსთვის მიყენებულმა ზიანმა 2 235 507 ლარი შეადგინა",
+    "9-დან 12 წლამდე თავისუფლების აღკვეთას ითვალისწინებს"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2335,9 +2385,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Batumelebi (citing the Investigation Service of the Ministry of Finance)",
+   "url": "https://batumelebi.netgazeti.ge/",
+   "kind": "News",
+   "languages": [
+    "Georgian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-6",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",
