@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "watch": "slovenia",
  "records": [
   {
@@ -235,6 +235,120 @@
     "okoli HE Brežice, se je zgodil že v letu 2017"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "SVN-006",
+   "title": "Uredba o koncesijah za rabo vode za odvzem naplavin na delih rek Save, Save Dolinke, Soče in Drave s pritoki",
+   "titleEn": "Decree on water-use concessions for alluvium removal on parts of the Sava, Sava Dolinka, Soča and Drava rivers and tributaries",
+   "publisher": "Uradni list Republike Slovenije (Government of Slovenia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-04-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Z DNE 10. 4. 2026",
+   "studyPeriod": "Not specified",
+   "language": "Slovenian",
+   "countries": [
+    "Slovenia"
+   ],
+   "basins": [
+    "danube",
+    "si-adriatic"
+   ],
+   "counties": [
+    "Kranjska Gora",
+    "Tolmin",
+    "Kobarid",
+    "Litija"
+   ],
+   "location": "Listed sites including Mojstrana and Martuljek gravel bars, Hrušica and Majdičev Log sediment traps, Sava from Slapnica to Kresnice and Litija to Renke, and Soča sites at Kamno, Idrsko, Volarji and Žvikar",
+   "rivers": [
+    "Sava",
+    "Sava Dolinka",
+    "Soča",
+    "Drava",
+    "Bača",
+    "Tolminka",
+    "Nadiža",
+    "Kamniška Bistrica"
+   ],
+   "materials": [
+    "Gravel",
+    "Alluvial sediment"
+   ],
+   "topics": [
+    "Concessions",
+    "Regulation",
+    "Environmental conditions",
+    "Concession fees",
+    "Monitoring"
+   ],
+   "summary": "Slovenia's government issued a decree, published in the Official Gazette no. 246/2026, that serves as the legal basis for awarding concessions to remove river alluvium (gravel and sediment) at listed sites on parts of the Sava, Sava Dolinka, Soča and Drava and their tributaries, defined by coordinates and including gravel bars, sediment traps and river sections. Concessions run for five years, extendable by up to two, with quantities set in an annual removal programme for each river. Concessionaires must pay an annual concession fee as public revenue and meet protection conditions: limiting turbidity, no silt deposits on banks, no interference with banks for extraction, no disturbance of fish spawning grounds and cooperation with the fishing manager. The decree also requires monitoring of control cross-sections to check removal and its effects.",
+   "hasLocalSummary": false,
+   "limitations": "Legal text only; it does not give volumes, fees or concessionaires, and admin entries are municipalities inferred from the named sites. English headline and summary are machine-assisted translations.",
+   "url": "https://pisrs.si/api/uradni-list/objava/u20260246.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "URADNI LIST REPUBLIKE SLOVENIJE ŠT. 246/2026",
+    "Koncesija se podeli za obdobje petih let z možnostjo podaljšanja za največ dve leti"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SVN-007",
+   "title": "Odločba v predhodnem postopku za poseg: Izkoriščanje mineralne surovine – proda v gramoznici Krapje 2",
+   "titleEn": "Ministry decision: environmental impact assessment required for gravel extraction at the Krapje 2 pit in the Mura floodplain",
+   "publisher": "Ministry of the Environment, Climate and Energy (Government of Slovenia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-09-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Datum: 18. 9. 2023",
+   "studyPeriod": "Not specified",
+   "language": "Slovenian",
+   "countries": [
+    "Slovenia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Ljutomer"
+   ],
+   "location": "Krapje gravel pit (Krapje 2), Ljutomer municipality, about 700 m from the Mura",
+   "rivers": [
+    "Mura"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental impact assessment",
+    "Mining concession",
+    "Natura 2000",
+    "Flood-risk area",
+    "Wet dredging"
+   ],
+   "summary": "Slovenia's Ministry of the Environment, Climate and Energy decided, in a preliminary procedure requested by the operator, that continued extraction of gravel at the Krapje 2 pit requires a full environmental impact assessment and environmental consent. The decision notes that the existing mining right covers 13,7737 hectares under a concession contract dated 10. 12. 2001, extended to 10. 6. 2023. The site lies about 700 m from the Mura, within a flood-risk area, inside the Mura Natura 2000 sites and the Mura-loka natural value area, which covers the river's near-natural channel, banks and gravel bars. Gravel is dug below the water table by a floating grab dredger with a capacity of up to 100 m3 per hour, for a desired output of 200.000 m3 a year, and processed at an on-site separation plant.",
+   "hasLocalSummary": false,
+   "limitations": "Administrative decision on whether an assessment is needed; it does not authorise or refuse extraction. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gov.si/assets/seznami/predhodni-postopek/35431-27-2023-2570_GRAMOZNICA_KRAPJE_2-PVO_DA.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "izkoriščanje mineralne surovine proda na površini 13,7737 ha",
+    "koncesijska pogodba št. 351-30/68-3 z dne 10. 12. 2001",
+    "koncesijska pogodba podaljšuje do 10. 6. 2023",
+    "Reka Mura je SV od območja lokacije nameravanega posega in je oddaljena ca. 700 m",
+    "znaša do Q = 100 m3/uro. Pri željeni proizvodnji 200.000 m3/letno",
+    "znotraj območja ohranjanja narave s posebnim pravnim režimom (območja Natura 2000)"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -277,9 +391,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Uradni list Republike Slovenije (Government of Slovenia)",
+   "url": "https://pisrs.si/",
+   "kind": "Official",
+   "languages": [
+    "Slovenian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of the Environment, Climate and Energy (Government of Slovenia)",
+   "url": "https://www.gov.si/",
+   "kind": "Official",
+   "languages": [
+    "Slovenian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-3",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

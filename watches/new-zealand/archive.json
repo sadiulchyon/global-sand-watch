@@ -1672,6 +1672,57 @@
     "A consent duration of five years has been sought"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "NZL-034",
+   "title": "Auckland Council rejects 35-year Pakiri sand mining bid",
+   "titleEn": "Auckland Council rejects 35-year Pakiri sand mining bid",
+   "publisher": "RNZ (Newsroom)",
+   "authors": "Geoff Prickett and Nikki Mandow",
+   "category": "News",
+   "date": "2022-05-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 May 2022, 2:37pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Auckland"
+   ],
+   "location": "Pākiri, north of Auckland (far-shore seabed)",
+   "rivers": [
+    "Pākiri coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Consent refused",
+    "Seabed sand mining",
+    "Mana whenua",
+    "Compliance breaches",
+    "Concrete sand supply"
+   ],
+   "summary": "A panel of four Auckland Council commissioners refused McCallum Bros' resource consent to dredge up to 2 million cubic metres of sand over 35 years from the far-shore seabed off Pākiri, saying in a 124-page decision that the company had not shown its mining did not harm the seabed, beach and wildlife. Across all its pending applications the company, Auckland's largest supplier of concrete sand, sought up to 9 million cubic metres. The panel found significant adverse effects on mana whenua and noted evidence of permit breaches and council inaction, which the company and council deny. A company-commissioned report put Auckland's infrastructure needs at $26 billion over a decade and said replacing Pākiri sand would be uneconomic.",
+   "hasLocalSummary": false,
+   "limitations": "Republished Newsroom report; the archive already holds the follow-up on McCallum Bros' appeal and other Pākiri items. Breach claims are the panel's and campaigners'; the company and council deny wrongdoing.",
+   "url": "https://www.rnz.co.nz/news/environment/466962/auckland-council-rejects-35-year-pakiri-sand-mining-bid",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "In a sometimes strongly worded 124-page decision, a panel of four council commissioners",
+    "to suck up and carry away up to 2 million cubic metres of sand over the next 35 years",
+    "it is looking to take up to 9 million cubic metres of sand over 35 years",
+    "estimated Auckland infrastructure requirements of $26 billion over the next decade"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -1734,9 +1785,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RNZ (Newsroom)",
+   "url": "https://www.rnz.co.nz/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-6",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-5",
    "date": "2026-12-11",

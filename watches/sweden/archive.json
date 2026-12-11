@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "sweden",
  "records": [
   {
@@ -284,6 +284,110 @@
     "ska ges in skriftligen senast den 1 september 2026"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "SWE-007",
+   "title": "Ystad places 80,000 cubic metres of sand dredged off Sandhammaren on its beaches to fight erosion",
+   "titleEn": "Ystad places 80,000 cubic metres of sand dredged off Sandhammaren on its beaches to fight erosion",
+   "publisher": "Lund University (Staff Pages)",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2014-09-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published 30 September 2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Ystad Sandskog; extraction off Sandhammaren",
+   "rivers": [
+    "Baltic Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "beach nourishment",
+    "coastal erosion",
+    "tourism",
+    "permits"
+   ],
+   "summary": "Lund University reports that Ystad became the first Swedish municipality to place large amounts of sand on its beaches to combat erosion, after decades of advocacy by water engineering professor Hans Hanson. Since summer 2014, the beach at Ystad Sandskog had received 80,000 cubic metres of sand, collected from the sea off Sandhammaren at a depth of 15 metres. The operation is to be repeated every three years, with SEK 10 million set aside for each of two further rounds until 2020, when the Environmental Court permit expires. A local commissioner says the sandy beaches generate an estimated SEK 50 million a year. The article notes that the method was still controversial in Sweden.",
+   "hasLocalSummary": false,
+   "limitations": "University news item centred on one researcher; it does not discuss environmental effects at the extraction site.",
+   "url": "https://www.staff.lu.se/article/sand-instead-stone-combat-coastal-erosion",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Ystad Sandskog has contained 80 000 cubic metres of fine, white sand",
+    "The sand is collected from the sea off Sandhammaren at a depth of 15 metres.",
+    "SEK 10 million has been earmarked for each of the further two replenishments until 2020.",
+    "Our sandy beaches are estimated to generate SEK 50 million a year.",
+    "The sand deposition procedure will be repeated in Ystad once every three years."
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-008",
+   "title": "Experter och fiskare slår larm: ”Totalt döda bottnar”",
+   "titleEn": "Experts and fishers sound the alarm over 'totally dead seabeds' from sand dredging in the Öresund",
+   "publisher": "SVT Nyheter Skåne",
+   "authors": "Kenneth Sundin",
+   "category": "News",
+   "date": "2017-11-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicerad 27 november 2017",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Öresund: off Barsebäck and the Disken bank between Helsingborg and Helsingør",
+   "rivers": [
+    "Öresund"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "seabed damage",
+    "fisheries",
+    "cross-border dispute",
+    "protest"
+   ],
+   "summary": "SVT reports that fishers, environmental groups and municipalities around the Öresund blame sand dredging for dead seabeds and poorer fishing, while extraction continues on the Danish side. A veteran diver says a dredging hole off Barsebäck, 400 by 400 metres and dug in the 50s, still has a lifeless bottom releasing methane. Sweden banned sand dredging in the strait in 1982. A fisher of nearly 40 years compares dredging to trawling away all life. The Öresund's high-quality sand, used among other things in concrete for the Copenhagen metro, is often taken from shallow, fish-rich banks such as Disken, where the Öresundsfonden group says it has taken 200 seabed samples and that the bottom has been lowered by several metres.",
+   "hasLocalSummary": false,
+   "limitations": "Claims about damage come from a diver, a fisher and an environmental group; the Danish authorities and dredging companies are not quoted. Much of the extraction described is on the Danish side of the strait. English headline and summary are machine-assisted translations.",
+   "url": "https://www.svt.se/nyheter/lokalt/skane/dykveteran-totalt-doda-bottnar",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Hålet var 400 gånger 400 meter stort och orsakat av sandsugning",
+    "Botten har inte återhämtat sig trots att hålet gjordes på 50-talet.",
+    "1982 förbjöds sandsugningen i Sverige men på den danska sidan har den fortsatt.",
+    "yrkesfiskaren sedan nästan 40 år",
+    "har nyligen tagit 200 bottenprover på Disken"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -336,9 +440,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Lund University (Staff Pages)",
+   "url": "https://www.staff.lu.se/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "SVT Nyheter Skåne",
+   "url": "https://www.svt.se/",
+   "kind": "News",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-4",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-3",
    "date": "2026-12-10",

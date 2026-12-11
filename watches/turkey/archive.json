@@ -1602,6 +1602,107 @@
     "paletli iş makinesiyle bölgeden kum alındığını ve bu sırada korumadaki zambaklara zarar verildiğini tespit etti"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "TUR-033",
+   "title": "DEM Partili Eren Dicle Nehri'ndeki kaçak kum ve çakıl faaliyetlerini Meclis gündemine taşıdı",
+   "titleEn": "DEM Party MP Eren takes illegal sand and gravel extraction from the Tigris to parliament",
+   "publisher": "Evrensel",
+   "authors": "Elif Ekin Saltık",
+   "category": "News",
+   "date": "2026-12-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09.12.2026 13:41",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tigris-euphrates"
+   ],
+   "counties": [
+    "Diyarbakır"
+   ],
+   "location": "Yatır neighbourhood, Eğil district",
+   "rivers": [
+    "Tigris (Dicle) River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Parliamentary question",
+    "Threats against whistleblowers",
+    "Permits"
+   ],
+   "summary": "A DEM Party MP from Diyarbakır submitted a written question to the agriculture and forestry minister about alleged illegal sand and gravel extraction from the Tigris. He cited a local report that a resident of Eğil district who called the emergency line in 2025 to report the extraction says his identity reached those he reported, after which he faced armed threats and losses of more than 2 million lira; 30 to 40 other residents reportedly made similar reports. The MP noted that in reply to an earlier question the ministry said the State Hydraulic Works had issued no permit for sand and gravel removal from the Tigris bed. He asked how many reports, inspections and unlicensed operations were recorded in Diyarbakır between 2022 and 2026 and warned of erosion, flood risk and harm to aquatic life.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations by a resident, relayed by an opposition MP; no official finding of illegal extraction is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.evrensel.net/haber/6013171/dem-partili-eren-dicle-nehri-ndeki-kacak-kum-ve-cakil-faaliyetlerini-meclis-gundemine-tasidi",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "2025 yılında Dicle Nehri'nden kaçak kum ve çakıl çıkarıldığı gerekçesiyle 112 Acil Çağrı Merkezi'ne ihbarda bulundu",
+    "silahlı tehditlere maruz kaldığını ve 2 milyon TL'yi aşan ekonomik zarara uğradığını ileri sürdü",
+    "Aynı faaliyetlere ilişkin 30-40 yurttaşın daha ihbarda bulunduğu belirtildi.",
+    "dağılımı nedir?2022-2026 yılları arasında Dicle Nehri"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "TUR-034",
+   "title": "Ecological plunder in Zap Valley endangers all living creatures",
+   "titleEn": "Ecological plunder in Zap Valley endangers all living creatures",
+   "publisher": "JINHA",
+   "authors": "Medine Mamedoğlu",
+   "category": "Context",
+   "date": "2023-08-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4 August 2023, 09:50",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tigris-euphrates"
+   ],
+   "counties": [
+    "Hakkari"
+   ],
+   "location": "Zap Valley; Pesan and Pesosin streams",
+   "rivers": [
+    "Great Zap River",
+    "Pesan stream",
+    "Pesosin stream"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand quarries",
+    "Water pollution",
+    "Biodiversity",
+    "Military",
+    "Displacement"
+   ],
+   "summary": "JINHA reports from Hakkari that sand quarries and mines in the Zap Valley, along one of the region's fastest-flowing rivers, are polluting the water and threatening the valley's endemic plants and birds. The agency says the quarries are protected by the military and that villagers now use the polluted water less, while agriculture and animal husbandry are declining. A member of the Ecology Association told the agency that dozens of sand quarries have been built along the Pesan and Pesosin streams, that some of the material is used by the military to build outposts, and that further quarries could depopulate the region as residents are forced to buy drinking water or leave.",
+   "hasLocalSummary": false,
+   "limitations": "Feature from a women's news agency based on an activist's statements; no official data on licences or volumes are given. The Great Zap drains to the Tigris, hence the basin tag.",
+   "url": "https://jinhaagency.com/en/ecology/ecological-plunder-in-zap-valley-endangers-all-living-creatures-33648",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "dozens of sand quarries have been built along the Pesan and Pesosin streams"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1744,9 +1845,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "JINHA",
+   "url": "https://jinhaagency.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-9",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-8",
    "date": "2026-12-11",

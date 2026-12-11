@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "watch": "slovakia",
  "records": [
   {
@@ -416,6 +416,58 @@
     "asi 5-tisíc kubíkov stavebného materiálu, čo je 500 tatroviek"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "SVK-010",
+   "title": "„Plán využívania ložiska povrchovým spôsobom na ložisku nevyhradeného nerastu Orkucany, parcela p. č. C KN 778/1“ – záväzné stanovisko",
+   "titleEn": "Prešov water authority finds no exemption needed for gravel-sand extraction in the Torysa floodplain at Orkucany",
+   "publisher": "District Office Prešov, Department of Environmental Care",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-06-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27.06.2024",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Prešov Region"
+   ],
+   "location": "Orkucany, Sabinov",
+   "rivers": [
+    "Torysa"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "gravel-sand extraction",
+    "water permit",
+    "groundwater",
+    "floodplain",
+    "Water Framework Directive"
+   ],
+   "summary": "The state water authority at the District Office in Prešov issued a binding opinion on a company's plan to extract gravel-sand by surface mining at Orkucany, south-east of Sabinov. Citing the Water Research Institute, it concluded the work would not prevent environmental objectives under the water act from being met, so no exemption was needed. The deposit lies in the inundation area of the Torysa and at least 250 m from the river; groundwater is linked to the river's level. The project covers 4 000 m2 in 2023-2024, with a total of 28 000 m3 (50 400 tonnes), partly below the water table. Extraction is to proceed without connecting the pit to the Torysa, leaving a new body of standing water.",
+   "hasLocalSummary": false,
+   "limitations": "Binding opinion under the water act, not the mining permit itself; it reports the applicant's project figures. English headline and summary are machine-assisted translations.",
+   "url": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_presov/odbor_starostlivosti_o_zivotne_prostredie/statna_vodna_sprava/16/2024/OSZP2_2024_10187_6_BM.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "od útvaru najbližšej povrchovej vody SKH0016 Torysa vzdialené minimálne 250 m",
+    "Dobývanie v dotknutom území je naprojektované v období rokov 2023-2024 na ploche 4 000,0 m2",
+    "celkový objem ťažby za projektované obdobie 28 000 m3 (50 400 ton)",
+    "Záujmové územie sa nachádza v inundačnom území Torysy."
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -498,9 +550,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "District Office Prešov, Department of Environmental Care",
+   "url": "https://www.minv.sk/",
+   "kind": "Official",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-4",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

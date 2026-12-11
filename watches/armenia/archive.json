@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "armenia",
  "records": [
   {
@@ -1514,6 +1514,57 @@
     "որից առայժմ վերականգնվել է 78.481.689 ՀՀ դրամ գումարը"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "ARM-033",
+   "title": "Ավազակույտերով է ծածկված նաև Ռանչպարի շրջակա վարելահողերի մի մասը. Կադաստրի կոմիտե",
+   "titleEn": "Cadastre Committee: part of the farmland around Ranchpar is also covered with sand heaps",
+   "publisher": "Hetq",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-03-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2019-03-21 12:23:00",
+   "studyPeriod": "Not specified",
+   "language": "Armenian",
+   "countries": [
+    "Armenia"
+   ],
+   "basins": [
+    "am-rivers"
+   ],
+   "counties": [
+    "Ararat"
+   ],
+   "location": "Ranchpar community",
+   "rivers": [
+    "Araks River",
+    "Sev Jur River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand pits",
+    "Farmland loss",
+    "Land-use change",
+    "Cadastre"
+   ],
+   "summary": "Armenia's Real Estate Cadastre Committee reported on the land-registry situation of sand pits in Ranchpar, Ararat province, after the prime minister criticised the reckless exploitation of sand mines during a visit to the village. According to the committee, a 2011 government decision moved 9.36 hectares of Ranchpar farmland to industrial and subsoil use for sand extraction, and part of it was leased to a company for 25 years. The plots lie between the Sev Jur and Araks rivers, outside the first line of barbed wire. A 2018 satellite image shows that part of that land and most of the privately owned arable land to the north, toward the Sev Jur, is covered with sand heaps.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a summary of a Cadastre Committee report; it does not measure extraction volumes or say whether the sand heaps result from licensed or unlicensed work. English headline and summary are machine-assisted translations.",
+   "url": "https://hetq.am/hy/article/102018",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Ռանչպար համայնքի գյուղատնտեսական հողերից 9.36 հեկտարը",
+    "3.42 հեկտարը 25 տարի ժամկետով վարձակալելու պայմանագիր",
+    "2011 թ. օգոստոսին կառավարության որոշմամբ Արարատի մարզի",
+    "համաձայն 2018 թ. արված արբանյակային լուսանկարի"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -1649,6 +1700,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-6",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "fiji",
  "records": [
   {
@@ -1358,6 +1358,100 @@
     "families in the landowning unit received $700 each last month"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "FJI-030",
+   "title": "Concerns raised over impact of gravel extraction in Navua River",
+   "titleEn": "Concerns raised over impact of gravel extraction in Navua River",
+   "publisher": "FBC News",
+   "authors": "Praneeta Prakash",
+   "category": "News",
+   "date": "2023-12-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: December 17, 2023 6:16 pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Fiji"
+   ],
+   "basins": [
+    "fj-rivers"
+   ],
+   "counties": [
+    "Central Division"
+   ],
+   "location": "Navua",
+   "rivers": [
+    "Navua River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "River gravel extraction",
+    "Water pollution",
+    "Environmental impact assessment",
+    "River transport",
+    "Community concern"
+   ],
+   "summary": "Climate activist Reverend James Bhagwan, of the Suva SUPers group, urged Fiji's environment ministry to tighten environmental impact assessment rules after visiting gravel extraction sites on the Navua River. He said excavators in poor condition were working directly in the water, deepening the river in places and making it shallower in others, altering its shape and flow, and leaking oil and lubricants downstream; community members supplied footage of the machines. The director of Navua River Tubing said the river is the transport route for 12 villages and that extraction threatens this cheap option. FBC said it had asked the lands and waterways ministers to respond.",
+   "hasLocalSummary": false,
+   "limitations": "Claims come from an activist and a tourism operator; the page carries no response from the ministries, extraction volumes or the names of the operators.",
+   "url": "https://www.fbcnews.com.fj/news/concerns-raised-over-impact-of-gravel-extraction-in-navua-river/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "the Navua River plays a crucial role in providing a means of transportation for 12 villages"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "FJI-031",
+   "title": "Licence for mining, rock extraction",
+   "titleEn": "Licence for mining, rock extraction",
+   "publisher": "The Fiji Times",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-10-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: October 15, 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Fiji"
+   ],
+   "basins": [
+    "fj-rivers"
+   ],
+   "counties": [],
+   "location": "National (workshop in Suva)",
+   "rivers": [
+    "Fiji rivers"
+   ],
+   "materials": [
+    "Gravel",
+    "Rock"
+   ],
+   "topics": [
+    "Licensing",
+    "Agency overlap",
+    "iTaukei Land Trust Board",
+    "Road construction demand"
+   ],
+   "summary": "Lands and Mineral Resources permanent secretary Malakai Finau said licences for mining and rock extraction should come from a single agency to speed approvals and avoid duplication. Speaking at a multi-agency workshop on development minerals that discussed licences issued to gravel extraction companies, he explained that because rock and gravel are classed as land, the iTaukei Land Trust Board licenses extraction on native land and the Department of Lands on state land, while the Mineral Resources Department monitors operations, leaving investors confused. Quarry firms had complained of long approval times, a concern raised by the Fiji Roads Authority over rock supply for roads. He said an average of 60 licences had been issued for river gravel and on-land gravel extraction.",
+   "hasLocalSummary": false,
+   "limitations": "Short report of an official's remarks; it does not separate river from land licences or name any river.",
+   "url": "https://www.fijitimes.com.fj/licence-for-mining-rock-extraction/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "An average of 60 licenses have been given for river gravel extraction and gravel on land extraction."
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -1433,6 +1527,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-5",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

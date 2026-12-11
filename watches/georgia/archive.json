@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "georgia",
  "records": [
   {
@@ -2361,6 +2361,104 @@
     "სასარგებლო წიაღისეულის უკანონოდ მოპოვების 4 ფაქტი გამოავლინეს"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GEO-048",
+   "title": "კვლევა | დიღმის ჭალები ეკოლოგიური კატასტროფის წინაშე - რა დაზიანდა ადამიანის ჩარევის შედეგად",
+   "titleEn": "Study: Digomi floodplain faces ecological disaster; what human interference has damaged",
+   "publisher": "Publika",
+   "authors": "Keti Goguadze",
+   "category": "News",
+   "date": "2021-03-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15:32, 21 მარტი, 2021",
+   "studyPeriod": "Not specified",
+   "language": "Georgian",
+   "countries": [
+    "Georgia"
+   ],
+   "basins": [
+    "ge-rivers"
+   ],
+   "counties": [
+    "Tbilisi"
+   ],
+   "location": "Digomi floodplain, near the Olympic Village",
+   "rivers": [
+    "Mtkvari (Kura) River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Crushed stone"
+   ],
+   "topics": [
+    "Floodplain forest",
+    "Open pits",
+    "Unpermitted quarrying",
+    "Urban planning"
+   ],
+   "summary": "Publika summarises a report by a local resident and an environmental researcher on the Digomi floodplain on the right bank of the Mtkvari in Tbilisi, an area of 190 hectares. Among the main threats it lists open-pit extraction, storage and processing: much of the riverside floodplain consists of pits left by mineral extraction and dumps of crushed stone, and sand and gravel stockpiles have buried a large part of the floodplain forest. The pits are 3 to 6 metres deep and cover up to 15 hectares. Residents say the quarrying was unpermitted; after their complaint to the environment ministry, the companies' activities were restricted and the city hall ordered buildings and equipment dismantled. The floodplain is zoned for recreation in Tbilisi's land-use master plan.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a report by a resident and a researcher; officials and companies are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://publika.ge/kvleva-dighmis-chalebi-ekologiuri-katastrofis-winashe-ra-dazianda-adamianis-charevis-shedegad/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "ჭალისა და მისი მიმდებარე ტერიტორიის სრული ფართობი 190 ჰექტარია",
+    "რომელთა სიღრმე 3-დან 6 მეტრამდეა და 15 ჰექტარამდე ფართობის ტერიტორიას მოიცავს"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "GEO-049",
+   "title": "მუხრანის საინიციატივო ჯგუფმა ქსანზე ქვიშა-ხრეშის მომპოვებელი კომპანიების წინააღმდეგ კამპანია წამოიწყო",
+   "titleEn": "Mukhrani initiative group launches campaign against companies extracting sand and gravel on the Ksani",
+   "publisher": "Publika",
+   "authors": "Publika",
+   "category": "News",
+   "date": "2023-09-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15:11, 16 სექტემბერი, 2023",
+   "studyPeriod": "Not specified",
+   "language": "Georgian",
+   "countries": [
+    "Georgia"
+   ],
+   "basins": [
+    "ge-rivers"
+   ],
+   "counties": [
+    "Mtskheta-Mtianeti"
+   ],
+   "location": "Mukhrani village",
+   "rivers": [
+    "Ksani River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Community protest",
+    "Truck traffic",
+    "Road safety",
+    "Quarries"
+   ],
+   "summary": "Residents of Mukhrani put up posters on their houses to protest against trucks carrying sand and gravel extracted from the Ksani River through the village. Several companies run quarries on the river, and drivers use the village's narrow asphalt central road instead of the dirt road set aside for them, Publika reports. A founder of the local initiative group said the trucks speed past the school, force pedestrians against fences, damage houses and the asphalt, and that one truck pushed a car into a ditch. The group says the roads department agreed about a year earlier to put up a sign banning trucks, but the Mtskheta police have not acted on the letter.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' account; the companies and police are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://publika.ge/mukhranis-sainiciativo-jgufma-qsanze-qvisha-khreshis-mompovebeli-kompaniebis-winaaghmdeg-kampania-wamoiwyo/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "მუხრანის საინიციატივო ჯგუფის დამფუძნებლის გვანცა კაკაურიძის განმარტებით, პრობლემაზე მუშაობა ერთი წლის წინ დაიწყეს"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2453,9 +2551,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Publika",
+   "url": "https://publika.ge/",
+   "kind": "News",
+   "languages": [
+    "Georgian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-8",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-7",
    "date": "2026-12-10",
