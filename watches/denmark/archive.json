@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "watch": "denmark",
  "records": [
   {
@@ -772,6 +772,106 @@
     "lander fisk fra Øresund til en salgsværdi af 43 mio. kroner"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "DNK-019",
+   "title": "Kystsikring af nordsjællandske boliger kan ødelægge østjysk havmiljø",
+   "titleEn": "Coastal protection for North Zealand homes could damage the east Jutland marine environment",
+   "publisher": "Sjællandske Dagbladet (Ritzau)",
+   "authors": "Mads Petersen",
+   "category": "News",
+   "date": "2026-09-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21. september 2026",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "dk-baltic"
+   ],
+   "counties": [
+    "Central Denmark Region"
+   ],
+   "location": "Seabed south-east of Samsø, Kattegat (east Jutland waters)",
+   "rivers": [
+    "Kattegat"
+   ],
+   "materials": [
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "Seabed extraction",
+    "Coastal protection",
+    "Fisheries",
+    "Municipal opposition"
+   ],
+   "summary": "Ritzau, citing TV 2 Østjylland and TV 2 Kosmopol, reports that the North Zealand coastal protection project of Halsnæs, Gribskov and Helsingør municipalities has applied to the Environmental Protection Agency to dredge 241 thousand cubic metres of gravel and stone from the seabed south-east of Samsø, one of the last areas near the island where fish stocks thrive. Samsø's mayor urged the environment minister to ban it, joined by an east Jutland marine cooperation of seven municipalities that spend millions restoring the sea, for instance with stone reefs. The agency received the application in 2025 and is expected to start processing it in 2027. The minister declined to comment on the case but voiced concern about extraction's effect on the seabed.",
+   "hasLocalSummary": false,
+   "limitations": "Secondary report relying on two regional broadcasters; the application was pending. English headline and summary are machine-assisted translations.",
+   "url": "https://dagbladet.sn.dk/article/6646217/sjaelland/politik/kystsikring-af-nordsjaellandske-boliger-kan-oedelaegge-oestjysk-havmiljoe",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "I alt 241.000 kubikmeter havbund i østjysk farvand",
+    "Aarhus, Odder, Samsø, Syddjurs, Norddjurs, Hedensted og Horsens",
+    "Kommunerne bruger millioner af kroner på at genoprette havmiljøet",
+    "den ansøgning, styrelsen modtog i 2025. Den forventes igangsat i 2027"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "DNK-020",
+   "title": "Sandsugning forbudt: Men hvad pokker er det egentlig?",
+   "titleEn": "Sand suction banned: but what on earth is it?",
+   "publisher": "TV 2 Kosmopol",
+   "authors": "Sofie Munk Gauger",
+   "category": "Context",
+   "date": "2018-11-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Indslag fra 14. november 2018",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "dk-baltic"
+   ],
+   "counties": [
+    "Capital Region of Denmark"
+   ],
+   "location": "Øresund, from the Øresund Bridge north to Gilleleje and Kullen",
+   "rivers": [
+    "Øresund"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Marine sand extraction",
+    "Ban",
+    "Marine protected area",
+    "Seabed damage"
+   ],
+   "summary": "TV 2 Kosmopol explains the Danish government's new order ending new licences for sand and gravel extraction in the Øresund, covering about 100 kilometres from the Øresund Bridge to Gilleleje and Kullen, which also becomes a protected marine area under the EU Marine Strategy Framework Directive. Citing the Environmental Protection Agency, it describes anchor suction, which leaves cone-shaped holes, and trailing suction, which cuts tracks about one and a half metres wide and up to 40 centimetres deep. Seabed sand is used for beach nourishment, concrete and land reclamation such as Nordhavn. A Danish Society for Nature Conservation biologist says the stop ends damage to seabed ecosystems where fish feed.",
+   "hasLocalSummary": false,
+   "limitations": "Explainer with no figures on extracted volumes. The date quote is the date of the embedded broadcast clip, which matches the article publication date in the page metadata (2018-11-14). English headline and summary are machine-assisted translations.",
+   "url": "https://www.tv2kosmopol.dk/sandsugning-i-oresund/sandsugning-forbudt-men-hvad-pokker-er-det-egentlig",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Det er en strækning på omkring 100 kilometer",
+    "en bredde på typisk 1,5 meter og en dybde på op til 40 centimeter"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -824,9 +924,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sjællandske Dagbladet (Ritzau)",
+   "url": "https://dagbladet.sn.dk/",
+   "kind": "News",
+   "languages": [
+    "Danish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TV 2 Kosmopol",
+   "url": "https://www.tv2kosmopol.dk/",
+   "kind": "Context",
+   "languages": [
+    "Danish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-3",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

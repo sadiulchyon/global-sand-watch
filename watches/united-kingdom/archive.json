@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "watch": "united-kingdom",
  "records": [
   {
@@ -1875,6 +1875,212 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "seabed"
+  },
+  {
+   "id": "GBR-042",
+   "title": "SEPA appeal over suspected illegal river works in South Lanarkshire",
+   "titleEn": "SEPA appeal over suspected illegal river works in South Lanarkshire",
+   "publisher": "Scottish Environment Protection Agency (SEPA)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-06-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date published: 27 June 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "uk-rivers"
+   ],
+   "counties": [
+    "Scotland"
+   ],
+   "location": "Lamington, South Lanarkshire",
+   "rivers": [
+    "River Clyde"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Enforcement",
+    "Fish spawning",
+    "Flood risk",
+    "Public appeal"
+   ],
+   "summary": "Scotland's environmental regulator appealed for information about two separate incidents of unauthorised river engineering on the River Clyde at Lamington in South Lanarkshire. The first, in late summer the year before, reportedly involved a large amount of gravel being extracted from the river; in April of that year further unauthorised work on gravel deposits is suspected near the same place. The works cover roughly 500 metres and could harm the river's ecology, including fish spawning, and cause flooding upstream and downstream. SEPA said field work found tyre tracks from large vehicles and that the work probably lasted weeks. Unauthorised engineering is an offence under the 2011 controlled activities regulations, with penalties of up to £40,000.",
+   "hasLocalSummary": false,
+   "limitations": "An appeal for information; no one had been identified and the volume of gravel removed is not stated. The page dates the first incident as 'last year' (2022) relative to publication.",
+   "url": "https://www.sepa.org.uk/news/2023/sepa-appeal-over-suspected-illegal-river-works-in-south-lanarkshire/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "The works span a distance of approximately 500 metres",
+    "work is suspected to have been carried out on gravel deposits in the Clyde without authorisation",
+    "This could include a penalty of up to £40,000",
+    "The Water Environment (Controlled Activities) (Scotland) Regulations 2011",
+    "The first happened in late summer last year"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "GBR-043",
+   "title": "EIA consent decision for marine aggregate dredging at Area 476, Nobel Banks, outer Bristol Channel",
+   "titleEn": "EIA consent decision for marine aggregate dredging at Area 476, Nobel Banks, outer Bristol Channel",
+   "publisher": "Natural Resources Wales, Marine Licensing Team",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2016-06-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date: 17 June 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Wales"
+   ],
+   "location": "Area 476, Nobel Banks, Outer Bristol Channel",
+   "rivers": [
+    "Bristol Channel"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Marine aggregates",
+    "Licensing",
+    "Environmental impact assessment",
+    "Monitoring"
+   ],
+   "summary": "Natural Resources Wales issued an environmental impact assessment consent decision on Llanelli Sand Dredging Ltd's application for a marine licence to keep extracting aggregates from Area 476 on the Nobel Banks in the outer Bristol Channel. The application sought a 15-year licence for a maximum of 7.5 million tonnes, up to 2 million tonnes a year and an average of 500,000 tonnes, using a trailer suction hopper dredger, with a 500-metre exclusion zone either side of a telecommunications cable and seabed monitoring in set years. After weighing the environmental statement and consultee comments, including on archaeology, the licensing team concluded impacts had been adequately assessed and that mitigation could allow the licence to be approved.",
+   "hasLocalSummary": false,
+   "limitations": "A regulator's consent decision; it records the applicant's proposed volumes, not actual extraction. Basin tag follows the assignment rule for marine dredging.",
+   "url": "https://naturalresources.wales/media/678627/eia-consent-decision-mmml1548-english.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "applying for a Marine Licence to continue to extract marine aggregates from Area 476",
+    "Maximum of 7.5 million tonnes",
+    "15 Year Licence",
+    "Maximum annual extraction of 2 million tonnes",
+    "Average annual rate of 500,000 tonnes",
+    "A 500m exclusion zone exsistes either side of the SOLAS telecommunication cable"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "GBR-044",
+   "title": "EIA consent decision for sand dredging at Bedwyn Sands in the Severn Estuary, which had continued without a marine licence",
+   "titleEn": "EIA consent decision for sand dredging at Bedwyn Sands in the Severn Estuary, which had continued without a marine licence",
+   "publisher": "Natural Resources Wales, Marine Licensing Team",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-04-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date: 18 April 2017",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Wales"
+   ],
+   "location": "Bedwyn Sands, Severn Estuary (straddling Welsh and English waters)",
+   "rivers": [
+    "Severn Estuary"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Estuary dredging",
+    "Licensing",
+    "Environmental impact assessment",
+    "Cross-border regulation"
+   ],
+   "summary": "Natural Resources Wales recorded its environmental impact assessment consent decision on Severn Sands Ltd's application to continue dredging sand from Bedwyn Sands in the Severn Estuary, an area crossing the English-Welsh border that also needs licences from the Marine Management Organisation and Monmouthshire County Council. The decision notes that dredging had been operating without a marine licence: the previous county council permission expired on 30 June 2015, and work was allowed to continue while the application was determined. The company sought a nine-year licence with dredging ending after seven, at up to 250,000 tonnes a year and 1,750,000 tonnes in total. After consultees raised points on seagrass and saltmarsh, the team found impacts adequately assessed and mitigable.",
+   "hasLocalSummary": false,
+   "limitations": "A regulator's consent decision based on the applicant's environmental statement; volumes are proposed maxima. Basin tag follows the assignment rule for marine dredging.",
+   "url": "https://cdn.cyfoethnaturiol.cymru/681585/eia-consent-decision-mmml1516.pdf?rmode=pad",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "expired on 30 June 2015",
+    "9 year Licence with dredging activities ceasing after 7",
+    "Maximum annual tonnage 250,000 across the whole Licence area",
+    "Proposed total to be extracted 1,750,000"
+   ],
+   "siteType": "estuary"
+  },
+  {
+   "id": "GBR-045",
+   "title": "EIA consent decision for marine sand extraction at North Middle Grounds, Areas 455/459, Bristol Channel",
+   "titleEn": "EIA consent decision for marine sand extraction at North Middle Grounds, Areas 455/459, Bristol Channel",
+   "publisher": "Natural Resources Wales, Marine Licensing Team",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2016-12-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date: 23 December 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Wales"
+   ],
+   "location": "Areas 455/459, North Middle Grounds, Bristol Channel",
+   "rivers": [
+    "Bristol Channel",
+    "Severn Estuary"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Marine aggregates",
+    "Licensing",
+    "Cumulative impacts",
+    "Environmental impact assessment"
+   ],
+   "summary": "Natural Resources Wales gave an environmental impact assessment consent decision on Severn Sands (Holding) Ltd's application to continue extracting marine sand from Areas 455 and 459 at North Middle Grounds in the Bristol Channel. The company sought a seven-year licence for up to 250,000 tonnes a year and 1,750,000 tonnes in total, by trailer suction hopper dredger, with exclusion zones including around a wreck. Natural England asked that cumulative effects include the proposed Culver Sands Area 526, whose 2 million tonnes a year would exceed the annual extraction limit in the Welsh interim marine aggregates policy. The applicant argued combined extraction was highly unlikely to significantly affect physical processes, and the licensing team found impacts adequately assessed.",
+   "hasLocalSummary": false,
+   "limitations": "A regulator's consent decision; volumes are proposed maxima and the cumulative-impact conclusion is the applicant's. Basin tag follows the assignment rule for marine dredging.",
+   "url": "https://cdn.cyfoethnaturiol.cymru/680306/eia-consent-decision-mmml1605.pdf?rmode=pad",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Maximum annual tonnage 250,000",
+    "7 Year Licence",
+    "Proposed total amount to be extracted 1,750,000",
+    "the annual tonnage for the site will be 2 million tonnes surpassing the annual aggregate extraction limit set by the IMADP",
+    "Area 526 Culver Sands is currently being scoped"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -2057,9 +2263,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Scottish Environment Protection Agency (SEPA)",
+   "url": "https://www.sepa.org.uk/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Natural Resources Wales, Marine Licensing Team",
+   "url": "https://naturalresources.wales/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-3",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 4,
+   "note": "4 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

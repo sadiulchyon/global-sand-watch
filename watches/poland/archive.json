@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "watch": "poland",
  "records": [
   {
@@ -677,6 +677,108 @@
     "kolejne 10 metrów sześciennych kamieni już rozładowanych na posesji"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "POL-015",
+   "title": "Plaża w Kuźnicy dwa razy szersza. Zakończono prace przy przystani",
+   "titleEn": "Kuźnica beach twice as wide after sand from the harbour fairway is spread on it",
+   "publisher": "RMF24",
+   "authors": "Stanisław Pawłowski",
+   "category": "News",
+   "date": "2025-11-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Wtorek, 18 listopada 2025 (12:41)",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "pl-other"
+   ],
+   "counties": [
+    "Pomeranian"
+   ],
+   "location": "Kuźnica, Hel Peninsula (Puck Bay side); Władysławowo; Hel headland",
+   "rivers": [
+    "Puck Bay",
+    "Baltic Sea coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "dredged sand reuse",
+    "coastal protection",
+    "Hel Peninsula"
+   ],
+   "summary": "The Maritime Office in Gdynia said sand dredged from the fairway to the small harbour at Kuźnica on the Hel Peninsula was spread along about 350 metres of the Puck Bay shore, doubling the beach to around 40 metres wide. The contract signed in September covered removal of about 15 thousand cubic metres of material in 2025. The office's spokesperson said similar work would follow at Władysławowo, where a stretch of about 1 kilometre would be widened, and on the seaward side at Kuźnica and on the Hel headland, using about 70 thousand and 15 thousand cubic metres of sand from the port of Władysławowo. The office says Ustka and the Hel Peninsula are most exposed to storm losses.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the Maritime Office spokesperson; the sand comes from maintenance dredging of harbour fairways and is reused as beach fill rather than sold. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rmf24.pl/regiony/trojmiasto/news-plaza-w-kuznicy-dwa-razy-szersza-zakonczono-prace-przy-przys,nId,8041622",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "piasek wydobyty z toru wodnego przystani został rozsypano na odcinku około 350 metrów",
+    "Ma teraz około 40 metrów szerokości",
+    "wydobycie około 15 tysięcy metrów sześciennych urobku w 2025 roku",
+    "plaża na odcinku około 1 kilometra zostanie poszerzona do 80 metrów",
+    "planuje się wykorzystanie około 70 tysięcy metrów sześciennych piasku, a na Cyplu Helskim - około 15 tysięcy"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "POL-016",
+   "title": "Plażę w Gdyni, w Orłowie, zabrał Bałtyk. Zaczęły się prace nad jej odbudowaniem",
+   "titleEn": "Gdynia: Orłowo beach, taken by the Baltic, to be rebuilt with sand dredged from the seabed",
+   "publisher": "TVN24 (TVN Pomorze/PAP)",
+   "authors": "eŁKa/rzw",
+   "category": "News",
+   "date": "2022-06-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 6.06.2022, 16:17",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "pl-other"
+   ],
+   "counties": [
+    "Pomeranian"
+   ],
+   "location": "Orłowo beach, Gdynia; dredging of the fairway at Gdańsk Northern Port",
+   "rivers": [
+    "Baltic Sea coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "seabed sand",
+    "fairway dredging",
+    "coastal erosion"
+   ],
+   "summary": "The Maritime Office in Gdynia began rebuilding Orłowo beach, which winter storms had largely washed away. A dredger was to pump sand ashore through a pipe along a stretch of about a kilometre up to the Orłowo pier. The sand comes from the bed of the Baltic, from dredging of the approach fairway at Gdańsk's Northern Port, which the office said would yield more than 2 million cubic metres of material suitable for building into the shore. According to the office, 250 thousand cubic metres were to go to Orłowo, at a cost of about 4,5 million zlotys, as part of the port deepening project. Underwater sills costing 15-20 million zlotys were planned for later.",
+   "hasLocalSummary": false,
+   "limitations": "Based on statements by the Maritime Office spokesperson; the sand is a by-product of navigation dredging reused as beach fill, not commercial aggregate. English headline and summary are machine-assisted translations.",
+   "url": "https://tvn24.pl/trojmiasto/gdynia-plaza-w-orlowie-bedzie-poszerzona-st5740245",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "będziemy mieli do dyspozycji ponad 2 miliony metrów sześciennych urobku",
+    "Na plażę w Orłowie ma trafić z tego 250 tysięcy metrów sześciennych piasku",
+    "Prace refulacyjne będą kosztowały ok. 4,5 mln zł",
+    "Warte około 15-20 milionów złotych prace planowane są na lata 2023-2024"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -789,9 +891,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RMF24",
+   "url": "https://www.rmf24.pl/",
+   "kind": "News",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TVN24 (TVN Pomorze/PAP)",
+   "url": "https://tvn24.pl/",
+   "kind": "News",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-4",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

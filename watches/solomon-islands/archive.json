@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "watch": "solomon-islands",
  "records": [
   {
@@ -145,6 +145,50 @@
     "The calamitous flash-flood of April 2014 was blamed on logging activities"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "SLB-004",
+   "title": "Solomons MP warns about sensitivity in land deals",
+   "titleEn": "Solomons MP warns about sensitivity in land deals",
+   "publisher": "RNZ Pacific",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2005-04-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 April 2005, 2:23pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Solomon Islands"
+   ],
+   "basins": [
+    "sb-coast"
+   ],
+   "counties": [
+    "Guadalcanal"
+   ],
+   "location": "Poha river basin, northwest Guadalcanal",
+   "rivers": [
+    "Poha River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Customary land",
+    "Gravel extraction agreement revoked",
+    "Landowner consultation"
+   ],
+   "summary": "Elders of northwest Guadalcanal revoked an agreement that had given a company rights to extract gravel and earth from the Poha river basin. Following the decision, a member of parliament and paramount chief warned companies not to strike land deals on Guadalcanal without first consulting all tribal landowning groups, saying land is a very sensitive issue on the island and that involving every landowning party would avoid future disputes. The same bulletin also reports on the reopening of an oil palm project on Guadalcanal.",
+   "hasLocalSummary": false,
+   "limitations": "Brief radio bulletin item; it does not say why the agreement was revoked, how much gravel had been taken, or whether extraction had begun.",
+   "url": "https://www.rnz.co.nz/news/pacific/154672/solomons-mp-warns-about-sensitivity-in-land-deals",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -157,9 +201,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RNZ Pacific",
+   "url": "https://www.rnz.co.nz/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-2",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-1",
    "date": "2026-12-09",

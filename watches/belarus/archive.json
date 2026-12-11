@@ -1,0 +1,78 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-11",
+ "watch": "belarus",
+ "records": [
+  {
+   "id": "BLR-001",
+   "title": "Генералы песчаных карьеров",
+   "titleEn": "Generals of the sand pits: illegal sand digging spreads on the outskirts of Brest",
+   "publisher": "SB. Belarus Segodnya",
+   "authors": "Александр Митюков",
+   "category": "News",
+   "date": "2016-11-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20:32, 21 ноября 2016",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Belarus"
+   ],
+   "basins": [
+    "by-rivers"
+   ],
+   "counties": [
+    "Brest"
+   ],
+   "location": "Former Krasny Dvor tract on the outskirts of Brest, along the Mukhavets River",
+   "rivers": [
+    "Mukhavets"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand digging",
+    "water protection zone",
+    "fines",
+    "losses to legal suppliers"
+   ],
+   "summary": "The Belarusian state daily reports that a construction boom in Brest has fuelled illegal digging and sale of sand, concentrated in the former Krasny Dvor tract, which stretches for a couple of dozen kilometres along the Mukhavets River. According to wildlife inspectors, diggers recently moved into the river's water protection zone, and their owners were fined for breaching its regime before they had removed sand. Officials say diggers work at any hour, post lookouts and are rarely caught; one caught last year was fined only 90 roubles. The director of Brest river port, the largest legal supplier, said sales of sand to the public fell from 4 300 tonnes the previous year to 1 600 this year, losses he attributes partly to illegal sellers.",
+   "hasLocalSummary": false,
+   "limitations": "Feature based on inspectors' and the river port director's statements; most digging described is on land near the river, and the port's loss estimate is his own assumption. English headline and summary are machine-assisted translations.",
+   "url": "https://www.sb.by/articles/generaly-peschanykh-karerov.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Наказали по минимуму, дав 90 рублей штрафа",
+    "В прошлом году населению мы продали 4.300 тонн песка",
+    "В этом году только 1.600",
+    "пару десятков километров вдоль реки Мухавец"
+   ],
+   "siteType": "floodplain"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SB. Belarus Segodnya",
+   "url": "https://www.sb.by/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-11-1",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

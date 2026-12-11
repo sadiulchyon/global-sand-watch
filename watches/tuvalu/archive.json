@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "watch": "tuvalu",
  "records": [
   {
@@ -94,6 +94,55 @@
     "were created by the United States military which used the coral to build an airfield on the atoll in the 1940s"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "TUV-003",
+   "title": "Funafuti borrow pit remediation",
+   "titleEn": "Funafuti borrow pit remediation",
+   "publisher": "Hall Pacific",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2020-06-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date June 22, 2020",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Tuvalu"
+   ],
+   "basins": [
+    "tv-coast"
+   ],
+   "counties": [
+    "Funafuti"
+   ],
+   "location": "Funafuti atoll",
+   "rivers": [
+    "Funafuti lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Lagoon dredging for fill",
+    "Borrow pits",
+    "Land reclamation",
+    "Sanitation"
+   ],
+   "summary": "The dredging contractor describes its 2015 project, for the Government of Tuvalu and New Zealand's foreign ministry, to dredge more than 365,000 cubic metres of sand from a lagoon on Funafuti and use it to fill borrow pits dug during the Second World War to build an airstrip. The pits had collected rubbish and human and pig waste that seeped into the lagoon, harming corals. The company says filling them increased usable land in the area by eight percent; the works ran from January to November 2015 and also included a sandbag wall to repair a breach in the atoll.",
+   "hasLocalSummary": false,
+   "limitations": "A contractor's own project page; it gives no information on environmental effects of the lagoon dredging itself. The date is the page's posting date, years after the work.",
+   "url": "https://hallpacific.com.fj/project/funafuti-borrow-pit-remediation/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Hall was engaged in 2015 to dredge more than 365,000m3 of sand from a local lagoon to fill the pits",
+    "increased the useable land space in the area by eight percent",
+    "Duration January 2015 - November 2015"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -106,9 +155,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Hall Pacific",
+   "url": "https://hallpacific.com.fj/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-2",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

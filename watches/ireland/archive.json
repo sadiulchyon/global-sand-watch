@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "watch": "ireland",
  "records": [
   {
@@ -98,6 +98,55 @@
     "Section 173 of the Fisheries (Consolidation) Act 1959"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "IRL-003",
+   "title": "Inland Fisheries Ireland granted leave to challenge District Court over Co Kerry spawn case",
+   "titleEn": "Inland Fisheries Ireland granted leave to challenge District Court over Co Kerry spawn case",
+   "publisher": "BreakingNews.ie",
+   "authors": "High Court Reporter",
+   "category": "News",
+   "date": "2025-11-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05/11/2025 - 19:58",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ireland"
+   ],
+   "basins": [
+    "ie-rivers"
+   ],
+   "counties": [
+    "County Kerry"
+   ],
+   "location": "Whitefield, Beaufort, Killarney",
+   "rivers": [
+    "River Gaddagh"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Court case",
+    "Illegal extraction",
+    "Spawning grounds",
+    "Enforcement",
+    "Judicial review"
+   ],
+   "summary": "The High Court gave Inland Fisheries Ireland permission to seek judicial review of a Killarney District Court decision that ended its prosecution of three men. The agency alleges they injured or disturbed spawning grounds and spawn while removing gravel from the bed of the River Gaddagh near Beaufort in Kerry. In May 2025 the District Court judge made no order and awarded costs against the agency, finding the summonses had not been properly applied for by an authorised person. IFI's counsel argued the summonses were valid and described the alleged offence, which can carry a custodial sentence, as relatively serious. The matter was adjourned to December.",
+   "hasLocalSummary": false,
+   "limitations": "The allegations against the three men are unproven; the case concerns a procedural point on summonses. The report does not state how much gravel was removed or for what use.",
+   "url": "https://www.breakingnews.ie/ireland/inland-fisheries-ireland-granted-leave-to-challenge-district-court-over-co-kerry-spawn-case-1826646.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "to quash the May 2025 decision from Killarney District Court Judge David Waters",
+    "prosecution of three men alleged to have"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -120,9 +169,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "BreakingNews.ie",
+   "url": "https://www.breakingnews.ie/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-3",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

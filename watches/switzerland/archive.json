@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "switzerland",
  "records": [
   {
@@ -364,6 +364,59 @@
     "Le curage du fleuve par la gravière de Noës fut considérablement diminué dès 2021"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CHE-009",
+   "title": "Sediments in Lake Geneva reflect the 2008 financial crisis",
+   "titleEn": "Sediments in Lake Geneva reflect the 2008 financial crisis",
+   "publisher": "University of Bern, Institute of Geological Sciences",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2019-07-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2.7.2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Switzerland"
+   ],
+   "basins": [
+    "rhone"
+   ],
+   "counties": [
+    "Valais"
+   ],
+   "location": "Rhône Valley, Valais, and Lake Geneva",
+   "rivers": [
+    "Rhône",
+    "Lake Geneva"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Sediment budget",
+    "River extraction",
+    "Construction demand",
+    "Research"
+   ],
+   "summary": "A University of Bern media release on a Swiss National Science Foundation study of sediment in the Rhône Valley and Lake Geneva since the 1960s reports that sedimentation in the lake stopped falling in the 1980s and has since more than doubled, driven mostly by retreating glaciers despite more hydropower dams. The researchers also found a peak in sediment delivery after 2008, which they traced to the global financial crisis: as University of Lausanne geographer Stuart Lane explains, companies in Valais extract sand and gravel from the Rhône for concrete, and when they cut extraction during the construction slowdown, more sediment reached Lake Geneva.",
+   "hasLocalSummary": false,
+   "limitations": "A university press release summarising a peer-reviewed study (Scientific Reports); extraction is one of several drivers and no extraction volumes are given.",
+   "url": "https://www.geo.unibe.ch/about_us/media_and_pressreleases/media_release/190702_spuren_im_genfersee/index_eng.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "how sedimentation in Lake Geneva and the upstream Rhône Valley has evolved since the 1960s",
+    "a shift occurred in the 1980s",
+    "they have more than doubled since then",
+    "a peak in the sediment delivery since 2008",
+    "In Valais, companies extract sand and gravel from the Rhône River for building material such as concrete"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -426,9 +479,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "University of Bern, Institute of Geological Sciences",
+   "url": "https://www.geo.unibe.ch/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-4",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-3",
    "date": "2026-12-10",

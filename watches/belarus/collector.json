@@ -1,0 +1,44 @@
+{
+  "watch": "belarus",
+  "country": "Belarus",
+  "idPrefix": "BLR",
+  "label": "Belarus",
+  "basins": [
+    {
+      "id": "by-rivers",
+      "name": "Belarus: Dnieper, Neman and Pripyat basins"
+    }
+  ],
+  "counties": [
+    "Brest"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Mukhavets"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Belarus sand mining",
+    "illegal sand mining Belarus river",
+    "добыча песка река Беларусь",
+    "намыв песка Днепр"
+  ],
+  "historicalSearches": [
+    "Belarus sand mining river",
+    "добыча песка река Беларусь"
+  ],
+  "focusedSearches": [
+    "Belarus: Dnieper, Neman and Pripyat basins sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|добыча|намыв",
+  "scope": "Only include sources substantively about sand and gravel extraction in Belarus. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under by-rivers.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "by-rivers"
+}

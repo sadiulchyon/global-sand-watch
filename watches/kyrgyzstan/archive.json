@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "kyrgyzstan",
  "records": [
   {
@@ -1136,6 +1136,51 @@
     "The fine imposed amounted to 10,000 KGS."
    ],
    "siteType": "river"
+  },
+  {
+   "id": "KGZ-024",
+   "title": "Сапар Исаков запретил выдачу лицензий на пользование недрами в руслах рек",
+   "titleEn": "Prime Minister Sapar Isakov bans subsoil licences in riverbeds",
+   "publisher": "24.kg",
+   "authors": "Anastasia Mokrenko",
+   "category": "News",
+   "date": "2017-12-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19:39, 28 декабря 2017, Бишкек - 24.kg",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "kg-other"
+   ],
+   "counties": [],
+   "location": "National",
+   "rivers": [],
+   "materials": [
+    "Gravel",
+    "Crushed stone"
+   ],
+   "topics": [
+    "licensing",
+    "ban",
+    "government order",
+    "riverbeds"
+   ],
+   "summary": "24.kg reports, citing the government press office, that Prime Minister Sapar Isakov instructed state bodies to stop issuing licences for subsoil plots in riverbeds, on riverbanks and in other water bodies, and to take steps to withdraw licences already granted. He said crushed-stone extraction in riverbeds should not go ahead where it carries environmental, economic or national-security risks. The emergencies ministry and the state environmental and technical safety inspectorate were told to identify dangerous stretches of floodplains and riverbeds being worked by subsoil users and propose measures to the industry and subsoil committee. The press office said the aim was to prevent harm to the environment and public health and to avoid loss of life.",
+   "hasLocalSummary": false,
+   "limitations": "Reports a government instruction as announced by the press office; it does not show whether licences were in fact withdrawn or how the ban was enforced. National item, so the national basin tag is used. English headline and summary are machine-assisted translations.",
+   "url": "https://24.kg/article/72329",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "запретить выдачу лицензий и принять меры по отзыву ранее выданных лицензий на участки недр в руслах или на берегах рек",
+    "добыча щебня в руслах рек не должна осуществляться"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1221,6 +1266,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-8",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-7",
    "date": "2026-12-10",

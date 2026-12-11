@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "watch": "moldova",
  "records": [
   {
@@ -322,6 +322,113 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "MDA-008",
+   "title": "Decizie, Dosarul nr.1ra-1118/14, Curtea Supremă de Justiţie",
+   "titleEn": "Supreme Court upholds fine on company administrator who extracted sand and gravel while deepening the Dniester channel",
+   "publisher": "Supreme Court of Justice of Moldova",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-06-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 iunie 2014",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Moldova"
+   ],
+   "basins": [
+    "md-rivers"
+   ],
+   "counties": [
+    "Criuleni"
+   ],
+   "location": "Dniester fairway; defendant domiciled in Răculeşti, Criuleni district; first instance Dubăsari court",
+   "rivers": [
+    "Dniester"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "court ruling",
+    "unlicensed extraction",
+    "navigation works",
+    "environmental damage"
+   ],
+   "summary": "A decision of Moldova's Supreme Court of Justice describes a criminal case against the administrator of a river transport company that, around November 2010, deepened the Dniester fairway to ease navigation of chartered vessels without a state ecological review, licence or agreement from environmental bodies. According to the charge, 430 m3 of sand and gravel were removed and used for private purposes. Prosecutors put the total damage to the state, including harm to fish stocks, at 53297 lei. The Dubăsari court acquitted him in 2012, but the Chişinău Court of Appeal convicted him under the abuse-of-office article and imposed a fine of 250 conventional units. The Supreme Court declared the defence's appeal inadmissible.",
+   "hasLocalSummary": false,
+   "limitations": "Court decision on admissibility; the facts are as found by the appeal court and charged by prosecutors. The exact stretch of the river is not stated; district assigned from the court and the defendant's residence. English headline and summary are machine-assisted translations.",
+   "url": "https://jurisprudenta.csj.md/search_col_penal.php?id=2634",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "efectuat lucrări de adîncire a şenalului fluviului Nistru, extrăgînd 430 m3 de nisip-prundiş",
+    "aproximativ în luna noiembrie 2010, folosind situaţia de serviciu",
+    "cauzat statului un prejudiciu total în valoare de 53297 lei",
+    "Prin sentinţa Judecătoriei Dubăsari din 27 decembrie 2012",
+    "condamnat în baza art.335 alin.(1) Cod penal la amendă în mărime de 250 unităţi convenţionale"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MDA-009",
+   "title": "Cât ne costă corupția în extragerea resurselor naturale",
+   "titleEn": "What corruption in natural resource extraction costs Moldova",
+   "publisher": "Anticoruptie.md",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-07-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14 Jul 2020",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Moldova"
+   ],
+   "basins": [
+    "md-rivers"
+   ],
+   "counties": [
+    "Ungheni",
+    "Nisporeni"
+   ],
+   "location": "Prut River near Semeni village (Ungheni); Nisporeni",
+   "rivers": [
+    "Prut"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "corruption",
+    "unauthorised quarries",
+    "river sand extraction",
+    "state losses",
+    "weak enforcement"
+   ],
+   "summary": "Anticoruptie.md summarises a study on the costs of corruption in Moldova's extraction of natural resources. The authors say illegal extraction, often under the patronage of officials, is rarely investigated and fines are out of proportion to the damage. Unauthorised quarries rose from 237 identified in 2017 to 385 in 2018, covering 736 hectares, while only 23 criminal cases were under way. According to the study, extraction of sand and gravel from rivers has intensified: the geology agency found that the state-owned Ungheni river port illicitly removed 1 850 cubic metres of sand from the Prut near Semeni, with damage put at more than 369 thousand lei, and sand worth over a million lei was taken at Nisporeni over six years.",
+   "hasLocalSummary": false,
+   "limitations": "Summary of a study; the quarry figures cover all mineral extraction, not only river sand, and the years of the Prut and Nisporeni cases are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://anticoruptie.md/ro/post_show/stiri/cat-ne-costa-coruptia-in-extragerea-resurselor-naturale",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Dacă în anul 2017 au fost identificate 237 de cariere neautorizate",
+    "în anul 2018 numărul acestora a crescut până la 385 de cariere exploatate ilicit",
+    "de 736 de hectare",
+    "în prezent sunt pornite doar 23 de cauze penale",
+    "a extras ilicit 1.850 de metri cubi de nisip din râul Prut",
+    "prejudiciul calculat fiind de peste 369 de mii de lei"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -374,9 +481,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Supreme Court of Justice of Moldova",
+   "url": "https://jurisprudenta.csj.md/",
+   "kind": "Official",
+   "languages": [
+    "Romanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Anticoruptie.md",
+   "url": "https://anticoruptie.md/",
+   "kind": "News",
+   "languages": [
+    "Romanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-3",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

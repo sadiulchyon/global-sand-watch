@@ -2274,6 +2274,7 @@
       "defaultBasin": "ua-rivers",
       "languages": [
         "English",
+        "Russian",
         "Ukrainian"
       ],
       "archiveUrl": null,
@@ -4269,6 +4270,81 @@
       "hosted": true,
       "archivePath": "watches/nicaragua/archive.json",
       "region": "Americas"
+    },
+    {
+      "id": "belarus",
+      "name": "Belarus",
+      "prefix": "BLR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Belarus"
+      ],
+      "basins": [
+        "by-rivers"
+      ],
+      "defaultBasin": "by-rivers",
+      "languages": [
+        "Russian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/belarus/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-11 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/belarus/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "finland",
+      "name": "Finland",
+      "prefix": "FIN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Finland"
+      ],
+      "basins": [
+        "fi-rivers"
+      ],
+      "defaultBasin": "fi-rivers",
+      "languages": [
+        "Finnish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/finland/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-11 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/finland/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "prefix": "ISL",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Iceland"
+      ],
+      "basins": [
+        "is-coast"
+      ],
+      "defaultBasin": "is-coast",
+      "languages": [
+        "Icelandic"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/iceland/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-11 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/iceland/archive.json",
+      "region": "Europe"
     },
     {
       "id": "literature",
@@ -7296,6 +7372,57 @@
         12.7
       ],
       "note": "Sand and gravel taken from rivers and beaches."
+    },
+    {
+      "id": "by-rivers",
+      "name": "Belarus: Dnieper, Neman and Pripyat basins",
+      "short": "Belarus",
+      "region": "Europe",
+      "countries": [
+        "Belarus"
+      ],
+      "covered": [
+        "Belarus"
+      ],
+      "pin": [
+        28.0,
+        53.7
+      ],
+      "note": "Sand and gravel dredged from the Dnieper, Sozh, Pripyat, Neman and other rivers and floodplains."
+    },
+    {
+      "id": "fi-rivers",
+      "name": "Finland: eskers, rivers, lakes and coast",
+      "short": "Finland",
+      "region": "Europe",
+      "countries": [
+        "Finland"
+      ],
+      "covered": [
+        "Finland"
+      ],
+      "pin": [
+        26.0,
+        63.0
+      ],
+      "note": "Sand and gravel taken from rivers, lake shores and the Baltic seabed; inland esker pits only where a river, lake or coast is named."
+    },
+    {
+      "id": "is-coast",
+      "name": "Iceland: rivers, glacial outwash and coast",
+      "short": "Iceland",
+      "region": "Europe",
+      "countries": [
+        "Iceland"
+      ],
+      "covered": [
+        "Iceland"
+      ],
+      "pin": [
+        -19.0,
+        64.9
+      ],
+      "note": "Gravel and sand taken from rivers, glacial outwash plains, beaches and the seabed."
     },
     {
       "id": "kh-coastal",

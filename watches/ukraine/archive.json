@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "ukraine",
  "records": [
   {
@@ -1971,6 +1971,105 @@
     "illegal sand mining, which caused losses of about 10 million hryvnias"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "UKR-042",
+   "title": "Large-scale scheme of sand extraction from the Danube caused 182 million in damages, case sent to court",
+   "titleEn": "Large-scale scheme of sand extraction from the Danube caused 182 million in damages, case sent to court",
+   "publisher": "UNN (Ukrainian News)",
+   "authors": "Antonina Tumanova",
+   "category": "News",
+   "date": "2026-04-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: April 15 2026, 12:11 PM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ukraine"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Odesa"
+   ],
+   "location": "Waters of the Ust-Dunaisk seaport, Danube delta, Odesa region",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal dredging",
+    "port terminal construction",
+    "prosecution",
+    "official complicity"
+   ],
+   "summary": "Environmental prosecutors in Odesa region sent to court a case over illegal extraction of sand from the bed of the Danube in the waters of the Ust-Dunaisk seaport. According to the Prosecutor General's Office, more than 18 thousand cubic metres of sand were taken without permits during 2023-2025 and used to cut the cost of building a private port terminal, causing over UAH 182 million in environmental damage. Investigators say the directors of two transport companies organised the scheme and that the mayor of a city in the region helped cover it up. Charges include illegal mineral extraction, unauthorised construction and document forgery; the state has also sued for demolition of the terminal.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations by prosecutors; the case had not been decided when reported. Earlier reports of the suspicion stage gave smaller volumes for an initial episode.",
+   "url": "https://unn.ua/en/news/large-scale-scheme-of-sand-extraction-from-the-danube-caused-182-million-in-damages-case-sent-to-court",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "over 18 thousand cubic meters of sand were extracted from the bottom of the Danube without permits",
+    "during 2023-2025, the activity continued systematically and caused over UAH 182 million in damages",
+    "the organizers of the scheme were the directors of two transport companies"
+   ],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "UKR-043",
+   "title": "Незаконно добыли из Десны 9 барж песка: подозрение получили три члена экипажа спецсудна",
+   "titleEn": "Nine barges of sand illegally dredged from the Desna: three crew members of a dredging vessel charged",
+   "publisher": "UNN (Ukrainian National News)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-08-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 августа 2024, 14:12",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Ukraine"
+   ],
+   "basins": [
+    "ua-rivers"
+   ],
+   "counties": [
+    "Kyiv"
+   ],
+   "location": "Desnianske-Verkhnie sand deposit; material taken to storage in Kyiv",
+   "rivers": [
+    "Desna"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dredging outside licence area",
+    "criminal suspicion",
+    "state losses",
+    "river sand"
+   ],
+   "summary": "Ukrainian police and prosecutors said three crew members of a dredging vessel were notified of suspicion of illegal mineral extraction by a group. A company holding a subsoil permit for the Desnianske-Verkhnie deposit had contracted a joint-stock company to dredge channel sand and load it onto barges, within fixed coordinates and depth limits. According to the police, the crew instead pumped more than 10 000 tonnes of sand from the Desna bed outside the permitted boundaries over two days and loaded it onto 9 barges bound for storage in Kyiv. Police put the losses to the state at more than 7,7 million hryvnias. The offence carries up to six years in prison.",
+   "hasLocalSummary": false,
+   "limitations": "Based on police and prosecutor statements at the suspicion stage; no court finding. The oblast where the deposit lies is not stated; Kyiv is assumed from the dateline and storage site. English headline and summary are machine-assisted translations.",
+   "url": "https://unn.ua/ru/news/nezakonno-dobili-iz-desni-9-barzh-peska-podozrenie-poluchili-tri-chlena-ekipazha-spetssudna",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "в течение двух дней намыли более 10 000 тонн песка со дна Десны вне разрешенных границ",
+    "загрузили на 9 барж для дальнейшего перемещения к месту хранения в Киеве",
+    "нанесли государству более 7,7 млн грн убытков",
+    "Санкция статьи предусматривает до шести лет лишения свободы"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2173,9 +2272,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "UNN (Ukrainian News)",
+   "url": "https://unn.ua/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "UNN (Ukrainian National News)",
+   "url": "https://unn.ua/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-6",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "watch": "romania",
  "records": [
   {
@@ -1780,6 +1780,153 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "mixed"
+  },
+  {
+   "id": "ROU-039",
+   "title": "Plaje extinse în Agigea și Eforie. Avertismentul unui biolog marin despre țărm: „Schimbările pot avea loc de pe o zi pe alta“",
+   "titleEn": "Beaches widened in Agigea and Eforie with sand brought from offshore: a marine biologist warns the seabed can change overnight",
+   "publisher": "Adevărul",
+   "authors": "Alina Mitran",
+   "category": "News",
+   "date": "2024-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicat: 24.02.2024 23:45",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Constanța"
+   ],
+   "location": "Agigea and Eforie beaches, Black Sea coast",
+   "rivers": [
+    "Black Sea coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "offshore sand",
+    "coastal erosion project",
+    "bathing safety"
+   ],
+   "summary": "Romania's coastal erosion reduction and beach widening project was due to hand over 23 more hectares of beach at Agigea and Eforie for the coming summer season. A marine biologist from the Constanța oceanographic society SEOPMM Oceanic-Club explained that the sand had to be brought from deeper offshore zones and piled on the shore in mounds until it spread and compacted, because otherwise the sea would quickly wash away the large quantities of sand dredged from offshore. He warned that the process creates temporary troughs, channels and submerged mounds near the shore that can shift from one day to the next, and urged bathers to respect the swimming-zone buoys.",
+   "hasLocalSummary": false,
+   "limitations": "The article does not give the volume of offshore sand, the extraction sites or the cost; the scientific explanation is one specialist's view. The Black Sea coast is filed under the national danube tag given in the assignment. English headline and summary are machine-assisted translations.",
+   "url": "https://adevarul.ro/stiri-locale/constanta/plaje-extinse-in-agigea-si-eforie-avertismentul-2342618.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "va îmbogăți litoralul românesc cu alte 23 hectare de plajă",
+    "cantitățile mari de nisip aduse din larg cu eforturi semnificative"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "ROU-040",
+   "title": "Balastieră ilegală pe Crișul Negru, descoperită în Bihor. Operațiunea clandestină, demascată de un ONG",
+   "titleEn": "Illegal gravel pit found on the Crișul Negru in Bihor after an NGO tip-off",
+   "publisher": "Știrile ProTV",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-07-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Data publicării: 29-07-2025 | 08:51",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Bihor"
+   ],
+   "location": "Crișul Negru riverbed, Bihor county (protected area)",
+   "rivers": [
+    "Crișul Negru"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "illegal gravel pit",
+    "riverbank destruction",
+    "NGO monitoring",
+    "fines"
+   ],
+   "summary": "An illegal gravel operation was found on the Crișul Negru in Bihor county after an anti-poaching and pollution NGO alerted the authorities. Environmental Guard commissioners and staff of the Crișuri basin administration, who called the police, found excavators loading a truck; workers stopped and moved the machines off the bank. A spokesperson for the basin administration said at least five machines were working directly in the riverbed and about 100 metres of bank had been destroyed. An Environmental Guard lawyer said the excavation was around six metres deep and in a protected area, and that the case could go to criminal investigators. Basin administration fines start at 70.000 lei.",
+   "hasLocalSummary": false,
+   "limitations": "The report does not name the village or the operator, and sanctions had not yet been set; it may concern the same stretch as the 2024 Tăut case. English headline and summary are machine-assisted translations.",
+   "url": "https://stirileprotv.ro/stiri/actualitate/balastiera-ilegala-pe-crisul-negru-descoperita-in-bihor-operatiunea-clandestina-demascata-de-un-ong.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "cel puțin cinci utilaje acționau chiar în albia râului, pe 100 de metri malul efectiv a fost distrus",
+    "Adâncimea excavației era undeva de șase metri",
+    "Amenzile aplicate de Administrația Bazinală pornesc de la 70.000 de lei"
+   ],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "ROU-041",
+   "title": "Balastiera clandestină prinsă în mijlocul Crișului Negru s-a întors la lucru. Ce au constatat comisarii Gărzii de Mediu",
+   "titleEn": "Clandestine gravel pit caught in the middle of the Crișul Negru went back to work",
+   "publisher": "Știrile ProTV",
+   "authors": "Călin Ardelean",
+   "category": "News",
+   "date": "2024-10-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Data publicării: 02-10-2024 | 19:49",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Bihor"
+   ],
+   "location": "Crișul Negru riverbed at Tăut, Bihor county (protected area)",
+   "rivers": [
+    "Crișul Negru"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "illegal gravel pit",
+    "protected area",
+    "repeat offence",
+    "groundwater decline"
+   ],
+   "summary": "A few days after an illegal gravel operation was found in a protected area in the bed of the Crișul Negru in Bihor county, the site was reopened. A passer-by filmed machines at work two days after the official inspection and sent the images to the authorities. Environmental Guard commissioners returned and found that the works had advanced, although no equipment was present, and said no document authorised the excavations. The company had been fined 40.000 lei by Apele Române after the first check. An environmental activist said digging in the minor riverbed lowers the water table during a prolonged drought, leaving local wells dry. The commissioners again summoned the company owner to show documents for the Tăut site.",
+   "hasLocalSummary": false,
+   "limitations": "The effect on wells is an activist's claim; the volume extracted is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://stirileprotv.ro/divers/balastiera-clandestina-prinsa-in-mijlocul-crisului-negru-s-a-intors-la-lucru-ce-au-constatat-comisarii-garzii-de-mediu.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Firma care făcuse excavațiile a fost amendată atunci de Apele Române cu 40.000 de lei",
+    "Aceste imagini au fost surprinse la două zile după controlul făcut de autorități"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -1992,9 +2139,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Știrile ProTV",
+   "url": "https://stirileprotv.ro/",
+   "kind": "News",
+   "languages": [
+    "Romanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-5",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-4",
    "date": "2026-12-08",

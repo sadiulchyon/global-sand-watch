@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "watch": "serbia",
  "records": [
   {
@@ -1227,6 +1227,57 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "SRB-026",
+   "title": "Na Dunavu, Savi i Tisi 150 nelegalnih šljunkara",
+   "titleEn": "150 illegal gravel depots on the Danube, Sava and Tisa",
+   "publisher": "021.rs (Beta)",
+   "authors": "Beta",
+   "category": "News",
+   "date": "2018-05-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19.05.2018. 11:55",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [],
+   "location": "Banks of the Danube, Sava and Tisa (nationwide)",
+   "rivers": [
+    "Danube",
+    "Sava",
+    "Tisa"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal gravel depots",
+    "river aggregate trade",
+    "legislation",
+    "public revenue"
+   ],
+   "summary": "Serbia's construction and transport minister announced that amendments to the law on inland navigation and ports would for the first time regulate gravel depots that operate illegally on river banks and cause losses to the state budget. According to the agency report, the draft gives a six-year deadline for more than 150 illegal depots on the Danube, Sava and Tisa to move into official port areas. About four million tonnes of gravel and sand are transshipped each year, and the ministry expected port fees on this trade to bring in 600 thousand euros, with total fees and charges for this cargo reaching 2.2 million euros.",
+   "hasLocalSummary": false,
+   "limitations": "Ministerial announcement of a draft law; figures are government projections. The article does not describe individual sites or how much of the material is dredged from the rivers themselves. English headline and summary are machine-assisted translations.",
+   "url": "https://www.021.rs/info/srbija/188733/na-dunavu-savi-i-tisi-150-nelegalnih-sljunkara",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "predviđa rok od šest godina da se više od 150 nelegalnih šljunkara na obalama Dunava, Save i Tise",
+    "Pošto se godišnje pretovari blizu četiri miliona tona šljunka i peska",
+    "naplate lučke takse za pretovar te vrste bude 600.000 evra",
+    "naplate lučkih taksi i naknada samo za tu vrstu robe biće 2.200.000 evra"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1379,9 +1430,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "021.rs (Beta)",
+   "url": "https://www.021.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-5",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-4",
    "date": "2026-12-08",

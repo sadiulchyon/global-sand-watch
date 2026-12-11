@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "watch": "australia",
  "records": [
   {
@@ -696,6 +696,107 @@
     "legal costs of $34,056.87 and investigation costs of $1,952"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "AUS-015",
+   "title": "WA's far north 'blindsided' by Boskalis's marine sand proposal and lack of consultation",
+   "titleEn": "WA's far north 'blindsided' by Boskalis's marine sand proposal and lack of consultation",
+   "publisher": "ABC News",
+   "authors": "Jess Baker",
+   "category": "News",
+   "date": "2026-04-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted Mon 27 Apr 2026 at 12:53pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-other"
+   ],
+   "counties": [
+    "Western Australia"
+   ],
+   "location": "Cambridge Gulf, East Kimberley, near Kununurra and Wyndham",
+   "rivers": [
+    "Cambridge Gulf"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Marine sand mining",
+    "Sand export",
+    "Community opposition",
+    "Consultation",
+    "Environmental approval"
+   ],
+   "summary": "ABC Kimberley reports community opposition in Kununurra and Wyndham to a Boskalis Australia proposal to dredge marine sand from Cambridge Gulf for export to Asia. The company says up to 70 million cubic metres would be removed over 15 years from an operational area of about 100 square kilometres, with a vessel loading sand on 52 days a year and lowering the seabed by about 1 metre. A local fisher interviewed said residents felt blindsided and worried about the ecosystem. The company's manager said the operation would have no significant environmental impact, that tributaries replenish the sand, and admitted communication had been poor. The state EPA recommended approval subject to conditions; appeals are being assessed before a ministerial decision.",
+   "hasLocalSummary": false,
+   "limitations": "Proposal not yet decided; environmental claims are the company's and residents' views.",
+   "url": "https://www.abc.net.au/news/2026-04-27/community-concern-boskalis-cambridge-gulf-sand-plan/106583022",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "dredge 70 million cubic metres of sand from northern Western Australia for export to Asia",
+    "covers an area of about 100 square kilometres",
+    "for a total of 52 days a year",
+    "removed and exported over 15 years",
+    "the seabed within the 100-square-kilometre proposed operational area would be about 1 metre lower"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "AUS-016",
+   "title": "Stockton Dry Sand Extraction Project",
+   "titleEn": "Stockton Dry Sand Extraction Project (SSD-52984213)",
+   "publisher": "NSW Planning Portal, Department of Planning",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-08-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Determination Date 08/08/2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-southeast"
+   ],
+   "counties": [
+    "New South Wales"
+   ],
+   "location": "Stockton Sand Quarry, Fullerton Cove, Stockton Bight, Port Stephens",
+   "rivers": [
+    "Stockton Bight"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "State significant development",
+    "Dune sand quarrying",
+    "Planning approval",
+    "Community objections"
+   ],
+   "summary": "The New South Wales planning portal records a state significant development application to extract, process and transport up to 750,000 tonnes a year of sand from above the water table within the existing Stockton Sand Quarry at Fullerton Cove, on the Stockton Bight dune system in Port Stephens, for 10 years. The page lists the decision as approved, with a determination date of 8 August 2024. Three submissions are shown: comments from Port Stephens Council and objections from a local residents' association and a koala and environment network. Exhibition documents, agency advice, the determination and approved management plans are attached.",
+   "hasLocalSummary": false,
+   "limitations": "Planning register page; the environmental assessment and conditions are in attached documents not read here.",
+   "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/stockton-dry-sand-extraction-project",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "up to 750,000 tpa of sand from above the water table",
+    "for a period of 10 years",
+    "Showing 1 - 3 of 3 submissions"
+   ],
+   "siteType": "coastal dunes"
   }
  ],
  "sources": [
@@ -728,9 +829,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "NSW Planning Portal, Department of Planning",
+   "url": "https://www.planningportal.nsw.gov.au/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-4",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

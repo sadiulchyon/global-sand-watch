@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "watch": "kiribati",
  "records": [
   {
@@ -98,6 +98,58 @@
     "lagoon dredging can provide Tarawa with materials for at least the next 50 years at its current rate of usage"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "KIR-003",
+   "title": "Zoom - Protecting South Tarawa’s beaches from erosion",
+   "titleEn": "Protecting South Tarawa's beaches from erosion",
+   "publisher": "Pacific Community (SPC)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2016-11-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Tarawa 30 novembre 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kiribati"
+   ],
+   "basins": [
+    "ki-coast"
+   ],
+   "counties": [
+    "Gilbert Islands"
+   ],
+   "location": "South Tarawa",
+   "rivers": [
+    "South Tarawa beaches",
+    "Tarawa lagoon"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Beach erosion from mining",
+    "Lagoon aggregate",
+    "State-owned enterprise",
+    "EU funding"
+   ],
+   "summary": "The Pacific Community reports that years of taking sand and gravel from South Tarawa's beaches for construction have eroded parts of the coastline, and that the EU-funded Environmentally Safe Aggregates for Tarawa project, begun in 2007, now supplies aggregate dredged from the lagoon floor by a 40-metre barge. The EUR 5.2 million project was being handed to the state-owned company Te Atinimarawa, which had 29 staff and revenue of more than a million dollars in 2015. An environmental management plan is managed by the environment and fisheries ministries. The article notes that the country had no alternative to its beaches for building materials before the project.",
+   "hasLocalSummary": false,
+   "limitations": "Promotional article by a project partner; it gives no current figures on how much beach mining continues. The page is on the French-language section of the SPC site but the text is English.",
+   "url": "https://www.spc.int/fr/node/3181",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "The Environmentally Safe Aggregates for Tarawa (ESAT) project began in 2007 with funding from the EU.",
+    "a 40 metre steel barge, MV Tekimarawa, which extracts aggregate gravel from the lagoon floor",
+    "The EUR 5.2 million project is being implemented by the Kiribati Government",
+    "It now has 29 staff and a revenue in 2015 of more than a million dollars."
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -110,9 +162,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Pacific Community (SPC)",
+   "url": "https://www.spc.int/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-2",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

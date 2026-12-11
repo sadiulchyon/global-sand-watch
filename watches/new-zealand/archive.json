@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "new-zealand",
  "records": [
   {
@@ -1623,6 +1623,55 @@
     "It had applied to take another two million cubic metres of sand from the far shore between March 2023 to March 2043"
    ],
    "siteType": "nearshore seabed"
+  },
+  {
+   "id": "NZL-033",
+   "title": "Isaac Construction Limited",
+   "titleEn": "Isaac Construction Limited: consent to extract 700,000 cubic metres of gravel from the Waimakariri River",
+   "publisher": "Environment Canterbury",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-02-17",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Last updated: 17 Feb 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Canterbury"
+   ],
+   "location": "Lower Waimakariri River, about 10 to 14 km upstream of the coast",
+   "rivers": [
+    "Waimakariri River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Resource consent",
+    "Gravel extraction",
+    "Notified application",
+    "Hearing decision"
+   ],
+   "summary": "Environment Canterbury's consent notice describes an application by a construction company to extract 700,000 cubic metres of gravel from the bed of the Waimakariri River, between about 10.06 km and 14.08 km upstream of where the river meets the coastal marine area. Consent was also sought for temporary culverts with associated sediment discharge to water and for dust discharges from handling the gravel, for a duration of five years. The application was publicly notified, and the page states that a hearing commissioner's decision to grant the applications has been released, with the application, ecological report and decision documents available for download.",
+   "hasLocalSummary": false,
+   "limitations": "Council notice page; details of the decision and conditions are in the linked PDF, not read here.",
+   "url": "https://www.ecan.govt.nz/do-it-online/resource-consents/notifications-and-submissions/isaac-construction-limited",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "to extract 700,000 cubic metres of gravel from the bed of the Waimakariri River",
+    "between approximately 10.06km and 14.08km upstream of the confluence",
+    "A consent duration of five years has been sought"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -1675,9 +1724,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Environment Canterbury",
+   "url": "https://www.ecan.govt.nz/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-5",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

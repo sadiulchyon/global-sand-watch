@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "kazakhstan",
  "records": [
   {
@@ -1282,6 +1282,213 @@
     "выявили 30 случаев вообще самовольной добычи полезных ископаемых"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "KAZ-027",
+   "title": "Ущерб в полмиллиарда тенге нанесли государству нелегальные добытчики песка в Костанайской области",
+   "titleEn": "Illegal sand miners caused half a billion tenge of damage in Kostanay region",
+   "publisher": "Kazakhstanskaya Pravda",
+   "authors": "Valentina Marushchenko",
+   "category": "News",
+   "date": "2025-09-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 сентября 2025 г. 18:25",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "kz-other"
+   ],
+   "counties": [
+    "Kostanay"
+   ],
+   "location": "About 15 km from Kostanay city",
+   "rivers": [
+    "Tobol"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal mining",
+    "criminal case",
+    "prosecutors",
+    "supply gap",
+    "deposits"
+   ],
+   "summary": "Kazakhstanskaya Pravda reports that unlicensed operators used equipment to wash sand from the bed of the Tobol onto the bank and sell it, for 15 years, about 15 km from Kostanay; a criminal case for illegal business was opened in the summer. The regional environmental prosecutor said this was only one case and that much more illegal mining was suspected because official extraction runs in only four districts. Comparing cement sales with output, he said construction needs about 1 million cubic metres of sand a year while only 700 thousand are officially mined. Prosecutors asked the regional administration to open some of the 19 reserve sand deposits, and one has since opened in Auliekol district, the paper says.",
+   "hasLocalSummary": false,
+   "limitations": "Figures and suspicions are the prosecutor's; the supply-gap estimate is his own calculation. The half-billion damage figure appears only in the headline. Another record in the archive covers the later criminal case on the same Tobol site; this report adds the prosecutor's regional supply analysis. English headline and summary are machine-assisted translations.",
+   "url": "https://kazpravda.kz/n/ushcherb-v-polmilliarda-tenge-nanesli-gosudarstvu-nelegalnye-dobytchiki-peska-v-kostanayskoy-oblasti/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Незаконную деятельность нелегальные добытчики осуществляли на протяжении 15 лет в 15 км от областного центра",
+    "официальная добыча песка ведется лишь в четырех районах Костанайской области",
+    "требуется 1 млн кубов песка, а у нас официально в год добывают только 700 тыс. кубов",
+    "поставил вопрос об открытии месторождений песка, которые находятся в резерве. Их в регионе 19"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "KAZ-028",
+   "title": "Бадам превратили в карьер",
+   "titleEn": "The Badam river turned into a quarry",
+   "publisher": "Kazakhstanskaya Pravda",
+   "authors": "Lyubov Dobrota",
+   "category": "News",
+   "date": "2015-01-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 января 2015 г. 23:05",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Shymkent"
+   ],
+   "location": "From the bridge by the livestock market to Kokbulak, Abay district of Shymkent",
+   "rivers": [
+    "Badam",
+    "Arys"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal mining",
+    "riverbank erosion",
+    "fisheries",
+    "community protest",
+    "local government"
+   ],
+   "summary": "Kazakhstanskaya Pravda describes day-and-night extraction of sand and gravel along almost 17 km of the Badam riverbed, from a bridge near Shymkent's livestock market to the village of Kokbulak, with loaders and dump trucks working the shallow winter bed. The correspondent links rising demand to construction of the Western Europe-Western China transport corridor. The report says uncontrolled digging is shifting the channel and undercutting banks, bringing homes and outbuildings close to the edge, silting the bed and sending muddy water down into the Arys, and blocking fish migration. Kokbulak residents met officials of the Abay district administration, who said they knew of the problem and were taking measures, but residents saw no result.",
+   "hasLocalSummary": false,
+   "limitations": "A correspondent's report built on observation and residents' statements; no official data on volumes, permits or operators are given. The page shows a later update date as well as the original 2015 date. English headline and summary are machine-assisted translations.",
+   "url": "https://kazpravda.kz/n/badam-prevratili-v-karer/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "начиная от моста возле скотного рынка до населенного пункта Кокбулак, а это без малого 17 км"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "KAZ-029",
+   "title": "Генералы гравийных карьеров",
+   "titleEn": "Generals of the gravel quarries (investigation of a quarry in the Boralday riverbed)",
+   "publisher": "Kazakhstanskaya Pravda",
+   "authors": "Lyubov Dobrota",
+   "category": "Context",
+   "date": "2019-10-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 октября 2019 г. 8:11",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Turkistan"
+   ],
+   "location": "Kok-tobe village",
+   "rivers": [
+    "Boralday",
+    "Arys"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "investigation",
+    "riverbed quarry",
+    "water loss",
+    "fish spawning",
+    "intimidation of residents"
+   ],
+   "summary": "An investigative report in Kazakhstanskaya Pravda describes a quarry dug directly in the bed of the Boralday river beside Kok-tobe village, filmed by drone by the head of a private environmental foundation. The paper notes that the Water Code bans mineral extraction within water-protection strips. Residents said sand and gravel had been dug around the clock for about ten years, that wash water was dumped on the bank, and that the river now ran dry for about ten kilometres before reaching the Arys, blocking a spawning route for the endangered Turkestan barbel. A farmer said well water had dropped from 4-5 to 9-10 metres. A resident said the operating company had sued him and later withdrew; a cadastral map reportedly placed the licensed 17 hectares downstream of the actual digging.",
+   "hasLocalSummary": false,
+   "limitations": "Claims about illegality, water loss and the licence boundary come from residents and an environmental activist; the company's head disputed them in a letter quoted by the paper. The outcome of any official check is not reported in the part read. English headline and summary are machine-assisted translations.",
+   "url": "https://kazpravda.kz/n/generaly-graviynyh-karerov/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "в соответствии со статьей 125 Водного кодекса РК в пределах водоохранных полос добыча полезных ископаемых запрещена",
+    "Теперь воды Боралдая километров на десять не доходят до места слияния с рекой Арысь",
+    "Раньше она находилась на глубине 4–5 метров, а теперь надо 9–10 копать",
+    "а по карте выделенные для этого 17 гектаров расположены ниже по течению",
+    "Десять лет назад мирное течение жизни в ауле"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "KAZ-030",
+   "title": "Пылят, грохочут, загрязняют реки…",
+   "titleEn": "Dust, noise and polluted rivers: quarry conflicts in Almaty region",
+   "publisher": "Kazakhstanskaya Pravda",
+   "authors": "Aset Kalymov",
+   "category": "News",
+   "date": "2025-05-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 мая 2025 г. 2:30",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "kz-other"
+   ],
+   "counties": [
+    "Almaty"
+   ],
+   "location": "Enbekshikazakh and Zhambyl districts; dacha area near Baltabay village; Baiterek village",
+   "rivers": [
+    "Turgen"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand",
+    "Crushed stone"
+   ],
+   "topics": [
+    "quarry conflicts",
+    "water-protection zone",
+    "river pollution",
+    "community complaints",
+    "enforcement"
+   ],
+   "summary": "Kazakhstanskaya Pravda reports rising conflict between villagers and companies working sand, gravel and crushed-stone quarries in Almaty region, where Enbekshikazakh and Zhambyl districts have dozens of sand and gravel pits, not all of them legal. Residents of a dacha area near Baltabay told the paper that the Turgen river had been polluted by a gravel quarry set up inside its water-protection zone, and an activist said farmers who irrigate from the river had sent collective letters demanding its closure. In Baiterek, officials temporarily halted extraction at a large pit after a collective protest. The paper recalls an earlier fine of one point two million tenge on a construction company near Esik for dust and noise and says some gravel quarries were closed.",
+   "hasLocalSummary": false,
+   "limitations": "The Turgen pollution claim comes from residents and an activist, supported by their video; no official finding is reported. Several of the quarries discussed are dry-land pits; only the Turgen case is tied to a river. English headline and summary are machine-assisted translations.",
+   "url": "https://kazpravda.kz/n/pylyat-grohochut-zagryaznyayut-reki/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "здесь насчитываются десятки песчано-гравийных карьеров. Проблема в том, что далеко не все они легальны",
+    "река Тургень загрязнилась по причине устроенного прямо в водоохранной зоне гравийного карьера",
+    "Нарушителя – строительную компанию – подвергли штрафу в 1,2 млн тенге"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1414,9 +1621,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kazakhstanskaya Pravda",
+   "url": "https://kazpravda.kz/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-5",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 4,
+   "note": "4 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

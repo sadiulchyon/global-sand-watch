@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "turkey",
  "records": [
   {
@@ -1554,6 +1554,54 @@
     "1968 yılında yaşanan sel ve taşkın felaketinin ardından Doğancık köyünün yerleşim alanının değiştirildiği belirtildi"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TUR-032",
+   "title": "Korumadaki yüzlerce kum zambağı iş makineleriyle yolundu",
+   "titleEn": "Hundreds of protected sea daffodils torn up by machinery as sand is taken from a Samsun beach",
+   "publisher": "Diken",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-11-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13/11/2024 15:45",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Samsun"
+   ],
+   "location": "Karadeniz Sokak beach, Çiftlik neighbourhood, Tekkeköy",
+   "rivers": [
+    "Black Sea coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand theft",
+    "protected species",
+    "gendarmerie",
+    "coastal damage"
+   ],
+   "summary": "Diken, citing photographs from Anadolu Agency, reports that hundreds of protected sea daffodils (Pancratium maritimum) were torn up by heavy machinery on the coast of Tekkeköy in Samsun. Gendarmerie, police and provincial agriculture teams went to the beach after a tip-off that sea sand was being carried away in trucks from the Costal shore in Çiftlik neighbourhood and endemic plants damaged. Inspecting the beach at Karadeniz Sokak, they found that sand had been removed with a tracked excavator and that the protected lilies had been destroyed in the process. Police were searching for those responsible. The report notes that the fine for picking a single lily is 387 thousand 141 lira.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on an agency story; the volume of sand taken and who took it are not stated, and no outcome of the police search is given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diken.com.tr/koruma-altindaki-yuzlerce-kum-zambagi-is-makineleriyle-yolundu/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Sadece birinin koparılmasına 387 bin 141 lira para cezası kesiliyor",
+    "paletli iş makinesiyle bölgeden kum alındığını ve bu sırada korumadaki zambaklara zarar verildiğini tespit etti"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1699,6 +1747,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-8",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-7",
    "date": "2026-12-10",

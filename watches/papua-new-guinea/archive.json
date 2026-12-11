@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "watch": "papua-new-guinea",
  "records": [
   {
@@ -194,6 +194,56 @@
     "TWO groups involved in a fighting resulting in four deaths and destruction to properties"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PNG-005",
+   "title": "Flood destroys food gardens, homes, land",
+   "titleEn": "Flood destroys food gardens, homes, land",
+   "publisher": "The National",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-10-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: By The National October 19, 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "basins": [
+    "pg-rivers"
+   ],
+   "counties": [
+    "Jiwaka",
+    "Western Highlands"
+   ],
+   "location": "Banks of the Komun River, Jiwaka",
+   "rivers": [
+    "Komun River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "River gravel extraction",
+    "Flooding and erosion",
+    "Petition",
+    "Road construction",
+    "Loss of land"
+   ],
+   "summary": "Clans living on the banks of the Komun River in Jiwaka said recent flooding and erosion destroyed their food gardens, homes, coffee trees and land along a stretch of river that construction companies and the Works Department have used to extract gravel since 1958, mainly for the Highlands Highway and other roads. Members of four clans, through their association, presented two petitions to the Western Highlands and Jiwaka provincial governments. The Western Highlands administrator received the petition, promised to take it to the authorities concerned, and confirmed that the people had suffered from gravel mining since 1958, losing property and land worth millions of kina.",
+   "hasLocalSummary": false,
+   "limitations": "Short report; the losses and the link between gravel extraction and flooding are stated by the clans and the administrator, not measured. The petitions' demands are not detailed.",
+   "url": "https://www.thenational.com.pg/flood-destroys-food-gardens-homes-land/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "used by construction companies and the Works Department to extract gravel since 1958",
+    "members of the four clans through their Pimi Ropla Association, presented two petitions"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -209,6 +259,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-3",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-2",
    "date": "2026-12-10",

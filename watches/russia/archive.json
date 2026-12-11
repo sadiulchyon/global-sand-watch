@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "watch": "russia",
  "records": [
   {
@@ -1625,6 +1625,54 @@
     "ведется хищнический вывоз песка"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "RUS-034",
+   "title": "Уголовное дело возбудили в Дагестане по факту незаконной добычи песка на 52 млн рублей",
+   "titleEn": "Criminal case opened in Dagestan over illegal extraction of sand worth 52 million roubles from the Caspian shore",
+   "publisher": "MK v Dagestane (Moskovsky Komsomolets)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-08-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 04.08.2025 в 13:56",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Russia"
+   ],
+   "basins": [
+    "ru-european"
+   ],
+   "counties": [
+    "Dagestan"
+   ],
+   "location": "Caspian shore near the settlement of Belidzhi, Derbent district",
+   "rivers": [
+    "Caspian Sea coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal sand theft",
+    "criminal case",
+    "official complicity",
+    "sale of sea sand"
+   ],
+   "summary": "Dagestan's natural resources ministry and police found illegal extraction of sand on the Caspian Sea shore near the settlement of Belidzhi in the Derbent district. Officials put the preliminary damage at 52 million roubles. A criminal case for theft on an especially large scale was opened against unidentified officials of the Derbent district administration. According to investigators, these officials protected the plundering of the subsoil and profited personally from sales of sea sand worth more than 12 million roubles. The report does not say how much sand was removed or who carried out the digging.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on statements by the ministry, police and investigators at the start of a criminal case; no one has been charged by name and the damage figure is preliminary. English headline and summary are machine-assisted translations.",
+   "url": "https://mkala.mk.ru/incident/2025/08/04/ugolovnoe-delo-vozbudili-v-dagestane-po-faktu-nezakonnoy-dobychi-peska-na-52-mln-rubley.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "ущерб от незаконной добычи полезного ископаемого составил 52 млн рублей",
+    "получали личную выгоду от продажи морского песка на сумму свыше 12 млн рублей"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1757,9 +1805,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "MK v Dagestane (Moskovsky Komsomolets)",
+   "url": "https://mkala.mk.ru/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-4",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",
