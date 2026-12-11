@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "chad",
  "records": [
   {
@@ -440,6 +440,57 @@
     "Lancé en novembre 2022"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "TCD-010",
+   "title": "Tchad: Des jeunes diplômés réorientés vers la vente du sable pour assurer leur survie",
+   "titleEn": "Chad: young graduates turn to selling sand from the Chari to make a living",
+   "publisher": "NetAfrique.net",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-04-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le 6 avril, 2022 15:30",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Chad"
+   ],
+   "basins": [
+    "td-rivers"
+   ],
+   "counties": [
+    "N'Djamena"
+   ],
+   "location": "Hilé Bornon, 7th arrondissement, N'Djamena",
+   "rivers": [
+    "Chari River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "livelihoods",
+    "youth unemployment",
+    "artisanal sand extraction",
+    "sand prices"
+   ],
+   "summary": "The report profiles unemployed graduates in N'Djamena who dig and sell sand from the banks of the Chari River, notably at Hilé Bornon. A human resources graduate describes hauling sand from the river with handcarts, stockpiling it by the road and selling it in the neighbourhoods. He says he now owns eight handcarts that he rents to other young people, pays helpers 200 CFA francs per cart to bring sand up from the river, and delivers 15 to 20 cartloads a day, earning at least 25 000 CFA francs. The price of a cartload ranges from 1 250 to 2 000 CFA francs depending on the season, he says.",
+   "hasLocalSummary": false,
+   "limitations": "Feature built on the accounts of a few young sellers; earnings are self-reported and the original publisher of the piece is not stated on the page. No official data on extraction from the Chari are given. English headline and summary are machine-assisted translations.",
+   "url": "https://netafrique.net/tchad-des-jeunes-diplomes-reorientes-vers-la-vente-du-sable-pour-assurer-leur-survie/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "j’ai acquis huit portes-tout que je fais louer aux jeunes volontaires",
+    "sortir le sable du fleuve pour stocker au bord du goudron pour 200 FCFA le transport pour un porte-tout",
+    "il arrive à livrer entre 15 et 20 portes-tout de sable qui lui fait un minimum de 25 000 FCFA par jour",
+    "le prix monte jusqu’à 2 000 FCFA et des périodes où le prix du porte-tout est à 1 250 FCFA",
+    "dans le quartier Hilé Bornon, en face du centre culturel Don Bosco, dans le 7ème arrondissement"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -472,9 +523,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "NetAfrique.net",
+   "url": "https://netafrique.net/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

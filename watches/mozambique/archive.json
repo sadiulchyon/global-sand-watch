@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "watch": "mozambique",
  "records": [
   {
@@ -1691,6 +1691,101 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "MOZ-037",
+   "title": "Areeiro renasce e gera preocupações em Boane",
+   "titleEn": "Sand pit revives and raises concern in Boane as youths dig the Umpala riverbed",
+   "publisher": "Jornal Domingo (Sociedade do Notícias)",
+   "authors": "Abibo Selemane",
+   "category": "News",
+   "date": "2026-04-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Por Abibo Selemane 20 de Abril, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Mozambique"
+   ],
+   "basins": [
+    "mz-other"
+   ],
+   "counties": [
+    "Maputo Province"
+   ],
+   "location": "Boane, near the small bridge to Massaca and Mahubo",
+   "rivers": [
+    "Umpala River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Informal extraction",
+    "Youth unemployment",
+    "Child labour",
+    "Bridge risk",
+    "Prices"
+   ],
+   "summary": "Jornal Domingo reports that coarse building sand is being dug from the bed of the Umpala River near the small bridge linking Boane town with Massaca, Mahubo and roads toward Matutuíne and Namaacha, which the paper describes as dangerous. Dozens of young people from the municipality work in small groups, citing a lack of jobs, and some parents bring under-age children to help pile the sand, the reporter saw. Workers said local authorities know of the activity. The sand is sold to truck drivers who resell it across Maputo province, at 800 meticais per load of a 4,500-kilogram truck.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the reporter's visit and interviews with diggers; authorities are not quoted, and the online text is cut short (\"Leia mais\"). Truck numbers are not known. The Umpala is an Umbeluzi tributary, so the national tag is used. English headline and summary are machine-assisted translations.",
+   "url": "https://jornaldomingo.co.mz/reportagem/areeiro-renasce-e-gera-preocupacoes-em-boane/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "O valor de venda da areia está fixado em 800 Meticais por cada carrada, de um camião de 4500 quilogramas."
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MOZ-038",
+   "title": "Exploração de inertes discutida na Matola",
+   "titleEn": "Action plan for aggregate extraction along the Incomati River presented in Matola",
+   "publisher": "Jornal Domingo (Sociedade do Notícias)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-10-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Por Jornal domingo 23 de Outubro, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Mozambique"
+   ],
+   "basins": [
+    "mz-other"
+   ],
+   "counties": [
+    "Maputo Province"
+   ],
+   "location": "Matola; Moamba, Magude, Manhiça and Marracuene districts",
+   "rivers": [
+    "Incomati River"
+   ],
+   "materials": [
+    "Aggregates",
+    "Sand"
+   ],
+   "topics": [
+    "Action plan",
+    "Water allocation",
+    "ARA-Sul",
+    "River protection zones",
+    "Erosion and flooding"
+   ],
+   "summary": "Jornal Domingo reports that an action plan on aggregate extraction along the Incomati River in Maputo province was presented in Matola. It responds to concern from the public works ministry, through the southern regional water authority ARA-Sul, that poor practice by extractors was complicating water allocation along the river through Moamba, Magude, Manhiça and Marracuene. A multisectoral team with the mining institute and the minerals ministry found extraction was hurting the river's flow. ARA-Sul's director-general cited degraded legal protection zones and a reshaped riverbed raising erosion, flooding and sediment risks, and said the authority sometimes has to release extra water to meet the needs of communities and the Xinavane and Maragra sugar estates.",
+   "hasLocalSummary": false,
+   "limitations": "Short report of an official meeting; the plan's measures, operator numbers and volumes are not described. English headline and summary are machine-assisted translations.",
+   "url": "https://jornaldomingo.co.mz/economia/exploracao-de-inertes-discutida-na-matola/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1803,9 +1898,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Jornal Domingo (Sociedade do Notícias)",
+   "url": "https://jornaldomingo.co.mz/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-6",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-5",
    "date": "2026-12-08",

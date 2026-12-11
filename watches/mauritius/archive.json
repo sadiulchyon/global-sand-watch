@@ -566,6 +566,103 @@
    "collectedAt": "2026-12-10",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "MUS-013",
+   "title": "Projet de réhabilitation de plage : la Cour suprême émis un ordre d’injonction contre l’hôtel Le Saint Géran",
+   "titleEn": "Beach rehabilitation project: Supreme Court issues injunction against Le Saint Géran hotel",
+   "publisher": "Le Défi Media Group (Defimedia)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-10-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le 4 octobre 2017",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Mauritius"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Flacq"
+   ],
+   "location": "Poste-de-Flacq lagoon, Le Saint Géran hotel",
+   "rivers": [
+    "Poste-de-Flacq lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "court injunction",
+    "hotel development",
+    "lagoon",
+    "sand extraction permit",
+    "activism"
+   ],
+   "summary": "The Supreme Court issued an interim injunction ordering Le Saint Géran hotel to stop its embellishment works in the Poste-de-Flacq lagoon, valid until the following Monday. A social worker who brought the challenge called it a first victory, saying the developer had already filled the sea with 600 tonnes of rocks. He said the court would later hear complaints about building within 30 metres of the high water mark and about sand extraction, for which he alleged the hotel had no permit. A spokesperson for the hotel group said it had received no court document and that its papers were in order.",
+   "hasLocalSummary": false,
+   "limitations": "The claim that sand was extracted without a permit is an allegation by the applicant; the hotel says its papers are in order. The outcome of the case is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://defimedia.info/projet-de-rehabilitation-de-plage-la-cour-supreme-emis-un-ordre-dinjonction-contre-lhotel-le-saint-geran",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "fait avec 600 tonnes de roches. En ce qui concerne notre deuxième demande",
+    "soit la construction à moins de 30 mètres du"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "MUS-014",
+   "title": "Gino Danny, ex-extracteur de sable : admission retardée à l’école navale pour retard d’une lettre du ministère de la Pêche",
+   "titleEn": "Gino Danny, former sand extractor: naval school admission delayed by a late letter from the Fisheries Ministry",
+   "publisher": "Le Défi Media Group (Defimedia)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-01-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le 25 janvier 2018",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Mauritius"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Rivière du Rempart"
+   ],
+   "location": "Poudre-d'Or Village",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "lagoon sand ban",
+    "livelihoods",
+    "former sand extractors",
+    "fishers",
+    "licensing"
+   ],
+   "summary": "Defimedia tells the story of a fisherman from Poudre-d'Or Village who also worked as a lagoon sand extractor, and whose fishing card was confiscated because he held both jobs. After the ban on sand extraction he applied again for a fishing permit and was repeatedly refused, before being selected for the naval school. The paper adds background: sand extractors had not worked in Mauritius for almost 15 years; construction firms bought the sand for concrete, several companies exploited it, and hundreds of men went to sea each day. It says about 350 families lived from the trade until the government banned it in 2001 because of damage to the marine ecosystem.",
+   "hasLocalSummary": false,
+   "limitations": "Mostly a personal case; the background figures on families and the ban are given by the paper without a source. The man quoted gives the ban year as 2002, the paper as 2001. English headline and summary are machine-assisted translations.",
+   "url": "https://defimedia.info/gino-danny-ex-extracteur-de-sable-admission-retardee-lecole-navale-pour-retard-dune-lettre-du-ministere-de-la-peche",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Cela fait presque 15 ans que les extracteurs de sable ne sont plus actifs à Maurice",
+    "Environ 350 familles vivaient du métier",
+    "interdiction de cette pratique par le gouvernement en 2001"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -628,9 +725,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Le Défi Media Group (Defimedia)",
+   "url": "https://defimedia.info/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "guatemala",
  "records": [
   {
@@ -1109,6 +1109,55 @@
     "representantes de pequeñas empresas que se dedican a la extracción y distribución de arena y piedrín"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "GTM-023",
+   "title": "Realizan inspecciones para reducir la contaminación del lago de Atitlán",
+   "titleEn": "Inspections carried out to reduce pollution of Lake Atitlán",
+   "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+   "authors": "Brenda Larios",
+   "category": "News",
+   "date": "2021-02-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 de febrero de 2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Guatemala"
+   ],
+   "basins": [
+    "gt-rivers"
+   ],
+   "counties": [
+    "Sololá"
+   ],
+   "location": "Mouth of the San Francisco River, Panajachel",
+   "rivers": [
+    "San Francisco River",
+    "Lake Atitlán"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river-mouth sand extraction",
+    "no municipal regulation",
+    "ministerial inspection",
+    "lake pollution",
+    "technical evaluation"
+   ],
+   "summary": "Guatemala's environment minister led inspections in Panajachel, Sololá, of pollution threatening Lake Atitlán, including a wastewater pipe and treatment plants. One of the sites checked was sand extraction from the San Francisco River, where about 100 people work extracting sand near the river mouth on the lake. According to the state news agency, the Panajachel municipality has no regulation for sand extraction, and the minister instructed the deputy ministry for the environment to carry out technical evaluations, saying urgent action was needed in Panajachel and decisions would follow once the studies were complete.",
+   "hasLocalSummary": false,
+   "limitations": "Sand extraction is one item in a wider pollution inspection; no volumes, impacts or follow-up decisions are reported. English headline and summary are machine-assisted translations.",
+   "url": "https://agn.gt/realizan-inspecciones-para-reducir-la-contaminacion-del-lago-de-atitlan/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "donde existen unas 100 personas cerca de la desembocadura"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1214,6 +1263,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

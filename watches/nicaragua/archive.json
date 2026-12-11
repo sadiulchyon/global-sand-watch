@@ -1,0 +1,74 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-10",
+ "watch": "nicaragua",
+ "records": [
+  {
+   "id": "NIC-001",
+   "title": "Temen que desaparezca río por extracción de arena y piedras",
+   "titleEn": "Residents fear a river will disappear because of sand and stone extraction",
+   "publisher": "Radio Corporación",
+   "authors": "Denis García",
+   "category": "News",
+   "date": "2021-02-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 febrero, 2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Nicaragua"
+   ],
+   "basins": [
+    "ni-rivers"
+   ],
+   "counties": [
+    "Madriz"
+   ],
+   "location": "Asentamiento Hermanos Martínez and El Naranjo, Somoto municipality",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "riverbed extraction",
+    "municipal approval",
+    "falling water levels",
+    "threats to residents"
+   ],
+   "summary": "Farming families in the El Naranjo district and the Asentamiento Hermanos Martínez community in Somoto, Madriz, told Radio Corporación that trucks arrive every day to load stones and sand dug from the bed of the river that runs through both places, with the approval of the Somoto municipal authorities, according to the report. Residents said water levels had already fallen sharply and feared the river, which had never dried up, would disappear in the coming dry season. One resident asked not to be named, saying some truck drivers had threatened people who complained. The river lies 7 to 8 kilometres west of Somoto and is part of the Coco River system.",
+   "hasLocalSummary": false,
+   "limitations": "Short correspondent report based on residents' accounts; the river is not named and neither the municipality nor the truck operators were quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://radio-corporacion.com/blog/archivos/83050/temen-que-desaparezca-rio-por-extraccion-de-arena-y-piedras/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "se ubica entre 7 y 8 kilómetros al oeste de la ciudad de Somoto"
+   ],
+   "siteType": "river"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Radio Corporación",
+   "url": "https://radio-corporacion.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-10-1",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

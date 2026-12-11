@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "lesotho",
  "records": [
   {
@@ -135,6 +135,99 @@
     "The sandstone waste produced up to 84% usable sand"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "LSO-004",
+   "title": "MAPUTSOE COMMUNITY UNSATISFIED OF CHINESE COMPANY",
+   "titleEn": "Maputsoe community raises concerns over river sand supply deal for Chinese contractor",
+   "publisher": "Lesotho News Agency (LENA)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-06-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: by LENA June 9, 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Lesotho"
+   ],
+   "basins": [
+    "ls-rivers"
+   ],
+   "counties": [
+    "Leribe"
+   ],
+   "location": "Maputsoe",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Water project supply",
+    "Permits",
+    "Community complaint",
+    "Property damage",
+    "Local governance"
+   ],
+   "summary": "The state news agency reports that Maputsoe residents and the local business committee complained about a sand supply arrangement linked to the Chinese contractor building the Lesotho Lowlands Water Development Project Phase II. A committee spokesman said the contractor had bought a large quantity of river sand from favoured suppliers, that the unnamed supplier's heavy machinery damaged property, and that the supplier only sought permits after residents raised environmental and structural concerns. He said the deal, first approved by the local chief without documents, split the chief and the area councillor, and police had to step in.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on one community spokesman's allegations; the company, supplier, chief and authorities are not quoted. The river from which the sand was taken is not named. The district (Leribe) is inferred from the town of Maputsoe; the dateline reads Maseru.",
+   "url": "https://www.lena.gov.ls/maputsoe-community-unsatisfied-of-chinese-company/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "LSO-005",
+   "title": "Police probe Quthing mining firm",
+   "titleEn": "Police probe Quthing brick firm after two workers die in Sebapala River bank sand collapse",
+   "publisher": "Lesotho Times",
+   "authors": "Lesotho Times",
+   "category": "News",
+   "date": "2011-06-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 2, 2011",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Lesotho"
+   ],
+   "basins": [
+    "ls-rivers"
+   ],
+   "counties": [
+    "Quthing"
+   ],
+   "location": "Sebapala River bank, Quthing district",
+   "rivers": [
+    "Sebapala River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Worker deaths",
+    "Bank collapse",
+    "Police investigation",
+    "Brick making",
+    "Ignored warnings"
+   ],
+   "summary": "The Lesotho Times reports that police in Quthing were investigating a brick-moulding company after two of its workers, aged 21 and 34, died on 23 May when a hollow they had dug while mining sand along the Sebapala River bank collapsed and buried them. Colleagues, villagers and police tried to rescue them, but they were dead when uncovered. According to the district police commander, other workers from the same firm narrowly escaped a similar collapse in March, after which police warned the company's director to stop mining sand at that spot. Police wanted him to explain why work continued, and said a culpable homicide charge was possible.",
+   "hasLocalSummary": false,
+   "limitations": "Police account only; the company is not quoted and no charge had been laid at publication. The director is not named here because no court finding is reported.",
+   "url": "https://lestimes.com/?p=6214",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "two of its employees died on May 23 when a sand concave they were working in collapsed",
+    "Rapelang Masiu, 21, and Teboho Seutloali 34, were mining sand along the Sebapala River bank"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -167,9 +260,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Lesotho News Agency (LENA)",
+   "url": "https://www.lena.gov.ls/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Lesotho Times",
+   "url": "https://lestimes.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

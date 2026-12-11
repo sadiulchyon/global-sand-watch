@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "watch": "ivory-coast",
  "records": [
   {
@@ -1744,6 +1744,54 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "mixed"
+  },
+  {
+   "id": "CIV-037",
+   "title": "Côte d'Ivoire: Intensification des contrôles de remblayage anarchique à Marcory, 8 dragues observés en pleine opération sur le site de Biétry",
+   "titleEn": "Côte d'Ivoire: checks on unauthorised backfilling stepped up in Marcory, 8 dredges seen at work at Biétry",
+   "publisher": "Koaci",
+   "authors": "Wassimagnon",
+   "category": "News",
+   "date": "2025-03-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: samedi 15 mars 2025",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "basins": [
+    "ci-coast"
+   ],
+   "counties": [
+    "Abidjan"
+   ],
+   "location": "Biétry, Marcory commune, Abidjan",
+   "rivers": [
+    "Ébrié Lagoon"
+   ],
+   "materials": [
+    "Lagoon sand (dredged fill)"
+   ],
+   "topics": [
+    "lagoon backfilling",
+    "dredging",
+    "enforcement",
+    "maritime police"
+   ],
+   "summary": "The news site reports that the maritime police and a special brigade against clandestine backfilling carried out a control operation by water and by land at Biétry, in Marcory commune, on Friday 14 March 2025, on the instructions of the minister in charge of maritime affairs. The team found eight dredges at work on the site. The backfilling under way was suspended, the owners' administrative documents for the machines were withdrawn and the authorities banned any resumption of backfilling without prior authorisation, under threat of severe sanctions. Controls were to continue across Greater Abidjan, where backfilling is used to create land artificially on the lagoon.",
+   "hasLocalSummary": false,
+   "limitations": "The article does not state the material or volumes moved; the dredges are reported in the context of lagoon backfilling, in which dredged sediment is used as fill. English headline and summary are machine-assisted translations.",
+   "url": "https://www.koaci.com/article/2025/03/15/cote-divoire/societe/cote-divoire-intensification-des-controles-de-remblayage-anarchique-a-marcory-8-dragues-observes-en-pleine-operation-sur-le-site-de-bietry_185258.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "une opération de contrôle a été menée ce vendredi 14 mars 2025, dans la commune de Marcory",
+    "les autorités ont observé huit dragues en pleine opération sur le site de Biétry"
+   ],
+   "siteType": "lagoon"
   }
  ],
  "sources": [
@@ -1989,6 +2037,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-4",
    "date": "2026-12-08",

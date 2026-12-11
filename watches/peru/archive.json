@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "peru",
  "records": [
   {
@@ -1535,6 +1535,104 @@
     "Deben ser a una distancia mayor a cincuenta (50) metros de la ribera del río"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-032",
+   "title": "Ordenan 3 años de cárcel contra imputado que obstaculiza la fiscalización de material de acarreo en La Cadena – Luyand",
+   "titleEn": "Three-year prison term for man who obstructed inspection of riverbed material extraction at La Cadena, Luyando",
+   "publisher": "Ministerio Público - Fiscalía de la Nación",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-01-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14 de enero de 2022 - 11:31 a. m.",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Huánuco"
+   ],
+   "location": "La Cadena sector, Santa Rosa de Shapajilla, Luyando district (Leoncio Prado)",
+   "rivers": [
+    "Huallaga River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Obstruction of inspection",
+    "Criminal conviction",
+    "Water authority"
+   ],
+   "summary": "The Public Prosecutor's Office reports that, at the request of the environmental prosecutor of Leoncio Prado, a Huánuco court sentenced a young man to three years in prison and one thousand soles in civil damages for obstructing an administrative environmental inspection. Following residents' complaints, on 5 June 2018 staff of the National Water Authority, Luyando district municipality and the regional energy and mines directorate inspected the bed of the Huallaga River at La Cadena, where they found three front loaders and a dump truck extracting and stockpiling riverbed material. The man and a relative refused to show any title or authorisation and, with insults and death threats, demanded that the officials leave. A water authority technical report recorded the conduct as a breach of the water resources law.",
+   "hasLocalSummary": false,
+   "limitations": "Official prosecutor's note; the conviction concerns obstruction of the inspection, and the outcome for the extraction itself is not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gob.pe/institucion/mpfn/noticias/576366-ordenan-3-anos-de-carcel-contra-imputado-que-obstaculiza-la-fiscalizacion-de-material-de-acarreo-en-la-cadena-luyand",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "dicte pena privativa de libertad por el plazo de 3 años y pago de mil soles",
+    "en horas de la mañana del 5 de junio de 2018",
+    "advirtieron la presencia de tres cargadores frontales y un volquete"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PER-033",
+   "title": "Fiscalía de Prevención del Delito de Cañete inicia acciones contra la minería ilegal",
+   "titleEn": "Cañete crime-prevention prosecutor begins action against illegal mining on the Cañete River",
+   "publisher": "Ministerio Público - Fiscalía de la Nación",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-01-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 de enero de 2026 - 12:40 p. m.",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Lima"
+   ],
+   "location": "Cañete riverbanks, Santa Teresa and Herbay Alto population centres (Cañete province)",
+   "rivers": [
+    "Cañete River"
+   ],
+   "materials": [
+    "Sand",
+    "Non-metallic material"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Screening plants",
+    "Police operation",
+    "Formalisation"
+   ],
+   "summary": "The Public Prosecutor's Office reports that the environmental crime-prevention prosecutor of Cañete, with police support, began inspections along the Cañete River to prevent extraction of non-metallic material. Screens installed in the riverbed were removed; near Santa Teresa police stopped a lorry carrying such material that tried to flee. Heavy machinery working with three screens fled when officials arrived, leaving behind a lorry loaded with fine sand and mobile equipment; police were working to identify the owners. The prosecutor urged those extracting from rivers and quarries to formalise their activity with municipalities and the National Water Authority, or the regional energy and mines office for quarries, warning that operations would continue and that offenders face prosecution and seizure of lorries and front loaders.",
+   "hasLocalSummary": false,
+   "limitations": "Official press note on the start of an enforcement campaign; no volumes, arrests or owners are reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gob.pe/institucion/mpfn/noticias/1330401-fiscalia-de-prevencion-del-delito-de-canete-inicia-acciones-contra-la-mineria-ilegal",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Se advirtió también la presencia de maquinaria pesada operando con tres zarandas"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1700,6 +1798,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

@@ -4246,6 +4246,31 @@
       "region": "Oceania"
     },
     {
+      "id": "nicaragua",
+      "name": "Nicaragua",
+      "prefix": "NIC",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Nicaragua"
+      ],
+      "basins": [
+        "ni-rivers"
+      ],
+      "defaultBasin": "ni-rivers",
+      "languages": [
+        "Spanish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/nicaragua/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-10 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/nicaragua/archive.json",
+      "region": "Americas"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -7254,6 +7279,23 @@
         -9.5
       ],
       "note": "Beach sand, coral and river gravel taken around Honiara and other islands."
+    },
+    {
+      "id": "ni-rivers",
+      "name": "Nicaragua rivers and coasts",
+      "short": "Nicaragua",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "Nicaragua"
+      ],
+      "covered": [
+        "Nicaragua"
+      ],
+      "pin": [
+        -85.6,
+        12.7
+      ],
+      "note": "Sand and gravel taken from rivers and beaches."
     },
     {
       "id": "kh-coastal",

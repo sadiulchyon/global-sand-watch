@@ -517,6 +517,109 @@
     "Nimos adviseerde in 2012 al tegen nieuwe zand- en schelpafgravingen in Coronie"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "SUR-012",
+   "title": "Bedrijf betaald 750.000 SRD boete voor illegaal ontginnen grind",
+   "titleEn": "Company pays SRD 750,000 fine for illegal gravel extraction",
+   "publisher": "Waterkant",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-10-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 oktober 2022",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Paramaribo"
+   ],
+   "location": "River not named; company based in Paramaribo",
+   "rivers": [],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "pontoon gravel dredging",
+    "expired permit",
+    "fine",
+    "Mining Act",
+    "seizure"
+   ],
+   "summary": "Employees of a Paramaribo company were caught by the authorities illegally extracting gravel from a pontoon on a river, Waterkant reported. The work was stopped immediately and the pontoon and its equipment were seized. The supervisor was detained for breaching the Mining Act and the Economic Offences Act and released after the company paid a fine of SRD 750,000 imposed by the Public Prosecution Service. The company said its gravel permit had expired in 2020, that an extension request was still pending, and that it had paid taxes on the extraction to the state over the past two years.",
+   "hasLocalSummary": false,
+   "limitations": "Short report; the river and site are not named, and the company is not identified. English headline and summary are machine-assisted translations.",
+   "url": "https://www.waterkant.net/suriname/2022/10/05/bedrijf-betaald-750-000-srd-boete-voor-illegaal-ontginnen-grind/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Het bedrijf werd door het Surinaamse Openbaar Ministerie een boete van 750.000 SRD opgelegd",
+    "de vergunning om grind te ontginnen in 2020 vervallen",
+    "afgelopen twee jaar normaal belasting voor het ontginnen betaald"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SUR-013",
+   "title": "Abiamofo: staat loopt al 25 jaar royalty’s mis door illegale rivierzandwinning",
+   "titleEn": "Abiamofo: state has missed royalties for 25 years through illegal river sand mining",
+   "publisher": "Suriname Herald",
+   "authors": "Redactie",
+   "category": "News",
+   "date": "2026-08-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21 augustus 2026",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Brokopondo"
+   ],
+   "location": "Klaaskreek and Nieuw-Lombe",
+   "rivers": [
+    "Suriname River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal river sand mining",
+    "lost royalties",
+    "pontoons",
+    "traditional authority",
+    "legalisation",
+    "court ruling"
+   ],
+   "summary": "Suriname's natural resources minister told the National Assembly that the state has lost revenue for more than 25 years through large-scale illegal sand mining in the Suriname River near Klaaskreek and Nieuw-Lombe, with no royalty paid for the river sand. He said eight to ten pontoons at a time sometimes worked there, with the knowledge of officials and parts of the traditional authority. A 2022 effort to legalise the mining under the Mining Act led to protests in 2023 and the withdrawal of two mining rights; one holder challenged this, and a court ruled on 12 May 2026 that the withdrawal must be reversed within two months. The minister said illegal sand mining will no longer be tolerated and permits will be required.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the minister's account to parliament; the traditional authority and pontoon operators are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.srherald.com/suriname/2026/08/21/abiamofo-staat-loopt-al-25-jaar-royaltys-mis-door-illegale-rivierzandwinning/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "loopt volgens minister David Abiamofo van Natuurlijke Hulpbronnen al ruim 25 jaar inkomsten mis",
+    "soms acht tot tien pontons tegelijkertijd bezig met illegale zandwinning",
+    "besloot de regering in 2022 om een einde te maken aan de illegale situatie",
+    "Het legaliseringstraject leidde in 2023 echter tot protest",
+    "De rechter stelde haar op 12 mei 2026 in het gelijk",
+    "de intrekking binnen twee maanden ongedaan moest maken",
+    "de twee verleende mijnbouwrechten in te trekken"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -552,6 +655,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

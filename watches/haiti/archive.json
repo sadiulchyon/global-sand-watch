@@ -193,6 +193,55 @@
     "Grand Pré, Quartier Morin, 2 avril 2026"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HTI-005",
+   "title": "Haiti - Environment: Exploitation of stones on the coast of Marigot, the Ministry explains...",
+   "titleEn": "Haiti - Environment: Exploitation of stones on the coast of Marigot, the Ministry explains...",
+   "publisher": "HaitiLibre",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-03-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27/03/2018 10:09:48",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Haiti"
+   ],
+   "basins": [
+    "ht-rivers"
+   ],
+   "counties": [
+    "Sud-Est"
+   ],
+   "location": "Marigot",
+   "rivers": [
+    "Marigot coast"
+   ],
+   "materials": [
+    "Gravel",
+    "Pebbles"
+   ],
+   "topics": [
+    "coastal pebble extraction",
+    "export",
+    "municipal ban",
+    "environmental authorisation"
+   ],
+   "summary": "Haiti's Ministry of the Environment set out the facts behind social-media reports of uncontrolled stone extraction on the Marigot coastline in the South-East. According to the ministry, a firm obtained permission from Marigot's mayor in July 2017 to exploit the coastal pebbles and an authorisation from the Bureau of Mines and Energy to export a test cargo to the Dominican Republic and Puerto Rico. The departmental environment office demanded the operation stop, and the minister asked the interior minister to press the mayor. The town hall then banned all stone extraction by municipal decree. The ministry regretted that the firm had acted without an environmental no-objection and appealed for vigilance to protect marine ecosystems.",
+   "hasLocalSummary": false,
+   "limitations": "Account issued by the Ministry of the Environment and relayed by HaitiLibre; the firm's side and the volumes removed are not given. Material is coastal pebbles rather than sand; its end use is not stated beyond export.",
+   "url": "https://www.haitilibre.com/en/news-23934-haiti-environment-exploitation-of-stones-on-the-coast-of-marigot-the-ministry-explains.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "In July 2017, the Haitian firm of Cayes-Jacmel",
+    "an authorization to exploit the pebbles of the coast of this town"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -228,6 +277,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-3",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-2",
    "date": "2026-12-10",

@@ -447,6 +447,101 @@
     "denunciados a fines de octubre de 2022 por la Intendencia de Canelones"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "URY-010",
+   "title": "Resolución N° 1770/2026 con recomendaciones",
+   "titleEn": "Resolution No. 1770/2026 with recommendations on the Aguas Dulces coast",
+   "publisher": "Institución Nacional de Derechos Humanos y Defensoría del Pueblo (INDDHH)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-09-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22/09/2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Rocha"
+   ],
+   "location": "Aguas Dulces beach, Castillos municipality",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal beach sand removal",
+    "Coastal erosion",
+    "Rock barriers",
+    "Irregular housing",
+    "Human rights ombudsman"
+   ],
+   "summary": "Uruguay's human rights institution and ombudsman issued recommendations on a residents' complaint about Aguas Dulces beach in Rocha. Complainants said lorries, often without number plates, enter the beach to dump rocks in front of irregular houses and leave carrying sand illegally; they reported 420 houses built illegally on the beach. The institution asked the defence ministry to report 2024 complaints about lorries and illegal sand extraction from the beach. University ecologists who joined its inspection described the beach as critical, listing sand extraction among the historical causes of loss, and called for a ban on beach sand extraction. The institution recommended that authorities remove foreign rocks and rubble, inspect continuously to prevent and sanction rock placement and sand extraction, and set up an inter-agency working group for a coastal plan.",
+   "hasLocalSummary": false,
+   "limitations": "Sand removal is one part of a wider complaint about irregular coastal occupation; the lorry allegations come from complainants and no volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/institucional/informacion-gestion/resoluciones/resolucion-n-17702026-recomendaciones",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "existen 420 casas construidas ilegalmente sobre la playa de Aguas Dulces",
+    "se solicitó al MDN, mediante Oficio DEN0545/2024 del 17/12/2024, que informe denuncias recibidas en 2024"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "URY-011",
+   "title": "Vecinos de Bella Vista denunciaron que camiones cargan canto rodado de la playa y se lo llevan",
+   "titleEn": "Bella Vista residents report lorries loading beach pebbles and taking them away",
+   "publisher": "Teledoce (Telemundo)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-02-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14/02/2016, 20:02",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Maldonado"
+   ],
+   "location": "Bella Vista beach, Solís Grande municipality",
+   "rivers": [
+    "Río de la Plata coast"
+   ],
+   "materials": [
+    "Gravel",
+    "Rounded pebbles"
+   ],
+   "topics": [
+    "Beach gravel removal",
+    "Residents' complaint",
+    "Municipal response",
+    "Construction demand"
+   ],
+   "summary": "Telemundo reports that residents of Bella Vista, on the coast between Solís and Piriápolis, complained that rounded beach pebbles (canto rodado), prized by builders and homeowners for walls and facades, were being loaded onto lorries and taken away, leaving parts of the beach bare. Residents said people had always taken the stones in carts or bags, but now did so with lorries. The mayor of Solís Grande said he had seen photos of a lorry but could not confirm stones were being removed, suggesting the driver may have been fishing; he said police and the coastguard had been called without confirming the situation, and that the municipality had filed several complaints about stone extraction in the area but had never seen heavy machinery.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' allegation disputed by the local mayor; no volumes or offenders identified. English headline and summary are machine-assisted translations.",
+   "url": "https://www.teledoce.com/telemundo/nacionales/vecinos-de-bella-vista-denunciaron-que-camiones-cargan-canto-rodado-de-la-playa-y-se-lo-llevan/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -489,9 +584,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Institución Nacional de Derechos Humanos y Defensoría del Pueblo (INDDHH)",
+   "url": "https://www.gub.uy/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Teledoce (Telemundo)",
+   "url": "https://www.teledoce.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

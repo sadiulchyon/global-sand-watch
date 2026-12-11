@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "costa-rica",
  "records": [
   {
@@ -1529,6 +1529,58 @@
     "Acá hay mucha gente que vive de la extracción de arena en el río"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CRI-031",
+   "title": "Minería de amenaza agua y ecosistema del Río Ario en Cóbano, denuncia ACOT",
+   "titleEn": "Mining threatens water and ecosystem of the Ario River in Cóbano, ACOT says",
+   "publisher": "El Mundo CR",
+   "authors": "Redacción",
+   "category": "News",
+   "date": "2024-01-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: enero 10, 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Costa Rica"
+   ],
+   "basins": [
+    "cr-rivers"
+   ],
+   "counties": [
+    "Puntarenas"
+   ],
+   "location": "Cóbano district; Bajos de Ario and Altos de Ario",
+   "rivers": [
+    "Ario River",
+    "Bongo River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "riverbed concessions",
+    "community petition",
+    "cumulative impacts",
+    "wildlife refuge buffer",
+    "weak monitoring"
+   ],
+   "summary": "Community organisations in Cóbano, Puntarenas, grouped in the Community Alliance for Territorial Planning (ACOT), filed a petition opposing a new request to extract material from the public-domain bed of the Ario River, saying 8 concessions had already been granted there and the status of some is unclear. The petition, backed by one thousand three hundred people, says the river supplies drinking water near a national water utility wellfield, borders the Caletas-Ario wildlife refuge and forms an important estuary with the Bongo River. The article notes similar complaints about river concessions elsewhere in Puntarenas and Guatuso, and cites a biologist who found that periodic institutional monitoring was missing in 96% of cases with an environmental impact study.",
+   "hasLocalSummary": false,
+   "limitations": "Presents the community organisations' position; no response from SETENA or the Directorate of Geology and Mines is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://elmundo.cr/costa-rica/mineria-de-amenaza-agua-y-ecosistema-del-rio-ario-en-cobano-denuncia-acot/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "El siguiente cuadro muestra las 8 concesiones que han sido dadas",
+    "Esta petición está apoyada por mil trescientas personas",
+    "en el 96% de casos en que ha mediado un EsIA ha faltado monitoreo periódico institucional"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1634,6 +1686,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-4",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

@@ -750,6 +750,108 @@
     "son 12 personas, aproximadamente las que extraen ambos materiales"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SLV-016",
+   "title": "Exigen intervención CEL y gobierno ante deterioro de bordas de contención",
+   "titleEn": "Communities demand that CEL and the government act on deteriorating flood levees",
+   "publisher": "Diario Co Latino",
+   "authors": "Gloria Silvia Orellana",
+   "category": "News",
+   "date": "2023-03-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 marzo, 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "San Vicente"
+   ],
+   "location": "Bajo Lempa, Tecoluca (communities including Taura, Rancho Grande and Santa Marta)",
+   "rivers": [
+    "Lempa River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "levee damage",
+    "flood risk",
+    "community demands",
+    "uncontrolled extraction"
+   ],
+   "summary": "Representatives of 19 communities in the Bajo Lempa area of Tecoluca, San Vicente, delivered a letter to the hydroelectric commission CEL demanding urgent repair of the Lempa River flood levees before the rainy season. A CRIPDES coordinator said more than 7.5 kilometres of levee were damaged by erosion and landslips and that more than 12 thousand inhabitants would be affected by a breach. She said massive, uncontrolled extraction of sand from the Lempa riverbed contributes to the deterioration of the levees, through loss of soil and faster runoff, and the communities asked the environment ministry to ban sand extraction from the river. Residents also asked the president to fund levee works in the 2024 budget.",
+   "hasLocalSummary": false,
+   "limitations": "The link between sand extraction and levee damage is the community organisation's claim; no official assessment is reported. Sand extraction is one of several causes cited. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariocolatino.com/exigen-intervencion-cel-y-gobierno-ante-deterioro-de-bordas-de-contencion/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Somos más de 19 comunidades del Bajo Lempa, Tecoluca, San Vicente",
+    "por el deterioro de más de 7.5 kilómetros de borda impactadas por la erosión",
+    "más de 12 mil habitantes que seríamos los afectados",
+    "una asignación que sea digna para contar con fondos",
+    "Presupuesto (General de la Nación) de 2024"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "SLV-017",
+   "title": "Saqueo de arena arriesga casas en playas La Unión",
+   "titleEn": "Sand plundering puts homes at risk on La Unión beaches",
+   "publisher": "El Diario de Hoy (elsalvador.com)",
+   "authors": "Insy Mendoza",
+   "category": "News",
+   "date": "2015-03-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2015-03-21 7:00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "La Unión"
+   ],
+   "location": "Pueblo Viejo, Agua Escondida canton; Pueblo Viejo, Santana, Los Manguitos and La Hacienda beaches",
+   "rivers": [
+    "Gulf of Fonseca coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand theft",
+    "boat transport",
+    "coastal erosion",
+    "housing at risk",
+    "no enforcement"
+   ],
+   "summary": "Residents of Pueblo Viejo in the Agua Escondida canton, La Unión, asked the municipality and the environment ministry MARN to stop the removal of sand from their beaches, which they said has left the foundations of their homes exposed. According to residents, boatmen from Zacatillo island come at least four times a month, take 200 hundredweight of sand per trip and sell it, which residents estimate at about a thousand dollars per trip. They said the 90 families living there feel unsafe and that complaints to several authorities had gone unanswered. The mayor said no complaint had reached his office; MARN had not responded by publication.",
+   "hasLocalSummary": false,
+   "limitations": "Based on residents' accounts; volumes and earnings are their estimates, and MARN's response was not obtained. English headline and summary are machine-assisted translations.",
+   "url": "https://historico.elsalvador.com/historico/146852/saqueo-de-arena-arriesga-casas-en-playas-la-union.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "se hace al menos cuatro veces por mes",
+    "en cada viaje se llevan 200 quintales de arena",
+    "Es implica una ganancia aproximada de mil",
+    "las 90 familias que residen en el lugar"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -805,6 +907,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",
