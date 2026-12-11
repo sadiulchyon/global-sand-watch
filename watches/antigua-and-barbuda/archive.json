@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "watch": "antigua-and-barbuda",
  "records": [
   {
@@ -141,6 +141,56 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "ATG-004",
+   "title": "Facing Tough Times, Barbuda Continues Sand Mining Despite Warnings",
+   "titleEn": "Facing tough times, Barbuda continues sand mining despite warnings",
+   "publisher": "Inter Press Service",
+   "authors": "Desmond Brown",
+   "category": "News",
+   "date": "2013-06-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jun 22 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Antigua and Barbuda"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Barbuda"
+   ],
+   "location": "Codrington, Barbuda",
+   "rivers": [
+    "Barbuda coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "council revenue",
+    "climate vulnerability",
+    "environmental warnings",
+    "alternatives to mining"
+   ],
+   "summary": "The chairman of the Barbuda Council, once a strong opponent of sand mining, told IPS the council must keep mining because it is its only source of revenue while central government funding is in trouble. Environmentalists warn that mining has gone beyond safe limits on the low-lying island, raising exposure to storms and sea level rise. A marine biologist said mining began in 1976 and that environment technicians called for an immediate halt in 2006; after a cabinet decision, 103 acres were allocated for mining but were used up within about a year and a half because guidelines were ignored. Another environmentalist proposed sport fishing and cruise visits as alternatives. Nevis officials described a zero-tolerance approach to illegal sand mining.",
+   "hasLocalSummary": false,
+   "limitations": "The article does not name the mining sites on Barbuda; the beach site type is inferred from its description of the island's sand coast. Figures and history come from interviewees, chiefly a marine biologist.",
+   "url": "https://www.ipsnews.net/2013/06/facing-tough-times-barbuda-continues-sand-mining-despite-warnings/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Sand mining here began in 1976",
+    "in 2006, the technicians from the environment division came to Barbuda",
+    "103 acres were allocated for sand mining",
+    "within a year and a half, those 103 acres were exhausted"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -173,9 +223,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Inter Press Service",
+   "url": "https://www.ipsnews.net/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-2",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-1",
    "date": "2026-12-09",

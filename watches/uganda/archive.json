@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "watch": "uganda",
  "records": [
   {
@@ -3003,6 +3003,103 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "lake"
+  },
+  {
+   "id": "UGA-074",
+   "title": "Who is behind Lwera’s degradation?",
+   "titleEn": "Who is behind Lwera's degradation?",
+   "publisher": "The Observer (Uganda)",
+   "authors": "Editorial",
+   "category": "Opinion",
+   "date": "2026-02-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: February 11, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [],
+   "location": "Lwera wetland along the Kampala-Masaka highway",
+   "rivers": [
+    "Lwera wetland",
+    "Lake Victoria",
+    "River Katonga"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Wetland sand mining",
+    "Activists arrested",
+    "Highway damage",
+    "Flooding",
+    "Regulatory failure"
+   ],
+   "summary": "An Observer editorial asks who is protecting the companies mining sand illegally in the Lwera wetland and the Chinese firm growing rice there. It recalls that eight activists who petitioned the National Environment Management Authority the previous October over the degradation of the roughly 20km wetland were arrested and spent a month in jail before bail. It says residents report more flooding, contaminated water and threats against those who speak up, and that trucks and excavators moving sand are visible from the highway. The paper notes the president ordered land titles in Lwera cancelled in 2019, yet NEMA later approved rice growing, and links the wetland's loss of water-holding capacity to the highway's recurring damage over seven years.",
+   "hasLocalSummary": false,
+   "limitations": "Editorial opinion; residents' claims of contamination and threats are reported as allegations, and the district is not named on the page.",
+   "url": "https://observer.ug/viewpoint/who-is-behind-lweras-degradation/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Last October, eight activists walked into NEMA",
+    "the approximately 20km long Lwera wetland along the Kampala-Masaka highway",
+    "In 2019, President Yoweri Museveni during a tour of the Masaka sub region",
+    "the bumpy and shifty tarmac in the same sector of the road, for the last seven years"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "UGA-075",
+   "title": "NEMA justifies rice growing, sand mining in Lwera wetland",
+   "titleEn": "NEMA justifies rice growing and sand mining in Lwera wetland",
+   "publisher": "The Observer (Uganda)",
+   "authors": "URN",
+   "category": "News",
+   "date": "2019-08-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: August 13, 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [],
+   "location": "Lwera wetland (the Lwera stretch)",
+   "rivers": [
+    "Lwera wetland",
+    "Lake Victoria"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Wetland sand mining",
+    "NEMA permits",
+    "Civil society opposition",
+    "Rice growing"
+   ],
+   "summary": "An official of Uganda's National Environment Management Authority defended permits for rice growing and sand mining in the Lwera wetland, saying the decisions rested on soil studies and environmental impact assessments and that parts of the wetland hold large sand deposits. He confirmed NEMA had issued five permits to companies for what he called responsible sand mining because the country badly needs the resource, and dismissed a civil society petition to the president. The head of the National Association of Professional Environmentalists countered that Lwera drains directly into Lake Victoria and that clearing it removes a natural filter. The article notes the president had questioned the activities and ordered encroachers out of wetlands.",
+   "hasLocalSummary": false,
+   "limitations": "Presents NEMA's justification and one environmental group's objection; no data on the volume or impact of sand mining. The district is not named on the page;",
+   "url": "https://observer.ug/news/nema-justifies-rice-growing-sand-mining-in-lwera-wetland/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "NEMA has since issued five permits to different companies to carry out responsible sand mining"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -3178,6 +3275,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-8",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-7",
    "date": "2026-12-06",

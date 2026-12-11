@@ -1787,6 +1787,56 @@
     "Estas casas, 2.500 en total, se construirán"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PRY-038",
+   "title": "Refulado empeora situación en Bañado Sur, denuncian",
+   "titleEn": "Residents say sand-fill works are worsening the situation in Bañado Sur",
+   "publisher": "ABC Color",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-10-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 de octubre de 2018 - 01:10",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [
+    "Asunción"
+   ],
+   "location": "Bañado Sur, Puente Pesoa, Calle Juan León Mallorquín",
+   "rivers": [
+    "Mburicá stream",
+    "Paraguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "hydraulic sand fill",
+    "flood risk",
+    "Costanera Sur",
+    "public works ministry"
+   ],
+   "summary": "Residents of Bañado Sur in Asunción said the Mburicá stream near the Pesoa bridge was about to overflow and flood homes, and blamed the Public Works Ministry (MOPC). A resident said the hydraulic sand-fill works for Zone 5 of the Costanera Sur project, which use sand extracted from the river, were discharging water into the stream's channel. He said a third discharge pipe had been added three days earlier to the two already draining the works site, pushing the channel close to overflowing as the river rose, and that complaints to the municipality and the ministry had been ignored. Rubbish thrown into the stream was also blocking it.",
+   "hasLocalSummary": false,
+   "limitations": "One resident's account; the ministry's response is not reported. The sand fill is described as a cause of flooding through discharged water rather than through extraction damage itself. English headline and summary are machine-assisted translations.",
+   "url": "https://www.abc.com.py/edicion-impresa/locales/refulado-empeora-situacion-en-banado-sur-denuncian-1754000.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "desde hace 3 días colocaron un tercer ducto de extracción",
+    "con dos grandes caños",
+    "Esta obra de refulado de la Zona 5"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -1862,6 +1912,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-6",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

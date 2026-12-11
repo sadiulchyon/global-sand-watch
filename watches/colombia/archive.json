@@ -2121,6 +2121,107 @@
     "en esta ocasión no pudimos realizar capturas debido a que el decreto 1102 del 27 junio de 2017"
    ],
    "siteType": "lake"
+  },
+  {
+   "id": "COL-045",
+   "title": "‘Tate quieto’ a minería ilegal en Rivera y Campoalegre",
+   "titleEn": "Court puts a stop to illegal mining along the Neiva River in Rivera and Campoalegre",
+   "publisher": "La Nación (Neiva)",
+   "authors": "Ricardo Areiza",
+   "category": "News",
+   "date": "2022-04-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 abril, 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Huila"
+   ],
+   "location": "Vereda El Albadán, Rivera and Campoalegre",
+   "rivers": [
+    "Neiva River",
+    "La Sardinata stream",
+    "El Albadán stream",
+    "La Pedregosa stream"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "court injunction",
+    "popular action",
+    "subsistence miners",
+    "disaster risk"
+   ],
+   "summary": "Huila's Administrative Tribunal ordered the immediate suspension of mining in the protected margins of the Neiva River and the El Albadán, La Pedregosa and La Sardinata streams in Rivera and Campoalegre, after community leaders filed a popular action over open-cast extraction of sand and gravel. The order covers anyone without a mining title or environmental licence, including subsistence shovellers and truckers, and gave the two mayors ten days to report compliance. The plaintiffs said more than 80 people were extracting without control; Rivera's mayor had issued 30 extraction certificates on 15 July 2021 without landowners' consent. The regional environment authority (CAM) had declared the area high-risk on 28 June 2021 and linked extraction to bank erosion and damage near the Arenoso bridge.",
+   "hasLocalSummary": false,
+   "limitations": "Reports a provisional measure, not a final ruling; claims of uncontrolled extraction come from the plaintiffs, while small miners say they hold municipal permits. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lanacion.com.co/tate-quieto-a-mineria-ilegal-en-rivera-y-campoalegre/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "en un plazo perentorio de diez días calendarios deberán informar",
+    "el15 de julio de 2021 la administración municipal expidió 30 certificados",
+    "Esta actividad se está realizando por más de 80 personas entre paleros y volqueteros",
+    "el 28 de junio de 2021, la CAM declaró como zonas de alto riesgo"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "COL-046",
+   "title": "Maquinaria incautada por extracción ilegal de material en el sur del Huila",
+   "titleEn": "Machinery seized over illegal extraction of river material in southern Huila",
+   "publisher": "Diario del Huila",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-07-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jul 17, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Huila"
+   ],
+   "location": "Vereda Cascajal, Timaná",
+   "rivers": [
+    "Timaná stream"
+   ],
+   "materials": [
+    "River material (sand and gravel)"
+   ],
+   "topics": [
+    "police operation",
+    "arrests",
+    "no environmental permit",
+    "illegal mining offence"
+   ],
+   "summary": "A police rural and environmental protection patrol in Huila arrested two people and seized a backhoe and a dump truck after finding the backhoe working inside the Timaná stream in the Cascajal rural area of Timaná municipality, loading extracted river material onto the truck. According to police, the operators said they had no permit or environmental authorisation of any kind, and they were arrested for the offence of illicit exploitation of mineral deposits. Authorities warned that such extraction causes erosion, biodiversity loss and declining water quality, and urged residents to report activities that endanger natural resources in the department.",
+   "hasLocalSummary": false,
+   "limitations": "Short police-sourced report; volumes, the suspects' response and any court outcome are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://diariodelhuila.com/maquinaria-incautada-por-extraccion-ilegal-de-material-en-el-sur-del-huila/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Dos personas fueron capturadas y maquinaria pesada fue incautada"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2296,6 +2397,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

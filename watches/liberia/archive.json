@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "watch": "liberia",
  "records": [
   {
@@ -1285,6 +1285,54 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "not stated"
+  },
+  {
+   "id": "LBR-029",
+   "title": "Lawmaker Wants Chinese Mining Company Shut Down",
+   "titleEn": "Lawmaker wants Chinese sand mining company in Virginia shut down",
+   "publisher": "Daily Observer (Liberian Observer)",
+   "authors": "Staff Writer",
+   "category": "News",
+   "date": "2025-08-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Aug 18, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [
+    "Montserrado"
+   ],
+   "location": "Township of Virginia, District 17, Montserrado County",
+   "rivers": [
+    "Virginia beaches"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Chinese sand mining company",
+    "Lawmaker petition",
+    "EPA",
+    "Erosion",
+    "Road damage"
+   ],
+   "summary": "A member of Liberia's House of Representatives for Montserrado County District 17 asked the Environmental Protection Agency to shut down a Chinese-owned sand mining company operating in the township of Virginia. He said that to tackle massive sand mining on beaches and the destruction of roads, the EPA should bring the company to book. In a letter to the EPA head he said the company's activities over the years had caused degradation, erosion, dust pollution and damage to the Virginia-Clay Ashland Road, and that his office's attempts to get the company to address the problems had failed while it kept operating.",
+   "hasLocalSummary": false,
+   "limitations": "Claims are the lawmaker's; the company's response is not reported and the article spells its name two ways (LITCH and LICHI). The page refers to sand mining on beaches generally without naming a specific beach or river.",
+   "url": "https://www.liberianobserver.com/news/lawmaker-wants-chinese-mining-company-shut-down/article_b3ac9312-8180-4fb5-9970-b2587214d942.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "Montserrado County District#17 Representative, Bernard Benson, Jr., has called on the Environmental Protection Agency"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1407,9 +1455,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Daily Observer (Liberian Observer)",
+   "url": "https://www.liberianobserver.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-6",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "removal-2026-12-08-5",
    "date": "2026-12-08",

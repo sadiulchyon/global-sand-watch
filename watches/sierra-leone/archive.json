@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "watch": "sierra-leone",
  "records": [
   {
@@ -1591,6 +1591,108 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "SLE-034",
+   "title": "Human Corpses Washed Inside The Sea as Sand Miners Destroy Funkia Cemetery in Freetown",
+   "titleEn": "Human corpses washed into the sea as sand miners destroy Funkia cemetery in Freetown",
+   "publisher": "Sierraloaded",
+   "authors": "Deborah Sorie",
+   "category": "News",
+   "date": "2021-07-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29 Jul 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [
+    "Western Area Rural"
+   ],
+   "location": "Funkia Village, Goderich, Western Rural District",
+   "rivers": [
+    "Funkia beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal beach sand mining",
+    "Flooding",
+    "Cemetery destroyed",
+    "Community enforcement"
+   ],
+   "summary": "Citing Awoko, Sierraloaded reports that flooding after weekend rains washed away part of one of the two cemeteries in Funkia Village, Goderich, exposing corpses and coffins. Residents blamed sand mining on the beach and building around the waterway. A resident said villagers had been allowed to take some beach sand for domestic use, but that some people work with outsiders to mine the beach on a large scale at night. The village headman said the district council had authorised only domestic sand mining, that illegal miners operate at night, and that he lacks a vehicle and security to stop them, although vigilantes sometimes catch miners and hand them to police. He also blamed illegal construction blocking the water passage.",
+   "hasLocalSummary": false,
+   "limitations": "Claims come from residents and the village headman as reported second-hand from Awoko; the headman says other factors such as high tides and construction also contributed. No official assessment is cited.",
+   "url": "https://sierraloaded.sl/local/corpses-washed-sand-miners-destroy-funkia-cemetery/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "One of the two cemeteries in Funkia Village, Western Rural District of Sierra Leone"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "SLE-035",
+   "title": "World Bank & SLURC Call for Urgent Action Against Destructive Sand Mining as Coastal Erosion Worsens",
+   "titleEn": "World Bank and SLURC call for urgent action against destructive sand mining as coastal erosion worsens",
+   "publisher": "The Calabash Newspaper",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-10-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: October 30, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [
+    "Western Area Rural",
+    "Port Loko"
+   ],
+   "location": "Western Area Peninsula (John Obey, Lakka, Hamilton) and Mahera-Lungi corridor",
+   "rivers": [
+    "Freetown Peninsula beaches",
+    "Mahera Beach"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Coastal sand mining",
+    "Tourism damage",
+    "Sand policy",
+    "Transport costs",
+    "Livelihoods"
+   ],
+   "summary": "The Calabash reports on a World Bank-supported assessment, highlighted by the Sierra Leone Urban Research Centre, of sand mining on the Western Area Peninsula and the Mahera-Lungi corridor. Figures presented in April put extraction at about 1.25 million cubic metres a year and average shoreline retreat at about 53 metres since 2000, with around 60 percent of hotels on the Lakka-Hamilton corridor reporting erosion damage, though the article notes other causes of shoreline change. The report finds transport makes up 50 to 85 percent of the delivered price of sand, and that a national sand mining policy drafted in 2016 has never been adopted. It recommends adopting the policy, better spatial planning, alternatives and a just transition for households that depend on sand.",
+   "hasLocalSummary": false,
+   "limitations": "Secondary report of a March 2026 assessment; the same study's April 2026 presentation is already covered elsewhere in the archive, and this record adds the report's findings on transport costs and policy. The article notes that shoreline change also has natural and climate causes.",
+   "url": "https://thecalabashnewspaper.com/archives/65826",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "an estimated 1.25 million cubic metres of sand are extracted annually from the affected coastal areas",
+    "average shoreline retreat of approximately 53 metres since 2000",
+    "approximately 60 percent of hotels along the Lakka–Hamilton corridor had reported structural damage",
+    "transportation accounts for between 50 and 85 percent of the delivered price of sand",
+    "the drafting of a National Sand Mining Policy in 2016"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1706,6 +1808,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-4",
    "date": "2026-12-08",

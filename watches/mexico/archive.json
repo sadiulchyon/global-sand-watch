@@ -2653,6 +2653,107 @@
     "para el llenado de los sacos de arena en dos diferentes sitios"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "MEX-053",
+   "title": "Comuneros ikoots frenan extracción de grava que denuncian como ilegal en el río Tehuantepec",
+   "titleEn": "Ikoots community members halt gravel extraction they call illegal on the Tehuantepec River",
+   "publisher": "Página 3",
+   "authors": "Diana Manzo",
+   "category": "News",
+   "date": "2026-07-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 de julio de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Oaxaca"
+   ],
+   "location": "Huazantlán del Río, San Mateo del Mar; Boca del Río, Salina Cruz",
+   "rivers": [
+    "Tehuantepec River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Indigenous territory",
+    "community action",
+    "land dispute",
+    "biodiversity loss"
+   ],
+   "summary": "Ikoots fishers and community members from Huazantlán del Río, part of San Mateo del Mar in Oaxaca, stopped a gravel company's workers from extracting sand and gravel near the mouth of the Tehuantepec River and got the machinery withdrawn. They said the work was on communal Ikoots land, near a site they consider sacred, without their consent, and breached an agreement not to exploit disputed boundary land while a territorial case is pending. They plan to ask federal environment and agrarian authorities and the state government to review permits and concessions. The outlet notes it saw no permits and had no response from the company. It cites a Universidad del Mar study that found 14 reptile species in extraction zones against 26 in undisturbed areas of the lower basin.",
+   "hasLocalSummary": false,
+   "limitations": "The illegality claim is the community's; the outlet states it had no permits, agrarian file or company response. English headline and summary are machine-assisted translations.",
+   "url": "https://pagina3.mx/comuneros-ikoots-frenan-extraccion-de-grava-que-denuncian-como-ilegal-en-el-rio-tehuantepec/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "14 especies registradas en zonas con extracción",
+    "26 especies registradas en zonas sin extracción"
+   ],
+   "siteType": "estuary"
+  },
+  {
+   "id": "MEX-054",
+   "title": "Semaedeso investiga extracción de materiales pétreos en el Atoyac, notifica a Profepa y Conagua",
+   "titleEn": "Oaxaca environment agency investigates stone-material extraction in the Atoyac and refers case to Profepa and Conagua",
+   "publisher": "Página 3",
+   "authors": "Jaime Guerrero",
+   "category": "News",
+   "date": "2018-08-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 03/08/2018",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Oaxaca"
+   ],
+   "location": "San Lorenzo Cacaotepec",
+   "rivers": [
+    "Atoyac River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone materials"
+   ],
+   "topics": [
+    "complaint inspection",
+    "federal jurisdiction",
+    "community protest",
+    "wells drying"
+   ],
+   "summary": "Oaxaca's state environment agency (Semaedeso) said it received a complaint on 20 July about extraction of stone materials from the bed of the Atoyac River in San Lorenzo Cacaotepec, confirmed the activity during an inspection, and on 23 July 2018 passed the case to the federal water commission (Conagua) and environmental prosecutor (Profepa), since such extraction requires a federal concession and environmental authorisation. Community members had occupied Conagua's offices, accusing a relative of a former governor of excessive sand and gravel extraction without a concession, allegedly protected by Conagua officials. A complainant said the extraction was drying wells, threatening a bridge and leaving more than ten thousand farmers without water, with the riverbed about 50 metres deep.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations against the named relative and Conagua officials come from community complainants and are unproven; the outcome of the federal referral is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://pagina3.mx/semaedeso-investiga-extraccion-de-materiales-petreos-en-el-atoyac-notifica-a-profepa-y-conagua/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-10",
+   "figureQuotes": [
+    "recibió el pasado 20 de Julio una denuncia",
+    "mediante Acuerdo Administrativo de fecha 23 de julio de 2018",
+    "a más de 10 mil campesinos sin agua",
+    "tiene una profundidad de 50 metros aproximadamente"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2945,9 +3046,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Página 3",
+   "url": "https://pagina3.mx/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-10-5",
+   "date": "2026-12-10",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",
