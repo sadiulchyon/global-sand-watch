@@ -1,4 +1,4 @@
-import {FILTER_KEYS, CSV_COLUMNS, UNEP, UNEP_REPORT, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, ris, safeUrl, sortRecords} from './core.js';
+import {FILTER_KEYS, CSV_COLUMNS, UNEP, UNEP_REPORT, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 import {countryMap, SHADES, VIEWS, VIEW_NAMES} from './map.js';
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
 
@@ -248,7 +248,7 @@ let current = [];   // the records in view, for export
 
 function archivePage(params) {
   const f = Object.fromEntries(FILTER_KEYS.map(k => [k, params[k] || '']));
-  let sort = ['oldest', 'title'].includes(params.sort) ? params.sort : 'newest', shown = PAGE;
+  let sort = ['oldest', 'title', 'river'].includes(params.sort) ? params.sort : 'newest', shown = PAGE;
   let mview = VIEWS[params.view] ? params.view : 'world', showPlaces = params.places !== 'off', showNoPlace = params.noplace !== 'off', showBasins = params.basins !== 'off', mbox = null;   // mbox: a frame zoomed to by selecting stacked basins
   const open = EXTRA.some(k => f[k]);
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
@@ -275,7 +275,7 @@ function archivePage(params) {
       <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
         <input name="q" type="search" placeholder="Rivers, places, publishers, topics" aria-label="Search the archive" value="${esc(f.q)}">
-        <label class="sort-in"><span class="sr">Sort</span><select id="sort" aria-label="Sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+        <label class="sort-in"><span class="sr">Sort</span><select id="sort" aria-label="Sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option><option value="river">River A–Z</option></select></label>
         <button type="submit">Search</button></div>
       <div class="arch-bar">
         ${MAIN.map(k => `<label class="pick"><span class="sr">${FACETS[k].label}</span><select name="${k}"></select></label>`).join('')}
@@ -331,7 +331,8 @@ function archivePage(params) {
     $('#result-count', view).textContent = `${fmt(list.length)} of ${fmt(state.records.length)} records${where}${active ? ' match the filters' : ''}.`;
     $('#results', view).innerHTML = list.slice(0, shown).map((r, i) => {
       const w = state.watchById[r.watch];
-      const where = [r.publisher, r.rivers.slice(0, 3).join(', '), (r.counties || []).join(', '), r.countries.join(', ')].filter(Boolean).join(' · ');
+      const rk = sort === 'river' ? riverKey(r) : '', rv = rk ? [rk, ...r.rivers.filter(v => v !== rk)] : r.rivers;
+      const where = [r.publisher, rv.slice(0, 3).join(', '), (r.counties || []).join(', '), r.countries.join(', ')].filter(Boolean).join(' · ');
       return `<li class="rec${i >= from ? ' new' : ''}" style="--i:${Math.min(12, Math.max(0, i - from))}"><button type="button" data-gid="${esc(r.gid)}">
         <span class="rec-meta"><i class="dot" style="--c:${colorOf(r)}"></i>${esc(w?.name || r.watch)} · ${esc(r.category)} · ${esc(dateLabel(r))}</span>
         <span class="rec-title">${esc(r.titleEn || r.title)}</span>

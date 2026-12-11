@@ -93,9 +93,25 @@ export function facetCounts(records, f, key, valuesOf) {
   return [...counts.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])));
 }
 
+// Sort key for "River A–Z": the first entry in `rivers` that names a river. Coasts, seas,
+// lakes, wadis, ponds, farmland and descriptive notes ("Unnamed river at ...") give no key,
+// so those records sort after every named river.
+const NOT_NAMED_RIVER = /coast|ocean|\bsea\b|seabed|marine|lake|gulf|\bbay\b|beach|island|dune|wadi|pond|agricultur|farmland|\bland\b|hill area|not named|name not given|no river|names no|does not name|unspecified|various|multiple/i;
+const DESCRIPTIVE = /^(the|a|an|adjacent|near|between|several|unnamed|sites?|residents)\b/i;
+const riverCollator = new Intl.Collator(undefined, {sensitivity: 'base'});
+export function riverKey(r) {
+  return (r.rivers || []).map(v => String(v || '').trim()).find(v => v && !NOT_NAMED_RIVER.test(v) && !DESCRIPTIVE.test(v)) || '';
+}
+
 export function sortRecords(records, sort = 'newest') {
+  const keys = sort === 'river' ? new Map(records.map(r => [r, riverKey(r)])) : null;
   return [...records].sort((a, b) => {
     if (sort === 'title') return (a.titleEn || a.title).localeCompare(b.titleEn || b.title);
+    if (keys) {
+      const ka = keys.get(a), kb = keys.get(b);
+      if (ka !== kb) { if (!ka) return 1; if (!kb) return -1; const c = riverCollator.compare(ka, kb); if (c) return c; }
+      return (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid);
+    }
     if (!a.date && !b.date) return a.gid.localeCompare(b.gid);
     if (!a.date) return 1;
     if (!b.date) return -1;
