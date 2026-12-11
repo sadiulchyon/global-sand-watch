@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "watch": "netherlands",
  "records": [
   {
@@ -986,6 +986,259 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "lake"
+  },
+  {
+   "id": "NLD-023",
+   "title": "Rijkswaterstaat onderzoekt effecten van zandwinning op onderwaternatuur bij Ameland",
+   "titleEn": "Rijkswaterstaat studies the effects of sand extraction on seabed life off Ameland",
+   "publisher": "Rijkswaterstaat",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-03-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Gepubliceerd op: 12 maart 2025, 13.46 uur",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Netherlands"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Friesland"
+   ],
+   "location": "North Sea north of Ameland (Ameland-West beach, Ameland-East seabed)",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "coastal nourishment",
+    "benthic ecology",
+    "monitoring",
+    "permits"
+   ],
+   "summary": "Rijkswaterstaat announced a large study of how sand extraction affects life on the seabed north of Ameland. Sand for the island's coastal maintenance, placed on the Ameland-West beach in summer 2025 and later on the seabed off Ameland-East, is dug from the North Sea floor down to 6 m. Measuring frames with sensors are placed at 3 sites, one at the sand pit and two at comparable undisturbed spots, at depths of 20 to 25 m, and bottom samples are taken in a before-after-control-impact design. The research runs until 2028 with Wageningen Marine Research, Deltares, TU Delft and NIOZ, and is co-funded by La MER, a foundation of commercial sand extraction companies. It forms part of the monitoring required for the extraction permit.",
+   "hasLocalSummary": false,
+   "limitations": "Agency press release describing a planned study; no results or extracted volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rijkswaterstaat.nl/nieuws/archief/2025/03/rijkswaterstaat-onderzoekt-effecten-van-zandwinning-op-onderwaternatuur-bij-ameland",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Het zand voor deze suppleties komt van de Noordzeebodem en wordt gewonnen tot 6 m diepte.",
+    "Ten noorden van het Waddeneiland komen er op 3 locaties meetframes met sensoren op de zeebodem te staan.",
+    "De meetframes komen op een diepte van 20 tot 25 m op de zeebodem te staan.",
+    "Het onderzoek duurt nog tot en met 2028.",
+    "in de zomer van 2025 op het strand van Ameland-West"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "NLD-024",
+   "title": "Meer zand voor het strand van Cadzand en Groede",
+   "titleEn": "More North Sea sand for the beaches of Cadzand and Groede, part-funded by a municipal recreational sand fund",
+   "publisher": "Rijkswaterstaat",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-03-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Gepubliceerd op: 13 maart 2025, 10.05 uur",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Netherlands"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Zeeland"
+   ],
+   "location": "Beaches of Cadzand (Cadzand Haven to Verdronken Zwarte Polder) and Groede (Nieuwesluis to Breskens), Zeeuws-Vlaanderen",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "beach nourishment",
+    "coastal protection",
+    "tourism",
+    "municipal cost sharing"
+   ],
+   "summary": "Rijkswaterstaat announced that from mid-March 2025 trailing suction hopper dredgers would bring 610 thousand cubic metres of North Sea sand to the beach at Cadzand, followed by 325 thousand cubic metres at Groede between Nieuwesluis and Breskens, to protect Zeeuws-Vlaanderen from the sea. The agency said it measures the Dutch coast every year to set its nourishment programme. The Cadzand work was part of a pilot with a recreational sand fund set up in 2022 by Zeeland's coastal municipalities to keep enough dry beach for residents and tourists: the fund pays for extra sand on top of the planned nourishment and for any extra cost of doing the work in spring rather than within the usual two-year window.",
+   "hasLocalSummary": false,
+   "limitations": "Agency announcement; the offshore borrow area and its effects are not described. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rijkswaterstaat.nl/nieuws/archief/2025/03/meer-zand-voor-het-strand-van-cadzand-en-groede",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "voeren sleephopperzuigers bij Cadzand 610.000 m 3 zand uit de Noordzee aan",
+    "versterkt met 325.000 m 3 zand",
+    "In 2022 hebben de Zeeuwse kustgemeenten een",
+    "Doorgaans krijgen aannemers van Rijkswaterstaat 2 jaar de tijd om een suppletie uit te voeren."
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "NLD-025",
+   "title": "’Waar komt het zand voor de suppletie vandaan?’",
+   "titleEn": "'Where does the sand for the nourishment come from?' Galgeplaat project to combine channel dredging with the Wemeldinge sand extraction area",
+   "publisher": "Rijkswaterstaat",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-10-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Gepubliceerd op: 9 oktober 2024, 14.55 uur",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Netherlands"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Zeeland"
+   ],
+   "location": "Galgeplaat and Slikken van den Dortsman, Oosterschelde; Wemeldinge sand extraction area",
+   "rivers": [
+    "Oosterschelde"
+   ],
+   "materials": [
+    "Sand",
+    "Silt"
+   ],
+   "topics": [
+    "sand nourishment",
+    "sand extraction area",
+    "dredged material reuse",
+    "tidal flats",
+    "Oosterschelde"
+   ],
+   "summary": "In an interview published by Rijkswaterstaat, the technical manager of the Galgeplaat and Slikken van den Dortsman nourishment project in the Oosterschelde explains where the sand will come from. The design needs about 3 million cubic metres of sand and silt. Maintenance dredging of nearby shipping channels at 6 locations is expected to supply roughly 800 thousand cubic metres, after checks of grain size and contamination; the rest is to be won from the Wemeldinge sand extraction area. Supplying the work from several dredging sites rather than one extraction area requires extra planning around tides, winter work, shipping, fishing and nature.",
+   "hasLocalSummary": false,
+   "limitations": "Agency interview about planned works; volumes are design estimates. The share taken from the Wemeldinge extraction area is not quantified. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rijkswaterstaat.nl/nieuws/archief/2024/10/waar-komt-het-zand-voor-de-suppletie-vandaan",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "hebben we straks 3 miljoen m 3 zand en slib nodig voor de suppletie",
+    "Hier kwam uit dat de vaargeul op 6 locaties gebaggerd moet worden. Het gaat om ongeveer 800.000 m 3 zand.",
+    "De rest van het benodigde zand winnen we uit het zandwinvak Wemeldinge"
+   ],
+   "siteType": "estuary"
+  },
+  {
+   "id": "NLD-026",
+   "title": "Kust Goeree-Overflakkee versterkt met 880.000 m³ zand",
+   "titleEn": "Goeree-Overflakkee coast reinforced with 880,000 m³ of North Sea sand",
+   "publisher": "Rijkswaterstaat",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-11-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Gepubliceerd op: 19 november 2026, 16.07 uur",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Netherlands"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "South Holland"
+   ],
+   "location": "Ouddorp beach, Goeree-Overflakkee (beach poles 14 to 15.75)",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal nourishment",
+    "marine sand extraction",
+    "coastal protection",
+    "dredging contractor"
+   ],
+   "summary": "Rijkswaterstaat reported that contractor Van Oord placed 880,000 cubic metres of sand taken from the North Sea floor on the beach at Ouddorp on Goeree-Overflakkee in autumn 2026. Work ran day and night, 7 days a week, from late September to mid-November and finished by the end of November. The agency says the wider beach breaks waves earlier and supports the local sea dike Het Flaauwe Werk. It adds that the Netherlands uses on average 11 million cubic metres of sand a year to maintain its coast, compensating for natural losses caused by wind, waves and currents.",
+   "hasLocalSummary": false,
+   "limitations": "Agency press release; the exact offshore extraction site is not named and no environmental effects of the extraction are reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rijkswaterstaat.nl/nieuws/archief/2026/11/kust-goeree-overflakkee-versterkt-met-880-000-m-zand",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "In totaal werd door aannemer Van Oord 880.000 m 3 zand van de Noordzeebodem op het strand aangebracht",
+    "gebruiken we jaarlijks gemiddeld 11 miljoen m 3 zand",
+    "gingen dag en nacht, 7 dagen per week door",
+    "De werkzaamheden voor deze strandsuppletie zijn eind november 2026 afgerond."
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "NLD-027",
+   "title": "Meer zand voor het strand van Texel Zuidwest",
+   "titleEn": "More sand for the beach of Texel South-West, dredged from the North Sea floor",
+   "publisher": "Rijkswaterstaat",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-03-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Gepubliceerd op: 11 maart 2024, 15.23 uur",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Netherlands"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "North Holland"
+   ],
+   "location": "Texel South-West beach (beach poles 9 to 12); North Sea seabed 10 to 12 km offshore",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "beach nourishment",
+    "coastal erosion",
+    "trailing suction hopper dredgers"
+   ],
+   "summary": "Rijkswaterstaat announced maintenance of the Texel South-West beach from March to May 2024, with dredgers placing 810 thousand cubic metres of sand between beach poles 9 and 12. The south-west coast of the island wears away under wind, waves and currents, and eroded sand flows to sea through the Molengat channel close to the shore. The agency said the sand for Texel's nourishments comes from the North Sea floor 10 to 12 km offshore, where trailing suction hopper dredgers suck it up and bring it to the coast to be pumped onto the beach and spread with bulldozers. It said the work keeps clear of breeding and protected birds.",
+   "hasLocalSummary": false,
+   "limitations": "Agency announcement of planned works; the exact extraction field and its environmental effects are not described. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rijkswaterstaat.nl/nieuws/archief/2024/03/meer-zand-voor-het-strand-van-texel-zuidwest",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Baggerschepen brengen 810.000 m 3 zand aan op het strand, tussen strandpaal 9 en 12.",
+    "Het zand voor de Texelse suppleties komt van de Noordzeebodem, op 10 - 12 km uit de kust.",
+    "Rijkswaterstaat werkt van maart tot en met mei 2024 aan het onderhoud van het strand van Texel Zuidwest."
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -1101,6 +1354,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-3",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 5,
+   "note": "5 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-2",
    "date": "2026-12-08",

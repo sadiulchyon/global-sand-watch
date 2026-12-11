@@ -52,6 +52,56 @@
     "пару десятков километров вдоль реки Мухавец"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "BLR-002",
+   "title": "Речники Мозыря приступили к дноуглублению Припяти и добыче песка",
+   "titleEn": "Mozyr river workers begin dredging the Pripyat and extracting sand",
+   "publisher": "Gomelskaya Pravda (gp.by)",
+   "authors": "Yulia Prashkovich",
+   "category": "News",
+   "date": "2026-05-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19:24 02.05.2026",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Belarus"
+   ],
+   "basins": [
+    "by-rivers"
+   ],
+   "counties": [
+    "Gomel Region"
+   ],
+   "location": "Mozyr; Pripyat section from Mikashevichi to the state border",
+   "rivers": [
+    "Pripyat River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand sales",
+    "state waterway enterprise",
+    "dredging",
+    "infrastructure demand",
+    "road construction"
+   ],
+   "summary": "Gomelskaya Pravda, citing mazyr.by, reports that the Nizhne-Pripyatsky branch of the state waterway enterprise Dneprobugvodput began its new season in April with dredging, shoreline clearing and placing navigation signs on a stretch of the Pripyat of more than 344 kilometres, from Mikashevichi to the state border. Besides maintaining the waterway, the river workers took up sand extraction, for which all permits were obtained in advance. The enterprise sells about 250 thousand tonnes of sand a year, and demand in the region remains high: river sand from Mozyr is used on major infrastructure projects, including reconstruction of the M10 highway and renewal of a bridge over the Dnieper in Rechitsa district.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on information from the state enterprise via a district news site; no environmental assessment or independent figures. English headline and summary are machine-assisted translations.",
+   "url": "https://gp.by/novosti/avto/rechniki-mozyrya-pristupili-k-dnouglubleniyu-pripyati-i-dobyche-peska/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "участок Припяти протяженностью более 344 километров, от Микашевичей до государственной границы",
+    "Ежегодно предприятие реализует примерно 250 тысяч тонн песка",
+    "в том числе используется при реконструкции трассы М10 и обновлении моста через Днепр"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -64,9 +114,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gomelskaya Pravda (gp.by)",
+   "url": "https://gp.by/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-2",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-1",
    "date": "2026-12-11",

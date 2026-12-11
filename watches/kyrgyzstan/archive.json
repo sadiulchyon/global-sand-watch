@@ -1181,6 +1181,102 @@
     "добыча щебня в руслах рек не должна осуществляться"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "KGZ-025",
+   "title": "Call-центр: машины, вывозящие гравий с реки Чу, разбили дорогу",
+   "titleEn": "Call centre: trucks hauling gravel from the Chu river have wrecked the road",
+   "publisher": "Kaktus Media",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-06-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 1 июня 2020 18:46",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "kg-other"
+   ],
+   "counties": [
+    "Chuy"
+   ],
+   "location": "Oktyabrskoye village",
+   "rivers": [
+    "Chu"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "community complaint",
+    "road damage",
+    "truck traffic",
+    "local government"
+   ],
+   "summary": "A resident of Oktyabrskoye village wrote to Kaktus Media's reader call centre complaining that a quarry had been opened on the Chu river under the pretext of strengthening the river bank. According to the reader, more than 30 trucks loaded with gravel leave the site every day, the village road they use is full of potholes up to one and a half metres deep, and a bridge has been broken by the traffic. The reader also complained of dust from the KamAZ trucks driving through the village where children play, and said the rural council was not responding to residents' complaints. The item asks the authorities to look into the situation and repair the road.",
+   "hasLocalSummary": false,
+   "limitations": "A reader's complaint published without comment from the rural council or the quarry operator; the claims are the resident's own. English headline and summary are machine-assisted translations.",
+   "url": "https://kaktus.media/doc/414194_call_centr:_mashiny_vyvoziashie_graviy_s_reki_chy_razbili_dorogy.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "Отсюда в день уходят более 30 машин с гравием",
+    "ямы глубиной в 1,5 метра, мост сломан из-за них"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "KGZ-026",
+   "title": "Qirğiziston - Tojikiston çegarasida yana mojaro yuz berdi. Bu safar şağal tufayli",
+   "titleEn": "Tajik border guards fire warning shots as Kyrgyz residents haul gravel from the Ak-Suu river on the border",
+   "publisher": "Kun.uz",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-09-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13:37 / 03.09.2019",
+   "studyPeriod": "Not specified",
+   "language": "Uzbek",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Batken"
+   ],
+   "location": "Near Ak-Sai (Oqsoy) village, Batken district, Kyrgyzstan–Tajikistan border",
+   "rivers": [
+    "Ak-Suu"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "border conflict",
+    "transboundary river",
+    "security incident"
+   ],
+   "summary": "Kun.uz, citing Knews and Kyrgyzstan's State Border Service, reported a new incident on the Kyrgyz–Tajik border on 2 September 2019. Near Ak-Sai village in Batken district, Kyrgyz citizens standing on one bank of the Ak-Suu river were loading gravel from the river onto trucks when a Tajik border patrol arrived on the opposite bank, on Tajik territory, and fired three warning shots into the air. No one was killed or injured. Border representatives of the two countries met to establish the causes and details of the incident and to prevent escalation. The report notes an earlier border incident on 31 August.",
+   "hasLocalSummary": false,
+   "limitations": "Secondary report relaying the Kyrgyz border service via another outlet; the Tajik side's account is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://kun.uz/news/2019/09/03/qirgiziston-tojikiston-chegarasida-yana-mojaro-yuz-berdi-bu-safar-shagal-tufayli",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "2019 yil 2 sentyabrda Qirğiziston-Tojikiston davlat çegarasida navbatdagi mojaro yuz berdi",
+    "havoga qarata uç marotaba ogohlantiruvçi öq uzişgan",
+    "Bundan oldin, 31 avgust kuni Tojikiston va Qirğiziston çegarasida mojaro"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1263,9 +1359,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kaktus Media",
+   "url": "https://kaktus.media/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kun.uz",
+   "url": "https://kun.uz/",
+   "kind": "News",
+   "languages": [
+    "Uzbek"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-9",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-8",
    "date": "2026-12-11",
