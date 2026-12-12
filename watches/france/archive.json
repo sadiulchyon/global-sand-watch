@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "watch": "france",
  "records": [
   {
@@ -6066,106 +6066,6 @@
    "siteType": "river"
   },
   {
-   "id": "FRA-139",
-   "title": "Une carrière sauvage dans le lit de la Nesque",
-   "titleEn": "An illegal quarry in the bed of the Nesque",
-   "publisher": "ICI Vaucluse (Radio France)",
-   "authors": "Philippe Paupert",
-   "category": "News",
-   "date": "2017-09-18",
-   "dateKind": "Published",
-   "dateEvidence": "Source page: Publié le lundi 18 septembre 2017 à 17h54",
-   "studyPeriod": "Not specified",
-   "language": "French",
-   "countries": [
-    "France"
-   ],
-   "basins": [
-    "rhone"
-   ],
-   "counties": [
-    "Provence-Alpes-Côte d'Azur"
-   ],
-   "location": "Malemort-du-Comtat, Vaucluse",
-   "rivers": [
-    "Nesque"
-   ],
-   "materials": [
-    "Alluvial material",
-    "Gravel"
-   ],
-   "topics": [
-    "Illegal extraction",
-    "Riverbed",
-    "Association complaint",
-    "Weak enforcement"
-   ],
-   "summary": "The association La Nesque Propre accuses the authorities of laxity over what it calls an illegal quarry in the bed of the Nesque at Malemort-du-Comtat in Vaucluse. Since 2015, it says, a company has been digging out alluvial material from the riverbed and banks with an excavator to sell it, leaving rubble near sensitive natural areas. The association estimates the pit covers 6 500 square metres with a working face of up to three metres, in a sector where 93 animal species have been recorded, and was still waiting for the outcome of an investigation opened by the prefecture's services. The mayor said he had warned the contractor but played the matter down as a few truckloads of gravel-pit material.",
-   "hasLocalSummary": false,
-   "limitations": "Claims come from the association and the mayor; the outcome of the prefecture's investigation is not reported. The Nesque drains to the Rhône via the Sorgue and Ouvèze. English headline and summary are machine-assisted translations.",
-   "url": "https://www.ici.fr/infos/climat-environnement/une-carriere-sauvage-dans-le-fond-de-la-nesque-1505749747",
-   "doi": "",
-   "review": "Accepted",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-   "collectedAt": "2026-12-11",
-   "figureQuotes": [
-    "L'association La Nesque Propre a calculé que cette carrière interdite s'étend sur 6 500 m²",
-    "Un front de taille de 50 cm à 3 m dans le lit de La Nesque",
-    "93 espèces animales ont été recensés dans le secteur",
-    "Depuis 2015, ils ont identifié une société qui creuse pour prélever de la terre"
-   ],
-   "siteType": "river"
-  },
-  {
-   "id": "FRA-140",
-   "title": "VIDÉO - 25 000 m³ de sable pour sauver la plage et combattre l'érosion",
-   "titleEn": "25 000 cubic metres of sand dredged from Saint-Cyprien's outer harbour to rebuild eroded beaches",
-   "publisher": "ICI (Radio France) / France 3 Occitanie",
-   "authors": "Angélique Le Bouter",
-   "category": "News",
-   "date": "2026-05-29",
-   "dateKind": "Published",
-   "dateEvidence": "Source page: Publié le vendredi 29 mai 2026 à 7h00",
-   "studyPeriod": "Not specified",
-   "language": "French",
-   "countries": [
-    "France"
-   ],
-   "basins": [
-    "fr-other"
-   ],
-   "counties": [
-    "Occitanie"
-   ],
-   "location": "Saint-Cyprien outer harbour and beaches, Pyrénées-Orientales",
-   "rivers": [
-    "Mediterranean coast"
-   ],
-   "materials": [
-    "Sand"
-   ],
-   "topics": [
-    "Harbour dredging",
-    "Beach replenishment",
-    "Coastal erosion",
-    "Public works cost"
-   ],
-   "summary": "At Saint-Cyprien in the Pyrénées-Orientales, about 25 000 cubic metres of sand were being removed from the outer harbour and spread on the town's eroded beaches. The operation, costing 350 000 euros and the first since 2020, was due to finish at the end of May. The report says the shoreline retreats by about a metre a year there and that winter storms made the work urgent. An official of the Sud Roussillon community of communes said the sand has the same grain size as the beach sand and is naturally meant to reach those beaches but becomes trapped at the harbour entrance; the work also eases navigation. Residents complained of disruption to swimming during the works.",
-   "hasLocalSummary": false,
-   "limitations": "Sand is moved from the harbour to nearby beaches (bypassing) rather than sold as aggregate; included as dredged sand used as beach fill. Figures are from the report and local officials. English headline and summary are machine-assisted translations.",
-   "url": "https://www.ici.fr/occitanie/pyrenees-orientales-66/saint-cyprien/video-25-000-m3-de-sable-pour-sauver-la-plage-et-combattre-l-erosion-7860937",
-   "doi": "",
-   "review": "Accepted",
-   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
-   "collectedAt": "2026-12-11",
-   "figureQuotes": [
-    "Quelque 25 000 m³ de sable ont été extraits de l'avant-port pour être redéployés sur le littoral",
-    "Cette opération de 350 000 euros, la première depuis 2020, devrait s'achever fin mai",
-    "Le trait de côte recule d'environ un mètre par an à Saint-Cyprien"
-   ],
-   "siteType": "beach"
-  },
-  {
    "id": "FRA-141",
    "title": "Question au Gouvernement n° 599 : Extraction de sable marin en Vendée",
    "titleEn": "Question to the government no. 599: marine sand extraction off Vendée",
@@ -7487,26 +7387,6 @@
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   },
   {
-   "name": "ICI Vaucluse (Radio France)",
-   "url": "https://www.ici.fr/",
-   "kind": "News",
-   "languages": [
-    "French"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
-   "name": "ICI (Radio France) / France 3 Occitanie",
-   "url": "https://www.ici.fr/",
-   "kind": "News",
-   "languages": [
-    "French"
-   ],
-   "status": "Page read",
-   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
-  },
-  {
    "name": "Sénat",
    "url": "https://www.senat.fr/",
    "kind": "Official",
@@ -7568,6 +7448,14 @@
   }
  ],
  "runs": [
+  {
+   "id": "removal-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Removal",
+   "added": 0,
+   "removed": 2,
+   "note": "2 records removed: collected from ICI (ici.fr), whose robots.txt notice forbids AI use, agentic AI and summaries; same rule as jn.pt and Antara"
+  },
   {
    "id": "seed-2026-12-11-5",
    "date": "2026-12-11",
