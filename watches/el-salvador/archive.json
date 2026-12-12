@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "el-salvador",
  "records": [
   {
@@ -852,6 +852,107 @@
     "las 90 familias que residen en el lugar"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SLV-018",
+   "title": "Capturan a dos transportistas de construcción tras protesta en autopista Comalapa",
+   "titleEn": "Two construction hauliers arrested after protest on the Comalapa highway",
+   "publisher": "Diario El Mundo",
+   "authors": "Leonardo Cerón",
+   "category": "News",
+   "date": "2023-06-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: viernes 30, junio 2023 - 9:23 AM",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "La Paz"
+   ],
+   "location": "Kilometre 38 of the Comalapa highway (Peaje / Plaza de Cocos); hauliers from La Paz, La Libertad, Sonsonate and San Vicente",
+   "rivers": [
+    "Jiboa River",
+    "Comalapa River",
+    "Santo Tomás River",
+    "Melara River",
+    "La Cangrejera River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "protest",
+    "extraction ban",
+    "livelihoods",
+    "arrests",
+    "truck drivers"
+   ],
+   "summary": "Construction-material hauliers in El Salvador protested at kilometre 38 of the Comalapa highway, demanding that the government allow them to extract sand from rivers including the Jiboa, Comalapa, Santo Tomás, Melara and La Cangrejera. Their spokesman said police arrested two members of the group that morning as they travelled to the Public Works Ministry to present their request, on charges of obstructing traffic, which he called invented because the drivers lined up without blocking the road. The two were held at the Zacatecoluca police station. Truck drivers from four departments, La Paz, La Libertad, Sonsonate and San Vicente, reportedly attended.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the hauliers' spokesman; police are not quoted. The arrested drivers, named on the page, are not named here. English headline and summary are machine-assisted translations.",
+   "url": "https://diario.elmundo.sv/nacionales/capturan-a-dos-transportistas-de-construccion-tras-protesta-en-autopista-comalapa",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "en la autopista Comalapa a la altura del kilómetro 38",
+    "A la protesta habrían asistido camioneros provenientes de cuatro departamentos"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SLV-019",
+   "title": "Denuncian extracción de arena en riberas del Río Grande de San Miguel",
+   "titleEn": "Residents denounce sand extraction from the banks of the Río Grande de San Miguel",
+   "publisher": "El Diario de Hoy (elsalvador.com)",
+   "authors": "Iliana Ávila",
+   "category": "News",
+   "date": "2020-08-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2020-08-19 5:11:16",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "San Miguel"
+   ],
+   "location": "Between Agua Zarca and Achotal hamlets, near colonias La Confianza, Michel and Las Violetas, San Miguel",
+   "rivers": [
+    "Río Grande de San Miguel"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "community complaint",
+    "environmental court",
+    "municipal denial",
+    "flood vulnerability"
+   ],
+   "summary": "Residents of several neighbourhoods of San Miguel denounced sand extraction from the banks of the Río Grande de San Miguel by a company working between the Agua Zarca and Achotal hamlets. The reporter saw an average of seven trucks leave loaded with sand while a mechanical shovel loaded them on the river beach. Residents alleged the extractors claimed the environmental judge had authorised them; a complaint had been filed with the San Miguel environmental court on 23 April. The judge said he had ordered Civil Protection to remove sand mounds diverting the river, while the mayor said the municipality had granted no permit and called the extraction illegal.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' allegations against a person named on the page, who is not named here; the court and mayor give partly conflicting accounts. English headline and summary are machine-assisted translations.",
+   "url": "https://historico.elsalvador.com/historico/744104/san-miguel-rio-grande-alcaldia-extraen-arena-denuncia.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "un promedio de siete camiones salieron del sector de la Confianza",
+    "El pasado 23 de abril"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -904,9 +1005,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario El Mundo",
+   "url": "https://diario.elmundo.sv/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

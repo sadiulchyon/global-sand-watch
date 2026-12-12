@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "paraguay",
  "records": [
   {
@@ -1837,6 +1837,56 @@
     "Esta obra de refulado de la Zona 5"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "PRY-039",
+   "title": "Desaparecen playas del río Jejuí debido a la extracción de arena",
+   "titleEn": "Beaches of the Jejuí River disappear because of sand extraction",
+   "publisher": "ABC Color",
+   "authors": "Omar Acosta",
+   "category": "News",
+   "date": "2013-11-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14 de noviembre de 2013",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [
+    "San Pedro"
+   ],
+   "location": "San Pedro de Ycuamandyyú",
+   "rivers": [
+    "Jejuí River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Artisanal extraction",
+    "Beach loss",
+    "Livelihoods",
+    "Protected river",
+    "Weak oversight"
+   ],
+   "summary": "Riverside residents of San Pedro de Ycuamandyyú extract sand from the Jejuí River constantly, and several bathing beaches (Ingá, Puma and Pumita) have disappeared, ABC Color's correspondent reports. The river was declared a natural heritage by Law 2350/04, yet people in boats dig sand with shovels, without technical criteria or a permit from the Environment Secretariat (Seam), and sell it to local building-material yards; extraction intensifies during the fishing closed season. A sand worker quoted said the beaches come and go with the river's changing channel and that little sand is taken. The mayor said control is Seam's responsibility. The report notes divided views: some lament the lost beaches while many families depend on selling sand, and it calls for a technical study.",
+   "hasLocalSummary": false,
+   "limitations": "The link between extraction and beach loss is disputed in the article by a sand worker; Seam could not be reached for comment. English headline and summary are machine-assisted translations.",
+   "url": "https://www.abc.com.py/edicion-impresa/suplementos/centinela/desaparecen-playas-del-rio-jejui-debido-a-la-extraccion-de-arena-639452.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "declarado patrimonio natural por Ley N° 2350/04",
+    "las playas Ingá, Puma y Pumita",
+    "Los pobladores en bote, munidos de palas, extraen la arena sin ningún criterio técnico"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1912,6 +1962,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-7",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-6",
    "date": "2026-12-10",

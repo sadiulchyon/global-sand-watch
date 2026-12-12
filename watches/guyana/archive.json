@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "guyana",
  "records": [
   {
@@ -463,6 +463,107 @@
    "collectedAt": "2026-12-10",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "GUY-011",
+   "title": "Contractor accused of using sand from No.63 Beach for project; probe launched",
+   "titleEn": "Contractor accused of using sand from No.63 Beach for project; probe launched",
+   "publisher": "INews Guyana",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-05-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: May 13, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Guyana"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "East Berbice-Corentyne"
+   ],
+   "location": "Number 63 Beach, between Numbers 59 and 63 Villages, Corentyne coast",
+   "rivers": [
+    "Corentyne seashore"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand",
+    "sea defence",
+    "investigation",
+    "public works contract",
+    "collusion allegations"
+   ],
+   "summary": "Guyana's Public Works Ministry ordered an investigation into reports that a contractor, an engineer and regional officials colluded to take sand from the Corentyne seashore at Number 63 Beach for a sea-defence project at Corriverton funded by an Inter-American Development Bank loan. The same contractor had worked on a $444 million rip-rap sea defence between Numbers 59 and 63 Villages and reportedly removed numerous truckloads. Junior minister Deodat Indar said the Sea Defence Board issued a cease order, that the reef is a protected sea-defence reserve, and that no application to remove material had been made. He said the contractor had agreed to return the sand and repair a damaged dam, but he had not yet seen the material restored.",
+   "hasLocalSummary": false,
+   "limitations": "The allegations of collusion are reported, not proven; the contractor is not named in the article and the volume of sand removed is not quantified. Admin (Region Six) inferred from the Corentyne location.",
+   "url": "https://inewsguyana.com/contractor-accused-of-using-sand-from-no-63-beach-for-project-probe-launched/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "After spending $444 million on the Corentyne sea defense",
+    "rip-rap between Numbers 59 and 63 Villages on the Corentyne"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "GUY-012",
+   "title": "Heavily armed men attack Trinidad-owned tug at Grantley Waldron’s sand concession",
+   "titleEn": "Heavily armed men attack Trinidad-owned tug at Grantley Waldron's sand concession",
+   "publisher": "Demerara Waves Online News",
+   "authors": "GxMedia",
+   "category": "News",
+   "date": "2014-01-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2014-01-20T18:39:33+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Guyana"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Upper Demerara-Berbice"
+   ],
+   "location": "Sand Hills sand concession, about 15 miles from Timehri Docks",
+   "rivers": [
+    "Demerara River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand export",
+    "violence",
+    "attack on vessel",
+    "concession dispute"
+   ],
+   "summary": "Six armed men boarded the tug MT Seven Mako near a sand-mining concession at Sand Hills, about 15 miles from Timehri Docks, smashing navigational equipment and robbing the crew, sources told Demerara Waves. The Trinidad-owned vessel was there to load the first shipment of sand from the site, an estimated 5,000 tons bound for St. Lucia. The concession holder rejected the idea of piracy, calling it terrorism and vandalism possibly linked to failed legal efforts to remove him after he won a court case in December 2013. The attackers tied up two guards and took US$400 and GUY$75,000; no one was injured. He planned to strengthen security for vessels.",
+   "hasLocalSummary": false,
+   "limitations": "Based on unnamed sources and the concession holder's own account; the page's visible byline date was later changed (it shows a 2015 update), so the date comes from the page's original publication metadata. The river is not named in the article; Sand Hills lies on the Demerara River (assumed).",
+   "url": "https://demerarawaves.com/2014/01/20/heavily-armed-men-attack-trinidad-owned-tug-at-grantley-waldron-s-sand-concession/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Sources said six pirates arrived by speed boat",
+    "near Dr. Grantley Waldron’s sand mining concession at Sand Hills, about 15 miles from Timehri Docks",
+    "depart for St. Lucia with the estimated 5,000 tons of sand",
+    "He won a court case in December 2013",
+    "The men carted off with US$400, GUY$75,000",
+    "the men tied up two security guards who were armed with batons"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -485,9 +586,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Demerara Waves Online News",
+   "url": "https://demerarawaves.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-5",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

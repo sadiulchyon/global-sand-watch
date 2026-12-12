@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "watch": "argentina",
  "records": [
   {
@@ -1546,6 +1546,53 @@
     "que tiene como consecuencia inundaciones recurrentes en los campos y viviendas de vecinas y vecinos cordobeses"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ARG-033",
+   "title": "Ambiente: abordaron la aptitud ambiental de una arenera en Gualeguay",
+   "titleEn": "Environment: public hearing on the environmental fitness of a sand firm in Gualeguay",
+   "publisher": "Elonce.com",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2024-08-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2 de Agosto de 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Entre Ríos"
+   ],
+   "location": "Cuchilla, Gualeguay department",
+   "rivers": [
+    "Gualeguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Public hearing",
+    "Environmental permit",
+    "Citizen participation",
+    "Provincial regulator"
+   ],
+   "summary": "Entre Ríos's Environment Secretariat held a public hearing at the police station of Distrito Primero Cuchilla, Gualeguay department, on the environmental fitness certificate sought by a company extracting sand from the Gualeguay River, Elonce reports. Residents, environmental organisations, the police chief, company representatives and journalists attended, and officials of the secretariat's water management directorate answered technical questions. The hearing is one of the participation mechanisms set by provincial decree 4977 of 2009. The director who moderated said citizen participation is part of environmental decision-making and described the Gualeguay River as a strategic asset whose conservation the province promotes with local governments and organisations.",
+   "hasLocalSummary": false,
+   "limitations": "Short official-style report; it does not name the company or report what residents said at the hearing. English headline and summary are machine-assisted translations.",
+   "url": "https://www.elonce.com/haciendo-comunidad/abordaron-la-aptitud-ambiental-de-una-arenera-en-gualeguay.htm",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "establecido por el decreto 4977 del gobierno de Entre Ríos, sancionado en 2009"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1808,9 +1855,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Elonce.com",
+   "url": "https://www.elonce.com/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-4",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

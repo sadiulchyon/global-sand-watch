@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "honduras",
  "records": [
   {
@@ -1178,6 +1178,55 @@
     "se puede realizar la extracción hasta dos metros de profundidad"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HND-025",
+   "title": "Arrecian decomisos y capturas por tala indiscriminada del bosque en Atlántida",
+   "titleEn": "Seizures and arrests step up over forest felling in Atlántida, including machinery extracting sand from the Cangrejal River",
+   "publisher": "La Prensa (Honduras)",
+   "authors": "Carlos Molina",
+   "category": "News",
+   "date": "2025-02-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22 de febrero de 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Atlántida"
+   ],
+   "location": "Beside the Cangrejal River, La Ceiba",
+   "rivers": [
+    "Cangrejal River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "machinery seizure",
+    "unpermitted concession",
+    "military enforcement",
+    "detentions"
+   ],
+   "summary": "La Prensa reports on operations by Honduras's Second Environmental Protection Battalion against illegal logging and illegal extraction of stone material from rivers in the eight municipalities of Atlántida. During inspections around a construction company's yard beside the Cangrejal River in La Ceiba, authorities found machinery extracting sand in a concession that had no permit to extract material. A loader, a backhoe and a dump truck were left in custody and the drivers were detained for investigation. The same operations seized 9,375 board feet of timber in Esparta and rescued captive wildlife in Roatán.",
+   "hasLocalSummary": false,
+   "limitations": "Sand extraction is one section of a wider article on environmental enforcement; drivers and company representatives are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.laprensa.hn/honduras/laceiba-operativos-militares-deforestacion-bosque-madera-CG24440673",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "decomisaron 9,375 pies tablares de madera san juan",
+    "en los ocho municipios del departamento de Atlántida",
+    "encontrando una maquinaria extrayendo arena en una concesión que no tiene permiso de extraer material"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1233,6 +1282,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",
