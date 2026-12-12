@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "gambia",
  "records": [
   {
@@ -2003,6 +2003,104 @@
     "Lot 2 in Brufut was supplied with 50 trips of sand"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "GMB-043",
+   "title": "Sand Mining Threatens The Livelihood Of Coastal Communities",
+   "titleEn": "Sand mining threatens the livelihood of coastal communities",
+   "publisher": "The Alkamba Times",
+   "authors": "Mustapha Manneh",
+   "category": "Context",
+   "date": "2021-09-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: September 14, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Gambia"
+   ],
+   "basins": [
+    "gm-coast"
+   ],
+   "counties": [
+    "West Coast"
+   ],
+   "location": "Kartong, Gunjur, Batokunku, Sanyang and Denton Bridge (Banjul)",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal sand mining",
+    "women's gardens",
+    "livelihoods",
+    "community conflict",
+    "Kartong protests"
+   ],
+   "summary": "A feature in The Alkamba Times describes the spread of sand mining for construction and roads along The Gambia's coastal belt, now reaching areas near the capital such as Denton Bridge. A Kartong gardener said mining had taken over the dune area where women grow vegetables and destroyed their fencing, bringing no benefit to locals and splitting families. A Gunjur environmentalist said some families receive payments but that mining has destroyed women's gardens and landscapes. The article recalls that in 2015 a primary school pupil drowned in an unprotected Kartong mining pit, and that protests in Kartong that year led to the arrest of more than 40 people, later acquitted.",
+   "hasLocalSummary": false,
+   "limitations": "Feature based on interviews with a gardener and an environmentalist; it also discusses heavy-mineral sand licences, which are out of scope, and does not always separate the two kinds of mining. Region assumed as West Coast for the Kombo coastal villages.",
+   "url": "https://alkambatimes.com/sand-mining-threatens-the-livelihood-of-coastal-communities/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "In 2015, a young primary school student drowned at a Kartong mining quarry",
+    "led to the arrest of more than 40 people who were later charged"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "GMB-044",
+   "title": "Faraba Tension: Julake Lawfully Issued Sand Mining License",
+   "titleEn": "Faraba tension: Julake lawfully issued sand mining licence",
+   "publisher": "The Standard (Gambia)",
+   "authors": "Mafugi Ceesay",
+   "category": "News",
+   "date": "2018-06-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14 June 2018, 11:44 AM GMT",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Gambia"
+   ],
+   "basins": [
+    "gm-coast"
+   ],
+   "counties": [
+    "West Coast"
+   ],
+   "location": "Faraba Banta",
+   "rivers": [
+    "Gambia River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "licensing",
+    "National Assembly fact-finding",
+    "community consent",
+    "protest",
+    "illegal mining"
+   ],
+   "summary": "Days before the deadly Faraba Banta protest, a member of the National Assembly select committee on environment told The Standard that a fact-finding mission had confirmed that the government, through the geology department in consultation with the National Environment Agency, had licensed Julake enterprise to mine the Faraba riverbank, not the village head as villagers claimed. He said the 3 hectares first allocated had been almost exhausted by illegal miners, so the government granted another 9 hectares. The village development committee, which led protests by thousands of villagers, said community consent had not been sought and the mining was therefore illegal.",
+   "hasLocalSummary": false,
+   "limitations": "Account of one lawmaker and the village committee chairman; the committee's findings were not yet published. The page says only 'river bank of Faraba'; the Gambia River is assumed from the location.",
+   "url": "https://standard.gm/faraba-tension-julake-lawfully-issued-sand-mining-license/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "the 3 hectares that the government of The Gambia allocated to Julake",
+    "That is the reason the government gave him another 9 hectares"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -2138,6 +2236,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-5",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "liberia",
  "records": [
   {
@@ -1333,6 +1333,55 @@
     "Montserrado County District#17 Representative, Bernard Benson, Jr., has called on the Environmental Protection Agency"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "LBR-030",
+   "title": "CDC RAISES ALARM OVER MAKONA RIVER ACTIVITIES, DEMANDS ACCOUNTABILITY AMID LIBERIA–GUINEA BORDER TENSIONS",
+   "titleEn": "CDC raises alarm over Makona River activities, demands accountability amid Liberia–Guinea border tensions",
+   "publisher": "Smart News Liberia",
+   "authors": "Socrates Smythe Saywon",
+   "category": "News",
+   "date": "2026-03-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 18, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [
+    "Lofa"
+   ],
+   "location": "Makona River, Liberia–Guinea border, Foya area",
+   "rivers": [
+    "Makona River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "border tension",
+    "sovereignty",
+    "unauthorised mining",
+    "political accountability",
+    "equipment seizure"
+   ],
+   "summary": "Liberia's opposition Coalition for Democratic Change said in a statement that alleged illegal sand mining and other operations on the Makona River, which forms part of the border with Guinea, might be tied to private interests and could be endangering national security amid rising border tensions in Lofa County. Its national chairman asked whether the Ministry of Mines and Energy had authorised the activity, noted community claims linking it to a reported 10 million dollar project in Foya, and cited reports that Guinean authorities had seized Liberian mining equipment on the river. He called for an investigation and for the river's status to be clearly defined, after some 20 years of calm on the border.",
+   "hasLocalSummary": false,
+   "limitations": "Political statement by an opposition party relying on 'widely discussed reports'; the link to sand mining, the operators and the equipment seizure are not independently confirmed in the article.",
+   "url": "https://smartnewsliberia.com/cdc-raises-alarm-over-makona-river-activities-demands-accountability-amid-liberia-guinea-border-tensions/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "may be connected to a reported $10 million development project in Foya",
+    "For the last 20 years since the end of the Liberian civil conflict"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1468,6 +1517,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-7",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-6",
    "date": "2026-12-10",

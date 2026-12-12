@@ -860,6 +860,54 @@
     "a los cultivos de los sectores Tovar, Las Mercedes, San Antonio, 19 de Abril y Mume de Cúa"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "VEN-019",
+   "title": "Piden canalización de la quebrada Caiza en Soapire",
+   "titleEn": "Residents call for channelling of the Caiza stream in Soapire",
+   "publisher": "Diario La Voz",
+   "authors": "MIP-TUY Agencia",
+   "category": "News",
+   "date": "2013-09-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01/09/2013",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Venezuela"
+   ],
+   "basins": [
+    "ve-rivers"
+   ],
+   "counties": [
+    "Miranda"
+   ],
+   "location": "San Juan de Soapire, Paz Castillo municipality",
+   "rivers": [
+    "Caiza stream"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Channel diversion",
+    "Bank erosion",
+    "Community complaint",
+    "Housing risk"
+   ],
+   "summary": "Residents of San Juan de Soapire in Paz Castillo municipality, Miranda, say they are at high risk because the Caiza stream has shifted course, allegedly as a result of sand extraction that has continued in the area for 10 years, Diario La Voz reports. They demand that the channel be straightened, saying it threatens the San Juan, Caiza and La Calceta communities. A communal council spokesperson said those who work the sand mine leave no collective benefit and that the backyards of more than 20 homes have shrunk through undercutting by the stream. He asked the Environment Ministry to supervise the operation, which residents believe holds permits, and criticised the mayor for neglecting the community.",
+   "hasLocalSummary": false,
+   "limitations": "The link between sand extraction and the stream's diversion is alleged by residents; no operator or official response is given. English headline and summary are machine-assisted translations.",
+   "url": "https://diariolavoz.net/2013/09/01/piden-canalizacion-de-la-quebrada-caiza-en-soapire/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "presuntamente ocasionado por el saque de arena que se mantiene en la zona, desde hace 10 años",
+    "el patio de más de 20 viviendas se ha reducido por el socavamiento de la quebrada"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -905,6 +953,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-5",
    "date": "2026-12-12",

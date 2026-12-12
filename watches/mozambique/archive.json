@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "mozambique",
  "records": [
   {
@@ -1786,6 +1786,55 @@
    "collectedAt": "2026-12-10",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "MOZ-039",
+   "title": "Simplesmente desolador!",
+   "titleEn": "Simply devastating! Drought and Incomati sand miners squeeze Moamba farmers",
+   "publisher": "Jornal Domingo (Sociedade do Notícias)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-01-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 de Janeiro, 2016",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Mozambique"
+   ],
+   "basins": [
+    "mz-other"
+   ],
+   "counties": [
+    "Maputo"
+   ],
+   "location": "Moamba district",
+   "rivers": [
+    "Incomati River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "drought",
+    "farmer-miner conflict",
+    "riverbed barriers",
+    "water flow",
+    "local committee"
+   ],
+   "summary": "A Jornal Domingo field report on the El Niño drought in Moamba district says farmers along the shrunken Incomati River are also in conflict with sand miners working the riverbed. The reporters saw miners building barriers and opening new basins in the bed to reach the best building sand, which farmers say blocks the little water still flowing. A committee of farmers, sand miners, livestock keepers and the local government was formed to find other ways of extracting sand, but eight days later it had made little progress, and three miners were said to be keeping their barriers in place. Government teams were assessing crop losses.",
+   "hasLocalSummary": false,
+   "limitations": "Feature mainly about drought; the sand-mining account rests on reporters' observations and farmers' statements. The Incomati is assigned to the national tag mz-other as instructed. English headline and summary are machine-assisted translations.",
+   "url": "https://jornaldomingo.co.mz/sociedade/simplesmente-desolador/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "volvidos oito dias depois da sua criação, a comissão continua a ter dificuldades",
+    "três areeiros insistem em manter as suas barreiras activas"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1911,6 +1960,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-7",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-6",
    "date": "2026-12-10",

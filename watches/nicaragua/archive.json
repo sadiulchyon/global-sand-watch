@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "nicaragua",
  "records": [
   {
@@ -48,6 +48,55 @@
     "se ubica entre 7 y 8 kilómetros al oeste de la ciudad de Somoto"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "NIC-002",
+   "title": "Diálogo y consenso para regular y controlar la extracción de arena en el río Coco",
+   "titleEn": "Dialogue and consensus to regulate and control sand extraction in the Coco River",
+   "publisher": "TN8",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-02-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 8 de febrero de 2018 3:15 AM",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Nicaragua"
+   ],
+   "basins": [
+    "ni-rivers"
+   ],
+   "counties": [
+    "Nueva Segovia"
+   ],
+   "location": "Ocotal",
+   "rivers": [
+    "Coco River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Municipal regulation",
+    "Licensed sand banks",
+    "Sand workers",
+    "River protection",
+    "Taxes"
+   ],
+   "summary": "The municipality of Ocotal in Nueva Segovia met the local sand diggers' guild to regulate how sand is taken from and sold along the Coco (Segovia) River. A council official said 38 people make a living from the trade. The council, with the environment ministry MARENA, has designated sand banks on technical grounds, closing one and opening another called Cactus. Rules handed to the diggers allow extraction only at the authorised bank, require pits left by sieving to be refilled, ban taking sand from the riverbed itself and ban dumping waste or washing vehicles in the river. Diggers who have paid municipal taxes may operate; others were given until 15 February to pay. A digger said the trade supports housing and jobs and denied that the workers destroy the river.",
+   "hasLocalSummary": false,
+   "limitations": "Report from a government-aligned broadcaster based on statements by the municipal council and one sand digger; no independent view of river conditions or extraction volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://www.tn8.tv/departamentos/443298-dialogo-y-consenso-regular-y-controlar-extraccion-arena-rio-coco/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "primer encuentro con los 38 ciudadanos dedicados a esta actividad económica",
+    "tienen fecha hasta el 15 de febrero para ponerse al día con sus impuestos"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -60,9 +109,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TN8",
+   "url": "https://www.tn8.tv/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-2",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-1",
    "date": "2026-12-10",

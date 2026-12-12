@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "senegal",
  "records": [
   {
@@ -2046,6 +2046,56 @@
     "Frappées pour la deuxième fois depuis 2015 par la houle"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SEN-044",
+   "title": "ENVIRONNEMENT-SENEGAL: L’extraction démesurée du sable marin affecte Malika",
+   "titleEn": "Senegal: excessive marine sand extraction hits Malika",
+   "publisher": "IPS (Inter Press Service) Français",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2009-04-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 April 2009",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Malika commune, north of Dakar",
+   "rivers": [
+    "Malika beach and dune coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "coastal erosion",
+    "lost tax revenue",
+    "extraction fees",
+    "public health"
+   ],
+   "summary": "IPS reports from Malika, on the coast north of Dakar, where officials and residents blame more than 20 years of marine sand extraction for the sea's advance through the dune belt and filao trees, swamping hotels and nearing the school. The outgoing mayor said repeated complaints to ministries went unanswered. An anonymous environment ministry official told IPS that powerful people own the sand trucks and that unpaid taxes cost the state over 300 million CFA francs a year, and that unauthorised night extraction by carts adds to the damage. IPS saw truckers paying a daily 5.000 FCFA extraction fee at the mines service post. Workers defended the jobs, while a clinic nurse linked the site to children's infections.",
+   "hasLocalSummary": false,
+   "limitations": "Claims of revenue loss and official complicity come from an anonymous official and residents; no figures from the mines service. Two other 2009 reports on Malika are already held; this one adds the tax-loss estimate, the extraction fee and the health account. English headline and summary are machine-assisted translations.",
+   "url": "https://ipsnews.net/francais/?p=4330",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "du sable marin, depuis plus de 20 ans, fait avancer la mer qui détruit",
+    "une perte de plus de 300 millions de francs CFA (environ 600.000 dollars) par an",
+    "pour verser 5.000 FCFA (environ 10 dollars) constituant le droit"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2238,9 +2288,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "IPS (Inter Press Service) Français",
+   "url": "https://ipsnews.net/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

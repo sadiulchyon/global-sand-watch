@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "haiti",
  "records": [
   {
@@ -242,6 +242,56 @@
     "an authorization to exploit the pebbles of the coast of this town"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "HTI-006",
+   "title": "Haïti - Environnement : Exploitation illégale des carrières et de rivières",
+   "titleEn": "Haiti: authorities ban taking construction material from the lower Rivière Grise and close quarries in the West department",
+   "publisher": "HaïtiLibre",
+   "authors": "TB/HaïtiLibre",
+   "category": "News",
+   "date": "2013-10-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01/10/2013 14:43:45",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Haiti"
+   ],
+   "basins": [
+    "ht-rivers"
+   ],
+   "counties": [
+    "Ouest"
+   ],
+   "location": "Rivière Grise between the Tabarre bridge and the Route Neuf bridge; Morne l'Hôpital to Laboule 12; Carries and Trou-Forban",
+   "rivers": [
+    "Rivière Grise"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregate",
+    "River sediment"
+   ],
+   "topics": [
+    "Ban",
+    "Illegal extraction",
+    "Quarry closures",
+    "Truck controls",
+    "Mining decree"
+   ],
+   "summary": "Haiti's Bureau of Mines and Energy said it had taken decisions to better regulate quarries and river sediment in the West department. With the environment ministry, sand and aggregate quarries from Morne l'Hôpital to Laboule, except Saint Jude, and those on National Route 1 at Carries and Trou-Forban were closed. Rules on Rivière Grise sediment, described as extracted illegally and chaotically, were promised. A notice from the Prime Minister's office, citing a 1984 decree and article 187 of a 2006 mining decree, banned taking construction materials from the Rivière Grise between the Tabarre bridge and the Route Neuf bridge, and dumping waste in it. Authorised extraction must take place upstream; mines bureau agents, environmental surveillance and police were to check trucks.",
+   "hasLocalSummary": false,
+   "limitations": "Short report of official notices; no volumes, operators or enforcement results are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.haitilibre.com/article-9566-haiti-environnement-exploitation-illegale-des-carrieres-et-de-rivieres.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "en vertu des dispositions du décret du 2 mars 1984 et de l’article 187 du décret du 26 janvier 2006"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -274,9 +324,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "HaïtiLibre",
+   "url": "https://www.haitilibre.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-4",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-3",
    "date": "2026-12-10",

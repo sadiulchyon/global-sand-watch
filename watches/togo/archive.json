@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "togo",
  "records": [
   {
@@ -1638,6 +1638,61 @@
     "le gouvernement depuis 2011 a formellement interdit l’extraction et la vente du sable marin"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "TGO-035",
+   "title": "La très controversée extraction du sable marin par EBOMAF",
+   "titleEn": "The highly controversial extraction of marine sand by EBOMAF",
+   "publisher": "Focus Infos",
+   "authors": "Focus Infos",
+   "category": "News",
+   "date": "2020-10-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Par Focus Infos - 12 octobre 2020",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Togo"
+   ],
+   "basins": [
+    "tg-coast"
+   ],
+   "counties": [
+    "Maritime"
+   ],
+   "location": "Lomé beach between Hôtel Sarakawa and Blue Turtle Bay, near Lomé Containers Terminal",
+   "rivers": [
+    "Lomé beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand ban",
+    "derogation",
+    "road construction",
+    "civil society",
+    "coastal erosion"
+   ],
+   "summary": "Focus Infos reported that the Burkinabè construction firm EBOMAF extracted sand from Lomé beach for the rehabilitation of national road 5, although marine sand extraction on the coast has been banned since 2013 to curb erosion. The paper saw a pit of about 400 m3 near the Lomé container terminal, left by two months of digging. A fisherman said about 10 trucks of 15 tonnes each made two trips a day under police escort, and NGOs estimated about 18 000 tonnes were taken. The article cites the interministerial orders of 5 May 2011 and 15 January 2013 banning coastal sand and gravel removal; the NGO JVE and the dredging firm SAD-Togo denounced double standards, while the environment agency ANGE said the derogation was not illegal.",
+   "hasLocalSummary": false,
+   "limitations": "Volumes are estimates from a fisherman and NGOs; the derogation document itself is not shown. English headline and summary are machine-assisted translations.",
+   "url": "https://focusinfos.tg/la-tres-controversee-extraction-du-sable-marin-par-ebomaf/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "un puits d’environ 400m3 est visible",
+    "Ce sont les séquelles de deux mois d’extraction de sable sur ces lieux",
+    "près de 10 camions d’une capacité de 15 tonnes chacun",
+    "assurant deux voyages quotidiens chacun",
+    "ce sont près de 18.000 tonnes de sables qui auraient été extraits",
+    "N 031/MME/MERF/2011 du 05 mai 2011",
+    "N° 002/MME/MERF/2013 du 15 janvier 2013",
+    "depuis 2013, l’extraction de sable marin est prohibée en bordure de mer"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1843,6 +1898,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

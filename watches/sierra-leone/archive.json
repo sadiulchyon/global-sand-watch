@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "sierra-leone",
  "records": [
   {
@@ -1693,6 +1693,52 @@
     "the drafting of a National Sand Mining Policy in 2016"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SLE-036",
+   "title": "Lungi Residents Worried about Uncontrolled Sand Mining",
+   "titleEn": "Lungi residents worried about uncontrolled sand mining",
+   "publisher": "Sierraloaded",
+   "authors": "Guest contributor",
+   "category": "News",
+   "date": "2022-12-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21 Dec 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [
+    "Port Loko"
+   ],
+   "location": "Lungi town, Kaffu Bullom chiefdom; Mahera beach",
+   "rivers": [
+    "Mahera beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal flooding risk",
+    "tourism",
+    "property damage",
+    "trucks"
+   ],
+   "summary": "Residents of Lungi in Kaffu Bullom chiefdom, Port Loko district, told Sierraloaded they were alarmed at what they called uncontrolled sand mining on the chiefdom's beaches, especially Mahera beach. They said large numbers of trucks haul sand from the beaches every day with impunity, that concrete fences guarding properties near the shore have started to collapse, and that a flood could soon cause major destruction for those living near the beach. They added that the mining had killed tourism in the area, leaving the beach covered in sea debris with little sand left, and asked the authorities to bring the mining under control.",
+   "hasLocalSummary": false,
+   "limitations": "Short report relaying residents' claims; no official response, volumes or operators are given.",
+   "url": "https://sierraloaded.sl/local/lungi-residents-worried-about-uncontrolled-sand-mining/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1808,6 +1854,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

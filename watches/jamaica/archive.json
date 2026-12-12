@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "watch": "jamaica",
  "records": [
   {
@@ -1565,6 +1565,106 @@
     "granted two permits by the Natural Resources Conservation Authority in September 2019"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "JAM-033",
+   "title": "I am not involved in any illegal sand mining - […]",
+   "titleEn": "\"I am not involved in any illegal sand mining\" - developer at Duncans Bay",
+   "publisher": "The Gleaner",
+   "authors": "Christopher Thomas",
+   "category": "News",
+   "date": "2017-08-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: Wednesday | August 16, 2017 | 12:00 AM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Jamaica"
+   ],
+   "basins": [
+    "jm-rivers"
+   ],
+   "counties": [
+    "Trelawny"
+   ],
+   "location": "Duncans Bay; Stewart Castle beach",
+   "rivers": [
+    "Duncans Bay coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand mining",
+    "Night-time extraction allegations",
+    "Licence conditions",
+    "Sea turtle nesting",
+    "Community complaints"
+   ],
+   "summary": "Residents of Duncans Bay in Trelawny alleged that beach sand was being mined at night and stockpiled on a protected green space, and the head of the local citizens' association said trucks came in in about 11:00 at night and left about 5:30 in the morning with sand reportedly taken from the beach at Stewart Castle. The owner of the Duncans Bay Development Company, a former member of parliament, denied any involvement, saying anyone mining at night was stealing. The Gleaner reported that the Prime Minister had the previous month granted the company a sand-mining licence, overturning an earlier rejection by the environment agency NEPA, with conditions limiting mining hours and banning extraction in the turtle nesting season from June to November. NEPA officials were due to tour the area.",
+   "hasLocalSummary": false,
+   "limitations": "The night mining claims are residents' allegations, denied by the company owner; the report gives no finding by NEPA. The original headline names the company owner; the title here paraphrases it.",
+   "url": "https://web4.jamaica-gleaner.com/article/lead-stories/20170817/i-am-not-involved-any-illegal-sand-mining-russell",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "The truck would come in about 11:00 in the night, and every morning, it would leave about 5:30",
+    "no mining during the local sea turtles",
+    "no mining should take place before 8:00 a.m. or after 4:00 p.m. between Mondays and Fridays",
+    "nesting season from June to November"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "JAM-034",
+   "title": "Two Clarendon businessmen charged for illegal sand mining",
+   "titleEn": "Two Clarendon businessmen charged for illegal sand mining",
+   "publisher": "The Gleaner",
+   "authors": "Shanique Samuels",
+   "category": "News",
+   "date": "2015-07-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: Wednesday | July 29, 2015 | 12:00 AM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Jamaica"
+   ],
+   "basins": [
+    "jm-rivers"
+   ],
+   "counties": [
+    "Clarendon"
+   ],
+   "location": "Dry River area, Hayes",
+   "rivers": [
+    "Dry River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Arrests",
+    "Stop order",
+    "Equipment seizure",
+    "Mines and Geology Division"
+   ],
+   "summary": "Clarendon police charged two businessmen, aged 34 and 65, with illegal sand mining after finding them in breach of a stop order, the Gleaner reported. According to investigators, the order had been served on the men in April, directing them to cease and desist from mining in the Dry River area of Hayes. The Mines and Geology Division then asked police to visit the site, where the men were found still operating and were arrested. Police said several pieces of equipment, including a front-end loader, were seized. The report names the men; they are not named here because the source records a charge, not a conviction.",
+   "hasLocalSummary": false,
+   "limitations": "Short police-sourced report of a charge; no outcome of the case, volumes or damage to the river are given.",
+   "url": "https://past.jamaica-gleaner.com/article/news/20150729/two-clarendon-businessmen-charged-illegal-sand-mining",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Charged are 34-year-old Khalil Latchman and 65-year-old Paul Chin",
+    "a stop order was served on the businessmen in April to cease and desist mining operations in the Dry River area in Hayes"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1637,9 +1737,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The Gleaner",
+   "url": "https://web4.jamaica-gleaner.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-4",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",
