@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "watch": "poland",
  "records": [
   {
@@ -1791,6 +1791,59 @@
     "będzie kosztować około 102 mln złotych"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "POL-037",
+   "title": "Rekordowo niska Wisła nie tylko przez suszę. „Rabunkowy biznes”",
+   "titleEn": "Record-low Vistula is not only down to drought: 'a predatory business'",
+   "publisher": "SmogLab",
+   "authors": "Szymon Bujalski",
+   "category": "News",
+   "date": "2025-09-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 06.09.2025",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "vistula"
+   ],
+   "counties": [
+    "Masovian"
+   ],
+   "location": "Warsaw (Siekierki, Gruba Kaśka intake)",
+   "rivers": [
+    "Vistula"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbed erosion",
+    "Commercial sand mines",
+    "NGO appeal",
+    "Environmental decisions",
+    "Water supply"
+   ],
+   "summary": "SmogLab reported that more than 20 NGOs and Warsaw councillors appealed to the mayor of Warsaw not to grant new environmental decisions to companies dredging sand from the Vistula bed, and not to approve a weir planned for the Siekierki power plant intake. After the Warsaw gauge fell to 4 cm in early August, campaigners blamed river regulation and commercial sand extraction, with three mines operating just upstream of the city and the bed said to be falling by up to 25 cm a year. The appeal letter states that annual erosion of the Warsaw reach is about 540 thousand cubic metres, while one sand mine alone was applying to extract about 700 thousand.",
+   "hasLocalSummary": false,
+   "limitations": "Claims are those of NGOs, councillors and experts who signed or support the appeal; the sand companies and the city are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://smoglab.pl/rekordowo-niska-wisla-nie-tylko-przez-susze-rabunkowy-biznes/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "poziom Wisły na stacji pomiarowej w centrum Warszawy spadł do 4 cm",
+    "Trzy z nich operują bezpośrednio przed Warszawą",
+    "najnowsze dane mówią nawet o 25 cm rocznie",
+    "Roczna erozja z warszawskiego odcinka rzeki wynosi ok. 540 tys. m³ osadów",
+    "ubiega się o możliwy pobór wielkości ok. 700 tys. m³",
+    "Ponad 20 organizacji pozarządowych apeluje do prezydenta Warszawy"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2053,9 +2106,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "SmogLab",
+   "url": "https://smoglab.pl/",
+   "kind": "News",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-8",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-7",
    "date": "2026-12-11",
