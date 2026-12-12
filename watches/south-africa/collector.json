@@ -13,6 +13,14 @@
       "name": "Limpopo"
     },
     {
+      "id": "za-orange-vaal",
+      "name": "Orange–Vaal (Gariep)"
+    },
+    {
+      "id": "za-western-cape",
+      "name": "Western Cape rivers and coast"
+    },
+    {
       "id": "za-other",
       "name": "South Africa (other rivers and national scope)"
     }
@@ -60,6 +68,7 @@
     "Mzimkhulu River",
     "Nsikazi River",
     "Ohlanga River",
+    "Platdoring River",
     "Sabie River",
     "Sand River",
     "Tongaat River",
@@ -107,11 +116,13 @@
   "focusedSearches": [
     "South Africa: KwaZulu-Natal and Eastern Cape rivers sand mining",
     "Limpopo sand mining",
+    "Orange–Vaal (Gariep) sand mining",
+    "Western Cape rivers and coast sand mining",
     "South Africa (other rivers and national scope) sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate",
   "scope": "Only include sources substantively about sand and gravel extraction in South Africa. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
-  "basinRule": "KwaZulu-Natal and Eastern Cape rivers and coasts go to za-east-coast; the Limpopo basin to limpopo; everything else and national items to za-other.",
+  "basinRule": "KwaZulu-Natal and Eastern Cape rivers and coasts (uMngeni, Thukela, Mzimvubu and others) go to za-east-coast; the Limpopo basin (incl. the Olifants of Mpumalanga and Limpopo) to limpopo; the Orange, Vaal and their tributaries to za-orange-vaal; Western Cape rivers and coast (Breede, Berg, Olifants–Doring) to za-western-cape; everything else and national items to za-other.",
   "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
   "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
   "nationalBasin": "za-other"

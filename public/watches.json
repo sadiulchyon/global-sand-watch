@@ -440,6 +440,8 @@
       "basins": [
         "za-east-coast",
         "limpopo",
+        "za-orange-vaal",
+        "za-western-cape",
         "za-other"
       ],
       "defaultBasin": "za-other",
@@ -523,6 +525,8 @@
         "yangtze",
         "pearl",
         "huai",
+        "cn-yellow",
+        "cn-southeast",
         "cn-coast",
         "cn-national"
       ],
@@ -709,6 +713,9 @@
         "Italy"
       ],
       "basins": [
+        "it-po",
+        "it-adige-venetian",
+        "it-south",
         "it-rivers"
       ],
       "defaultBasin": "it-rivers",
@@ -735,6 +742,11 @@
       ],
       "basins": [
         "ebro",
+        "es-guadalquivir",
+        "es-tagus",
+        "es-duero",
+        "es-minho",
+        "es-jucar-segura",
         "es-other"
       ],
       "defaultBasin": "es-other",
@@ -1226,8 +1238,13 @@
       ],
       "basins": [
         "rhone",
-        "fr-other",
-        "north-sea"
+        "fr-loire",
+        "fr-seine",
+        "fr-garonne",
+        "fr-rhine",
+        "fr-atlantic",
+        "north-sea",
+        "fr-other"
       ],
       "defaultBasin": "fr-other",
       "languages": [
@@ -1308,6 +1325,7 @@
       ],
       "basins": [
         "vistula",
+        "pl-oder",
         "pl-other"
       ],
       "defaultBasin": "pl-other",
@@ -5141,7 +5159,7 @@
         24.6,
         -30.2
       ],
-      "note": "Vaal and Orange system, Mpumalanga's Inkomati rivers, the Western and Northern Cape, and national items."
+      "note": "Mpumalanga's Inkomati and Usutu rivers, other rivers outside the named basins, and national items."
     },
     {
       "id": "ug-rivers",
@@ -5348,10 +5366,10 @@
         "China"
       ],
       "pin": [
-        108.5,
-        35.0
+        103.0,
+        34.0
       ],
-      "note": "Yellow, Songhua, Min, Han (Guangdong) and other rivers, and China-wide law, policy and enforcement. The upper Mekong (Lancang) is covered by Mekong Sand Watch."
+      "note": "Rivers outside the named basins (the southwest and northwest) and China-wide law, policy and enforcement. The upper Mekong (Lancang) is covered by Mekong Sand Watch."
     },
     {
       "id": "tw-rivers",
@@ -5508,8 +5526,8 @@
     },
     {
       "id": "it-rivers",
-      "name": "Italy rivers and coasts",
-      "short": "Italy",
+      "name": "Italy: other rivers, coasts and national scope",
+      "short": "Italy other",
       "region": "Europe",
       "countries": [
         "Italy"
@@ -5518,10 +5536,10 @@
         "Italy"
       ],
       "pin": [
-        11.6,
-        45.1
+        13.4,
+        43.3
       ],
-      "note": "Po and its tributaries, the Piave, Brenta and Tagliamento, the Arno and other Apennine rivers, southern rivers, and beach sand."
+      "note": "Ligurian, Adriatic and other central Italian rivers outside the named basins, northern and central coasts, and national items."
     },
     {
       "id": "ebro",
@@ -5542,7 +5560,7 @@
     },
     {
       "id": "es-other",
-      "name": "Spain: other rivers and coasts",
+      "name": "Spain: other rivers, coasts and national scope",
       "short": "Spain other",
       "region": "Europe",
       "countries": [
@@ -5553,9 +5571,9 @@
       ],
       "pin": [
         -3.9,
-        39.6
+        40.4
       ],
-      "note": "Tagus–Jarama, Duero, Guadalquivir, Miño and Galician rivers, Mediterranean coastal rivers and ephemeral streams, and beach and seabed sand."
+      "note": "Cantabrian and Basque rivers, Catalan rivers outside the Ebro, the Balearic and Canary Islands, beach and seabed sand, and national items."
     },
     {
       "id": "gr-rivers",
@@ -5841,7 +5859,7 @@
     },
     {
       "id": "pl-other",
-      "name": "Poland: Oder, other rivers, coast and national scope",
+      "name": "Poland: Baltic coast, Pomeranian rivers and national scope",
       "short": "Poland other",
       "region": "Europe",
       "countries": [
@@ -5851,10 +5869,10 @@
         "Poland"
       ],
       "pin": [
-        18.0,
-        52.2
+        17.5,
+        54.4
       ],
-      "note": "The Oder and Warta, Baltic coast, and national items."
+      "note": "Baltic coast and seabed, Pomeranian rivers flowing straight to the sea, and national items."
     },
     {
       "id": "tigris-euphrates",
@@ -7429,6 +7447,312 @@
       "note": "Gravel and sand taken from rivers, glacial outwash plains, beaches and the seabed."
     },
     {
+      "id": "cn-yellow",
+      "name": "Yellow River (Huang He)",
+      "short": "Yellow River",
+      "region": "East Asia",
+      "countries": [
+        "China"
+      ],
+      "covered": [
+        "China"
+      ],
+      "pin": [
+        113.0,
+        34.9
+      ],
+      "note": "The Yellow River main stem and tributaries such as the Wei and Fen, from Qinghai to the Shandong delta."
+    },
+    {
+      "id": "cn-southeast",
+      "name": "China: Min, Qiantang and southeast coastal rivers",
+      "short": "SE China rivers",
+      "region": "East Asia",
+      "countries": [
+        "China"
+      ],
+      "covered": [
+        "China"
+      ],
+      "pin": [
+        118.6,
+        26.6
+      ],
+      "note": "The Min, Jiulong, Qiantang, Ou, Han (Chaozhou) and other rivers of Fujian, Zhejiang and eastern Guangdong that drain straight to the sea."
+    },
+    {
+      "id": "it-po",
+      "name": "Po",
+      "short": "Po",
+      "region": "Europe",
+      "countries": [
+        "Italy"
+      ],
+      "covered": [
+        "Italy"
+      ],
+      "pin": [
+        10.5,
+        45.05
+      ],
+      "note": "The Po and its tributaries (Ticino, Adda, Oglio, Mincio, Tanaro, Trebbia, Taro and others)."
+    },
+    {
+      "id": "it-adige-venetian",
+      "name": "Adige and Venetian–Friulian rivers",
+      "short": "Adige–Veneto",
+      "region": "Europe",
+      "countries": [
+        "Italy"
+      ],
+      "covered": [
+        "Italy"
+      ],
+      "pin": [
+        12.2,
+        45.9
+      ],
+      "note": "The Adige, Brenta, Piave, Livenza, Tagliamento and Isonzo, and the Venetian and Friulian coasts."
+    },
+    {
+      "id": "it-south",
+      "name": "Southern Italy and the islands",
+      "short": "S Italy",
+      "region": "Europe",
+      "countries": [
+        "Italy"
+      ],
+      "covered": [
+        "Italy"
+      ],
+      "pin": [
+        15.9,
+        39.2
+      ],
+      "note": "Rivers and fiumare of Campania, Apulia, Basilicata and Calabria, Sicily and Sardinia, and their coasts."
+    },
+    {
+      "id": "es-guadalquivir",
+      "name": "Guadalquivir",
+      "short": "Guadalquivir",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -5.0,
+        37.7
+      ],
+      "note": "The Guadalquivir and its tributaries (Genil, Guadiamar and others) and its estuary."
+    },
+    {
+      "id": "es-tagus",
+      "name": "Tagus (Tajo)",
+      "short": "Tagus",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -4.0,
+        39.9
+      ],
+      "note": "The Tagus and its tributaries (Jarama, Henares, Alberche, Tiétar, Alagón)."
+    },
+    {
+      "id": "es-duero",
+      "name": "Duero",
+      "short": "Duero",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -4.6,
+        41.6
+      ],
+      "note": "The Duero and its tributaries (Pisuerga, Esla, Tormes, Arlanza and others)."
+    },
+    {
+      "id": "es-minho",
+      "name": "Miño–Sil and Galician rivers",
+      "short": "Miño–Sil",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -7.9,
+        42.5
+      ],
+      "note": "The Miño and Sil and the other rivers and rías of Galicia."
+    },
+    {
+      "id": "es-jucar-segura",
+      "name": "Júcar, Segura and Mediterranean rivers",
+      "short": "Júcar–Segura",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -1.0,
+        38.9
+      ],
+      "note": "The Júcar, Turia, Segura and other rivers and ramblas of Valencia, Murcia and eastern Andalusia."
+    },
+    {
+      "id": "fr-loire",
+      "name": "Loire",
+      "short": "Loire",
+      "region": "Europe",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        0.7,
+        47.3
+      ],
+      "note": "The Loire and its tributaries (Allier, Cher, Vienne, Maine) and its estuary."
+    },
+    {
+      "id": "fr-seine",
+      "name": "Seine",
+      "short": "Seine",
+      "region": "Europe",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        2.6,
+        48.7
+      ],
+      "note": "The Seine and its tributaries (Marne, Oise, Yonne, Aube) and the Bassée floodplain."
+    },
+    {
+      "id": "fr-garonne",
+      "name": "Garonne, Dordogne and Adour",
+      "short": "Garonne",
+      "region": "Europe",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        0.3,
+        44.4
+      ],
+      "note": "The Garonne, Dordogne, Lot, Tarn, Adour and other rivers of the southwest, and the Gironde."
+    },
+    {
+      "id": "fr-rhine",
+      "name": "Rhine, Moselle and Meuse",
+      "short": "Rhine",
+      "region": "Europe",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        7.6,
+        48.6
+      ],
+      "note": "The French Rhine and Ill, the Moselle and the Meuse."
+    },
+    {
+      "id": "fr-atlantic",
+      "name": "France: Brittany and Atlantic coasts",
+      "short": "French Atlantic",
+      "region": "Europe",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        -3.6,
+        47.5
+      ],
+      "note": "Beach, dune and marine sand on the Bay of Biscay and southern Brittany coasts."
+    },
+    {
+      "id": "pl-oder",
+      "name": "Oder (Odra) and Warta",
+      "short": "Oder",
+      "region": "Europe",
+      "countries": [
+        "Poland"
+      ],
+      "covered": [
+        "Poland"
+      ],
+      "pin": [
+        16.6,
+        51.6
+      ],
+      "note": "The Oder and its tributaries (Warta, Noteć, Bóbr, Nysa Kłodzka, Nysa Łużycka) and the Szczecin Lagoon."
+    },
+    {
+      "id": "za-orange-vaal",
+      "name": "Orange–Vaal (Gariep)",
+      "short": "Orange–Vaal",
+      "region": "Southern Africa",
+      "countries": [
+        "South Africa"
+      ],
+      "covered": [
+        "South Africa"
+      ],
+      "pin": [
+        25.5,
+        -29.0
+      ],
+      "note": "The Orange and Vaal and their tributaries (Caledon, Riet, Modder, Klip, Wilge)."
+    },
+    {
+      "id": "za-western-cape",
+      "name": "Western Cape rivers and coast",
+      "short": "Western Cape",
+      "region": "Southern Africa",
+      "countries": [
+        "South Africa"
+      ],
+      "covered": [
+        "South Africa"
+      ],
+      "pin": [
+        19.4,
+        -33.7
+      ],
+      "note": "The Breede, Berg, Olifants–Doring and Gouritz rivers, and the Western Cape coast."
+    },
+    {
       "id": "kh-coastal",
       "name": "Cambodia: Koh Kong coastal estuaries",
       "short": "Koh Kong",
@@ -7588,7 +7912,7 @@
     },
     {
       "id": "vistula",
-      "name": "Vistula (Polish Carpathian rivers)",
+      "name": "Vistula (Wisła) and its tributaries",
       "short": "Vistula",
       "region": "Europe",
       "countries": [
@@ -7599,9 +7923,9 @@
       ],
       "pin": [
         20.1,
-        49.6
+        50.6
       ],
-      "note": "Dunajec, Wisłoka and other Carpathian tributaries of the Vistula."
+      "note": "The Vistula and its tributaries (Dunajec, San, Wisłoka, Pilica, Bug, Narew and others)."
     },
     {
       "id": "danube",

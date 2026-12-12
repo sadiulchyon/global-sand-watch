@@ -95,6 +95,10 @@ for f in sorted((work / 'press').glob('*.json')):
         if c.get('url') in confirmed: c = {**c, 'dateConfirmed': confirmed[c['url']]}
         by_region.setdefault(key, []).append((f.name, c))
 
+# --refresh id,id: also rewrite these collections' registry entries, collector config and plan when no candidate is new (after a basin change)
+if '--refresh' in args:
+    for k in args[args.index('--refresh') + 1].split(','): by_region.setdefault(k, [])
+
 basin_defs = {b[0]: b for b in R.BASINS}
 reg_basins = {b['id']: b for b in reg['basins']}
 added_total = 0

@@ -9,12 +9,32 @@
       "name": "Rhône and French Alpine rivers"
     },
     {
-      "id": "fr-other",
-      "name": "France: Loire and other rivers and coasts"
+      "id": "fr-loire",
+      "name": "Loire"
+    },
+    {
+      "id": "fr-seine",
+      "name": "Seine"
+    },
+    {
+      "id": "fr-garonne",
+      "name": "Garonne, Dordogne and Adour"
+    },
+    {
+      "id": "fr-rhine",
+      "name": "Rhine, Moselle and Meuse"
+    },
+    {
+      "id": "fr-atlantic",
+      "name": "France: Brittany and Atlantic coasts"
     },
     {
       "id": "north-sea",
       "name": "North Sea and neighbouring seas: marine aggregates"
+    },
+    {
+      "id": "fr-other",
+      "name": "France: Loire and other rivers and coasts"
     }
   ],
   "counties": [
@@ -107,12 +127,17 @@
   ],
   "focusedSearches": [
     "Rhône and French Alpine rivers sand mining",
-    "France: Loire and other rivers and coasts sand mining",
-    "North Sea and neighbouring seas: marine aggregates sand mining"
+    "Loire sand mining",
+    "Seine sand mining",
+    "Garonne, Dordogne and Adour sand mining",
+    "Rhine, Moselle and Meuse sand mining",
+    "France: Brittany and Atlantic coasts sand mining",
+    "North Sea and neighbouring seas: marine aggregates sand mining",
+    "France: Loire and other rivers and coasts sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate|extraction|gravières",
   "scope": "Only include sources substantively about sand and gravel extraction in France. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
-  "basinRule": "Rhône system to rhone; marine aggregates off the Channel and North Sea coasts to north-sea; Loire, other rivers, other coasts and national items to fr-other.",
+  "basinRule": "Rhône system to rhone; Loire to fr-loire; Seine to fr-seine; Garonne, Dordogne and Adour to fr-garonne; Rhine, Moselle and Meuse to fr-rhine; marine aggregates off the Channel and North Sea coasts (incl. northern Brittany) to north-sea; Bay of Biscay and southern Brittany coasts to fr-atlantic; Guadeloupe and Martinique to fr-antilles; French Guiana to fr-guiana; Réunion and Mayotte to fr-indian-ocean; other rivers, the Mediterranean coast outside the Rhône, Corsica and national items to fr-other.",
   "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
   "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
   "nationalBasin": "fr-other"

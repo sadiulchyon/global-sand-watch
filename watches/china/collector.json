@@ -17,6 +17,14 @@
       "name": "Huai (incl. Lake Hongze)"
     },
     {
+      "id": "cn-yellow",
+      "name": "Yellow River (Huang He)"
+    },
+    {
+      "id": "cn-southeast",
+      "name": "China: Min, Qiantang and southeast coastal rivers"
+    },
+    {
       "id": "cn-coast",
       "name": "China: sea sand and coastal waters"
     },
@@ -139,12 +147,14 @@
     "Yangtze (Chang Jiang) sand mining",
     "Pearl (Zhujiang) sand mining",
     "Huai (incl. Lake Hongze) sand mining",
+    "Yellow River (Huang He) sand mining",
+    "China: Min, Qiantang and southeast coastal rivers sand mining",
     "China: sea sand and coastal waters sand mining",
     "China (other rivers and national scope) sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate|河道采砂管理|盗采江砂|盗采海砂|鄱阳湖|采砂船|长江|非法采砂",
   "scope": "Only include sources substantively about sand and gravel extraction in China. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
-  "basinRule": "The Yangtze with Poyang and Dongting lakes and its tributaries go to yangtze; the Xijiang, Beijiang, Dongjiang and Pearl River Delta to pearl; the Huai and Lake Hongze to huai; sea sand to cn-coast; other rivers and national items to cn-national. Lancang (upper Mekong) items belong to Mekong Sand Watch.",
+  "basinRule": "The Yangtze with Poyang and Dongting lakes and its tributaries go to yangtze; the Xijiang, Beijiang, Dongjiang and Pearl River Delta to pearl; the Huai and Lake Hongze to huai; the Yellow River and its tributaries to cn-yellow; the Min, Qiantang, Han (Chaozhou) and other Fujian, Zhejiang and eastern Guangdong rivers to cn-southeast; the Hai, Liao, Songhua and other northern rivers to cn-north; sea sand to cn-coast; other rivers and national items to cn-national. Lancang (upper Mekong) items belong to Mekong Sand Watch.",
   "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
   "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
   "nationalBasin": "cn-national"

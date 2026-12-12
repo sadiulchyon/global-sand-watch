@@ -24,6 +24,14 @@
    "name": "Huai (incl. Lake Hongze)"
   },
   {
+   "id": "cn-yellow",
+   "name": "Yellow River (Huang He)"
+  },
+  {
+   "id": "cn-southeast",
+   "name": "China: Min, Qiantang and southeast coastal rivers"
+  },
+  {
    "id": "cn-coast",
    "name": "China: sea sand and coastal waters"
   },
@@ -32,7 +40,7 @@
    "name": "China (other rivers and national scope)"
   }
  ],
- "basinAssignment": "The Yangtze with Poyang and Dongting lakes and its tributaries go to yangtze; the Xijiang, Beijiang, Dongjiang and Pearl River Delta to pearl; the Huai and Lake Hongze to huai; sea sand to cn-coast; other rivers and national items to cn-national. Lancang (upper Mekong) items belong to Mekong Sand Watch.",
+ "basinAssignment": "The Yangtze with Poyang and Dongting lakes and its tributaries go to yangtze; the Xijiang, Beijiang, Dongjiang and Pearl River Delta to pearl; the Huai and Lake Hongze to huai; the Yellow River and its tributaries to cn-yellow; the Min, Qiantang, Han (Chaozhou) and other Fujian, Zhejiang and eastern Guangdong rivers to cn-southeast; the Hai, Liao, Songhua and other northern rivers to cn-north; sea sand to cn-coast; other rivers and national items to cn-national. Lancang (upper Mekong) items belong to Mekong Sand Watch.",
  "searchTerms": {
   "Chinese": [
    "非法采砂",
@@ -109,7 +117,6 @@
   "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
  ],
  "firstMilestones": [
-  "Owner review of the seed records.",
   "Wider coverage of local-language outlets and official documents.",
   "Add this country to the daily collector once its API keys are set."
  ],

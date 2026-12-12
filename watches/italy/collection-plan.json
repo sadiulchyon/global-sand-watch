@@ -12,11 +12,23 @@
  "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
  "basins": [
   {
+   "id": "it-po",
+   "name": "Po"
+  },
+  {
+   "id": "it-adige-venetian",
+   "name": "Adige and Venetian–Friulian rivers"
+  },
+  {
+   "id": "it-south",
+   "name": "Southern Italy and the islands"
+  },
+  {
    "id": "it-rivers",
-   "name": "Italy rivers and coasts"
+   "name": "Italy: other rivers, coasts and national scope"
   }
  ],
- "basinAssignment": "File every record under it-rivers.",
+ "basinAssignment": "The Po and its tributaries go to it-po; the Adige, Brenta, Piave, Tagliamento and Isonzo to it-adige-venetian; the Arno and Tuscan rivers to it-arno; the Tiber to it-tiber; Campania, Apulia, Basilicata, Calabria, Sicily and Sardinia to it-south; everything else and national items to it-rivers.",
  "searchTerms": {
   "Italian": [
    "escavazioni abusive in alveo",

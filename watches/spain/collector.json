@@ -9,8 +9,28 @@
       "name": "Ebro"
     },
     {
+      "id": "es-guadalquivir",
+      "name": "Guadalquivir"
+    },
+    {
+      "id": "es-tagus",
+      "name": "Tagus (Tajo)"
+    },
+    {
+      "id": "es-duero",
+      "name": "Duero"
+    },
+    {
+      "id": "es-minho",
+      "name": "Miño–Sil and Galician rivers"
+    },
+    {
+      "id": "es-jucar-segura",
+      "name": "Júcar, Segura and Mediterranean rivers"
+    },
+    {
       "id": "es-other",
-      "name": "Spain: other rivers and coasts"
+      "name": "Spain: other rivers, coasts and national scope"
     }
   ],
   "counties": [
@@ -105,11 +125,16 @@
   ],
   "focusedSearches": [
     "Ebro sand mining",
-    "Spain: other rivers and coasts sand mining"
+    "Guadalquivir sand mining",
+    "Tagus (Tajo) sand mining",
+    "Duero sand mining",
+    "Miño–Sil and Galician rivers sand mining",
+    "Júcar, Segura and Mediterranean rivers sand mining",
+    "Spain: other rivers, coasts and national scope sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate|extracción|gravera",
   "scope": "Only include sources substantively about sand and gravel extraction in Spain. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
-  "basinRule": "The Ebro and its tributaries go to ebro; everything else and national items go to es-other.",
+  "basinRule": "File by the named river: Ebro to ebro, Guadalquivir to es-guadalquivir, Tagus (incl. Jarama) to es-tagus, Duero to es-duero, Guadiana to es-guadiana, Miño–Sil and Galician rivers to es-minho, Júcar, Turia, Segura and Mediterranean ramblas to es-jucar-segura; coasts, islands, other rivers and national items to es-other.",
   "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
   "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
   "nationalBasin": "es-other"

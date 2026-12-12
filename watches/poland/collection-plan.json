@@ -13,14 +13,18 @@
  "basins": [
   {
    "id": "vistula",
-   "name": "Vistula (Polish Carpathian rivers)"
+   "name": "Vistula (Wisła) and its tributaries"
+  },
+  {
+   "id": "pl-oder",
+   "name": "Oder (Odra) and Warta"
   },
   {
    "id": "pl-other",
-   "name": "Poland: Oder, other rivers, coast and national scope"
+   "name": "Poland: Baltic coast, Pomeranian rivers and national scope"
   }
  ],
- "basinAssignment": "Vistula and its tributaries go to vistula; Oder system, coast and national items to pl-other.",
+ "basinAssignment": "Vistula and its tributaries (incl. Bug, Narew, San) go to vistula; the Oder and Warta system to pl-oder; the Baltic coast, Pomeranian rivers and national items to pl-other.",
  "searchTerms": {
   "Polish": [
    "nielegalne wydobycie piasku z rzeki",

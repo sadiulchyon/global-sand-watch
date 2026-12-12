@@ -6,11 +6,15 @@
   "basins": [
     {
       "id": "vistula",
-      "name": "Vistula (Polish Carpathian rivers)"
+      "name": "Vistula (Wisła) and its tributaries"
+    },
+    {
+      "id": "pl-oder",
+      "name": "Oder (Odra) and Warta"
     },
     {
       "id": "pl-other",
-      "name": "Poland: Oder, other rivers, coast and national scope"
+      "name": "Poland: Baltic coast, Pomeranian rivers and national scope"
     }
   ],
   "counties": [
@@ -63,12 +67,13 @@
     "nielegalne wydobycie piasku z rzeki"
   ],
   "focusedSearches": [
-    "Vistula (Polish Carpathian rivers) sand mining",
-    "Poland: Oder, other rivers, coast and national scope sand mining"
+    "Vistula (Wisła) and its tributaries sand mining",
+    "Oder (Odra) and Warta sand mining",
+    "Poland: Baltic coast, Pomeranian rivers and national scope sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate|nielegalna|nielegalne|pobór|wydobycie",
   "scope": "Only include sources substantively about sand and gravel extraction in Poland. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
-  "basinRule": "Vistula and its tributaries go to vistula; Oder system, coast and national items to pl-other.",
+  "basinRule": "Vistula and its tributaries (incl. Bug, Narew, San) go to vistula; the Oder and Warta system to pl-oder; the Baltic coast, Pomeranian rivers and national items to pl-other.",
   "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
   "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
   "nationalBasin": "pl-other"

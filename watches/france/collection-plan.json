@@ -16,15 +16,35 @@
    "name": "Rhône and French Alpine rivers"
   },
   {
-   "id": "fr-other",
-   "name": "France: Loire and other rivers and coasts"
+   "id": "fr-loire",
+   "name": "Loire"
+  },
+  {
+   "id": "fr-seine",
+   "name": "Seine"
+  },
+  {
+   "id": "fr-garonne",
+   "name": "Garonne, Dordogne and Adour"
+  },
+  {
+   "id": "fr-rhine",
+   "name": "Rhine, Moselle and Meuse"
+  },
+  {
+   "id": "fr-atlantic",
+   "name": "France: Brittany and Atlantic coasts"
   },
   {
    "id": "north-sea",
    "name": "North Sea and neighbouring seas: marine aggregates"
+  },
+  {
+   "id": "fr-other",
+   "name": "France: Loire and other rivers and coasts"
   }
  ],
- "basinAssignment": "Rhône system to rhone; marine aggregates off the Channel and North Sea coasts to north-sea; Loire, other rivers, other coasts and national items to fr-other.",
+ "basinAssignment": "Rhône system to rhone; Loire to fr-loire; Seine to fr-seine; Garonne, Dordogne and Adour to fr-garonne; Rhine, Moselle and Meuse to fr-rhine; marine aggregates off the Channel and North Sea coasts (incl. northern Brittany) to north-sea; Bay of Biscay and southern Brittany coasts to fr-atlantic; Guadeloupe and Martinique to fr-antilles; French Guiana to fr-guiana; Réunion and Mayotte to fr-indian-ocean; other rivers, the Mediterranean coast outside the Rhône, Corsica and national items to fr-other.",
  "searchTerms": {
   "French": [
    "extraction de granulats lit de la rivière",
