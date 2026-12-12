@@ -1583,6 +1583,100 @@
     "регистрирани общо читири сигнала, като за един от тях е установен"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BGR-035",
+   "title": "Селски кметове контролират добива на пясък",
+   "titleEn": "Village mayors to police sand extraction along the Kamchia",
+   "publisher": "DarikNews.bg",
+   "authors": "BGNES",
+   "category": "News",
+   "date": "2017-08-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 август 2017 14:28",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Shumen"
+   ],
+   "location": "Kamchia river near the villages of Marash, Salmanovo, Radko Dimitrievo and Ivanski, Shumen municipality",
+   "rivers": [
+    "Kamchia"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Municipal ban",
+    "Illegal extraction",
+    "Local control"
+   ],
+   "summary": "After cases of illegal extraction of gravel and sand from river deposits along the Kamchia were found, the mayor of Shumen municipality issued an order expressly banning extraction of aggregates by companies and individuals without the required permits. The same order makes the mayors of the villages of Marash, Salmanovo, Radko Dimitrievo and Ivanski responsible for controlling prospecting, exploration and extraction of underground resources. Offenders working without a permit, or under a suspended concession, will be sanctioned.",
+   "hasLocalSummary": false,
+   "limitations": "Short municipal announcement; gives no data on the scale of illegal extraction. English headline and summary are machine-assisted translations.",
+   "url": "https://dariknews.bg/regioni/selski-kmetove-kontrolirat-dobiva-na-piasyk-2041595",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "BGR-036",
+   "title": "Предстои обществено обсъждане на Доклад по ОВОС на инвестиционно предложение за добив на инертни материали от река Дунав",
+   "titleEn": "Public hearing ahead on EIA report for extraction of aggregates from the Danube at the Mishka section",
+   "publisher": "DarikNews.bg (Darik Ruse)",
+   "authors": "Darik Ruse",
+   "category": "News",
+   "date": "2017-01-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 януари 2017 10:59",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Ruse",
+    "Slivo Pole"
+   ],
+   "location": "Danube channel, Mishka section (km 462.0 to km 459.4), near Babovo, Slivo Pole municipality",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental impact assessment",
+    "Public consultation",
+    "Riverbed extraction project"
+   ],
+   "summary": "The Ruse regional environment and water inspectorate announced a public hearing on the environmental impact assessment report for a project to extract sand and gravel from alluvial deposits in the Danube channel at the Mishka section, between km 462.0 and km 459.4, near the village of Babovo in Slivo Pole municipality. The developer is Karieri za chakal i pyasak – Bulgaria EAD of Sofia. The hearing was set for 16.01.2017 in the community centre in Ryahovo, and the report was made available at the municipality, village halls, the inspectorate, the environment ministry and the developer.",
+   "hasLocalSummary": false,
+   "limitations": "Procedural notice; gives no planned volumes and no outcome of the assessment. English headline and summary are machine-assisted translations.",
+   "url": "https://dariknews.bg/regioni/predstoi-obshtestveno-obsyzhdane-na-doklad-po-ovos-na-investicionno-predlozhenie-za-dobiv-na-inertni-materiali-ot-reka-dunav-1636041",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-11",
+   "figureQuotes": [
+    "участък „Мишка“ (км 462.0 – км 459.4), в района на с. Бабово",
+    "Срещата за обществено обсъждане ще се проведе на 16.01.2017 г."
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1745,9 +1839,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "DarikNews.bg",
+   "url": "https://dariknews.bg/",
+   "kind": "News",
+   "languages": [
+    "Bulgarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "DarikNews.bg (Darik Ruse)",
+   "url": "https://dariknews.bg/",
+   "kind": "News",
+   "languages": [
+    "Bulgarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-11-8",
+   "date": "2026-12-11",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-7",
    "date": "2026-12-11",
