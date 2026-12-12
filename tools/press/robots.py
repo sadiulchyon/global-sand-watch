@@ -16,7 +16,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 AGENTS = ('claude-user', 'claudebot', 'claude-searchbot', 'claude-web', 'anthropic-ai')
-UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36'
+# Identify honestly as the agent whose robots.txt rules we follow (owner decision, 12 December 2026).
+UA = 'Mozilla/5.0 (compatible; Claude-User/1.0)'
 
 # Approved by the owner on 2026-12-05: two APIs that their operators publish for programmatic use, although the
 # host's robots.txt closes them to crawlers. Only these exact endpoints; nothing else on either host is exempt.

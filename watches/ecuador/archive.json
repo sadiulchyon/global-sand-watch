@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "ecuador",
  "records": [
   {
@@ -1381,6 +1381,61 @@
     "poniendo en riesgo la hidroeléctrica de Nayón que está a solo 1.900 metros"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "ECU-028",
+   "title": "Ordenanza que delimita las áreas extractivas de materiales áridos y pétreos en la jurisdicción del cantón Daule",
+   "titleEn": "Daule ordinance delimits extraction areas, including the beds of the Daule and Pula rivers for sand",
+   "publisher": "GAD Ilustre Municipalidad del cantón Daule (Gaceta Oficial 85)",
+   "authors": "Concejo Municipal de Daule",
+   "category": "Official",
+   "date": "2020-06-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: a los cuatro días del mes de junio de dos mil veinte (Signature date written in words on the page: \"a los cuatro días del mes de junio de dos mil veinte\" (4 June 2020); confirmed by hand.; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Guayas"
+   ],
+   "location": "Daule canton",
+   "rivers": [
+    "Daule River",
+    "Pula River"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "Zoning",
+    "Riverbed extraction",
+    "Municipal regulation",
+    "Buffer zones"
+   ],
+   "summary": "Daule canton's municipal council, Guayas province, issued an ordinance delimiting where aggregates and stone may be extracted. Besides open-pit areas (Área Norte with 128 hectares, Área Central with 198, Área Este with 464 and Área Sur with 411), it creates two areas for extracting sand and stockpiling it in riverbeds: the bed of the Daule River and a stretch of 28,5 kilometres of the Pula River to its mouth, plus 3,5 kilometres of the Daule bed. Municipal permits may be granted only inside these areas. It sets 100-metre buffer zones between extraction areas and nearby land, which housing projects must keep as native tree screens. It cites the municipality's constitutional power over aggregates in riverbeds, lakes, beaches and quarries.",
+   "hasLocalSummary": false,
+   "limitations": "Regulatory text; it does not report extraction volumes or impacts. The ordinance was signed in June 2020; the gazette PDF was uploaded in 2023. English headline and summary are machine-assisted translations.",
+   "url": "https://daule.gob.ec/wp-content/uploads/2023/09/GACETA_85.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Área Norte con una superficie de 128 Has",
+    "Área Central con una superficie de 198 Has",
+    "Área Este con una superficie de 464 Has",
+    "Área Sur con una superficie de 411 Has",
+    "comprende 28,5 kilómetros de cauce del Río Pula",
+    "comprende 3,5 kilómetros de cauce del Río Daule",
+    "espacio comprendido por 100 metros entre el límite de las áreas extractivas"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1543,9 +1598,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "GAD Ilustre Municipalidad del cantón Daule (Gaceta Oficial 85)",
+   "url": "https://daule.gob.ec/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-5",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

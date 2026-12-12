@@ -15,7 +15,14 @@ pages = Path(args[args.index('--pages') + 1]); out = Path(args[args.index('--out
 skip = {args[args.index('--pages') + 1], args[args.index('--out') + 1]}
 files = [a for a in args if a.endswith('.json') and a not in skip]
 SWIFT = str(Path(__file__).with_name('pdftext.swift'))
-UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36'
+UA = R.UA   # Claude-User, the agent whose robots.txt rules apply
+LAST = {}   # host -> time of the last request, for 1-second pacing
+
+def pace(url):
+    h = urllib.parse.urlsplit(url).netloc.lower()
+    wait = LAST.get(h, 0) + 1.0 - time.time()
+    if wait > 0: time.sleep(wait)
+    LAST[h] = time.time()
 
 def norm(s):
     s = unicodedata.normalize('NFKC', html.unescape(s or ''))
@@ -99,6 +106,7 @@ def fetch(url):
     last = None
     if R.exempt(url): time.sleep(0.5)   # stay well inside the APIs' request limits
     for attempt in range(2):
+        pace(url)
         try:
             req = urllib.request.Request(url if url.isascii() else urllib.parse.quote(url, safe=":/?&=#%+,;@!$'()*[]~"), headers={'User-Agent': UA, 'Accept': 'text/html,application/pdf,application/json;q=0.9,*/*;q=0.8', 'Accept-Language': 'en'})
             with urllib.request.urlopen(req, timeout=90) as r:

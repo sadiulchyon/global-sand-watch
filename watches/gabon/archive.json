@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "gabon",
  "records": [
   {
@@ -1562,6 +1562,55 @@
     "une seule, Nuez et Fils, était dans la légalité"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "GAB-033",
+   "title": "Kougouleu : l’exploitation de sable qui menace la rivière du village et inquiète les populations",
+   "titleEn": "Kougouleu: sand mining threatens the village river and worries residents",
+   "publisher": "Gabonreview",
+   "authors": "Désiré-Clitandre Dzonteu",
+   "category": "News",
+   "date": "2026-09-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 septembre, 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Gabon"
+   ],
+   "basins": [
+    "ga-coast"
+   ],
+   "counties": [
+    "Estuaire"
+   ],
+   "location": "Kougouleu village, about 56 km from Libreville",
+   "rivers": [
+    "Kougouleu River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river pollution",
+    "drinking water",
+    "Chinese operator",
+    "NGO complaint",
+    "riverbed lowering"
+   ],
+   "summary": "Gabonreview reports that the river of Kougouleu village, some 56 km from Libreville, has turned yellowish and muddy since a sand extraction operation run by Chinese operators began upstream. Residents and the NGO Bwete Te Bwete blame the company Ogooué Digital Gold, operating as Khaloiza Stone Mining, saying it ignored a request to work downstream; the village chief says the water can no longer be used even for washing dishes, and residents report a lowered riverbed and disturbed flow. The NGO wrote to the mines ministry on 31 August 2026 alleging breaches of the environmental code and questioning the operator's environmental clearance and management plan.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations come from residents, the village chief and an NGO, partly relayed from other local media; the company's response is not reported. Another outlet's report on the same village's water shortage is already held; this one adds the NGO complaint and the operator's identity. Admin area (Estuaire) inferred from the distance to Libreville and not stated in the article. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gabonreview.com/kougouleu-lexploitation-de-sable-qui-menace-la-riviere-du-village-et-inquiete-les-populations",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "la rivière du village Kougouleu, à 56 kilomètres de Libreville",
+    "a saisi le ministère des Mines, le 31 août 2026"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1637,6 +1686,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

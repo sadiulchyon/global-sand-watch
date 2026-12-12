@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "trinidad-and-tobago",
  "records": [
   {
@@ -387,6 +387,56 @@
     "he said in 2010"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "TTO-009",
+   "title": "Policemen shut down operations",
+   "titleEn": "Policemen shut down operations: illegal quarrying at Mausica",
+   "publisher": "Trinidad Express",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2013-06-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jun 9, 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Trinidad and Tobago"
+   ],
+   "basins": [
+    "tt-coast"
+   ],
+   "counties": [
+    "Tunapuna/Piarco"
+   ],
+   "location": "Runway Drive, Mausica Road, Mausica",
+   "rivers": [
+    "Mausica River"
+   ],
+   "materials": [
+    "Aggregate"
+   ],
+   "topics": [
+    "Illegal quarrying",
+    "Enforcement raid",
+    "Water supply",
+    "River damming",
+    "Water abstraction"
+   ],
+   "summary": "Energy Minister Kevin Ramnarine confirmed that a joint operation by the ministry's Minerals Division, the water utility's Water Resources Agency and police shut down illegal aggregate processing on the banks of the Mausica River. The raid followed complaints that the activity was reducing the quantity and quality of water reaching the Piarco water treatment plant, which the Express said supplies over 35 per cent of the population. The team found four sites with processing equipment, two of them active. Officials reported illegal damming of the river to store water for washing aggregate, illegal abstraction of river water and misuse of potable water, and no sedimentation ponds. Both active operations were shut down, and the Water Resources Agency said it would seek compensation for damage to the river.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the ministry's account of the raid; operators are not named and no court outcome is reported. Admin area assumed from the place named (Mausica lies in the Tunapuna/Piarco region); the source does not name the region.",
+   "url": "https://trinidadexpress.com/news/local/policemen-shut-down-operations/article_3c0c1a47-9bf4-5b0a-b703-6815cdeae6f6.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "providing potable water to over 35 per cent of the national population",
+    "The team found four sites at which equipment for aggregate processing were located",
+    "at the other two sites, active aggregate processing operations were ongoing"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -422,6 +472,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-4",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-3",
    "date": "2026-12-10",

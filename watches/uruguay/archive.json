@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "watch": "uruguay",
  "records": [
   {
@@ -750,6 +750,60 @@
     "se empezó a mover ahora un poco más por lo que fue UPM, porque se vendió arena para ahí"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "URY-016",
+   "title": "Antía pide suspender jardines con césped, uso de agroquímicos, extracción de arena y otras medidas, cerca de Laguna del Sauce",
+   "titleEn": "Antía asks to suspend lawns, agrochemicals, sand extraction and other activities near Laguna del Sauce",
+   "publisher": "Diario Correo de Punta del Este",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2015-09-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 septiembre, 2015",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Maldonado"
+   ],
+   "location": "Laguna del Sauce basin, between routes Interbalnearia, 9 and 93",
+   "rivers": [
+    "Laguna del Sauce",
+    "Arroyo Pan de Azúcar",
+    "Arroyo del Sauce"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "Precautionary measures",
+    "Extraction permit suspension",
+    "Drinking-water lake",
+    "Departmental legislature",
+    "Land use"
+   ],
+   "summary": "Maldonado's intendente Enrique Antía asked the departmental legislature to approve precautionary measures to rehabilitate the Laguna del Sauce basin, including suspending permits for aggregate extraction, new subdivisions and construction, Correo de Punta del Este reports. The proposal would halt all activity within 150 metres of the lake's water surface and within 40 metres of both banks of its direct tributaries, such as the Pan de Azúcar and del Sauce streams, and would prohibit any earth movement for fill or extraction. In the area between the Interbalnearia, 9 and 93 routes and along the lake's southern and eastern edge, authorisations for aggregate extraction for any purpose would be suspended until further notice. The plan modified an earlier request sent by the former intendente on 7 July.",
+   "hasLocalSummary": false,
+   "limitations": "Reports a proposal to the departmental legislature, not an adopted measure; the article does not say how much extraction was taking place around the lake or whether the measures were approved. English headline and summary are machine-assisted translations.",
+   "url": "https://correopuntadeleste.com/antia-pide-suspender-jardines-con-cesped-y-uso-de-agroquimicos-cerca-de-laguna-del-sauce/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "franja de 150 metros respecto del espejo de agua de Laguna del Sauce",
+    "una franja de 40 metros en las dos márgenes de los cursos tributarios directos",
+    "los predios delimitados entre las rutas Interbalnearia, 9 y 93",
+    "remitida por la exintendente Susana Hernández el pasado 7 de julio"
+   ],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -845,6 +899,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-7",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-6",
    "date": "2026-12-11",

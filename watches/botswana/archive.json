@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "botswana",
  "records": [
   {
@@ -1331,6 +1331,99 @@
    "collectedAt": "2026-12-10",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "BWA-029",
+   "title": "Khama hears a litany of complaints, including illegal river sand mining in Mahalapye",
+   "titleEn": "Khama hears a litany of complaints, including illegal river sand mining in Mahalapye",
+   "publisher": "Mmegi",
+   "authors": "Dirang Lekuntwane",
+   "category": "News",
+   "date": "2010-11-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Friday November 12, 2010 00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Botswana"
+   ],
+   "basins": [
+    "bw-other"
+   ],
+   "counties": [
+    "Central"
+   ],
+   "location": "Mahalapye, Xhosa 1 ward",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand mining",
+    "community complaints",
+    "permits",
+    "livestock",
+    "presidential kgotla"
+   ],
+   "summary": "At a kgotla meeting addressed by President Ian Khama in Mahalapye, the headman of Xhosa 1 ward raised concern about illegal mining of river sand in the village's main river, saying it threatens the environment and especially livestock. Replying, Minerals Minister Ponatshego Kedikilwe said sand harvesters must consult community leaders, police, the land board and the wildlife ministry before his ministry can issue permits. He called illegal river sand harvesting a countrywide problem, balancing people's need for building sand against conservation, and said the government was considering involving the green scorpions and residents in controlling it. The rest of the meeting dealt with crime, housing and local services.",
+   "hasLocalSummary": false,
+   "limitations": "Sand mining is one item in a report on a public meeting; the river is not named in the article (the village's main river at Mahalapye) and no enforcement figures are given. Claims are those of the headman and the minister. Basin assigned to the national tag bw-other.",
+   "url": "https://www.mmegi.bw/ampArticle/29621",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "BWA-030",
+   "title": "Stiffer penalties for illegal sand miners",
+   "titleEn": "Stiffer penalties for illegal sand miners",
+   "publisher": "Mmegi",
+   "authors": "Boniface Keakabetse",
+   "category": "News",
+   "date": "2017-02-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Wednesday February 8, 2017 17:04",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Botswana"
+   ],
+   "basins": [
+    "bw-other"
+   ],
+   "counties": [
+    "North-West"
+   ],
+   "location": "Maun; Okavango district",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "penalties",
+    "Mines and Minerals Act amendment",
+    "confiscation",
+    "manufactured sand",
+    "deaths",
+    "prosecutions"
+   ],
+   "summary": "At a manufactured-sand meeting in Maun, Botswana's director of mines said an amended Mines and Minerals Act would let the government confiscate and auction tipper trucks, earthmovers and other equipment used in illegal sand mining, because fines of P1,000 had not deterred offenders. She described sand depletion from indiscriminate harvesting in the south of the country, feared the Mohembo Bridge works could worsen illegal mining in the Okavango district, and said the department promotes manufactured sand to relieve pressure on river systems. Maun police reported two deaths of people caught by collapsing pit sand and said 17 people had been charged in Maun since 2015. Sand miners complained of slow licence processing.",
+   "hasLocalSummary": false,
+   "limitations": "Statements by officials at a meeting; the article names no specific river, only river systems in general, and the two deaths concerned collapsing sand pits. Basin assigned to the national tag bw-other.",
+   "url": "https://www.mmegi.bw/ampArticle/204725",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "the P1,000 fines currently being charged were not enough to deter illegal miners",
+    "his office recorded two fatalities in connection with illegal mining",
+    "since 2015, 17 people had been charged in Maun for illegal sand mining"
+   ],
+   "siteType": "not stated"
   }
  ],
  "sources": [
@@ -1456,6 +1549,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

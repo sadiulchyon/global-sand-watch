@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "uganda",
  "records": [
   {
@@ -3100,6 +3100,112 @@
     "NEMA has since issued five permits to different companies to carry out responsible sand mining"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "UGA-076",
+   "title": "Illegal sand mining weakens rivers and worsens flooding in Uganda",
+   "titleEn": "Illegal sand mining weakens rivers and worsens flooding in Uganda",
+   "publisher": "Context (Thomson Reuters Foundation)",
+   "authors": "Hedwig Arinaitwe",
+   "category": "News",
+   "date": "2022-07-06",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Updated: July 6, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Kasese"
+   ],
+   "location": "Nyamwamba River, Kasese district (Kanyangeya, Nyakasanga)",
+   "rivers": [
+    "Nyamwamba River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "flooding",
+    "riverbank erosion",
+    "illegal mining",
+    "weak enforcement",
+    "smuggling to DR Congo",
+    "livelihoods"
+   ],
+   "summary": "A Thomson Reuters Foundation report from Kasese district says largely unchecked sand mining in the bed and banks of the Nyamwamba River is leaving pits and stripping bank vegetation, which local officials say helps the river break its banks. Floods in May 2020 damaged or affected nearly 25,000 houses and 173,000 people, according to local authorities. Miners say hundreds of tonnes of sand are dug every hour, much of it for local construction or smuggled into DR Congo; a 28-year-old miner said he had worked the trade for over 15 years. A farmer said she lost two acres of maize to floodwater. NEMA said it issues no permits for riverbank mining, and activists say a nationwide wetland ban imposed the previous year is weakly enforced.",
+   "hasLocalSummary": false,
+   "limitations": "The link between mining and flood damage is the view of local officials and residents; the tonnage is the miners' estimate. The date shown is the page's update date. Context has stopped publishing and the page is kept as an archive.",
+   "url": "https://www.context.news/climate-risks/ugandas-illegal-river-sand-miners-boost-rising-flood-risk",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "When the river’s banks burst in May 2020",
+    "damaged or affected nearly 25,000 houses and 173,000 people",
+    "Every hour, hundreds of tonnes of sand are harvested",
+    "a 28-year-old sand miner and broker",
+    "worked in the trade for more than 15 years",
+    "I lost a whole two acres of maize",
+    "a nationwide ban imposed last year on sand mining in wetlands",
+    "The ban follows a 2019 environment law"
+   ],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "UGA-077",
+   "title": "State House Anti-Graft team, NEMA crack Whip on Sand miners in Lwera wetland",
+   "titleEn": "State House Anti-Graft team, NEMA crack whip on sand miners in Lwera wetland",
+   "publisher": "Sabasaba Updates",
+   "authors": "Apollo Tusiime",
+   "category": "News",
+   "date": "2024-04-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2024-04-14T07:42:23+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Kalungu"
+   ],
+   "location": "Lwera-Katonga wetland, Kampala-Masaka road",
+   "rivers": [
+    "Lwera-Katonga wetland"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "enforcement",
+    "equipment seizure",
+    "unpermitted mining",
+    "wetland ban",
+    "military involvement"
+   ],
+   "summary": "The State House anti-corruption unit and Uganda's National Environment Management Authority ordered all sand mining sites in the Lwera wetland demobilised and excavators and other equipment impounded, after a joint operation launched on 11 April 2024 in response to public concern. Officials, including the NEMA executive director and a UPDF division commander, found the companies had no valid permits and were using heavy machinery that was badly damaging the ecosystem. Four sites were to be decommissioned while investigations continue and degraders made to restore the land. NEMA's enforcement manager said vehicles, trucks and tractors were impounded, and the executive director said wetland sand mining had been suspended for two years.",
+   "hasLocalSummary": false,
+   "limitations": "The companies are not named and no arrest figures are given. The publication date is taken from the page's metadata. The article also says equipment was used to mine sand 'in Lake Victoria', which may refer to the wider basin.",
+   "url": "https://sabasabaupdates.com/2024/04/14/state-house-anti-graft-team-nema-crack-whip-on-sand-miners-in-lwera-wetland/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "The operation was launched on Thursday 11th April 2024",
+    "It was also resolved that the four sites be decommissioned",
+    "for the last two years, government suspended sand mining in wet lands"
+   ],
+   "siteType": "wetland"
   }
  ],
  "sources": [
@@ -3272,9 +3378,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Context (Thomson Reuters Foundation)",
+   "url": "https://www.context.news/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sabasaba Updates",
+   "url": "https://sabasabaupdates.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-9",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-8",
    "date": "2026-12-10",

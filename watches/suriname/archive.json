@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "suriname",
  "records": [
   {
@@ -620,6 +620,104 @@
     "de twee verleende mijnbouwrechten in te trekken"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SUR-014",
+   "title": "Verleende 300 ha concessie voor zandwinning in Corantijnrivier stinkt",
+   "titleEn": "Granted 300-hectare concession for sand mining in the Corantijn River stinks",
+   "publisher": "GFC Nieuws",
+   "authors": "Jennifer Atmo (publisher); letter signed by R. Churamon, Nickerie fishers' organisation",
+   "category": "Opinion",
+   "date": "2023-10-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 oktober 2023 19:16",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Nickerie",
+    "Sipaliwini"
+   ],
+   "location": "Corantijn River, Nickerie and Kabalebo resort (Washabo, Oreala, Apoera, Section)",
+   "rivers": [
+    "Corantijn River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "concession",
+    "river sand",
+    "fisheries",
+    "community opposition",
+    "suspected gold mining"
+   ],
+   "summary": "In an opinion letter, the chair of a Nickerie fishers' organisation says the natural resources minister granted a Chinese company a concession to exploit river sand over a very large part of the Corantijn River. Local sand-mining firms in Nickerie say the concession is unnecessary and threatens their livelihood, while fishers and residents of Kabalebo villages such as Washabo, Oreala, Apoera and Section protested to the district commissioners. The writer alleges the sand concession may be a cover for future illegal gold mining, citing a dredge already on the river, and fears mercury could endanger about 5000 people dependent on fishing and the river's irrigation water for rice. Both district commissioners say they were not consulted.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion letter from an interested party; the claims about the concession's purpose and the approval process are allegations not verified by the outlet. Admin Sipaliwini assumed for the Kabalebo resort. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gfcnieuws.com/verleende-300-ha-concessie-voor-zandwinning-in-corantijnrivier-stinkt/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "voor de ongeveer 5000 mensen in het district die afhankelijk zijn van deze sector",
+    "Verleende 300 ha concessie voor zandwinning in Corantijnrivier stinkt"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SUR-015",
+   "title": "DNA-lid Doorson: Stop de illegale zandafgravingen in Coronie",
+   "titleEn": "Assembly member Doorson: stop the illegal sand excavations in Coronie",
+   "publisher": "GFC Nieuws",
+   "authors": "Sheryl Dayene Gallant",
+   "category": "News",
+   "date": "2025-10-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 oktober 2025 10:00",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Coronie"
+   ],
+   "location": "Peruvia nature reserve, Coronie district",
+   "rivers": [
+    "Coronie coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal extraction",
+    "protected area",
+    "mangroves",
+    "land-use abuse",
+    "political pressure"
+   ],
+   "summary": "NDP member of parliament Leroy Doorson warns of illegal sand excavations in Coronie district inside the protected Peruvia nature reserve, which he calls a national disaster in the making. After visiting the area he said land issued for agriculture is instead being used for commercial sand digging, against the law and the land's intended use. The reserve, protected by law since 1986, holds mangrove forests, rare birds and a fragile ecosystem; Doorson says the digging destroys soil structure and raises erosion and flood risk. He calls on the government to revoke misused agricultural permits, stop the excavations at once and investigate the lack of oversight.",
+   "hasLocalSummary": false,
+   "limitations": "Reports a legislator's claims after a site visit; no response from the ministry or the permit holders, and no figures on area or volume. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gfcnieuws.com/dna-lid-doorson-stop-de-illegale-zandafgravingen-in-coronie/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Het Peruvia-reservaat, sinds 1986 wettelijk beschermd"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -652,9 +750,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "GFC Nieuws",
+   "url": "https://www.gfcnieuws.com/",
+   "kind": "Opinion",
+   "languages": [
+    "Dutch"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

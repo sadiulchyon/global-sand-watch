@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "guatemala",
  "records": [
   {
@@ -1158,6 +1158,115 @@
     "donde existen unas 100 personas cerca de la desembocadura"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GTM-024",
+   "title": "Sobreviven de la arena",
+   "titleEn": "Living off the sand",
+   "publisher": "Prensa Libre",
+   "authors": "Édgar R. Sáenz",
+   "category": "News",
+   "date": "2014-03-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18 de marzo de 2014",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Guatemala"
+   ],
+   "basins": [
+    "gt-rivers"
+   ],
+   "counties": [
+    "Sololá"
+   ],
+   "location": "Panajachel, between La Amistad bridge and Lake Atitlán",
+   "rivers": [
+    "San Francisco River",
+    "Lake Atitlán"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "livelihoods",
+    "manual extraction",
+    "weak regulation",
+    "income"
+   ],
+   "summary": "Prensa Libre describes members of about a hundred families who dig sand and gravel by hand, with shovels and mesh sieves, from the banks of the San Francisco River in Panajachel, along roughly a kilometre between La Amistad bridge and Lake Atitlán. The material is sold to local hardware stores, and the paper calls the activity poorly regulated. One worker said he had done the job for 45 years and works eight to 10 hours a day; eight members of his family together extract six to seven cubic metres a day, earning about Q240, or roughly Q30 each, to cover housing, food, clothing, school and medicine.",
+   "hasLocalSummary": false,
+   "limitations": "Short feature based on workers' own accounts; no official data on volumes, permits or environmental effects. English headline and summary are machine-assisted translations.",
+   "url": "https://www.prensalibre.com/ciudades/solola/sobreviven-arena-0-1103889648/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "integrantes de unas cien familias trabajan a diario para extraer arena y piedrín",
+    "A lo largo de un kilómetro sobre el río San Francisco",
+    "relató que tiene 45 años de dedicarse a esa labor",
+    "entre ocho y 10 horas para ganar el sustento diario",
+    "Cúmez agregó que ocho integrantes de su familia participan en las tareas",
+    "entre seis y siete metros cúbicos de arena y piedrín al día",
+    "lo que representa un ingreso de unos Q240",
+    "les deja una ganancia de unos Q30 a cada uno"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "GTM-025",
+   "title": "Guatemala: histórica medida para los ríos de Santa Cruz Chinautla",
+   "titleEn": "Guatemala: landmark ruling for the rivers of Santa Cruz Chinautla, where sand mining adds to pollution",
+   "publisher": "Mongabay Latam",
+   "authors": "Gonzalo Ortuño López",
+   "category": "Context",
+   "date": "2025-07-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 Jul 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Guatemala"
+   ],
+   "basins": [
+    "gt-rivers"
+   ],
+   "counties": [
+    "Guatemala"
+   ],
+   "location": "Santa Cruz Chinautla, Chinautla municipality",
+   "rivers": [
+    "Chinautla River",
+    "Tzaljá River",
+    "Las Vacas River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Sediment"
+   ],
+   "topics": [
+    "indigenous rights",
+    "court ruling",
+    "river pollution",
+    "dust",
+    "consultation"
+   ],
+   "summary": "Mongabay Latam reports that a court granted an amparo to the Maya Poqomam community of Santa Cruz Chinautla, ordering local authorities to address and mitigate pollution of the Chinautla, Tzaljá and Las Vacas rivers, which drain to the Motagua. Community leaders and supporting organisations say the rivers are harmed not only by dumps and sewage but also by sand mining; one advocate describes dust from the sand pits settling on residents. Citing the Energy and Mines Ministry, the article says there are at least six projects extracting sand, gravel and other sediments in Chinautla municipality alone. Poqomam groups have organised since 1989 to demand consultation on mining projects.",
+   "hasLocalSummary": false,
+   "limitations": "Sand mining is one of several pollution sources discussed; the court ruling focuses on waste dumps and river restoration. Claims about sand-pit impacts come from community advocates. English headline and summary are machine-assisted translations.",
+   "url": "https://es.mongabay.com/2025/07/santa-cruz-chinautla-guatemala-rios-contaminacion/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "hay al menos seis proyectos mineros para extraer arena, grava y otros sedimentos solo en el municipio de Chinautla",
+    "desde 1989, la agrupaciones maya poqomam en Chinautla se han organizado"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1263,6 +1372,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-5",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

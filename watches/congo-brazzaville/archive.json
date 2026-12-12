@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "congo-brazzaville",
  "records": [
   {
@@ -736,6 +736,56 @@
     "une redevance de 5% du prix du mètre cube de sable"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "COG-016",
+   "title": "Journal officiel de la République du Congo N° 44 – Arrêté n° 3480 du 9 octobre 2026 portant attribution à la société China Wu Yi Congo SARL d’une autorisation d’ouverture et d’exploitation d’une carrière permanente de sable fluviatile, sise à Kpéta",
+   "titleEn": "Official Journal of Congo No. 44-2026: river sand quarry authorised at Kpéta, Dongou district, Likouala",
+   "publisher": "Journal officiel de la République du Congo (Secrétariat général du Gouvernement)",
+   "authors": "Ministry of Mining Industries and Geology",
+   "category": "Official",
+   "date": "2026-10-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jeudi 29 octobre 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Likouala"
+   ],
+   "location": "Kpéta, Dongou district",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "quarry authorisation",
+    "river sand",
+    "royalty",
+    "Chinese company",
+    "road corridor"
+   ],
+   "summary": "Order No. 3480 of 9 October 2026, published in the Official Journal of 29 October 2026, authorises the company China Wu Yi Congo SARL to open and operate a permanent river sand quarry at Kpéta in Dongou district, Likouala department, on 5,37 hectares (as written in the order) for three years, renewable. The application was filed on 28 May 2026 and backed by a favourable inspection report. The company must send quarterly production reports to the departmental mines directorate, pay the state a royalty of 5% of the market price per cubic metre of river sand plus an annual surface fee, and meet the usual environmental and community obligations. The same issue lists sandstone quarry orders at Kombé, Brazzaville.",
+   "hasLocalSummary": false,
+   "limitations": "Legal authorisation only; it does not show whether extraction has started, the volumes taken, or which river supplies the sand (Dongou lies on the Ubangi, but the order does not name it). The PDF text uses ligature artefacts (Þ for fi/fl). English headline and summary are machine-assisted translations.",
+   "url": "https://sgg.cg/JO/2026/congo-jo-2026-44.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Arrêté n° 3480 du 9 octobre 2026 portant attribution à la société CHINA WU YI CONGO SARL",
+    "superÞ cie de 5,37 ha dont les coordonnées géographiques",
+    "pour une période de trois (3) ans renouvelable",
+    "en date du 28 mai 2026",
+    "une redevance de 5 % du prix du mètre cube de sable"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -781,6 +831,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",
