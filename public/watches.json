@@ -757,7 +757,8 @@
       "languages": [
         "English",
         "Catalan",
-        "Spanish"
+        "Spanish",
+        "Valencian (Catalan)"
       ],
       "archiveUrl": null,
       "siteUrl": null,
@@ -1249,6 +1250,7 @@
         "fr-atlantic",
         "north-sea",
         "fr-antilles",
+        "fr-guiana",
         "fr-indian-ocean",
         "fr-other"
       ],
@@ -7859,6 +7861,23 @@
         38.9
       ],
       "note": "The Guadiana and its tributaries."
+    },
+    {
+      "id": "fr-guiana",
+      "name": "French Guiana",
+      "short": "French Guiana",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        -52.9,
+        4.6
+      ],
+      "note": "Rivers and coast of French Guiana."
     },
     {
       "id": "kh-coastal",
