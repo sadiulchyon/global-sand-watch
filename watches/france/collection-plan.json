@@ -1,7 +1,7 @@
 {
  "watch": "france",
  "name": "France",
- "status": "Seed collection: 135 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "status": "Seed collection: 162 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
  "recordSchema": "docs/record-schema.md (global-v1)",
  "idPrefix": "FRA",
  "interfaceLanguage": "English",
@@ -38,6 +38,14 @@
   {
    "id": "north-sea",
    "name": "North Sea and neighbouring seas: marine aggregates"
+  },
+  {
+   "id": "fr-antilles",
+   "name": "Guadeloupe and Martinique"
+  },
+  {
+   "id": "fr-indian-ocean",
+   "name": "Réunion and Mayotte"
   },
   {
    "id": "fr-other",

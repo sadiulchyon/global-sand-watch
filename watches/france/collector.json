@@ -33,6 +33,14 @@
       "name": "North Sea and neighbouring seas: marine aggregates"
     },
     {
+      "id": "fr-antilles",
+      "name": "Guadeloupe and Martinique"
+    },
+    {
+      "id": "fr-indian-ocean",
+      "name": "Réunion and Mayotte"
+    },
+    {
       "id": "fr-other",
       "name": "France: Loire and other rivers and coasts"
     }
@@ -42,9 +50,17 @@
     "Bourgogne-Franche-Comté",
     "Brittany",
     "Centre-Val de Loire",
+    "Grand Est",
+    "Hauts-de-France",
+    "Mayotte",
     "Normandy",
     "Nouvelle-Aquitaine",
-    "Pays de la Loire"
+    "Occitanie",
+    "Pays de la Loire",
+    "Provence-Alpes-Côte d'Azur",
+    "Réunion",
+    "Saint-Martin",
+    "Île-de-France"
   ],
   "adminLabel": "region",
   "rivers": [
@@ -54,6 +70,7 @@
     "Allier",
     "Allier River",
     "Arcachon Bay",
+    "Ariège",
     "Atlantic Ocean",
     "Atlantic coast",
     "Aube",
@@ -61,15 +78,19 @@
     "Bay of Biscay",
     "Bergenbach",
     "Bidassoa",
+    "Brittany coast",
     "Buëch",
+    "Caribbean coast of Saint-Martin",
     "Creuse",
     "Dheune",
     "Dordogne",
+    "Doubs",
     "Drôme",
     "Durance",
     "English Channel",
     "Fossé du Rosoir",
     "Garonne",
+    "Garonne and tributaries",
     "Gartempe",
     "Gave d'Oloron",
     "Gave de Pau",
@@ -81,12 +102,18 @@
     "Loing",
     "Loir",
     "Loire",
+    "Loire and tributaries",
     "Loire estuary",
     "Loire-Bretagne basin",
     "Marne",
+    "Mayotte beaches",
+    "Mayotte lagoon",
+    "Mediterranean coast",
     "Meurthe",
+    "Meuse",
     "Meuzin",
     "Moselle",
+    "Nesque",
     "North Sea",
     "Oise",
     "Ouche",
@@ -94,6 +121,9 @@
     "Rhine",
     "Rhine plain",
     "Rhône",
+    "Rhône valley rivers",
+    "Rivière des Remparts",
+    "Réunion rivers and ravines",
     "Sauldre",
     "Saône",
     "Seine",
@@ -102,6 +132,7 @@
     "Sérac",
     "Thérain",
     "Turon-Gabardon",
+    "Var",
     "Vienne",
     "Vouge",
     "Yonne",
@@ -133,7 +164,7 @@
     "Rhine, Moselle and Meuse sand mining",
     "France: Brittany and Atlantic coasts sand mining",
     "North Sea and neighbouring seas: marine aggregates sand mining",
-    "France: Loire and other rivers and coasts sand mining"
+    "Guadeloupe and Martinique sand mining"
   ],
   "titleTerms": "sand|gravel|dredg|aggregate|extraction|gravières",
   "scope": "Only include sources substantively about sand and gravel extraction in France. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",

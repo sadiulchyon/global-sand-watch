@@ -1,7 +1,7 @@
 {
  "watch": "italy",
  "name": "Italy",
- "status": "Seed collection: 55 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "status": "Seed collection: 91 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
  "recordSchema": "docs/record-schema.md (global-v1)",
  "idPrefix": "ITA",
  "interfaceLanguage": "English",
@@ -18,6 +18,14 @@
   {
    "id": "it-adige-venetian",
    "name": "Adige and Venetian–Friulian rivers"
+  },
+  {
+   "id": "it-arno",
+   "name": "Arno and Tuscan rivers"
+  },
+  {
+   "id": "it-tiber",
+   "name": "Tiber (Tevere)"
   },
   {
    "id": "it-south",

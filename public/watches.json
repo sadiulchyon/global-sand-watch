@@ -527,6 +527,7 @@
         "huai",
         "cn-yellow",
         "cn-southeast",
+        "cn-north",
         "cn-coast",
         "cn-national"
       ],
@@ -715,6 +716,8 @@
       "basins": [
         "it-po",
         "it-adige-venetian",
+        "it-arno",
+        "it-tiber",
         "it-south",
         "it-rivers"
       ],
@@ -745,6 +748,7 @@
         "es-guadalquivir",
         "es-tagus",
         "es-duero",
+        "es-guadiana",
         "es-minho",
         "es-jucar-segura",
         "es-other"
@@ -1244,6 +1248,8 @@
         "fr-rhine",
         "fr-atlantic",
         "north-sea",
+        "fr-antilles",
+        "fr-indian-ocean",
         "fr-other"
       ],
       "defaultBasin": "fr-other",
@@ -7751,6 +7757,108 @@
         -33.7
       ],
       "note": "The Breede, Berg, Olifants–Doring and Gouritz rivers, and the Western Cape coast."
+    },
+    {
+      "id": "cn-north",
+      "name": "China: Hai, Liao, Songhua and other northern rivers",
+      "short": "N China rivers",
+      "region": "East Asia",
+      "countries": [
+        "China"
+      ],
+      "covered": [
+        "China"
+      ],
+      "pin": [
+        124.5,
+        43.8
+      ],
+      "note": "The Hai (Yongding, Chaobai, Hutuo), Luan, Liao, Songhua, Nen and other northern and northeastern rivers."
+    },
+    {
+      "id": "fr-antilles",
+      "name": "Guadeloupe and Martinique",
+      "short": "French Antilles",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        -61.3,
+        15.4
+      ],
+      "note": "Rivers, beaches and sea sand of Guadeloupe and Martinique."
+    },
+    {
+      "id": "fr-indian-ocean",
+      "name": "Réunion and Mayotte",
+      "short": "Réunion–Mayotte",
+      "region": "East Africa",
+      "countries": [
+        "France"
+      ],
+      "covered": [
+        "France"
+      ],
+      "pin": [
+        55.5,
+        -21.1
+      ],
+      "note": "Rivers, ravines, beaches and sea sand of Réunion and Mayotte."
+    },
+    {
+      "id": "it-arno",
+      "name": "Arno and Tuscan rivers",
+      "short": "Arno",
+      "region": "Europe",
+      "countries": [
+        "Italy"
+      ],
+      "covered": [
+        "Italy"
+      ],
+      "pin": [
+        11.0,
+        43.7
+      ],
+      "note": "The Arno and its tributaries, the Serchio, Ombrone and other Tuscan rivers and coasts."
+    },
+    {
+      "id": "it-tiber",
+      "name": "Tiber (Tevere)",
+      "short": "Tiber",
+      "region": "Europe",
+      "countries": [
+        "Italy"
+      ],
+      "covered": [
+        "Italy"
+      ],
+      "pin": [
+        12.4,
+        42.6
+      ],
+      "note": "The Tiber and its tributaries (Aniene, Nera, Paglia, Chiascio) and the Lazio coast."
+    },
+    {
+      "id": "es-guadiana",
+      "name": "Guadiana",
+      "short": "Guadiana",
+      "region": "Europe",
+      "countries": [
+        "Spain"
+      ],
+      "covered": [
+        "Spain"
+      ],
+      "pin": [
+        -5.5,
+        38.9
+      ],
+      "note": "The Guadiana and its tributaries."
     },
     {
       "id": "kh-coastal",
