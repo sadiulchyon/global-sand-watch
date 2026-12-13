@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "uzbekistan",
  "records": [
   {
@@ -2923,6 +2923,109 @@
     "Тўрт киши — экскватор ҳайдовчиси ва учта юк машинаси ҳайдовчиси — жаримага тортилди"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "UZB-060",
+   "title": "«Будто нет хозяина у рек». Сенатор — об истощении рек из-за беспорядочной выемки песка и гравия",
+   "titleEn": "'As if the rivers have no owner': senator on rivers depleted by haphazard sand and gravel digging",
+   "publisher": "Gazeta.uz",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-07-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 июля 2022, 20:55",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Uzbekistan"
+   ],
+   "basins": [
+    "uz-rivers"
+   ],
+   "counties": [
+    "Syrdarya",
+    "Fergana",
+    "Tashkent",
+    "Jizzakh",
+    "Kashkadarya",
+    "Samarkand"
+   ],
+   "location": "Nationwide; examples on the Zarafshan (Samarkand region) and Chirchik (Tashkent region)",
+   "rivers": [
+    "Zarafshan",
+    "Chirchik"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Senate hearing",
+    "unlicensed extraction",
+    "bridge damage",
+    "overloaded trucks",
+    "parliamentary inquiry"
+   ],
+   "summary": "Uzbekistan's Senate discussed on 8 July the damage done by extracting sand and gravel from riverbeds and streams, and decided to send the government a parliamentary inquiry. Reporting the debate, Gazeta.uz quotes a deputy committee chair who said operators ignore project limits, survey markers are not installed, and companies dig in unauthorised places, shrinking surface and groundwater, eroding banks and leaving bridges in an emergency state; slides showed the Zarafshan and a Chirchik bridge. He cited 66 cases of unlicensed extraction at 35 sites, including 26 in Syrdarya region and 13 in Fergana. He also blamed overloaded trucks for ruining roads and noted that several other countries ban commercial river sand and gravel for construction.",
+   "hasLocalSummary": false,
+   "limitations": "Claims are the senator's, as reported from the Senate press service; no independent verification. Covers several basins, so the national tag is used. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gazeta.uz/ru/2022/07/11/rivers/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Сенат на заседании 8 июля рассмотрел проблему истощения водных ресурсов",
+    "выявлено 66 случаев противозаконной добычи песчано-гравийной смеси на 35 объектах",
+    "из них в Сырдарье — 26 случаев, Фергане — 13"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "UZB-061",
+   "title": "Andijon viloyati ekologiya boshqarmasi nazorat reyd tadbiri (Oltinko'l tumani)",
+   "titleEn": "Andijan inspectors fine resident for illegally digging sand from a riverbed with an excavator",
+   "publisher": "Andijan regional Department of Ecology, Environmental Protection and Climate Change (gov.uz)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-09-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2024-09-19 15:10:00",
+   "studyPeriod": "Not specified",
+   "language": "Uzbek",
+   "countries": [
+    "Uzbekistan"
+   ],
+   "basins": [
+    "uz-rivers"
+   ],
+   "counties": [
+    "Andijan"
+   ],
+   "location": "Andijon neighbourhood (MFY), Oltinko'l district",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "inspection raid",
+    "administrative fine",
+    "excavator",
+    "unauthorised extraction"
+   ],
+   "summary": "State inspectors of the Andijan regional ecology department reported that during a raid in the Andijon neighbourhood of Oltinko'l district a resident was found digging sand illegally from a riverbed with his own excavator, without any documents, and loading it onto a truck. An administrative report was drawn up under article 70-1 of the Code of Administrative Responsibility, and the offender was fined 30 times the base calculation amount, 10 million 200 thousand som. The department said raids against illegal sand and gravel digging continue.",
+   "hasLocalSummary": false,
+   "limitations": "Official press note; the river is not named. The person is identified on the page only by initials, omitted here. The page has no separate headline in the text, so the original title is descriptive. English headline and summary are machine-assisted translations.",
+   "url": "https://gov.uz/oz/eco/news/view/22132",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Huquqbuzar bazaviy hisoblash miqdorining 30 baravari — 10 million 200 ming so'm miqdorida jarimaga tortildi.",
+    "MJtKning 70-moddasi prim 1-qismiga asosan"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3035,9 +3138,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Andijan regional Department of Ecology, Environmental Protection and Climate Change (gov.uz)",
+   "url": "https://gov.uz/",
+   "kind": "Official",
+   "languages": [
+    "Uzbek"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-9",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-8",
    "date": "2026-12-11",

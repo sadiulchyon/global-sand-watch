@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "watch": "maldives",
  "records": [
   {
@@ -1836,6 +1836,108 @@
     "Reports released after thorough inspection of the event revealed that 73 percent of the corals"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "MDV-039",
+   "title": "Fuvahmulah's battle against coastal erosion",
+   "titleEn": "Fuvahmulah's battle against coastal erosion",
+   "publisher": "Maldives Financial Review",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-10-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27th October 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Maldives"
+   ],
+   "basins": [
+    "mv-coast"
+   ],
+   "counties": [
+    "Gnaviyani",
+    "Gaafu Dhaalu"
+   ],
+   "location": "Fuvahmulah; sand source at Faresmaathoda",
+   "rivers": [
+    "Faresmaathoda coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal protection",
+    "sand extraction",
+    "community opposition",
+    "contract penalties"
+   ],
+   "summary": "A coastal protection project for Fuvahmulah, valued at MVR 300 million and run by Hoagard Investment, depended on taking 50,000 cubic metres of sand from Faresmaathoda. The extraction was stopped after islanders objected, the council's vice-president saying local projects on Faresmaathoda also needed sand and that sand was being removed without dredging. Officials quoted in local media said the government owed the contractor MVR 231,200 per day for the stoppage, already about MVR 1.5 million. The EPA director said the agency had examined the extraction and found no problems before allowing it.",
+   "hasLocalSummary": false,
+   "limitations": "Short news-feature drawing on statements made to other local media; does not say exactly where on Faresmaathoda the sand was taken (beach or lagoon) or how the dispute ended. Atolls (Gnaviyani for Fuvahmulah, Gaafu Dhaalu for Faresmaathoda) are not named on the page.",
+   "url": "https://mfr.mv/climate-change-and-environment/fuvahmulah-s-battle-against-coastal-erosion",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "extraction of 50,000 cubic meters of sand from Faresmaathoda",
+    "a crucial project, valued at MVR 300 million",
+    "fines including MVR 231,200 per day for the work stoppage",
+    "accumulated to a staggering MVR 1.5 million in fines for Hoagard"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "MDV-040",
+   "title": "Boskalis committing “environmental crimes” in UNESCO biosphere reserve, says Ecocare",
+   "titleEn": "Boskalis committing \"environmental crimes\" in UNESCO biosphere reserve, says Ecocare",
+   "publisher": "Minivan News",
+   "authors": "Zaheena Rasheed",
+   "category": "News",
+   "date": "2014-05-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted on May 11, 2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Maldives"
+   ],
+   "basins": [
+    "mv-coast"
+   ],
+   "counties": [
+    "Baa",
+    "Kaafu",
+    "Dhaalu"
+   ],
+   "location": "Eydhafushi, Baa Atoll biosphere reserve; sand taken to Thulusdhoo, Kaafu Atoll",
+   "rivers": [
+    "Baa Atoll lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "land reclamation",
+    "dredging",
+    "protected area",
+    "EPA enforcement",
+    "NGO criticism"
+   ],
+   "summary": "The environmental group Ecocare accused the Dutch dredging firm Boskalis of environmental crimes for mining sand inside the Baa Atoll UNESCO biosphere reserve and shipping it to Thulusdhoo in Kaafu Atoll for land reclamation. The firm's US$37 million four-island reclamation contract had already reclaimed 20 hectares at Meedhoo and 33 hectares at Eydhafushi. Residents said they saw a dredger carrying sand away, and an Eydhafushi councillor said no permission had been sought from the council. Ecocare also criticised spraying of sand onto houses and the lack of a barrier against spill onto the reef, and accused the Housing Ministry of complicity; the environment minister said the EPA was investigating.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations come from Ecocare and island residents and councillors; the company's response is not reported, and the volume of sand taken from the reserve is not given.",
+   "url": "https://minivannewsarchive.com/politics/boskalis-committing-%e2%80%9cenvironmental-crimes%e2%80%9d-in-unesco-biosphere-reserve-says-ecocare-84458",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "The US$ 37 million four-island reclamation project has reclaimed 20 hectares",
+    "33 hectares in Baa Atoll Eydhafushi Island last week"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -1928,9 +2030,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Maldives Financial Review",
+   "url": "https://mfr.mv/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Minivan News",
+   "url": "https://minivannewsarchive.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-6",
    "date": "2026-12-10",
