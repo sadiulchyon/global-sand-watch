@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "watch": "zimbabwe",
  "records": [
   {
@@ -1628,6 +1628,57 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "not stated"
+  },
+  {
+   "id": "ZWE-035",
+   "title": "Masvingo Rural District Council (Environmental and Natural Resources Conservation) By-laws, 2019 (Statutory Instrument 219 of 2019)",
+   "titleEn": "Statutory Instrument 219 of 2019: Masvingo Rural District Council by-laws let the council set aside river sand extraction areas and license private operators",
+   "publisher": "Government of Zimbabwe (Veritas copy via FAOLEX)",
+   "authors": "Masvingo Rural District Council",
+   "category": "Official",
+   "date": "2019-10-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Gazette dated the 18th October, 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Zimbabwe"
+   ],
+   "basins": [
+    "zw-other"
+   ],
+   "counties": [
+    "Masvingo"
+   ],
+   "location": "Masvingo Rural District Council area",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone",
+    "Clay"
+   ],
+   "topics": [
+    "by-laws",
+    "licensing",
+    "river sand",
+    "council fees",
+    "penalties"
+   ],
+   "summary": "Approved under the Rural District Councils Act, these environmental by-laws for the Masvingo rural district set rules for collecting river sand, pit sand, gravel and stones. Anyone intending to extract them for commercial purposes must, in addition to complying with the Environmental Management Act, notify the council and pay a prescribed fee. The council sets aside areas where these materials may be extracted commercially and may license private operators to extract river sand, pit sand, gravel and stones for a fee. Moving or digging more than one tonne, or digging for sale at an unregistered site, is an offence punishable by a fine up to level 5 or up to six months in prison.",
+   "hasLocalSummary": false,
+   "limitations": "Legal text only; no rivers are named and no licences or enforcement are reported. Masvingo district drains mainly to the Save and Runde systems, so the national tag is used. Murewa (S.I. 31 of 2024), Mwenezi (S.I. 17 of 2024) and Chitungwiza (S.I. 4 of 2024) by-laws repeat the Marondera wording and were not added separately.",
+   "url": "https://faolex.fao.org/docs/pdf/zim204973.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Statutory Instrument 219 of 2019. S.I. 219 of 2019 [CAP. 29:13",
+    "sand, clay, stones deposits in excess of one tonne or for commercial purposes",
+    "liable to a fi ne not exceeding level 5 or imprisonment not exceeding six months"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1820,9 +1871,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Zimbabwe (Veritas copy via FAOLEX)",
+   "url": "https://faolex.fao.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-4",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

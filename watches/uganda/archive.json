@@ -3206,6 +3206,57 @@
     "for the last two years, government suspended sand mining in wet lands"
    ],
    "siteType": "wetland"
+  },
+  {
+   "id": "UGA-078",
+   "title": "Uganda: Sand mining sparks fear and debate",
+   "titleEn": "Uganda: Sand mining sparks fear and debate",
+   "publisher": "Africanews (with AP)",
+   "authors": "Rédaction Africanews and AP",
+   "category": "News",
+   "date": "2024-08-13",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Last updated: 13/08/2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Kalungu",
+    "Mpigi"
+   ],
+   "location": "Lwera wetland near Lukaya, along the Kampala–Masaka highway",
+   "rivers": [
+    "Lwera wetland",
+    "Lake Victoria"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "wetland degradation",
+    "licensing",
+    "flooding",
+    "dredging",
+    "community impacts"
+   ],
+   "summary": "Africanews, drawing on AP reporting, describes licensed sand mining in the Lwera wetland near Lukaya, close to Lake Victoria, where loaders fill trucks at the Seroma company's quarry. The wetland stretches more than 20 kilometres along the highway from Kampala, and its coarse sand is prized for mortar. Companies may dig four metres down, but officials at the scene say some dredgers are modified to go deeper. NEMA has banned dredging in Lake Victoria but permits mining in the wetland; the Lukaya mayor blames NEMA's licences, while NEMA says penalties apply to illegal damage. Residents say unfilled pits flood homes and gardens. A Seroma manager says operators are told how to restore sites.",
+   "hasLocalSummary": false,
+   "limitations": "The page shows only a 'last updated' date (13/08/2024); the address suggests first publication on 25 April 2023. Claims about deeper dredging come from unnamed officials; flooding claims come from residents.",
+   "url": "https://www.africanews.com/2023/04/25/uganda-sand-mining-sparks-fear-and-debate/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "The wetland stretches more than 20 kilometres (12 miles) astride the highway",
+    "Companies are permitted to dig four metres (13 feet) into the earth"
+   ],
+   "siteType": "wetland"
   }
  ],
  "sources": [
@@ -3398,9 +3449,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Africanews (with AP)",
+   "url": "https://www.africanews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-10",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-9",
    "date": "2026-12-12",

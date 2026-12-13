@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "burundi",
  "records": [
   {
@@ -1993,6 +1993,104 @@
     "a effectué une descente sur la rivière Ntahangwa, le jeudi 6 mai 2021"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "BDI-042",
+   "title": "Mairie de Bujumbura : l’Ecofo Mutanga-sud menacée par la rivière Ntahangwa",
+   "titleEn": "Bujumbura: collapsing Ntahangwa riverbanks threaten Mutanga-Sud school; director blames sand and gravel extraction",
+   "publisher": "Iwacu",
+   "authors": "Egide Harerimana",
+   "category": "News",
+   "date": "2022-02-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16/02/2022",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Burundi"
+   ],
+   "basins": [
+    "bi-rivers"
+   ],
+   "counties": [
+    "Bujumbura Mairie"
+   ],
+   "location": "Ecofo Mutanga-Sud, Mukaza commune, Bujumbura",
+   "rivers": [
+    "Ntahangwa"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "bank erosion",
+    "school safety",
+    "illegal extraction",
+    "infrastructure damage"
+   ],
+   "summary": "Iwacu reports that the collapsing banks of the Ntahangwa River are threatening the Mutanga-Sud basic school in Bujumbura's Mukaza commune. Latrines have already fallen in and a classroom has been abandoned, and staff keep pupils away from the ravine edge during breaks. The school's director says the banks have been giving way for more than five years and that tree planting did not hold them. He criticises people who keep extracting sand and gravel from the river, which he says weakens the banks, especially after heavy rain, and asks the police to stop the activity and the government to stabilise the banks.",
+   "hasLocalSummary": false,
+   "limitations": "The link between extraction and bank collapse is the school director's view; no official or technical assessment is cited. Machine-assisted translation from French for the English headline and summary.",
+   "url": "https://www.iwacu-burundi.org/mairie-de-bujumbura-lecofo-mutanga-sud-menacee-par-la-riviere-ntahangwa/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Ça fait plus de cinq ans que les rives de la Ntahangwa s’affaissent petit à petit"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "BDI-043",
+   "title": "Rivière Gasenyi : Le spectre de 2014 plane toujours",
+   "titleEn": "Bujumbura: Gasenyi River banks keep collapsing as sand and gravel extraction continues in the channel",
+   "publisher": "Iwacu",
+   "authors": "Egide Harerimana",
+   "category": "News",
+   "date": "2022-11-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15/11/2022",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Burundi"
+   ],
+   "basins": [
+    "bi-rivers"
+   ],
+   "counties": [
+    "Bujumbura Mairie"
+   ],
+   "location": "Gatunguru quarter, northern Bujumbura",
+   "rivers": [
+    "Gasenyi"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "bank erosion",
+    "flood risk",
+    "channel works",
+    "housing"
+   ],
+   "summary": "Iwacu reports that families along the Gasenyi River in Bujumbura's Gatunguru quarter fear a repeat of the deadly 2014 floods as the river's banks continue to slump, gabions have been washed away and some buildings have collapsed. Despite the erosion, construction continues on both banks, and diggers keep extracting building materials, notably gravel and sand, from the river. The channel was lined after the February 2014 floods, which killed more than 100 people, in works stretching more than 10 km and funded by an IDA grant of over 10 million dollars. Residents ask for the channel works to be redone; the urban housing office says it is seeking funding for repairs.",
+   "hasLocalSummary": false,
+   "limitations": "Extraction is reported as an observation; the article does not measure its role in the bank collapse. Machine-assisted translation from French for the English headline and summary.",
+   "url": "https://www.iwacu-burundi.org/riviere-gasenyi-le-spectre-de-2014-plane-toujours/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "les inondations de février 2014 dont le bilan a été plus de 100 morts",
+    "Ils se sont étendus sur plus de 10 km",
+    "un don de plus 10 millions de dollars"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2098,6 +2196,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

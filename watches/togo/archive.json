@@ -1693,6 +1693,56 @@
     "depuis 2013, l’extraction de sable marin est prohibée en bordure de mer"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "TGO-036",
+   "title": "Concilier érosion côtière et grands travaux",
+   "titleEn": "Reconciling coastal erosion and major public works",
+   "publisher": "République Togolaise (official government portal)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2012-06-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19 Juin 2012",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Togo"
+   ],
+   "basins": [
+    "tg-coast"
+   ],
+   "counties": [
+    "Maritime"
+   ],
+   "location": "Lomé bypass works, Zio valley; Port of Lomé container terminal site; Tokpli on the Mono River",
+   "rivers": [
+    "Atlantic coast",
+    "Mono River",
+    "Zio River valley"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sea sand ban",
+    "road works",
+    "alternative sand sources",
+    "port dredging fill"
+   ],
+   "summary": "The Togolese government portal reports that a bypass road around Lomé, built to keep overloaded trucks out of the city centre, needs large quantities of sea sand, notably for a purge and embankment in the Zio valley. Because mining marine sand has been banned in Togo since 2011 to fight sediment deficit and coastal erosion, the government studied alternatives: shoreline outlets within the future container terminal site at the Port of Lomé, sand from the Mono River at Tokpli, and crushed rock from Agbélouvé. A technical committee chose the container terminal site, which the portal says avoids extra costs and delays.",
+   "hasLocalSummary": false,
+   "limitations": "Short government news item; volumes, the contractor and the environmental assessment of the chosen site are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.republicoftogo.com/toutes-les-rubriques/politique/concilier-erosion-cotiere-et-grands-travaux",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Problème, depuis 2011, il est interdit au Togo d",
+    "Trois sites ont été étudiés, celui au niveau des exutoires en bordure de mer"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -1895,9 +1945,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "République Togolaise (official government portal)",
+   "url": "https://www.republicoftogo.com/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-7",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

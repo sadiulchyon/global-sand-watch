@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-12",
  "watch": "zambia",
  "records": [
   {
@@ -1110,6 +1110,56 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "ZMB-025",
+   "title": "The Mambwe District Council (Sand Levy) By-laws, 2003 (Statutory Instrument No. 92 of 2003)",
+   "titleEn": "Statutory Instrument No. 92 of 2003: Mambwe District Council (Sand Levy) By-laws impose a levy on river sand, stones and gravel",
+   "publisher": "Government of Zambia (Government Printer), via FAOLEX",
+   "authors": "Mambwe District Council",
+   "category": "Official",
+   "date": "2003-08-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22nd August, 2003",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Zambia"
+   ],
+   "basins": [
+    "zm-other"
+   ],
+   "counties": [
+    "Eastern Province"
+   ],
+   "location": "Mambwe District",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "levy",
+    "by-laws",
+    "local revenue",
+    "river sand",
+    "penalties"
+   ],
+   "summary": "Made under the Local Government Act, these by-laws let Mambwe District Council charge a levy on anyone mining sand, stones or gravel, or moulding bricks, for construction in the district. The by-laws define sand to include building sand and river sand as well as crushed stone and gravel. The levy is two thousand kwacha per tonne collected, payable at council checkpoints against an official receipt, and mining without paying it is forbidden. A first offence carries a fine of up to eighty penalty units or up to six months' imprisonment, with daily fines for continuing offences, and the court may order offenders to pay the council's costs.",
+   "hasLocalSummary": false,
+   "limitations": "Legal text only; no river is named and collection is not reported. Mambwe lies in the Luangwa valley, but the page names no water body, so the national tag is used. Scanned text contains OCR errors.",
+   "url": "https://faolex.fao.org/docs/pdf/zam42366.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "STATUTORY INSTRUMENT No. 92 OF 2003",
+    "two thousand kwacha per tonne o~sand, stones or gravel collected in the area",
+    "a fine not exceeding eighty penalty units or to imprisonment for a period not exceeding six months"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1232,9 +1282,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Zambia (Government Printer), via FAOLEX",
+   "url": "https://faolex.fao.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-5",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-4",
    "date": "2026-12-08",

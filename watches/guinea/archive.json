@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "guinea",
  "records": [
   {
@@ -1937,6 +1937,55 @@
     "ce mardi 10 novembre 2026, une nouvelle étape avec le démarrage des opérations de dragage de sable marin"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "GIN-042",
+   "title": "Kissidougou : un jeune d’une vingtaine d’années meurt dans un éboulement de sable!",
+   "titleEn": "Kissidougou: a young man in his twenties dies in a sand collapse",
+   "publisher": "Guinéenews",
+   "authors": "Souleymane Taïré Diallo",
+   "category": "News",
+   "date": "2021-05-20",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Dernière mise à jour jeudi, 20 mai 2021",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Guinea"
+   ],
+   "basins": [
+    "niger"
+   ],
+   "counties": [
+    "Faranah"
+   ],
+   "location": "Sand quarry on the Niandan riverbank, Kissidougou (Korodou quarter)",
+   "rivers": [
+    "Niandan River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand quarry collapse",
+    "worker death",
+    "riverbank sand",
+    "rainy season risk"
+   ],
+   "summary": "A young man in his twenties died when the wall of a sand quarry on the bank of the Niandan River at Kissidougou collapsed on him while he was digging on 17 May 2021; his body was found after hours of searching. A fellow sand digger told the paper it was the second death at the quarry in a month, after a woman died earlier, and said the diggers would stop work until the dry season because rain had softened the ground. The correspondent reports that collapses have become frequent at the site, where more than 200 people extract sand.",
+   "hasLocalSummary": false,
+   "limitations": "Based on statements by a neighbour, the victim's father and a fellow digger; no official inquiry reported. The earlier death mentioned is already in the archive as a separate record. English headline and summary are machine-assisted translations.",
+   "url": "https://guineenews.org/2021/05/20/kissidougou-un-jeune-dune-vingtaine-dannees-meurt-dans-un-eboulement-de-sable/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "au bord du fleuve Niandan, le lundi 17 mai 2021",
+    "Il y a eu deux cas de morts en un mois",
+    "zone là où plus de 200 personnes travaillent dans"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -2102,6 +2151,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-6",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

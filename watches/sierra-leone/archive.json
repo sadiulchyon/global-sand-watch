@@ -1739,6 +1739,51 @@
    "collectedAt": "2026-12-12",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "SLE-037",
+   "title": "Sierra Leone:Sand mining and the destruction of Kialondo beach and the Moa River.",
+   "titleEn": "Sierra Leone: Sand mining and the destruction of Kialondo beach and the Moa River",
+   "publisher": "Pan African Visions",
+   "authors": "Mohamed John Kamara",
+   "category": "Opinion",
+   "date": "2021-07-07",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Last updated: July 7, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [
+    "Eastern"
+   ],
+   "location": "Kialondo beach, near Kenema and Combema village",
+   "rivers": [
+    "Moa River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "riverbank erosion",
+    "tourism potential",
+    "local council"
+   ],
+   "summary": "An opinion piece by an economist from Sierra Leone urges Kenema's local council and the national government to stop sand mining at Kialondo beach, a sandy bank of the Moa River near Kenema and Combema village that he describes as a popular dry-season spot with tourism potential. He writes that construction demand in Kenema has drawn sand miners to the river, turning the bank into piles of sand awaiting transport to town. He argues that removal at this scale will harm the river and its ecosystems, leave the bank open to erosion, and benefit only those in the trade rather than local residents.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion piece by a writer living abroad; no figures, officials' statements or field data; the date shown is a last-updated date.",
+   "url": "https://panafricanvisions.com/2021/07/sierra-leonesand-mining-and-the-destruction-of-kialondo-beach-and-the-moa-river",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1851,9 +1896,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Pan African Visions",
+   "url": "https://panafricanvisions.com/",
+   "kind": "Opinion",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-7",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

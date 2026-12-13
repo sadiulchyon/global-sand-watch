@@ -2096,6 +2096,59 @@
     "pour verser 5.000 FCFA (environ 10 dollars) constituant le droit"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SEN-045",
+   "title": "Prolongement de la VDN, cimetières de Guédiawaye, nouvelles cités, etc. : Peur bleue sur le littoral",
+   "titleEn": "VDN extension, Guédiawaye cemeteries, new housing estates and more: deep fear on the coast",
+   "publisher": "Seneweb (from Le Quotidien)",
+   "authors": "Le Quotidien",
+   "category": "News",
+   "date": "2015-01-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le: Samedi 03 Janvier 2015",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Guédiawaye coastline (Hamo 4, Gadaye), filao strip",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand extraction",
+    "dune loss",
+    "cart drivers",
+    "police confiscation",
+    "coastal forest"
+   ],
+   "summary": "A report on the 7-kilometre seafront of Guédiawaye, a Dakar suburb, says dunes and a filao tree belt planted in the 1960s are being destroyed by sea-sand extraction, dumping, tree cutting and land declassification for cemeteries and housing. Residents accuse cart drivers of digging beach sand at night or on weekdays and selling it; one cart driver told the paper a load costs 3000 to 3 500 CFA francs, a truckload sells for 50 000 CFA francs, and police sometimes seize carts, which cost 100 000 CFA francs to recover. A geographer said the coastal forest has shrunk from 120 hectares to under 100, and residents' attempts to block beach access with stones have failed.",
+   "hasLocalSummary": false,
+   "limitations": "Republication of a Le Quotidien report; figures come from residents, a cart driver and a geographer, not official data. English headline and summary are machine-assisted translations.",
+   "url": "https://www.seneweb.com/fr/news/Societe/prolongement-de-la-vdn-cimetieres-de-gue_n_144060.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Avec une longueur de 7 km, la façade maritime de la ville de Guédiawaye",
+    "La charge coûte 3000 à 3 500 F Cfa. On vend la charge de camion à 50 000 F Cfa.",
+    "Et on paie 100 000 F Cfa pour pouvoir la récupérer.",
+    "environ 120 ha composée d",
+    "il ne reste que moins de 100 ha",
+    "Elles datent des années 1960 et elles ont été plantées de Yoff à Saint-Louis"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2298,9 +2351,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Seneweb (from Le Quotidien)",
+   "url": "https://www.seneweb.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-7",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

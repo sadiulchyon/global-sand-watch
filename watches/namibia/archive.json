@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "watch": "namibia",
  "records": [
   {
@@ -2716,6 +2716,59 @@
    "collectedAt": "2026-12-10",
    "figureQuotes": [],
    "siteType": "mixed"
+  },
+  {
+   "id": "NAM-060",
+   "title": "Amendment of Water Resources Management Regulations: Water Resources Management Act, 2013 (Government Notice No. 180)",
+   "titleEn": "Government Notice No. 180 of 2025: Amendment of Water Resources Management Regulations sets public notice rules for licences to remove sand or gravel from watercourses",
+   "publisher": "Government Gazette of the Republic of Namibia (Ministry of Agriculture, Fisheries, Water and Land Reform), via FAOLEX",
+   "authors": "I. Zaamwani, Minister of Agriculture, Fisheries, Water and Land Reform",
+   "category": "Official",
+   "date": "2025-08-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: WINDHOEK - 8 August 2025 No. 8709",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Namibia"
+   ],
+   "basins": [
+    "na-other"
+   ],
+   "counties": [],
+   "location": "Nationwide (all watercourses)",
+   "rivers": [
+    "Watercourses"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Rock"
+   ],
+   "topics": [
+    "licensing",
+    "water law",
+    "public participation",
+    "environmental impact assessment",
+    "regulation"
+   ],
+   "summary": "Namibia's water minister replaced regulation 113 of the Water Resources Management Regulations, made under the Water Resources Management Act of 2013. Anyone intending to apply for a licence to remove rocks, sand or gravel from a watercourse for sale or commercial use must first publish a notice in the Government Gazette and a widely read local newspaper at least 60 days before applying. The notice must name the applicant and the river, give coordinates and a map of the site, estimate the volume and maximum depth of removal, state that an environmental impact assessment was done and where it can be inspected, and invite written objections over a period of at least 30 days.",
+   "hasLocalSummary": false,
+   "limitations": "Text of the regulation only; it does not report how many licences are sought or granted or any river by name. FAOLEX copy of the Government Gazette. National tag used because no water body is named.",
+   "url": "https://faolex.fao.org/docs/pdf/nam245364.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Water Resources Management Act, 2013 (Act No. 11 of 2013)",
+    "published under Government Notice No. 269 of 29 August 2023",
+    "must publish, at least 60 days before he or she makes an application",
+    "period may not be less than 30 days from the date of publication",
+    "GOVERNMENT NOTICE No. 180 Amendment of Water Resources Management Regulations",
+    "The Regulations are amended by the substitution for regulation 113"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2838,9 +2891,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government Gazette of the Republic of Namibia (Ministry of Agriculture, Fisheries, Water and Land Reform), via FAOLEX",
+   "url": "https://faolex.fao.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-7",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-6",
    "date": "2026-12-10",

@@ -1382,6 +1382,101 @@
     "For the last 20 years since the end of the Liberian civil conflict"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "LBR-031",
+   "title": "Environmentalist warns of looming flood threat in Gbarnga, urges EPA action",
+   "titleEn": "Environmentalist warns of looming flood threat in Gbarnga, urges EPA action",
+   "publisher": "The Liberian Investigator",
+   "authors": "Rancy Clarke",
+   "category": "News",
+   "date": "2025-05-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: May 23, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [
+    "Bong"
+   ],
+   "location": "Gbarnga (Frog Island, Rubber Factory, Brooklyn, Sugar Hill)",
+   "rivers": [
+    "Jor River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "riverbank sand mining",
+    "flooding",
+    "livelihoods",
+    "EPA enforcement call"
+   ],
+   "summary": "An environmental specialist warned on local radio that Gbarnga in Bong County faces serious flooding and urged the Environmental Protection Agency to act. Besides building in waterways and poor drainage, he blamed unchecked sand mining from the banks of the Jor River, which he said destabilises the riverbed and makes overflow more likely in heavy rain. The paper recalls that the Jor overflowed in September 2024, displacing about 50 residents. A sand miner, a father of five, told the paper that sand mining is his only income and that he would stop if he had money to start a business.",
+   "hasLocalSummary": false,
+   "limitations": "The link between sand mining and flooding is the expert's view; no EPA response or measurements are reported.",
+   "url": "https://liberianinvestigator.com/flood-threat-gbarnga-epa-warning-bong-county/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "In September 2024, torrential rainfall caused the Jor River to overflow its banks",
+    "displacing about 50 residents and damaging properties in communities such as Rubber Factory",
+    "a 35-year-old father of five, told The Liberian Investigator"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "LBR-032",
+   "title": "EPA Cracks Down Nationwide-ED Yarkpawolo Leads Regulatory Offensive",
+   "titleEn": "EPA cracks down nationwide: Executive Director Yarkpawolo leads regulatory offensive (includes US$70,000 fines for Lofa River sand mining)",
+   "publisher": "The Analyst (Liberia)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-05-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: On May 6, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [],
+   "location": "Lofa River",
+   "rivers": [
+    "Lofa River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "EPA fines",
+    "restoration order",
+    "enforcement"
+   ],
+   "summary": "Reporting on a press briefing by Liberia's Environmental Protection Agency head at the information ministry on 5 May 2026, The Analyst says that among the agency's enforcement actions was a case of unauthorized sand mining in the Lofa River, where industrial-scale extraction had altered the watercourse, destabilised the banks and disrupted ecosystems. The agency imposed fines totalling US$70,000 and ordered restoration of the river system, presenting the case as a warning that rivers will be protected. The same briefing covered a warehouse fire, pesticide pollution of Marvoe Creek in a gold concession and a coming nationwide compliance sweep.",
+   "hasLocalSummary": false,
+   "limitations": "The sand case is one section of a wider briefing report; the operator, location along the river and dates of the fine are not given.",
+   "url": "https://analystliberiaonline.com/epa-cracks-down-nationwide-ed-yarkpawolo-leads-regulatory-offensive/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "Ministry of Information Tuesday, May 5, 2026 regular press briefing",
+    "The EPA imposed fines totaling $70,000 and mandated restoration of the affected river system"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1514,9 +1609,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The Analyst (Liberia)",
+   "url": "https://analystliberiaonline.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-8",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-7",
    "date": "2026-12-12",
