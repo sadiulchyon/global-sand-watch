@@ -1934,6 +1934,106 @@
     "в Арыси остановили работу еще двух незаконных объектов в приграничной зоне"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "KAZ-040",
+   "title": "Незаконную добычу песчано-гравийной смеси пресекли вблизи Талдыкоргана",
+   "titleEn": "Illegal sand and gravel extraction stopped on the Balykty riverbank near Taldykorgan",
+   "publisher": "Ratel.kz (citing the Interior Ministry)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-08-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Понедельник, 10 Авг 2026, 11:20",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "kz-other"
+   ],
+   "counties": [
+    "Zhetysu Region"
+   ],
+   "location": "Bank of the Balykty river near Taldykorgan",
+   "rivers": [
+    "Balykty"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "joint raid",
+    "vehicles detained",
+    "environmental prosecutor"
+   ],
+   "summary": "Ratel, citing Kazakhstan's Interior Ministry, reports that environmental police of the Zhetysu regional police department, together with the environmental prosecutor's office, Taldykorgan patrol police and local inspectors, raided the bank of the Balykty river and found sand and gravel mix being illegally extracted and loaded. A tractor and two trucks used for the loading were detained, and the tractor was taken to an impound lot. Materials on the case were to be sent to the Zhetysu ecology department for action under the law. Police said raids against illegal use of natural resources would continue under the 'Law and Order' principle.",
+   "hasLocalSummary": false,
+   "limitations": "Short police statement relayed by Ratel; no volumes, damage or offenders are described. A separate police report on illegal extraction on the same river in May 2026 is held; this raid is a later incident. English headline and summary are machine-assisted translations.",
+   "url": "https://ratel.kz/kaz/nezakonnuju_dobychu_peschano_gravijnoj_smesi_presekli_vblizi_taldykorgana",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "На месте были задержаны трактор и два грузовых автомобиля"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "KAZ-041",
+   "title": "В Туркестанской области задержаны граждане, незаконно добывавшие гравий",
+   "titleEn": "Turkestan region: people detained for illegal gravel extraction, including from the Keles river",
+   "publisher": "Ratel.kz (citing Kazinform)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-09-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Воскресенье, 12 Сен 2021, 19:00",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Turkestan Region"
+   ],
+   "location": "Near Kyzylasker settlement, Keles district; near Akaltyn settlement, Shardara district",
+   "rivers": [
+    "Keles"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "police raids",
+    "vehicles impounded",
+    "administrative liability"
+   ],
+   "summary": "Citing Kazinform and the regional police, Ratel reports that police in Turkestan region stopped 24 cases of illegal sand and gravel extraction during an operation against environmental offences, using mobile groups that raided sites near rivers and water bodies. In Keles district, near Kyzylasker, police stopped three KamAZ trucks carrying a sand and gravel mix from the Keles river and impounded them. In Shardara district, near Akaltyn, unknown people were found extracting gravel and a loader and four trucks were seized. In all, police impounded 15 loaders and more than 30 trucks, and the materials were sent to the regional ecology department for administrative action under article 139 of the Code of Administrative Offences.",
+   "hasLocalSummary": false,
+   "limitations": "Police account relayed by Ratel from Kazinform; only the Keles case names a river, and the outcome of administrative proceedings is not reported. The Keles is a Syr Darya tributary, hence the Aral tag. English headline and summary are machine-assisted translations.",
+   "url": "https://ratel.kz/kaz/v_turkestanskoj_oblasti_zaderzhany_grazhdane_nezakonno_dobyvavshie_gravij",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "пресекли 24 факта незаконной добычи песчано-гравийной смеси",
+    "остановили три грузовые автомашины, перевозивших песчано-гравийную смесь с реки Келес",
+    "У браконьеров изъяли 1 погрузчик и 4 грузовые автомашины",
+    "водворили на штрафстоянку 15 погрузчиков и более 30 грузовых автомашин",
+    "по ст. 139 КоАП РК"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2096,9 +2196,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ratel.kz (citing the Interior Ministry)",
+   "url": "https://ratel.kz/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ratel.kz (citing Kazinform)",
+   "url": "https://ratel.kz/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

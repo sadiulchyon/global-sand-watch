@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "timor-leste",
  "records": [
   {
@@ -785,6 +785,56 @@
     "as ribeiras de Caravela, Laleia e Vemasse são as que possuem areia com características físicas adequadas"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TLS-017",
+   "title": "Petroleum and Minerals Ministry approves areas for mining activities",
+   "titleEn": "Petroleum and Minerals Ministry approves areas for mining activities",
+   "publisher": "Tatoli (Agência Noticiosa de Timor-Leste)",
+   "authors": "Filomeno Martins",
+   "category": "Official",
+   "date": "2022-11-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: November 16, 2022 04:50 PM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "East Timor"
+   ],
+   "basins": [
+    "tl-rivers"
+   ],
+   "counties": [
+    "Liquiçá",
+    "Manatuto"
+   ],
+   "location": "Loes River (Liquiçá); Laclo and Laleia rivers (Manatuto)",
+   "rivers": [
+    "Loes River",
+    "Laclo River",
+    "Laleia River"
+   ],
+   "materials": [
+    "Construction materials (river aggregates)"
+   ],
+   "topics": [
+    "mining rights tender",
+    "construction materials",
+    "river extraction areas",
+    "national mining company"
+   ],
+   "summary": "Timor-Leste's Council of Ministers approved a draft resolution opening three areas of the national territory for mining of construction materials, classified as industrial minerals: the Laclo and Laleia rivers in Manatuto municipality and the Loes River in Liquiçá municipality. It also approved the terms of reference for a tender to award mining rights for exploration and production of construction materials in the three areas. The resolution was presented by the Minister of Petroleum and Minerals; in May the Council had approved a decree-law establishing the Timor Mining Company.",
+   "hasLocalSummary": false,
+   "limitations": "Brief report of a government decision; it does not specify volumes, environmental conditions, or which materials (sand, gravel) are covered.",
+   "url": "https://en.tatoli.tl/2022/11/16/petroleum-and-minerals-ministry-approves-areas-for-mining-activities/16/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "opening up three areas within the national territory for mining activities, especially for the construction materials"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -837,9 +887,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Tatoli (Agência Noticiosa de Timor-Leste)",
+   "url": "https://en.tatoli.tl/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-6",
    "date": "2026-12-11",
