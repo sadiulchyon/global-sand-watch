@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "watch": "sao-tome-and-principe",
  "records": [
   {
@@ -1094,6 +1094,103 @@
     "tempestade de 28 de Dezembro passado, inundar e destruir as duas localidades"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "STP-024",
+   "title": "Maré alta provoca danos materiais na localidade de Praia Melão",
+   "titleEn": "High tide causes damage at Praia Melão; fishermen point to continual sand extraction",
+   "publisher": "STP-Press",
+   "authors": "Manuel Dênde",
+   "category": "News",
+   "date": "2022-04-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 04 Abr. 2022 (STP-Press)",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "basins": [
+    "stp-coast"
+   ],
+   "counties": [],
+   "location": "Praia Melão, under five km from São Tomé city",
+   "rivers": [
+    "São Tomé coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal erosion",
+    "beach sand extraction",
+    "fishing communities",
+    "storm damage"
+   ],
+   "summary": "The state news agency reports that a high tide in the early hours damaged canoes and other boats at Praia Melão, a coastal locality a little under five kilometres from São Tomé city, with eyewitnesses speaking of more than a dozen boats broken. Citing fishermen, the agency's source attributes the damage to the continual extraction of sand from the shore combined with climate change. The report recalls similar canoe damage over the past year at Praia de Santa Catarina in the north of São Tomé island and at Praia Abade on Príncipe.",
+   "hasLocalSummary": false,
+   "limitations": "The link to sand extraction is a claim by an unnamed source citing fishermen; no extraction site, volume or enforcement is described. English headline and summary are machine-assisted translations.",
+   "url": "https://www.stp-press.st/2022/04/04/mare-alta-provoca-danos-materiais-na-localidade-de-praia-melao-%ef%bf%bc/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "uma localidade do litoral que dista pouco menos de cinco km da cidade de São Tomé",
+    "testemunhas oculares falam em mais de uma dezena de embarcações partidas",
+    "citando alguns pescadores que a extracção permanente da areia"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "STP-025",
+   "title": "Lei n.º 9/2020 Que Aprova o Regime Jurídico de Exploração e Extracção de Inertes",
+   "titleEn": "Law No. 9/2020 approves the legal regime for the exploitation and extraction of aggregates, banning coastal sand extraction except where the law allows",
+   "publisher": "Diário da República de São Tomé e Príncipe (FAOLEX copy)",
+   "authors": "Assembleia Nacional",
+   "category": "Official",
+   "date": "2020-09-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Terça - feira, 22 de Setembro de 2020 Número 62",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "basins": [
+    "stp-coast"
+   ],
+   "counties": [],
+   "location": "National",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "law",
+    "ban",
+    "licensing",
+    "fines",
+    "beaches"
+   ],
+   "summary": "São Tomé and Príncipe's National Assembly adopted a legal regime for exploiting and extracting construction aggregates. It prohibits the extraction of coastal sand and aggregates across the national territory except in cases the law expressly provides for: scientific or teaching use, beach recovery, and beaches the government may list with an annual quota and season. Licences apply to quantities above 500 cubic metres. Coastal sand taken in small amounts is a light offence, while taking more than 15 cubic metres is a very serious one, punished with fines of up to 250.000 dobras and a two-year licence suspension.",
+   "hasLocalSummary": false,
+   "limitations": "Read from the FAOLEX copy of the Official Gazette. A legal text; it does not show how the ban has been enforced. English headline and summary are machine-assisted translations.",
+   "url": "https://faolex.fao.org/docs/pdf/sao198722.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Lei n.º 9/2020 Que Aprova o Regime Jurídico de Exploração e Extracção de Inertes",
+    "É proibida a extracção das areias e dos inertes costeiros em todo o Território Nacional",
+    "As licenças de exploração e extracção de inertes são aplicáveis às quantidades superiores a 500 m3",
+    "Extracção de areias ou inertes costeiros em quantidades superiores a 15m3",
+    "As faltas graves estão sujeitas à coima entre 75.000,00 e 250.000,00 Dobras",
+    "tem a licença imediatamente suspensa pelo período de 2 anos"
+   ],
+   "siteType": "coastal"
   }
  ],
  "sources": [
@@ -1136,9 +1233,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diário da República de São Tomé e Príncipe (FAOLEX copy)",
+   "url": "https://faolex.fao.org/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

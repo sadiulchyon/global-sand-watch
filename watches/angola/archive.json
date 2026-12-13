@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "watch": "angola",
  "records": [
   {
@@ -935,6 +935,54 @@
     "o preço oficial de venda da areia, estabelecido pela Administração Municipal, é de 120 mil kwanzas"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "AGO-020",
+   "title": "Decreto Presidencial n.º 82/14 de 21 de Abril: Aprova o Regulamento de Utilização Geral dos Recursos Hídricos",
+   "titleEn": "Presidential Decree No. 82/14 approving the General Regulation on Water Resources Use, with fees and offences for extraction of aggregates from riverbeds and banks",
+   "publisher": "Diário da República de Angola (FAOLEX copy)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-04-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Segunda-feira, 21 de Abril de 2014",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Angola"
+   ],
+   "basins": [
+    "ao-other"
+   ],
+   "counties": [],
+   "location": "National",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "water law",
+    "licensing and fees",
+    "inert materials extraction",
+    "offences"
+   ],
+   "summary": "Angola's general regulation on the use of water resources, approved by a 2014 presidential decree under the Water Law (Law 6/02), makes holders of rights to extract construction aggregates (inertes) from the beds, banks and surroundings of watercourses, lakes, lagoons, marshes, reservoirs and estuarine zones liable to water-use fees. Fee payers must file monthly declarations that include the volume of aggregates extracted. The regulation lists as offences extracting aggregates outside the areas set in the licence or concession, using unauthorised equipment, and failing to declare all or part of the volumes extracted.",
+   "hasLocalSummary": false,
+   "limitations": "Read from the FAOLEX copy of the Official Gazette (OCR text). A national framework regulation; it names no river and does not show how fees are applied in practice. English headline and summary are machine-assisted translations.",
+   "url": "https://faolex.fao.org/docs/pdf/ang132816.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Decreto Presidencial n.º 82/14 de 21 de Abril Considerando",
+    "Lei n. 0 6/02, de 21 de Junho - Lei de Águas",
+    "Os titulares de direitos de extracção de inertes, nos leitos, margens",
+    "d) Volume de inertes extraídos",
+    "A extracção de inertes em áreas distintas das"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -1047,9 +1095,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diário da República de Angola (FAOLEX copy)",
+   "url": "https://faolex.fao.org/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-4",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

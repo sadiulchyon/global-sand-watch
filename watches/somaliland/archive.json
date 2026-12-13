@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "watch": "somaliland",
  "records": [
   {
@@ -98,6 +98,58 @@
     "The regional administration office will now henceforth enforce the ban on sand harvesting in the Hargeisa River for commercial purposes"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SML-003",
+   "title": "Sand quarrying causes water crisis for Lasanod farmers and herders",
+   "titleEn": "Sand quarrying causes water crisis for Lasanod farmers and herders",
+   "publisher": "Radio Ergo",
+   "authors": "Radio Ergo",
+   "category": "News",
+   "date": "2020-01-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: January 29, 2020",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Somaliland"
+   ],
+   "basins": [
+    "horn-africa"
+   ],
+   "counties": [
+    "Sool"
+   ],
+   "location": "Odagoye, south of Lasanod",
+   "rivers": [
+    "dry riverbed at Odagoye"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "riverbed sand quarrying",
+    "wells dried up",
+    "farmers displaced",
+    "pastoralists",
+    "enforcement warnings"
+   ],
+   "summary": "Radio Ergo reported that farmers and herders in Odagoye, south of Lasanod, were displaced after groups began quarrying sand from the dry riverbed in March of the previous year and trucking it away for construction. Farmers said the digging destroyed the water supply feeding 10 wells used by 13 farms; one mother of six said her loan-funded onion and pepper crop failed and she fled to town. A herder said he had to migrate 20 km north and now pays for water. Somaliland's environment ministry coordinator for Sool said removing soil from the river is illegal, that about 10 warnings had been ignored, and that offenders would face two years in prison. A sand collector said the group would move back to its former site eight km away.",
+   "hasLocalSummary": false,
+   "limitations": "Based on interviews with affected residents, one sand collector and a ministry coordinator; no measurements of extraction or water levels. Sool region's administration is disputed; the article describes the area as east Somaliland and cites Somaliland's ministry.",
+   "url": "https://radioergo.org/en/2020/01/sand-quarrying-causes-water-crisis-for-lasanod-farmers-and-herders/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "destroyed the collection of water feeding into 10 wells used by13 farms",
+    "he had to migrate to Dhuxun 20 km north of Lasanod",
+    "We issued warnings about 10 times but these people have not stopped",
+    "We will arrest and imprison for two years anyone found guilty",
+    "Before we used to collect soil from a place eight km away"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -120,9 +172,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Radio Ergo",
+   "url": "https://radioergo.org/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-2",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

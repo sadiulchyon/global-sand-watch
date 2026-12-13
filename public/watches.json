@@ -4432,6 +4432,31 @@
       "region": "Europe"
     },
     {
+      "id": "somalia",
+      "name": "Somalia",
+      "prefix": "SOM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Somalia"
+      ],
+      "basins": [
+        "horn-africa"
+      ],
+      "defaultBasin": "horn-africa",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/somalia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-13 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/somalia/archive.json",
+      "region": "East Africa"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",

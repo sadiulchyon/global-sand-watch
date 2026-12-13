@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "watch": "ivory-coast",
  "records": [
   {
@@ -1792,6 +1792,54 @@
     "les autorités ont observé huit dragues en pleine opération sur le site de Biétry"
    ],
    "siteType": "lagoon"
+  },
+  {
+   "id": "CIV-038",
+   "title": "Côte d’Ivoire: le gouvernement suspend les opérations de remblayage et renforce les contrôles sur les plans d’eau",
+   "titleEn": "Côte d'Ivoire suspends land-reclamation fill and tightens controls on waterways",
+   "publisher": "Connectionivoirienne",
+   "authors": "Redaction Connectionivoirienne",
+   "category": "News",
+   "date": "2026-06-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18/06/2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "basins": [
+    "ci-coast"
+   ],
+   "counties": [],
+   "location": "Maritime, lagoon and river domains nationwide, notably the lagoon and coastal zones",
+   "rivers": [
+    "Ivorian lagoons, rivers and coastal waters"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dredging",
+    "land reclamation",
+    "suspension",
+    "enforcement",
+    "equipment seizure",
+    "governance"
+   ],
+   "summary": "In a circular signed on 11 June 2026, Prime Minister Robert Beugré Mambé ordered an immediate halt to all land-reclamation fill and to dredging for fill across Côte d'Ivoire, after authorities recorded a rise in unauthorised dredging and filling in maritime, lagoon and river areas. The government links these practices to degraded lagoon ecosystems, worse flood and erosion risk, encroachment on public land and threats to navigation. Only duly authorised dredging to supply sand for construction and public infrastructure may continue. The measures include tighter controls, systematic seizure of equipment used illegally, updated mapping of filled zones and an interministerial committee led by the infrastructure minister, which has two months to report.",
+   "hasLocalSummary": false,
+   "limitations": "Reports a government circular without quoting its text or naming specific sites, volumes or companies. English headline and summary are machine-assisted translations.",
+   "url": "https://connectionivoirienne.net/2026/06/18/cote-divoire-le-gouvernement-suspend-les-operations-de-remblayage-et-renforce-les-controles-sur-les-plans-deau/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Dans une note circulaire signée le 11 juin 2026",
+    "Le comité disposera d’un délai de deux mois"
+   ],
+   "siteType": "lagoon"
   }
  ],
  "sources": [
@@ -2034,9 +2082,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Connectionivoirienne",
+   "url": "https://connectionivoirienne.net/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

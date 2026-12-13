@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "watch": "comoros",
  "records": [
   {
@@ -717,6 +717,101 @@
    "collectedAt": "2026-12-10",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "COM-016",
+   "title": "Le désensablement menace des habitations à Anjouan",
+   "titleEn": "Sand removal threatens homes on Anjouan",
+   "publisher": "HabarizaComores.com",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2011-09-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 septembre 2011",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Comoros"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Anjouan"
+   ],
+   "location": "Coasts of Anjouan",
+   "rivers": [
+    "Anjouan coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal sand extraction",
+    "coastal flooding",
+    "houses destroyed",
+    "youth unemployment",
+    "enforcement"
+   ],
+   "summary": "HabarizaComores, relaying reports from other outlets, said heavy removal of sand from Anjouan's coasts was exposing seaside homes to waves, with several houses already destroyed during high water in the rainy season. A resident said the sea had not been so close a few years earlier and blamed abundant sand extraction. The report said the work, once done at night, now went on day and night for lack of surveillance, carried out mainly by unemployed young people who can earn up to 60.000 francs (about 122 euros) per truckload. Local authorities had spoken of sanctions, while families living from the trade asked why it should end when their houses were built with the same sand.",
+   "hasLocalSummary": false,
+   "limitations": "A short republished item citing wacomores.fr and linfo.re; no official figures, named sites or measured erosion. English headline and summary are machine-assisted translations.",
+   "url": "https://www.habarizacomores.com/2011/09/le-desensablement-menace-des.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "jusqu’à 60.000 francs (environ 122 euros) le camion"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "COM-017",
+   "title": "Hoani : Un remblayage d'agrégats pour limiter les dégâts",
+   "titleEn": "Hoani: aggregate backfill to limit the damage",
+   "publisher": "HabarizaComores.com (from Mohéli Matin)",
+   "authors": "La rédaction de Mohéli Matin",
+   "category": "News",
+   "date": "2022-10-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 octobre 2022",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Comoros"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Mohéli"
+   ],
+   "location": "Hoani, Mohéli; Ngambo",
+   "rivers": [
+    "Hoani river",
+    "Hoani beach"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "river aggregates",
+    "coastal backfill",
+    "coastal erosion",
+    "community works",
+    "government support"
+   ],
+   "summary": "A brief Mohéli Matin report republished by HabarizaComores described residents of Hoani, on Mohéli, backfilling their shore with aggregates to limit damage from the sea. The Ministry of Land Planning provided residents of Ngambo with a truck from the CGC company to carry material taken from the Hoani river to the beach. Fearing the worst, villagers appealed for help from all quarters to protect the historic village. The item illustrates river material being dug and moved to the coast as fill in response to erosion.",
+   "hasLocalSummary": false,
+   "limitations": "Very short item with no quantities, dates of the works or environmental assessment; it does not say whether the river extraction was authorised. English headline and summary are machine-assisted translations.",
+   "url": "https://www.habarizacomores.com/2022/10/hoani-un-remblayage-dagregats-pour.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -769,9 +864,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "HabarizaComores.com (from Mohéli Matin)",
+   "url": "https://www.habarizacomores.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-5",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

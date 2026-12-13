@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "gabon",
  "records": [
   {
@@ -1611,6 +1611,105 @@
     "a saisi le ministère des Mines, le 31 août 2026"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GAB-034",
+   "title": "Gabon: Lebamba - Le scandale silencieux de « l'or blanc » de la Louetsi et de la Birundou",
+   "titleEn": "Lebamba: the silent scandal of the 'white gold' of the Louetsi and Birundou rivers",
+   "publisher": "Gabonews (via AllAfrica)",
+   "authors": "Not stated",
+   "category": "Opinion",
+   "date": "2026-07-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 Juillet 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Gabon"
+   ],
+   "basins": [
+    "ga-coast"
+   ],
+   "counties": [
+    "Ngounié"
+   ],
+   "location": "Makombo, Bongolo and Imenou neighbourhoods, Lebamba",
+   "rivers": [
+    "Louetsi River",
+    "Birundou River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "artisanal river sand mining",
+    "middlemen and prices",
+    "municipal revenue",
+    "youth livelihoods"
+   ],
+   "summary": "An opinion piece published by Gabonews says high-quality sand, locally called white gold, is dug by hand from the beds of the Louetsi and Birundou rivers at Lebamba, with dozens of young people diving and shovelling daily at Makombo, Bongolo and Imenou. Citing field testimonies, the author alleges that a few West African middlemen control the trade, push down prices paid to diggers, stockpile sand and speculate in the rainy season. The piece faults the town hall for having no tool to measure how much sand leaves the department and no clear tax on truck departures, and proposes that the municipality become the sole legal buyer, run its own trucks and hire the diggers as municipal staff.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion piece; claims about middlemen rest on unnamed testimonies. Read through the AllAfrica republication; the Gabonews original could not be located. Basin tag ga-coast is the national tag used for Gabon (the Louetsi is in the Ngounié/Ogooué system). English headline and summary are machine-assisted translations.",
+   "url": "https://fr.allafrica.com/stories/202607030584.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Des dizaines de jeunes locaux s'épuisent à la tâche",
+    "extraire le précieux sédiment des lits des rivières",
+    "aucun outil statistique n'existe pour quantifier le volume de sable"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "GAB-035",
+   "title": "Gestion du littoral : L'exploitation du sable des plages refait surface",
+   "titleEn": "Coastal management: beach sand extraction resurfaces at Cap Estérias",
+   "publisher": "L'Union",
+   "authors": "JM",
+   "category": "News",
+   "date": "2019-08-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jeudi 8 Août 2019",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Gabon"
+   ],
+   "basins": [
+    "ga-coast"
+   ],
+   "counties": [
+    "Estuaire"
+   ],
+   "location": "Pointe Bokoué, Cap Estérias, near the buffer zone of Akanda National Park, north of Libreville",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal beach sand extraction",
+    "coastal erosion",
+    "protected area",
+    "enforcement gap"
+   ],
+   "summary": "L'Union reports that sand is again being dug from the coast at Pointe Bokoué, Cap Estérias, close to the buffer zone of Akanda National Park, although coastal extraction is banned by national law. According to the paper's observations, an economic operator was using sand taken from the coastal sand bank, which slows the sea's advance, to backfill a plot at the national water and forestry school's geomatics laboratory. A local official quoted by the paper says that with this extraction the sea has gained nearly 15 m on the shoreline in less than a month, and calls it a flagrant case of illegal extraction. The paper also notes hydrocarbon traces at the site, a lake forming in the pit, and questions whether an environmental impact study was done.",
+   "hasLocalSummary": false,
+   "limitations": "Scanned newspaper page; text columns are interleaved in the extracted text. The shoreline retreat figure is a claim by a quoted official; the operator is not named and did not respond. English headline and summary are machine-assisted translations.",
+   "url": "https://lunion-archives.org/web.11/dmdocuments/N13089-08-08-2019-005.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "près de 15 m sur la ligne de",
+    "Un lac en formation après l’exploitation du sable",
+    "cas flagrant d’extraction illégale de sable"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1683,9 +1782,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gabonews (via AllAfrica)",
+   "url": "https://fr.allafrica.com/",
+   "kind": "Opinion",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

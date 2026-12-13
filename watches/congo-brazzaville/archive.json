@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "congo-brazzaville",
  "records": [
   {
@@ -786,6 +786,53 @@
     "une redevance de 5 % du prix du mètre cube de sable"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "COG-017",
+   "title": "Décret n° 2007-293 du 31 mai 2007 fixant les règles techniques d'exploitation des carrières de géomatériaux",
+   "titleEn": "Decree No. 2007-293 of 31 May 2007 setting technical rules for operating geomaterial quarries, including alluvial sand and gravel dredging",
+   "publisher": "Journal officiel de la République du Congo (FAOLEX copy)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2007-06-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Du 14 Juln 2007 Journal Offlcie1",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [],
+   "location": "National",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "quarry regulation",
+    "dredging licences",
+    "national law",
+    "worker safety"
+   ],
+   "summary": "This decree, published in Congo's Official Journal, sets the technical rules for all quarries of construction geomaterials. It classifies the extraction of alluvial sand or gravel by dredging as industrial quarrying, for which the application must include a site plan locating the dredging area rather than a boundary plan. Where a quarry is authorised along the sea, a lake or a watercourse, the operator must leave a passage allowing products to be carried to the shore. The decree also sets surface limits for artisanal and industrial quarries, safety rules for working faces, inspection powers for mines officials, and requires operators to report any fatal or serious accident to local authorities and the mines administration within 48 hours.",
+   "hasLocalSummary": false,
+   "limitations": "Read from the FAOLEX scan of the Official Journal; the OCR text is garbled (quotes copied as extracted), so the publication date needs confirming by hand (page header: 14 June 2007). National framework text; it names no river. English headline and summary are machine-assisted translations.",
+   "url": "https://faolex.fao.org/docs/pdf/con74604.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "n' 2007 • 293 du 31 mal 2007 flxant lea regles",
+    "L'exploltatton du sable ou du gravler alluvtonnaire par dragage",
+    "en bordure de la mer, d'un lac ou d'un cours d'eau",
+    "dans un delai de 48 heures, l'autortte administrative locale"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -828,9 +875,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Journal officiel de la République du Congo (FAOLEX copy)",
+   "url": "https://faolex.fao.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",
