@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "watch": "oman",
  "records": [
   {
@@ -98,6 +98,58 @@
    "collectedAt": "2026-12-06",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "OMN-003",
+   "title": "عمليات نقل التربة ومواد الردم من مجاري الأودية لها أضرار بيئية وصحية",
+   "titleEn": "Removing soil and fill material from wadi beds causes environmental and health harm",
+   "publisher": "Oman Daily (Jaridat Oman)",
+   "authors": "Safaa bint Zayed Al Khamisiyah",
+   "category": "Context",
+   "date": "2018-08-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22 أغسطس 2018",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Oman"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Ad Dakhiliyah"
+   ],
+   "location": "Wadis of Ad Dakhiliyah governorate (reported from Nizwa)",
+   "rivers": [],
+   "materials": [
+    "Soil",
+    "Sand",
+    "Fill material"
+   ],
+   "topics": [
+    "wadi excavation",
+    "permits",
+    "Environment Protection Law 114/2001",
+    "stagnant water",
+    "vegetation loss"
+   ],
+   "summary": "An Oman Daily report from Nizwa says patches dug out of wadis, where soil is scraped away with its trees and grasses for building or farming, leave wide pits that capture floodwater, cutting off trees downstream and creating stagnant pools that breed bacteria, insects and disease. It cites Article 21 of the Environment Protection and Pollution Control Law (Royal Decree 114/2001), which bars moving soil and sand from wadi beds, beaches and ponds without a ministry permit, punishable by ten days to three months in prison and a fine of 500 to 5000 rials. An environment official in Ad Dakhiliyah said permits require staying at least 10 metres from trees and digging no deeper than one metre, but many violators ignore these conditions and are made to level the site.",
+   "hasLocalSummary": false,
+   "limitations": "Feature article; no specific enforcement cases or volumes. Material is described mainly as soil and fill, with sand named in the law. English headline and summary are machine-assisted translations.",
+   "url": "https://www.omandaily.om/%D8%B9%D9%8F%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D8%A9-%D9%88%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D8%AF%D9%85-%D9%85%D9%86-%D9%85%D8%AC%D8%A7%D8%B1%D9%8A",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "لا تقل عن عشرة أيام، ولا تزيد عن ثلاثة أشهر",
+    "وبغرامة لا تقل عن 500 ريال عماني، ولا تزيد على 5000 ريال عماني",
+    "المرسوم السلطاني 114/‏‏‏‏2001",
+    "مسافة دائرة قطرها لا يقل عن 10 أمتار، وعمق لا يزيد عن متر واحد",
+    "ويعاقب كل من يخالف أحكام المادة 21 من هذا القانون"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -120,9 +172,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Oman Daily (Jaridat Oman)",
+   "url": "https://www.omandaily.om/",
+   "kind": "Context",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-2",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-1",
    "date": "2026-12-06",

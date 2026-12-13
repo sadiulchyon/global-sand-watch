@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "kyrgyzstan",
  "records": [
   {
@@ -1277,6 +1277,105 @@
     "Bundan oldin, 31 avgust kuni Tojikiston va Qirğiziston çegarasida mojaro"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "KGZ-027",
+   "title": "Под видом расчистки русла реки Ала-Арча частник вывозит стройматериалы",
+   "titleEn": "Under the guise of clearing the Ala-Archa riverbed, a private firm hauls away building materials",
+   "publisher": "Vecherniy Bishkek (vb.kg)",
+   "authors": "Anna Timofeenko",
+   "category": "News",
+   "date": "2013-06-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 июня 2013 18:59",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "kg-other"
+   ],
+   "counties": [
+    "Bishkek"
+   ],
+   "location": "Ala-Archa river channel near the Sovmin housing estate, Bishkek",
+   "rivers": [
+    "Ala-Archa"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "channel clearing contract",
+    "flood risk",
+    "resident complaints",
+    "municipal enterprise",
+    "prosecutor"
+   ],
+   "summary": "Residents of Bishkek's Sovmin housing estate told Vecherniy Bishkek that a riverbed-clearing job on the Ala-Archa had become a quarry: bulldozers and KamAZ trucks were digging a pit in the channel and hauling away sand, gravel and stone, which they feared would erode the banks in heavy rain. Their appeal went to the city prosecutor, whose district office found no violations. Independent specialists consulted by residents said such volumes should not be removed. The head of the municipal enterprise Zelenstroy said a private firm had been given a stretch of channel to clear, paid by keeping what it removed, but was enriching itself; after a verbal warning, an official order was sent on 7 June threatening to end the contract.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' claims and the municipal enterprise's statements; the contractor's response is not given. The private firm is not named here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vb.kg/doc/231518_pod_vidom_raschistki_rysla_reki_ala_archa_chastnik_vyvozit_stroymaterialy.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "7 июня этого года МП направило официальное предписание на устранение несоответствий с договором"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "KGZ-028",
+   "title": "Экологический беспредел на Иссык-Куле: мужчина без разрешения вырубил деревья и засыпал песком пляж",
+   "titleEn": "Environmental lawlessness on Issyk-Kul: man moved beach sand and cut shoreline trees without permission",
+   "publisher": "Economist.kg",
+   "authors": "Aziza Kapar kyzy",
+   "category": "News",
+   "date": "2024-02-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 февраля 2024 16:06",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "kg-other"
+   ],
+   "counties": [
+    "Issyk-Kul Region"
+   ],
+   "location": "Beach of the Rukha resort and 'Tikhaya Bukhta' plot, between Tosor and Tamga villages, Jeti-Oguz district",
+   "rivers": [
+    "Lake Issyk-Kul"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand removal",
+    "shoreline damage",
+    "tourist-environmental police",
+    "damage estimate"
+   ],
+   "summary": "Citing the Issyk-Kul regional police, Economist.kg reports that tourist and environmental police in Jeti-Oguz district recorded land damage on the lake shore. According to police, a 68-year-old resident of Tosor village moved sand from the beach of the Rukha resort to another place without permits, damaged five sotkas of land between Tosor and Tamga, and on the lake shore near the 'Tikhaya Bukhta' plot cut down trees and reeds and covered the area with sand to create a beach. The regional office of the natural resources ministry put the material damage from the first two cases at more than 7 million soms; damage from clearing shoreline vegetation was still being assessed.",
+   "hasLocalSummary": false,
+   "limitations": "Police account of recorded cases; no charge or court outcome is reported and the volume of beach sand moved is not given. The man is not named here. English headline and summary are machine-assisted translations.",
+   "url": "https://economist.kg/novosti/2024/02/12/ekologhichieskii-biespriediel-na-issyk-kulie-muzhchina-biez-razrieshieniia-vyrubil-dierievia-i-zasypal-pieskom-pliazh/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "68-летний житель села Тосор",
+    "он повредил землю на пяти сотках между селами Тосор и Тамга",
+    "материальный ущерб по первым двум фактам превысил 7 млн сомов"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1379,9 +1478,33 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Vecherniy Bishkek (vb.kg)",
+   "url": "https://www.vb.kg/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-11",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
+  {
+   "id": "seed-2026-12-13-10",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-9",
    "date": "2026-12-11",
