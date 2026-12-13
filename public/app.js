@@ -189,7 +189,8 @@ function home() {
   const ways = [
     ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them, and export them as CSV or references.`, 'Open the archive'],
     ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.', 'Read the insights'],
-    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies']
+    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies'],
+    ['/play', 'Games', 'Two short games: chase illegal dredgers in River Patrol, or balance a river\'s sand budget over five years.', 'Play the games']
   ];
   const rest = `
       <nav class="routes wrap" aria-label="Explore Global Sand Watch">
@@ -883,7 +884,32 @@ function toast(text) {
 }
 
 /* ---------- pages and addresses ---------- */
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies']};
+/* ---------- games ---------- */
+// #/play lists the games; #/play/patrol and #/play/budget run them. Each game loads only when opened.
+function playPage() {
+  const game = route().anchor;
+  if (!['patrol', 'budget'].includes(game)) {
+    view.innerHTML = `<section class="sb games wrap" aria-labelledby="games-title">
+      <header class="sb-head"><p class="sb-kicker">Games</p><h1 id="games-title">Play the river</h1>
+        <p class="sb-lede">Two short games built on what this archive records: pits that lower riverbeds, banks that give way, and the work of keeping sand in rivers.</p></header>
+      <ul class="games-list">
+        <li><a href="#/play/patrol"><span class="games-art games-art--patrol" aria-hidden="true"></span><strong>River Patrol</strong><em>Arcade · 2 minutes</em><span>Race up the river and stop dredgers without a permit before their pits cave in the banks. Day, night, then the monsoon.</span><b>Play River Patrol →</b></a></li>
+        <li><a href="#/play/budget"><span class="games-art games-art--budget" aria-hidden="true"></span><strong>Sand Budget</strong><em>Strategy · 4 minutes</em><span>Run a licensed dredger for five years. Meet the city's demand without digging the riverbed out from under the village, the bridge and the wells.</span><b>Play Sand Budget →</b></a></li>
+      </ul>
+    </section>`;
+    return;
+  }
+  let stop = null, gone = false;
+  view.innerHTML = '<p class="loading wrap">Loading the game…</p>';
+  const load = game === 'patrol'
+    ? import('./game-patrol.js').then(({patrolPage}) => patrolPage(view, {patrolCounts: {illegal: filterRecords(state.records, {q: 'illegal'}).length, night: filterRecords(state.records, {q: 'night'}).length}}))
+    : import('./game.js').then(({gamePage}) => gamePage(view, state));
+  load.then(s => { if (gone) s?.(); else stop = s; })
+    .catch(error => { console.error(error); if (!gone) toast('The game could not load. Please refresh to try again.'); });
+  return () => { gone = true; stop?.(); };
+}
+
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], play: [playPage, 'Games']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
 const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/'};
 function upgradeAddress() {
