@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "uganda",
  "records": [
   {
@@ -3257,6 +3257,106 @@
     "Companies are permitted to dig four metres (13 feet) into the earth"
    ],
    "siteType": "wetland"
+  },
+  {
+   "id": "UGA-079",
+   "title": "Uganda: Nema Cracks Down On Illegal Sand Mining in Mukono",
+   "titleEn": "Uganda: Nema Cracks Down On Illegal Sand Mining in Mukono",
+   "publisher": "Nile Post (Kampala), distributed by allAfrica",
+   "authors": "Rebecca Namujuzi",
+   "category": "News",
+   "date": "2026-01-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13 January 2026 Nile Post (Kampala) By Rebecca Namujuzi",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Mukono"
+   ],
+   "location": "Nakonge, Katosi Town Council, Mukono District",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Enforcement",
+    "Illegal mining",
+    "Equipment seizure",
+    "Wetlands",
+    "NEMA"
+   ],
+   "summary": "The National Environment Management Authority (NEMA) carried out an operation against illegal sand mining at Nakonge in Katosi Town Council, Mukono District, seizing heavy trucks, sand-mining boats and other equipment used for unauthorised extraction, the Nile Post reported. A NEMA principal environment officer for water and wetland resources said the team found more than six machines working illegally across 25 acres, and that some miners believed political connections would protect them. NEMA said investigations to identify those responsible were continuing, the seized equipment had been taken to its offices for possible legal action, and the operation was part of wider efforts to protect Uganda's wetlands.",
+   "hasLocalSummary": false,
+   "limitations": "Read from the allAfrica republication of a Nile Post story; the original Nile Post page could not be located. The article does not name the lake or wetland worked at Nakonge (sand-mining boats and wetland protection are mentioned); claims are NEMA's. No arrests or charges are reported.",
+   "url": "https://allafrica.com/stories/202601130513.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "the operation uncovered more than six machines operating illegally across 25 acres"
+   ],
+   "siteType": "not stated"
+  },
+  {
+   "id": "UGA-080",
+   "title": "Kampala-Masaka road cut off by River Katonga",
+   "titleEn": "Kampala-Masaka road cut off by River Katonga",
+   "publisher": "The Independent (Uganda) and URN",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-05-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: The Independent May 11, 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Mpigi",
+    "Kalungu"
+   ],
+   "location": "Katonga section and Lwera wetland, Kampala-Masaka highway (Mpigi to Kalungu); Kamuwunga and Lukaya",
+   "rivers": [
+    "Katonga",
+    "Lwera wetland",
+    "Lake Victoria"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Highway flooding",
+    "Wetland dredging",
+    "Road damage",
+    "NEMA",
+    "Diversion"
+   ],
+   "summary": "Floods cut the Kampala-Masaka highway after the River Katonga burst its banks, and the Uganda National Roads Authority diverted traffic via Mpigi-Kanoni-Ssembabule, a 184 km route compared with 93.7 km on the direct road, The Independent and URN reported. The highway carries an estimated more than 30,000 vehicles a day. The report attributed recurring flooding and damage on the Mpigi-Kalungu stretch to continuous sand mining and rice growing in the Lwera wetland, which connects to Lake Victoria, saying investors had stationed dredgers in the wetland and dug more than 10 metres deep over a wide area, leaving water-filled pits. It noted that NEMA had warned of the danger yet defended the activities.",
+   "hasLocalSummary": false,
+   "limitations": "The causal link between sand mining and the flood is attributed to unnamed reports and earlier UNRA engineers' observations, not established for this event. Districts assumed from the stretch named (Mpigi to Kalungu).",
+   "url": "https://www.independent.co.ug/kampala-masaka-road-cut-off-by-river-katonga/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "The Mpigi-Kanoni-Ssembabule-Masaka route spans a total of 184km",
+    "direct route from Mpigi to Masaka, which is only 93.7km",
+    "estimated average daily traffic count of over 30,000 vehicles",
+    "scooped up tons of sand from an area covering more than 100 kilometers across the highway, going more than 10 meters deep"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -3459,9 +3559,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Nile Post (Kampala), distributed by allAfrica",
+   "url": "https://allafrica.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The Independent (Uganda) and URN",
+   "url": "https://www.independent.co.ug/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-11",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-10",
    "date": "2026-12-12",

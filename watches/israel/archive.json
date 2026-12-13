@@ -1,0 +1,134 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-13",
+ "watch": "israel",
+ "records": [
+  {
+   "id": "ISR-001",
+   "title": "חשוד בגניבת חול נעצר עד תום ההליכים",
+   "titleEn": "Sand theft suspect remanded in custody until the end of proceedings",
+   "publisher": "Ynet",
+   "authors": "רענן בן צור",
+   "category": "News",
+   "date": "2001-03-18",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: עודכן: 18.03.01, 18:37",
+   "studyPeriod": "Not specified",
+   "language": "Hebrew",
+   "countries": [
+    "Israel"
+   ],
+   "basins": [
+    "il-coast"
+   ],
+   "counties": [
+    "Central District"
+   ],
+   "location": "Nature reserve next to Michmoret beach, near Netanya",
+   "rivers": [
+    "Michmoret beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand theft",
+    "court",
+    "nature reserve",
+    "coastal dunes",
+    "enforcement"
+   ],
+   "summary": "Ynet reports that the Central District Court, in what it calls a precedent-setting decision, accepted a police appeal and ordered a Netanya resident charged with sand theft to be held until the end of proceedings. Police arrested him after a report of sand being stolen from a nature reserve next to Michmoret beach. According to the suspicion, when passers-by noticed the theft he tried to flee on the tractor used to load the sand, running over trees in the reserve and damaging a bus stop and a road fence. The indictment includes unlawful sand mining, sand theft and harm to a nature reserve. A magistrate had ordered house arrest, but the district judge ruled this was wrong. Police said sand theft had become a national plague.",
+   "hasLocalSummary": false,
+   "limitations": "Charges are allegations; the article reports a remand decision, not a conviction, so the accused is not named here. The quantity of sand taken is not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ynet.co.il/articles/0,7340,L-605248,00.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "ISR-002",
+   "title": "מבצע חשאי הסתיים בהצלחה: נתפסו גנבי חול ביבנה",
+   "titleEn": "Covert operation ends in success: sand thieves caught in Yavne",
+   "publisher": "Calcalist",
+   "authors": "שי פאוזנר",
+   "category": "News",
+   "date": "2010-03-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14:14 10.03.10",
+   "studyPeriod": "Not specified",
+   "language": "Hebrew",
+   "countries": [
+    "Israel"
+   ],
+   "basins": [
+    "il-coast"
+   ],
+   "counties": [
+    "Central District"
+   ],
+   "location": "\"Green Neighbourhood\", Yavne; Yavne and Ben Zakai area",
+   "rivers": [
+    "Mediterranean coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand theft",
+    "enforcement",
+    "seizure",
+    "coastal dunes",
+    "organised crime"
+   ],
+   "summary": "Inspectors of the Israel Land Administration and the Green Patrol, working with the property arm of the police economic unit, caught a group that was mining sand illegally in the 'Green Neighbourhood' of Yavne. The report says the operation followed about half a year of surveillance and covert filming. The group worked with a loader, a truck with a trailer and a jeep; police seized all three vehicles and the three drivers were detained for questioning. Police said action against illegal mining around Yavne and Ben Zakai, areas known for such offences, would continue. The article adds that since the nineties criminals divided the coast between Atlit and Ashkelon and mined sand illegally, destroying natural dunes along the shore and damaging power and water infrastructure.",
+   "hasLocalSummary": false,
+   "limitations": "Account based on statements by the authorities and police; the suspects are not named and no court outcome is reported. The page does not say whether the Yavne site itself is a beach or an inland dune; the coastal link comes from the article's description of dune theft along the shore. English headline and summary are machine-assisted translations.",
+   "url": "https://www.calcalist.co.il/local/articles/0,7340,L-3396586,00.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "פעילות מודיעינית מאומצת ומשולבת של המינהל, הסיירת הירוקה והמשטרה, שארכה כחצי שנה",
+    "שלושת הכלים הוחרמו ונלקחו על ידי המשטרה",
+    "תופעת גניבת החול הפכה בשנות ה־90 למכת מדינה"
+   ],
+   "siteType": "beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ynet",
+   "url": "https://www.ynet.co.il/",
+   "kind": "News",
+   "languages": [
+    "Hebrew"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Calcalist",
+   "url": "https://www.calcalist.co.il/",
+   "kind": "News",
+   "languages": [
+    "Hebrew"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-13-1",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "burundi",
  "records": [
   {
@@ -2091,6 +2091,110 @@
     "un don de plus 10 millions de dollars"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BDI-044",
+   "title": "Kanyosha-Kibenga/ Des habitants risquent de traverser encore la rivière Kanyosha les pieds dans l’eau",
+   "titleEn": "Kanyosha-Kibenga: residents may once again have to cross the Kanyosha river with their feet in the water",
+   "publisher": "Iwacu",
+   "authors": "La Rédaction",
+   "category": "News",
+   "date": "2013-05-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Par La Rédaction 05/05/2013",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Burundi"
+   ],
+   "basins": [
+    "bi-rivers"
+   ],
+   "counties": [
+    "Bujumbura Mairie"
+   ],
+   "location": "Kibenga (Kinindo commune) and Gisyo 1 (Kanyosha commune), Bujumbura, about 500 m south of the Kanyosha bridge",
+   "rivers": [
+    "Kanyosha"
+   ],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "River erosion",
+    "Footbridge damage",
+    "Homes destroyed",
+    "Truck levy",
+    "Local revenue"
+   ],
+   "summary": "Iwacu reported that a pedestrian bridge over the Kanyosha river linking Kibenga and Gisyo 1 in Bujumbura was close to collapse, with four of its twelve pillars failing under the pressure of rainy-season flows and the river eating into protective walls and flooding nearby homes. A truck driver who hauls sand and stones extracted from the river said six houses inherited from his father had been carried away, that each truck pays 3.000 Fbu (Burundian francs) to the administration, and that more than 200 trucks come each day; he asked why the money is not used to manage the river. A trader said more than 26 houses had been swept away. Officials could not be reached.",
+   "hasLocalSummary": false,
+   "limitations": "The link between river extraction and the erosion is implied by residents rather than established; truck numbers and the levy are a driver's statements. The commune and city administration did not respond. English headline and summary are machine-assisted translations.",
+   "url": "https://www.iwacu-burundi.org/kanyosha-kibenga-des-habitants-risquent-de-traverser-encore-la-rivire-kanyosha-les-pieds-dans-leau/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Quatre des douze piliers vont bientôt lâcher",
+    "Six maisons héritées de mon père ont été emportées par la rivière",
+    "précise que chaque camion verse 3.000 Fbu",
+    "On peut compter plus de 200 camions qui y viennent par jour",
+    "Plus de 26 maisons ont été emportées"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "BDI-045",
+   "title": "Rivière Kizingwe : une menace pour les infrastructures riveraines",
+   "titleEn": "Kizingwe river: a threat to riverside infrastructure",
+   "publisher": "Burundi Eco",
+   "authors": "Florence Inyabuntu",
+   "category": "News",
+   "date": "2021-06-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 juin 2021 Florence Inyabuntu",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Burundi"
+   ],
+   "basins": [
+    "bi-rivers"
+   ],
+   "counties": [
+    "Bujumbura Mairie"
+   ],
+   "location": "Nyabugete and Gisyo quarters, Kanyosha zone, Muha commune, Bujumbura; Kizingwe bridge and RN3",
+   "rivers": [
+    "Kizingwe",
+    "Lake Tanganyika"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "Riverbank erosion",
+    "Unregulated extraction",
+    "Bridge at risk",
+    "Weak enforcement",
+    "Buffer zone encroachment"
+   ],
+   "summary": "Burundi Eco reported that the bed of the Kizingwe river, which separates the Nyabugete and Gisyo quarters of Bujumbura's Muha commune before entering Lake Tanganyika, was widening and threatening houses, a boundary wall near the RN3 and the Kizingwe bridge, the only exit for Nyabugete. The paper said sand and gravel deposited in the rainy season were dug in a disorderly way that weakens the banks, with diggers leaving holes and some excavating beneath the foundations of gabions. A woman extracting sand said removal prevents overflow. The article noted that the dredging is regulated but enforcement is poor. The commune administrator said bank rehabilitation would start soon, with stones already on site.",
+   "hasLocalSummary": false,
+   "limitations": "Journalist's site observations and residents' views; no volumes, operator numbers or official enforcement data are given. The commune administrator's surname is spelled two ways in the article. English headline and summary are machine-assisted translations.",
+   "url": "https://burundi-eco.com/riviere-kizingwe-menace-pour-infrastructures-riveraines/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Un peu plus haut, sur la route RN3"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2196,6 +2300,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

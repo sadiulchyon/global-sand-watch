@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "ukraine",
  "records": [
   {
@@ -3497,6 +3497,55 @@
     "завдали збитки державі на суму 193 тисячі гривень"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "UKR-073",
+   "title": "На Самбірщині поліцейські виявили факт незаконного видобування піщано-гравійної суміші",
+   "titleEn": "Police in Sambir district find illegal extraction of sand and gravel mix",
+   "publisher": "Holos Sokalshchyny (Sokal Voice), citing Lviv Oblast Police",
+   "authors": "Communications Department of the Lviv Oblast Police",
+   "category": "News",
+   "date": "2022-07-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21 Липня 2022",
+   "studyPeriod": "Not specified",
+   "language": "Ukrainian",
+   "countries": [
+    "Ukraine"
+   ],
+   "basins": [
+    "ua-rivers"
+   ],
+   "counties": [
+    "Lviv Oblast"
+   ],
+   "location": "Sambir district",
+   "rivers": [
+    "Strviazh"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Police enforcement",
+    "Criminal proceedings",
+    "Equipment seized"
+   ],
+   "summary": "Patrol police in Sambir district of Lviv Oblast found local residents illegally taking a sand and gravel mixture from the Strviazh River, according to the regional police communications department. Police said two residents aged 45 and 47 were using a tractor with a home-made trailer to dig the material and load it for transport; the tractor and its trailer loaded with gravel were removed from the site. Investigators, under the guidance of the Sambir district prosecutor's office, opened criminal proceedings under part 1 of article 240 of the Criminal Code, which covers breaches of subsoil rules and illegal extraction of minerals. The pre-trial investigation was continuing.",
+   "hasLocalSummary": false,
+   "limitations": "Police account reproduced by a local news site; the suspects have not been convicted. No volumes or damage figures are given. English headline and summary are machine-assisted translations.",
+   "url": "https://golossokal.com.ua/podii/na-sambirshchyni-politseyski-vyiavyly-fakt-nezakonnoho-vydobuvannia-pishchano-hraviynoi-sumishi.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "двоє місцевих мешканців віком 45 та 47 років",
+    "відкрили кримінальне провадження за ч.1 ст.240"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3729,9 +3778,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Holos Sokalshchyny (Sokal Voice), citing Lviv Oblast Police",
+   "url": "https://golossokal.com.ua/",
+   "kind": "News",
+   "languages": [
+    "Ukrainian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-11",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-10",
    "date": "2026-12-11",

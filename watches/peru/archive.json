@@ -2317,6 +2317,56 @@
     "valorizados en S/1 801 400.00 (un millón ochocientos un mil cuatrocientos soles)"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-048",
+   "title": "Fiscalía medioambiental detecta canteras de minería que contaminan río Quiroz",
+   "titleEn": "Environmental prosecutor finds mining quarries polluting the Quiroz River",
+   "publisher": "ProActivo (citing La República)",
+   "authors": "Redacción ProActivo",
+   "category": "News",
+   "date": "2018-04-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27/04/2018",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Piura"
+   ],
+   "location": "Paimas district, Ayabaca province; caserío Paraje and the Chancadera sector near the Paimas–Jambur bridge",
+   "rivers": [
+    "Quiroz River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Riverbed quarries",
+    "Non-metallic mining",
+    "Prosecutor inspection",
+    "Bridge risk",
+    "Water pollution"
+   ],
+   "summary": "During an operation in Paimas district, Ayabaca province, Piura's environmental prosecutor found four quarries carrying out apparently illegal non-metallic mining, with some working inside the bed of the Quiroz River at the hamlet of Paraje. The prosecutor, with local police and a municipal technical officer, saw heavy machinery, metal screens and large piles of aggregates. In the Chancadera sector two more quarries were found, one in the river and another a few metres from the bridge linking Paimas with Jambur. The team also found a municipal oxidation pond discharging heavily polluted wastewater straight into the Quiroz, and the prosecutor's office opened an investigation.",
+   "hasLocalSummary": false,
+   "limitations": "Republished from La República; the quarries are described as apparently illegal pending investigation, and no volumes, operators or outcomes are reported. English headline and summary are machine-assisted translations.",
+   "url": "https://proactivo.com.pe/fiscalia-medioambiental-detecta-canteras-de-mineria-que-contaminan-rio-quiroz/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "constató la presencia de cuatro canteras que realizaban actividades de minería no metálica al parecer ilegal",
+    "el representante del Ministerio Público constató la presencia de dos canteras más"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2509,9 +2559,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "ProActivo (citing La República)",
+   "url": "https://proactivo.com.pe/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-9",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-8",
    "date": "2026-12-13",

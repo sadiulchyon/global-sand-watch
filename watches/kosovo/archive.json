@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "kosovo",
  "records": [
   {
@@ -870,6 +870,56 @@
     "build a park in Decan with an investment of one million euros"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "XKX-019",
+   "title": "Përmbytjet nga degradimi i lumenjve",
+   "titleEn": "Floods caused by the degradation of rivers",
+   "publisher": "Arbresh.info (republishing Radio Evropa e Lirë)",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2021-01-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17:43 | 24 Janar 2021",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Kosovo"
+   ],
+   "basins": [
+    "xk-rivers"
+   ],
+   "counties": [
+    "Mitrovica",
+    "Peja"
+   ],
+   "location": "Vushtrri; White Drin river system; rivers across Kosovo",
+   "rivers": [
+    "White Drin",
+    "Sitnica",
+    "Binačka Morava"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Riverbed degradation",
+    "Flooding",
+    "Illegal extraction",
+    "River management"
+   ],
+   "summary": "After floods hit the White Drin system and the Sitnica around Vushtrri, a hydrologist at Kosovo's Hydrometeorological Institute warned that riverbeds are in poor physical condition and that unprofessional municipal interventions have caused bank erosion. An official of the Kosovo Environmental Protection Agency told Radio Free Europe that an agency study found more than 1,400 hectares of riverbed degraded across Kosovo, and attributed the poor state of rivers to gravel exploitation and uncontrolled degradation by both illegal and licensed operators. The Vushtrri mayor said the Sitnica embankments had not been rebuilt by the ministry since the war, with the municipality spending only small sums each year.",
+   "hasLocalSummary": false,
+   "limitations": "Republication on Arbresh.info of a Radio Evropa e Lirë report; the link between gravel extraction and flooding is the view of the officials quoted. The admin areas are inferred from the named towns and rivers. English headline and summary are machine-assisted translations.",
+   "url": "https://www.arbresh.info/lajmet/permbytjet-nga-degradimi-i-lumenjve/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "janë të degraduar mbi 1,400 ha sipërfaqe të shtretërve të lumenjve në tërë Kosovën"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -982,9 +1032,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Arbresh.info (republishing Radio Evropa e Lirë)",
+   "url": "https://www.arbresh.info/",
+   "kind": "Context",
+   "languages": [
+    "Albanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-9",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-8",
    "date": "2026-12-11",

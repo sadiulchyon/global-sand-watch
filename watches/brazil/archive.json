@@ -7167,6 +7167,55 @@
     "“Nenhum mergulhador encontrado nas 12 balsas inspecionadas possuía habilitação para realização de mergulho"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BRA-148",
+   "title": "IMA multa e embarga mineração irregular após denúncia popular",
+   "titleEn": "IMA fines and embargoes irregular sand mining on the Mundaú River after a public complaint",
+   "publisher": "Instituto do Meio Ambiente do Estado de Alagoas (IMA/AL)",
+   "authors": "Janderson Oliveira",
+   "category": "Official",
+   "date": "2021-03-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 de março de 2021",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Brazil"
+   ],
+   "basins": [
+    "br-rivers"
+   ],
+   "counties": [
+    "Alagoas"
+   ],
+   "location": "Rio Largo municipality",
+   "rivers": [
+    "Mundaú River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand extraction",
+    "Fine",
+    "Embargo",
+    "Riverbank damage",
+    "Citizen complaint app"
+   ],
+   "summary": "The Alagoas environment institute (IMA/AL) says its inspectors acted on an anonymous complaint filed through its IMA Denuncie phone app reporting irregular sand extraction in the municipality of Rio Largo. According to the complaint, the extraction was damaging the banks of the Mundaú River; the location, reference point and photos attached by the complainant guided the inspection. Inspectors found the operation working without an environmental licence, which the institute describes as a serious offence under state law 6.787/06. The operation was fined R$ 34.670,59 and embargoed until further notice. The release presents the app as the institute's main source of complaints across the state.",
+   "hasLocalSummary": false,
+   "limitations": "Agency press release; the operator is not named, and the volume extracted and the outcome of any appeal are not reported. The damage to the riverbank is stated as the complainant's report. English headline and summary are machine-assisted translations.",
+   "url": "https://www2.ima.al.gov.br/multa-mineracao-denuncia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "O empreendimento foi multado em R$ 34.670,59 e embargado até segunda ordem",
+    "infração considerada grave conforme a lei 6.787/06"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -7779,9 +7828,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Instituto do Meio Ambiente do Estado de Alagoas (IMA/AL)",
+   "url": "https://www2.ima.al.gov.br/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-11",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",

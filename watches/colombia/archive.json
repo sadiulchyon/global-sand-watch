@@ -3005,6 +3005,57 @@
     "socializó el decreto 1661 de Clasificación de Pequeña Minería"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "COL-063",
+   "title": "La Policía Nacional protege el capital natural de Cali y el área metropolitana",
+   "titleEn": "National Police protect the natural capital of Cali and the metropolitan area",
+   "publisher": "Policía Nacional de Colombia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-08-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Cali 11 August, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Valle del Cauca"
+   ],
+   "location": "Jarillón sector, Comuna 21, Cali",
+   "rivers": [
+    "Cauca River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal river material extraction",
+    "Arrests",
+    "Seizure",
+    "Barge",
+    "Riverbank"
+   ],
+   "summary": "Colombia's National Police reported four operations and eight arrests in Cali and Candelaria against illegal mining and exploitation of natural resources in Valle del Cauca. In the bed of the Cauca River where it passes Comuna 21 of Cali, police caught three men in the act of illegal extraction of river-borne material ('minería de arrastre') near the Jarillón flood embankment, without an environmental licence, and seized a winch and a steel barge used to carry the material. Police described the activity as seriously harming the river. The other operations concerned charcoal production and timber trafficking in Candelaria. Those arrested were handed to the Attorney General's Office for illicit exploitation of mineral deposits and illicit use of natural resources.",
+   "hasLocalSummary": false,
+   "limitations": "Police press release; the material is described only as river-borne ('de arrastre'), volumes are not given, and those arrested have not been convicted. Part of the release covers unrelated charcoal and timber cases. English headline and summary are machine-assisted translations.",
+   "url": "https://www.policia.gov.co/noticia/policia-nacional-protege-capital-natural-cali-area-metropolitana",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Cuatro operativos y ocho capturas se llevaron a cabo en los municipios de Cali y Candelaria",
+    "la Policía Nacional capturó en flagrancia a tres hombres e incautó maquinaria",
+    "En el cauce del río Cauca, a su paso por la Comuna 21 de Cali"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3180,6 +3231,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-9",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-8",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "north-macedonia",
  "records": [
   {
@@ -1123,6 +1123,105 @@
     "вршел превоз на песок од реката Вардар до сепарацијата кај местото викано „Пумпите“"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MKD-024",
+   "title": "Се случи тоа од што се плашевме, велат жителите на Средно Коњари откако врнежите го преплавија и ископот на песок",
+   "titleEn": "'What we feared has happened', say Sredno Konjari residents after rain floods the sand excavation",
+   "publisher": "360 stepeni",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-01-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 јануари, 2021 20:17",
+   "studyPeriod": "Not specified",
+   "language": "Macedonian",
+   "countries": [
+    "North Macedonia"
+   ],
+   "basins": [
+    "mk-rivers"
+   ],
+   "counties": [
+    "Skopje"
+   ],
+   "location": "Sredno Konjari village, Petrovec area near Skopje",
+   "rivers": [
+    "Pčinja"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Flooding",
+    "Concession",
+    "Farmland damage",
+    "Protest",
+    "Community resistance"
+   ],
+   "summary": "Heavy rain flooded fields in Sredno Konjari, where sand and gravel are extracted near the Pčinja River. Residents blamed the flooding on uncontrolled surface excavation, saying the concession holder had created a 'lake' near the river and disturbed the riverbed by not working to the approved study. The excavation lies in farmland, where sand is treated as a mineral raw material under the Ministry of Economy, which had earlier told the outlet it found no failings by the concessionaire. The concession was granted in 2009 and runs to 2041. Residents, who had petitioned the ministry fearing floods and groundwater pollution, said they kept daily watch on the site and had protested even during the pandemic.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' claims about the cause of flooding are not confirmed by an official finding in this article. Earlier and later stages of the Konjari dispute are held separately; this item adds the January 2021 flooding. English headline and summary are machine-assisted translations.",
+   "url": "https://360stepeni.mk/se-sluchi-toa-od-shto-se-plashevme-velat-zhitelite-na-sredno-konari-otkako-vrnezhite-go-preplavija-i-iskopot-na-pesok/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Концесијата е добиена во 2009 г., а е со важност до 2041 година."
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "MKD-025",
+   "title": "Снопче: Дали фирми градат езерца за риболов или само го вадат песокот?",
+   "titleEn": "Snopče: Are firms building fishing ponds or just taking out the sand?",
+   "publisher": "Prizma (BIRN Macedonia)",
+   "authors": "Goce Trpkovski",
+   "category": "News",
+   "date": "2026-11-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Објавено на 18 ноември 2026 во 15:15",
+   "studyPeriod": "Not specified",
+   "language": "Macedonian",
+   "countries": [
+    "North Macedonia"
+   ],
+   "basins": [
+    "mk-rivers"
+   ],
+   "counties": [
+    "Skopje"
+   ],
+   "location": "Gorno, Sredno and Dolno Konjari; Orešani; Vince",
+   "rivers": [
+    "Vardar",
+    "Pčinja"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Parliamentary question",
+    "Permit loopholes",
+    "Fish ponds",
+    "Community impacts",
+    "Water supply"
+   ],
+   "summary": "In parliament, MP Halil Snopče of the Alliance for Albanians asked whether firms granted consents to build ponds for recreational fishing actually build them or only exploit the sand and gravel at those sites. The question followed a BIRN investigation showing that people linked to sand and concrete firms had sought fish-farming permits at long-exploited sand locations. Speaking for residents of Gorno, Sredno and Dolno Konjari, he said uncontrolled digging threatened water supply, the environment and farmland, affecting about five thousand residents and about 400 pupils. He said such consents were also reportedly given to firms digging sand at Orešani on the Vardar and at Vince on the Pčinja.",
+   "hasLocalSummary": false,
+   "limitations": "Reports an MP's question and residents' information as relayed by him; the government's answer is not given here. Follows a BIRN investigation already held. English headline and summary are machine-assisted translations.",
+   "url": "https://prizma.mk/snopche-dali-firmi-gradat-ezertsa-za-ribolov-ili-samo-go-vadat-pesokot/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "околу пет илјади жители и околу 400 ученици во локалното основно училиште"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -1215,9 +1314,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "360 stepeni",
+   "url": "https://360stepeni.mk/",
+   "kind": "News",
+   "languages": [
+    "Macedonian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-5",
    "date": "2026-12-11",
