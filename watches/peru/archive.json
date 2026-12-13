@@ -2367,6 +2367,96 @@
     "el representante del Ministerio Público constató la presencia de dos canteras más"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-049",
+   "title": "Páucar del Sara Sara: Población denuncia daños irreversibles por labores de extracción minera en río",
+   "titleEn": "Páucar del Sara Sara: residents report irreversible damage from extraction works in a river",
+   "publisher": "Diario Jornada",
+   "authors": "Frank Tacuri Yupanki",
+   "category": "News",
+   "date": "2026-08-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2 de agosto de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Ayacucho"
+   ],
+   "location": "Mírmaca populated centre, Páucar del Sara Sara province",
+   "rivers": [
+    "Mírmaca River"
+   ],
+   "materials": [
+    "River aggregates"
+   ],
+   "topics": [
+    "Community complaint",
+    "Bridge risk",
+    "Permits",
+    "Transparency"
+   ],
+   "summary": "Residents of Mírmaca in Páucar del Sara Sara province asked for an immediate halt to the extraction and hauling of material from the Mírmaca River, saying it could harm the micro-watershed, the channel, the banks and the village bridge. Together with the peasant community and social groups, they said work began without informing or consulting residents and demanded that the provincial municipality disclose the administrative files and technical and legal reports behind the authorisation and inspect the site. They also asked the National Water Authority, the agriculture ministry and the environmental prosecutor to assess the impacts. The authorities had not responded when the report was published.",
+   "hasLocalSummary": false,
+   "limitations": "Based on residents' demands; the company and the authorisation are not identified and no official response is reported. The kind of material is not specified beyond river material. English headline and summary are machine-assisted translations.",
+   "url": "https://jornada.com.pe/paucar-del-sara-sara-poblacion-denuncia-danos-irreversibles-por-labores-de-extraccion-minera-en-rio/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "PER-050",
+   "title": "Río Mantaro: extracción ilegal, basura y desagües generan contaminación y peligro de desbordes",
+   "titleEn": "Mantaro River: illegal extraction, rubbish and sewage cause pollution and flood risk",
+   "publisher": "Correo",
+   "authors": "Carmen Ramos",
+   "category": "News",
+   "date": "2023-02-06",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: Actualizado el 06/02/2023, 08:10 a.m.",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Junín"
+   ],
+   "location": "Auquimarca annex, near the Comuneros bridge, Huancayo",
+   "rivers": [
+    "Mantaro River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Riverbank erosion",
+    "Bridge risk",
+    "Community patrols"
+   ],
+   "summary": "Correo toured the banks of the Mantaro River near Auquimarca, Huancayo, and reported illegal aggregate extraction alongside rubbish dumping and sewage. A representative of the local defence front said extractors enter the riparian strip every year with heavy machinery, sieve raw material and take away tonnes of aggregate in dump trucks, destroying the riverbank. He said rising flows were scouring the bank so that the piles of the Comuneros bridge could be at risk, and that illegal extractors had destroyed rock dikes. Residents had tried to patrol, but the reporter saw extraction under way on a Sunday, when there are no controls.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a reporter's visit and a community representative's statements; no official comment on the extraction is given and the extractors are not identified. English headline and summary are machine-assisted translations.",
+   "url": "https://diariocorreo.pe/edicion/huancayo/rio-mantaro-extraccion-ilegal-basura-y-desagues-generan-contaminacion-y-peligro-de-desbordes-noticia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -2569,9 +2659,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario Jornada",
+   "url": "https://jornada.com.pe/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Correo",
+   "url": "https://diariocorreo.pe/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-10",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

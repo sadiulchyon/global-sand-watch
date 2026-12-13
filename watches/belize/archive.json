@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-13",
  "watch": "belize",
  "records": [
   {
@@ -1579,6 +1579,101 @@
     "the two men represent over 100 men of the Southern Workers Union"
    ],
    "siteType": "river mouth"
+  },
+  {
+   "id": "BLZ-035",
+   "title": "Cabinet approves strict conditions for sand and gravel extraction on North Stann Creek River",
+   "titleEn": "Cabinet approves strict conditions for sand and gravel extraction on North Stann Creek River",
+   "publisher": "Breaking Belize News",
+   "authors": "Zoila Palma",
+   "category": "News",
+   "date": "2026-06-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted: Thursday, June 4, 2026 1:54 pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Belize"
+   ],
+   "basins": [
+    "bz-rivers"
+   ],
+   "counties": [
+    "Stann Creek"
+   ],
+   "location": "North Stann Creek River",
+   "rivers": [
+    "North Stann Creek River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "permits",
+    "river bar mining",
+    "site closures",
+    "enforcement"
+   ],
+   "summary": "Belize's Cabinet approved ministry recommendations for managing sand and gravel extraction on the North Stann Creek River after technical assessments carried out between January and April 2026. Permits will be limited to eleven river bar sites with enough material, under strict conditions; thirteen depleted sites are closed for the 2026 season to allow natural replenishment; and two sites are restricted to rehabilitation work to address erosion. No new extraction sites will be approved in 2026, and permitted work is limited to defined zones, volume limits and dry-season operations. The government also promised more monitoring and legal amendments for higher penalties for illegal extraction, saying the decision responds to rising demand for construction aggregates in the region.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a government announcement; it gives no volumes and does not name the sites or operators.",
+   "url": "https://www.breakingbelizenews.com/2026/06/04/cabinet-approves-strict-conditions-for-sand-and-gravel-extraction-on-north-stann-creek-river/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Limited permit issuance for eleven (11) river bar sites confirmed to have adequate material",
+    "Closure of thirteen (13) depleted sites requiring natural replenishment",
+    "Restriction of two (2) sites to rehabilitation works only",
+    "no new extraction sites will be approved in 2026",
+    "Following technical assessments conducted between January and April 2026"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "BLZ-036",
+   "title": "Minister of Natural Resources says Mining Unit to address reports of illegal sand mining on Placencia coast",
+   "titleEn": "Minister of Natural Resources says Mining Unit to address reports of illegal sand mining on Placencia coast",
+   "publisher": "Breaking Belize News",
+   "authors": "Aaron Humes",
+   "category": "News",
+   "date": "2025-06-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted: Friday, June 27, 2025 11:52 am",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Belize"
+   ],
+   "basins": [
+    "bz-rivers"
+   ],
+   "counties": [],
+   "location": "Placencia Peninsula, windward coast",
+   "rivers": [
+    "Placencia Peninsula windward coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand mining",
+    "coastal erosion",
+    "community protest",
+    "government response"
+   ],
+   "summary": "Residents of the Placencia Peninsula complained of illegal sand mining along the windward coast and held a demonstration in the village the previous week over worsening erosion they linked to it. Belize's minister of natural resources and mining said the mining director had been abroad during the unrest but that investigations were under way, that officials had earlier met the village council about the allegations, and that he would ask the mining director to act soon. The report gives no details of who was mining the sand or how much was taken.",
+   "hasLocalSummary": false,
+   "limitations": "Short report; the allegations come from residents and the minister's reply is general.",
+   "url": "https://www.breakingbelizenews.com/2025/06/27/minister-of-natural-resources-says-mining-unit-to-address-reports-of-illegal-sand-mining-on-placencia-coast/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1651,9 +1746,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Breaking Belize News",
+   "url": "https://www.breakingbelizenews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-4",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

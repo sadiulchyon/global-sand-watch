@@ -1674,6 +1674,104 @@
     "parashikuar nga neni 202/b i Kodit Penal"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ALB-036",
+   "title": "Lezhë/Goditet një rast i krimeve kundër mjedisit",
+   "titleEn": "Lezhë: police act against an environmental crime in the Mat riverbed",
+   "publisher": "Policia e Shtetit (Albanian State Police)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-07-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29/07/2025",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Albania"
+   ],
+   "basins": [
+    "al-rivers"
+   ],
+   "counties": [
+    "Lezhë"
+   ],
+   "location": "Mat river, Lezhë police district",
+   "rivers": [
+    "Mat"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "illegal extraction",
+    "police enforcement",
+    "seizure of machinery",
+    "territory inspectorate"
+   ],
+   "summary": "The Albanian State Police report that Lezhë police, working with the National Territory Protection Inspectorate (IKMT), found a business operating heavy machinery in the bed of the Mat river without the required documents and damaging the riverbed. Three workers of the business were referred to prosecutors and face proceedings without detention, and the company administrator was declared wanted. Police seized four heavy vehicles, one excavator and three trucks, as material evidence, and passed the case file to the Lezhë first-instance prosecutor's office. The release presents the case as part of stepped-up measures against environmental crime.",
+   "hasLocalSummary": false,
+   "limitations": "Police press release; the persons are suspects and no court finding is reported. The release says the activity damaged the riverbed but gives no volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://asp.gov.al/lezhe-goditet-nje-rast-i-krimeve-kunder-mjedisit/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "procedohen penalisht 3 punonjës",
+    "Sekuestrohen 4 mjete të rënda (1 ekskavator dhe 3 kamionë)"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ALB-037",
+   "title": "DVP Dibër – Goditen 2 raste të krimeve mjedisore, procedohen penalisht 4 shtetas",
+   "titleEn": "Dibër police act on two environmental crime cases, including excavation of the Black Drin riverbed",
+   "publisher": "Policia e Shtetit (Albanian State Police)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-09-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29/09/2023",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Albania"
+   ],
+   "basins": [
+    "al-rivers"
+   ],
+   "counties": [
+    "Dibër"
+   ],
+   "location": "Muhurr village and Bulqizë, Dibër county",
+   "rivers": [
+    "Black Drin"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "illegal extraction",
+    "police enforcement",
+    "stockpiling",
+    "territory inspectorate"
+   ],
+   "summary": "The Dibër police directorate reports that a man was caught in the act while digging the bed of the Black Drin (Drini i Zi) with an excavator to extract aggregates illegally, and was referred to prosecutors. Working with the territory inspectorate, police seized the excavator and a quantity of aggregates obtained unlawfully. In a separate case, a resident of Bulqizë was referred to prosecutors for having stockpiled large quantities of aggregates on his property that police say were obtained illegally. The same release also covers two people caught transporting illegally cut timber. The cases were sent to the Dibër first-instance prosecutor.",
+   "hasLocalSummary": false,
+   "limitations": "Police press release; suspects have not been convicted. The source of the stockpiled aggregates in Bulqizë is not stated, and no volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://asp.gov.al/dvp-diber-goditen-2-raste-te-krimeve-mjedisore-procedohen-penalisht-4-shtetas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Goditen 2 raste të krimeve mjedisore, procedohen penalisht 4 shtetas",
+    "dy shtetas të tjerë pasi u kapën duke transportuar lëndë drusore"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1806,9 +1904,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Policia e Shtetit (Albanian State Police)",
+   "url": "https://asp.gov.al/",
+   "kind": "Official",
+   "languages": [
+    "Albanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-5",
    "date": "2026-12-13",

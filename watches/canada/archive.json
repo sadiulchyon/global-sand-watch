@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "canada",
  "records": [
   {
@@ -2316,6 +2316,56 @@
     "A plan for dredging within 2025/26 is to be drawn up"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CAN-047",
+   "title": "Gravel mining on Vedder River a risk to salmon survival",
+   "titleEn": "Gravel mining on Vedder River a risk to salmon survival",
+   "publisher": "Watershed Watch Salmon Society",
+   "authors": "Suman Bhattacharyya",
+   "category": "Context",
+   "date": "2024-08-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: August 20, 2024 By: Suman Bhattacharyya",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "fraser"
+   ],
+   "counties": [
+    "British Columbia"
+   ],
+   "location": "Chilliwack/Vedder River and Vedder Canal, Chilliwack",
+   "rivers": [
+    "Chilliwack River",
+    "Vedder River",
+    "Fraser River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "gravel mining",
+    "salmon habitat",
+    "flood management",
+    "alternatives"
+   ],
+   "summary": "A UBC sustainability scholar working with the Watershed Watch Salmon Society describes a summer project on how gravel mining on the Chilliwack and Vedder rivers, tributaries of the Fraser, affects salmon. The author says gravel has long been taken from this system both to meet local demand for gravel and to keep flood levels down, under the oversight of the Vedder River Management Area Committee, and that removals moved from yearly to every other year to protect returning pink salmon. The piece argues that removal alters the riverbed and sediment flow, clogs spawning gravel with fine sediment, and strips woody debris that shelters young fish, and it proposes alternatives such as reconnecting floodplains and natural flood mitigation.",
+   "hasLocalSummary": false,
+   "limitations": "Advocacy-linked blog by a researcher working with a salmon conservation group; gives no extraction volumes and presents the group's view on alternatives.",
+   "url": "https://watershedwatch.ca/stories/gravel-mining-on-vedder-river-a-risk-to-salmon-survival/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Since 1990, the Vedder River Management Area Committee has overseen gravel removal from the waterway.",
+    "Once conducted annually, since 1998 gravel removals have been conducted every other year"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2598,9 +2648,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Watershed Watch Salmon Society",
+   "url": "https://watershedwatch.ca/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-5",
    "date": "2026-12-11",

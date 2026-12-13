@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "honduras",
  "records": [
   {
@@ -1227,6 +1227,55 @@
     "encontrando una maquinaria extrayendo arena en una concesión que no tiene permiso de extraer material"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HND-026",
+   "title": "Decomisan maquinaria y detienen a cuatro personas por extracción de material pétreo en el río Perla",
+   "titleEn": "Machinery seized and four people detained for extraction of stone material from the Perla River",
+   "publisher": "Ministerio Público de Honduras",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-01-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 8 enero, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Atlántida"
+   ],
+   "location": "Saladito, San Francisco municipality, Atlántida",
+   "rivers": [
+    "Perla River"
+   ],
+   "materials": [
+    "Stone material",
+    "Gravel"
+   ],
+   "topics": [
+    "enforcement",
+    "seizure",
+    "arrests",
+    "municipal permits"
+   ],
+   "summary": "Honduras' Public Prosecutor's Office reports that its special environmental prosecutors for the Atlantic coast led an operation on the Perla River at Saladito, in San Francisco municipality, Atlántida, over alleged illegal extraction of stone material. Four people were detained and three dump trucks and a backhoe were seized. The army's environmental protection battalion and San Francisco municipal environment, police and justice staff took part. According to the office, the workers held a permit said to have been issued by the neighbouring municipality of El Porvenir, but its validity was questioned because the site lies within San Francisco's jurisdiction. The office urged the public to report illegal activities that harm the environment.",
+   "hasLocalSummary": false,
+   "limitations": "Prosecutor's press release; the people detained had not been charged or convicted at the time. The release also uses the phrase metallic mining activity, apparently in error, while the headline describes stone material. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mp.hn/publicaciones/decomisan-maquinaria-y-detienen-a-cuatro-personas-por-extraccion-de-material-petreo-en-el-rio-perla/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "resultó en la aprehensión de cuatro personas y el decomiso de maquinaria pesada",
+    "se decidió decomisar tres volquetas y una retroexcavadora"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1282,6 +1331,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

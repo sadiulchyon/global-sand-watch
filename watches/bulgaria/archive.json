@@ -1823,6 +1823,101 @@
     "за целя период на концесията 381 720 лв. с ДДС"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "BGR-040",
+   "title": "Обвинения за пловдивски бизнесмен за незаконен добив на инертни материали в коритата на Марица и Чая",
+   "titleEn": "Charges against a Plovdiv businessman for illegal aggregate extraction in the beds of the Maritsa and Chaya",
+   "publisher": "BNR (Bulgarian National Radio)",
+   "authors": "Kremena Daneva",
+   "category": "News",
+   "date": "2025-01-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22.01.25 в 16:32",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Plovdiv"
+   ],
+   "location": "Cheshnegirovo, Katunitsa and Rogosh; beds of the Maritsa and Chaya",
+   "rivers": [
+    "Maritsa",
+    "Chaya"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "illegal extraction",
+    "prosecution",
+    "bail",
+    "no concession"
+   ],
+   "summary": "BNR reports that the Plovdiv district prosecutor charged a Plovdiv businessman, his wife and two employees of their company over extraction of aggregates from the beds of the Maritsa and Chaya rivers. According to the prosecutors, workers using a separator, excavators and lorries extracted sand and sold it from the start of the previous year in the lands of Cheshnegirovo, Katunitsa and Rogosh, without a concession. Searches, inspections and witness interviews continued and documents were seized. The businessman and his wife were each set bail of 15 000 leva, and the two other detainees were released on bail of 5 000 leva each.",
+   "hasLocalSummary": false,
+   "limitations": "Charges only; no court ruling reported. Names of the accused are left out here. English headline and summary are machine-assisted translations.",
+   "url": "https://old-news.bnr.bg/post/102105228/obvinenia-za-plovdivski-biznesmen-za-nezakonen-dobiv-na-inertni-materiali-v-koritata-na-marica-i-chaa",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "повдигна обвинения на пловдивски бизнесмен, съпругата му и двама служители на фирмата им",
+    "наложена парична гаранция от по 15 000 лева",
+    "пуснати под гаранция от по 5 000 лева"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "BGR-041",
+   "title": "Хванаха багер да копае баластра в река край Петрич",
+   "titleEn": "Excavator caught digging gravel in a river near Petrich",
+   "publisher": "24 Chasa",
+   "authors": "Antoaneta Maskrachka",
+   "category": "News",
+   "date": "2023-02-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27.02.2023 11:47",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Blagoevgrad"
+   ],
+   "location": "Marikostinovo, Petrich municipality; bed of the Melnishka river",
+   "rivers": [
+    "Melnishka"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "police",
+    "pre-trial proceedings"
+   ],
+   "summary": "The Sofia daily reports that police from the Petrich district station found aggregates being scooped from the bed of the Melnishka river in the lands of the village of Marikostinovo on a Saturday afternoon. An excavator and a Nissan lorry driven by a local man were found at the site. Pre-trial proceedings were opened for illegal gravel extraction and work on the case was continuing.",
+   "hasLocalSummary": false,
+   "limitations": "Short police report; no quantities given and no one convicted. Full text is behind a free registration box. English headline and summary are machine-assisted translations.",
+   "url": "https://www.24chasa.bg/bulgaria/article/13870207",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2015,9 +2110,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "BNR (Bulgarian National Radio)",
+   "url": "https://old-news.bnr.bg/",
+   "kind": "News",
+   "languages": [
+    "Bulgarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "24 Chasa",
+   "url": "https://www.24chasa.bg/",
+   "kind": "News",
+   "languages": [
+    "Bulgarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-10",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

@@ -1417,6 +1417,55 @@
     "katastrofalnim poplavama kakvih je ove godine bilo čak tri"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HRV-030",
+   "title": "Ukinuta zabrana, počela eksploatacija pijeska iz Drave",
+   "titleEn": "Ban lifted: sand extraction from the Drava begins",
+   "publisher": "SiB.hr",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-04-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11.04.2020. 13:37",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Osijek-Baranja"
+   ],
+   "location": "Drava upstream of Osijek near Petrijevci, by the new Osijek–Beli Manastir motorway bridge",
+   "rivers": [
+    "Drava"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "legal change",
+    "concession",
+    "navigation dredging",
+    "motorway construction",
+    "imports"
+   ],
+   "summary": "SiB reports that sand extraction has begun on the Drava upstream of Osijek near Petrijevci, after a ban on taking sand and gravel from the Drava, Danube and Sava that lasted more than ten years, during which builders imported material from neighbouring countries. An amendment to the Water Act passed the previous June allows extraction from renewable deposits under concession where it helps maintain waters or waterways. According to the county prefect, Croatian Waters began removing 460.000 m3 of sand deposits to keep the Drava channel open, and the material can be used for the Corridor Vc motorway and local works. He argued that local supply reduces damage to roads from heavy imports and helps river navigation.",
+   "hasLocalSummary": false,
+   "limitations": "Benefits are claims by the county prefect; no independent assessment of environmental effects is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://sib.net.hr/vijesti/regija/69623/ukinuta-zabrana-pocela-eksploatacija-pijeska-iz-drave/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Više od deset godina trajala je zabrana eksploatacije pijeska i šljunka iz Drave, Dunava i Save",
+    "uklanjanjem nanosa pijeska za potrebe osiguravanja protočnosti korita rijeke Drave i to u količini od 460.000 m3"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1579,9 +1628,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "SiB.hr",
+   "url": "https://sib.net.hr/",
+   "kind": "News",
+   "languages": [
+    "Croatian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-10",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

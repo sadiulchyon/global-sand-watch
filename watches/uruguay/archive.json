@@ -908,6 +908,111 @@
     "extracción de arena y canto rodado que planteó una empresa en cuatro predios"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "URY-019",
+   "title": "Multan por US$ 91.800 a empresa que extrajo arena en Santa Lucía en plena crisis hídrica",
+   "titleEn": "Company fined US$91,800 for extracting sand at the Santa Lucía during the water crisis",
+   "publisher": "Montevideo Portal",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-09-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09.09.2025 19:20",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Canelones"
+   ],
+   "location": "Paso del Sordo, about 10 km from the city of Santa Lucía",
+   "rivers": [
+    "Santa Lucía River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Fines",
+    "Illegal extraction",
+    "Drinking-water basin",
+    "Departmental enforcement"
+   ],
+   "summary": "The Canelones departmental government fined a company for removing vegetation and moving soil with heavy machinery, with what it called clear evidence of sand extraction, at Paso del Sordo near the city of Santa Lucía in late June 2023. Citing Law 18308 and its sanctions resolution, the government classed the offence as a serious fault on natural rural land and applied a fine of 2.000 UR (about US$91,800), described as the highest possible penalty. It stressed that the offence took place during the 2023 water shortage that hit the metropolitan area. The fine needed approval from the Departmental Board, which began discussing it on 8 September.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the departmental government's statement; the company is not named and its reply is not given. The fine still needed approval by the Departmental Board. English headline and summary are machine-assisted translations.",
+   "url": "https://www.montevideo.com.uy/Noticias/Multan-por-US-91-800-a-empresa-que-extrajo-arena-en-Santa-Lucia-en-plena-crisis-hidrica-uc935929",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "se le aplicó a la compañía que realizó dicha acción una multa de 2.000 UR (US$ 91.800)",
+    "a unos 10 kilómetros de la ciudad de Santa Lucía , a fines de junio de 2023",
+    "en función de la Ley 18308 y del régimen sancionatorio definido en la Resolución 19/09268",
+    "que comenzó a tratar el tema el pasado lunes 8 de setiembre"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "URY-020",
+   "title": "Resolución S/N/023 Actualización de valores por derecho de extracción de materiales de la DNH",
+   "titleEn": "Resolution S/N/023: updated fees for extracting sand, gravel and shell from public riverbeds and coasts",
+   "publisher": "Ministerio de Transporte y Obras Públicas (MTOP)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-06-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Montevideo, 30 de junio de 2023.-",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [],
+   "location": "National; public riverbeds, coasts and banks",
+   "rivers": [
+    "Uruguay River",
+    "Negro River",
+    "Santa Lucía River",
+    "Río de la Plata",
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Shell"
+   ],
+   "topics": [
+    "Extraction fees",
+    "Permits",
+    "Regulation",
+    "Hydrography directorate"
+   ],
+   "summary": "Uruguay's Ministry of Transport and Public Works approved a new table of fees, proposed by the National Hydrography Directorate, for permits to extract sand, gravel and shell from public riverbeds, coasts and banks. The update cut prices by 2,90 per cent and set minimum permits of 25 cubic metres of sand. Sand from the Uruguay River, the Negro River up to Paso Palmar and the Santa Lucía River was priced at 39,40 pesos per cubic metre, against 118,70 for the Atlantic Ocean and Río de la Plata, where the resolution notes most permits have been suspended. The values applied from 1 July 2023.",
+   "hasLocalSummary": false,
+   "limitations": "A fee schedule; it does not report volumes extracted or enforcement. Prices are in Uruguayan pesos per cubic metre. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gub.uy/ministerio-transporte-obras-publicas/institucional/normativa/resolucion-sn023-actualizacion-valores-derecho-extraccion-materiales-dnh",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "corresponde una reducción de un 2,90 % sobre los precios vigentes",
+    "corresponden a la extracción de 25 m3 (veinticinco metro cúbicos) de arena",
+    "Río Santa Lucía (hasta desembocadura Río Santa Lucía Chico) 39,40 50,20 69,00 37,30",
+    "Océano Atlántico Río de la Plata 118,70 151,20 187,60 37,30",
+    "rigen a partir del 1º de julio de 2023"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -1010,9 +1115,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministerio de Transporte y Obras Públicas (MTOP)",
+   "url": "https://www.gub.uy/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-9",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-8",
    "date": "2026-12-13",

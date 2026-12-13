@@ -570,6 +570,55 @@
     "podľa článku 4.7 RSV nie je potrebné posúdiť"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "SVK-013",
+   "title": "Havarovaná rieka. Havarovaná zodpovednosť.",
+   "titleEn": "A wrecked river, a wrecked sense of responsibility",
+   "publisher": "SME (blog.sme.sk)",
+   "authors": "Jano Topercer",
+   "category": "Opinion",
+   "date": "2015-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24. feb 2015 o 09:41",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Žilina"
+   ],
+   "location": "Váh between Turany and Sučany, below Vrútky (Martin district)",
+   "rivers": [
+    "Váh"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "riverbed extraction",
+    "channel incision",
+    "bridge damage",
+    "water administration",
+    "opinion"
+   ],
+   "summary": "In a blog post on the SME platform, ecologist Jano Topercer argues that decades of gravel-sand extraction from the Váh channel between Turany and Sučany, below Vrútky, have devastated the river ecosystem and undermined the old road bridge at Sučany, which a flood had scoured so badly that it was close to collapse. He writes that extraction has gone on since the mid-seventies and continues with a permit from the state water administration and the consent of the river manager, but alleges that it removes permanent gravel bars, natural bed armour, riffles and ancient bed deposits in breach of the Water Act. He says the channel has incised deeply into older sediments and that the managers' responses repeat the same damage.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion piece by an individual scientist; claims of illegality and of channel incision are the author's own and were not confirmed by authorities in the text. The extracting company is named in the source but not here. English headline and summary are machine-assisted translations.",
+   "url": "https://blog.sme.sk/topercer/nezaradene/havarovana-rieka-havarovana-zodpovednost",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "zhruba od polovice 70-tych rokov 20. storočia a miestami prebieha dodnes"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -682,9 +731,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "SME (blog.sme.sk)",
+   "url": "https://blog.sme.sk/",
+   "kind": "Opinion",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-5",
    "date": "2026-12-13",

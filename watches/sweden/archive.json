@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "sweden",
  "records": [
   {
@@ -388,6 +388,59 @@
     "har nyligen tagit 200 bottenprover på Disken"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "SWE-009",
+   "title": "Samrådsunderlag: Underlag för avgränsningssamråd avseende av Ystads kommun planerad sandutvinning till havs inför ansökan om marin sandutvinning enligt lag (1966:314) om kontinentalsockeln",
+   "titleEn": "Consultation document: Ystad municipality's planned offshore sand extraction under the Continental Shelf Act",
+   "publisher": "Ystads kommun (prepared by Sweco)",
+   "authors": "Olof Persson, Geraldine Thiere, Emanuel Schmidt, Dan Wilhelmsson, Bertha Ekstrand Amaya, Sarah Ryderheim",
+   "category": "Official",
+   "date": "2024-11-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Datum 2024-11-28",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne County"
+   ],
+   "location": "Sandhammar bank, Baltic Sea south of Ystad; beaches at Ystad Sandskog and Löderups strandbad",
+   "rivers": [
+    "Baltic Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction permit",
+    "beach nourishment",
+    "coastal erosion",
+    "Continental Shelf Act",
+    "scoping consultation"
+   ],
+   "summary": "Ystad municipality's scoping consultation document for a new permit under the Continental Shelf Act to extract marine sand from Sandhammar bank. The municipality says it has nourished the eroding beaches at Ystad Sandskog and Löderups strandbad with sand from the bank since 2011 and wants to continue. It puts the need at a maximum of 500 000 m3 over ten years in up to four extractions: four of 100 000 m3 for Ystad Sandskog and Löderup plus another 100 000 m3 for other sites. Each campaign would last 5–6 weeks. The document notes that Trelleborg and Kristianstad have already applied to extract sand in the same area and proposes monitoring, including follow-up about 10 years after extraction ends.",
+   "hasLocalSummary": false,
+   "limitations": "Consultation document at the scoping stage, prepared by a consultant for the applicant; the permit decisions are not covered. English headline and summary are machine-assisted translations.",
+   "url": "https://ystad.se/download/18.1d5287341961e09c16452cd/1744366158915/Ystads%20kommun%20-%20Samr%C3%A5dsunderlag%20kontinentalsockellagen_20250411.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "sedan 2011 bedrivit strandfodring av stränder i Ystad sandskog och Löderups strandbad",
+    "Sandbehovet har beräknats till maximalt 500 000 m3, fördelat på upp till 4 uttagstillfällen under en tioårsperiod",
+    "500 000 m3 inkluderar 4 uttag á 100 000 m3 för strandfodring i Ystad sandskog och Löderup",
+    "ytterligare 100 000 m3 för eventuell strandfodring",
+    "(5–6 veckor, en gång under 10 år)",
+    "i storleksordningen 10 år efter avslutad verksamhet"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -460,9 +513,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ystads kommun (prepared by Sweco)",
+   "url": "https://ystad.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-5",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-4",
    "date": "2026-12-11",

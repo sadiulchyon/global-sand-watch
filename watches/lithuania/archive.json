@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "watch": "lithuania",
  "records": [
   {
@@ -244,6 +244,111 @@
     "apie 3 mln. eurų yra šio darbo vertė"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "LTU-006",
+   "title": "Vykdydama darbus Nemune VVKD galėjo padaryti žalos už beveik 8 milijonus eurų",
+   "titleEn": "Inland Waterways Directorate's works in the Nemunas may have caused almost 8 million euros of damage",
+   "publisher": "LRT",
+   "authors": "LRT.lt",
+   "category": "News",
+   "date": "2025-11-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025.11.18 14:11",
+   "studyPeriod": "Not specified",
+   "language": "Lithuanian",
+   "countries": [
+    "Lithuania"
+   ],
+   "basins": [
+    "lt-rivers"
+   ],
+   "counties": [
+    "Alytus County"
+   ],
+   "location": "Between Rumbonys and Radžiūnai (Alytus city and district) and from Druskininkai to Švendubrė",
+   "rivers": [
+    "Nemunas"
+   ],
+   "materials": [
+    "Gravel",
+    "Boulders"
+   ],
+   "topics": [
+    "riverbed deepening",
+    "environmental damage assessment",
+    "prosecution referral",
+    "fish decline",
+    "waterway works"
+   ],
+   "summary": "LRT reports that Lithuania's Environmental Protection Department concluded that the state Inland Waterways Directorate deepened the upper Nemunas in 2023–2024 rather than merely clearing the waterway, without the required environmental impact assessment and partly outside the permitted limits. Vilnius University measurements found violations along most of the stretch worked near Alytus and Druskininkai. Experts said boulders dug from the bed and placed in the channel were glacial deposits, not natural river sediment, and the Nature Research Centre found sharp falls in fish density, species diversity and bottom invertebrates. The department put the environmental damage at almost 8 million euros and passed the case to prosecutors.",
+   "hasLocalSummary": false,
+   "limitations": "Findings are the Environmental Protection Department's; the Directorate's response and any court outcome are not given. The works were waterway dredging, and the page does not say whether excavated material was sold or used as fill (an earlier held record reports an embankment built from dredged material). English headline and summary are machine-assisted translations.",
+   "url": "https://www.lrt.lt/naujienos/eismas/7/2749246/vykdydama-darbus-nemune-vvkd-galejo-padaryti-zalos-uz-beveik-8-milijonus-euru",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "aplinkai padaryta žala siekia beveik 8 milijonus eurų",
+    "Nemuno upės vagoje 2023–2024 m. vykdytų darbų",
+    "5 163 m ilgio upės ruože, kuriame vyko darbai, pažeidimai užfiksuoti 3 320,46 m ruože"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "LTU-007",
+   "title": "Kauno rajono taryba tarė „ne“ aistras kėlusiam karjerui Kulautuvos apylinkėse",
+   "titleEn": "Kaunas district council says no to contested quarry near Kulautuva",
+   "publisher": "LRT",
+   "authors": "Jūratė Anilionytė, Valdemaras Šukšta",
+   "category": "News",
+   "date": "2021-01-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2021.01.19 15:02",
+   "studyPeriod": "Not specified",
+   "language": "Lithuanian",
+   "countries": [
+    "Lithuania"
+   ],
+   "basins": [
+    "lt-rivers"
+   ],
+   "counties": [
+    "Kaunas District Municipality"
+   ],
+   "location": "Virbaliūnai village near the Kulautuva resort, Nemunas valley, Kaunas district",
+   "rivers": [
+    "Nemunas"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "quarry proposal",
+    "council opposition",
+    "Natura 2000",
+    "surface water protection zone",
+    "resort status",
+    "floating grabs"
+   ],
+   "summary": "LRT reports that Kaunas district council unanimously opposed a planned sand and gravel quarry at Virbaliūnai near the Kulautuva resort, after residents gathered almost a thousand signatures. The landowner company had bought a 46-hectare plot and planned to dig on about half of it; its environmental assessment programme listed excavators, floating grabs and screening plant working from April to December. The council's draft decision said the quarry would alter the valued Nemunas valley landscape, threaten the resort's status, harm nearby heritage sites and affect Natura 2000 areas, as the site lies within the protection zone of surface water bodies. A company shareholder said no law forbids the quarry; the environment agency was still to rule on the assessment programme.",
+   "hasLocalSummary": false,
+   "limitations": "The quarry was at the proposal stage; the council's opinion was not the final permitting decision. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lrt.lt/naujienos/lietuvoje/2/1324491/kauno-rajono-taryba-tare-ne-aistras-kelusiam-karjerui-kulautuvos-apylinkese",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Bendruomenė per kelias dienas surinko beveik tūkstantį parašų",
+    "46 hektarų sklypą čia nusipirko praėjusį pavasarį ir kasti karjerą planuoja maždaug pusėje jo",
+    "plaukiojantys greiferiai",
+    "Darbai karjere būtų vykdomi nuo balandžio iki gruodžio",
+    "Europos ekologinio tinklo „Natura 2000“ teritorijoms"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -279,6 +384,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-4",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-3",
    "date": "2026-12-10",

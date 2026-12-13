@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "belgium",
  "records": [
   {
@@ -831,6 +831,61 @@
     "du 9 février au 10 mars 2019. Toutes les parties intéressées peuvent communiquer leur point de vue"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "BEL-019",
+   "title": "MER voor de extractie van mariene aggregaten in het Belgisch deel van de Noordzee",
+   "titleEn": "Environmental impact report for the extraction of marine aggregates in the Belgian part of the North Sea (draft EIR)",
+   "publisher": "Zeegra vzw, Afdeling Kust and Afdeling Maritieme Toegang (prepared by Arcadis Belgium; hosted by VLIZ)",
+   "authors": "Wouter Rommens, Freija Hauquier, Annemie Volckaert (Arcadis)",
+   "category": "Official",
+   "date": "2020-11-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 november 2020",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Belgium"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Belgian part of the North Sea (federal)"
+   ],
+   "location": "Control zones 1–5 of the Belgian part of the North Sea, including the Hinder Banks (zone 4) and the Flemish Banks habitat area (zone 2)",
+   "rivers": [
+    "North Sea",
+    "Vlaamse Banken",
+    "Hinderbanken"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "environmental impact assessment",
+    "marine aggregate concessions",
+    "extraction ceiling",
+    "beach nourishment",
+    "Natura 2000",
+    "benthos"
+   ],
+   "summary": "Draft environmental impact report, commissioned by the marine aggregate industry association Zeegra and two Flemish government divisions, assessing all sand extraction in the five control zones of the Belgian part of the North Sea as the basis for concession applications over the next 10 years. The sand is used as fill, in asphalt, mortar and concrete, and for beach nourishment. Depending on the scenario, about 15 or 20 million m³ would be extracted per five-year period (3 or 4 million m³ a year on a rolling average), plus volumes for maintenance nourishment. The current ceiling is 15 million m³ per five years. The report says the main effects are lasting changes to sandbank volume and local sediment dynamics and changes to the seabed fauna, and that biological changes observed so far remain limited.",
+   "hasLocalSummary": false,
+   "limitations": "Draft report prepared for the applicants (industry and government divisions); the later concession decisions are not covered. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vliz.be/imisdocs/publications/ocrd/360390.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "bedraagt het aangevraagde te ontginnen volume ongeveer 15 of 20 miljoen m³ per opeenvolgende periode van 5 jaar (3 of 4 miljoen m³/jaar als voortschrijdend gemiddelde over 5 jaar)",
+    "door het geheel van de concessiehouders maximaal een volume van 15 miljoen m³",
+    "toekomstige concessieaanvragen zandwinning (komende 10 jaar)",
+    "in de controlezones 1, 2, 3, 4 en 5"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -943,9 +998,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Zeegra vzw, Afdeling Kust and Afdeling Maritieme Toegang (prepared by Arcadis Belgium; hosted by VLIZ)",
+   "url": "https://www.vliz.be/",
+   "kind": "Official",
+   "languages": [
+    "Dutch"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-5",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-4",
    "date": "2026-12-11",

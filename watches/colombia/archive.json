@@ -3056,6 +3056,100 @@
     "En el cauce del río Cauca, a su paso por la Comuna 21 de Cali"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "COL-064",
+   "title": "Contundente golpe a la minería ilegal",
+   "titleEn": "Police seize three dump trucks carrying illegally extracted river material near Villavicencio",
+   "publisher": "Policía Nacional de Colombia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2011-05-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7 May, 2011",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Meta"
+   ],
+   "location": "Checkpoint in vereda Río Negrito, Villavicencio",
+   "rivers": [],
+   "materials": [
+    "River material (material de arrastre)"
+   ],
+   "topics": [
+    "Seizure",
+    "Illegal extraction",
+    "Mining law",
+    "Transport control"
+   ],
+   "summary": "Colombia's National Police said that at a checkpoint in the rural district of Río Negrito, Villavicencio, officers immobilised three dump trucks carrying river-borne material (material de arrastre) that had been extracted without the authorisation required, citing what it called Law 687 of 2001 of the Ministry of Mines. The vehicles, valued at 183 million pesos, were handed to the inspections office of the Villavicencio mayor's office. The police presented the action as part of their campaign against people who exploit natural resources illegally.",
+   "hasLocalSummary": false,
+   "limitations": "A short police statement; it does not say where the material was extracted or name the river, and no one is reported arrested. The law number is given as printed in the statement and may be a typo for the mining code. English headline and summary are machine-assisted translations.",
+   "url": "https://www.policia.gov.co/contenido/contundente-golpe-mineria-ilegal",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "fueron inmovilizadas tres volquetas avaluadas en 183 millones de pesos",
+    "sin la respectiva autorización que establece la Ley 687 del 2001 del Ministerio de Minas"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "COL-065",
+   "title": "Suspenden explotación en río La Mula (Cesar) por incumplir normas ambientales",
+   "titleEn": "Extraction on the La Mula River (Cesar) suspended for breaching environmental rules",
+   "publisher": "Radio Nacional de Colombia (RTVC)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-07-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Viernes, 3 Julio , 2020",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Cesar"
+   ],
+   "location": "La Mula River, Chiriguaná municipality",
+   "rivers": [
+    "La Mula River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Enforcement",
+    "Preventive measure",
+    "Environmental licence",
+    "Dust and landscape damage"
+   ],
+   "summary": "The Cesar regional environmental authority, Corpocesar, imposed a preventive measure and suspended the activities of the firm Agregados Poponte E.U, which holds the global environmental licence for extracting river-borne material (material de arrastre) from the La Mula River in Chiriguaná. A follow-up visit found the firm breaching its environmental management plan: during a first visit on 26 June, officials saw work being carried out outside the river channel without techniques to control airborne dust, damaging the local landscape. Corpocesar sealed the site with police support and warned that ignoring the measure could be prosecuted under article 454 of the Penal Code.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the authority's preventive measure only; the firm's response and any later sanction are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.radionacional.co/actualidad/medio-ambiente/suspenden-explotacion-en-rio-la-mula-cesar-por-incumplir-normas",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "durante una primera visita realizada el pasado viernes 26 de junio",
+    "según lo establecido en el artículo 454 del Código Penal"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3228,9 +3322,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Radio Nacional de Colombia (RTVC)",
+   "url": "https://www.radionacional.co/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-10",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

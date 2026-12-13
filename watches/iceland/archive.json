@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "iceland",
  "records": [
   {
@@ -161,6 +161,111 @@
     "Að í það minnsta 50 metra þykkir setbunkar af efni"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "ISL-004",
+   "title": "Fá ekki að grafa sand upp úr Eyjafirði",
+   "titleEn": "Not allowed to dig sand out of Eyjafjörður",
+   "publisher": "DV",
+   "authors": "Ritstjórn DV",
+   "category": "News",
+   "date": "2025-01-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Mánudaginn 20. janúar 2025 14:30",
+   "studyPeriod": "Not specified",
+   "language": "Icelandic",
+   "countries": [
+    "Iceland"
+   ],
+   "basins": [
+    "is-coast"
+   ],
+   "counties": [
+    "Northeastern Region"
+   ],
+   "location": "Gáseyri at the mouth of the Hörgá, Eyjafjörður, Hörgársveit",
+   "rivers": [
+    "Hörgá",
+    "Eyjafjörður"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "permit refusal",
+    "appeals committee",
+    "coastal sand extraction",
+    "land-use plan",
+    "protected river mouth"
+   ],
+   "summary": "DV reports that Iceland's Environmental and Natural Resources Appeals Committee upheld Hörgársveit's refusal to let the company Gáseyrar ehf. dig sand from the sea at Gáseyri, near the mouth of the Hörgá in Eyjafjörður, for projects including the Dalvík power line. The company first sought 50.000–150.000 cubic metres, later reduced to at most 50.000 over three years, arguing that sand had been taken there since 1940 from a self-renewing deposit and that fine sand is scarce in the fjord. The municipality said Gáseyri is not a designated extraction area, lies in a water-protection zone and the listed river-mouth area has rare plants, bird life and archaeological remains; the committee agreed.",
+   "hasLocalSummary": false,
+   "limitations": "Summary of the committee ruling by a news outlet; the ruling itself was not read. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dv.is/frettir/2025/01/20/fa-ekki-ad-grafa-sand-upp-ur-eyjafirdi",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "leyfi til efnistöku á 50.000–150.000 rúmmetrum að Gáseyri við ósa Hörgár",
+    "efnistökumagn yrði að hámarki 50.000 rúmmetrar",
+    "efnistaka hefði farið fram á Gáseyri frá árinu 1940",
+    "slíkt magn af sandi á þremur árum úr sandnámu á staðnum",
+    "vegna Dalvíkurlínu 2",
+    "1 kílómetra frá þeim stað þar sem Hörgá renni til sjávar"
+   ],
+   "siteType": "coast"
+  },
+  {
+   "id": "ISL-005",
+   "title": "Austfirskir og norðlenskir bændur sameinast um að panta skeljasand",
+   "titleEn": "East and North Iceland farmers join forces to order shell sand",
+   "publisher": "Austurfrétt",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-02-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Fyrst birt 06. feb 2024 12:02",
+   "studyPeriod": "Not specified",
+   "language": "Icelandic",
+   "countries": [
+    "Iceland"
+   ],
+   "basins": [
+    "is-coast"
+   ],
+   "counties": [
+    "Eastern Region",
+    "Capital Region"
+   ],
+   "location": "Shell sand pumped from the seabed of Faxaflói; delivered by ship to Reyðarfjörður for East Iceland farms",
+   "rivers": [
+    "Faxaflói"
+   ],
+   "materials": [
+    "Shell sand"
+   ],
+   "topics": [
+    "seabed shell sand",
+    "agricultural liming",
+    "farmers' cooperative order",
+    "transport subsidy"
+   ],
+   "summary": "Austurfrétt reports that farmers' associations in East and North Iceland are jointly ordering shell sand pumped from the seabed of Faxaflói to raise soil pH in hayfields and improve fertiliser use. A board member of the East Iceland farmers' association said the average pH in the region is 5,5 against an ideal of 6–6,5, that about one tonne per hectare raises pH by 0,1, and that the shell sand is cheaper than imported lime. He called for the return of state support for transporting it. East Iceland farmers had ordered about 400 tonnes, to be landed at Reyðarfjörður around the turn of March and April.",
+   "hasLocalSummary": false,
+   "limitations": "Shell sand is used as an agricultural lime rather than construction aggregate; the article gives no total dredged volume or environmental information. English headline and summary are machine-assisted translations.",
+   "url": "https://austurfrett.is/frettir/austfirskir-baendur-taka-sig-saman-um-adh-panta-skeljasand",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "ákjósanlegt sýrustig í túnum sé talið 6-6,5 stig á pH kvarðanum",
+    "Meðalsýrustig á Austurlandi sé hins vegar 5,5.",
+    "„Það þarf um eitt tonn á hektara til að hækka sýrustigið um 0,1.“",
+    "Austfirskir bændur hafa þegar skráð sig fyrir um 400 tonnum."
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -193,9 +298,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "DV",
+   "url": "https://www.dv.is/",
+   "kind": "News",
+   "languages": [
+    "Icelandic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Austurfrétt",
+   "url": "https://austurfrett.is/",
+   "kind": "News",
+   "languages": [
+    "Icelandic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-2",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-1",
    "date": "2026-12-11",

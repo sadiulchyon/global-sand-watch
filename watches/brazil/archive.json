@@ -7265,6 +7265,53 @@
     "identificou uma extração de areia no município de Matriz de Camaragibe, no rio Camaragibe"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BRA-150",
+   "title": "PM prende três pessoas por extração ilegal de areia na Grande BH",
+   "titleEn": "Police arrest three people for illegal sand extraction in Greater Belo Horizonte",
+   "publisher": "Estado de Minas",
+   "authors": "Wellington Barbosa",
+   "category": "News",
+   "date": "2023-03-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13/03/2023 13:02",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Brazil"
+   ],
+   "basins": [
+    "br-rivers"
+   ],
+   "counties": [
+    "Minas Gerais"
+   ],
+   "location": "Ribeirão das Neves, Belo Horizonte Metropolitan Region",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Enforcement",
+    "Arrests",
+    "Dredges",
+    "Federal crime"
+   ],
+   "summary": "An operation against illegal sand extraction in Ribeirão das Neves, in the Belo Horizonte metropolitan region, led to the arrest in the act of two men and a woman, accused of illegally extracting resources belonging to the Union. The operation, called Castelo de Areias, seized nine dredges, vessels that remove material such as sand and gravel from riverbeds, and inspected seven points in the municipality. The environmental military police said the detainees were handed to the Federal Police because the offence is a federal environmental crime, and that the level of damage suggests extraction had gone on for years. The Federal Police and the state environment secretariat took part.",
+   "hasLocalSummary": false,
+   "limitations": "The report does not name the river or stream where the dredges worked; the accused are not named and the case outcome is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.em.com.br/app/noticia/gerais/2023/03/13/interna_gerais,1468149/pm-prende-tres-pessoas-por-extracao-ilegal-de-areia-na-grande-bh.shtml",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "prendeu em flagrante, nesta segunda-feira (13/3), dois homens e uma mulher",
+    "foram apreendidas nove dragas",
+    "Foram fiscalizados sete pontos do município"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -7887,9 +7934,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Estado de Minas",
+   "url": "https://www.em.com.br/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-13",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-12",
    "date": "2026-12-13",

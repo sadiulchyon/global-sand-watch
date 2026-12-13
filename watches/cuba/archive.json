@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "watch": "cuba",
  "records": [
   {
@@ -351,6 +351,115 @@
     "en 2010 se autorizó, como solución temporal, la extracción de 3,000 metros cúbicos de arena"
    ],
    "siteType": "estuary"
+  },
+  {
+   "id": "CUB-008",
+   "title": "Adquisición de draga busca revertir daños medioambientales en Cuba",
+   "titleEn": "Purchase of dredger aims to reverse environmental damage in Cuba",
+   "publisher": "Cubadebate",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-02-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 febrero 2019",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Cuba"
+   ],
+   "basins": [
+    "cu-coast"
+   ],
+   "counties": [
+    "Matanzas",
+    "Havana"
+   ],
+   "location": "Havana harbour (arrival); Varadero beach (first job)",
+   "rivers": [
+    "Varadero beach",
+    "offshore sand deposits"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dredging",
+    "beach nourishment",
+    "construction sand",
+    "state investment"
+   ],
+   "summary": "Cuba's construction minister said a newly acquired suction dredger would mainly be used to reverse damage to the country's beaches, later adding port maintenance and the extraction of sand usable for making construction materials. The vessel, built by the Dutch firm IHC Royal, arrived in Havana harbour. The project manager said its first job would be to place one million 300 thousand cubic metres of sand at Varadero, because earlier studies found that the offshore sand borrow areas were too deep for available equipment. The dredger works at depths of up to 30 metres and pumps sand up to four thousand 500 metres. It cost 28 million euros on ten-year credit, and officials said it would save the more than eight million in foreign currency spent each year on these tasks.",
+   "hasLocalSummary": false,
+   "limitations": "State media report based on officials; it does not name the offshore borrow sites or assess environmental effects of seabed extraction. English headline and summary are machine-assisted translations.",
+   "url": "http://www.cubadebate.cu/noticias/2019/02/23/1167483/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "vertimiento de un millón 300 mil metros cúbicos de arena en junio próximo en el afamado balneario de Varadero",
+    "trabaja hasta a 30 metros de profundidad y nos permite bombear hasta cuatro mil 500 metros de distancia",
+    "Con un costo de 28 millones de euros , negociado por la vía crediticia a 10 años",
+    "que expertos estiman en más de ocho millones en divisa"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "CUB-009",
+   "title": "La recuperación de playas en Cuba",
+   "titleEn": "Beach recovery in Cuba",
+   "publisher": "Cubadebate",
+   "authors": "Ernesto Tristá Barrera",
+   "category": "Context",
+   "date": "2018-02-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22 febrero 2018",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Cuba"
+   ],
+   "basins": [
+    "cu-coast"
+   ],
+   "counties": [
+    "Ciego de Ávila",
+    "Villa Clara",
+    "Matanzas"
+   ],
+   "location": "Submarine shelf north of Cayo Guillermo and Cayo Coco, Jardines del Rey; Varadero",
+   "rivers": [
+    "Cayo Guillermo",
+    "Cayo Coco",
+    "offshore sand deposits"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "seabed extraction",
+    "coastal erosion",
+    "tourism"
+   ],
+   "summary": "The article says sand extraction, building on coastal dunes and loss of vegetation are among the human causes of erosion on Cuba's roughly 430 sandy beaches, 86% of which show signs of erosion. The state firm Inversiones GAMMA hired the Dutch dredging company Van Oord in 2016 to place 630 thousand cubic metres of sand along six km of coast at Cayo Guillermo and Cayo Coco. The sand was extracted from two studied marine deposits covering about 70 hectares of the submarine shelf north of the cays, at depths between 22 and 24 m. Earlier fills at Varadero supplied more than a million cubic metres. The beach was widened by about 40 metres.",
+   "hasLocalSummary": false,
+   "limitations": "Promotional account of the state beach-recovery programme; it reports the seabed borrow areas but gives no independent assessment of the extraction's effects. English headline and summary are machine-assisted translations.",
+   "url": "http://www.cubadebate.cu/especiales/2018/02/22/la-recuperacion-de-playas-en-cuba/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "exhibe unas 430 playas arenosas",
+    "El 86% de ellas muestran indicios de erosión",
+    "fueron vertidos 630 mil metros cúbicos de arena a lo largo de seis Km de costa",
+    "se extienden en unas 70 hectáreas de la plataforma submarina al norte de Cayo Guillermo y Coco, en profundidades entre 22 y 24 m",
+    "con el aporte de más de un millón de metros cúbicos de arena",
+    "incrementar su ancho en unos 40 metros",
+    "En el 2016"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -406,6 +515,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-4",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-3",
    "date": "2026-12-10",

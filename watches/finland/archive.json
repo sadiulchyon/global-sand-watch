@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "finland",
  "records": [
   {
@@ -152,6 +152,201 @@
     "on suunnitellut kaivavansa Porin edustalta merenpohjan kiviainesta lähes kymmenen vuoden ajan"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "FIN-004",
+   "title": "Riittääkö Suomessa hiekka? Ehtyvälle hiekalle haetaan nyt korvaajaa konehiekasta ja mahdollisesti merihiekasta",
+   "titleEn": "Is there enough sand in Finland? Machine-made sand and possibly sea sand sought to replace dwindling sand",
+   "publisher": "Yle",
+   "authors": "Kari Ikävalko",
+   "category": "Context",
+   "date": "2019-07-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15.7.2019 15:40",
+   "studyPeriod": "Not specified",
+   "language": "Finnish",
+   "countries": [
+    "Finland"
+   ],
+   "basins": [
+    "fi-rivers"
+   ],
+   "counties": [
+    "Uusimaa"
+   ],
+   "location": "Sondby (Sandhöjden), Porvoo archipelago; Helsinki region",
+   "rivers": [
+    "Gulf of Finland coast"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "sand shortage",
+    "sea sand",
+    "manufactured sand",
+    "sea transport of sand",
+    "eskers"
+   ],
+   "summary": "Yle reports that sand for construction is running out around Helsinki. On Sondby island in the Porvoo archipelago, Rudus now digs sand below the groundwater table and ships it by sea to Helsinki building sites, the only place still sending large volumes by sea route. Because esker deposits are protected, crushed rock and machine-made sand increasingly replace natural sand in concrete. An ELY Centre official and a Geological Survey of Finland geologist say sea sand could be an alternative for coastal building in the capital region, though offshore extraction is harder, deposits are limited and storage space on the shore is lacking.",
+   "hasLocalSummary": false,
+   "limitations": "The sea sand option is discussed as a possibility, not an active project; the Sondby site is an island pit rather than a seabed source. English headline and summary are machine-assisted translations.",
+   "url": "https://yle.fi/a/3-10865010",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "mixed"
+  },
+  {
+   "id": "FIN-005",
+   "title": "Yhteysviranomaisen lausunto Perämeren merihiekan nostohankkeen ympäristövaikutusten arviointiselostuksesta",
+   "titleEn": "Coordinating authority's statement on the environmental impact assessment of Morenia's Bothnian Bay sea sand extraction project",
+   "publisher": "North Ostrobothnia ELY Centre (Pohjois-Pohjanmaan ELY-keskus)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2010-04-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01.04.2010",
+   "studyPeriod": "Not specified",
+   "language": "Finnish",
+   "countries": [
+    "Finland"
+   ],
+   "basins": [
+    "fi-rivers"
+   ],
+   "counties": [
+    "North Ostrobothnia",
+    "Lapland"
+   ],
+   "location": "Suurhiekka-Pitkämatala (Ii and Simo), Merikallat (Hailuoto), off Tauvo (Siikajoki and Raahe), off Yppäri (Pyhäjoki); landing ports Kemi, Haukipudas, Oulu, Raahe, Kalajoki",
+   "rivers": [
+    "Bothnian Bay"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "seabed sand extraction",
+    "environmental impact assessment",
+    "Morenia",
+    "transboundary consultation"
+   ],
+   "summary": "The North Ostrobothnia ELY Centre's statement closes the environmental impact assessment for Morenia Oy's plan to dredge sea sand and gravel from the Bothnian Bay. The project covers up to 20 million cubic metres of aggregate over 15 years for construction and concrete industry customers near the landing ports. Four offshore areas were studied, between 10 and 30 km from the coast in 6 to 25 metres of water, off Ii and Simo, Hailuoto, Siikajoki and Raahe, and Pyhäjoki. Sweden took part under the Espoo Convention, and Swedish authorities' comments are attached. The statement reviews effects on water quality, fish, seabed fauna, fisheries, landscape and Natura sites.",
+   "hasLocalSummary": false,
+   "limitations": "An assessment-stage statement, not a permit; the later scaling-back of the project to Yppäri only is not covered. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ymparisto.fi/sites/default/files/documents/peramerenmerihiekkalausuntoarviointiselostuksesta.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Hanke käsittää enintään 20 milj. m3 kiviainesten oton merenpohjasta 15 vuoden kuluessa.",
+    "Mahdolliset nostokohteet sijoittuvat 10–30 km:n etäisyydelle rannikosta ja veden syvyys selvitettävillä kohteilla on 6-25 m."
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "FIN-006",
+   "title": "Lausunto ympäristövaikutusten arviointiselostuksesta: Metsähallitus, Morenia, kiviaineksen nosto Porin ja Merikarvian edustan merialueelta",
+   "titleEn": "Statement of the coordinating authority on the EIA report: Metsähallitus Morenia aggregate extraction off Pori and Merikarvia",
+   "publisher": "Lounais-Suomen ympäristökeskus (Southwest Finland Regional Environment Centre)",
+   "authors": "Lounais-Suomen ympäristökeskus",
+   "category": "Official",
+   "date": "2006-05-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24.5.2006",
+   "studyPeriod": "Not specified",
+   "language": "Finnish",
+   "countries": [
+    "Finland"
+   ],
+   "basins": [
+    "fi-rivers"
+   ],
+   "counties": [
+    "Satakunta"
+   ],
+   "location": "Seabed off Pori (submarine extension of the Yyteri esker, areas A–D) and Merikarvia, Bothnian Sea",
+   "rivers": [
+    "Bothnian Sea"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "environmental impact assessment",
+    "seabed aggregate extraction",
+    "Water Act permit",
+    "fishing and birds",
+    "public objections"
+   ],
+   "summary": "The Southwest Finland Regional Environment Centre gives its statement on the environmental impact assessment report submitted on 12 January 2006 by Metsähallitus subsidiary Morenia for extracting sand and gravel from the seabed off Pori and Merikarvia. The project covers about 3 million cubic metres over 10 years for construction, concrete, road, rail and harbour building, from submarine esker deposits including the Yyteri esker extension, some 20 km long and up to 60 metres thick. Extraction needs a Water Act permit. The centre finds the report informative but incomplete and requires additions on bird feeding areas and fish spawning and feeding grounds. Fishers' groups and others objected that turbidity effects on fishing, trolling and tourism at Reposaari were played down.",
+   "hasLocalSummary": false,
+   "limitations": "Authority statement at the assessment stage; it is not a permit. The same project appears in a 2004 Svenska Yle report held in this batch. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ymparisto.fi/sites/default/files/documents/morenia_Yhteysviranomaisen_lausunto_arviointiselostuksesta_.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Metsähallitus Morenia on toimittanut 12.1.2006 Lounais-Suomen ympäristökeskukselle",
+    "noin 3 miljoonan kuutiometrin kiviainesten oton merenpohjasta 10 vuoden kuluessa",
+    "Pituutta esiintymällä on noin 20 km",
+    "paksuus on suurimmillaan yli 60 metriä"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "FIN-007",
+   "title": "Sandtag i havet diskuteras i Sastmola",
+   "titleEn": "Sea sand extraction discussed in Merikarvia",
+   "publisher": "Svenska Yle (Yle Åboland)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2004-11-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30.11.2004 7:50",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Finland"
+   ],
+   "basins": [
+    "fi-rivers"
+   ],
+   "counties": [
+    "Satakunta"
+   ],
+   "location": "Offshore Pori (Björneborg) and Merikarvia (Sastmola); Sandö, Kemiönsaari also named",
+   "rivers": [
+    "Bothnian Sea"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "seabed sand extraction",
+    "environmental impact assessment",
+    "public consultation",
+    "Metsähallitus"
+   ],
+   "summary": "Svenska Yle reports that the state forest and land agency Metsähallitus (Forststyrelsen) plans to lift large quantities of sand from the seabed off Pori and Merikarvia on the Bothnian Sea coast. Residents were invited to give their views, a first assessment of the environmental effects was due the following week, and public meetings were planned in both towns. A full environmental impact assessment, which the extraction requires, would follow. The agency was also said to be planning gravel extraction at several other sites, including Sandö in Kemiönsaari in the Turku archipelago.",
+   "hasLocalSummary": false,
+   "limitations": "Short news item at the planning stage; it gives no volumes or outcome. English headline and summary are machine-assisted translations.",
+   "url": "https://yle.fi/a/7-99753",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -164,9 +359,46 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "North Ostrobothnia ELY Centre (Pohjois-Pohjanmaan ELY-keskus)",
+   "url": "https://www.ymparisto.fi/",
+   "kind": "Official",
+   "languages": [
+    "Finnish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Lounais-Suomen ympäristökeskus (Southwest Finland Regional Environment Centre)",
+   "url": "https://www.ymparisto.fi/",
+   "kind": "Official",
+   "languages": [
+    "Finnish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Svenska Yle (Yle Åboland)",
+   "url": "https://yle.fi/",
+   "kind": "News",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-2",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 4,
+   "note": "4 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-1",
    "date": "2026-12-11",

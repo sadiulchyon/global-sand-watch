@@ -1891,6 +1891,111 @@
     "Hace más de un año saquean el río. Por eso pierde el cauce"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ARG-040",
+   "title": "Resolución Nº 214/21 (Instituto Correntino del Agua y del Ambiente): normativa para las explotaciones de arena",
+   "titleEn": "Corrientes Water and Environment Institute Resolution 214/2021 setting rules for sand extraction",
+   "publisher": "Instituto Correntino del Agua y del Ambiente (ICAA)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-04-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: CORRIENTES, 20 de Abril de 2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Corrientes"
+   ],
+   "location": "Province of Corrientes",
+   "rivers": [
+    "Paraná River",
+    "Uruguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Concessions",
+    "Fees",
+    "Dredges",
+    "Sanctions",
+    "Regulation"
+   ],
+   "summary": "The Corrientes provincial water and environment institute set the rules for sand extraction in the province. Sand producers must join a register, and concessions may last up to two years. For 2021 it fixed fees including an extraction right of 11 pesos per cubic metre. Concessions on the navigable channels of the Paraná and Uruguay rivers and inland rivers are measured in units of one kilometre, and no new concessions will be granted for dredges without their own hold or propulsion. Producers must file monthly sworn statements of volumes. Extracting without a concession is fined the equivalent of 2.000 litres of premium petrol, plus closure of the sand pit.",
+   "hasLocalSummary": false,
+   "limitations": "A regulatory text; it does not report how many concessions exist, volumes extracted or enforcement. The PDF was posted on the institute's site in 2025. English headline and summary are machine-assisted translations.",
+   "url": "https://icaa.gov.ar/wp-content/uploads/2025/10/Res214_21_Areneros.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "podrán otorgarse por un plazo de hasta dos (2) años de duración",
+    "Derecho de Explotación de arena: pesos once por metro cúbico ($11/m3 )",
+    "se considerará como unidad de medida un (1) kilómetr o",
+    "Corresponderá una multa en pesos equivalente a dos mil (2.000) litros de nafta súper"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ARG-041",
+   "title": "Cartel en el mercado de arena y multas",
+   "titleEn": "Cartel in the sand market fined",
+   "publisher": "Marval O'Farrell Mairal",
+   "authors": "Miguel del Pino; Gabriela Ariel Irizar (contacts)",
+   "category": "Context",
+   "date": "2026-09-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 1 de Septiembre de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Chaco"
+   ],
+   "location": "Province of Chaco; sand sold in Formosa, Salta and Santiago del Estero",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Cartel",
+    "Competition law",
+    "Price fixing",
+    "Fines",
+    "Sand cooperative"
+   ],
+   "summary": "A law firm's note summarises Argentina's first cartel sanction under the 2018 competition law. An investigation opened on 24 June 2019 after a complaint that producers in a Chaco sand cooperative coordinated selling prices of fine, medium and coarse sand extracted from the river in Chaco and sold in Formosa, Salta and Santiago del Estero. On 29 July 2026 the Competition Defence Tribunal found the cooperative and its members had fixed prices from 2019 until at least 8 May 2024. It ordered the conduct to stop, required changes to the cooperative's rules and fined the cooperative and 13 members, the largest fine being 240.126 mobile units (about ARS 348 million), capped at 10 per cent of turnover given the firms' small size.",
+   "hasLocalSummary": false,
+   "limitations": "A law firm's commentary on the tribunal's decision, not the decision itself; the page says the sand was extracted from the river but does not name it (the authority's own release describes it as the bed of the Paraná). The decision could be appealed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.marval.com/Publicacion/cartel-en-el-mercado-de-arena-y-multas-17702",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Se inició una investigación el 24 de junio de 2019 a raíz de una denuncia",
+    "dictó el 29 de julio de 2026 una resolución",
+    "desde 2019 (año de interposición de la denuncia) y, al menos, hasta el 8 de mayo de 2024",
+    "incluyeron a la Cooperativa y a 13 asociados que participaron de la conducta",
+    "siendo la más alta por un monto de 240.126 UM (unidades móviles, equivalente a ARS 348.194.706,3",
+    "se decidió que la multa no superara 10 % del respectivo volumen de negocios consolidado",
+    "Ley de Defensa de la Competencia 27442 (LDC)",
+    "ya plenamente constituidos bajo el régimen de la LDC sancionada en 2018"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2193,9 +2298,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Instituto Correntino del Agua y del Ambiente (ICAA)",
+   "url": "https://icaa.gov.ar/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Marval O'Farrell Mairal",
+   "url": "https://www.marval.com/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

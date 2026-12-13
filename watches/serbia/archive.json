@@ -1533,6 +1533,106 @@
     "trajno zauzdana dvema branama, dotok sedimenta je zaustavljen"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "SRB-032",
+   "title": "Hapšenje osumnjičenog za nezakonitu eksploataciju šljunka u priobalju reke Drine i Jadar",
+   "titleEn": "Arrest of a suspect over unlawful gravel extraction on the Drina and Jadar riverbanks at Lešnica",
+   "publisher": "RTS (Radio-televizija Srbije)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-03-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27.03.2026, 14:47",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Mačva"
+   ],
+   "location": "Lešnica, Loznica area; riverside zone of the Drina and Jadar",
+   "rivers": [
+    "Drina",
+    "Jadar"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "arrest",
+    "water inspection ban ignored",
+    "environmental damage"
+   ],
+   "summary": "RTS reports that the police environmental crime unit and Šabac criminal police, working with environmental inspectors, arrested a man from Loznica on the order of the Loznica basic prosecutor. According to the Interior Ministry, he organised extraction of sand and gravel without permits in the riverside zone of the Drina and Jadar at Lešnica between 2022 and March 2026. He is also suspected of running a separation plant despite decisions of the republic water inspectorate banning digging, creating several artificial water-filled pits, and of storing about 1.000 litres of used oil near the Jadar without a permit. He faces criminal complaints for environmental offences.",
+   "hasLocalSummary": false,
+   "limitations": "Police statement at the time of arrest; no conviction. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rts.rs/lat/vesti/hronika/5914251/hapsenje-osumnjicenog-za-nezakonitu-eksploataciju-sljunka-u-priobalju-reke-drine-i-jadar.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "u periodu od 2022. do marta 2026. godine, bez dozvola nadležnih organa",
+    "uskladištio oko 1.000 litara prerađenog ulja u neposrednoj blizini reke Jadar"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "SRB-033",
+   "title": "Nedozvoljenim vađenjem šljunka nastalo veštačko jezero kod Aleksinca, uhapšen osumnjičeni",
+   "titleEn": "Unlicensed gravel extraction created an artificial lake near Aleksinac on the South Morava; suspect arrested",
+   "publisher": "RTS (Radio-televizija Srbije)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-03-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16.03.2026, 19:13",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Nišava"
+   ],
+   "location": "South Morava riverside farmland near Aleksinac",
+   "rivers": [
+    "South Morava"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "arrest",
+    "environmental damage",
+    "artificial lake"
+   ],
+   "summary": "RTS, citing the Interior Ministry, reports that police in Niš arrested a sole trader suspected of organising extraction of sand and gravel without permits since 2024 on farmland in the riverside zone of the South Morava near Aleksinac. According to the ministry, the digging created an artificial lake and damaged the environment over about 23,5 hectares. The suspect is also alleged to have stored and processed the material at a separation plant, gaining an unlawful benefit of 87.276.793,73 dinars. The arrest followed a joint action of the police environmental crime unit with the republic water and agriculture inspectorates, on the order of the basic public prosecutor.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a police statement at the time of arrest; the suspect has not been convicted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rts.rs/lat/vesti/hronika/5907337/pesak-sljunak-eksploatacija-jezero-aleksinac-hapsenje.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "u periodu od 2024. do danas, u svojstvu preduzetnika, bez dozvola nadležnih organa",
+    "naneo štetu životnoj sredini na površini oko 23,5 hektara",
+    "protivpravno stekao materijalnu korist od 87.276.793,73 dinara"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -1715,9 +1815,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RTS (Radio-televizija Srbije)",
+   "url": "https://www.rts.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",
