@@ -8586,6 +8586,106 @@
     "Nove comuni della provincia di Vercelli rivieraschi del Sesia"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ITA-173",
+   "title": "Sinnai, sabbia prelevata dalla spiaggia di Genn’e Mari: aperta un’indagine, sigilli al cantiere",
+   "titleEn": "Sinnai, sand taken from Genn'e Mari beach: investigation opened, worksite sealed",
+   "publisher": "L'Unione Sarda",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-03-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 marzo 2023 alle 19:12",
+   "studyPeriod": "Not specified",
+   "language": "Italian",
+   "countries": [
+    "Italy"
+   ],
+   "basins": [
+    "it-south"
+   ],
+   "counties": [
+    "Sardinia"
+   ],
+   "location": "Genn'e Mari beach, Torre delle Stelle, Sinnai (Cagliari)",
+   "rivers": [
+    "Sardinian coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand removal",
+    "Road works",
+    "Investigation",
+    "Seizure",
+    "Environmental groups"
+   ],
+   "summary": "Local police and Sardinia's environmental supervision corps opened an investigation, on the orders of the public prosecutor, into a possibly unauthorised removal of sand from Genn'e Mari beach at Torre delle Stelle, in Sinnai, for road paving. Environmental groups including GrIG had reported it; GrIG said paving works within a municipal environmental upgrading project worth over 174 thousand euros appeared to have used sand dug mechanically from the beach. GrIG sent requests for information and action to the culture ministry, the region, the municipality, the coast guard and the forestry corps and informed the Cagliari prosecutor. Pending further checks, the worksite area where the sand was found was seized.",
+   "hasLocalSummary": false,
+   "limitations": "Follows the earlier report of the same removal (held separately); the claims come from environmental groups, the municipality's response is not given, and the outcome of the investigation is not known. English headline and summary are machine-assisted translations.",
+   "url": "https://www.unionesarda.it/news-sardegna/provincia-cagliari/sinnai-sabbia-prelevata-dalla-spiaggia-di-genne-mari-aperta-unindagine-sigilli-al-cantiere-edhgyajq",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "(oltre 174 mila euro di importo complessivo)"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "ITA-174",
+   "title": "Fiume Po, prosegue il progetto di riqualificazione ambientale",
+   "titleEn": "Po river: environmental restoration project continues",
+   "publisher": "Il Carmagnolese",
+   "authors": "Martina Strobietto",
+   "category": "News",
+   "date": "2020-12-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Da Martina Strobietto - 20 Dicembre 2020",
+   "studyPeriod": "Not specified",
+   "language": "Italian",
+   "countries": [
+    "Italy"
+   ],
+   "basins": [
+    "it-po"
+   ],
+   "counties": [
+    "Piedmont"
+   ],
+   "location": "Lanca di San Michele, between Carignano and Carmagnola (Turin)",
+   "rivers": [
+    "Po"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Floodplain quarry",
+    "Restoration",
+    "Po river park",
+    "Wetlands",
+    "Company"
+   ],
+   "summary": "The paper reports on the 25-year restoration plan linked to the Cave Germaire quarry on the Po between Carignano and Carmagnola, authorised in December 1999 and coordinated by the Po regional park, the Piedmont Region and the two municipalities. The plan runs alongside extraction and is meant to turn worked ground along the Po's natural belt into wetland and river habitats; its final phase foresees 280 thousand square metres of lake. The fourth of five stages was almost complete, but the paper says the slump in the building market slowed both extraction and the timetable. The company monitors the Lanca di San Michele, an abandoned Po meander, and says it has planted 15 thousand trees and 12 thousand shrubs; its representative says restoration can continue only while extraction does.",
+   "hasLocalSummary": false,
+   "limitations": "Largely based on the company and its Facebook page; extraction volumes and independent assessment of the restoration are not given. The material extracted is not specified beyond the quarry (cava) activity. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ilcarmagnolese.it/cave-germaire-riqualificazione-ambientale-fiume-po/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Il progetto in questione, della durata di 25 anni",
+    "Autorizzato nel dicembre 1999 e coordinato da diversi organismi",
+    "sono previsti 280 mila metri quadri di lago",
+    "ha piantato 15 mila piante e 12 mila arbusti locali"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -9378,9 +9478,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Il Carmagnolese",
+   "url": "https://www.ilcarmagnolese.it/",
+   "kind": "News",
+   "languages": [
+    "Italian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-16",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-15",
    "date": "2026-12-13",

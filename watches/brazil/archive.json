@@ -7216,6 +7216,55 @@
     "infração considerada grave conforme a lei 6.787/06"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "BRA-149",
+   "title": "Fiscais do IMA/AL autuam estabelecimentos com diversas irregularidades",
+   "titleEn": "IMA/AL inspectors fine sand extraction near Santa Luzia do Norte and find a dredge on the Camaragibe River, among other violations",
+   "publisher": "Instituto do Meio Ambiente do Estado de Alagoas (IMA/AL)",
+   "authors": "Wanessa Santos",
+   "category": "Official",
+   "date": "2017-05-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 de maio de 2017",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Brazil"
+   ],
+   "basins": [
+    "br-rivers"
+   ],
+   "counties": [
+    "Alagoas"
+   ],
+   "location": "Between Santa Luzia do Norte and Coqueiro Seco; Matriz de Camaragibe",
+   "rivers": [
+    "Camaragibe River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand extraction",
+    "Fines",
+    "Embargo",
+    "Dredging",
+    "Enforcement"
+   ],
+   "summary": "Alagoas state environment agency IMA/AL reported that on a day of complaint-driven inspections its teams acted on two sand extraction cases. Responding to a complaint about mineral (sand) extraction in an area between the municipalities of Santa Luzia do Norte and Coqueiro Seco, inspectors fined the person responsible 29 thousand reais and embargoed the activity, calling the practice serious for the damage it causes. A second team found sand being extracted from the Camaragibe River in Matriz de Camaragibe; the dredge workers fled when inspectors arrived, so the owner could not be identified, and the agency said it would keep investigating. The same release covers unrelated poultry-farm and wildlife cases.",
+   "hasLocalSummary": false,
+   "limitations": "Agency press release covering several unrelated inspections; the sand site between Santa Luzia do Norte and Coqueiro Seco is not tied to a named water body on the page. No volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www2.ima.al.gov.br/fiscais-do-imaal-autuam-estabelecimentos-com-diversas-irregularidades/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "O responsável foi autuado e recebeu multa no valor de R$29 mil reais",
+    "identificou uma extração de areia no município de Matriz de Camaragibe, no rio Camaragibe"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -7841,6 +7890,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-12",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-11",
    "date": "2026-12-13",

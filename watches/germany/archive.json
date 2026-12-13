@@ -1466,6 +1466,59 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "floodplain"
+  },
+  {
+   "id": "DEU-031",
+   "title": "Küstenschutz: Sylt setzt auf mehr Sand an den Stränden",
+   "titleEn": "Coastal protection: Sylt relies on more sand on its beaches",
+   "publisher": "NDR",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-03-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Stand: 18.03.2025 15:23 Uhr",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Germany"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Schleswig-Holstein"
+   ],
+   "location": "Sylt, between Hörnum and List; offshore borrow area off Westerland (Kreis Nordfriesland)",
+   "rivers": [
+    "North Sea coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Marine sand extraction",
+    "Beach nourishment",
+    "Coastal protection",
+    "Public funding"
+   ],
+   "summary": "After the annual beach inspection on Sylt, the state coastal protection agency said about one million cubic metres of sand would be pumped onto the beaches to make up for storm losses, plus seven hundred thousand cubic metres placed in front of the beaches, one point seven million cubic metres in all, on eight stretches between Hörnum and List. The sand is taken by suction dredger about eight kilometres off Westerland from depths of up to 30 metres and pumped ashore as a sand-water mix. The state government decided in February to provide about 39 million euros over four years for the Sylt nourishments, 80 percent funded by the EU.",
+   "hasLocalSummary": false,
+   "limitations": "Official programme as reported by public broadcaster; environmental effects at the offshore borrow site are not discussed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ndr.de/nachrichten/schleswig-holstein/Kuestenschutz-Sylt-setzt-auf-mehr-Sand-an-Straenden-,strandbereisung100.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Nun sollen 1,7 Millionen Kubikmeter Sand aufgespült werden",
+    "Rund eine Million Kubikmeter Sand werden aufgespült",
+    "Zusätzlich werden 700.000 Kubikmeter Sand vor den Stränden",
+    "Der Sand wird rund acht Kilometer vor Westerland aus in bis zu 30 Metern Tiefe per Saugbagger entnommen",
+    "in den nächsten vier Jahren rund 39 Millionen Euro für die Sylter Sandvorspülungen",
+    "80 Prozent der Kosten werden durch EU-Mittel finanziert",
+    "Insgesamt sind in diesem Jahr Arbeiten an acht Abschnitten zwischen Hörnum und List geplant"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -1651,6 +1704,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",
