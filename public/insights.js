@@ -1,16 +1,21 @@
 import {esc, fmt, href, route, WATCHED, RESEARCH} from './util.js';
 import {WORLD_REGIONS, IMPACT_NAMES, UNEP, UNEP_REPORT, filterRecords, dateLabel} from './core.js';
-import {share, unique, tally, count, year, byName, compareThemes, countryMix, histories, benefitRows, extractionRows} from './analysis.js';
+import {share, has, unique, tally, count, year, byName, compareThemes, countryMix, histories, benefitRows, extractionRows} from './analysis.js';
 
+// A summary and six sections. Each one answers a group of related questions, so that nothing is shown twice.
 const tabs = [
-  ['sources', 'Source comparison', 'M3 6h18M3 12h18M3 18h18M8 4v4m8 2v4m-5 2v4'],
-  ['trends', 'Trends', 'M3 18l6-7 4 3 8-10m-6 0h6v6'],
-  ['places', 'Place histories', 'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0ZM14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z'],
-  ['benefits', 'Reported benefits', 'M12 20V8M12 16C5 16 3 13 3 7c7 0 9 3 9 9Zm0-4c0-7 3-9 9-9 0 7-3 9-9 9Z'],
-  ['volumes', 'Extraction figures', 'M3 20h18M5 16V9h3v7M11 16V4h3v12m3 0v-5h3v5'],
-  ['tables', 'Reference tables', 'M3 4h18v16H3zM3 9h18M3 14h18M10 9v11']
+  ['findings', 'Key findings', 'M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7Z'],
+  ['frameworks', 'Frameworks', 'M3 4h18v16H3zM3 9h18M3 14h18M10 9v11'],
+  ['impacts', 'Impacts & benefits', 'M12 20V8M12 16C5 16 3 13 3 7c7 0 9 3 9 9Zm0-4c0-7 3-9 9-9 0 7-3 9-9 9Z'],
+  ['sources', 'Sources', 'M3 6h18M3 12h18M3 18h18M8 4v4m8 2v4m-5 2v4'],
+  ['time', 'Over time', 'M3 18l6-7 4 3 8-10m-6 0h6v6'],
+  ['places', 'Places & rivers', 'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0ZM14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z'],
+  ['volumes', 'Extraction figures', 'M3 20h18M5 16V9h3v7M11 16V4h3v12m3 0v-5h3v5']
 ];
-const tables = [['impacts','Impact topics'],['framework','Drivers to management'],['compare','Themes by region'],['unep','UNEP action areas'],['rivers','Named rivers'],['timeline','Publication years'],['gaps','Country coverage']];
+// Addresses used by earlier versions of this page: the section each now lives in, and the figure to scroll to.
+const MOVED = {tables:['frameworks'], framework:['frameworks','lens-framework'], unep:['frameworks','lens-unep'],
+  benefits:['impacts','lens-benefits'], compare:['sources','lens-compare'], trends:['time','lens-mix'],
+  enforcement:['time','lens-enforcement'], timeline:['time'], rivers:['places','lens-rivers'], gaps:['places','lens-gaps']};
 const NEWS = {layer: WATCHED, category:'News'};
 const sources = {
   news: {name:'News', filter:NEWS},
@@ -103,11 +108,11 @@ function comparison(ctx, q) {
 function trends(ctx,q) {
   const durations = [['5','Five-year periods'],['3','Three-year periods']];
   const topics = ctx.themes.map(t=>[t,tagLabel(t)]);
-  const theme = valid(topics, q.theme || 'Construction & infrastructure demand');
+  const theme = valid(topics, q.theme || 'Enforcement & penalties');
   const span = valid(durations,q.span);
   const mix = countryMix(ctx.news, theme, ctx.last, +span);
   const {start, mid, last, totals, tagged, rates, fixed, rows, minimum} = mix;
-  const head = subTitle('How much does the country mix matter?',select('theme','News theme',topics,theme)+select('span','Period length',durations,span));
+  const head = subTitle('Is a change real, or a change in which countries are covered?',select('theme','News theme',topics,theme)+select('span','Period length',durations,span));
   if (!rows.length) return head + noData('No country has enough reports in both periods for this comparison.');
   const periods = [annualTitle(start,mid-1), annualTitle(mid,last)];
   const changes = [rates[1]-rates[0], fixed-rates[0]];
@@ -118,7 +123,7 @@ function trends(ctx,q) {
   const growing = count(rows,r=>r.rate[1]>r.rate[0]);
   const driver = mix.influence?.row;
   const sensitivity = driver ? `<div class="in-annotation"><strong>Without ${esc(driver.name)}, the observed change is ${delta(driver.without)} percentage points.</strong> This is the largest shift when we omit one country at a time. ${esc(driver.name)}’s share of coverage went from ${percent(100*driver.weight[0])} to ${percent(100*driver.weight[1])}. Within its news reports, the share carrying this tag went from ${percent(driver.rate[0])} to ${percent(driver.rate[1])}.</div>` : '';
-  return head + `<div class="in-split" id="lens-enforcement"><div class="in-plot">
+  return head + `<div class="in-split" id="lens-mix"><div class="in-plot">
     <div class="in-keyline"><b>${esc(theme)}</b><span class="in-context">Share of news reports</span></div>
     <div class="in-mix">${bars}${axis(high)}</div>
     <p class="in-caveat">The striped bar uses the later rates within each country and gives each country its earlier share of news coverage.</p>
@@ -235,66 +240,176 @@ function matrix(ctx, key) {
   return `<p class="in-caveat">Each column shows the share of its records tagged with a topic. Regional columns use country watches. The literature column covers all regions. Records can have multiple tags.</p>`+table(cols,rows,'Shares by world region','in-matrix');
 }
 
-function reference(ctx,q) {
-  const key = valid(tables,q.table);
-  const headings = {impacts:'Where do impact topics appear?',framework:'Which stages receive attention?',compare:'How do themes vary by region?',unep:'Which UNEP priorities appear in the archive?',rivers:'Which rivers appear most often?',timeline:'How has coverage changed?',gaps:'Where do the collections overlap?'};
-  const header = subTitle(headings[key],select('table','Reference table',tables,key));
-  let body;
-  if (key==='impacts') body = `<div id="lens-impacts">${matrix(ctx,key)}<p class="in-caveat">These are keyword matches in topics and titles. They can include risk, prevention and mitigation as well as damage.</p></div>`;
-  if (key==='framework') body = `<div id="lens-framework">${matrix(ctx,key)}<p class="in-caveat">The first four rows cover stages in the mining system. The last three describe impact domains. Tags follow the <a href="https://doi.org/10.1029/2024RG000868">Park et al. review</a>. Watch tags use keyword rules. Literature tags mix review coding, machine-assisted coding and keyword rules.</p></div>`;
-  if (key==='compare') body = matrix(ctx,key);
-  if (key==='unep') {
-    const rows=UNEP.map(u=>`<tr><th scope="row">${esc(u.label)}<small>${esc(u.quote)}</small></th>${[ctx.watch,ctx.literature].map((g,i)=>`<td>${numberLink({layer:i?RESEARCH:WATCHED,unep:u.n},tally(g,'unep',u.n),u.label)}</td>`).join('')}</tr>`).join('');
-    body=`<div id="lens-unep"><p class="in-caveat">The six headings and descriptions come from <a href="${esc(UNEP_REPORT.url)}">UNEP’s ${UNEP_REPORT.year} report</a>. Counts reflect keyword matches in archive records. They cannot establish policy performance.</p>${table(['Action area','Watch records','Literature'],rows,'UNEP topics','in-unep')}</div>`;
-  }
-  if (key==='gaps') {
-    const choices = [['','All countries'],['watch','Watch records only'],['literature','Literature only'],['both','Both collections']];
-    const mode = valid(choices,q.coverage);
-    const rows = unique(ctx.records.flatMap(r=>r.countries)).map(name=>{
-      const a=tally(ctx.watch,'countries',name),b=tally(ctx.literature,'countries',name);
-      return {name,a,b,kind:a&&b?'both':a?'watch':'literature'};
-    }).sort((x,y)=>y.a+y.b-x.a-x.b||byName(x,y));
-    const sub = rows.filter(r=>!mode||mode===r.kind);
-    const title = `<div class="in-subhead"><p>${fmt(count(rows,r=>r.kind==='both'))} countries have both kinds of records. ${fmt(count(rows,r=>r.kind==='watch'))} appear only in watches and ${fmt(count(rows,r=>r.kind==='literature'))} only in literature.</p>${select('coverage','Country coverage',choices,mode)}</div>`;
-    body=`<div id="lens-gaps">${title}${sub.length?table(['Country','Watch records','Literature'],sub.map(r=>`<tr><th scope="row">${esc(r.name)}</th><td>${numberLink({country:r.name,layer:WATCHED},r.a,r.name)}</td><td>${numberLink({country:r.name,layer:RESEARCH},r.b,r.name)}</td></tr>`).join(''),'Coverage by country'):noData('No countries in this group.')}</div>`;
-  }
-  if (key==='rivers') {
-    const rivers=new Map();
-    for(const r of ctx.watch) for(const v of unique(r.rivers)) {
-      if(!v||/coast|ocean|\bsea\b|marine|lake|gulf|bay\b|beach|island|not named|unspecified|various/i.test(v))continue;
-      if(!rivers.has(v)) rivers.set(v,[]);
-      rivers.get(v).push(r);
-    }
-    const rows=[...rivers].sort((a,b)=>b[1].length-a[1].length).slice(0,20).map(([name,records])=>{
-      const topics=ctx.themes.map(t=>[t,stats(records,t)]).sort((a,b)=>b[1]-a[1]).slice(0,2);
-      return `<tr><th scope="row">${esc(name)}<small>${esc(unique(records.flatMap(r=>r.countries)).join(', '))}</small></th><td>${archive({layer:WATCHED,river:name},fmt(records.length))}</td><td>${unique(records.map(year).filter(Boolean)).length}</td><td>${topics.map(([topic])=>esc(topic)).join(' · ')}</td></tr>`;
-    }).join('');
-    body=`<div id="lens-rivers"><p class="in-caveat">The 20 most frequently named rivers in watch records. The same record can name several rivers. Counts reflect reporting and collection effort.</p>${table(['River','Records','Publication years','Most frequent themes'],rows,'Named rivers')}</div>`;
-  }
-  if (key==='timeline') {
-    const topicOptions=ctx.themes.map(t=>[t,tagLabel(t)]), t=valid(topicOptions,q.theme||'Enforcement & penalties');
-    const rows = unique(ctx.records.map(year).filter(Boolean)).sort((a,b)=>b-a).map(y=>{
-      const f={from:y,to:y}, a=ctx.watch.filter(r=>year(r)===y), b=count(ctx.literature,r=>year(r)===y), hits=stats(a,t);
-      return `<tr><th scope="row">${y}</th><td>${numberLink({...f,layer:WATCHED},a.length,String(y))}</td><td>${numberLink({...f,layer:RESEARCH},b,String(y))}</td><td>${numberLink({...f,layer:WATCHED,theme:t},hits,t,percent(share(hits,a.length)))}</td></tr>`;
-    }).join('');
-    body=`<div class="in-subhead"><p>Publication years include the partial current year. Undated records are excluded.</p>${select('theme','Theme in watch records',topicOptions,t)}</div>${table(['Year','Watch records','Literature','Theme share in watches'],rows,'Records by year')}`;
-  }
-  return header + body;
+// Countries with many press and official records and almost no research in the literature collection.
+function researchLag(ctx, minimum = 30, most = 1) {
+  return unique(ctx.watch.flatMap(r => r.countries)).map(name => ({name, a:tally(ctx.watch,'countries',name), b:tally(ctx.literature,'countries',name)}))
+    .filter(r => r.a >= minimum && r.b <= most).sort((x,y) => y.a - x.a || byName(x,y));
 }
+
+// Six readings of the archive in plain words. Every number is computed from the records on the page,
+// and every sentence that depends on a direction is chosen from the data.
+function findings(ctx) {
+  const cards = [];
+  const add = (big, unit, title, text, caution, link, label) => cards.push(`<article class="in-finding">
+    <div class="in-big">${big}<small>${unit}</small></div><h3>${title}</h3><p>${text}</p>
+    <p class="in-caution"><b>Read with care.</b> ${caution}</p><a href="${esc(link)}">${label} →</a></article>`);
+  const pct = n => n.toFixed(n < 10 ? 1 : 0) + '%';
+  const to = (tab, q) => href('/insights/' + tab, q);
+
+  // 1. News and research describe different problems.
+  const pair = compareThemes(ctx.news, ctx.research, ctx.themes);
+  const press = pair.find(r => r.difference < 0), science = pair.find(r => r.difference > 0);
+  if (press && science) add(Math.abs(pair[0].difference).toFixed(0), 'percentage points apart', 'The press and the research describe different problems',
+    `<strong>${esc(press.name)}</strong> appears in ${pct(press.x)} of news reports and ${pct(press.y)} of studies. <strong>${esc(science.name)}</strong> appears in ${pct(science.y)} of studies and ${pct(science.x)} of news reports.`,
+    'Neither source is the whole picture. News follows events and arrests; studies follow what can be measured.', to('sources'), 'Compare the sources');
+
+  // 2. How much is extracted is the least documented part.
+  const amounts = count(ctx.literature, r => r.reported?.amount), extent = tally(ctx.watch,'stages','Extent'), mgmt = tally(ctx.watch,'stages','Management');
+  if (ctx.literature.length && ctx.watch.length) add(pct(share(extent,ctx.watch.length)), 'of press and official records', 'How much sand is taken is the least documented question',
+    `Only ${pct(share(extent,ctx.watch.length))} of press and official records deal with the extent of extraction, against ${pct(share(mgmt,ctx.watch.length))} that deal with management. ${fmt(amounts)} of ${fmt(ctx.literature.length)} studies (${pct(share(amounts,ctx.literature.length))}) record an extraction amount.`,
+    'The amounts that exist use different units, periods and methods, so they cannot be added into a total.', to('volumes'), 'See the extraction figures');
+
+  // 3. Ecological harm is the least reported kind of impact.
+  const kinds = ctx.domains.map(d => [d, share(tally(ctx.watch,'domains',d),ctx.watch.length), share(tally(ctx.literature,'domains',d),ctx.literature.length)]).sort((a,b) => a[1]-b[1]);
+  if (kinds.length > 1 && ctx.watch.length && ctx.literature.length) { const [low, ...rest] = kinds, high = rest.at(-1);
+    add(pct(low[1]), 'of press and official records', `${esc(low[0])} harm is the least visible in the press`,
+      `${esc(low[0])} impacts appear in ${pct(low[1])} of press and official records, against ${pct(high[1])} for ${esc(high[0].toLowerCase())} impacts. In the research literature, ${esc(low[0].toLowerCase())} impacts appear in ${pct(low[2])} of studies.`,
+      'A low share shows what gets reported, not how much harm occurs. Tags come from keywords in titles and topics.', to('frameworks'), 'See the stages and impacts'); }
+
+  // 4. Most places are reported once.
+  const last = ctx.last, first = last - 9, places = histories(ctx.news.filter(r => year(r) >= first && year(r) <= last), first, last);
+  if (places.length) { const once = count(places, p => p.years.size === 1), many = count(places, p => p.years.size >= 5);
+    add(pct(share(once,places.length)), 'of mapped places', 'Most places make the news once, and a few never leave it',
+      `Of ${fmt(places.length)} mapped places in news reports from ${first} to ${last}, ${fmt(once)} appear in a single year. ${fmt(many)} ${many === 1 ? 'place appears' : 'places appear'} in five or more years.`,
+      'A place that drops out of the news has not necessarily stopped being mined. It may only have stopped being covered.', to('places'), 'See the place histories'); }
+
+  // 5. The theme whose apparent trend depends most on which countries are covered.
+  const mixes = ctx.themes.map(t => { const m = countryMix(ctx.news, t, ctx.last); return m.rows.length ? {t, m, seen:m.rates[1]-m.rates[0], held:m.fixed-m.rates[0]} : null; })
+    .filter(Boolean).sort((a,b) => Math.abs(b.seen-b.held) - Math.abs(a.seen-a.held));
+  if (mixes.length) { const {t, m, seen, held} = mixes[0];
+    add(delta(seen) + ' → ' + delta(held), 'points, before and after the check', 'Some trends come from coverage, not from the rivers',
+      `The share of news reports on <strong>${esc(t.toLowerCase())}</strong> moved by ${delta(seen)} percentage points between ${m.start}–${m.mid-1} and ${m.mid}–${m.last}. When each country keeps its earlier share of the coverage, the change is ${delta(held)}.`,
+      'The archive grew country by country, so any change over time should be checked against the mix of countries before it is read as a change in mining.', to('time',{theme:t}), 'Test a theme yourself'); }
+
+  // 6. Where research lags behind the press record.
+  const lag = researchLag(ctx);
+  if (lag.length) add(fmt(lag.length), lag.length === 1 ? 'country' : 'countries', 'In many countries the press record has no research beside it',
+    `${fmt(lag.length)} ${lag.length === 1 ? 'country has' : 'countries have'} at least 30 press or official records and no more than one study in the literature collection. The largest are ${lag.slice(0,3).map(r => `${esc(r.name)} (${fmt(r.a)} records, ${r.b} ${r.b === 1 ? 'study' : 'studies'})`).join(', ')}.`,
+    'The literature collection is built from one published review and later additions, so a missing study can be a gap in the collection as well as in the science.', to('gaps'), 'See the countries');
+
+  return subTitle('What the archive shows, and how far to trust it') + `<p class="in-caveat">Six readings of ${fmt(ctx.records.length)} records. The numbers are recalculated whenever records are added. The archive counts what sources report, so each finding comes with its main limit.</p>
+    <div class="in-findings">${cards.join('')}</div>`;
+}
+
+function frameworkView(ctx) {
+  return `<p class="in-lede">Two published frameworks are used to read the archive: the drivers, extent, impacts and management sequence of the 2026 <a href="https://doi.org/10.1029/2024RG000868"><cite>Reviews of Geophysics</cite> review of river sand and gravel mining</a> by Park et al., and the six fronts for action of UNEP’s ${UNEP_REPORT.year} report <a href="${esc(UNEP_REPORT.url)}"><cite>${esc(UNEP_REPORT.title)}</cite></a>, which estimates that “around 50 billion tonnes of sand are extracted every year” (p. 2). Select any figure on these pages to open the records behind it.</p>` +
+    subTitle('Which stages of the mining system get attention?') + `<div id="lens-framework">${matrix(ctx,'framework')}<p class="in-caveat">The first four rows are stages of the mining system and the last three are kinds of impact, as defined in the review. Watch tags use keyword rules. Literature tags mix the review’s own coding, machine-assisted coding and keyword rules.</p></div>`;
+}
+
+// UNEP's six fronts, each with the report's opening line for it and the records that bear on it.
+function unepView(ctx) {
+  const cards = UNEP.map(u => {
+    const w = tally(ctx.watch,'unep',u.n), l = tally(ctx.literature,'unep',u.n);
+    return `<article class="in-card"><span class="in-num" aria-hidden="true">${u.n}</span><h3>${esc(u.label)}</h3><q>${esc(u.quote)}</q>
+      <p>${numberLink({layer:WATCHED,unep:u.n},w,u.label+' · watch records',fmt(w)+' watch records')} · ${numberLink({layer:RESEARCH,unep:u.n},l,u.label+' · studies',fmt(l)+' studies')}</p></article>`;
+  }).join('');
+  return subTitle(`Which of UNEP’s six fronts for action does the evidence bear on?`) + `<div id="lens-unep">
+    <p class="in-caveat">The ${UNEP_REPORT.year} report finds “two fundamental fault lines in global sand governance”, strategic recognition and biodiversity mainstreaming, which “give rise to five persistent gaps”; “Closing them requires coordinated action across six fronts” (pp. XIII–XIV). Each card quotes the report’s opening line for that front and counts the records whose topics or titles bear on it. This is a keyword index of relevant evidence. It does not assess whether any country acts on a front.</p>
+    <div class="in-cards">${cards}</div></div>`;
+}
+
+function impactsView(ctx) {
+  return subTitle('What is extraction reported to damage?') + `<div id="lens-impacts">${matrix(ctx,'impacts')}<p class="in-caveat">These are keyword matches in topics and titles. They can include risk, prevention and mitigation as well as damage, and they show what sources report, not how often damage occurs.</p></div>`;
+}
+
+function regionThemes(ctx) {
+  return subTitle('How do themes vary by region?') + `<div id="lens-compare">${matrix(ctx,'compare')}</div>`;
+}
+
+// Share of each year's watch records carrying a theme. Shares, not counts, so that years with more
+// collected records do not look busier for that reason alone.
+function themeYears(ctx) {
+  const themes = ['Illegal extraction','Enforcement & penalties','Livelihoods & community conflict','Violence & intimidation'];
+  const byYear = new Map();
+  for (const r of ctx.watch) { const y = year(r); if (y >= 2010) { if (!byYear.has(y)) byYear.set(y,[]); byYear.get(y).push(r); } }
+  const ys = [...byYear.keys()].filter(y => byYear.get(y).length >= 25).sort();
+  const head = subTitle('Illegal mining, enforcement and conflict, year by year');
+  if (!ys.length) return head + noData('No year has enough dated watch records.');
+  const charts = themes.map((t,i) => {
+    const pts = ys.map(y => { const list = byYear.get(y), n = stats(list,t); return {y, n, total:list.length, p:share(n,list.length)}; });
+    const top = Math.max(5, ...pts.map(d => d.p));
+    const all = count(ctx.watch, r => year(r) && has(r,'themes',t));
+    return `<figure class="in-trend"><figcaption>${archive({theme:t,layer:WATCHED},esc(t))}<span>${fmt(all)} watch records</span></figcaption>
+      <div class="in-bars" role="group" aria-label="${esc(t)}: share of each year’s watch records">${pts.map(d =>
+        archive({theme:t,layer:WATCHED,from:d.y,to:d.y},`<i class="m${i}" style="height:${(d.p/top*100).toFixed(1)}%"></i>`,`${d.y}: ${fmt(d.n)} of ${fmt(d.total)} watch records (${percent(d.p)})`)).join('')}</div>
+      <div class="in-bar-axis"><span>${ys[0]}</span><span>peak ${top.toFixed(0)}%</span><span>${ys.at(-1)}</span></div></figure>`;
+  }).join('');
+  return head + `<div id="lens-enforcement"><p class="in-caveat">Share of each year’s watch records that carry each theme, from ${ys[0]} (years with at least 25 dated records). Each chart is scaled to that theme’s peak year. Select a bar for that year’s records. The figure below tests whether such a change holds once the mix of countries is held constant.</p>
+    <div class="in-trends">${charts}</div></div>`;
+}
+
+// Rivers named in the most watch records. Seas, coasts and lakes are left out.
+function riversView(ctx) {
+  const rivers = new Map();
+  for (const r of ctx.watch) for (const v of unique(r.rivers)) {
+    if (!v || /coast|ocean|\bsea\b|marine|lake|gulf|bay\b|beach|island|not named|unspecified|various/i.test(v)) continue;
+    if (!rivers.has(v)) rivers.set(v,[]);
+    rivers.get(v).push(r);
+  }
+  const list = [...rivers].sort((a,b) => b[1].length - a[1].length || a[0].localeCompare(b[0])).slice(0,20);
+  const max = list[0]?.[1].length || 1;
+  const rows = list.map(([name,records]) => {
+    const topics = ctx.themes.map(t => [t,stats(records,t)]).sort((a,b) => b[1]-a[1]).slice(0,2).map(([t]) => tagLabel(t)).join(' · ');
+    const ys = records.map(year).filter(Boolean).sort();
+    const span = ys.length ? (ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`) : '';
+    return `<li><a href="${esc(href('/archive',{river:name,layer:WATCHED}))}"><span class="in-river">${esc(name)}<small>${esc(unique(records.flatMap(r => r.countries)).slice(0,3).join(', '))}</small></span>
+      <span class="in-meter"><i class="m1" style="width:${(Math.sqrt(records.length/max)*100).toFixed(1)}%"></i></span><b>${fmt(records.length)}</b>
+      <span class="in-river-meta">${esc(topics)}${span ? ' · ' + span : ''}</span></a></li>`;
+  }).join('');
+  return subTitle('Which rivers are named most often?') + `<div id="lens-rivers"><p class="in-caveat">The 20 rivers named in the most watch records, with the countries, the two leading themes and the years covered. Counts follow where records are collected and how much the press reports, so they are not a ranking of extraction. Bars use a square-root scale so that smaller rivers stay visible.</p>
+    <ol class="in-hot">${rows}</ol></div>`;
+}
+
+function coverageView(ctx,q) {
+  const choices = [['','All countries'],['watch','Watch records only'],['literature','Literature only'],['both','Both collections']];
+  const mode = valid(choices,q.coverage);
+  const rows = unique(ctx.records.flatMap(r => r.countries)).map(name => {
+    const a = tally(ctx.watch,'countries',name), b = tally(ctx.literature,'countries',name);
+    return {name,a,b,kind:a&&b?'both':a?'watch':'literature'};
+  }).sort((x,y) => y.a+y.b-x.a-x.b || byName(x,y));
+  const sub = rows.filter(r => !mode || mode === r.kind);
+  const chips = researchLag(ctx).slice(0,18).map(r => archive({country:r.name,layer:WATCHED},`${esc(r.name)} <b>${fmt(r.a)}</b>`,`${r.name}: ${fmt(r.a)} watch records, ${r.b} ${r.b === 1 ? 'study' : 'studies'}`)).join('');
+  const full = `<div class="in-subhead"><p>Every country named in the archive, with its records of each kind.</p>${select('coverage','Country coverage',choices,mode)}</div>` +
+    (sub.length ? table(['Country','Watch records','Literature'],sub.map(r => `<tr><th scope="row">${esc(r.name)}</th><td>${numberLink({country:r.name,layer:WATCHED},r.a,r.name)}</td><td>${numberLink({country:r.name,layer:RESEARCH},r.b,r.name)}</td></tr>`).join(''),'Coverage by country') : noData('No countries in this group.'));
+  return subTitle('Where does research lag behind the press record?') + `<div id="lens-gaps">
+    <p class="in-caveat">${fmt(count(rows,r => r.kind==='both'))} countries have both press or official records and research studies. ${fmt(count(rows,r => r.kind==='watch'))} appear only in watch records and ${fmt(count(rows,r => r.kind==='literature'))} only in the literature. ${chips ? 'The countries below have at least 30 watch records and no more than one study in the literature collection, with their number of watch records.' : ''}</p>
+    ${chips ? `<div class="in-chips">${chips}</div>` : ''}
+    ${more('See every country in both collections',full,!!q.coverage)}</div>`;
+}
+
+const SECTIONS = {
+  findings: [findings],
+  frameworks: [frameworkView, unepView],
+  impacts: [impactsView, benefitsView],
+  sources: [comparison, regionThemes],
+  time: [themeYears, trends],
+  places: [placeHistory, riversView, coverageView],
+  volumes: [volumes]
+};
 
 export function insightsPage(view,state,stages,domains,downloadMix) {
   const {anchor,params} = route();
-  const legacy = tables.some(([k])=>k===anchor);
-  const tab = legacy ? 'tables' : anchor==='enforcement'?'trends':valid(tabs,anchor);
+  const moved = MOVED[anchor];
+  const tab = moved ? moved[0] : valid(tabs,anchor);
   const i = tabs.findIndex(([key])=>key===tab), next = tabs[i+1];
-  let q = legacy ? {table:anchor} : anchor==='enforcement' ? {theme:'Enforcement & penalties'} : {...params};
+  let q = moved ? {} : {...params};
   delete q.record;
   const {records,archive: data,benefits,registry} = state;
   const ctx = {records, benefits, stages, domains, basins: registry.basins, last: Number(data.updated.slice(0,4))-1,
     watch: records.filter(r=>r.layer===WATCHED), literature:records.filter(r=>r.layer===RESEARCH),
     themes:unique(records.flatMap(facets)).sort()};
   for(const [key,s] of Object.entries(sources)) ctx[key] = filterRecords(records,s.filter);
-  const draw = {sources:comparison,trends,places:placeHistory,benefits:benefitsView,volumes,tables:reference}[tab];
+  const draw = (c,query) => SECTIONS[tab].map(f => `<section class="in-figure">${f(c,query)}</section>`).join('');
   const tabLink = key=>href('/insights/'+key);
   const nav = tabs.map(([key,label,path])=>`<a href="${tabLink(key)}"${tab===key?' aria-current="page"':''}>${symbol(path)}${label}</a>`).join('');
   view.innerHTML = `<section class="insights wrap">
@@ -304,15 +419,17 @@ export function insightsPage(view,state,stages,domains,downloadMix) {
     <nav class="in-nav" aria-label="Insights sections">${nav}</nav>
     <div class="in-mobile-nav">${select('section','Insights section',tabs.map(([v,label],j)=>[v,`0${j+1}   ${label}`]),tab)}</div>
     <section aria-label="${tabs[i][1]}" class="in-sheet"></section>
-    <footer class="in-foot"><p>Counts refer to archive records. Several sources can cover the same event.</p>${next?`<a href="${tabLink(next[0])}">Next · ${next[1]} →</a>`:`<a href="${tabLink('sources')}">Source comparison →</a>`}</footer>
+    <footer class="in-foot"><p>Counts refer to archive records. Several sources can cover the same event.</p>${next?`<a href="${tabLink(next[0])}">Next · ${next[1]} →</a>`:`<a href="${tabLink(tabs[0][0])}">${tabs[0][1]} →</a>`}</footer>
   </section>`;
   const root=view.querySelector('.insights'), sheet=root.querySelector('.in-sheet');
   const redraw=()=>{sheet.innerHTML=draw(ctx,q);};
   redraw();
+  // The page scrolls to the top after drawing, so move to the figure once that is done.
+  if (moved?.[1]) setTimeout(() => document.getElementById(moved[1])?.closest('.in-figure').scrollIntoView());
   function update(key, value, previous) {
     if(key==='section'){ location.hash=tabLink(value); return; }
     if(key==='download'){
-      const theme = valid(ctx.themes.map(t=>[t,t]),q.theme||'Construction & infrastructure demand');
+      const theme = valid(ctx.themes.map(t=>[t,t]),q.theme||'Enforcement & penalties');
       const d = countryMix(ctx.news,theme,ctx.last,q.span==='3'?3:5);
       const data=d.rows.flatMap(r=>r.samples.flatMap((g,i)=>g.map(x=>[r.name,x.gid,year(x),x.themes.includes(theme)?1:0,r.weight[i],x.url])));
       downloadMix([['Country','Record ID','Year',theme,'Period country weight','Source URL'],...data]);return;
@@ -321,7 +438,6 @@ export function insightsPage(view,state,stages,domains,downloadMix) {
     if(key==='all' && !value && ![...sheet.querySelectorAll('[data-set="topic"]')].slice(0,6).some(el=>el.dataset.value===q.topic))delete q.topic;
     if(key==='basin'){delete q.country;delete q.all;}
     if(key==='country')delete q.all;
-    if(key==='table')q={};
     if(value) q[key]=value; else delete q[key];
     const control = previous.tagName==='SELECT'? '[data-param="'+key+'"]' : '[data-set="'+key+'"]';
     const offset = previous.getBoundingClientRect().top;
