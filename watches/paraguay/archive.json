@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "paraguay",
  "records": [
   {
@@ -1887,6 +1887,101 @@
     "Los pobladores en bote, munidos de palas, extraen la arena sin ningún criterio técnico"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PRY-040",
+   "title": "Defienden canon que quiere cobrar ANNP",
+   "titleEn": "Port authority defends the fee it wants to charge sand extractors",
+   "publisher": "ABC Color",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-01-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 de enero de 2017 - 22:01",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [],
+   "location": "National; navigable rivers under the port authority",
+   "rivers": [
+    "Paraguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Royalties",
+    "Licensing",
+    "Port authority",
+    "Corruption allegations"
+   ],
+   "summary": "Paraguay's National Navigation and Ports Administration (ANNP) defended letters it sent to firms extracting sand from riverbeds, asking them to regularise and pay an annual fee set in a 2010 resolution, ABC Color reports. The ANNP's navigation manager told the paper the requirement rests on Law 1066/65, which charges the agency with keeping the Paraguay River navigable and licensing sand operations after a review that includes bathymetric studies. The letters set a fee of 100 minimum daily wages for up to 20.000 cubic metres, roughly G. 7.555.700. He said nothing had yet been collected because all sand firms were still in the licensing process, denied the sand companies' claim that the letters were a veiled bribe request, and said many operations break the rules.",
+   "hasLocalSummary": false,
+   "limitations": "Presents the port authority's position; the sand companies' bribery allegation is reported only in summary. A related ABC report on the letters is already held; this one adds the agency's response and the fee details. English headline and summary are machine-assisted translations.",
+   "url": "https://www.abc.com.py/edicion-impresa/economia/defienden-canon-que-quiere-cobrar-annp-1554881.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "pagar el canon establecido en una resolución que data de 2010",
+    "Dijo que por la Ley 1066/65, que creó la ANNP",
+    "hasta 20.000 metros cúbicos (se pagarán) 100 jornales mínimos diarios",
+    "Cien jornales mínimos diarios equivalen a alrededor de G. 7.555.700"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PRY-041",
+   "title": "Denuncian delitos medioambientales en Coronel Martínez",
+   "titleEn": "Environmental crimes reported in Coronel Martínez",
+   "publisher": "ABC Color",
+   "authors": "Carlos Ávalos",
+   "category": "News",
+   "date": "2023-05-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01 de mayo de 2023 - 15:53",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [
+    "Guairá"
+   ],
+   "location": "Compañía Monges Paso, Coronel Martínez district",
+   "rivers": [
+    "Tebicuarymí River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Deforestation",
+    "Community protest",
+    "Municipal permits",
+    "Sand company"
+   ],
+   "summary": "Residents of Monges Paso in Coronel Martínez, Guairá, protested against the felling of native trees on a communal field of about 2.500 hectares, which they say was being cleared to open a road and install a sand-extraction operation on the bank of the Tebicuarymí River, ABC Color reports. They blamed a Villarrica businessman, allegedly backed by the mayor, and said the clearing would harm their livestock and small-scale fishers; one resident said the mayor told him the operation was authorised. A municipal councillor said no request to install a sand company had come before the municipal board. The mayor did not answer the paper's calls or messages, and residents asked prosecutors to intervene.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations by residents and a councillor; the businessman and the mayor did not respond in the article. The businessman named in the source is not named here. The article calls the river both Tebicuarymí and Tebicuary. English headline and summary are machine-assisted translations.",
+   "url": "https://www.abc.com.py/nacionales/2023/05/01/denuncian-delitos-medioambientales-en-coronel-martinez/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "un campo comunal de aproximadamente 2.500 hectáreas ante la tala indiscriminada de árboles"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1962,6 +2057,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-7",
    "date": "2026-12-12",

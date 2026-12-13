@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "serbia",
  "records": [
   {
@@ -1427,6 +1427,112 @@
     "u dužini od 300 metara desno od obale reke Toplice vidljiva je sveža eksploatacija šljunka"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SRB-030",
+   "title": "Rasprava o \"peščanoj mafiji\" u Skupštini",
+   "titleEn": "Debate on the 'sand mafia' in the Serbian Assembly",
+   "publisher": "021.rs (from Politika and Beta)",
+   "authors": "Politika, Beta",
+   "category": "News",
+   "date": "2018-10-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11.10.2018. 21:59",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "National"
+   ],
+   "location": "Banks of the three Moravas, the Sava, the Danube and the Drina, Serbia",
+   "rivers": [
+    "Velika Morava",
+    "Zapadna Morava",
+    "Južna Morava",
+    "Sava",
+    "Danube",
+    "Drina"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Parliament",
+    "Organised crime",
+    "Riverbank erosion",
+    "Lost revenue",
+    "Inspection capacity"
+   ],
+   "summary": "The Novi Sad news portal, citing Politika and Beta, reports that during a debate on amending Serbia's environmental protection law, an opposition MP alleged that a 'sand mafia' linked to the construction industry extracts sand and gravel without control or fees along the unprotected left banks of the three Moravas and the banks of the Sava and Danube. She said this changes river courses, erodes banks and causes flooding and loss of fields, and that only four criminal complaints had been filed the previous year. Environment minister Goran Trivan called it a huge problem and said order must be imposed. The article adds that illegal digging also threatens drinking-water sources and flood embankments, and that there are too few water inspectors.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations are those of the MP; the article does not quantify the extraction. English headline and summary are machine-assisted translations.",
+   "url": "https://www.021.rs/info/srbija/199068/rasprava-o-pescanoj-mafiji-u-skupstini",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "prošle godine su podnete samo četiri krivične prijave"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "SRB-031",
+   "title": "PUT PREČI OD RIBA I PTICA: Udruženja protiv izvlačenja šljunka, zbog čišćenja korita Zapadne Morave uzvodno od Parmenca",
+   "titleEn": "Associations oppose gravel extraction from the Zapadna Morava above Parmenac for the Preljina–Požega motorway",
+   "publisher": "Večernje novosti",
+   "authors": "V. Ilić",
+   "category": "News",
+   "date": "2021-05-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22. 05. 2021. u 12:22",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Moravica"
+   ],
+   "location": "Zapadna Morava upstream of the Parmenac dam, near Čačak",
+   "rivers": [
+    "Zapadna Morava",
+    "Kamenica"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Motorway construction",
+    "Riverbed clearing",
+    "Permits",
+    "Fish spawning",
+    "Bird habitat",
+    "Flood protection"
+   ],
+   "summary": "Večernje novosti reports that gravel extraction and clearing of sediment began in the Zapadna Morava upstream of the Parmenac dam, with the material to be used for the Preljina–Požega motorway section. The Coalition against Corruption in the Environment said the work had no valid permit and served only the motorway, while the Bird Protection and Study Society warned that sediment supply is already cut off by two dams, so excessive extraction would permanently alter the riverbed during the fish spawning season and harm strictly protected birds using gravel bars. Residents of Prijevor, however, welcomed the clearing, saying sediment had narrowed the channel and caused flooding of their fields.",
+   "hasLocalSummary": false,
+   "limitations": "Relates to the same motorway extraction later halted by inspectors (reported separately); here the work had just begun. Claims are those of NGOs and residents quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.novosti.rs/srbija/vesti/999310/put-preci-riba-ptica-udruzenja-protiv-izvlacenja-sljunka-zbog-ciscenja-korita-zapadne-morave-uzvodno-parmenca",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "trajno zauzdana dvema branama, dotok sedimenta je zaustavljen"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -1599,9 +1705,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "021.rs (from Politika and Beta)",
+   "url": "https://www.021.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-6",
    "date": "2026-12-11",

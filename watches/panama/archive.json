@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "panama",
  "records": [
   {
@@ -1438,6 +1438,53 @@
     "se cobra 50 centavos por metro cúbico"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PAN-030",
+   "title": "MiAmbiente ordena mantener suspendidas las obras de proyecto turístico en Punta Chame",
+   "titleEn": "MiAmbiente orders works on a Punta Chame tourism project to stay suspended",
+   "publisher": "TVN Noticias",
+   "authors": "Redacción de TVN Noticias",
+   "category": "News",
+   "date": "2026-02-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20 de febrero 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Panamá Oeste"
+   ],
+   "location": "Punta Chame, corregimiento of Chame, Panamá Oeste (coastal sand spit)",
+   "rivers": [
+    "Punta Chame coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Stop-work order",
+    "Coastal sand",
+    "Tourism project",
+    "Enforcement"
+   ],
+   "summary": "Panama's Environment Ministry, through its Panamá Oeste office, reiterated a stop-work order on a tourism project at Punta Chame after a surprise inspection found trucks moving material, heavy machinery and workers on the site although the works were officially suspended. The inspection followed citizen alerts and social media videos, and involved the Chame municipality, the ministry's coasts and seas section, the environmental prosecutor, the National Aeronaval Service and judicial investigators. The original order was issued on 19 January as a preventive measure over alleged illegal sand extraction at Punta Chame. The ministry warned that defying it brings severe administrative sanctions and possible criminal proceedings.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations from Spanish. Follow-up to the January 2026 stop-work order already covered by a held ministry record; the sand extraction itself is described as alleged.",
+   "url": "https://www.tvn-2.com/nacionales/miambiente-ordena-mantener-suspendidas-obras-proyecto-turismo-punta-chame_1_2228451.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "la orden de paralización fue emitida el pasado 19 de enero"
+   ],
+   "siteType": "coast"
   }
  ],
  "sources": [
@@ -1523,6 +1570,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

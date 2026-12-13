@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "peru",
  "records": [
   {
@@ -2220,6 +2220,103 @@
     "Un grupo electrógeno, una chancadora y mas herramientas fueron incautadas"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-046",
+   "title": "Realizan operativos contra la minería ilegal a orillas del río Aguaytía",
+   "titleEn": "Operations against illegal mining on the banks of the Aguaytía River",
+   "publisher": "ProActivo",
+   "authors": "Redacción ProActivo (source: Inforegión)",
+   "category": "News",
+   "date": "2018-06-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21/06/2018",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Ucayali"
+   ],
+   "location": "Aguaytía, Padre Abad province; Sedruyo sector",
+   "rivers": [
+    "Aguaytía River"
+   ],
+   "materials": [
+    "Gravel (ripio)"
+   ],
+   "topics": [
+    "Police operation",
+    "Machinery seizure",
+    "Unlicensed extraction"
+   ],
+   "summary": "Police units from Tingo María and Huánuco, with Padre Abad municipal staff, carried out operations against unauthorised extraction of gravel (ripio) on the banks of the Aguaytía River in Ucayali, ProActivo reports from Inforegión. In the first, officers stopped two loaded dump trucks and a backhoe, and about 500 metres downstream five more empty dump trucks and a front loader; none of those intervened showed any document authorising the activity. In a second operation, in the Sedruyo sector, three dump trucks were stopped, one loaded with gravel, and a front loader was found hidden in scrub 200 metres away after the workers tried to flee. Vehicles and machinery were taken to municipal depots and the drivers and operators to the Aguaytía police station.",
+   "hasLocalSummary": false,
+   "limitations": "Police account relayed by a mining trade outlet; the article names drivers and operators, who are left out here, and no outcome of the case is given. English headline and summary are machine-assisted translations.",
+   "url": "https://proactivo.com.pe/realizan-operativos-contra-la-mineria-ilegal-a-orillas-del-rio-aguaytia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "intervino a orillas del rio Aguaytia a dos volquetes",
+    "A su vez a unos 500 metros rio abajo también se intervino a cinco volquetes",
+    "intervinieron a orillas del rio Aguaytia -sector Sedruyo a tres volquetes",
+    "A 200 metros del punto de intervención se encontró en medio de la maleza un cargador frontal",
+    "Segundo Operativo"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PER-047",
+   "title": "Inmovilizan maquinaria pesada valorizada en más de un millón de soles utilizada en minería ilegal en San Martín",
+   "titleEn": "Heavy machinery worth more than one million soles used in illegal mining seized in San Martín",
+   "publisher": "ProActivo",
+   "authors": "Redacción ProActivo",
+   "category": "News",
+   "date": "2023-08-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29/08/2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "San Martín"
+   ],
+   "location": "Yorongos road, Rioja province",
+   "rivers": [
+    "Tonchima River"
+   ],
+   "materials": [
+    "Gravel and stone aggregates (material de acarreo)"
+   ],
+   "topics": [
+    "Police operation",
+    "Machinery seizure",
+    "Non-metallic illegal mining"
+   ],
+   "summary": "Officers of the Peruvian National Police environment directorate in San Martín immobilised a tracked excavator extracting material de acarreo (river aggregates) inside the channel of the Tonchima River, on the Yorongos road in Rioja province, ProActivo reports. Two dump trucks loaded with stone aggregates were also stopped; their drivers had no document authorising the work. A man who said he owned the machinery, valued at S/1 801 400.00, and was responsible for the extraction was also intervened. The equipment was immobilised for the alleged offence of environmental contamination in the form of illegal non-metallic mining, and the environmental prosecutor in Moyobamba was informed.",
+   "hasLocalSummary": false,
+   "limitations": "Police account of an intervention; the outlet names the people stopped, who are left out here, and no charge or outcome is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://proactivo.com.pe/inmovilizan-maquinaria-pesada-valorizada-en-mas-de-un-millon-de-soles-utilizada-en-mineria-ilegal-en-san-martin/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "se intervino dos volquetes de placas de rodaje",
+    "valorizados en S/1 801 400.00 (un millón ochocientos un mil cuatrocientos soles)"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2415,6 +2512,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-7",
    "date": "2026-12-12",

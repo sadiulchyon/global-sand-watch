@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "united-kingdom",
  "records": [
   {
@@ -2282,6 +2282,109 @@
     "monitoring surveys and reports every 5 years"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "GBR-050",
+   "title": "Marine Works (Environmental Impact Assessment) Regulations 2007 (as amended), Regulation 22 - EIA Consent Decision: Marine aggregate extraction Area 392/393, known as Hilbre Swash",
+   "titleEn": "EIA consent decision: marine aggregate extraction Area 392/393, Hilbre Swash, Liverpool Bay",
+   "publisher": "Natural Resources Wales, Marine Licensing Team",
+   "authors": "Scott Leighton; Eleanor Smart",
+   "category": "Official",
+   "date": "2013-11-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 th November 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "uk-rivers"
+   ],
+   "counties": [
+    "Wales"
+   ],
+   "location": "Hilbre Swash, Area 392/393, Liverpool Bay, about 12 km north of Prestatyn off the Flintshire coast",
+   "rivers": [
+    "Liverpool Bay"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Marine licence",
+    "Environmental impact assessment",
+    "Coastal processes",
+    "Sandeel habitat",
+    "Licence conditions"
+   ],
+   "summary": "Natural Resources Wales set out its environmental impact assessment consent decision and licence conditions for continued marine aggregate dredging at Hilbre Swash in Liverpool Bay, about 12 km north of Prestatyn. Two operators, Lafarge Tarmac Marine and Norwest Sand & Ballast, have dredged there and in an adjacent area for over 50 years and applied for a new licence for the Welsh part of the area, reduced from about 28.76 km2 to 21.76 km2 (by over 24%), to extract up to 12 million tonnes of mainly sand over 15 years. The sand supplies wharves on Merseyside and in North Wales. The document reviews consultee concerns about coastal effects, sediment thickness and sandeel spawning habitat, and lists monitoring conditions such as a full multibeam bathymetric survey.",
+   "hasLocalSummary": false,
+   "limitations": "Regulatory document; the date is that of the sign-off page. Figures are the applicants' as reported by the regulator.",
+   "url": "https://cdn.cyfoethnaturiol.cymru/3217/eia-consent-decision-hilbre-swash.pdf?rmode=pad",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "approximately 12km north of Prestatyn on the north Wales coast",
+    "for over 50 years but to continue dredging at Area 392/393",
+    "the new application area is to be reduced by over 24% to approximately 21.76 km2",
+    "to extract up to 12 million tonnes of aggregate (mainly sand) over 15 years",
+    "The existing licence area covers an area of approximately 28.76 km2"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "GBR-051",
+   "title": "Marine Works (Environmental Impact Assessment) Regulations 2007 (as amended), Regulation 22 - EIA Consent Decision: Marine Aggregate Extraction in Area 526 – Culver Extension",
+   "titleEn": "EIA consent decision: marine aggregate extraction in Area 526, Culver Extension, Severn Estuary",
+   "publisher": "Natural Resources Wales, Permitting Service",
+   "authors": "Jasmine Sharp; Eleanor Ellick",
+   "category": "Official",
+   "date": "2017-10-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date: 31 October 2017",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "uk-rivers"
+   ],
+   "counties": [
+    "Wales"
+   ],
+   "location": "Area 526 (Culver Extension), Severn Estuary / Inner Bristol Channel",
+   "rivers": [
+    "Severn Estuary",
+    "Bristol Channel"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Marine licence",
+    "Environmental impact assessment",
+    "Tonnage cap",
+    "Cross-border licensing",
+    "Policy compliance"
+   ],
+   "summary": "Natural Resources Wales granted environmental impact assessment consent to Hanson Aggregates Marine, Cemex UK Marine and Tarmac Marine for marine aggregate dredging at Area 526, the Culver Extension in the Severn Estuary, which straddles Welsh and English waters. The project proposed trailer suction hopper dredging of 30 million tonnes over 15 years, at most 2 million tonnes a year. The regulator noted that this exceeds the interim Welsh policy cap of 800,000 tonnes a year for the Severn Estuary and Inner Bristol Channel, of which 750,000 tonnes was already allocated to other projects, and said any Welsh marine licence must carry a restricted tonnage. It concluded that impacts had been adequately assessed and mitigation could be secured.",
+   "hasLocalSummary": false,
+   "limitations": "Covers the EIA consent; the licence itself and the later variation are separate documents. Date is the approval sign-off date.",
+   "url": "https://naturalresources.wales/media/683117/eia-consent-decision-mmml1670-area-526.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Total extraction of 30 million tonnes over 15 years; maximum of 2 million tonnes per year",
+    "in excess of the tonnage cap for the total aggregate removal from the Severn Estuary",
+    "(800,000 tonnes per annum). At the present time, 750,000 of this 800,000 tonnes is allocated"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -2504,9 +2607,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Natural Resources Wales, Permitting Service",
+   "url": "https://naturalresources.wales/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-5",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-4",
    "date": "2026-12-11",

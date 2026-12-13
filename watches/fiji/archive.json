@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "fiji",
  "records": [
   {
@@ -1452,6 +1452,100 @@
     "An average of 60 licenses have been given for river gravel extraction and gravel on land extraction."
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "FJI-032",
+   "title": "Review Report – Performance Audit on Licensing and Monitoring of River Gravel and Sand Extractions (Daily Hansard, 30 March 2023)",
+   "titleEn": "Parliament debates review report on the performance audit of river gravel and sand extraction licensing and monitoring",
+   "publisher": "Parliament of the Republic of Fiji",
+   "authors": "Parliament of the Republic of Fiji (Hansard)",
+   "category": "Official",
+   "date": "2023-03-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: THURSDAY, 30TH MARCH, 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Fiji"
+   ],
+   "basins": [
+    "fj-rivers"
+   ],
+   "counties": [],
+   "location": "Fiji (national)",
+   "rivers": [],
+   "materials": [
+    "River gravel",
+    "River sand"
+   ],
+   "topics": [
+    "Audit",
+    "Licensing",
+    "Monitoring",
+    "Illegal extraction",
+    "Legal gaps"
+   ],
+   "summary": "Fiji's Parliament debated the Public Accounts Committee's review of the Auditor-General's performance audit on licensing and monitoring of river gravel and sand extraction. Moving the motion, the committee chair said the audit found no centralised database of potential extraction sites, with all rivers assumed to hold gravel, and strong evidence of significant negative social and environmental impacts amid rising regulated and unregulated extraction, driven by domestic demand and exports to neighbours such as Kiribati. Because gravel and sand are not minerals under the Mining Act 1965, extraction is governed by the State Lands Act 1945 and Rivers and Streams Act 1880, which lack a prosecution clause for unlicensed extractors. The ministry did not verify operators' self-reported tallies or follow up monthly returns, citing limited staff.",
+   "hasLocalSummary": false,
+   "limitations": "Parliamentary debate summarising an audit; the audit report itself is not quoted directly here, and figures on extraction volumes or numbers of illegal operators are not given in this passage.",
+   "url": "https://www.parliament.gov.fj/wp-content/uploads/2023/04/Daily-Hansard-Thursday-30th-March-2023.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "gravel and sand are absent from the definition of minerals under Fiji’s Mining Act 1965",
+    "the extraction of gravel and sand from rivers is regulated through the State Lands Act 1945 and the Rivers and Streams Act 1880",
+    "there were three major findings by the OAG"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "FJI-033",
+   "title": "Weak laws fail to deter | Minister calls for stronger penalties",
+   "titleEn": "Weak laws fail to deter | Minister calls for stronger penalties",
+   "publisher": "The Fiji Times",
+   "authors": "Nacanieli Tuilevuka",
+   "category": "News",
+   "date": "2026-03-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: March 7, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Fiji"
+   ],
+   "basins": [
+    "fj-rivers"
+   ],
+   "counties": [
+    "Cakaudrove"
+   ],
+   "location": "Fiji (national; remarks made at Natewa, Cakaudrove)",
+   "rivers": [],
+   "materials": [
+    "River sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Penalties",
+    "Illegal extraction",
+    "Mineral law reform",
+    "Enforcement"
+   ],
+   "summary": "Fiji's Mineral Resources Minister Filimoni Vosarogo said illegal extraction of river sand and gravel remains widespread because penalties under existing laws are too weak, The Fiji Times reports. Speaking to media at Natewa in Cakaudrove, he said people caught illegally extracting river materials can be fined as little as $100, which he called ineffective and outdated, a slap on the wrist that leaves the activity profitable. He acknowledged that the current framework lacks strong enforcement provisions. A new mineral law being drafted would bring underground and surface extraction under one framework, strengthen enforcement powers and introduce more substantial penalties, while balancing the interests of government, industry and landowners.",
+   "hasLocalSummary": false,
+   "limitations": "Ministerial remarks; no data on the scale of illegal extraction or on specific rivers are given, and the draft law's penalties are not specified.",
+   "url": "https://www.fijitimes.com.fj/weak-laws-fail-to-deter-minister-calls-for-stronger-penalties/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "can face fines as low as $100",
+    "would address both underground and surface extraction under one comprehensive legal framework"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1524,9 +1618,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Parliament of the Republic of Fiji",
+   "url": "https://www.parliament.gov.fj/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-5",
    "date": "2026-12-11",

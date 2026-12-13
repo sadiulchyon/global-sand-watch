@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "ecuador",
  "records": [
   {
@@ -1436,6 +1436,54 @@
     "espacio comprendido por 100 metros entre el límite de las áreas extractivas"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ECU-029",
+   "title": "Reforma a Ordenanza de áridos y pétreos",
+   "titleEn": "Reform of the ordinance on aggregates and stone materials",
+   "publisher": "El Heraldo (Ambato)",
+   "authors": "El Heraldo",
+   "category": "News",
+   "date": "2026-06-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 junio, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Tungurahua"
+   ],
+   "location": "Ambato canton, Tungurahua",
+   "rivers": [],
+   "materials": [
+    "Aggregates",
+    "Stone materials"
+   ],
+   "topics": [
+    "Municipal regulation",
+    "Fees",
+    "Small-scale mining"
+   ],
+   "summary": "Ambato's council committees on environment and planning have finished a reform of the canton's ordinance on aggregates and stone materials (áridos y pétreos), ready for second and final debate in the municipal council, El Heraldo reports. The reform lowers the fees paid by extractors, who had complained they were too high: some charges fall from 8 unified basic salaries to 4, and others from 4 to 2, the deputy mayor said. He said mining in Ambato and the province is small-scale and mainly in the beds of rivers and ravines, with concessions of no more than 20 hectares, below medium-scale mining, and that it deserves special treatment. Concession size and duration depend on the area and estimated cubic metres.",
+   "hasLocalSummary": false,
+   "limitations": "Short local report on a draft reform; no rivers are named and the final adopted text is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.elheraldo.com.ec/reforma-a-ordenanza-de-aridos-y-petreos/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "si antes se hablaba en algunos temas de 8 salarios b á sicos unificados (SBU) se trató para que se queden en 4 SBU",
+    "Hay otras tasas que estaban en 4 SBU pasando a 2 SBU",
+    "Las extensiones de las concesiones mineras no pasan de las 20 hectáreas",
+    "para ser tratada en segundo debate en el pleno del Concejo Cantonal"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1608,9 +1656,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Heraldo (Ambato)",
+   "url": "https://www.elheraldo.com.ec/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-5",
    "date": "2026-12-12",

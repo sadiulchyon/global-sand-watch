@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "watch": "kenya",
   "records": [
     {
@@ -9421,6 +9421,56 @@
         "a fund that returns 5% of revenue from licenses and fines to host communities"
       ],
       "siteType": "river"
+    },
+    {
+      "id": "KSW-198",
+      "title": "Vihiga drafts policy to curb sand harvesting and quarrying menace",
+      "titleEn": "Vihiga drafts policy to curb sand harvesting and quarrying menace",
+      "publisher": "The Star (Kenya)",
+      "authors": "Hilton Otenyo",
+      "category": "News",
+      "date": "2025-10-02",
+      "dateKind": "Published",
+      "dateEvidence": "Source page: 2 October 2025",
+      "studyPeriod": "Not specified",
+      "language": "English",
+      "countries": [
+        "Kenya"
+      ],
+      "basins": [
+        "ke-lake-victoria"
+      ],
+      "counties": [
+        "Vihiga"
+      ],
+      "location": "Vihiga County, including sand harvesting on River Lunyerere and Kijutu area",
+      "rivers": [
+        "River Lunyerere"
+      ],
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "County policy",
+        "Regulation",
+        "Livelihoods",
+        "Farmland loss",
+        "Flood risk"
+      ],
+      "summary": "Vihiga County finalised a policy framework to regulate sand harvesting and quarrying, presented at a validation forum, amid concerns that unregulated extraction had degraded land, cut farm productivity and put rivers at risk of drying up or flooding. The county executive for environment said it would bring extraction guidelines, mandatory site rehabilitation and protection of sensitive ecosystems. The county has more than 100 sand mining sites run by small-scale miners and companies, often along rivers despite repeated bans. A harvester who has worked for a decade at River Lunyerere said a lorry of sand earns between Sh6,000 and Sh12,000, most of it spent on labour and logistics, while a resident warned that scooping riverbeds could alter water flow and cause flooding.",
+      "hasLocalSummary": false,
+      "limitations": "Policy at validation stage; adoption and enforcement are not reported. Follows earlier coverage of the county's plan to regulate the sector.",
+      "url": "https://www.the-star.co.ke/counties/nyanza/2025-10-02-vihiga-drafts-sand-harvesting-policy-to-protect-environment",
+      "doi": "",
+      "review": "Accepted",
+      "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+      "collectedAt": "2026-12-13",
+      "figureQuotes": [
+        "The county is home to more than 100 sand mining sites",
+        "who has worked for a decade at River Lunyerere",
+        "A lorry earns a harvester between Sh6,000 and Sh12,000"
+      ],
+      "siteType": "river"
     }
   ],
   "sources": [
@@ -9996,6 +10046,13 @@
     }
   ],
   "runs": [
+    {
+      "id": "seed-2026-12-13-7",
+      "date": "2026-12-13",
+      "kind": "Seed collection",
+      "added": 1,
+      "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+    },
     {
       "id": "seed-2026-12-10-6",
       "date": "2026-12-10",

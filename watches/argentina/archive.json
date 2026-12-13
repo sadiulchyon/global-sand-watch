@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "argentina",
  "records": [
   {
@@ -1796,6 +1796,101 @@
     "clausuró hoy siete canteras secas por cometer infracciones al Código de Aguas"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "ARG-038",
+   "title": "Vecinos de Sauce Viejo denuncian falta de control de los barcos areneros",
+   "titleEn": "Sauce Viejo residents denounce lack of control over sand barges",
+   "publisher": "El Litoral (Santa Fe)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-06-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2022-06-23T03:27:49-03:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Santa Fe"
+   ],
+   "location": "Sauce Viejo, La Capital department",
+   "rivers": [
+    "Coronda River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Bank erosion",
+    "Community complaints",
+    "Wetlands",
+    "Regulation"
+   ],
+   "summary": "Residents of Sauce Viejo, Santa Fe, asked local authorities to regulate the sand barges that extract material along the Coronda River, El Litoral reports. A resident told the paper that the banks had been undermined for decades by incessant aggregate extraction, carried out seven days a week and, according to neighbours, also at night, causing bank collapses that bring the bluffs ever closer to riverside cabins and homes. She said the activity also endangers boats, harms fishers and alters the flora and fauna of the wetlands bordering the river, and recalled a major collapse under riverside cabins on 9 September 2021. Homes now perched over the river were not built there, she said, but were left there by erosion.",
+   "hasLocalSummary": false,
+   "limitations": "Based on residents' statements; the barge operators and authorities are not quoted, and no technical study links the collapses to extraction. The date is taken from the page's publication metadata. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ellitoral.com/area-metropolitana/sauce-viejo-video-falta-control-barcos-areneros_0_OfoNM16ArZ.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "los 7 días de la semana, y podríamos decir que también las 24 horas del día",
+    "Ocurrió el 9 de septiembre de 2021 y se trató de un derrumbe importante"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ARG-039",
+   "title": "Denuncian saqueo del río Tipas en San Pedro de Colalao: el cauce ya amenaza viviendas (video)",
+   "titleEn": "Residents denounce plundering of the Tipas River in San Pedro de Colalao: the channel now threatens homes",
+   "publisher": "Contexto Tucumán",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-01-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Miércoles 28 de Enero de 2026, 14:37",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Tucumán"
+   ],
+   "location": "San Pedro de Colalao, Trancas department",
+   "rivers": [
+    "Tipas River"
+   ],
+   "materials": [
+    "Gravel (ripio)"
+   ],
+   "topics": [
+    "Community complaints",
+    "Channel change",
+    "Flood risk",
+    "Municipal extraction"
+   ],
+   "summary": "Residents of San Pedro de Colalao, Tucumán, sent Contexto video of trucks and workers removing gravel from the bed of the Tipas River and said the river had been 'plundered' for more than a year without visible controls. They argue the extraction has altered the river's course and weakened its banks, so that recent floods hit harder, carried away trees and now reach houses, and they asked communal, provincial and environmental authorities to check whether permits exist. In a response added to the article, the communal commissioner said the vehicles belong to the commune, that the gravel is used to repair local streets, and that removing accumulated sediment from mountain rivers reduces flood risk and is supervised by geologists from the provincial Mining Directorate.",
+   "hasLocalSummary": false,
+   "limitations": "Residents' allegations based on a video and messages to the outlet; the commune disputes that the extraction is harmful. No technical study is cited. English headline and summary are machine-assisted translations.",
+   "url": "https://www.contextotucuman.com/nota/372526/denuncian-saqueo-del-rio-tipas-en-san-pedro-de-colalao-el-cauce-ya-amenaza-viviendas-video.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Hace más de un año saquean el río. Por eso pierde el cauce"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2088,9 +2183,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Litoral (Santa Fe)",
+   "url": "https://www.ellitoral.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-5",
    "date": "2026-12-12",

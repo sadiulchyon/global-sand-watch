@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-13",
  "watch": "czechia",
  "records": [
   {
@@ -3144,6 +3144,165 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "land pit"
+  },
+  {
+   "id": "CZE-074",
+   "title": "Jaroměř se obává těžby štěrkopísku u přírodní rezervace",
+   "titleEn": "Jaroměř fears sand and gravel extraction beside a nature reserve",
+   "publisher": "ČT24 (Czech Television)",
+   "authors": "jol",
+   "category": "News",
+   "date": "2025-04-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3. 4. 2025",
+   "studyPeriod": "Not specified",
+   "language": "Czech",
+   "countries": [
+    "Czechia"
+   ],
+   "basins": [
+    "cz-rivers"
+   ],
+   "counties": [
+    "Hradec Králové"
+   ],
+   "location": "Starý Ples, Jaroměř, Náchod district",
+   "rivers": [
+    "Stará Metuje"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Proposed extraction",
+    "Drinking water source",
+    "Natura 2000",
+    "Motorway construction",
+    "Zoning"
+   ],
+   "summary": "Czech Television reports that residents of Jaroměř are alarmed by a company's plan to extract sand and gravel at Starý Ples, next to a nature reserve and a drinking-water source for Jaroměř and Hradec Králové. Residents found traces of night-time test drilling at eight places on meadows. The company bought 46 hectares of farmland for 17,2 million crowns (as written in the source) in an area by the Stará Metuje river, a specially protected natural monument and Natura 2000 site, near a bird reserve. The landowner said extraction is being considered and linked to construction of the Jaroměř–Trutnov motorway section, but no decision had been made. The mayor said extraction would require a change to the zoning plan, which the council does not intend.",
+   "hasLocalSummary": false,
+   "limitations": "The extraction is only under consideration; no permit application is reported. Positions of residents, the company owner and the mayor are as quoted by ČT24. English headline and summary are machine-assisted translations.",
+   "url": "https://ct24.ceskatelevize.cz/clanek/regiony/jaromer-se-obava-tezby-sterkopisku-u-prirodni-rezervace-359669",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Stopy po soupravě lidé objevili na loukách u Starého Plesu na osmi místech",
+    "Firma za 17,2 milionu korun koupila 46 hektarů",
+    "evropsky významné lokality Natura 2000, u ptačí rezervace"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "CZE-075",
+   "title": "Obyvatelé Tovačova budou v referendu hlasovat o rozšíření těžby štěrkopísku",
+   "titleEn": "Tovačov residents to vote in a referendum on expanding sand and gravel extraction",
+   "publisher": "Seznam Zprávy (ČTK)",
+   "authors": "ČTK",
+   "category": "News",
+   "date": "2021-09-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20. 9. 2021 19:31",
+   "studyPeriod": "Not specified",
+   "language": "Czech",
+   "countries": [
+    "Czechia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Olomouc"
+   ],
+   "location": "Tovačov, Přerov district; Tovačov lakes including Annínské jezero",
+   "rivers": [
+    "Tovačov lakes"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Referendum",
+    "Extraction lake expansion",
+    "Groundwater",
+    "Building stability",
+    "Local revenue",
+    "Jobs"
+   ],
+   "summary": "Seznam Zprávy, citing the ČTK agency, reports that residents of Tovačov will vote in a local referendum on expanding sand and gravel extraction onto town-owned land. The company Českomoravský štěrk wants to create another extraction lake on 61 hectares, saying the deposit holds coarse aggregate for the next 15 to 20 years as the current site nears exhaustion. Some residents fear that deep flooded pits on two sides of the town affect groundwater levels and the stability of buildings. The company says the town would gain 30 million crowns over 20 years and that more than 40 jobs would be kept. Extraction at Tovačov began in 1951, creating the Tovačov lakes on former fields.",
+   "hasLocalSummary": false,
+   "limitations": "The article does not name the Morava river; the extraction is wet pit mining forming lakes in the Morava floodplain. The referendum result is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.seznamzpravy.cz/clanek/obyvatele-tovacova-budou-v-referendu-hlasovat-o-rozsireni-tezby-sterkopisku-175049",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Další těžební jezero chce na 61 hektarech u Tovačova vybudovat",
+    "hrubého kameniva na příštích 15 až 20 let",
+    "obec získá za 20 let na nájmu, daních a poplatcích 30 milionů korun navíc",
+    "zachování více než 40 pracovních míst",
+    "První pískovna vznikla v Tovačově na Přerovsku v roce 1951"
+   ],
+   "siteType": "lake"
+  },
+  {
+   "id": "CZE-076",
+   "title": "Na jihu Prahy vzniknou doly na štěrkopísek, veřejnost se bouří",
+   "titleEn": "Sand and gravel mines to open in south Prague at the Berounka–Vltava confluence; public objects",
+   "publisher": "ČT24 (Czech Television)",
+   "authors": "ČT24",
+   "category": "News",
+   "date": "2010-09-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18. 9. 2010",
+   "studyPeriod": "Not specified",
+   "language": "Czech",
+   "countries": [
+    "Czechia"
+   ],
+   "basins": [
+    "cz-rivers"
+   ],
+   "counties": [
+    "Prague"
+   ],
+   "location": "Confluence of the Berounka and Vltava, south Prague, near the Prague ring road",
+   "rivers": [
+    "Berounka",
+    "Vltava"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "New mine",
+    "Floodplain soils",
+    "Groundwater",
+    "Recreational lakes",
+    "Public opposition"
+   ],
+   "summary": "Czech Television reports that a large sand and gravel mine is due to open in south Prague at the confluence of the Berounka and Vltava, where huge deposits lie beneath the floodplain. The mining office said the first of four or five stages was being permitted; extraction will cover 59 hectares for at least six years, followed by three years of reclamation, with three more mines planned and four recreational lakes to be finished in about 25 years. An ecologist objected that all floodplain soil must be removed, a hydrogeologist warned of a significant negative effect on groundwater, and opponents said water from the polluted Berounka would make the lakes unfit for swimming. City officials disputed that the project harms residents.",
+   "hasLocalSummary": false,
+   "limitations": "An early report before permitting was complete; later developments are not covered. English headline and summary are machine-assisted translations.",
+   "url": "https://ct24.ceskatelevize.cz/clanek/domaci/na-jihu-prahy-vzniknou-doly-na-sterkopisek-verejnost-se-bouri-213817",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Těžit se bude na 59 hektarech",
+    "dobývat v prvním dole nejméně šest let. Další tři roky má pak trvat rekultivace",
+    "Je to jedna ze čtyř nebo pěti etap",
+    "V plánu jsou v budoucnu ještě další tři doly",
+    "Všechna čtyři jezera tu mají být hotová zhruba za 25 let"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -3196,9 +3355,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "ČT24 (Czech Television)",
+   "url": "https://ct24.ceskatelevize.cz/",
+   "kind": "News",
+   "languages": [
+    "Czech"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Seznam Zprávy (ČTK)",
+   "url": "https://www.seznamzpravy.cz/",
+   "kind": "News",
+   "languages": [
+    "Czech"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-2",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-1",
    "date": "2026-12-08",

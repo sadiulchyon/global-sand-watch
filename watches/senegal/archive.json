@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "senegal",
  "records": [
   {
@@ -2149,6 +2149,52 @@
     "Elles datent des années 1960 et elles ont été plantées de Yoff à Saint-Louis"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SEN-046",
+   "title": "Erosion côtière : extraction frauduleuse de sable marin, inaction locale de protection des plages et propositions",
+   "titleEn": "Coastal erosion: fraudulent extraction of sea sand, local inaction to protect beaches, and proposals",
+   "publisher": "Le Quotidien",
+   "authors": "Not stated",
+   "category": "Opinion",
+   "date": "2026-06-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 juin 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Bargny commune, Rufisque department",
+   "rivers": [
+    "Bargny beaches"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand extraction",
+    "Coastal erosion",
+    "Illegal extraction",
+    "Policy proposals",
+    "Local governance"
+   ],
+   "summary": "An opinion piece in Le Quotidien argues that fraudulent extraction of sea sand from the beaches of Bargny, in Rufisque department of the Dakar region, is still going on and is worsening coastal erosion and shoreline retreat. The author proposes depots selling non-marine sand, asks residents not to buy sea sand from cart drivers and other illicit suppliers, calls for support to the security forces, and suggests raising Bargny's administrative status so it can fight sea advance. The piece contrasts Bargny with nearby Rufisque, where, it says, builders buy non-marine sand from hardware stores and depots, and it criticises local inaction on beach protection, recommending coastal vegetation and awareness campaigns.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion piece; the claim that fraudulent beach sand extraction continues at Bargny is the author's, without figures, dates of incidents or official sources. English headline and summary are machine-assisted translations.",
+   "url": "https://lequotidien.sn/erosion-cotiere-extraction-frauduleuse-de-sable-marin-inaction-locale-de-protection-des-plages-et-propositions/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2361,9 +2407,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Le Quotidien",
+   "url": "https://lequotidien.sn/",
+   "kind": "Opinion",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-7",
    "date": "2026-12-12",

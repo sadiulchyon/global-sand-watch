@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "uruguay",
  "records": [
   {
@@ -804,6 +804,110 @@
     "remitida por la exintendente Susana Hernández el pasado 7 de julio"
    ],
    "siteType": "lake"
+  },
+  {
+   "id": "URY-017",
+   "title": "El astillero se usa como “anexo” al depósito de arena y pedregullo",
+   "titleEn": "Shipyard used as an 'annex' to the sand and gravel depot",
+   "publisher": "El Telégrafo (Paysandú)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-03-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: marzo 5, 2020 - 12:03 am",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Paysandú"
+   ],
+   "location": "Paysandú; extraction zones at Paso San Francisco and Canal de Casablanca",
+   "rivers": [
+    "Uruguay River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Dredging",
+    "Environmental authorisation",
+    "Extraction volumes",
+    "Construction supply"
+   ],
+   "summary": "Part of the river Uruguay shipyard in Paysandú is being used to stockpile sand for the dredging firm Indre S.A., El Telégrafo reports; a company representative said it had stepped up extraction to build stock before taking a sand vessel out for maintenance, after running out of material the previous summer. The paper says the national environment directorate authorised Indre to extract up to 116.000 tonnes of sand and gravel a year for three years by suction dredging in three zones at Paso San Francisco and the Casablanca channel, at least 300 metres from the shore, for the local market. Reported extraction was 54.588 tonnes of sand and 5.346 of gravel in 2016, 30.534 and 10.044 in 2017, and 31.966 and 9.720 in 2018.",
+   "hasLocalSummary": false,
+   "limitations": "Local newspaper drawing on the company's representative and its environmental report; no independent monitoring data. English headline and summary are machine-assisted translations.",
+   "url": "https://www.eltelegrafo.com/2020/03/el-astillero-se-usa-como-anexo-al-deposito-de-arena-y-pedregullo/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Indre fue autorizada por la Dirección Nacional de Medio Ambiente (Dinama) para la extracción de hasta 116.000 toneladas anuales de áridos",
+    "extraídas mediante succión (dragado) a no menos de 300 metros de la costa",
+    "en 2016 fueron 5.346 toneladas de pedregullo y 54.588 toneladas de arena",
+    "en 2017 se extrajeron 10.044 toneladas de pedregullo y 30.534 de arena",
+    "mientras que en 2018 fueron 9.720 y 31.966 respectivamente",
+    "hay tres zonas de extracción",
+    "durante un período de tres años"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "URY-018",
+   "title": "Intendencia de Río Negro informó que no considera viable proyecto de extracción al norte de San Javier",
+   "titleEn": "Río Negro departmental government reports it does not consider an extraction project north of San Javier viable",
+   "publisher": "El Telégrafo (Paysandú)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-12-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: diciembre 30, 2022 - 12:03 am",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Río Negro"
+   ],
+   "location": "Four Colonisation Institute plots north of San Javier",
+   "rivers": [
+    "Uruguay River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel (canto rodado)"
+   ],
+   "topics": [
+    "Environmental assessment",
+    "Coastal protection strip",
+    "Heritage",
+    "Project opposition"
+   ],
+   "summary": "The environment directorate of Uruguay's Río Negro department told El Telégrafo it had reported against a company's plan to extract sand and rounded gravel on four plots owned by the National Colonisation Institute north of San Javier. Its director said the company's environmental report was thin and ignored key elements: a boundary marker placed by the firm stood 50 metres from the bank of the river Uruguay, inside the 250-metre coastal protection strip set by law and the 150-metre public-use strip. He added that the area holds biodiversity and sites marked for anthropological study, despite the project's claim that heritage impacts were insignificant. The firm had also applied to the national mining and environment authorities.",
+   "hasLocalSummary": false,
+   "limitations": "Presents the departmental government's assessment; the company's position is not given. The national environment ministry later rejected a sand and gravel project in the area (held separately); whether it is the same application is assumed from location. English headline and summary are machine-assisted translations. The national Environment Ministry's later rejection of the same project (January 2023) is held as a separate record.",
+   "url": "https://www.eltelegrafo.com/2022/12/intendencia-de-rio-negro-informo-que-no-considera-viable-proyecto-de-extraccion-al-norte-de-san-javier/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "una faja de protección costera de 250 metros. El mojón se encuentra a 50 metros de la costa del río Uruguay",
+    "que son 150 metros",
+    "extracción de arena y canto rodado que planteó una empresa en cuatro predios"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -896,9 +1000,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Telégrafo (Paysandú)",
+   "url": "https://www.eltelegrafo.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-7",
    "date": "2026-12-12",

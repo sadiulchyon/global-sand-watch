@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "ghana",
  "records": [
   {
@@ -6796,6 +6796,102 @@
     "developing the one thousand and sixty acres of land acquired genuinely from traditional rulers"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "GHA-152",
+   "title": "3 illegal sand winners, soldier arrested at Ningo-Lekpongunor",
+   "titleEn": "3 illegal sand winners, soldier arrested at Ningo-Lekpongunor",
+   "publisher": "Ghanaian Times (Ghana News Agency)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-10-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: October 7, 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ghana"
+   ],
+   "basins": [
+    "gh-coast"
+   ],
+   "counties": [
+    "Greater Accra"
+   ],
+   "location": "Bernganor, Lekpongunor, Ningo-Prampram District",
+   "rivers": [
+    "Ningo-Prampram coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand winning",
+    "Arrests",
+    "Military involvement",
+    "Coastal erosion",
+    "Real estate"
+   ],
+   "summary": "Police arrested three suspected illegal sand miners and a uniformed soldier at Bernganor, near Lekpongunor in the Ningo-Prampram District, after a tip-off about sand mining without a permit on land belonging to a property developer. The soldier was allegedly hired to protect the operation. The suspects were arraigned at Gbetsile and charged with causing unlawful damage and mining without a licence. A spokesperson for the developer said the digging reached 10 to 20 feet deep across 21 acres, would cost about GH₵55 million to reclaim, and threatened its beachfront and seafront projects, including a 400-acre development, through erosion. She called on the EPA and the lands ministry to stop such activities.",
+   "hasLocalSummary": false,
+   "limitations": "The damage figures are claims by the landowning company, an interested party. The page does not say the sand was taken from the beach itself, only that the site lies by the seafront and threatens beachfront projects.",
+   "url": "https://ghanaiantimes.com.gh/3-illegal-sand-winners-soldier-arrested-at-ningo-lekpongunor/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Three suspected illegal sand miners, and a",
+    "excavation to depths of 10 to 20 feet across 21 acres of the land",
+    "could cost about GH₵55 million to reclaim",
+    "the 400-acre development project and other projects along the seafront"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "GHA-153",
+   "title": "Danger looms at Weija ridge, reservoir …as residents live in fear due to sandwinning",
+   "titleEn": "Danger looms at Weija ridge, reservoir as residents live in fear due to sandwinning",
+   "publisher": "Ghanaian Times",
+   "authors": "Jemima Esinam Kuatsinu",
+   "category": "News",
+   "date": "2022-03-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 14, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ghana"
+   ],
+   "basins": [
+    "gh-coast"
+   ],
+   "counties": [
+    "Greater Accra"
+   ],
+   "location": "Weija ridge and reservoir area, Ga South Municipality, Accra",
+   "rivers": [
+    "Weija reservoir"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand winning",
+    "Landslides",
+    "Reservoir safety",
+    "Inter-agency inspection"
+   ],
+   "summary": "A multi-agency liaison group including the EPA, Water Resources Commission, Minerals Commission, Forestry Commission, the lands ministry, the Ghana Geological Survey Authority and Ga South Municipal Assembly toured the Weija ridge and reservoir area in Accra to assess illegal sand winning and mining. The paper reports deep gullies on both sides of the ridge that trigger landslides in heavy rain. The EPA's acting deputy executive director for operations said the situation had worsened since the previous visit, had destabilised the ridge and threatened buildings above and below it, and proposed stabilising and rehabilitating the site with a drainage channel. A geological survey seismologist warned that continued sand winning around the ridge and reservoir could have devastating effects on residents.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the views of officials on an inspection tour; no figures on the extent of excavation or on enforcement are given. The basin tag gh-coast assumes the Weija reservoir on the Densu, a coastal river.",
+   "url": "https://ghanaiantimes.com.gh/danger-looms-at-weija-ridge-reservoir-as-residents-live-in-fear-due-to-sandwinning/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [],
+   "siteType": "reservoir"
   }
  ],
  "sources": [
@@ -7088,9 +7184,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ghanaian Times (Ghana News Agency)",
+   "url": "https://ghanaiantimes.com.gh/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-10",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-9",
    "date": "2026-12-12",

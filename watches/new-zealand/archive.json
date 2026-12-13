@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "new-zealand",
  "records": [
   {
@@ -1723,6 +1723,57 @@
     "estimated Auckland infrastructure requirements of $26 billion over the next decade"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "NZL-035",
+   "title": "Clarkville residents alarmed by gravel trucks as Woodend Bypass work set to resume",
+   "titleEn": "Clarkville residents alarmed by gravel trucks as Woodend Bypass work set to resume",
+   "publisher": "RNZ",
+   "authors": "Anna Sargent",
+   "category": "News",
+   "date": "2026-05-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4 May 2026, 8:13pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Canterbury"
+   ],
+   "location": "Clarkville, north of Christchurch; Waimakariri River",
+   "rivers": [
+    "Waimakariri River",
+    "Ashley River"
+   ],
+   "materials": [
+    "Gravel (shingle)"
+   ],
+   "topics": [
+    "Community protest",
+    "Haulage impacts",
+    "Infrastructure demand",
+    "Flood management"
+   ],
+   "summary": "About 20 residents of Clarkville, north of Christchurch, blocked Baynons Road to stop trucks hauling gravel extracted from the Waimakariri River for the $1 billion Woodend Bypass motorway, RNZ reports. Canterbury Regional Council granted consents almost two years earlier for up to 90,000 cubic metres of gravel from the Waimakariri and Ashley rivers. Residents described speeding trucks, falling rocks and constant traffic past homes, a school and a riding reserve, and said they had no notice of the haulage route. The district council said the works remove elevated shingle that poses a significant flood risk and that trucks were limited to 40km/h on weekdays; the regional council said the consent was not notified and that it only controls river access points.",
+   "hasLocalSummary": false,
+   "limitations": "Focuses on haulage impacts rather than river effects; the councils present extraction as flood management. A follow-up RNZ report on alternative haulage routes is held separately.",
+   "url": "https://www.rnz.co.nz/news/community/594227/clarkville-residents-alarmed-by-gravel-trucks-as-woodend-bypass-work-set-to-resume",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "about 20 people stood in a line across Baynons Road",
+    "new $1 billion Woodend Bypass motorway",
+    "Canterbury Regional Council granted consents almost two years ago for up to 90,000 cubic metres of gravel to be extracted from the Waimakariri and Ashley Rivers",
+    "a maximum speed of 40km/h for all trucks"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1798,6 +1849,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-7",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-6",
    "date": "2026-12-11",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "slovakia",
  "records": [
   {
@@ -468,6 +468,108 @@
     "Záujmové územie sa nachádza v inundačnom území Torysy."
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "SVK-011",
+   "title": "Považskobystrickí rybári chcú zastaviť devastáciu revíru Pod Dubovcom",
+   "titleEn": "Považská Bystrica anglers want to stop the devastation of the Pod Dubovcom fishing ground by gravel washing",
+   "publisher": "TASR (teraz.sk)",
+   "authors": "TASR",
+   "category": "News",
+   "date": "2019-02-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10. februára 2019 15:39",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Trenčín"
+   ],
+   "location": "Pod Dubovcom reservoir, connected to the Nosice reservoir, Považská Bystrica",
+   "rivers": [
+    "Pod Dubovcom reservoir",
+    "Nosice reservoir"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Petition",
+    "Fisheries",
+    "Sediment pollution",
+    "Gravel washing",
+    "Reservoir"
+   ],
+   "summary": "TASR reports that a group of anglers in Považská Bystrica launched a petition to stop what they call the devastation of the 90-hectare Pod Dubovcom fishing ground by sediment and silt from washing gravel extracted there by a private company. The petition committee chairman said the washing residue is released into the fishing water, silting up fishing spots and killing fish fry. The petitioners also want the water level of the connected Nosice reservoir held stable all year, saying fluctuations destroy fish spawn. About 700 signatures were collected within days, to be delivered to the environment ministry and the Slovak Anglers' Union. The local anglers' organisation said it was negotiating with the company and had filed a complaint with the environmental inspectorate.",
+   "hasLocalSummary": false,
+   "limitations": "Claims are the petitioners'; the gravel company is not named or quoted. The article does not name the Váh, to which the Nosice reservoir belongs; that link is added from general knowledge. English headline and summary are machine-assisted translations.",
+   "url": "https://www.teraz.sk/regiony/povazskobystricki-rybari-chcu-petic/377642-clanok.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "devastáciu 90-hektárového revíru sedimentmi a kalmi z premývania štrku",
+    "podarilo vyzbierať okolo 700 podpisov"
+   ],
+   "siteType": "lake"
+  },
+  {
+   "id": "SVK-012",
+   "title": "STANOVISKO k činnosti Štrkovisko lokalita „Prvé meranie“",
+   "titleEn": "Water research institute opinion on the 'Prvé meranie' gravel pit on the left bank of the Hron at Želiezovce",
+   "publisher": "Výskumný ústav vodného hospodárstva (Water Research Institute), for Nitra District Office",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-08-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: V Bratislave, dňa 16. augusta 2022",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Nitra"
+   ],
+   "location": "'Prvé meranie' site outside Želiezovce, left side of the Hron",
+   "rivers": [
+    "Hron"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Water Framework Directive",
+    "Groundwater",
+    "Pit lake",
+    "Permitting",
+    "New gravel pit"
+   ],
+   "summary": "The Water Research Institute in Bratislava gave an expert opinion, requested by the Nitra District Office, on opening a new sand-and-gravel pit at the 'Prvé meranie' site outside Želiezovce, on the left side of the Hron at least 60 metres east of the river corridor. The opinion lists 206 478 cubic metres of extractable reserves and notes that the pit sits in the Quaternary alluvial aquifer of the Hron, which is in poor chemical status, and that extraction will create a lake exposing groundwater. It records existing exposed-water areas from earlier extraction nearby and says the new pit will raise their extent to 0,18 square kilometres. The institute concluded that no assessment under Article 4.7 of the Water Framework Directive is needed.",
+   "hasLocalSummary": false,
+   "limitations": "An expert opinion within the permitting process, not a permit; it reflects the project documents supplied by the operator. Numbers keep the source's spacing and decimal style. English headline and summary are machine-assisted translations.",
+   "url": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_nitra/uradna_tabula/Stanovisko%20Strkovisko%20Prve%20meranie.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "vo vzdialenosti minimálne 60 m",
+    "Množstvo vyťažiteľných zásob: 206 478 m3",
+    "sa zvýši plocha odkrytých podzemných vôd na 0,18 km2",
+    "podľa článku 4.7 RSV nie je potrebné posúdiť"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -560,9 +662,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TASR (teraz.sk)",
+   "url": "https://www.teraz.sk/",
+   "kind": "News",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Výskumný ústav vodného hospodárstva (Water Research Institute), for Nitra District Office",
+   "url": "https://www.minv.sk/",
+   "kind": "Official",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-5",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-4",
    "date": "2026-12-11",
