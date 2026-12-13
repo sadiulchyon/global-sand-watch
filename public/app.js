@@ -883,7 +883,18 @@ function toast(text) {
 }
 
 /* ---------- pages and addresses ---------- */
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies']};
+/* ---------- game ---------- */
+// River Patrol, a short arcade game, linked only from the footer (it opens in its own tab). Loaded only when opened.
+function playPage() {
+  let stop = null, gone = false;
+  view.innerHTML = '<p class="loading wrap">Loading the game…</p>';
+  const counts = {illegal: filterRecords(state.records, {q: 'illegal'}).length, night: filterRecords(state.records, {q: 'night'}).length};
+  import('./game-patrol.js').then(({patrolPage}) => { const s = patrolPage(view, {patrolCounts: counts}); if (gone) s?.(); else stop = s; })
+    .catch(error => { console.error(error); if (!gone) toast('The game could not load. Please refresh to try again.'); });
+  return () => { gone = true; stop?.(); };
+}
+
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], play: [playPage, 'River Patrol, a game']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
 const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/'};
 function upgradeAddress() {
