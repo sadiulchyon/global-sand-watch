@@ -189,7 +189,8 @@ function home() {
   const ways = [
     ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them, and export them as CSV or references.`, 'Open the archive'],
     ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.', 'Read the insights'],
-    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies']
+    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies'],
+    ['/play', 'Sand Budget', 'A four-minute game: dredge one river for five years and see what the bed, the banks and the bridge can take.', 'Play the game']
   ];
   const rest = `
       <nav class="routes wrap" aria-label="Explore Global Sand Watch">
@@ -883,7 +884,16 @@ function toast(text) {
 }
 
 /* ---------- pages and addresses ---------- */
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies']};
+/* ---------- game ---------- */
+function playPage() {
+  let stop = null, gone = false;
+  view.innerHTML = '<p class="loading wrap">Loading the game…</p>';
+  import('./game.js').then(({gamePage}) => { if (!gone) stop = gamePage(view, state); })
+    .catch(error => { console.error(error); if (!gone) toast('The game could not load. Please refresh to try again.'); });
+  return () => { gone = true; stop?.(); };
+}
+
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], play: [playPage, 'Sand Budget, a river game']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
 const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/'};
 function upgradeAddress() {
