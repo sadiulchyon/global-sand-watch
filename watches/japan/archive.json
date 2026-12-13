@@ -1811,6 +1811,54 @@
     "採取期間】 令和７年４月１日（※）から令和７年５月１５日まで"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "JPN-037",
+   "title": "福山河川国道事務所 芦田川・福山道路の掘削土の受入地を募集！ 土の有効活用にぜひ！",
+   "titleEn": "Fukuyama River and National Highway Office offers sand dug from the Ashida River channel free to landowners for filling and raising land",
+   "publisher": "Fukuyama River and National Highway Office, Chugoku Regional Development Bureau, Ministry of Land, Infrastructure, Transport and Tourism",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-07-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 令和８年７月６日 (Japanese era date 令和８年７月６日 (Reiwa 8 = 2026), confirmed by hand; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Japanese",
+   "countries": [
+    "Japan"
+   ],
+   "basins": [
+    "jp-rivers"
+   ],
+   "counties": [
+    "Hiroshima"
+   ],
+   "location": "Ashida River channel excavation and Fukuyama Road works, Fukuyama",
+   "rivers": [
+    "Ashida River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River channel excavation",
+    "Reuse as fill",
+    "Land reclamation",
+    "Public works"
+   ],
+   "summary": "The land ministry's Fukuyama River and National Highway Office in Hiroshima Prefecture invited landowners to take, free of charge, the large volume of material dug from the Ashida River channel, mainly sand, and from Fukuyama Road works, to fill hollows or raise low land. Applicants must plan landfill before the end of next March, hold the permits needed for filling, and offer sites within 50 km of the excavation that can take at least 500 cubic metres by large dump truck. The office carries the material free, but landowners must spread and compact it, handle complaints from residents about truck traffic, and may not sell the material or move it elsewhere; use for criminal gangs' profit is banned.",
+   "hasLocalSummary": false,
+   "limitations": "A recruitment notice; it gives no total volume of excavated sand and does not separate river sand from road spoil. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cgr.mlit.go.jp/fukuyama/press/r08/r080706/kisya_260706.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "建設発生土の発生場所からの運搬距離が、50km(移距離)以内の位置",
+    "受入可能土量が、500立方メートル以上である"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2113,9 +2161,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Fukuyama River and National Highway Office, Chugoku Regional Development Bureau, Ministry of Land, Infrastructure, Transport and Tourism",
+   "url": "https://www.cgr.mlit.go.jp/",
+   "kind": "Official",
+   "languages": [
+    "Japanese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-14",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-13",
    "date": "2026-12-13",
