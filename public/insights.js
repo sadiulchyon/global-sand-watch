@@ -2,13 +2,14 @@ import {esc, fmt, href, route, WATCHED, RESEARCH} from './util.js';
 import {WORLD_REGIONS, IMPACT_NAMES, UNEP, UNEP_REPORT, filterRecords, dateLabel} from './core.js';
 import {share, has, unique, tally, count, year, byName, compareThemes, countryMix, histories, benefitRows, extractionRows} from './analysis.js';
 
-// Six sections. Each one answers a group of related questions, so that nothing is shown twice.
+// A summary and six sections. Each one answers a group of related questions, so that nothing is shown twice.
 const tabs = [
+  ['findings', 'Key findings', 'M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7Z'],
   ['frameworks', 'Frameworks', 'M3 4h18v16H3zM3 9h18M3 14h18M10 9v11'],
-  ['impacts', 'Impacts and benefits', 'M12 20V8M12 16C5 16 3 13 3 7c7 0 9 3 9 9Zm0-4c0-7 3-9 9-9 0 7-3 9-9 9Z'],
+  ['impacts', 'Impacts & benefits', 'M12 20V8M12 16C5 16 3 13 3 7c7 0 9 3 9 9Zm0-4c0-7 3-9 9-9 0 7-3 9-9 9Z'],
   ['sources', 'Sources', 'M3 6h18M3 12h18M3 18h18M8 4v4m8 2v4m-5 2v4'],
   ['time', 'Over time', 'M3 18l6-7 4 3 8-10m-6 0h6v6'],
-  ['places', 'Places and rivers', 'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0ZM14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z'],
+  ['places', 'Places & rivers', 'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0ZM14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z'],
   ['volumes', 'Extraction figures', 'M3 20h18M5 16V9h3v7M11 16V4h3v12m3 0v-5h3v5']
 ];
 // Addresses used by earlier versions of this page: the section each now lives in, and the figure to scroll to.
@@ -239,6 +240,67 @@ function matrix(ctx, key) {
   return `<p class="in-caveat">Each column shows the share of its records tagged with a topic. Regional columns use country watches. The literature column covers all regions. Records can have multiple tags.</p>`+table(cols,rows,'Shares by world region','in-matrix');
 }
 
+// Countries with many press and official records and almost no research in the literature collection.
+function researchLag(ctx, minimum = 30, most = 1) {
+  return unique(ctx.watch.flatMap(r => r.countries)).map(name => ({name, a:tally(ctx.watch,'countries',name), b:tally(ctx.literature,'countries',name)}))
+    .filter(r => r.a >= minimum && r.b <= most).sort((x,y) => y.a - x.a || byName(x,y));
+}
+
+// Six readings of the archive in plain words. Every number is computed from the records on the page,
+// and every sentence that depends on a direction is chosen from the data.
+function findings(ctx) {
+  const cards = [];
+  const add = (big, unit, title, text, caution, link, label) => cards.push(`<article class="in-finding">
+    <div class="in-big">${big}<small>${unit}</small></div><h3>${title}</h3><p>${text}</p>
+    <p class="in-caution"><b>Read with care.</b> ${caution}</p><a href="${esc(link)}">${label} →</a></article>`);
+  const pct = n => n.toFixed(n < 10 ? 1 : 0) + '%';
+  const to = (tab, q) => href('/insights/' + tab, q);
+
+  // 1. News and research describe different problems.
+  const pair = compareThemes(ctx.news, ctx.research, ctx.themes);
+  const press = pair.find(r => r.difference < 0), science = pair.find(r => r.difference > 0);
+  if (press && science) add(Math.abs(pair[0].difference).toFixed(0), 'percentage points apart', 'The press and the research describe different problems',
+    `<strong>${esc(press.name)}</strong> appears in ${pct(press.x)} of news reports and ${pct(press.y)} of studies. <strong>${esc(science.name)}</strong> appears in ${pct(science.y)} of studies and ${pct(science.x)} of news reports.`,
+    'Neither source is the whole picture. News follows events and arrests; studies follow what can be measured.', to('sources'), 'Compare the sources');
+
+  // 2. How much is extracted is the least documented part.
+  const amounts = count(ctx.literature, r => r.reported?.amount), extent = tally(ctx.watch,'stages','Extent'), mgmt = tally(ctx.watch,'stages','Management');
+  if (ctx.literature.length && ctx.watch.length) add(pct(share(extent,ctx.watch.length)), 'of press and official records', 'How much sand is taken is the least documented question',
+    `Only ${pct(share(extent,ctx.watch.length))} of press and official records deal with the extent of extraction, against ${pct(share(mgmt,ctx.watch.length))} that deal with management. ${fmt(amounts)} of ${fmt(ctx.literature.length)} studies (${pct(share(amounts,ctx.literature.length))}) record an extraction amount.`,
+    'The amounts that exist use different units, periods and methods, so they cannot be added into a total.', to('volumes'), 'See the extraction figures');
+
+  // 3. Ecological harm is the least reported kind of impact.
+  const kinds = ctx.domains.map(d => [d, share(tally(ctx.watch,'domains',d),ctx.watch.length), share(tally(ctx.literature,'domains',d),ctx.literature.length)]).sort((a,b) => a[1]-b[1]);
+  if (kinds.length > 1 && ctx.watch.length && ctx.literature.length) { const [low, ...rest] = kinds, high = rest.at(-1);
+    add(pct(low[1]), 'of press and official records', `${esc(low[0])} harm is the least visible in the press`,
+      `${esc(low[0])} impacts appear in ${pct(low[1])} of press and official records, against ${pct(high[1])} for ${esc(high[0].toLowerCase())} impacts. In the research literature, ${esc(low[0].toLowerCase())} impacts appear in ${pct(low[2])} of studies.`,
+      'A low share shows what gets reported, not how much harm occurs. Tags come from keywords in titles and topics.', to('frameworks'), 'See the stages and impacts'); }
+
+  // 4. Most places are reported once.
+  const last = ctx.last, first = last - 9, places = histories(ctx.news.filter(r => year(r) >= first && year(r) <= last), first, last);
+  if (places.length) { const once = count(places, p => p.years.size === 1), many = count(places, p => p.years.size >= 5);
+    add(pct(share(once,places.length)), 'of mapped places', 'Most places make the news once, and a few never leave it',
+      `Of ${fmt(places.length)} mapped places in news reports from ${first} to ${last}, ${fmt(once)} appear in a single year. ${fmt(many)} ${many === 1 ? 'place appears' : 'places appear'} in five or more years.`,
+      'A place that drops out of the news has not necessarily stopped being mined. It may only have stopped being covered.', to('places'), 'See the place histories'); }
+
+  // 5. The theme whose apparent trend depends most on which countries are covered.
+  const mixes = ctx.themes.map(t => { const m = countryMix(ctx.news, t, ctx.last); return m.rows.length ? {t, m, seen:m.rates[1]-m.rates[0], held:m.fixed-m.rates[0]} : null; })
+    .filter(Boolean).sort((a,b) => Math.abs(b.seen-b.held) - Math.abs(a.seen-a.held));
+  if (mixes.length) { const {t, m, seen, held} = mixes[0];
+    add(delta(seen) + ' → ' + delta(held), 'points, before and after the check', 'Some trends come from coverage, not from the rivers',
+      `The share of news reports on <strong>${esc(t.toLowerCase())}</strong> moved by ${delta(seen)} percentage points between ${m.start}–${m.mid-1} and ${m.mid}–${m.last}. When each country keeps its earlier share of the coverage, the change is ${delta(held)}.`,
+      'The archive grew country by country, so any change over time should be checked against the mix of countries before it is read as a change in mining.', to('time',{theme:t}), 'Test a theme yourself'); }
+
+  // 6. Where research lags behind the press record.
+  const lag = researchLag(ctx);
+  if (lag.length) add(fmt(lag.length), lag.length === 1 ? 'country' : 'countries', 'In many countries the press record has no research beside it',
+    `${fmt(lag.length)} ${lag.length === 1 ? 'country has' : 'countries have'} at least 30 press or official records and no more than one study in the literature collection. The largest are ${lag.slice(0,3).map(r => `${esc(r.name)} (${fmt(r.a)} records, ${r.b} ${r.b === 1 ? 'study' : 'studies'})`).join(', ')}.`,
+    'The literature collection is built from one published review and later additions, so a missing study can be a gap in the collection as well as in the science.', to('gaps'), 'See the countries');
+
+  return subTitle('What the archive shows, and how far to trust it') + `<p class="in-caveat">Six readings of ${fmt(ctx.records.length)} records. The numbers are recalculated whenever records are added. The archive counts what sources report, so each finding comes with its main limit.</p>
+    <div class="in-findings">${cards.join('')}</div>`;
+}
+
 function frameworkView(ctx) {
   return `<p class="in-lede">Two published frameworks are used to read the archive: the drivers, extent, impacts and management sequence of the 2026 <a href="https://doi.org/10.1029/2024RG000868"><cite>Reviews of Geophysics</cite> review of river sand and gravel mining</a> by Park et al., and the six fronts for action of UNEP’s ${UNEP_REPORT.year} report <a href="${esc(UNEP_REPORT.url)}"><cite>${esc(UNEP_REPORT.title)}</cite></a>, which estimates that “around 50 billion tonnes of sand are extracted every year” (p. 2). Select any figure on these pages to open the records behind it.</p>` +
     subTitle('Which stages of the mining system get attention?') + `<div id="lens-framework">${matrix(ctx,'framework')}<p class="in-caveat">The first four rows are stages of the mining system and the last three are kinds of impact, as defined in the review. Watch tags use keyword rules. Literature tags mix the review’s own coding, machine-assisted coding and keyword rules.</p></div>`;
@@ -316,17 +378,17 @@ function coverageView(ctx,q) {
     return {name,a,b,kind:a&&b?'both':a?'watch':'literature'};
   }).sort((x,y) => y.a+y.b-x.a-x.b || byName(x,y));
   const sub = rows.filter(r => !mode || mode === r.kind);
-  const chips = rows.filter(r => r.kind === 'literature').sort((x,y) => y.b-x.b || byName(x,y)).slice(0,18)
-    .map(r => archive({country:r.name,layer:RESEARCH},`${esc(r.name)} <b>${fmt(r.b)}</b>`,`${r.name}: ${fmt(r.b)} studies, no watch records`)).join('');
+  const chips = researchLag(ctx).slice(0,18).map(r => archive({country:r.name,layer:WATCHED},`${esc(r.name)} <b>${fmt(r.a)}</b>`,`${r.name}: ${fmt(r.a)} watch records, ${r.b} ${r.b === 1 ? 'study' : 'studies'}`)).join('');
   const full = `<div class="in-subhead"><p>Every country named in the archive, with its records of each kind.</p>${select('coverage','Country coverage',choices,mode)}</div>` +
     (sub.length ? table(['Country','Watch records','Literature'],sub.map(r => `<tr><th scope="row">${esc(r.name)}</th><td>${numberLink({country:r.name,layer:WATCHED},r.a,r.name)}</td><td>${numberLink({country:r.name,layer:RESEARCH},r.b,r.name)}</td></tr>`).join(''),'Coverage by country') : noData('No countries in this group.'));
-  return subTitle(chips ? 'Where is there research but no press record yet?' : 'Where do the two collections overlap?') + `<div id="lens-gaps">
-    <p class="in-caveat">${fmt(count(rows,r => r.kind==='both'))} countries have both press or official records and research studies. ${fmt(count(rows,r => r.kind==='watch'))} appear only in watch records and ${fmt(count(rows,r => r.kind==='literature'))} only in the literature. ${chips ? 'The countries below have the most studies and no watch records, which makes them candidates for collection.' : ''}</p>
+  return subTitle('Where does research lag behind the press record?') + `<div id="lens-gaps">
+    <p class="in-caveat">${fmt(count(rows,r => r.kind==='both'))} countries have both press or official records and research studies. ${fmt(count(rows,r => r.kind==='watch'))} appear only in watch records and ${fmt(count(rows,r => r.kind==='literature'))} only in the literature. ${chips ? 'The countries below have at least 30 watch records and no more than one study in the literature collection, with their number of watch records.' : ''}</p>
     ${chips ? `<div class="in-chips">${chips}</div>` : ''}
     ${more('See every country in both collections',full,!!q.coverage)}</div>`;
 }
 
 const SECTIONS = {
+  findings: [findings],
   frameworks: [frameworkView, unepView],
   impacts: [impactsView, benefitsView],
   sources: [comparison, regionThemes],

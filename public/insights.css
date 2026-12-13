@@ -152,6 +152,15 @@
 .in-card q { font-size: 13px; line-height: 1.5; color: var(--muted); quotes: '\201C' '\201D'; }
 .in-card p { margin: 4px 0 0; font-size: 12.5px; color: var(--dim); }
 .in-card a, .in-chips a { color: var(--b); font-weight: 600; }
+.in-findings { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px,100%),1fr)); gap: 14px; margin: 18px 0 14px; }
+.in-finding { display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--quiet); }
+.in-finding .in-big { margin: 0; font-size: clamp(36px,3.2vw,46px); }
+.in-finding h3 { margin: 4px 0 0; font: 500 19px/1.25 var(--display); letter-spacing: -.03em; color: var(--ink); }
+.in-finding p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text); }
+.in-finding strong { font-weight: 600; }
+.in-finding .in-caution { font-size: 13px; color: var(--muted); padding-top: 10px; border-top: 1px solid var(--line); }
+.in-caution b { font-weight: 600; color: var(--accent); }
+.in-finding > a { margin-top: auto; padding-top: 4px; font-size: 13px; font-weight: 600; color: var(--b); }
 .in-trends { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; margin-bottom: 6px; }
 .in-trend { margin: 0; padding: 16px 18px 12px; border: 1px solid var(--line); border-radius: 12px; }
 .in-trend figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 12px; font-size: 14px; }
