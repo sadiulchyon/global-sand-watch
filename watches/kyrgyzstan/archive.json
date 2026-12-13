@@ -1376,6 +1376,56 @@
     "материальный ущерб по первым двум фактам превысил 7 млн сомов"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "KGZ-029",
+   "title": "На реках Кок-Арт и Кара-Ункур выявили незаконную добычу песка и гравия",
+   "titleEn": "Illegal sand and gravel extraction found on the Kok-Art and Kara-Unkur rivers",
+   "publisher": "Economist.kg",
+   "authors": "Svetlana Begunova",
+   "category": "News",
+   "date": "2026-11-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 06 ноября 2026 10:24",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Jalal-Abad Region"
+   ],
+   "location": "Suzak District (Kok-Art River) and Aral village, Nooken District (Kara-Unkur River)",
+   "rivers": [
+    "Kok-Art",
+    "Kara-Unkur"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "fines",
+    "residents' complaints",
+    "heavy machinery",
+    "permits"
+   ],
+   "summary": "The Jalal-Abad regional office of Kyrgyzstan's natural resources ministry reported two cases of illegal sand and gravel extraction, each fined 13 thousand soms, 26 thousand soms in total. In Suzak District, after complaints from residents, inspectors confirmed extraction with heavy machinery in the industrial zone of the Kok-Art River; on the Kara-Unkur River in Aral village, Nooken District, a resident was extracting without permits. Economist.kg notes earlier cases on the Kok-Art in June 2026 and on the Kara-Unkur bank in Bazar-Korgon District in October.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a ministry statement; volumes extracted are not reported. The offenders are not named. English headline and summary are machine-assisted translations.",
+   "url": "https://economist.kg/novosti/2026/11/06/na-rekakh-kok-art-i-kara-unkur-vyiavili-nezakonnuiu-dobychu-peska-i-graviia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Нарушителей оштрафовали на 13 тысяч сомов каждого. Общая сумма штрафов составила 26 тысяч сомов",
+    "Ранее Economist.kg писал , что в июне 2026 года на реке Кок-Арт выявили незаконную добычу ПГС"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1491,6 +1541,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-12",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-11",
    "date": "2026-12-13",

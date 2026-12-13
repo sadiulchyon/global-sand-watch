@@ -1938,6 +1938,105 @@
     "33 hectares in Baa Atoll Eydhafushi Island last week"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "MDV-041",
+   "title": "Indian company accused of illegal sand sale, equipment rental",
+   "titleEn": "Indian company accused of illegal sand sale, equipment rental",
+   "publisher": "Atoll Times",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-10-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29 October 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Maldives"
+   ],
+   "basins": [
+    "mv-coast"
+   ],
+   "counties": [
+    "Kaafu"
+   ],
+   "location": "Hulhumale Phase II sand dunes; 'Lagoon 19' near Baros Island Resort; Vaagali island",
+   "rivers": [
+    "Hulhumale Phase II reclaimed land",
+    "Lagoon 19"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand sale",
+    "lagoon reclamation",
+    "resort development",
+    "permit violations",
+    "EPA investigation"
+   ],
+   "summary": "Atoll Times reported allegations by an unnamed source that MM Exports, an Indian firm building roads in Hulhumale Phase II, was selling sand from large sand dunes in the area for the reclamation of 'Lagoon 19' near Baros Island Resort, leased to a foreign company for a resort. The source said the sand was moved on barges and tugboats imported duty-free for the road project, without the EPA permission required to transport sand between sites, and that the same vessels were used to build a resort on Vaagali island. A complaint was lodged with the EPA in October, and its director general confirmed an investigation was under way. The companies did not immediately respond.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations rest on one anonymous source; the companies had not responded and the EPA investigation outcome is not reported. The sand comes from dunes on reclaimed land rather than directly from a lagoon or beach.",
+   "url": "https://atolltimes.mv/post/news/900",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "a complaint had been lodged with the EPA on October 3 regarding illegal sale of sand",
+    "a lagoon named 'Lagoon 19' near Baros Island Resort"
+   ],
+   "siteType": "mixed"
+  },
+  {
+   "id": "MDV-042",
+   "title": "Sand transport bar halts Fuvahmulah coastal protection works",
+   "titleEn": "Sand transport bar halts Fuvahmulah coastal protection works",
+   "publisher": "Atoll Times",
+   "authors": "Ahmed Naif",
+   "category": "News",
+   "date": "2023-11-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7 November 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Maldives"
+   ],
+   "basins": [
+    "mv-coast"
+   ],
+   "counties": [
+    "Gaafu Dhaalu"
+   ],
+   "location": "Outer lagoon of the Faresmathoda airport area, Gaafu Dhaalu Atoll; Fuvahmulah",
+   "rivers": [
+    "Faresmathoda outer lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "lagoon sand mining",
+    "community resistance",
+    "coastal protection",
+    "contract penalties"
+   ],
+   "summary": "Atoll Times reported that coastal protection works for Fuvahmulah's eroding shore stopped after Faresmathoda residents halted extraction of sand from the outer lagoon near Faresmathoda airport late in October. About 50,000 cubic metres of sand for the MVR 300-million project, awarded to Hogard, had been permitted from the lagoon. A senior official said the state owed the contractor USD 15,000 a day for the stoppage, with penalties already reaching USD 100,000. The EPA director general said the mining was allowed after the necessary checks and should continue, while the Faresmathoda council vice-president said islanders objected because sand was leaving for another island's project while their own projects remained unfinished.",
+   "hasLocalSummary": false,
+   "limitations": "Penalty figures come from an unnamed senior official; the contract terms are not published in the report.",
+   "url": "https://atolltimes.mv/post/news/6298",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "About 50,000 cubic metres of sand required for the MVR 300-million project",
+    "The fine for the work stoppage is USD 15,000 (MVR 231,300) per day",
+    "now has to pay USD 100,000 (MVR 1.5 million) in fines"
+   ],
+   "siteType": "lagoon"
   }
  ],
  "sources": [
@@ -2053,6 +2152,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

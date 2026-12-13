@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "watch": "bhutan",
  "records": [
   {
@@ -2495,6 +2495,57 @@
     "Additional 193 trucks left yesterday"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BTN-051",
+   "title": "Boulder exporters in Gelegphu request interventions from authorities",
+   "titleEn": "Boulder exporters in Gelegphu request interventions from authorities",
+   "publisher": "Bhutan Broadcasting Service (BBS)",
+   "authors": "Karma Wangdi",
+   "category": "News",
+   "date": "2019-11-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2019-11-15T09:51:15+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Bhutan"
+   ],
+   "basins": [
+    "gbm"
+   ],
+   "counties": [
+    "Sarpang"
+   ],
+   "location": "Gelegphu, Sarpang",
+   "rivers": [
+    "Mao River"
+   ],
+   "materials": [
+    "Boulders",
+    "Riverbed materials"
+   ],
+   "topics": [
+    "export to Bangladesh",
+    "prices",
+    "transport",
+    "dredging contractors"
+   ],
+   "summary": "BBS reported that the export of boulders and riverbed materials from Gelegphu to Bangladesh had stalled again, this time because exporters and transporters were reluctant to continue. They cited an 18-ton limit per truck, harassment of Bhutanese truckers on Indian highways, extortion by groups along the route and undercutting among exporters. One exporter said the price at Nakugaon had fallen from Nu 2,800 to Nu 1,800 per ton, roughly break-even. Another urged exporters, transporters and dredging contractors to coordinate. The regional chamber of commerce office planned to report to its head office. More than four million tons of riverbed materials were stocked along the Mao riverbed.",
+   "hasLocalSummary": false,
+   "limitations": "Exporters' account of market problems; the stockpile figure is not attributed to an official source.",
+   "url": "https://www.bbs.bt/123927/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "the enforcement of carrying capacity per truck to 18 tons",
+    "they used to fetch Nu 2,800 per ton",
+    "Nakugoan people are offering only Nu 1,800 per ton",
+    "more than four million tons of river bed materials are stocked along the Mao riverbed currently"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2537,9 +2588,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Bhutan Broadcasting Service (BBS)",
+   "url": "https://www.bbs.bt/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-7",
    "date": "2026-12-10",
