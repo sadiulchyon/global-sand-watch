@@ -111,3 +111,40 @@
   .sb-card { position: static; transform: none; width: auto; max-height: none; border: 0; border-top: 1px solid var(--rule); border-radius: 0; box-shadow: none; animation: none; }
 }
 @media (prefers-reduced-motion: reduce) { .sb-card, .sb-ticker.flash { animation: none; } }
+
+/* River Patrol (#/play/patrol) */
+.rp-hud .sb-stat b { font-variant-numeric: tabular-nums; }
+.rp-tools { flex-direction: row; align-items: center; justify-content: flex-end; gap: 6px; }
+.rp-tools button { font: 500 12.5px var(--sans); color: var(--ink); background: var(--page); border: 1px solid var(--rule); border-radius: 999px; padding: 7px 12px; cursor: pointer; white-space: nowrap; }
+.rp-tools button:hover { border-color: var(--accent); }
+.rp-stage canvas { cursor: pointer; }
+.rp-how li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: start; }
+.rp-ico { width: 22px; height: 22px; margin-top: 1px; border-radius: 6px; }
+.rp-ico--bad { background: #7a3d27; box-shadow: inset 0 0 0 3px #f0a640; border-radius: 50%; }
+.rp-ico--ok { background: linear-gradient(135deg, #3f9a4b 0 40%, #4a4744 40%); }
+.rp-ico--log { background: #6b4a2b; height: 10px; margin-top: 7px; border-radius: 5px; }
+.rp-ico--drone { background: radial-gradient(circle, var(--river) 0 25%, transparent 26%), conic-gradient(from 45deg, var(--ink) 0 8%, transparent 8% 25%, var(--ink) 25% 33%, transparent 33% 50%, var(--ink) 50% 58%, transparent 58% 75%, var(--ink) 75% 83%, transparent 83%); border-radius: 50%; }
+.rp-facts { margin-top: 14px; }
+
+/* Games list (#/play) */
+.games-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 28px); }
+.games-list a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 14px 14px 20px; border: 1px solid var(--rule); border-radius: 12px; background: var(--paper); color: var(--ink); text-decoration: none; transition: border-color .2s, transform .2s var(--ease-out, ease-out); }
+.games-list a:hover { border-color: var(--accent); transform: translateY(-2px); }
+.games-list strong { margin-top: 10px; font: 300 clamp(28px, 3vw, 40px)/1.05 var(--serif); letter-spacing: -.02em; }
+.games-list em { font: 500 12px var(--display); font-style: normal; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.games-list span:not(.games-art) { color: var(--copy); font-size: 15px; line-height: 1.55; max-width: 52ch; }
+.games-list b { margin-top: auto; padding-top: 10px; font: 600 14.5px var(--sans); color: var(--accent); }
+.games-art { display: block; aspect-ratio: 16 / 7; border-radius: 8px; }
+.games-art--patrol { background:
+  radial-gradient(circle at 30% 40%, #7a3d27 0 5%, #f0a640 5% 6.5%, transparent 7%),
+  radial-gradient(circle at 64% 62%, #7a3d27 0 5%, transparent 5.5%),
+  radial-gradient(ellipse at 48% 78%, #f6f1e6 0 3.2%, transparent 3.6%),
+  linear-gradient(90deg, #c8b48c 0 18%, #e3cf9f 18% 21%, #2b6f6a 21% 79%, #e3cf9f 79% 82%, #c8b48c 82%); }
+.games-art--budget { background:
+  linear-gradient(190deg, transparent 0 46%, #2b6f6a 46% 58%, #e6cfa3 58% 66%, #d9b985 66% 74%, #c9a26c 74% 82%, #b58b5a 82%),
+  linear-gradient(190deg, #fbf5ec 0 40%, #cdb08c 40%); }
+@media (max-width: 640px) {
+  .games-list { grid-template-columns: minmax(0, 1fr); }
+  .rp-tools { flex-direction: column; align-items: stretch; gap: 4px; }
+  .rp-tools button { padding: 5px 8px; font-size: 11.5px; }
+}

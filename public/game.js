@@ -82,7 +82,7 @@ function science(counts) {
       <article><h3>Alive and dead sand</h3><p>UNEP calls sand in rivers, deltas and coasts “alive”: it filters water, regulates river flows, protects shorelines from erosion and storm surges, and keeps salt out of coastal aquifers. Sand built into concrete, asphalt and glass is “dead,” effectively lost to nature (<a href="${UNEP_DOI}">UNEP 2026</a>).</p></article>
     </div>
     ${rows ? `<div class="sb-archive"><h3>The same harms in the archive</h3><p>Records in this archive that report each kind of impact. Select one to read them.</p><ul>${rows}</ul></div>` : ''}
-    <p class="sb-note">The game is a teaching sketch, not a model of any real river. One reach, a simple diffusion rule for the bed, and round numbers in tons and feet. Real permits, quotas and no-dig rules differ by country: see the <a href="${BASE}#/policies">Policies</a> page.</p>
+    <p class="sb-note">The game is a teaching sketch, not a model of any real river. One reach, a simple diffusion rule for the bed, and round numbers in tons and feet. Real permits, quotas and no-dig rules differ by country: see the <a href="${BASE}#/policies">Policies</a> page. For a faster game, try <a href="${BASE}#/play/patrol">River Patrol</a>.</p>
     <p class="sb-sources">Sources: UNEP (2026), <a href="${UNEP_DOI}"><cite>Sand and Sustainability: An Essential Resource for Nature and Development</cite></a>, and its <a href="${UNEP_PR}">press release</a> of 12 May 2026. Kondolf, G. M. (1997), Hungry water: effects of dams and gravel mining on river channels, <a href="${KONDOLF}"><cite>Environmental Management</cite> 21(4), 533–551</a>.</p>
   </div>`;
 }
