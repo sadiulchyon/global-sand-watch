@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "tuvalu",
  "records": [
   {
@@ -143,6 +143,56 @@
     "Duration January 2015 - November 2015"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "TUV-004",
+   "title": "Line in the sand",
+   "titleEn": "Line in the sand",
+   "publisher": "The National (Papua New Guinea)",
+   "authors": "Grace Maribu",
+   "category": "Context",
+   "date": "2026-10-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: October 16, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Tuvalu"
+   ],
+   "basins": [
+    "tv-coast"
+   ],
+   "counties": [
+    "Funafuti"
+   ],
+   "location": "Funafuti, Tuvalu Coastal Adaptation Project (TCAP) reclamation site on the lagoon side",
+   "rivers": [
+    "Funafuti lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "land reclamation",
+    "lagoon dredging",
+    "climate adaptation",
+    "Tuvalu Coastal Adaptation Project"
+   ],
+   "summary": "A feature from Papua New Guinea's The National, written around preparatory Pacific climate meetings held in Funafuti in October 2026, describes the Tuvalu Coastal Adaptation Project (TCAP) on the lagoon edge of Funafuti. The writer reports mounds of dredged lagoon sand, geotextile sandbags and excavators at the reclamation site. According to the article, the project, run by UNDP with the Tuvalu government, was funded first by a US$36 million Green Climate Fund grant, with further Australian and New Zealand money for a second phase, and aims to pump dredged sediment to reclaim over 15 hectares of raised land and build more than 3.5 kilometres of coastal protection. The feature presents the reclamation as a way to secure Tuvalu's statehood against sea-level rise.",
+   "hasLocalSummary": false,
+   "limitations": "A climate-diplomacy feature by a PNG newspaper; the lagoon dredging is described in general terms with no volumes or environmental monitoring findings. Funding figures are as reported by the writer, not checked against project documents.",
+   "url": "https://www.thenational.com.pg/line-in-the-sand/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "initial phase was fuelled by a core US$36 million grant from",
+    "pump millions of tonnes of dredged sediment to reclaim over 15 hectares",
+    "construct over 3.5 kilometres of rugged, flood-resilient coastal protection barriers",
+    "It is Monday, Oct 5, 2026, and the preparatory sessions"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -165,9 +215,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The National (Papua New Guinea)",
+   "url": "https://www.thenational.com.pg/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-3",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-2",
    "date": "2026-12-11",

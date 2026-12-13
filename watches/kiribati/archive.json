@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "watch": "kiribati",
  "records": [
   {
@@ -150,6 +150,56 @@
     "It now has 29 staff and a revenue in 2015 of more than a million dollars."
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "KIR-004",
+   "title": "Lagoon Survey Reveals Kiribati's Wartime Past",
+   "titleEn": "South Tarawa lagoon surveyed for wartime ordnance before dredging meant to replace beach mining for aggregate",
+   "publisher": "Solomon Times Online (release by the Secretariat of the Pacific Community)",
+   "authors": "Secretariat of the Pacific Community",
+   "category": "Context",
+   "date": "2013-05-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Thursday, 23 May 2013 10:10 AM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kiribati"
+   ],
+   "basins": [
+    "ki-coast"
+   ],
+   "counties": [
+    "South Tarawa"
+   ],
+   "location": "South Tarawa lagoon, near Betio",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "beach mining",
+    "lagoon dredging",
+    "alternative aggregate",
+    "shoreline erosion",
+    "unexploded ordnance",
+    "ESAT project"
+   ],
+   "summary": "A release from the Secretariat of the Pacific Community, republished by Solomon Times, reports a survey of the floor of South Tarawa lagoon carried out as part of the Kiribati government's effort to cut the atoll's damaging reliance on beach mining for construction aggregate. Widespread beach mining had been weakening the shoreline as communities face rising seas. Under the EU-funded Environmentally Safe Aggregate for Tarawa project, SPC's applied geoscience division was advising on safe ways to dredge sand and gravel from the lagoon instead, but first had to locate wreckage and unexploded ordnance left from the 1943 Battle of Tarawa. The survey found 2 previously unknown wrecks and many artillery remnants, and the survey leader said dredging areas could be found with careful debris removal.",
+   "hasLocalSummary": false,
+   "limitations": "An agency release about the preparatory survey; it gives no volumes of beach mining or dredging and does not report when dredging began.",
+   "url": "https://www.solomontimes.com/news/lagoon-survey-reveals-kiribatis-wartime-past/7682",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "he has already identified two previously unknown vessel wrecks",
+    "seventy years after the infamous Battle of Tarawa in 1943",
+    "the survey was undertaken as part of the government"
+   ],
+   "siteType": "lagoon"
   }
  ],
  "sources": [
@@ -172,9 +222,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Solomon Times Online (release by the Secretariat of the Pacific Community)",
+   "url": "https://www.solomontimes.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-3",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-2",
    "date": "2026-12-11",

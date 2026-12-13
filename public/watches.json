@@ -4407,6 +4407,31 @@
       "region": "West Asia"
     },
     {
+      "id": "malta",
+      "name": "Malta",
+      "prefix": "MLT",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Malta"
+      ],
+      "basins": [
+        "med-islands"
+      ],
+      "defaultBasin": "med-islands",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/malta/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-13 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/malta/archive.json",
+      "region": "Europe"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -7925,6 +7950,24 @@
         31.5
       ],
       "note": "Sand taken from Mediterranean beaches and dunes, wadis (nahal) and the Jordan valley."
+    },
+    {
+      "id": "med-islands",
+      "name": "Cyprus and Malta: beaches, rivers and seabed",
+      "short": "Cyprus & Malta",
+      "region": "Europe",
+      "countries": [
+        "Cyprus",
+        "Malta"
+      ],
+      "covered": [
+        "Malta"
+      ],
+      "pin": [
+        24.0,
+        35.0
+      ],
+      "note": "Beach, river and seabed sand taken in Cyprus and Malta."
     },
     {
       "id": "kh-coastal",
