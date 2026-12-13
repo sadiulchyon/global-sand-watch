@@ -1,0 +1,48 @@
+{
+  "watch": "malta",
+  "country": "Malta",
+  "idPrefix": "MLT",
+  "label": "Malta",
+  "basins": [
+    {
+      "id": "med-islands",
+      "name": "Cyprus and Malta: beaches, rivers and seabed"
+    }
+  ],
+  "counties": [
+    "Malta",
+    "South Eastern Region"
+  ],
+  "adminLabel": "region",
+  "rivers": [
+    "Balluta Bay",
+    "Maltese coast",
+    "Sicilian offshore seabed",
+    "St George's Bay"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Malta sand mining",
+    "illegal sand mining Malta river",
+    "sand theft beach Malta",
+    "sand dredging Malta"
+  ],
+  "historicalSearches": [
+    "Malta sand mining river",
+    "sand theft beach Malta"
+  ],
+  "focusedSearches": [
+    "Cyprus and Malta: beaches, rivers and seabed sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Malta. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under med-islands.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "med-islands"
+}

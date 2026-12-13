@@ -9935,6 +9935,107 @@
     "pour une période de cinq ans"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "FRA-214",
+   "title": "Question écrite n° 28161 : DOM : Guadeloupe",
+   "titleEn": "Written question: illegal beach sand extraction, unauthorised quarries and coastal-law breaches in Saint-Martin (Guadeloupe)",
+   "publisher": "Assemblée nationale",
+   "authors": "Jean-Pierre Brard (question); Ministry of Regional Planning and Environment (answer)",
+   "category": "Official",
+   "date": "2000-09-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Réponse publiée le : 18 septembre 2000",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "France"
+   ],
+   "basins": [
+    "fr-antilles"
+   ],
+   "counties": [
+    "Guadeloupe"
+   ],
+   "location": "Saint-Martin; Marigot (offshore sand concession); Saint-Martin nature reserve",
+   "rivers": [
+    "Saint-Martin beaches",
+    "sea off Marigot"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "illegal beach sand extraction",
+    "gendarmerie enforcement",
+    "marine sand quarry",
+    "nature reserve",
+    "parliamentary question"
+   ],
+   "summary": "A deputy asked the environment minister what would be done to stop illegal sand extraction from beaches, unauthorised quarrying and construction in breach of the coastal law on Saint-Martin, then part of Guadeloupe. The minister answered that beach sand extraction had clearly fallen thanks to repeated, targeted gendarmerie operations, though isolated cases remained, and that the local gendarmerie company had specialised staff in environmental matters. Inspectors visited all quarries in 1997 and 1998 and stopped several illegal ones. A marine sand quarry inside the new nature reserve was not allowed to continue and its extraction ended; the only authorised operations were an aggregate quarry at Hope Hill and a sand extraction concession off Marigot.",
+   "hasLocalSummary": false,
+   "limitations": "Government answer to a written question; it gives no volumes, case numbers or prosecutions for beach sand removal. The question was published in April 1999. English headline and summary are machine-assisted translations.",
+   "url": "https://www.assemblee-nationale.fr/dyn/11/questions/QANR5L11QE28161.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "(DRIRE) entre 1997 et 1998. Plusieurs carrières"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "FRA-215",
+   "title": "Impact des extractions de granulats sur l'érosion marine (Question écrite n° 16025)",
+   "titleEn": "Written question: impact of marine aggregate extraction on coastal erosion; government says France extracted under 9 million tonnes in 2022 and refused two projects",
+   "publisher": "Assemblée nationale",
+   "authors": "Philippe Fait (question); Ministry for the Sea and Fisheries (answer)",
+   "category": "Official",
+   "date": "2026-09-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 septembre 2026 , page 8504",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "France"
+   ],
+   "basins": [
+    "fr-other"
+   ],
+   "counties": [],
+   "location": "France (national); question from a Pas-de-Calais deputy",
+   "rivers": [
+    "French coastal seabed"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Marine aggregates"
+   ],
+   "topics": [
+    "marine aggregates",
+    "coastal erosion",
+    "mining titles",
+    "impact assessment",
+    "parliamentary question"
+   ],
+   "summary": "A Pas-de-Calais deputy asked whether studies had measured how far marine aggregate extraction contributes to coastal erosion, noting that artisanal fishers are blamed for plundering the sea while dredging draws less scrutiny. The ministry replied that a CEREMA-led report of April 2021 found the physical processes well understood and that siting rules on depth, distance from shore and pit shape had avoided proven impacts from existing French concessions. It said marine extraction remains modest, under 9 million tonnes in 2022 or 2 % of national aggregate output, that beach and shoreline extraction no longer occurs in France, that a December 2024 modelling guide addresses indirect effects, and that two marine aggregate projects were recently refused as incompatible with planning documents.",
+   "hasLocalSummary": false,
+   "limitations": "Government answer; the claim of no proven coastal impact is the ministry's own. The two refused projects are not named. English headline and summary are machine-assisted translations.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE16025.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "co-édité en avril 2021, avec d'autres experts du sujet",
+    "avec moins de 9 millions de tonnes en 2022, ce qui représente 2 % de la production nationale de granulats",
+    "faire paraître, en décembre 2024, un guide méthodologique d'évaluation",
+    "deux projets d'exploitation de granulats marins ont été refusés pour défaut de compatibilité"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -10400,6 +10501,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-11",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",
