@@ -152,6 +152,16 @@
 .in-card q { font-size: 13px; line-height: 1.5; color: var(--muted); quotes: '\201C' '\201D'; }
 .in-card p { margin: 4px 0 0; font-size: 12.5px; color: var(--dim); }
 .in-card a, .in-chips a { color: var(--b); font-weight: 600; }
+.in-takeaway { max-width: 92ch; margin: 18px 0 4px; padding-left: 14px; border-left: 3px solid var(--river); font: 400 16px/1.55 var(--sans); color: var(--ink); }
+.in-takeaway strong { font-weight: 600; }
+.in-glance { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); margin: 0 0 22px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--paper); overflow: hidden; }
+.in-glance a { display: grid; gap: 2px; padding: 16px 18px; color: var(--ink); }
+.in-glance a + a { border-left: 1px solid var(--line); }
+.in-glance a:hover { background: var(--quiet); text-decoration: none; }
+.in-glance b { font: 400 clamp(26px,2.4vw,34px)/1.05 var(--serif); letter-spacing: -.03em; color: var(--river); }
+.in-glance span { font-size: 12.5px; color: var(--muted); }
+@media(max-width:620px) { .in-glance { grid-template-columns: repeat(2, minmax(0,1fr)); } .in-glance a:nth-child(3) { border-left: 0; } .in-glance a:nth-child(n+3) { border-top: 1px solid var(--line); } }
+@media(max-width:620px) { .in-takeaway { font-size: 14.5px; } .in-glance a { padding: 12px; } }
 .in-findings { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px,100%),1fr)); gap: 14px; margin: 18px 0 14px; }
 .in-finding { display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--quiet); }
 .in-finding .in-big { margin: 0; font-size: clamp(36px,3.2vw,46px); }
