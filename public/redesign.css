@@ -142,11 +142,6 @@ html:has(.insights), html:has(.policies) {
   color-scheme: light;
 }
 body:has(.insights), body:has(.policies) { color: var(--text); }
-html:has(.insights) .subnav, html:has(.policies) .subnav { background: color-mix(in srgb, var(--paper) 88%, transparent); border: 1px solid var(--rule); }
-html:has(.insights) .subnav a:hover { border-color: var(--accent); }
-html:has(.insights) .matrix td a, html:has(.insights) .matrix td span { background: color-mix(in srgb, var(--accent) calc(var(--p, 0) * 92%), var(--paper)); color: var(--ink); }
-html:has(.insights) .matrix td a.hi { color: var(--action-ink); }
-html:has(.insights) .matrix td span { background: var(--wash); color: var(--dim-t); }
 html:has(.insights) :is(h1, h2, h3), html:has(.policies) :is(h1, h2, h3) { color: var(--ink); }
 html:has(.insights) .top nav a[aria-current], html:has(.policies) .top nav a[aria-current] { background: var(--wash); color: var(--ink); }
 html:has(.insights) :is(.eyebrow, .kicker), html:has(.policies) :is(.eyebrow, .kicker) { color: var(--accent); }
@@ -198,3 +193,28 @@ html:has(.insights) :is(.eyebrow, .kicker), html:has(.policies) :is(.eyebrow, .k
 .atlas-tools .map-colors button:hover { background: var(--panel-2); color: var(--text); }
 .atlas-tools .map-colors button[aria-pressed="true"] { background: var(--text); color: var(--paper); }
 @media (max-width: 760px) { .map-colors { margin-left: 0; justify-self: start; } }
+
+/* Keep the two research views on the deployed Alluvium palette, independent of map colours. */
+:is(.insights, .policies) {
+  --quiet: color-mix(in srgb, var(--wash) 48%, var(--paper));
+  --soft-river: color-mix(in srgb, var(--river-soft) 23%, var(--paper));
+  font-variant-numeric: tabular-nums;
+}
+:is(.insights, .policies) .page-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  flex-wrap: wrap; gap: 14px; padding-top: 115px; margin-bottom: 22px;
+}
+:is(.insights, .policies) .page-head .eyebrow { margin: 0 0 10px; font-size: 11px; line-height: 1.2; letter-spacing: .17em; }
+:is(.insights, .policies) .page-head h1 { font-size: clamp(38px,4.2vw,60px); line-height: 1.03; }
+:is(.insights, .policies) select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23865b47' fill='none' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+:is(.insights, .policies) :is(select,button,a,summary,input):focus-visible { outline: 2px solid var(--river); outline-offset: 2px; }
+:is(.insights, .policies) :is(select,button,a,summary,input) { scroll-margin-top: 100px; }
+body:has(.insights, .policies) #detail { background: var(--paper); color: var(--ink); }
+body:has(.insights, .policies) .d-close button { background: var(--wash); color: var(--ink); }
+body:has(.insights, .policies) .d-close button:hover { background: var(--rule); }
+@media (max-width: 815px) {
+  :is(.insights, .policies) .page-head { padding-top: 94px; margin-bottom: 17px; gap: 8px; }
+  :is(.insights, .policies) .page-head h1 { font-size: clamp(32px,8.7vw,43px); }
+}

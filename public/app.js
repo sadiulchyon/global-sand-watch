@@ -1,4 +1,6 @@
-import {FILTER_KEYS, CSV_COLUMNS, UNEP, UNEP_REPORT, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
+import {insightsPage as showInsights} from './insights.js';
+import {showPolicies} from './policies.js';
+import {FILTER_KEYS, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Load the geographic data only when the Archive is opened.
 let countryMap, SHADES, VIEWS, VIEW_NAMES;
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
@@ -7,7 +9,6 @@ const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view'), dialog = $('#detail');
 const PAGE = 30;
 const STAGES = ['Drivers', 'Extent', 'Impacts', 'Management'], DOMAINS = ['Hydrogeomorphic', 'Ecological', 'Socio-economic'];
-const REPO = 'https://github.com/sadiulchyon/global-sand-watch';
 
 // Watch records are compared by world region, and the research layer is its own group. The colours are a
 // colour-blind-checked palette for the dark surface, in a fixed order: a group keeps its colour whatever its rank.
@@ -25,8 +26,6 @@ async function load() {
   state.basinById = Object.fromEntries(registry.basins.map(b => [b.id, b]));
   state.byGid = new Map(archive.records.map(r => [r.gid, r]));
   state.collections = registry.watches.filter(w => archive.records.some(r => r.watch === w.id));
-  state.groups = Object.keys(GROUP_COLORS).map(name => ({id: name === RESEARCH ? 'research' : name, name, color: GROUP_COLORS[name],
-    filter: name === RESEARCH ? {layer: RESEARCH} : {region: name, layer: WATCHED}, records: archive.records.filter(r => groupOf(r) === name)})).filter(g => g.records.length);
 }
 
 /* ---------- quiet motion: reveal on scroll, figures that count up ---------- */
@@ -781,229 +780,27 @@ function download(text, type, name) {
 }
 
 /* ---------- insights ---------- */
-const SECTIONS = [['framework', 'Drivers to management'], ['impacts', 'Reported impacts'], ['benefits', 'Reported benefits'], ['enforcement', 'Enforcement and conflict'], ['rivers', 'River hotspots'], ['unep', 'UNEP fronts for action'], ['volumes', 'Extraction volumes'], ['gaps', 'Not yet watched'], ['compare', 'Themes by region'], ['timeline', 'Records by year']];
-const legend = groups => `<p class="g-legend">${groups.map(g => `<span><i style="--c:${g.color}"></i>${esc(g.name)} <b>${fmt(g.records.length)}</b></span>`).join('')}</p>`;
-
 function insightsPage() {
-  const groups = state.groups;
-  const cell = (g, key, value) => {
-    const n = g.records.filter(r => (r[key === 'stage' ? 'stages' : 'domains'] || []).includes(value)).length;
-    const p = g.records.length ? n / g.records.length : 0;
-    const tip = `${g.name}: ${fmt(n)} of ${fmt(g.records.length)} records`;
-    return `<td>${n ? `<a href="${href('/archive', {...g.filter, [key]: value})}" style="--p:${p.toFixed(3)}"${p > .42 ? ' class="hi"' : ''} title="${esc(tip)}" aria-label="${esc(tip)}">${(p * 100).toFixed(0)}%</a>` : '<span title="No records">0%</span>'}</td>`;
-  };
-  const matrix = `<div class="table-wrap"><table class="matrix">
-    <thead><tr><th scope="col" rowspan="2">Records from</th><th scope="colgroup" colspan="${STAGES.length}">Stage of the mining system</th><th scope="colgroup" colspan="${DOMAINS.length}" class="gap">Kind of impact</th></tr>
-    <tr>${STAGES.map(v => `<th scope="col">${v}</th>`).join('')}${DOMAINS.map((v, i) => `<th scope="col"${i ? '' : ' class="gap"'}>${v}</th>`).join('')}</tr></thead>
-    <tbody>${groups.map(g => `<tr><th scope="row"><i class="dot" style="--c:${g.color}"></i>${esc(g.name)} <span>${fmt(g.records.length)}</span></th>${STAGES.map(v => cell(g, 'stage', v)).join('')}${DOMAINS.map(v => cell(g, 'domain', v)).join('')}</tr>`).join('')}</tbody></table></div>`;
-
-  const unep = `<div class="unep-grid">${UNEP.map(u => {
-    const list = state.records.filter(r => (r.unep || []).includes(u.n));
-    const studies = list.filter(r => r.layer === RESEARCH).length;
-    return `<a class="unep-card" href="${href('/archive', {unep: u.n})}"><span class="num">${u.n}</span><span class="lab">${esc(u.label)}</span><q class="quote">${esc(u.quote)}</q><span class="cnt">${fmt(list.length - studies)} watch records · ${fmt(studies)} studies</span></a>`;
-  }).join('')}</div>`;
-
-  // Reported impacts: share of each group's records naming each kind of damage.
-  const impactCell = (g, v) => {
-    const n = g.records.filter(r => (r.impacts || []).includes(v)).length, p = g.records.length ? n / g.records.length : 0;
-    const tip = `${g.name}: ${fmt(n)} of ${fmt(g.records.length)} records mention ${v.toLowerCase()}`;
-    return `<td>${n ? `<a href="${href('/archive', {...g.filter, impact: v})}" style="--p:${Math.min(1, p * 2.5).toFixed(3)}"${p > .17 ? ' class="hi"' : ''} title="${esc(tip)}" aria-label="${esc(tip)}">${(p * 100).toFixed(0)}%</a>` : '<span title="No records">0%</span>'}</td>`;
-  };
-  const impactsHtml = `<div class="table-wrap"><table class="matrix plain">
-    <thead><tr><th scope="col">Records from</th>${IMPACT_NAMES.map(v => `<th scope="col">${esc(v)}</th>`).join('')}</tr></thead>
-    <tbody>${groups.map(g => `<tr><th scope="row"><i class="dot" style="--c:${g.color}"></i>${esc(g.name)} <span>${fmt(g.records.length)}</span></th>${IMPACT_NAMES.map(v => impactCell(g, v)).join('')}</tr>`).join('')}</tbody></table></div>`;
-
-  // Reported benefits: a reviewed list, shown by kind of source.
-  const withBenefit = state.records.filter(r => r.benefits?.length);
-  const KINDS = [['news', 'news', r => r.category === 'News', {category: 'News'}], ['official', 'government', r => r.category === 'Official', {category: 'Official'}], ['research', 'research', r => r.layer === RESEARCH, {layer: RESEARCH}]];
-  const benefitsHtml = `<div class="ben-grid">${state.benefits.map(b => {
-    const list = withBenefit.filter(r => r.benefits.includes(b.name));
-    const parts = KINDS.map(([, label, test, f]) => { const n = list.filter(test).length; return n ? `<a href="${href('/archive', {benefit: b.name, ...f})}">${fmt(n)} ${label}</a>` : ''; }).filter(Boolean);
-    const other = list.filter(r => r.layer === WATCHED && !['News', 'Official'].includes(r.category)).length;
-    if (other) parts.push(`${fmt(other)} other`);
-    return `<article class="ben-card"><h3><a href="${href('/archive', {benefit: b.name})}">${esc(b.name)}</a> <span>${fmt(list.length)}</span></h3><p>${esc(b.description)}</p><p class="cnt">${parts.join(' · ')}</p></article>`;
-  }).join('')}</div>`;
-
-  // Enforcement and conflict over time: share of each year's watch records carrying a theme. Shares, not counts,
-  // so that years with more collected records do not look busier for that reason alone.
-  const watchRecs = state.records.filter(r => r.layer === WATCHED && r.date);
-  const byYear = new Map();
-  for (const r of watchRecs) { const y = r.date.slice(0, 4); if (y >= '2010') (byYear.get(y) || byYear.set(y, []).get(y)).push(r); }
-  const eYears = [...byYear.keys()].filter(y => byYear.get(y).length >= 25).sort();
-  const E_THEMES = [['Illegal extraction', '#e76624'], ['Enforcement & penalties', '#338ced'], ['Livelihoods & community conflict', '#d28e05'], ['Violence & intimidation', '#d1495b']];
-  const enforcement = `<div class="trend-grid">${E_THEMES.map(([t, c]) => {
-    const pts = eYears.map(y => { const list = byYear.get(y), n = list.filter(r => r.themes.includes(t)).length; return {y, n, total: list.length, p: n / list.length}; });
-    const top = Math.max(.05, ...pts.map(d => d.p));
-    const all = watchRecs.filter(r => r.themes.includes(t)).length;
-    return `<figure class="trend"><figcaption><a href="${href('/archive', {theme: t, layer: WATCHED})}">${esc(t)}</a> <span>${fmt(all)} watch records</span></figcaption>
-      <div class="trend-bars" role="group" aria-label="${esc(t)}: share of each year's watch records">${pts.map(d => {
-        const tip = `${d.y}: ${fmt(d.n)} of ${fmt(d.total)} watch records (${(d.p * 100).toFixed(0)}%)`;
-        return `<a href="${href('/archive', {theme: t, layer: WATCHED, from: d.y, to: d.y})}" title="${esc(tip)}" aria-label="${esc(tip)}"><i style="height:${(d.p / top * 100).toFixed(1)}%;--c:${c}"></i></a>`;
-      }).join('')}</div>
-      <div class="trend-axis"><span>${eYears[0]}</span><span>peak ${(top * 100).toFixed(0)}%</span><span>${eYears.at(-1)}</span></div></figure>`;
-  }).join('')}</div>`;
-
-  // River hotspots: rivers named in the most watch records. Seas, coasts and lakes are left out.
-  const NOT_RIVER = /coast|ocean|\bsea\b|marine|lake|gulf|bay\b|beach|island|not named|unspecified|various/i;
-  const rivers = new Map();
-  for (const r of state.records) if (r.layer === WATCHED) for (const v of r.rivers) if (v && !NOT_RIVER.test(v)) (rivers.get(v) || rivers.set(v, []).get(v)).push(r);
-  const topRivers = [...rivers.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0])).slice(0, 20);
-  const rMax = topRivers[0]?.[1].length || 1;
-  const riversHtml = `<ol class="hot">${topRivers.map(([name, list]) => {
-    const countries = [...new Set(list.flatMap(r => r.countries))].slice(0, 3).join(', ');
-    const themes = themeShares(list).slice(0, 2).map(([t]) => t).join(' · ');
-    const color = GROUP_COLORS[groupOf(list[0])] || 'var(--sand)';
-    const years = list.map(r => r.date?.slice(0, 4)).filter(Boolean).sort();
-    const span = years.length ? (years[0] === years.at(-1) ? years[0] : `${years[0]}–${years.at(-1)}`) : '';
-    return `<li><a href="${href('/archive', {river: name, layer: WATCHED})}"><span class="hot-name">${esc(name)}<small>${esc(countries)}</small></span>
-      <span class="hot-bar"><i style="width:${(Math.sqrt(list.length / rMax) * 100).toFixed(1)}%;--c:${color}"></i></span>
-      <span class="hot-n">${fmt(list.length)}</span><span class="hot-meta">${esc(themes)}${span ? ` · ${span}` : ''}</span></a></li>`;
-  }).join('')}</ol>`;
-
-  const watched = new Set(state.records.filter(r => r.layer !== RESEARCH).flatMap(r => r.countries));
-  const gaps = new Map();
-  for (const r of state.records) if (r.layer === RESEARCH) for (const c of r.countries) if (!watched.has(c)) gaps.set(c, (gaps.get(c) || 0) + 1);
-  const gapHtml = [...gaps.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 18)
-    .map(([c, n]) => `<a class="gap-chip" href="${href('/archive', {country: c, layer: RESEARCH})}">${esc(c)} <span>${fmt(n)}</span></a>`).join('');
-
-  const per = Object.fromEntries(groups.map(g => [g.id, new Map(themeShares(g.records))]));
-  const compare = legend(groups) + themeShares(state.records).map(([t]) => `<div class="cmp-row"><a class="cmp-label" href="${href('/archive', {theme: t})}">${esc(t)}</a><div class="cmp-bars">${groups.map(g => {
-    const v = per[g.id].get(t) || 0, pct = v / g.records.length * 100;
-    return `<div class="bar" title="${esc(g.name)}: ${fmt(v)} of ${fmt(g.records.length)} records"><i style="width:${pct.toFixed(1)}%;--c:${g.color}"></i><span>${pct.toFixed(0)}%</span></div>`;
-  }).join('')}</div></div>`).join('');
-
-  // Years before 2000 hold a handful of early studies; they share one bar.
-  const years = new Map();
-  for (const r of state.records) {
-    const y = r.date?.slice(0, 4);
-    if (!y) continue;
-    const key = y < '2000' ? 'early' : y;
-    if (!years.has(key)) years.set(key, {});
-    const g = groupOf(r), part = years.get(key);
-    part[g] = (part[g] || 0) + 1;
-  }
-  const ys = [...years.keys()].sort((a, b) => (b === 'early') - (a === 'early') || a.localeCompare(b));
-  const sumOf = y => Object.values(years.get(y)).reduce((a, b) => a + b, 0);
-  const max = Math.max(...ys.map(sumOf));
-  const timeline = legend(groups) + `<div class="timeline" role="group" aria-label="Records per publication year, by world region and research layer">${ys.map(y => {
-    const parts = years.get(y), total = sumOf(y), name = y === 'early' ? 'Before 2000' : y;
-    const detail = groups.filter(g => parts[g.name]).map(g => `${g.name} ${fmt(parts[g.name])}`).join(', ');
-    return `<a class="yr" href="${href('/archive', y === 'early' ? {to: '1999'} : {from: y, to: y})}" title="${esc(`${name}: ${fmt(total)} records. ${detail}`)}" aria-label="${esc(`${name}: ${fmt(total)} records`)}">
-      <span class="stack" style="height:${(total / max * 100).toFixed(1)}%">${groups.map(g => parts[g.name] ? `<i style="flex:${parts[g.name]};--c:${g.color}"></i>` : '').join('')}</span>
-      <span class="yl${y === 'early' || (y % 5 === 0 && y !== '2000') ? ' k' : ''}">${y === 'early' ? '&lt;00' : y.slice(2)}</span></a>`;
-  }).join('')}</div>`;
-
-  view.innerHTML = `<section class="insights wrap">
-    <header class="page-head"><p class="eyebrow">Insights</p><h1>What the evidence shows</h1>
-      <p class="lede">Two published frameworks are used to read the archive: the drivers–extent–impacts–management sequence of the 2026 <a href="https://doi.org/10.1029/2024RG000868"><cite>Reviews of Geophysics</cite> review of river sand and gravel mining</a>, and the six fronts for action of UNEP's ${UNEP_REPORT.year} report <a href="${UNEP_REPORT.url}"><cite>${esc(UNEP_REPORT.title)}</cite></a>, which estimates that "around 50 billion tonnes of sand are extracted every year" (p. 2). Select any figure to open the records behind it.</p></header>
-    <nav class="subnav" aria-label="On this page">${SECTIONS.map(([id, t]) => `<a href="#/insights/${id}" data-jump="${id}">${t}</a>`).join('')}</nav>
-    <section class="block" id="framework" data-reveal><h2>From drivers to management</h2>
-      <p class="sec-note">Share of each region's watch records, and of the research layer, that touch a stage of the mining system and each kind of impact. Research studies carry the review's own coding, or an AI agent's coding of the abstract for studies published after the review. Watch records are indexed by rule from their topics and titles, so their shares are indicative.</p>
-      <p class="swipe">Swipe the table sideways to see every column.</p>
-      <div id="lens-framework">${matrix}</div></section>
-    <section class="block" id="impacts" data-reveal><h2>What extraction is reported to damage</h2>
-      <p class="sec-note">Share of each region's watch records, and of the research layer, that mention each kind of damage in their topics or titles. Indexed by rule, so a record can name several and the shares are indicative. They show what sources report, not how often damage occurs.</p>
-      <p class="swipe">Swipe the table sideways to see every column.</p>
-      <div id="lens-impacts">${impactsHtml}</div></section>
-    <section class="block" id="benefits" data-reveal><h2>What extraction is reported to provide</h2>
-      <p class="sec-note">${fmt(withBenefit.length)} records report a benefit of sand or gravel extraction, as the source states it: a worker's earnings, an official's revenue figure, a study's finding. Candidates were found by keyword and each was read and kept or set aside by hand (reviewed ${esc(state.archive.benefits?.reviewed || '')}), so records added since then are not yet tagged. Many of the same records also report harm. Select a count for the records.</p>
-      <div id="lens-benefits">${benefitsHtml}</div></section>
-    <section class="block" id="enforcement" data-reveal><h2>Illegal mining, enforcement and conflict over time</h2>
-      <p class="sec-note">Share of each year's watch records that carry each theme, from 2010 (years with at least 25 dated records). Shares rather than counts, because collection effort differs between years. Each bar is scaled to that theme's peak year. Select a bar for that year's records.</p>
-      <div id="lens-enforcement">${enforcement}</div></section>
-    <section class="block" id="rivers" data-reveal><h2>River hotspots</h2>
-      <p class="sec-note">The 20 rivers named in the most watch records, with the countries, the two leading themes and the years covered. Counts follow where watches collect and how much the press reports, so they are not a ranking of extraction. Bars use a square-root scale so that smaller rivers stay visible.</p>
-      <div id="lens-rivers">${riversHtml}</div></section>
-    <section class="block" id="unep" data-reveal><h2>UNEP's six fronts for action (2026)</h2>
-      <p class="sec-note">The report finds "two fundamental fault lines in global sand governance", strategic recognition and biodiversity mainstreaming, which "give rise to five persistent gaps"; "Closing them requires coordinated action across six fronts" (pp. XIII–XIV). Each card quotes the report's opening line for that front and counts the records whose topics or titles bear on it. This is a keyword index of relevant evidence. It does not assess whether any country acts on a front.</p>
-      <div class="unep" id="lens-unep">${unep}</div></section>
-    <section class="block" id="volumes" data-reveal><h2>Reported extraction volumes</h2>
-      <p class="sec-note">Extraction figures as reported by individual studies, with the method each used. Periods, units, materials and methods differ, so the figures should not be added up or ranked. Select a study for its summary and source.</p>
-      <div id="lens-volumes"></div></section>
-    <section class="block" id="gaps" data-reveal><h2>Researched, but not yet watched</h2>
-      <p class="sec-note">Countries with the most research studies and no watch collecting press and official records. These are candidates for the next watches.</p>
-      <div class="gaps" id="lens-gaps">${gapHtml}</div></section>
-    <section class="block" id="compare" data-reveal><h2>Compare what each region records</h2>
-      <p class="sec-note">Share of each region's watch records, and of the research layer, touching a theme. Themes are derived by rule from record topics and English titles, so a record can carry several. Differences partly reflect each collection's sources and history: watches follow the press and official record, while the research layer holds studies.</p>
-      <div class="compare" id="compare-themes">${compare}</div></section>
-    <section class="block" id="timeline" data-reveal><h2>Records by source year</h2>
-      <p class="sec-note">Every record with a known date, by the year its source was published. Select a year to open its records.</p>
-      ${timeline}</section>
-  </section>`;
-  volumes();
-  view.querySelector('.subnav').addEventListener('click', e => {
-    const a = e.target.closest('[data-jump]');
-    if (!a) return;
-    e.preventDefault();
-    document.getElementById(a.dataset.jump)?.scrollIntoView({behavior: REDUCED ? 'auto' : 'smooth'});
-    history.replaceState(null, '', a.getAttribute('href'));
-  });
-}
-
-function volumes(country = '', all = false) {
-  const host = $('#lens-volumes', view);
-  const rows = state.records.filter(r => r.reported?.amount);
-  const countries = [...new Set(rows.flatMap(r => r.countries))].sort();
-  const list = rows.filter(r => !country || r.countries.includes(country))
-    .sort((a, b) => (a.countries[0] || 'zz').localeCompare(b.countries[0] || 'zz') || (b.date || '').localeCompare(a.date || ''));
-  const shown = all || country ? list : list.slice(0, 10);
-  const who = r => `${esc((r.authors || '').split(',')[0].replace(/ et al\.?$/, '') || r.publisher)}${r.authors?.includes(',') || /et al/.test(r.authors || '') ? ' et al.' : ''} ${esc(r.date ? r.date.slice(0, 4) : '')}`;
-  host.innerHTML = `<label class="vol-bar">Country <select id="vol-country"><option value="">All (${fmt(rows.length)} studies)</option>${countries.map(c => `<option${c === country ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
-    <div class="table-wrap"><table class="volumes"><thead><tr><th scope="col">Where</th><th scope="col">Reported extraction</th><th scope="col">How it was estimated</th><th scope="col">Study</th></tr></thead>
-    <tbody>${shown.map(r => `<tr><td>${esc(r.countries.join(', ') || 'Several regions')}${r.rivers.length ? `<span>${esc(r.rivers.slice(0, 3).join(', '))}</span>` : ''}</td>
-      <td data-label="Reported extraction">${esc(clip(r.reported.amount, 230))}</td><td data-label="How it was estimated">${esc(clip(r.reported.method || 'Not recorded', 150))}</td>
-      <td data-label="Study"><button type="button" class="link" data-gid="${esc(r.gid)}">${who(r)}</button></td></tr>`).join('')}</tbody></table></div>
-    ${shown.length < list.length ? `<p class="center"><button type="button" class="more" id="vol-all">Show all ${fmt(list.length)}</button></p>` : ''}`;
-  $('#vol-country', host).addEventListener('change', e => volumes(e.target.value));
-  $('#vol-all', host)?.addEventListener('click', () => volumes(country, true));
+  showInsights(view, state, STAGES, DOMAINS, rows => download(csv(rows), 'text/csv;charset=utf-8', 'country-mix.csv'));
 }
 
 /* ---------- policies ---------- */
-// The list of collected policy documents. The comparative analysis built on them is not published for now.
-function policiesPage(params) { drawPolicies(params); }   // render() expects a cleanup function or nothing
-async function drawPolicies(params) {
-  view.innerHTML = '<section class="policies wrap"><p class="loading">Loading the policy documents…</p></section>';
-  if (!state.policy) {
-    try { state.policy = await fetch('data/policy.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('policy'); return r.json(); }); }
-    catch { view.innerHTML = '<div class="load-error wrap" role="alert"><strong>The policy documents could not be loaded.</strong> Reload the page; if it persists, check <code>data/policy.json</code>.</div>'; return; }
-  }
-  if (route().page !== 'policies') return;   // the visitor moved on while it loaded
-  const {countries, updated} = state.policy;
-  const total = countries.reduce((n, c) => n + c.documents.length, 0);
-  const types = [...new Set(countries.flatMap(c => c.documents.map(d => d.docType)))].sort();
-  view.innerHTML = `<section class="policies wrap">
-    <header class="page-head"><p class="eyebrow">Policies</p><h1>Sand extraction laws and policies</h1>
-      <p class="lede">${fmt(total)} primary documents from ${fmt(countries.length)} countries on how river, coastal and marine sand and gravel extraction is governed: statutes, rules, guidelines, court judgments and audits. Each links to the text it was read from.</p></header>
-    <form class="pfilter" role="search" onsubmit="return false">
-      <label><span>Country</span><select name="country"><option value="">All countries (${fmt(countries.length)})</option>${countries.map(c => `<option value="${esc(c.id)}">${esc(c.country)} (${c.documents.length})</option>`).join('')}</select></label>
-      <label><span>Type</span><select name="type"><option value="">All types</option>${types.map(t => `<option>${esc(t)}</option>`).join('')}</select></label>
-      <label class="grow"><span>Search</span><input name="q" type="search" placeholder="Title, issuer or number"></label>
-    </form>
-    <p id="pcount" class="sec-note"></p>
-    <div id="plist"></div>
-    <p class="sec-note">Data updated ${esc(dateLabel({date: updated}))}. Each document's address was opened and its date checked against the page when it was collected; a status of Unknown means whether it is still in force was not established.</p>
-  </section>`;
-  const form = $('.pfilter', view);
-  form.country.value = countries.some(c => c.id === params.country) ? params.country : '';
-  form.type.value = types.includes(params.type) ? params.type : '';
-  form.q.value = params.q || '';
-  const docHtml = d => { const url = safeUrl(d.url), rec = d.recordId && state.byGid.get(d.recordId);
-    return `<li class="pdoc"><p class="pt">${url ? `<a href="${esc(url)}">${esc(d.title)}</a>` : esc(d.title)}</p>
-      ${d.originalTitle && d.originalTitle !== d.title ? `<p class="po">${esc(d.originalTitle)}</p>` : ''}
-      <p class="pm">${[d.issuer, d.number, d.docType, d.jurisdiction && d.jurisdiction !== 'National' ? d.jurisdiction : '', d.date ? dateLabel({date: d.date}) : '', d.status, d.language].filter(Boolean).map(esc).join(' · ')}</p>
-      ${d.host ? `<p class="ph">${esc(d.host)}</p>` : ''}
-      ${rec ? `<p class="pr">In the archive: <button type="button" class="link" data-gid="${esc(rec.gid)}">${esc(clip(rec.titleEn || rec.title, 90))}</button></p>` : ''}</li>`; };
-  const draw = () => {
-    const c0 = form.country.value, t0 = form.type.value, q = form.q.value.trim().toLowerCase();
-    const match = d => (!t0 || d.docType === t0) && (!q || [d.title, d.originalTitle, d.issuer, d.number].some(x => (x || '').toLowerCase().includes(q)));
-    const groups = countries.filter(c => !c0 || c.id === c0).map(c => [c, c.documents.filter(match)]).filter(([, ds]) => ds.length);
-    const n = groups.reduce((k, [, ds]) => k + ds.length, 0);
-    $('#pcount', view).textContent = `${fmt(n)} of ${fmt(total)} documents.`;
-    $('#plist', view).innerHTML = groups.map(([c, ds]) => `<section class="pgroup"><h2>${esc(c.country)} <span>${ds.length}</span></h2><ul>${ds.map(docHtml).join('')}</ul></section>`).join('') || '<p class="empty">No documents match.</p>';
-    history.replaceState(null, '', href('/policies', {country: c0, type: t0, q: form.q.value.trim()}));
-  };
-  form.addEventListener('input', draw);
-  draw();
+function policiesPage(params) {
+  const area = document.createElement('section');
+  area.className = 'policies wrap';
+  area.innerHTML = '<p class="loading">Loading the policy documents…</p>';
+  view.replaceChildren(area);
+  const draw = () => showPolicies(area, state, params, route().anchor, toast);
+  if (state.policy) { draw(); return; }
+  fetch('data/policy.json', {cache:'no-cache'}).then(r => {
+    if (!r.ok) throw new Error('policy');
+    return r.json();
+  }).then(data => {
+    state.policy = data;
+    if (area.isConnected) draw();
+  }).catch(() => {
+    area.innerHTML = '<div class="load-error" role="alert">The policy documents could not be loaded. Reload the page to try again.</div>';
+  });
 }
 
 /* ---------- record dialog ---------- */

@@ -1,6 +1,8 @@
 // Validate the registry, the aggregated archive, the adapters and the browser helpers.
 // Run before every build: node scripts/check.mjs
 import assert from 'node:assert/strict';
+import {countrySelection, comparisonRows, documentDate, indexPolicies, searchPolicies} from '../public/policy-data.js';
+import {compareThemes, countryMix, histories, benefitRows, extractionRows} from '../public/analysis.js';
 import {readFileSync, existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -165,12 +167,61 @@ for (const w of registry.watches.filter(w => w.hosted && existsSync(path.join(ro
   ok(c.watch === w.id && c.idPrefix === w.prefix && c.basins.every(b => w.basins.includes(b.id)), `${w.id}: collector config matches registry`);
 }
 
+// Insights uses records as the denominator, even when several tags apply.
+{
+  const sample = (name, date, n) => Array.from({length:n}, () => ({
+    countries: [name], date, themes:name==='A'?['topic','another']:[]
+  }));
+  const early = [...sample('A','2016',10),...sample('B','2020',30)];
+  const late = [...sample('A','2021',30),...sample('B','2025',10)];
+  const excluded = [...sample('C','2018',9),...sample('C','2021',50),
+    ...sample('A','2026',10),...sample('A',null,10),{countries:['A','B'],date:'2023',themes:[]}];
+  const mix = countryMix([...early,...late,...excluded],'topic',2025);
+  ok(mix.rows.length===2 && mix.rates[0]===25 && mix.rates[1]===75, 'fixed periods, single countries and minimum sample in both periods');
+  ok(mix.fixed===25 && mix.rows.every(r=>r.without===0), 'changing sample weights alone leaves the standardized rate unchanged');
+  ok(mix.influence.effect===50 && !countryMix(early,'topic',2025).rows.length,'sensitivity and empty periods');
+  const pair = compareThemes(early,late,['absent','topic']);
+  ok(pair[0].name==='topic' && pair[0].difference===50 && !compareThemes([],late,['topic']).length,'source differences use shares');
+  const point = {place:[1,2,'town','Example'],countries:['A'],date:'2016'};
+  const p = histories([point,point,{...point,date:'2018',countries:['A','B']},{...point,date:'2026'},...early],2016,2025);
+  ok(p.length===1 && p[0].years.size===2 && p[0].n===3 && p[0].countries.join()==='A', 'repeated place reports grouped by point and publication year');
+  const {rows,reviewed} = benefitRows(recs,archive.benefits.categories);
+  ok(rows.every(r=>r.parts.reduce((s,v)=>s+v,0)===r.n && r.n===filterRecords(recs,{benefit:r.name}).length && r.overlap<=r.n),'benefit sources partition each Archive selection');
+  ok(reviewed.length===recs.filter(r=>r.benefits.length).length,'count a reviewed record once across benefits');
+  const lit = recs.filter(r=>r.layer==='Research literature');
+  const estimates = extractionRows(lit,registry.basins);
+  ok(estimates.length>0 && estimates.every(g=>g.figures===filterRecords(lit,{basin:g.id}).filter(r=>r.reported?.amount).length),'literature figures use the same basin groups as the archive');
+}
+
+// Policy comparisons and library links use the same public catalogue.
+{
+  const {countries} = JSON.parse(read('public/data/policy.json'));
+  const index = indexPolicies(countries);
+  const ids = new Set(countries.map(c=>c.id));
+  const picks = countrySelection(countries,[countries[0].id,countries[0].id,'missing',countries[1].id].join(','));
+  ok(picks.length===2 && picks.every(id=>ids.has(id)), 'policy country selectors drop unknown and duplicate countries');
+  for(const by of ['type','area','status','custom']) {
+    const rows = comparisonRows(countries,by);
+    countries.forEach((c,i)=>{
+      const documents = rows.flatMap(row=>row.cells[i]);
+      ok(documents.length===c.documents.length && new Set(documents).size===documents.length, c.id+' has each document exactly once by '+by);
+    });
+  }
+  const topic = comparisonRows([{documents:[{title:'Sand export licence'},{title:'Minerals Act'}]}],'topic');
+  ok(topic.filter(row=>row.cells[0].length).length===3, 'multiple policy title matches allowed');
+  ok(documentDate({date:'2016'})==='2016' && documentDate({date:'2020-01'})==='Jan 2020' && documentDate({})==='Date unavailable','keep policy date precision');
+  for(const {country,doc} of index){
+    ok(searchPolicies(index,{country:country.id,q:doc.sid,type:doc.docType,status:doc.status,language:doc.language}).some(x=>x.doc===doc),'library finds '+doc.sid);
+    ok(Boolean(safeUrl(doc.url)) && !!documentDate(doc),'document source and date '+doc.sid);
+  }
+}
+
 // Static assets referenced by the page
 const html = read('public/index.html');
-const page = html + read('public/app.js');   // the views are drawn by app.js
+const page = html + read('public/app.js') + read('public/insights.js');
 for (const id of ['lit-regions', 'lens-framework', 'lens-unep', 'lens-impacts', 'lens-benefits', 'lens-enforcement', 'lens-rivers', 'lens-volumes', 'lens-gaps', 'export-ris', 'toast', 'detail']) ok(page.includes(`id="${id}"`), `page has #${id}`);
-for (const ref of ['styles.css', 'app.js', 'assets/mark.svg']) ok(html.includes(ref) && existsSync(path.join(root, 'public', ref)), `asset ${ref}`);
-for (const mod of ['core.js', 'map.js', 'util.js']) ok(existsSync(path.join(root, 'public', mod)), `module ${mod}`);
+for (const ref of ['styles.css', 'atlas.css', 'insights.css', 'policies.css', 'app.js', 'assets/mark.svg']) ok(html.includes(ref) && existsSync(path.join(root, 'public', ref)), `asset ${ref}`);
+for (const mod of ['core.js', 'map.js', 'util.js', 'insights.js', 'analysis.js', 'policies.js', 'policy-data.js']) ok(existsSync(path.join(root, 'public', mod)), `module ${mod}`);
 ok(existsSync(path.join(root, 'public/world-shapes.js')), 'world shapes built');
 
 console.log(`${checks} checks passed · ${recs.length} records · ${archive.watches.filter(w => w.records).length} contributing watches`);
