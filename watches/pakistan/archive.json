@@ -3229,6 +3229,59 @@
     "60 per cent of the work had been completed"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PAK-067",
+   "title": "‘Illegal’ structures along rivers in Swat, Dir demolished",
+   "titleEn": "'Illegal' structures along rivers in Swat, Dir demolished",
+   "publisher": "Dawn",
+   "authors": "Dawn Report",
+   "category": "News",
+   "date": "2025-07-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published July 3, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Pakistan"
+   ],
+   "basins": [
+    "indus"
+   ],
+   "counties": [
+    "Khyber Pakhtunkhwa"
+   ],
+   "location": "Swat River at Fizagat and Birkot tehsil (Swat); Panjkora River between Akhagram and Shago Kas (Lower Dir)",
+   "rivers": [
+    "Swat River",
+    "Panjkora River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "mining ban defied",
+    "lease cancellation",
+    "Section 144",
+    "FIRs",
+    "river encroachment"
+   ],
+   "summary": "After flash floods on the Swat River killed over a dozen tourists, Khyber Pakhtunkhwa authorities stepped up demolitions of riverside structures in Swat and Lower Dir. Locals told the paper that contractors were still mining sand and gravel openly from the Swat River where officials were absent, despite a Section 144 ban and the cancellation of mining leases; the Swat deputy commissioner said all leases in the river had been cancelled, and a district spokesman said 14 FIRs had been registered in Birkot tehsil in 48 hours for violating the ban. Along the Panjkora, irrigation officials identified 38 illegal structures over a 30 km stretch, and in Bajaur stone-crushing plants on a nullah bank were demolished or sealed.",
+   "hasLocalSummary": false,
+   "limitations": "Mining is one part of a wider encroachment report; claims of continued mining come from locals. Stone-crushing plants in Bajaur are not tied to sand extraction on the page.",
+   "url": "https://www.dawn.com/news/1921691",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-12",
+   "figureQuotes": [
+    "14 FIRs had been registered over the last 48 hours in Birkot tehsil over violation of the Section 144",
+    "38 illegal structures have been identified along a 30km stretch between Akhagram and Shago Kas",
+    "all the lease agreements for mining in the Swat River had been cancelled",
+    "which claimed lives of over a dozen tourists"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3414,6 +3467,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-12-10",
+   "date": "2026-12-12",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-9",
    "date": "2026-12-12",
