@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "watch": "dr-congo",
  "records": [
   {
@@ -1891,6 +1891,60 @@
     "Selon lui, la REGIDESO exploite cette carrière depuis 1971."
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "COD-041",
+   "title": "La rivière N’djili transformée en une carrière de sable",
+   "titleEn": "The N'djili River turned into a sand quarry",
+   "publisher": "MediaCongo",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-08-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29.08.2022",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "DR Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Kinshasa"
+   ],
+   "location": "N'djili River, communes of N'djili, Kimbanseke and Kisenso, Kinshasa",
+   "rivers": [
+    "N'djili River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "artisanal river sand dredging",
+    "livelihoods",
+    "sand prices",
+    "child labour",
+    "health risks"
+   ],
+   "summary": "MediaCongo describes young people from the Kinshasa communes of N'djili, Kimbanseke and Kisenso who dive into the N'djili River to scoop sand from its bed and sell it, mainly to house builders. Working from canoes held in place with bamboo poles, they descend with 15-litre buckets; a medium canoe needs about ten dives and a large one about twenty. A medium canoe load sells for about 3000 Congolese francs and a large one for 5000, and wholesalers with tipper trucks buy by the truckload, equal to ten medium canoes. A doctor quoted by the outlet warns the work can cause hernias and other ailments, and the article notes that minors also take part. It says the trade has gone on for about a decade.",
+   "hasLocalSummary": false,
+   "limitations": "Short descriptive report with no named official source; prices and practices are as described by the outlet. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mediacongo.net/article-actualite-109757_la_riviere_n_djili_transformee_en_une_carriere_de_sable.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "descendent au fond de la rivière avec un sot de 15L",
+    "Il faut une dizaine de tours en moyenne pour remplir pirogue",
+    "il en faut une vingtaine de tours pour en remplir une plus grande",
+    "Le prix de la quantité du sable de la pirogue moyenne est estimé à 3000 FC",
+    "celui de la grande à 5000 FC",
+    "Une benne vaut la quantité de dix pirogues moyennes",
+    "depuis une décennie que ce métier est exercé"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1996,6 +2050,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-5",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-4",
    "date": "2026-12-06",

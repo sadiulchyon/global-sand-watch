@@ -3411,6 +3411,106 @@
     "criminal proceedings were instituted against 17 persons for violating conditions of their permits"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "UGA-082",
+   "title": "Parliament stops three companies from mining sand in Lwera",
+   "titleEn": "Parliament stops three companies from mining sand in Lwera",
+   "publisher": "Nile Post",
+   "authors": "Kenneth Kazibwe",
+   "category": "News",
+   "date": "2023-02-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Saturday, February 4, 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Mpigi",
+    "Gomba",
+    "Kalungu"
+   ],
+   "location": "Lwera wetland along the Kampala-Masaka highway",
+   "rivers": [
+    "Lwera wetland",
+    "Lake Victoria"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "parliamentary oversight",
+    "suspension",
+    "wetland degradation",
+    "road damage",
+    "permits"
+   ],
+   "summary": "Uganda's parliamentary committee on environment and natural resources made an unannounced visit to the Lwera wetland along the Kampala-Masaka highway and suspended sand mining by three companies with immediate effect, finding their activities illegal under NEMA provisions. The committee chair said so much sand had been taken that miners were digging beneath the highway, which he warned could collapse, and linked repeated road repairs to the extraction. The companies declined to show their permits and one blocked the access road with soil. MPs ordered the firms closed until they produce permits. The report notes the 20 kilometre wetland drains Gomba, Mpigi and Kalungu catchments into Lake Victoria and that public complaints about flooding had gone unanswered.",
+   "hasLocalSummary": false,
+   "limitations": "Claims are those of the committee chair as reported; the companies' response is not given. The page does not state extraction volumes.",
+   "url": "https://nilepost.co.ug/news/153128/parliament-stops-three-companies-from-mining-sand-in-lwera",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "visit to assess the situation in the expansive 20 kilometre wetland",
+    "suspended sand mining activities by three companies in Lwera"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "UGA-083",
+   "title": "Sand Mining On Lake Victoria Must Stop — MPs",
+   "titleEn": "Sand mining on Lake Victoria must stop, MPs say",
+   "publisher": "Uganda Mirror (republishing Parliamentary News)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-02-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2018/02/06",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Kalungu",
+    "Mpigi"
+   ],
+   "location": "Lake Victoria and Lwera wetland",
+   "rivers": [
+    "Lake Victoria",
+    "Lwera wetland"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "parliament directive",
+    "dredging",
+    "regulation gap",
+    "fish breeding grounds",
+    "construction demand"
+   ],
+   "summary": "Uganda's Parliament directed a halt to all sand mining on Lake Victoria and in the Lwera wetland until Cabinet gave its position, the second such directive after a natural resources committee visit the year before. The energy minister told the House her ministry had no mandate because the Constitution exempts sand used in construction, and said regulations were being prepared. MPs complained that government ignored House resolutions and continued to launch dredging by private firms, citing a company dredging sand from the lake despite criminal charges. One MP cited an inter-ministerial finding that lake dredging harms fish breeding grounds, while a state minister argued that stopping sand mining would hurt projects such as Karuma dam.",
+   "hasLocalSummary": false,
+   "limitations": "Republication of a Parliament of Uganda news item on a news site; the original parliamentary page was not used. Positions are those of MPs and ministers in debate; Cabinet's later decision is not reported.",
+   "url": "https://ugmirror.com/index.php/2018/02/06/sand-mining-lake-victoria-must-stop-mps/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -3643,9 +3743,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Uganda Mirror (republishing Parliamentary News)",
+   "url": "https://ugmirror.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-13",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-12",
    "date": "2026-12-14",

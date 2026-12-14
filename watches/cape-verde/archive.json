@@ -3282,6 +3282,56 @@
     "que entrou com 3.305.788 escudos"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "CPV-069",
+   "title": "Apanha de areia, uma ameaça ambiental que alimenta muitas famílias em Cabo Verde",
+   "titleEn": "Sand gathering, an environmental threat that feeds many families in Cape Verde",
+   "publisher": "Expresso das Ilhas (Lusa)",
+   "authors": "Expresso das Ilhas",
+   "category": "Context",
+   "date": "2017-05-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30 mai 2017 0:46",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Cape Verde"
+   ],
+   "basins": [
+    "cv-coast"
+   ],
+   "counties": [
+    "Santiago"
+   ],
+   "location": "Ribeira da Barca, Santa Catarina municipality; also Rincão and Ribeira da Prata (Tarrafal)",
+   "rivers": [
+    "Ribeira da Barca beach"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Livelihoods",
+    "Women sand gatherers",
+    "Health impacts",
+    "Beach sand ban",
+    "Manufactured sand"
+   ],
+   "summary": "A Lusa feature carried by Expresso das Ilhas describes women in Ribeira da Barca, on Santiago island, who have gathered beach sand and gravel for decades to feed their families despite a government ban. Women interviewed say they know it is illegal and harms their health but have no alternative; one says she would quit for a steady job even at 200 escudos a day. A women's association lists arthritis, blindness, infections and deafness among the health problems and says other affected places include Rincão and Ribeira da Prata. The article recalls the February resolution suspending beach sand extraction, and the environment minister says the government is preparing to license crushers on Fogo, Sal and São Vicente.",
+   "hasLocalSummary": false,
+   "limitations": "Feature based on interviews; no figures on the number of sand gatherers or volumes removed. English headline and summary are machine-assisted translations.",
+   "url": "https://expressodasilhas.cv/pais/2017/05/30/apanha-de-areia-uma-ameaca-ambiental-que-alimenta-muitas-familias-em-cabo-verde/53400",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "mesmo ganhando 200 escudos por dia, deixava a apanha de areia",
+    "licenciar britadeiras nas ilhas do Fogo, Sal e São Vicente"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3414,9 +3464,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Expresso das Ilhas (Lusa)",
+   "url": "https://expressodasilhas.cv/",
+   "kind": "Context",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-9",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-8",
    "date": "2026-12-14",

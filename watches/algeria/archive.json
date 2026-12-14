@@ -5897,6 +5897,98 @@
     "le 1er contrat a expiré le mois de juin 2018"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "DZA-121",
+   "title": "Massacre à huis clos",
+   "titleEn": "Massacre behind closed doors: sand quarries strip the Oued Soummam",
+   "publisher": "La Dépêche de Kabylie",
+   "authors": "N. Maouche",
+   "category": "News",
+   "date": "2009-08-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14 août 2009",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Algeria"
+   ],
+   "basins": [
+    "dz-rivers"
+   ],
+   "counties": [
+    "Béjaïa"
+   ],
+   "location": "Soummam valley",
+   "rivers": [
+    "Oued Soummam"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbed sand extraction",
+    "Sand quarries",
+    "Groundwater",
+    "River course change"
+   ],
+   "summary": "La Dépêche de Kabylie reports that at least ten sand quarries are exploiting the bed of the Oued Soummam in an anarchic, unrestrained way, with daily convoys of tractors and heavy trucks carrying sand to building sites. Beyond the quarries, many individuals dig the riverbed by shovel or machine, often to supplement low incomes. The paper says the irrational extraction has left huge craters in the major bed of the Soummam, even diverting the course of the river and its tributaries. It warns that removing the sandy substrate, which acts as a filter, exposes the aquifer to pollution carried by the river.",
+   "hasLocalSummary": false,
+   "limitations": "Reporter's account; no official figures, named quarries or volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.depechedekabylie.com/74641-massacre-a-huis-clos/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Au moins une dizaine de sablières se livrent à une exploitation"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "DZA-122",
+   "title": "Aït Yahia Moussa A cause du pillage de sable – Le pont et le puits d'eau menacés",
+   "titleEn": "Aït Yahia Moussa: sand looting threatens the bridge and water well",
+   "publisher": "La Dépêche de Kabylie",
+   "authors": "A. Mohamed",
+   "category": "News",
+   "date": "2011-08-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 août 2011",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Algeria"
+   ],
+   "basins": [
+    "dz-rivers"
+   ],
+   "counties": [
+    "Tizi Ouzou"
+   ],
+   "location": "Aït Yahia Moussa, Oued Ksari",
+   "rivers": [
+    "Assif N'Tletta"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Bridge damage",
+    "Groundwater",
+    "Local government"
+   ],
+   "summary": "In Aït Yahia Moussa, sand looting along the wadi known as Assif N'Tletta has intensified in recent years, with machines extracting sand a few hundred metres from the bridge linking western villages to the municipal centre. A resident of Oued Ksari fears the bridge will collapse and that the only borehole supplying the centre will dry up, and asks the authorities to step in. A local source says the danger comes less from small sand sifters than from machines that take everything, that laws to protect rivers are ignored and that the municipality earns nothing from the extraction. Some of the dug-out area has been occupied by people building stalls.",
+   "hasLocalSummary": false,
+   "limitations": "Based on residents and an unnamed local source; no figures or official response. English headline and summary are machine-assisted translations.",
+   "url": "https://www.depechedekabylie.com/98545-le-pont-et-le-puits-deau-menaces/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -6052,6 +6144,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-17",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-16",
    "date": "2026-12-14",

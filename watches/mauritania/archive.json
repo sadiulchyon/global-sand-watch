@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "watch": "mauritania",
  "records": [
   {
@@ -783,6 +783,56 @@
     "خاصة المناطق الضعيفة فيه والتي حددتها السلطات المختصة بـ11 منطقة"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "MRT-017",
+   "title": "Ecologie : 2 poids, 2 mesures: Protection de la faune marine, OUI, Protection de Nouakchott et du littoral, NON ?",
+   "titleEn": "Ecology, double standards: protect marine fauna yes, protect Nouakchott and the coast no?",
+   "publisher": "Nouakchott Info (via Cridem)",
+   "authors": "El Hadj Popèye Cissé",
+   "category": "News",
+   "date": "2006-03-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16-03-2006 16:48",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Mauritania"
+   ],
+   "basins": [
+    "mr-coast"
+   ],
+   "counties": [
+    "Nouakchott"
+   ],
+   "location": "Nouakchott coastal dune barrier, beach quarters near Socogim Plage",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal dune sand mining",
+    "sand export",
+    "Cape Verde contract",
+    "night-time looting",
+    "flood risk"
+   ],
+   "summary": "Nouakchott Info, republished by Cridem, questions reports that Mauritania agreed to sell sand to Cape Verde: a Cape Verdean firm working with the Dutch dredging company Boskalis signed a contract with the Cape Verde government to import sand from Mauritania for construction, citing nearly 5 million tonnes and 3 million cubic metres over two years. The parties declined to comment and no Mauritanian source would say where the sand would be taken. The reporter found manual diggers and night-time trucks still taking sand along Nouakchott's beach despite gendarmerie raids, and a sand pit operator near Socogim Plage that had not removed its equipment as ordered. An urban planner and a Green party leader condemned taking sand from the coastal dune barrier that shields the city from the sea.",
+   "hasLocalSummary": false,
+   "limitations": "Opinion-tinged report; the export contract is described from Cape Verdean press and a French embassy press review, and Mauritanian authorities did not confirm it or name extraction sites. English headline and summary are machine-assisted translations.",
+   "url": "http://www.cridem.org/C_Info.php?article=3454",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "exportation de près de 5 millions de tonnes de sable",
+    "3 millions de mètres cubes de matériau extrait, soit l’équivalent de 4.800.000 tonnes de sable",
+    "sur des périodes de 42 semaines étalées sur deux ans"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -915,9 +965,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Nouakchott Info (via Cridem)",
+   "url": "http://www.cridem.org/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-5",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",
