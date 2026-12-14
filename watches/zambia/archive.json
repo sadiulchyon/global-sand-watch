@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "zambia",
  "records": [
   {
@@ -1160,6 +1160,99 @@
     "a fine not exceeding eighty penalty units or to imprisonment for a period not exceeding six months"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ZMB-026",
+   "title": "Debates- Tuesday, 26th February, 2013 (Question 389: Sand mining)",
+   "titleEn": "National Assembly debates: minister answers question on sand mining near cities and towns",
+   "publisher": "National Assembly of Zambia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2013-02-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Debates- Tuesday, 26th February, 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Zambia"
+   ],
+   "basins": [
+    "zm-other"
+   ],
+   "counties": [
+    "Lusaka"
+   ],
+   "location": "Areas near cities and towns; Katuba near Lusaka",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "parliamentary question",
+    "river bed pits",
+    "licensing",
+    "ZEMA designated areas",
+    "polluter pays"
+   ],
+   "summary": "Answering a parliamentary question, a deputy minister of lands, natural resources and environmental protection said sand mining near towns turns river beds into deep pits, erodes river banks, pollutes water and damages infrastructure. He said under the Environmental Management Act the polluter must repair damage, but the government pays when no one can be identified, and listed jobs, local levies and infrastructure as economic benefits. ZEMA had asked sand miners to work only in designated areas, but he said this had not worked and new measures were being considered. Asked about Katuba near Lusaka, the minister said no area had been designated there, that miners ignore the licence requirement, and that most current sand mining was illegal.",
+   "hasLocalSummary": false,
+   "limitations": "Official record of a ministerial answer; no specific river, quantity or enforcement figures are given, so the national basin tag is used.",
+   "url": "https://www.parliament.gov.zm/node/737",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "the environmental concerns in relation to mining of sand in areas near towns and cities include: (a) transformation of river beds into deep pits"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ZMB-027",
+   "title": "Thursday, 29th June, 2023 (National Assembly debates)",
+   "titleEn": "National Assembly debates: Green Economy minister cites committee call to curb illegal sand mining at Magoye River",
+   "publisher": "National Assembly of Zambia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-06-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Thursday, 29th June, 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Zambia"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [
+    "Southern"
+   ],
+   "location": "Magoye River",
+   "rivers": [
+    "Magoye River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "parliamentary debate",
+    "river siltation",
+    "water recharge areas",
+    "catchment restoration"
+   ],
+   "summary": "During debate on a parliamentary committee report, Zambia's Minister of Green Economy and Environment drew attention to the report's call to curb illegal sand mining at the Magoye River. He said the report described the Magoye as already degraded, flowing only in the rainy season because of siltation caused by gardening, charcoal burning, farming and sand mining around it. He told the House that farming and sand mining were taking place right on river banks across the country, causing siltation and shortening the months rivers flow, and said his ministry and the water ministry were working with GIZ on a project to restore the ecosystem in the area, where he said cattle production was falling.",
+   "hasLocalSummary": false,
+   "limitations": "Ministerial remarks in a wider debate on a committee report; the record gives no figures on the scale of sand mining. Magoye River is a Kafue tributary, so the Zambezi basin tag is used.",
+   "url": "https://www.parliament.gov.zm/node/11149",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "On page 27, the report talks about curbing the illegal sand mining at Magoye River."
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1292,9 +1385,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "National Assembly of Zambia",
+   "url": "https://www.parliament.gov.zm/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-6",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-5",
    "date": "2026-12-12",

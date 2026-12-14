@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "watch": "tanzania",
  "records": [
   {
@@ -2735,6 +2735,54 @@
     "malipo ya wastani wa shilingi milioni 15 kama mrabaha kwa Ofisi ya Afisa Madini Mkazi wa Mkoa wa Dodoma kwa kila mwezi"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "TZA-069",
+   "title": "Naibu Waziri Khamis azitaka Serikali za Mitaa kusimamia Sheria ya Mazingira",
+   "titleEn": "Deputy Minister Khamis tells local governments to enforce the Environment Act",
+   "publisher": "Vice President's Office (Union and Environment), Tanzania",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-06-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jun, 07 2024",
+   "studyPeriod": "Not specified",
+   "language": "Swahili",
+   "countries": [
+    "Tanzania"
+   ],
+   "basins": [
+    "tz-coastal"
+   ],
+   "counties": [
+    "Dar es Salaam"
+   ],
+   "location": "Kawe constituency, Kinondoni district; Ukwamani Mzimuni and Mbezi A street, Kawe ward",
+   "rivers": [
+    "Mbezi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "parliamentary answer",
+    "river widening",
+    "local government enforcement",
+    "river sand clearing contract"
+   ],
+   "summary": "Answering a question in Parliament from the Kawe MP about rivers widening and threatening lives and property, Deputy Minister Khamis Hamza Khamis said human activities, especially sand digging, contribute to environmental damage. He called on local councils nationwide to enforce the Environmental Management Act and to educate communities so river widening can be controlled. He said Kinondoni District Council and the Wami-Ruvu Basin had in April 2024 signed a contract with a private company to clear sand, silt and solid waste and control bank erosion on the Mbezi River at Ukwamani Mzimuni, and that sand would also be cleared from the beach at Mbezi A in Kawe ward, work he said was ongoing.",
+   "hasLocalSummary": false,
+   "limitations": "Government press release summarising a ministerial answer; it does not quantify the sand dug or say whether the cleared sand is sold. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vpo.go.tz/news/naibu-waziri-khamis-azitaka-serikali-za-mitaa-kusimamia-sheria-ya-mazingira",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "leo tarehe 07 Juni, 2024 wakati akijibu swali la Mbunge wa Kawe",
+    "Bonde la Wami-Ruvu Aprili, 2024 iliingia mkataba na Kampuni ya Meg Business Solution Limited"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2947,9 +2995,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Vice President's Office (Union and Environment), Tanzania",
+   "url": "https://www.vpo.go.tz/",
+   "kind": "Official",
+   "languages": [
+    "Swahili"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-6",
    "date": "2026-12-06",

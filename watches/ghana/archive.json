@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "ghana",
  "records": [
   {
@@ -6987,6 +6987,56 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "mixed"
+  },
+  {
+   "id": "GHA-156",
+   "title": "The Prevalence of Sand Winning Activities in Ghana: A Call for Urgent Action",
+   "titleEn": "The prevalence of sand winning activities in Ghana: a call for urgent action (statement in Parliament)",
+   "publisher": "Parliament of Ghana",
+   "authors": "Hon Ida Adjoa Asiedu (Ayensuano) and contributing Members",
+   "category": "Official",
+   "date": "2025-07-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Tuesday, 1st July, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ghana"
+   ],
+   "basins": [
+    "gh-coast"
+   ],
+   "counties": [
+    "Eastern",
+    "Central"
+   ],
+   "location": "Ayensuano constituency (Coaltar, Kraboa, Otuase, Anfaso, Asuboi, Krabo); Mfantseman constituency",
+   "rivers": [
+    "Ochi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "parliamentary statement",
+    "farmland destruction",
+    "violence",
+    "water supply",
+    "regulation"
+   ],
+   "summary": "In a statement to Parliament, the Ayensuano MP said sand winning, often carried out in river channels, floodplains and on coasts, was causing havoc on farmland in her constituency, leaving open pits that fill with water, and called on assemblies and the EPA to enforce mining law. She said that on 17 January 2025 sand miners accompanied by land guards attacked protesting farmers at Krabo, killing two people. The Mfantseman MP said people mine sand along the Ochi River, on which his constituency depends for water, leaving large holes that disrupt the town's supply and in which children fetching water had died. The former defence minister warned that unregulated sand winning by rivers and streams could become as hard to stop as galamsey.",
+   "hasLocalSummary": false,
+   "limitations": "Statements by Members of Parliament in the official record; claims about deaths and damage are the MPs' own and are not independently verified here. The Ayensuano sites are named without a river, so the coastal-rivers basin is assumed from the Ochi River and the location.",
+   "url": "https://www.parliament.gh/floor?dis=114",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "on 17th January, 2025, residents of Krabo in the Ayensuano Constituency",
+    "This sad incident led to the killing of two persons with several others injured"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -7309,9 +7359,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Parliament of Ghana",
+   "url": "https://www.parliament.gh/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-13",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-12",
    "date": "2026-12-13",

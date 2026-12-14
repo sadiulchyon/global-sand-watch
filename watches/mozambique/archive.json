@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "mozambique",
  "records": [
   {
@@ -1884,6 +1884,57 @@
     "A renovação da licença deverá ser solicitada até sessenta dias antes da data do seu termo"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "MOZ-041",
+   "title": "Erosão ameaça desalojar dezenas de famílias no centro de Mocambique",
+   "titleEn": "Erosion threatens to displace dozens of families in central Mozambique",
+   "publisher": "RTP Notícias (Lusa)",
+   "authors": "Lusa",
+   "category": "News",
+   "date": "2014-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Chimoio, Moçambique, 24 fev (Lusa) (Dateline reads '24 fev (Lusa)'; page metadata gives the year: '2014-02-24 09:33:51' (checked by hand); confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Mozambique"
+   ],
+   "basins": [
+    "mz-other"
+   ],
+   "counties": [
+    "Manica"
+   ],
+   "location": "Chimoio city (Mudzingaze, Josina Machel neighbourhoods); streams around the city including the Matadouro",
+   "rivers": [
+    "Matadouro River",
+    "streams around Chimoio"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "riverbed sand mining",
+    "gully erosion",
+    "housing at risk",
+    "urban construction demand",
+    "weak environmental planning"
+   ],
+   "summary": "Lusa reports from Chimoio, capital of Manica province, that huge erosion craters along the streams that cut through the city's suburbs are endangering homes and could force dozens of families out. Residents near the Matadouro River describe soil giving way; erosion destroyed eight graves in a traditional cemetery in Mudzingaze, and some neighbours were resettled in 2012. A source in the environment sector told Lusa that sand mining from stream beds to feed the city's booming construction industry is growing alongside the craters, and Manica's provincial director for environmental action said the craters form because extracted river sand is not replaced, so channels widen until erosion follows. The province had no erosion-correction plan, pending a national neighbourhood planning programme launched in 2013.",
+   "hasLocalSummary": false,
+   "limitations": "The link between sand mining and the craters is stated by an unnamed environment-sector source and the provincial environment director; no volumes, operators or enforcement are reported. Rains are also cited as a cause. Basin tag assumed national (mz-other) because the streams are not tied to a named major river. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rtp.pt/noticias/mundo/erosao-ameaca-desalojar-dezenas-de-familias-no-centro-de-mocambique_n719214",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "A erosão destruiu oito campas de um cemitério tradicional no bairro de Mudzingaze",
+    "foram deslocados para um bairro de reassentamento em 2012",
+    "lançado pelo governo em 2013 para alterar o atual cenário de ocupação desordenada do território"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2016,9 +2067,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RTP Notícias (Lusa)",
+   "url": "https://www.rtp.pt/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-9",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-8",
    "date": "2026-12-12",

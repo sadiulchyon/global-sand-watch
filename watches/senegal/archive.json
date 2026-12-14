@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "senegal",
  "records": [
   {
@@ -2195,6 +2195,104 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "SEN-047",
+   "title": "ENQUÊTE – Érosion côtière : Menace sur le littoral en Casamance",
+   "titleEn": "Investigation: coastal erosion threatens the Casamance shoreline",
+   "publisher": "Le Quotidien",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2021-01-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 janvier 2021",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Ziguinchor"
+   ],
+   "location": "Diembéring, Nikine, Carabane, Diogué and Kafountine, Lower Casamance coast",
+   "rivers": [
+    "Atlantic coast of Casamance"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Coastal erosion",
+    "Beach sand extraction",
+    "Tourism construction",
+    "Mangroves",
+    "Community reforestation"
+   ],
+   "summary": "Le Quotidien's investigation of the Casamance coast, which it says has more than 75 km of shoreline, names the removal of sand for house building among the human pressures behind shoreline retreat from Diembéring to Kafountine. Population growth around Kafountine and Diembéring, and hotel building for the Cap Skirring resort, drive demand, and the paper says builders there prefer sea sand as better quality. It links this, together with mangrove cutting, to the stripping of the dune ridges along the beaches of Diembéring, Nikine, Carabane and Diogué. Islanders estimate the sea has advanced more than 100 m in about 40 years. Local associations have responded with filao and mangrove planting.",
+   "hasLocalSummary": false,
+   "limitations": "Sand extraction is one of several causes named (with storms, sea-level rise and mangrove cutting); no figures on volumes, permits or enforcement; the 100 m estimate is from islanders. Admin assumed as Ziguinchor region for Diembéring and Oussouye area (Kafountine lies in Ziguinchor region too). English headline and summary are machine-assisted translations.",
+   "url": "https://lequotidien.sn/enquete-erosion-cotiere-menace-sur-le-littoral-en-casamance/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "région qui dispose de plus de 75 km de côtes et qui subit de plein fouet",
+    "en 40 ans environ, la mer a gagné sur cette île, selon les estimations des insulaires, plus de 100 m sur la terre ferme"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "SEN-048",
+   "title": "Sénégal : L’avancée de la mer à Saint-Louis n’est pas un phénomène isolé",
+   "titleEn": "Senegal: the sea's advance at Saint-Louis is not an isolated phenomenon",
+   "publisher": "Ndarinfo",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2018-07-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Mercredi 25 Juillet 2018",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Saint-Louis",
+    "Dakar"
+   ],
+   "location": "Saint-Louis; Malika commune",
+   "rivers": [
+    "Senegalese Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "coastal erosion",
+    "cart sand trade",
+    "regulation",
+    "saltwater intrusion"
+   ],
+   "summary": "This explainer links the loss of homes to the sea at Saint-Louis to climate change and the exploitation of marine sand. It says unscrupulous actors extract sea sand illegally and sell it, leaving beaches disfigured, destroying seabed habitat and letting salt water infiltrate aquifers. Senegal, like Morocco and some Asian countries, has taken measures such as closing marine aggregate operations and tightening coastal control, but the article notes that a cart and a shovel are enough to become a sand trader and that coastal people keep extracting and selling sand. In Malika commune, it says, sand trucks keep coming and going despite a ministerial order of 8 June 2009. It calls for impact studies before deposits are worked.",
+   "hasLocalSummary": false,
+   "limitations": "General explainer with largely global content; gives no Senegalese volumes, enforcement data or named sources. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ndarinfo.com/Senegal-L-avancee-de-la-mer-a-Saint-Louis-n-est-pas-un-phenomene-isole_a22395.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "malgré l’arrêté ministériel n° 6305 MMITPME-DMG en date du 8 juin 2009"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2420,6 +2518,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-9",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-8",
    "date": "2026-12-13",

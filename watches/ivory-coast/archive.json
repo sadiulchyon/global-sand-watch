@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "ivory-coast",
  "records": [
   {
@@ -1840,6 +1840,106 @@
     "Le comité disposera d’un délai de deux mois"
    ],
    "siteType": "lagoon"
+  },
+  {
+   "id": "CIV-039",
+   "title": "LOI n° 2017-378 du 2 juin 2017 relative à l'aménagement, à la protection et à la gestion intégrée du littoral",
+   "titleEn": "Law No. 2017-378 of 2 June 2017 on the planning, protection and integrated management of the coast",
+   "publisher": "Journal officiel de la République de Côte d'Ivoire (copy on FAOLEX)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-06-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: LOI n° 2017-378 du 2 juin 2017",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "basins": [
+    "ci-coast"
+   ],
+   "counties": [],
+   "location": "National coastline, shore and seabed",
+   "rivers": [
+    "Atlantic coast",
+    "lagoon ecosystems"
+   ],
+   "materials": [
+    "Sand",
+    "Shells",
+    "Aggregates"
+   ],
+   "topics": [
+    "Coastal law",
+    "Extraction permits",
+    "Environmental assessment",
+    "Beach and dune protection",
+    "Penalties"
+   ],
+   "summary": "Côte d'Ivoire's coastal law, printed in the Official Journal of 3 August 2017, sets rules for extracting materials from the shore. Overriding the Mining Code, it bars extraction that could compromise beaches, coastal dunes, cliffs, marshes, mudflats or spawning areas. Permits to extract sand, shells or aggregates from the shore may be granted only after environmental assessment, and extraction is formally banned on beaches, on dunes and in zones adjacent to beaches, with exceptions for dredging of ports, sea inlets and watercourses. A company that carries out industrial extraction on the coast, shore or seabed without prior authorisation faces a fine of 10 to 100 million francs, and its manager a prison term and fines.",
+   "hasLocalSummary": false,
+   "limitations": "FAOLEX copy of an OCR scan of the Official Journal (text has OCR errors); the law states rules but the source shows nothing about enforcement. English headline and summary are machine-assisted translations.",
+   "url": "https://faolex.fao.org/docs/pdf/IVC187368.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "est passible d 'une amende de 10.000.000 a 100.000.000 de francs",
+    "CINQUANTE-NEUVIEME ANNEE - N° 62 REPUBLIQUE DE COTE D'IVOIRE UNION - DISCIPLINE - TRAVAIL JEUDI 3 AOUT 2017"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "CIV-040",
+   "title": "San Pedro : le ministère de l’Environnement et le CIAPOL préparent une protection durable du littoral ivoirien",
+   "titleEn": "San Pedro: environment ministry and CIAPOL prepare lasting protection of the Ivorian coast, citing sand quarries",
+   "publisher": "Abidjan.net (AIP)",
+   "authors": "Marc Innocent (AIP)",
+   "category": "News",
+   "date": "2015-03-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le vendredi 20 mars 2015",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "basins": [
+    "ci-coast"
+   ],
+   "counties": [
+    "Bas-Sassandra"
+   ],
+   "location": "San Pedro; coasts of Assinie, Grand-Bassam, Port-Bouët, Grand-Lahou, Fresco, Sassandra, Tabou and San Pedro",
+   "rivers": [
+    "Ivorian Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal law",
+    "beach sand quarries",
+    "coastal erosion",
+    "CIAPOL",
+    "consultation"
+   ],
+   "summary": "The Ivorian anti-pollution centre CIAPOL held a regional workshop in San Pedro to present and validate a draft coastal management law prepared by the environment ministry, after three similar workshops in other coastal zones. The draft, covering a coastline of 560 km, has eight chapters and 75 articles. Presenters said human action is aggravating erosion and creating high-risk zones on the coasts of Assinie, Grand-Bassam, Port-Bouët, Grand-Lahou, Fresco, Sassandra, Tabou and San Pedro, whose port installations they said are threatened by numerous sand quarries. The bill would ban unplanned installations on these coasts; participants welcomed moves to curb settlement on beaches and abusive exploitation of sand quarries.",
+   "hasLocalSummary": false,
+   "limitations": "Report of a consultation workshop on a draft law; it gives no data on sand quarry numbers or volumes, and sand quarrying is one of several coastal threats discussed. English headline and summary are machine-assisted translations.",
+   "url": "https://news.abidjan.net/articles/535234/san-pedro-le-ministere-de-lenvironnement-et-le-ciapol-preparent-une-protection-durable-du-littoral-ivoirien",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "L’avant-projet de loi sur le littoral ivoirien, long de 560 km",
+    "Il comporte au total huit chapitres et 75 articles",
+    "à l’instar de trois autres zones côtières antérieurement visitées"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2092,9 +2192,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Journal officiel de la République de Côte d'Ivoire (copy on FAOLEX)",
+   "url": "https://faolex.fao.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",
