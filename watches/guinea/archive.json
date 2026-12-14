@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "guinea",
  "records": [
   {
@@ -1986,6 +1986,55 @@
     "zone là où plus de 200 personnes travaillent dans"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "GIN-043",
+   "title": "Kissidougou: le fleuve Niandan menacé de disparition !",
+   "titleEn": "Kissidougou: the Niandan River threatened with disappearance",
+   "publisher": "Guinéenews",
+   "authors": "Souleymane Taïré Diallo",
+   "category": "News",
+   "date": "2018-04-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Le : mercredi, 18 avril 2018 à 12h:12",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Guinea"
+   ],
+   "basins": [
+    "niger"
+   ],
+   "counties": [
+    "Faranah"
+   ],
+   "location": "Kissidougou, Korodou and Limaniah neighbourhoods",
+   "rivers": [
+    "Niandan River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River degradation",
+    "Artisanal sand extraction",
+    "Brickmaking",
+    "Livelihoods",
+    "Child labour"
+   ],
+   "summary": "Guinéenews's Kissidougou correspondent reports that the bed and banks of the Niandan River, about 3 kilometres from the town, are being devastated by brick kilns in the lowland and by unrestrained sand extraction. Each new digging diverts the water from its main channel, the reporter writes, and he warns the river could disappear. A manager of young quarry workers, speaking anonymously, blamed unemployment and poverty. Schoolchildren also work in the sand pits: one secondary pupil said he earns between 20 and 30 thousand francs a weekend, and a primary pupil described crossing the river in fear to fetch sand. The prefectural environment directorate declined to comment.",
+   "hasLocalSummary": false,
+   "limitations": "Reporter's observations and anonymous testimonies; no official data on volumes or permits; the environment directorate did not comment. Basin assigned as Niger because the Niandan is a Niger tributary. English headline and summary are machine-assisted translations.",
+   "url": "https://guineenews.org/2018/04/18/kissidougou-le-fleuve-niandan-menace-de-disparition/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Il est situé à 3 kilomètres de la commune urbaine de Kissidougou",
+    "il gagne par week-end entre 20 et 30 mille francs"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2151,6 +2200,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

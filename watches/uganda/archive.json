@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "uganda",
  "records": [
   {
@@ -3357,6 +3357,60 @@
     "scooped up tons of sand from an area covering more than 100 kilometers across the highway, going more than 10 meters deep"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "UGA-081",
+   "title": "Parliamentary Debates (Hansard), Official Report, Wednesday, 16 November 2016",
+   "titleEn": "Hansard: Natural Resources committee report on sand mining in Lwera Wetland and Lake Victoria presented to Parliament",
+   "publisher": "Parliament of Uganda",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2016-11-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Wednesday, 16 November 2016 Parliament met at 2.55 p.m. in Parliament House, Kampala.",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Mpigi",
+    "Kalungu"
+   ],
+   "location": "Lwera Wetland, Kampala-Masaka highway",
+   "rivers": [
+    "Lwera Wetland",
+    "Katonga River",
+    "Lake Victoria"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "parliamentary committee report",
+    "wetland permits",
+    "land titles in wetlands",
+    "fish stocks",
+    "prosecutions"
+   ],
+   "summary": "The official record of Uganda's Parliament for this sitting contains the Natural Resources committee report on sand mining in Lwera Wetland, part of the Katonga system bordering the Katonga River and Lake Victoria. Drawing on site visits and NEMA documents, the committee found at least 24 sand mining sites in the wetland, of which NEMA said only four held valid permits. It reported that NEMA regulated 14 miners through wetland user permits costing Shs 100,000 each, that investors held land titles inside the wetland, that pits had altered its topography, and that criminal proceedings had been started against 17 people. Members linked the damage to falling fish stocks in Lake Victoria.",
+   "hasLocalSummary": false,
+   "limitations": "Hansard served as a Word document; the findings are the committee's, citing NEMA. The record runs to many other business items. Lwera sand mining is already covered by press records; this adds the committee's figures.",
+   "url": "https://cmis.parliament.go.ug/cmis/views/790b2322-13ee-42fe-8b23-2213ee52fec0;1.0",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "it was established that Lwera wetland has at least 24 sand mining sites",
+    "of all these sites, only four, namely Registered Trustees of Masaka Diocese",
+    "NEMA regulated 14 sand miners in Lwera Wetland through issuance of wetland resource user permits each costing a mere Shs 100,000",
+    "criminal proceedings were instituted against 17 persons for violating conditions of their permits"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -3579,9 +3633,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Parliament of Uganda",
+   "url": "https://cmis.parliament.go.ug/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-12",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-11",
    "date": "2026-12-13",
