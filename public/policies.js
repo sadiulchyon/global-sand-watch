@@ -6,6 +6,8 @@ const icon = path => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${pat
 const compareIcon = icon('M3 4h7v16H3zM14 4h7v16h-7zM6 8h1m10 0h1');
 const libraryIcon = icon('M3 4h4v16H3zM10 4h3v16h-3zM16 5l3-1 3 15-3 1z');
 const linkIcon = icon('M10 14l4-4m-5 1-2 2a3.5 3.5 0 0 0 5 5l2-2m-4-8 2-2a3.5 3.5 0 0 1 5 5l-2 2');
+// The country comparison is hidden for now (owner, 14 December 2026); set to true to bring it back.
+const SHOW_COMPARE = false;
 const to = (view,params) => href('/policies/'+view, params);
 const options = (items,value) => items.map(([id,label])=>`<option value="${esc(id)}"${id===value?' selected':''}>${esc(label)}</option>`).join('');
 const keyOf = (items,key) => items.some(([id])=>id===key) ? key : items[0][0];
@@ -178,7 +180,7 @@ function library(root,state,params) {
         ${source(d)}${original(d)}
         <details><summary>Document details</summary>${metadata(d,state)}</details>
         ${d.host?`<p class="po-host">${esc(d.host)}</p>`:''}
-      </div><a class="po-to" href="${esc(compare(c,d))}" aria-label="Compare ${esc(d.sid)} with other countries">${compareIcon} Compare</a>
+      </div>${SHOW_COMPARE?`<a class="po-to" href="${esc(compare(c,d))}" aria-label="Compare ${esc(d.sid)} with other countries">${compareIcon} Compare</a>`:''}
     </article>`).join('');
     if(append) results.insertAdjacentHTML('beforeend',items);
     else results.innerHTML=items || '<p class="po-empty">No documents match these filters. Choose a different country or clear the filters.</p>';
@@ -204,13 +206,13 @@ export function showPolicies(area,state,params,anchor,toast) {
   const {countries,updated}=state.policy;
   const total=countries.reduce((n,c)=>n+c.documents.length,0);
   // Old links to individual country, type or keyword searches still open the library.
-  const browse=anchor==='library'||(!anchor && ['country','q','type','language','status'].some(k=>k in params));
+  const browse=!SHOW_COMPARE||anchor==='library'||(!anchor && ['country','q','type','language','status'].some(k=>k in params));
   const compareHref=state.policyComparison || to('compare');
   const libraryHref=state.policyLibrary || to('library');
   area.innerHTML=`<header class="page-head"><div><p class="eyebrow">Policies</p><h1>Sand extraction policies</h1></div>
     <div class="in-stamp"><strong>${fmt(total)} documents · ${countries.length} countries</strong><span>Updated ${dateLabel({date:updated})}</span></div></header>
     <nav class="po-nav" aria-label="Policies sections">
-      <a href="${esc(compareHref)}"${browse?'':' aria-current="page"'}>${compareIcon} Compare countries</a>
+      ${SHOW_COMPARE?`<a href="${esc(compareHref)}"${browse?'':' aria-current="page"'}>${compareIcon} Compare countries</a>`:''}
       <a href="${esc(libraryHref)}"${browse?' aria-current="page"':''}>${libraryIcon} Document library</a>
       <button type="button" data-copy>${linkIcon} Copy link</button>
     </nav>
