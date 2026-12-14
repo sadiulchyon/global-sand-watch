@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "watch": "cameroon",
  "records": [
   {
@@ -1596,6 +1596,59 @@
     "lost his younger brother to that same river some two months ago"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CMR-034",
+   "title": "Cameroun – Longtimbi : A la recherche du gain au péril de leur vie",
+   "titleEn": "Cameroon - Longtimbi: seeking a living at the risk of their lives",
+   "publisher": "237online.com",
+   "authors": "Charles Mahop",
+   "category": "Context",
+   "date": "2021-09-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publié le 17 septembre 2021",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Cameroon"
+   ],
+   "basins": [
+    "cm-rivers"
+   ],
+   "counties": [
+    "East"
+   ],
+   "location": "Longtimbi village, Dimako district, near Bertoua",
+   "rivers": [
+    "Longtimbi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "artisanal sand digging",
+    "livelihoods",
+    "deaths",
+    "prices",
+    "middlemen"
+   ],
+   "summary": "A report from the sand quarry at Longtimbi village in Dimako district, about twenty kilometres from Bertoua, where around forty regular diggers extract sand with shovels and picks along the Longtimbi River, some standing in pools of water and others in pits more than a metre deep. Diggers sell through middlemen linked to builders and truck owners; a truckload sells for between 25 000 and 80 000 CFA francs depending on type, quality and volume, and no tax is charged. Diggers said close to ten people have died at the quarry from collapses or drowning, and one recalled being buried more than 3 metres down in 2019.",
+   "hasLocalSummary": false,
+   "limitations": "Reportage based on diggers' accounts; death toll is their estimate. English headline and summary are machine-assisted translations.",
+   "url": "https://www.237online.com/cameroun-longtimbi-a-la-recherche-du-gain-au-peril-de-leur-vie/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "Une quarantaine de sableurs sont réguliers à la carrière de Longtimbi",
+    "à une vingtaine de kilomètres de Bertoua",
+    "oscille entre 25 000 et 80 000 Fcfa",
+    "près d’une dizaine de personnes déjà décédées soit par éboulement",
+    "En 2019, je suis resté enfermé pendant plus de cinq minutes à plus de 3 m de profondeur",
+    "dans un trou de sable de plus d’un mètre de profondeur"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1768,9 +1821,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "237online.com",
+   "url": "https://www.237online.com/",
+   "kind": "Context",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-6",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

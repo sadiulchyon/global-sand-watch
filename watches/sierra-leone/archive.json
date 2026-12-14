@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "watch": "sierra-leone",
  "records": [
   {
@@ -1784,6 +1784,55 @@
    "collectedAt": "2026-12-12",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "SLE-038",
+   "title": "SLURC Raises Alarm Over Coastal Erosion, Climate Vulnerability and Rapid Urbanization",
+   "titleEn": "SLURC raises alarm over coastal erosion, climate vulnerability and rapid urbanization",
+   "publisher": "The Calabash Newspaper",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2026-11-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: November 30, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [
+    "Western Area Rural"
+   ],
+   "location": "Atlantic coast, Lakka–Hamilton corridor, Western Area",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal erosion",
+    "tourism",
+    "regulation",
+    "urbanization"
+   ],
+   "summary": "Reporting on the November 2026 edition of the Sierra Leone Urban Research Centre's newsletter, the paper says it singles out excessive sand mining along the coastline and river systems as one of the most alarming issues. Citing a World Bank-financed assessment, it says about 1.25 million cubic metres of sand are extracted each year, more than half from coastal and river environments; Atlantic beaches have receded by about 40 metres on average since 2000, and nearly 60 percent of hotels along the Lakka–Hamilton corridor have reportedly been damaged or destroyed. SLURC calls for stronger rules on sand extraction, alternative building materials and other livelihoods for communities that depend on sand mining.",
+   "hasLocalSummary": false,
+   "limitations": "Secondary report of a research newsletter that itself cites a World Bank-financed assessment; figures overlap with that assessment.",
+   "url": "https://thecalabashnewspaper.com/archives/66569",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-13",
+   "figureQuotes": [
+    "approximately 1.25 million cubic metres of sand are extracted annually in Sierra Leone, with coastal and river environments accounting for more than half of the total extraction",
+    "Atlantic beaches have receded by an average of approximately 40 metres since 2000, while nearly 60 percent of hotels along the Lakka–Hamilton coastal corridor have reportedly suffered damage or destruction",
+    "In its November 2026 edition"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1909,6 +1958,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-13-8",
+   "date": "2026-12-13",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-7",
    "date": "2026-12-12",
