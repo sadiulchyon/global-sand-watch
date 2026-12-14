@@ -415,7 +415,7 @@ function archivePage(params) {
   const f = Object.fromEntries(FILTER_KEYS.map(k => [k, params[k] || '']));
   let sort = ['oldest', 'title', 'river'].includes(params.sort) ? params.sort : 'newest', shown = PAGE;
   let mview = Object.hasOwn(VIEWS, params.view) ? params.view : 'world', mbox = null;
-  // A country opens with place detail. An explicit overlay choice wins at every zoom.
+  // Mapped locations are shown from the start; basins and unmapped records wait for their switch. An explicit choice wins at every zoom.
   let placeMode = params.places || '';
   let noPlaceMode = params.noplace || '', basinMode = params.basins || '';
   const showNoPlace = () => noPlaceMode ? noPlaceMode === 'on' : f.site === 'none';
@@ -539,7 +539,7 @@ function archivePage(params) {
     $('#export', view).disabled = $('#export-ris', view).disabled = !list.length;
   };
   let theMap;
-  const showPlaces = () => placeMode ? placeMode === 'on' : Boolean((f.country || f.site) && f.site !== 'none' && f.layer !== RESEARCH);
+  const showPlaces = () => placeMode ? placeMode === 'on' : f.layer !== RESEARCH;   // dots are on unless switched off (owner, 14 December 2026); research records have no place
   const focusCountry = id => {
     f.country = id;
     f.site = '';
