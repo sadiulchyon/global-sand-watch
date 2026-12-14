@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "honduras",
  "records": [
   {
@@ -1276,6 +1276,108 @@
     "se decidió decomisar tres volquetas y una retroexcavadora"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HND-027",
+   "title": "Auto de formal proceso por daños al ambiente contra excorporación municipal de Cedros",
+   "titleEn": "Former Cedros municipal council indicted for environmental damage over sand extraction permits on the Playa River",
+   "publisher": "Ministerio Público de Honduras",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-09-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 septiembre, 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Francisco Morazán"
+   ],
+   "location": "Cedros and El Porvenir, Francisco Morazán",
+   "rivers": [
+    "Playa River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "court proceedings",
+    "municipal permits",
+    "artisanal sand extraction",
+    "riverbed damage",
+    "local government"
+   ],
+   "summary": "Honduras's Public Prosecutor's Office reports that its special environment prosecutors obtained an indictment for environmental damage against the full former municipal council of Cedros for the 2018-2022 term. The case began in 2019 with a complaint from the environmental unit of neighbouring El Porvenir that sand was being dug from the Playa River. Prosecutors found people extracting sand under weekly permits issued by the Cedros council, and say the permits had technical and legal irregularities. At the site they reported holes and pooled water from manual digging, soil erosion and silting of the channel. The office notes that municipalities must request such permits from the national geology and mining institute, INHGEOMIN.",
+   "hasLocalSummary": false,
+   "limitations": "Prosecution's account at the indictment stage; the former councillors have not been convicted and their response is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mp.hn/publicaciones/auto-de-formal-proceso-por-danos-al-ambiente-contra-excorporacion-municipal-de-cedros/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Cedros, Francisco Morazán del periodo 2018-2022",
+    "La investigación refiere que en el año 2019, la FEMA recibió una denuncia"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "HND-028",
+   "title": "Fiscalía de Medio Ambiente de La Ceiba logra condena por explotación ilegal de recursos naturales",
+   "titleEn": "La Ceiba environment prosecutors win conviction of seven people for illegal extraction from the Perla River",
+   "publisher": "Ministerio Público de Honduras",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-05-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 mayo, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Atlántida"
+   ],
+   "location": "Perla River near a bridge, San Francisco (Saladito micro-basin), La Ceiba area",
+   "rivers": [
+    "Perla River"
+   ],
+   "materials": [
+    "Stone",
+    "Gravel"
+   ],
+   "topics": [
+    "conviction",
+    "illegal extraction",
+    "riverbed stone",
+    "bridge risk",
+    "restorative measures"
+   ],
+   "summary": "Honduras's Public Prosecutor's Office says its La Ceiba environment prosecutors obtained, in an abbreviated procedure, a guilty verdict against seven people accused of illegally exploiting natural resources by taking material from the Perla River. According to the office, environmental protection staff found the group in November 2024 removing large amounts of stone near a bridge without authorisation, with 15 sacks ready to load onto a dump truck, damaging the area a few metres from the bridge. Prosecutors asked for four years and six months in prison, a 375-day fine and a restorative order to plant 300 trees in the Saladito micro-basin in San Francisco. Sentencing was set for the following week.",
+   "hasLocalSummary": false,
+   "limitations": "Prosecution press release; the penalties are the prosecution's request, and the final sentence was still to be read. It is not clear whether this case is linked to a separate January 2025 Perla River operation already in the archive. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mp.hn/publicaciones/fiscalia-de-medio-ambiente-de-la-ceiba-logra-condena-por-explotacion-ilegal-de-recursos-naturales/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "obtuvo sentencia condenatoria en contra de siete personas acusadas de explotación ilegal de recursos naturales",
+    "una condena de cuatro años y seis meses de prisión, además de una multa de 375 días",
+    "plantar 300 árboles en la micro cuenca de Saladito, en San Francisco",
+    "El caso se remonta a noviembre de 2024",
+    "con 15 bultos listos para ser cargados en una volqueta"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1331,6 +1433,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-8",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

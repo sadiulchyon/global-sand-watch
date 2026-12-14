@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "watch": "switzerland",
  "records": [
   {
@@ -417,6 +417,109 @@
     "In Valais, companies extract sand and gravel from the Rhône River for building material such as concrete"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CHE-010",
+   "title": "Elus opposés à l'Etat du Valais: la Cogest se saisit du dossier",
+   "titleEn": "Valais parliament's audit committee to examine claims about firms that took more gravel from the Rhône bed than permitted",
+   "publisher": "SWI swissinfo.ch (Keystone-ATS)",
+   "authors": "Keystone-ATS",
+   "category": "News",
+   "date": "2017-12-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 décembre 2017 - 17:29",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Switzerland"
+   ],
+   "basins": [
+    "rhone"
+   ],
+   "counties": [
+    "Valais"
+   ],
+   "location": "Rhône riverbed, Valais",
+   "rivers": [
+    "Rhône"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Over-extraction",
+    "Groundwater",
+    "Flooding",
+    "Parliamentary oversight",
+    "Litigation"
+   ],
+   "summary": "The Valais cantonal parliament asked its management committee to examine alleged serious failings in the cantonal administration raised by two deputies. They say the canton released from liability one of two companies that extracted more gravel from the Rhône bed than the canton allowed, which caused the water table to rise and flooding. Parliament backed the urgent resolution by 122 votes with 1 abstention, and the government did not oppose it. The responsible cantonal minister rejected the deputies' claims, said the canton had taken all necessary steps to protect its interests and had taken legal action against the companies concerned.",
+   "hasLocalSummary": false,
+   "limitations": "Short agency report on a political dispute; the companies are not named and the over-extraction claims are those of the deputies and the canton. English headline and summary are machine-assisted translations.",
+   "url": "https://www.swissinfo.ch/fre/elus-oppos%c3%a9s-%c3%a0-l-etat-du-valais-la-cogest-se-saisit-du-dossier/43758832",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "une des deux entreprises qui ont extrait davantage de gravier du lit du Rhône que ne les autorisait le canton, provoquant remontée de la nappe phréatique et inondations",
+    "ce qu’il a fait par 122 voix et 1 abstention",
+    "Il a ouvert une action en justice contre les entreprises concernées"
+   ],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "CHE-011",
+   "title": "Bericht und Antrag des Regierungsrats an den Landrat zum Verpflichtungskredit und Nachtragskredit für die Entschädigung der Korporation Uri für das Reussdeltagebiet",
+   "titleEn": "Uri government proposes compensating the Korporation Uri for the Reuss delta after gravel concession fees for Lake Uri were dropped",
+   "publisher": "Regierungsrat des Kantons Uri",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-08-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26. August 2014 Nr. 2014-518",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Switzerland"
+   ],
+   "basins": [
+    "ch-rivers"
+   ],
+   "counties": [
+    "Uri"
+   ],
+   "location": "Reuss delta, Lake Uri (Urnersee)",
+   "rivers": [
+    "Lake Uri",
+    "Reuss"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Concession",
+    "Delta erosion",
+    "Compensation",
+    "Lake extraction"
+   ],
+   "summary": "The cantonal government's report to the Uri parliament recounts that the canton's concession to a firm to extract gravel from Lake Uri was renewed in 1985 alongside the Reuss Delta Act, because dredging had made the delta land of the Korporation Uri crumble away. The firm was then required to work without further land loss, and islands were built to protect the shore. When the concession was renewed in 2010, the canton stopped sharing concession fees with the Korporation, which in 2011 asked for compensation. The government proposes paying an annual sum for 25 years for public use of 88'300 square metres of delta land, 1'745'305 francs in total.",
+   "hasLocalSummary": false,
+   "limitations": "Government proposal; the parliament's decision is not shown. The Reuss flows into Lake Uri and on to the Rhine; the national tag is used. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ur.ch/_docn/57467/I._Bericht_und_Antrag_des_Regierungsrats.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "1985 wurde im Zusammenhang mit dem neuen Gesetz über das Reussdelta",
+    "sah der Kanton im Jahr 2010 bei der Erneuerung der Kiesabbaukonzession keinen Rechtsgrund mehr",
+    "Im November 2011 ersuchte die Korporation Uri den Regierungsrat",
+    "auf 25 Jahre befristet",
+    "beträgt die genutzte Fläche insgesamt 88'300 m2",
+    "Die Korporation Uri soll somit eine Entschädigung von insgesamt 1'745'305 Franken erhalten"
+   ],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -489,9 +592,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "SWI swissinfo.ch (Keystone-ATS)",
+   "url": "https://www.swissinfo.ch/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Regierungsrat des Kantons Uri",
+   "url": "https://www.ur.ch/",
+   "kind": "Official",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-5",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-4",
    "date": "2026-12-11",

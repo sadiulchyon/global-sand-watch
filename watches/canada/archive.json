@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "canada",
  "records": [
   {
@@ -2366,6 +2366,57 @@
     "Once conducted annually, since 1998 gravel removals have been conducted every other year"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CAN-048",
+   "title": "Ecojustice Submits Legal Demand Letters to Federal and Provincial Governments Over Destruction of Salmon Habitat in Norrish Creek",
+   "titleEn": "Ecojustice submits legal demand letters to federal and provincial governments over destruction of salmon habitat in Norrish Creek",
+   "publisher": "Watershed Watch Salmon Society",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2025-06-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 18, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "fraser"
+   ],
+   "counties": [
+    "British Columbia"
+   ],
+   "location": "Norrish Creek and its alluvial fan near Mission, Lower Fraser",
+   "rivers": [
+    "Norrish Creek",
+    "Fraser River",
+    "Worth Creek"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "salmon habitat",
+    "legal demand",
+    "groundwater",
+    "permits",
+    "railway company"
+   ],
+   "summary": "Ecojustice Canada, acting for Watershed Watch Salmon Society, the BC Wildlife Federation and a local stewardship group, sent letters to the federal fisheries minister and British Columbia's water and land minister demanding that gravel mining in Norrish Creek, a salmon-bearing Fraser River tributary, be halted and investigated. The groups allege that extraction by railway company CPKC since at least 2022 dewatered groundwater-fed side creeks, destroyed spawning habitat and killed salmon eggs, and that the company lacked a provincial approval under the Water Sustainability Act and exceeded a 2021 federal letter of advice. They asked for that letter to be rescinded, a stop-work order, remediation, an independent aquifer study and a pause on new gravel permits in the watershed.",
+   "hasLocalSummary": false,
+   "limitations": "Advocacy press release setting out the groups' allegations; the company's and governments' responses are not given. Fisheries and Oceans Canada's later stop-work order is covered by a separate archive record.",
+   "url": "https://watershedwatch.ca/media-releases/ecojustice-submits-legal-demand-letters-to-federal-and-provincial-governments-over-destruction-of-salmon-habitat-in-norrish-creek/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "carried out by Canadian Pacific Kansas City (CPKC) since at least 2022",
+    "far beyond the scope of a 2021 federal Letter of Advice issued by Fisheries and Oceans Canada (DFO)"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2661,6 +2712,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

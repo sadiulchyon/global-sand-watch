@@ -3146,6 +3146,7 @@
       "defaultBasin": "danube",
       "languages": [
         "Bosnian",
+        "Croatian",
         "Serbian"
       ],
       "archiveUrl": null,
@@ -4457,6 +4458,31 @@
       "hosted": true,
       "archivePath": "watches/somalia/archive.json",
       "region": "East Africa"
+    },
+    {
+      "id": "estonia",
+      "name": "Estonia",
+      "prefix": "EST",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Estonia"
+      ],
+      "basins": [
+        "ee-coast"
+      ],
+      "defaultBasin": "ee-coast",
+      "languages": [
+        "Estonian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/estonia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-14 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/estonia/archive.json",
+      "region": "Europe"
     },
     {
       "id": "literature",
@@ -7995,6 +8021,23 @@
         35.0
       ],
       "note": "Beach, river and seabed sand taken in Cyprus and Malta."
+    },
+    {
+      "id": "ee-coast",
+      "name": "Estonia: rivers and Baltic coast",
+      "short": "Estonia",
+      "region": "Europe",
+      "countries": [
+        "Estonia"
+      ],
+      "covered": [
+        "Estonia"
+      ],
+      "pin": [
+        25.0,
+        58.7
+      ],
+      "note": "Sand and gravel from the Baltic seabed, beaches and rivers."
     },
     {
       "id": "kh-coastal",

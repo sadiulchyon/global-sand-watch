@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "suriname",
  "records": [
   {
@@ -718,6 +718,52 @@
     "Het Peruvia-reservaat, sinds 1986 wettelijk beschermd"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "SUR-016",
+   "title": "‘Suriname heeft geen toestemming van WWF nodig’",
+   "titleEn": "'Suriname does not need WWF's permission', minister says of Braamspunt sand digging",
+   "publisher": "Waterkant",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-02-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18 februari 2017",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Commewijne"
+   ],
+   "location": "Braamspunt nature area, sandbank near the sea",
+   "rivers": [
+    "Braamspunt beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sea turtles",
+    "permits",
+    "protected area",
+    "government response",
+    "NGO criticism"
+   ],
+   "summary": "Natural Resources Minister Regilio Dodson told parliament that Suriname does not need the WWF's permission, after the conservation group criticised renewed sand excavation in the Braamspunt nature area. Waterkant notes that the sandbank near the sea is a nesting beach for sea turtles but its sand is prized for house building. The government had halted the digging because the bank risked disappearing entirely, but the stop proved temporary and businesses had again received permission to dig days earlier. CI Suriname, Green Heritage Fund Suriname and the tourism body SHATA also voiced concern. The minister called it a storm in a teacup, saying the area had been given time to recover and a balance must be struck; conservation groups want the excavation stopped permanently.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the minister's statement in parliament and NGO positions; no volumes, permit holders or survey data are given. Braamspunt lies at the Suriname River mouth; the admin district is assumed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.waterkant.net/suriname/2017/02/18/suriname-geen-toestemming-wwf-nodig/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -763,6 +809,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

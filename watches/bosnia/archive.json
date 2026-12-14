@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "watch": "bosnia",
  "records": [
   {
@@ -2020,6 +2020,154 @@
     "33 ispitanika koja su odgovorila na anketu"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "BIH-044",
+   "title": "Policija na nogama, ko se bogatio na rijeci Drini?",
+   "titleEn": "Police and prosecutors in Bijeljina investigate unlicensed gravel pits on the Drina",
+   "publisher": "ATV (Banja Luka)",
+   "authors": "ATV",
+   "category": "News",
+   "date": "2022-07-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27.07.2022 19:06",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Bosnia and Herzegovina"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Bijeljina"
+   ],
+   "location": "Drina riverbank, Bijeljina (Semberija), on the border with Serbia",
+   "rivers": [
+    "Drina"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Police investigation",
+    "Cross-border jurisdiction",
+    "Public revenue"
+   ],
+   "summary": "Police in Bijeljina were investigating illegal gravel extraction from the Drina after excavators of several firms were found at a number of gravel pits. ATV reports, citing unofficial information, that none of the six firms it names had a permit. The machines dug on the Republika Srpska bank but on plots that belong to Serbia in the cadastre, so Serbian authorities were to be involved. The Bijeljina prosecutor's office approved a police action plan. The Republika Srpska water agency said only three gravel extraction contracts were active, and its director warned that illegal extraction harms the budget and changes the river's course and flood levels.",
+   "hasLocalSummary": false,
+   "limitations": "The firms are named by the broadcaster from unofficial information; no charges are reported, and the allegations are unproven. An owner named in the article is left out here. English headline and summary are machine-assisted translations.",
+   "url": "https://atvbl.rs/vijesti/hronika/policija-na-nogama-ko-se-bogatio-na-rijeci-drini-27-7-2022",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Nijedna od njih nije imala dozvolu za eksploataciju šljunka",
+    "Mašine su kopale na obali Republike Srpske, ali na parcelama koje katastarski pripadaju Srbiji",
+    "otkrivaju da su za eksploataciju šljunka aktivna samo tri ugovora",
+    "firme: Taras Ugljevik, CSP Dvorovi, Buk Promet, Bijeljina put, PGP Graditelj i D.o.o Petrić"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "BIH-045",
+   "title": "Strojevi nelegalno vade šljunak iz korita Neretve u Čapljini",
+   "titleEn": "Machines digging gravel from the Neretva riverbed at Čapljina have no valid water consent, Adriatic basin agency says",
+   "publisher": "Bljesak.info",
+   "authors": "Bljesak.info",
+   "category": "News",
+   "date": "2021-06-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30.06.2021. u 14:57",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Bosnia and Herzegovina"
+   ],
+   "basins": [
+    "ba-adriatic"
+   ],
+   "counties": [
+    "Čapljina"
+   ],
+   "location": "Neretva riverbed at the northern entrance to Čapljina",
+   "rivers": [
+    "Neretva"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Water consent",
+    "Inspection"
+   ],
+   "summary": "Excavators and trucks had for days been taking gravel from the Neretva riverbed at the northern entrance to Čapljina. An official of the Adriatic Sea Basin water agency confirmed to Bljesak.info that the work was illegal and said the agency had informed the federal inspection administration. He explained that a consortium of two firms has had a contract since the previous year to remove material at the site but could not finish; its water consent had expired, and a new one had been requested after a control survey of the river profile following high water but not yet issued, so machines were not allowed in the riverbed until it was granted.",
+   "hasLocalSummary": false,
+   "limitations": "Based on one agency official; the contractor is not quoted, and the agency expected the consent to be issued soon. English headline and summary are machine-assisted translations.",
+   "url": "https://bljesak.info/gospodarstvo/posao/strojevi-nelegalno-vade-sljunak-iz-korita-neretve-u-capljini/352503",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "mogu vam odmah potvrditi da se radi o nelegalnim aktivnostima, a o svemu smo informirali Federalnu upravu za inspekcije poslove",
+    "Konzorcij tvrtki Hering i Eccon inženjering od prošle godine ima ugovor za vađenje materijala na ovoj lokaciji",
+    "strojevi koji su u koritu rijeke Neretve trenutno su nelegalno na tom području jer sve dok suglasnost ne bude izdana, strojevi ne smiju u korito"
+   ],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "BIH-046",
+   "title": "MEŠTANI POLOMA NA DRINI ZAUSTAVILI BAGERE I KIPERE: Ugrožena poznata oaza na reci, strahuju od promene ekosistema i katastrofe",
+   "titleEn": "Residents of Polom near Bratunac stop excavators and trucks sent to dig gravel from the Drina",
+   "publisher": "Kurir",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-08-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Objavljeno Ned, 06.08.2023. 17:57h",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Bosnia and Herzegovina"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Bratunac"
+   ],
+   "location": "Polom, near Bratunac, Republika Srpska, on the Drina",
+   "rivers": [
+    "Drina"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Community opposition",
+    "Protest",
+    "Landslide risk",
+    "Fisheries"
+   ],
+   "summary": "Residents of Polom, near Bratunac in Republika Srpska, protested for days against sand and gravel extraction from the Drina and on Friday stopped tipper trucks and an excavator and turned them back. They fear landslides threatening the church and houses by the river and damage to the river ecosystem; one resident says Polom holds the largest fish wintering ground on the Drina and hosts fishing contests twice a year. An older resident warned the river could shift its course westward if digging goes ahead. The report says the Republika Srpska water authority had allowed a contracted company to extract gravel until December 2023, but that the company has no access to the river.",
+   "hasLocalSummary": false,
+   "limitations": "Short report built on residents' statements; neither the company nor the water authority is quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.kurir.rs/region/bosna-i-hercegovina/4214032/mestani-poloma-na-drini-zaustavili-bagere",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Vodoprivreda Republike Srpske je dozvolila ugovornoj kompaniji vađenje šljunka do decembra 2023. ali ista nema prilaz reci",
+    "Najveći zimovnik za ribe, na reci Drini nalazi se upravo u Polomu",
+    "Dva puta godišnje u ovom mestu se održavaju takmičenja u ribolovu"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -2172,9 +2320,46 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "ATV (Banja Luka)",
+   "url": "https://atvbl.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Bljesak.info",
+   "url": "https://bljesak.info/",
+   "kind": "News",
+   "languages": [
+    "Croatian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-6",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-5",
    "date": "2026-12-11",

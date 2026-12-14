@@ -1,0 +1,45 @@
+{
+  "watch": "estonia",
+  "country": "Estonia",
+  "idPrefix": "EST",
+  "label": "Estonia",
+  "basins": [
+    {
+      "id": "ee-coast",
+      "name": "Estonia: rivers and Baltic coast"
+    }
+  ],
+  "counties": [
+    "Harju County"
+  ],
+  "adminLabel": "county",
+  "rivers": [
+    "Kloogaranna beach",
+    "Prangli coastal sea"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Estonia sand mining",
+    "illegal sand mining Estonia river",
+    "liivakaevandamine meres",
+    "kruusa kaevandamine jõgi"
+  ],
+  "historicalSearches": [
+    "Estonia sand mining river",
+    "liivakaevandamine meres"
+  ],
+  "focusedSearches": [
+    "Estonia: rivers and Baltic coast sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|kruusa|liivakaevandamine",
+  "scope": "Only include sources substantively about sand and gravel extraction in Estonia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under ee-coast.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "ee-coast"
+}

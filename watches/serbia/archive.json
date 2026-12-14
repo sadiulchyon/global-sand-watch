@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "serbia",
  "records": [
   {
@@ -1633,6 +1633,108 @@
     "protivpravno stekao materijalnu korist od 87.276.793,73 dinara"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "SRB-034",
+   "title": "Narušio prirodni tok reke, kopao bez dozvole: Uhapšen muškarac iz Velike Plane",
+   "titleEn": "Owner of a Velika Plana firm arrested over unlicensed gravel and sand digging in the Velika Morava riverbed near the Žabari bridge",
+   "publisher": "Telegraf.rs",
+   "authors": "J. V.",
+   "category": "News",
+   "date": "2025-09-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01/09/25 | 17:29",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Podunavlje District"
+   ],
+   "location": "Velika Morava riverbed near the Žabari bridge, Velika Plana",
+   "rivers": [
+    "Velika Morava"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Arrest",
+    "Illegal extraction",
+    "Environmental crime",
+    "State land"
+   ],
+   "summary": "Serbia's interior ministry reported that the Smederevo environmental crime unit, with water, forestry, agriculture and environment inspectors, checked the company Plana beton and, on the Velika Plana prosecutor's order, arrested its 30-year-old owner [name withheld]. He is suspected of digging gravel and sand from the Velika Morava riverbed without consent, licence or water conditions, on state plots managed by Srbijavode in a so-called red zone near the Žabari bridge where the river sediment extraction plan bans digging, and of selling the material. Police say the digging disturbed the river's natural course, widened the channel and harmed plants and animals. He was brought before the prosecutor with a criminal complaint.",
+   "hasLocalSummary": false,
+   "limitations": "Short report based on a police statement; the suspect has not been convicted and his initials are left out here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.telegraf.rs/vesti/hronika/4172998-narusio-prirodni-tok-reke-kopao-bez-dozvole",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "uhapsili L. C. (30) zbog sumnje",
+    "iskopavao šljunak i pesak iz korita Velike Morave na parcelama koјe su u vlasništvu Republike Srbiјe",
+    "u takozvanoј crvenoј zoni u blizini Žabarskog mosta, gde јe planom vađenja rečnog nanosa zabranjeno iskopavanje"
+   ],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "SRB-035",
+   "title": "Aktivisti: Skandalozan Zakon o vodama, za vađenje šljunka samo treba da se dogovoriš sa nekim iz SNS",
+   "titleEn": "Activists say Water Act changes letting riverside land for gravel extraction be leased without tender invite corruption",
+   "publisher": "021.rs (reporting N1)",
+   "authors": "N1",
+   "category": "News",
+   "date": "2021-07-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13.07.2021. 21:34",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Republic of Serbia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "National"
+   ],
+   "location": "Serbia, national; Drina and Morava named",
+   "rivers": [
+    "Drina",
+    "Morava"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Legislation",
+    "Leasing",
+    "Corruption concerns",
+    "Civil society"
+   ],
+   "summary": "Amendments to Serbia's water law then before parliament would allow water land for river gravel extraction, and for floating rafts, to be leased by direct agreement without a public auction. The environment minister confirmed this and said it would be used only in exceptional cases, including for contractors on projects of national importance extracting river sediments. Opposition figures and civil society groups, among them RERI and WWF with about forty other organisations, demanded the bill be withdrawn, arguing it removes transparency and opens the way to excavating the Drina or the Morava by private arrangement. The report says the land involved is worth tens of millions of euros.",
+   "hasLocalSummary": false,
+   "limitations": "Republished from N1; it reports the debate before the vote, not the law's final text. The quoted remark about the governing party is a political allegation. English headline and summary are machine-assisted translations.",
+   "url": "https://www.021.rs/info/srbija/279246/aktivisti-skandalozan-zakon-o-vodama-za-vadjenje-sljunka-samo-treba-da-se-dogovoris-sa-nekim-iz-sns",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Vodno zemljište za splavove i za vađenje šljunka iz reka moći će, kada zakon u sredu bude usvojen, da bude dato u zakup neposrednom pogodbom bez javnog nadmetanja",
+    "izvođačima radova na projektima od značaja za Republiku Srbiju za eksploataciju rečnih nanosa",
+    "Svetskim fondom za zaštitu prirode (WWF) i još četrdesetak različitih organizacija civilnog društva",
+    "vodnog zemljišta koje vredi na desetine miliona evra"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -1825,9 +1927,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Telegraf.rs",
+   "url": "https://www.telegraf.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "021.rs (reporting N1)",
+   "url": "https://www.021.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-9",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-8",
    "date": "2026-12-13",

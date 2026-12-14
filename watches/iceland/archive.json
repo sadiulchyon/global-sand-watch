@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "iceland",
  "records": [
   {
@@ -266,6 +266,152 @@
     "Austfirskir bændur hafa þegar skráð sig fyrir um 400 tonnum."
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "ISL-006",
+   "title": "Umsögn - Efnistaka við Eyjafjarðarbraut eystri í Eyjafjarðarsveit",
+   "titleEn": "Environment Agency opinion on gravel extraction by Eyjafjarðarbraut eystri in Eyjafjarðarsveit",
+   "publisher": "Environment Agency of Iceland (Umhverfisstofnun)",
+   "authors": "Björn Stefánsson; Axel Benediktsson",
+   "category": "Official",
+   "date": "2023-06-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Reykjavík, 6. júní 2023",
+   "studyPeriod": "Not specified",
+   "language": "Icelandic",
+   "countries": [
+    "Iceland"
+   ],
+   "basins": [
+    "is-coast"
+   ],
+   "counties": [
+    "Northeastern Region"
+   ],
+   "location": "Eyjafjarðarbraut eystri, Eyjafjarðarsveit",
+   "rivers": [
+    "Eyjafjarðará"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "riverbed extraction",
+    "permit consultation",
+    "protected nature",
+    "alternative quarries"
+   ],
+   "summary": "Asked by Eyjafjarðarsveit municipality for its opinion on a proposed extraction site along the eastern Eyjafjörður road, the Environment Agency of Iceland advised against it. It noted that any extraction in or beside rivers needs a permit from the Marine and Freshwater Research Institute before a development permit can be issued, and that sites on the nature conservation register are usually unsuitable for extraction. The agency pointed to existing quarries nearby whose material would almost certainly be better than the fine-grained material from the bed of the Eyjafjarðará, warned that approving one landowner's extraction in a fairly built-up area would make it hard to refuse others, and recommended finding other sources.",
+   "hasLocalSummary": false,
+   "limitations": "A short advisory opinion; it does not state the volume proposed or the municipality's final decision. English headline and summary are machine-assisted translations.",
+   "url": "https://www.umhverfisstofnun.is/library/sida/Umhverfisstofnun/Umsagnir/Ums%c3%b6gn%20-%20Efnistaka%20%c3%ad%20Eyjafjar%c3%b0ar%c3%a1.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "ISL-007",
+   "title": "Ósk um umsögn - Efnisnám í sjó úti fyrir Landeyjarhöfn",
+   "titleEn": "Environment Agency opinion on the EIA report for seabed extraction off Landeyjahöfn",
+   "publisher": "Environment Agency of Iceland (Umhverfisstofnun)",
+   "authors": "Ríkey Kjartansdóttir; Sverrir A. Jónsson",
+   "category": "Official",
+   "date": "2024-05-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Reykjavík, 22. maí 2024",
+   "studyPeriod": "Not specified",
+   "language": "Icelandic",
+   "countries": [
+    "Iceland"
+   ],
+   "basins": [
+    "is-coast"
+   ],
+   "counties": [
+    "Southern Region"
+   ],
+   "location": "Off the Landeyjasandur and Eyjafjallasandur coast, Rangárþing eystra",
+   "rivers": [
+    "Landeyjasandur coast"
+   ],
+   "materials": [
+    "Sand",
+    "Volcanic material (móberg)"
+   ],
+   "topics": [
+    "seabed extraction",
+    "environmental impact assessment",
+    "cement industry",
+    "spawning grounds",
+    "export"
+   ],
+   "summary": "In comments to the National Planning Agency, the Environment Agency of Iceland criticised the environmental impact assessment for a plan by Heidelberg Cement Pozzolanic Materials to pump seabed material off the Landeyjasandur and Eyjafjallasandur coast for use as a cement additive, partly for export. The plan foresees taking up to 65 to 80 million cubic metres over about 30 years, at up to 2 million cubic metres a year, landed at a new grinding plant. The agency said a single alternative was inadequate, that the area lies within important fish spawning grounds, that effects on marine life were uncertain rather than negligible, and that the assessment had not shown compliance with water management law.",
+   "hasLocalSummary": false,
+   "limitations": "An agency's consultation comments on a developer's report; the figures are the developer's plan. The material is volcanic tuff-derived sediment used in cement rather than ordinary concrete sand. English headline and summary are machine-assisted translations.",
+   "url": "https://ust.is/library/sida/Umhverfisstofnun/Umsagnir/M%c3%81U%20-%20%c3%93sk%20um%20ums%c3%b6gn%20-%20Efnisn%c3%a1m%20%c3%ad%20sj%c3%b3%20%c3%bati%20fyrir%20Landeyjarh%c3%b6fn%2022.%20ma%c3%ad%202024.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Fyrirhugað er að vinna allt að 65-80 milljónir m3 af efni á efnistökusvæðinu og áætlað að það taki um 30 ár",
+    "miðað við að árleg efnistaka sé allt að 2 milljónir m3"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "ISL-008",
+   "title": "Umsókn um leyfi til efnistöku - Sandhalanáma í Faxalóa. Umsögn",
+   "titleEn": "Environment Agency opinion on an application to extract material from the Sandhali seabed pit in Faxaflói",
+   "publisher": "Environment Agency of Iceland (Umhverfisstofnun)",
+   "authors": "Björn Stefánsson; Agnes Þorkelsdóttir",
+   "category": "Official",
+   "date": "2022-11-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Reykjavík, 11. nóvember 2022",
+   "studyPeriod": "Not specified",
+   "language": "Icelandic",
+   "countries": [
+    "Iceland"
+   ],
+   "basins": [
+    "is-coast"
+   ],
+   "counties": [],
+   "location": "Sandhalanáma seabed extraction area, Faxaflói bay",
+   "rivers": [
+    "Faxaflói"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "seabed extraction",
+    "licence renewal",
+    "fisheries",
+    "marine ecology"
+   ],
+   "summary": "Responding to Orkustofnun, the licensing authority, the Environment Agency of Iceland commented on an application to take 3.946.000 cubic metres from the Sandhali seabed pit in Faxaflói. The earlier licence allowed 4.000.000 cubic metres until 2009, later extended to 2021, but only 54.000 cubic metres were taken, so the applicant sought the remainder. The agency recalled that the 2009 assessment opinion of the National Planning Agency had called for studies of how extraction interacts with Danish-seine fishing, seabed type and sediment transport, and of the ecological value of the areas for sand eel and flatfish, and said that such data should be gathered before a new licence is granted.",
+   "hasLocalSummary": false,
+   "limitations": "An advisory opinion; it does not name the applicant or state whether the licence was granted. The headline as printed misspells Faxaflói. English headline and summary are machine-assisted translations. Figures keep the Icelandic number style of the source (full stops as thousands separators).",
+   "url": "https://www.ust.is/library/sida/Umhverfisstofnun/Ums%c3%b6gn%20UST%20um%20efnist%c3%b6ku%20%c3%ad%20Sandhalan%c3%a1mu%20%c3%ad%20Faxafl%c3%b3a.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Nú er sótt um leyfi til að taka 3.946.000 m3 úr námunni",
+    "Orkustofnun gaf leyfi til að taka 4.000.000 m3 í Sandhalanámu til 1. júlí 2009",
+    "sem síðar var framlengt til 29. júní 2021",
+    "einungis 54.000 m3 teknir úr námunni",
+    "Í áliti Skipulagsstofnunar dags. 8. apríl 2009 segir m.a."
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -318,9 +464,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Environment Agency of Iceland (Umhverfisstofnun)",
+   "url": "https://www.umhverfisstofnun.is/",
+   "kind": "Official",
+   "languages": [
+    "Icelandic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-3",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-2",
    "date": "2026-12-13",

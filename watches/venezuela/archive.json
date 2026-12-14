@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "venezuela",
  "records": [
   {
@@ -908,6 +908,49 @@
     "el patio de más de 20 viviendas se ha reducido por el socavamiento de la quebrada"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "VEN-020",
+   "title": "Solicitan inspección del río en Capaya",
+   "titleEn": "Residents of Las Morochas, Miranda, ask authorities to inspect companies dredging sand from their river",
+   "publisher": "Últimas Noticias",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-03-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21 marzo, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Venezuela"
+   ],
+   "basins": [
+    "ve-rivers"
+   ],
+   "counties": [
+    "Miranda"
+   ],
+   "location": "Caserío Las Morochas, Capaya parish, Acevedo municipality",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "community complaint",
+    "dredging",
+    "tourism",
+    "water quality"
+   ],
+   "summary": "Residents of the hamlet of Las Morochas, in Capaya parish, Acevedo municipality, Miranda state, asked the ministries of ecosocialism, communes and tourism and the state government to inspect dredging by companies extracting sand from the riverbed. They say the dredging has turned the river's clear water into a swamp, so visitors can no longer bathe comfortably, hurting the community's tourism activities. Residents of the La Marturera, Gamelotal, Las Martínez and Los González sectors say they are also affected.",
+   "hasLocalSummary": false,
+   "limitations": "Very short community report; the river is not named on the page, the companies are not identified and no official response is given. English headline and summary are machine-assisted translations.",
+   "url": "https://ultimasnoticias.com.ve/mas-vida/solicitan-inspeccion-del-rio-en-capaya/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -953,6 +996,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

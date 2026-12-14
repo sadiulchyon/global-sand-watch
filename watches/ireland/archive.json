@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "watch": "ireland",
  "records": [
   {
@@ -147,6 +147,51 @@
     "prosecution of three men alleged to have"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "IRL-004",
+   "title": "Call to halt large-scale sand removal from north Donegal beach",
+   "titleEn": "Call to halt large-scale sand removal from north Donegal beach",
+   "publisher": "Donegal Daily",
+   "authors": "Rachel McLaughlin",
+   "category": "News",
+   "date": "2024-09-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 Sep 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ireland"
+   ],
+   "basins": [
+    "ie-rivers"
+   ],
+   "counties": [
+    "County Donegal"
+   ],
+   "location": "Dooey Beach, Rosguill Peninsula",
+   "rivers": [
+    "Dooey Beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand removal",
+    "local council",
+    "enforcement",
+    "coastal ecology"
+   ],
+   "summary": "Donegal Daily reported that councillors in the Letterkenny-Milford Municipal District passed a motion urging Donegal County Council to stop sand being taken by the lorry-load from Dooey Beach on the Rosguill Peninsula. The independent councillor who proposed it said residents had complained for years about heavy machinery removing large amounts of sand, harming the beach's ecology and landform; the seconder said it was worrying if material was being lifted on an industrial scale. The motion asks the council to use all measures within its powers to prevent the removal of beach material at Dooey and to review the legislation on removing natural materials from beaches across the county, and how it is enforced.",
+   "hasLocalSummary": false,
+   "limitations": "Reports councillors' claims and a council motion; it does not identify who removed the sand, how much was taken or what it was used for, and gives no council response.",
+   "url": "https://www.donegaldaily.com/news/call-halt-large-scale-sand-removal-from-north-donegal-beach-558192",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -179,9 +224,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Donegal Daily",
+   "url": "https://www.donegaldaily.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-4",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-3",
    "date": "2026-12-11",

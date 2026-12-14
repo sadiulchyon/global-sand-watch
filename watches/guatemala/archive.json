@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "guatemala",
  "records": [
   {
@@ -1267,6 +1267,53 @@
     "desde 1989, la agrupaciones maya poqomam en Chinautla se han organizado"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GTM-026",
+   "title": "Implementan plan de restauración y conservación del río Caquil",
+   "titleEn": "Restoration and conservation plan launched for the Caquil River, with sand extractors taking part",
+   "publisher": "Agencia Guatemalteca de Noticias (AGN)",
+   "authors": "AGN",
+   "category": "News",
+   "date": "2021-01-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29 de enero de 2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Guatemala"
+   ],
+   "basins": [
+    "gt-rivers"
+   ],
+   "counties": [
+    "Quiché"
+   ],
+   "location": "Caquil, Joyabaj",
+   "rivers": [
+    "Caquil River",
+    "Motagua River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "riverbank restoration",
+    "artisanal sand extraction",
+    "awareness training",
+    "environment ministry",
+    "community participation"
+   ],
+   "summary": "Guatemala's state news agency reports that the environment ministry (MARN) began a restoration and conservation plan for the banks of the Caquil River in Joyabaj, Quiché, part of the Motagua River basin. During the first, awareness phase the ministry met community leaders and people who make their living extracting sand from the river, and trained them on caring for and properly using natural resources. The ministry said actions to restore the riverbank, conserve soils and reforest would be defined for the year, and that the next step was to involve the wider community. The plan is to be run by MARN's Quiché delegation, the Joyabaj municipal forestry and environment office and the local community development council.",
+   "hasLocalSummary": false,
+   "limitations": "Short government news item; it does not describe the scale or legality of sand extraction on the Caquil or any measured damage. English headline and summary are machine-assisted translations.",
+   "url": "https://agn.gt/implementan-plan-de-restauracion-y-conservacion-del-rio-caquil",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1372,6 +1419,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-6",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-5",
    "date": "2026-12-12",

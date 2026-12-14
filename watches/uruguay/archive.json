@@ -1070,6 +1070,55 @@
     "aunque se hayan suspendido la mayoría de los permisos en esas zonas"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "URY-022",
+   "title": "Intendencia de Canelones aplicó multa de $3 millones a arenera por irregularidades en el Santa Lucía",
+   "titleEn": "Canelones fines sand company about 3 million pesos over unauthorised extraction on the Santa Lucía River",
+   "publisher": "Subrayado (Canal 10)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-02-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 de febrero de 2023, 19:26hs",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Canelones"
+   ],
+   "location": "Santa Lucía River, Canelones department",
+   "rivers": [
+    "Santa Lucía River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "municipal fine",
+    "satellite monitoring",
+    "unauthorised extraction",
+    "riparian vegetation",
+    "land-use plan"
+   ],
+   "summary": "Canelones' environmental management director told Subrayado that the department's monitoring of the Santa Lucía River, using satellite images and land and water patrols, first detected irregularities on a flight in October: heavy machinery working on the watercourse, a very large movement of sand and serious damage to vegetation. Park rangers and technical staff inspected the site and sent the file to national authorities. The sand company had no municipal authorisation and breached the rural land-use plan, so the department fined it 2.000 adjustable units, about 3 million pesos, for the environmental impact. The company may still present its defence. The director said the evidence of environmental impact was obvious.",
+   "hasLocalSummary": false,
+   "limitations": "Based on one official's account in a television interview; the company is not named and its response is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.subrayado.com.uy/intendencia-canelones-aplico-multa-3-millones-arenera-irregularidades-el-santa-lucia-n890400",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "aplicó una multa 2.000 unidades reajustables, unos 3 millones de pesos",
+    "En el vuelo del mes de octubre detectaron las primeras imágenes irregulares"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1192,9 +1241,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Subrayado (Canal 10)",
+   "url": "https://www.subrayado.com.uy/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-11",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-10",
    "date": "2026-12-14",

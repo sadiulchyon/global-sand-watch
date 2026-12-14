@@ -2556,6 +2556,60 @@
     "ante el peligro inminente que ocasionaría el inicio del período de lluvias 2023-2024"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-053",
+   "title": "Hasta abril no hay permiso para extraer agregados de los ríos",
+   "titleEn": "Water authority asks Junín municipalities to halt river aggregate extraction in the Mantaro basin until April",
+   "publisher": "Correo (Huancayo edition)",
+   "authors": "Thalia Vivanco Solano",
+   "category": "News",
+   "date": "2024-01-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Actualizado el 20/01/2024, 09:00 a.m.",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Junín"
+   ],
+   "location": "Mantaro River basin; El Tambo district, Huancayo",
+   "rivers": [
+    "Mantaro River"
+   ],
+   "materials": [
+    "Aggregates",
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "seasonal ban",
+    "municipal permits",
+    "illegal extraction",
+    "fines",
+    "riverbank protection"
+   ],
+   "summary": "Peru's National Water Authority sent letters to municipalities in Junín recommending a ban on extracting river aggregates in the Mantaro basin until 15 April, to protect river flows, flood defences and hydraulic works. The local water administrator said illegal extraction can occur anywhere along the river and police seize machinery in operations. Of 95 binding technical opinions in 2023, 85 were favourable. Damaging or obstructing channels can bring fines of 5 to 10 000 tax units under the water law. El Tambo's environmental enforcement officer said no permits are being issued for the Mantaro channel until late April, that the district authorised two operators in 2023, and that offenders face a fine of 5 tax units, vehicle seizure and possible criminal charges.",
+   "hasLocalSummary": false,
+   "limitations": "Short regional report based on officials' statements; no extraction volumes or specific incidents. English headline and summary are machine-assisted translations.",
+   "url": "https://diariocorreo.pe/edicion/huancayo/hasta-abril-no-hay-permiso-para-extraer-agregados-de-los-rios-noticia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "hasta el 15 de abril",
+    "En el 2023 de 95 opiniones técnicas vinculantes, solo 85 fueron favorables",
+    "multa no menor de 5 UIT ni mayor de 10 000 UIT",
+    "En el 2023, la municipalidad otorgó autorización a 2 administradores",
+    "La multa es de 5 UIT, la retención del vehículo"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2788,9 +2842,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Correo (Huancayo edition)",
+   "url": "https://diariocorreo.pe/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-12",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-11",
    "date": "2026-12-14",

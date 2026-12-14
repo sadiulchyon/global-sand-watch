@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "sweden",
  "records": [
   {
@@ -441,6 +441,51 @@
     "i storleksordningen 10 år efter avslutad verksamhet"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "SWE-010",
+   "title": "Tropical beach i Helsingborg försvann i stormen Pia – får inte återställas i år",
+   "titleEn": "Helsingborg's Tropical Beach vanished in storm Pia and may not be restored this year",
+   "publisher": "SVT Nyheter",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-06-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicerad 6 juni 2024",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne County"
+   ],
+   "location": "Tropical Beach on the Parapeten pier, Helsingborg",
+   "rivers": [
+    "Helsingborg coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "seabed sand extraction",
+    "beach restoration",
+    "environmental permit",
+    "shallow-water habitat"
+   ],
+   "summary": "SVT reported that Helsingborg would not rebuild its artificial Tropical Beach before the 2024 summer season after storm Pia washed the sand away. In earlier years the city had restored the beach each spring with sand taken from the seabed, but it now had to apply for a permit to do so. A water officer at the Skåne county administrative board explained that taking sand from the sea counts as a water operation that in principle requires a permit under the Environmental Code, because the shallow bottoms the sand comes from matter for biodiversity and as nursery areas for fish. The city said it would reshape the beach so it would no longer need to take sand from the sea every year.",
+   "hasLocalSummary": false,
+   "limitations": "Does not state the volume of sand taken in earlier years or where exactly on the seabed it came from; the article names no sea area; basin assumed from the city's Öresund coast. English headline and summary are machine-assisted translations.",
+   "url": "https://www.svt.se/nyheter/lokalt/helsingborg/tropical-beach-i-helsingborg-forsvann-i-stormen-pia-far-inte-aterstallas-i-ar",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -526,6 +571,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-6",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-5",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "argentina",
  "records": [
   {
@@ -1996,6 +1996,107 @@
     "ya plenamente constituidos bajo el régimen de la LDC sancionada en 2018"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ARG-042",
+   "title": "Mendoza avanza en la regularización ambiental y operativa de canteras y plantas de áridos",
+   "titleEn": "Mendoza issues rules to regularise aggregate quarries, with stream-channel remediation at Campo Cacheuta",
+   "publisher": "Gobierno de Mendoza, Prensa",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-03-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21 DE MARZO, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Mendoza"
+   ],
+   "location": "Campo Cacheuta; Las Avispas and Las Minas streams",
+   "rivers": [
+    "Las Avispas stream",
+    "Las Minas stream"
+   ],
+   "materials": [
+    "Aggregates",
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "regulation",
+    "quarry regularisation",
+    "environmental impact assessment",
+    "channel remediation",
+    "truck overloading"
+   ],
+   "summary": "Mendoza's energy and environment ministry announced a resolution requiring aggregate quarries and processing plants that lack an approved environmental impact declaration to file a baseline report, including a remediation plan, within 30 working days, and to carry out the plan within six months, on pain of suspension or closure. Officials said aggregate quarrying in Argentina had long operated with some irregularity. A priority area is Campo Cacheuta, where irregular and unsafe activity has damaged the channels of the Las Avispas and Las Minas streams. The hydraulics directorate and the irrigation department are to review projects where watercourses are involved, and transport guides will be modernised to curb overloaded trucks.",
+   "hasLocalSummary": false,
+   "limitations": "Government press release announcing a regulation; it gives no figures on extraction or damage, and the stream damage is mentioned briefly. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mendoza.gov.ar/prensa/mendoza-avanza-en-la-regularizacion-ambiental-y-operativa-de-canteras-y-plantas-de-aridos/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "deberán asumir los operadores de adaptarse a su aplicación en un plazo de 30 días",
+    "deberán ejecutar el Plan de Remediación en un plazo máximo de seis meses",
+    "El plazo para la presentación es de 30 días hábiles desde la entrada en vigencia de la normativa"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ARG-043",
+   "title": "La Policía Ambiental Minera realizó controles y actas en la zona Campo Cacheuta",
+   "titleEn": "Mendoza mining environmental police inspect quarries on the Las Avispas stream at Campo Cacheuta",
+   "publisher": "Gobierno de Mendoza, Prensa",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-04-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 8 DE ABRIL, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Mendoza"
+   ],
+   "location": "Campo Cacheuta, Luján de Cuyo; Las Avispas stream",
+   "rivers": [
+    "Las Avispas stream"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "inspection",
+    "quarry regularisation",
+    "worker safety",
+    "truck weight",
+    "hydraulic conditions"
+   ],
+   "summary": "Mendoza's mining environmental police, with the hydraulics, roads, planning and property directorates, inspected quarries on the Las Avispas stream and other mines at Campo Cacheuta in Luján de Cuyo to check compliance with the new mining procedure code. Inspectors checked environmental compliance, roads, hydraulic conditions and the weight of heavy trucks. Some quarries received written orders to update signs with their legal and environmental file numbers, obtain road permits and train and equip staff; work at height on a conveyor without protective equipment was stopped. The agency warned that failing to file the required baseline report within 30 working days would mean immediate closure.",
+   "hasLocalSummary": false,
+   "limitations": "Government press release on a routine inspection; it gives no detail of environmental damage to the stream and does not name the quarries. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mendoza.gov.ar/prensa/la-policia-ambiental-minera-realizo-controles-y-actas-en-la-zona-campo-cacheuta/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "la no presentación del Informe de Partida en el plazo de 30 días hábiles desde su publicación oficial"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2318,9 +2419,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gobierno de Mendoza, Prensa",
+   "url": "https://www.mendoza.gov.ar/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-8",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

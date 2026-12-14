@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-14",
+ "watch": "estonia",
+ "records": [
+  {
+   "id": "EST-001",
+   "title": "Pranglilased muretsevad süvendustööde pärast",
+   "titleEn": "Prangli islanders worried about dredging",
+   "publisher": "Postimees",
+   "authors": "Küllike Rooväli",
+   "category": "News",
+   "date": "2003-12-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5. detsember 2003, 00:01",
+   "studyPeriod": "Not specified",
+   "language": "Estonian",
+   "countries": [
+    "Estonia"
+   ],
+   "basins": [
+    "ee-coast"
+   ],
+   "counties": [
+    "Harju County"
+   ],
+   "location": "Seabed off the southern shore of Prangli island, Viimsi parish",
+   "rivers": [
+    "Prangli coastal sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "seabed sand extraction",
+    "port construction",
+    "over-extraction",
+    "environmental inspectorate",
+    "fisheries",
+    "groundwater"
+   ],
+   "summary": "Viimsi parish and the Environmental Inspectorate began checking whether sand pumped from the seabed near Prangli's southern shore, for the construction of a coal quay at Muuga port, was dug deeper than the permit allowed. Islanders said sand could be removed only to a depth of one metre, yet echo sounders on fishing trawlers and the mail boat showed the sea up to four metres deeper in places, and in the largest hole six to seven metres deeper than the chart. Local officials feared harm to groundwater and fish stocks; Tallinn Port said the main contractor, which hired the dredgers, was responsible. A marine scientist said removing more than the permitted sand layer would be a serious breach with unpredictable effects.",
+   "hasLocalSummary": false,
+   "limitations": "Depth claims come from islanders' and boat crews' echo-sounder readings, which officials said were not official measurements; the outcome of the inspectorate's investigation is not reported. The page does not name the sea area beyond Prangli's southern shore. English headline and summary are machine-assisted translations.",
+   "url": "https://www.postimees.ee/1387601/pranglilased-muretsevad-suvendustoode-parast",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "kuigi liiva lubati välja pumbata vaid kuni meetri sügavuselt",
+    "meri on võrreldes varasemaga kohati kuni neli meetrit sügavam",
+    "Suurimas augus erines merepõhja sügavus merekaardile märgitust kuue-seitsme meetri võrra"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "EST-002",
+   "title": "Kloogaranna liivaga täidetakse krunte",
+   "titleEn": "Sand from Kloogaranna beach used to fill building plots",
+   "publisher": "Postimees",
+   "authors": "Küllike Rooväli",
+   "category": "News",
+   "date": "2003-10-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7. oktoober 2003, 00:01",
+   "studyPeriod": "Not specified",
+   "language": "Estonian",
+   "countries": [
+    "Estonia"
+   ],
+   "basins": [
+    "ee-coast"
+   ],
+   "counties": [
+    "Harju County"
+   ],
+   "location": "Kloogaranna public bathing beach near Tallinn; fill taken to a plot at the Tallinn-Rannamõisa-Kloogaranna and Paldiski road junction",
+   "rivers": [
+    "Kloogaranna beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand removal",
+    "fill for construction",
+    "environmental inspectorate",
+    "suspected illegal extraction",
+    "local government permit"
+   ],
+   "summary": "The Environmental Inspectorate suspected that sand was being removed unlawfully from Kloogaranna, a public bathing beach near Tallinn, under the label of seaweed clearance, and taken by trucks to fill a nearby plot where a log-built eatery was planned. Residents found bulldozer tracks and said several layers of sand had been scraped from thousands of square metres, while the seaweed at the waterline was left untouched. The parish official who authorised the work and the company carrying it out said only rotting seaweed was being moved. Inspectors who visited saw mostly sand in the loads; a senior inspector said that if tests confirmed sand, it could be illegal extraction of soil material needing the environment minister's consent.",
+   "hasLocalSummary": false,
+   "limitations": "Illegality was suspected, not established; the company and parish official disputed that sand was taken. The outcome of the inspectorate's tests is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.postimees.ee/1376915/kloogaranna-liivaga-taidetakse-krunte",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "mitmelt tuhandelt ruutmeetrilt mitu kihti liiva ära lükanud"
+   ],
+   "siteType": "beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Postimees",
+   "url": "https://www.postimees.ee/",
+   "kind": "News",
+   "languages": [
+    "Estonian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-14-1",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

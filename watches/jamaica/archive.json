@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "jamaica",
  "records": [
   {
@@ -1855,6 +1855,107 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "mixed"
+  },
+  {
+   "id": "JAM-039",
+   "title": "Raft captains claim mining threatens Rio Grande attraction",
+   "titleEn": "Raft captains claim mining threatens Rio Grande attraction",
+   "publisher": "The Gleaner",
+   "authors": "Gareth Davis Sr",
+   "category": "News",
+   "date": "2022-06-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: Thursday | June 23, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Jamaica"
+   ],
+   "basins": [
+    "jm-rivers"
+   ],
+   "counties": [
+    "Portland"
+   ],
+   "location": "Rio Grande Valley; St Margaret's Bay and Buff Bay coast",
+   "rivers": [
+    "Rio Grande",
+    "St Margaret's Bay coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "tourism conflict",
+    "river pollution",
+    "coastal erosion",
+    "ministerial tour",
+    "sand mining"
+   ],
+   "summary": "The Gleaner reports growing tension between sand miners and operators of Rio Grande Rafting, Portland's main tourist attraction, who say mining in the river threatens their business. A cabinet minister, the area's MP and officials from the National Environment and Planning Agency and the mining ministry toured the river to hear residents, raft captains and businesses. Raft captains said they had complained for decades and that the water had become polluted with grease, gas oil and mud and harder to navigate on bamboo rafts. One captain with 49 years in the trade claimed the mining had caused erosion along St Margaret's Bay and towards Buff Bay. The Commissioner of Mines and NEPA said a solution was needed so rafting and mining could coexist.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the claims of raft captains and statements by officials during a tour; no measurements of pollution or erosion and no miners' response. Later Rio Grande enforcement items (JIS, Jamaica Observer 2023) are already in the archive; this is the earlier 2022 tour.",
+   "url": "https://jamaica-gleaner.com/article/lead-stories/20220623/raft-captains-claim-mining-threatens-rio-grande-attraction",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Mi inna dis trade ‘bout 49 years now"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "JAM-040",
+   "title": "Sand and Gravel Assessment Currently Underway",
+   "titleEn": "Sand and gravel assessment currently underway",
+   "publisher": "Jamaica Information Service",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2004-03-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 12, 2004",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Jamaica"
+   ],
+   "basins": [
+    "jm-rivers"
+   ],
+   "counties": [
+    "Clarendon",
+    "Portland"
+   ],
+   "location": "North and South Rio Minho (Clarendon), Yallahs (St Thomas), Rio Grande (Portland)",
+   "rivers": [
+    "Rio Minho",
+    "Yallahs River",
+    "Rio Grande"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "resource assessment",
+    "over-extraction",
+    "quarry licensing",
+    "community monitoring",
+    "legislative review"
+   ],
+   "summary": "The Jamaica Information Service reports that the Mines and Geology Division and the University of the West Indies were assessing national sand and gravel supply and demand to prevent over-extraction, under the Sedimentary Basin Resource Assessment Project (SEBRA), implemented in September 2002 and funded by the Environmental Foundation of Jamaica. A division official said research would measure how much material is removed from river basins and how fast it is replenished, to guide quarry licensing. The project also planned a sediment database for major rivers, a review of quarrying law and community meetings in Clarendon and St Thomas. A community committee on the North Rio Minho already reports illegal sand and gravel mining, with others planned for South Rio Minho, Yallahs and Rio Grande.",
+   "hasLocalSummary": false,
+   "limitations": "Government information release describing a project at its start; no extraction volumes or findings are reported. A 2005 JIS item on the same SEBRA project is already in the archive. Unrecognised parish names omitted: Saint Thomas.",
+   "url": "https://jis.gov.jm/sand-and-gravel-assessment-currently-underway/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "The SEBRA was implemented in September 2002."
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1950,6 +2051,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

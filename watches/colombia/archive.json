@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "colombia",
  "records": [
   {
@@ -3150,6 +3150,108 @@
     "según lo establecido en el artículo 454 del Código Penal"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "COL-066",
+   "title": "Resolución RE-04762-2022: Por medio de la cual se impone una medida preventiva y se adoptan otras determinaciones",
+   "titleEn": "Cornare imposes preventive measure over riverbed material extraction and a rock dike in the Santo Domingo River, Cocorná",
+   "publisher": "Corporación Autónoma Regional de las Cuencas de los Ríos Negro y Nare (Cornare), Regional Bosques",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-12-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05/12/2022 12:02:17",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Antioquia"
+   ],
+   "location": "Vereda Santa Cruz, Cocorná municipality",
+   "rivers": [
+    "Santo Domingo River"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "preventive measure",
+    "unlicensed extraction",
+    "channel alteration",
+    "municipal supply",
+    "environmental authority"
+   ],
+   "summary": "Cornare, the regional environmental authority for the Negro and Nare basins, issued a preventive measure after an anonymous complaint about works in the Santo Domingo River in Cocorná. Its inspector found an excavator and a dump truck taking riverbed material, a sieve for sorting it, a small rock dike built into the channel to trap sediment and a sand track for driving the excavator into the river. The operators, who co-own the riverside land, could not show permits; they said a deal with a former mayor's administration lent them the adjacent beach to supply material for municipal works, and that others extract downstream. Cornare noted the municipality's temporary mining authorisation, issued in 2018, had been declared expired in 2019, and said such extraction needs an environmental licence or management plan.",
+   "hasLocalSummary": false,
+   "limitations": "Administrative preventive measure based on one inspection; the technical report judged the channel intervention not a grave alteration. Private individuals named in the document are not named here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cornare.gov.co/boletin_oficial/2022/diciembre/res/RE-04762-2022.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "se expidió el 12 de febrero del 2018 y fue caducada mediante Resolución 2019060154195 del 16 de septiembre del 2019"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "COL-067",
+   "title": "Resolución RE-01171-2025: Por medio de la cual se impone una medida preventiva",
+   "titleEn": "Cornare imposes preventive measure on machine extraction of construction materials from the Samaná Sur River in Nariño, Antioquia",
+   "publisher": "Corporación Autónoma Regional de las Cuencas de los Ríos Negro y Nare (Cornare)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-04-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01/04/2025 08:33:52",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Antioquia"
+   ],
+   "location": "Vereda Puente Linda, Nariño municipality",
+   "rivers": [
+    "Samaná Sur River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "preventive measure",
+    "illegal extraction",
+    "heavy machinery",
+    "concession application",
+    "river channel damage"
+   ],
+   "summary": "After a complaint of illegal mining with machinery at Puente Linda, Cornare staff visited the Samaná Sur River in Nariño, Antioquia, in March 2025. On the second visit they saw a tracked excavator taking construction materials from the riverbed, removing protective rocks from the banks and scouring the channel, with signs of machine extraction along about 310 metres of the right bank and dump trucks carrying the material away. A site manager said a mining company ran the work and held permits, but the promised documents were never sent. The National Mining Agency viewer showed only a concession application, still under evaluation, for river sands and gravels over about 238 hectares. The area lies in zones the Samaná Sur basin plan reserves for ecological restoration and farming.",
+   "hasLocalSummary": false,
+   "limitations": "Administrative preventive measure; the company's claim to hold permits was not verified. Private individuals named in the document are not named here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cornare.gov.co/boletin_oficial/2025/abril/res/RE-01171-2025.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Se realiza un recorrido de aproximadamente 310 metros a lo largo de la margen derecha",
+    "Los días 7 y 13 de marzo de 2025, funcionarios de Cornare, realizan visita",
+    "en un área de 238, 8665 ha, en jurisdicción de los municipios de NARIÑO, SAMANA"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3332,9 +3434,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Corporación Autónoma Regional de las Cuencas de los Ríos Negro y Nare (Cornare), Regional Bosques",
+   "url": "https://www.cornare.gov.co/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Corporación Autónoma Regional de las Cuencas de los Ríos Negro y Nare (Cornare)",
+   "url": "https://www.cornare.gov.co/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-11",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "kosovo",
  "records": [
   {
@@ -920,6 +920,103 @@
     "janë të degraduar mbi 1,400 ha sipërfaqe të shtretërve të lumenjve në tërë Kosovën"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "XKX-020",
+   "title": "Drini i bardhë më i dëmtuari në Kosovë nga eksploatues ilegalë të rërës dhe zhavorit",
+   "titleEn": "White Drin is the river most damaged by illegal sand and gravel extractors in Kosovo",
+   "publisher": "Arbresh.info",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-10-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10:57 | 4 Tetor 2021",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Kosovo"
+   ],
+   "basins": [
+    "xk-rivers"
+   ],
+   "counties": [
+    "Gjakova"
+   ],
+   "location": "Dobidol village, Rahovec municipality",
+   "rivers": [
+    "White Drin"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "River damage",
+    "Flooding",
+    "Weak enforcement"
+   ],
+   "summary": "The news site reports on research by Preportr finding that the White Drin is the river most damaged in Kosovo by illegal sand and gravel extraction. According to the research, residents of nearby villages suffer most, endangered by large pits dug close to the riverbed and by flooding. Preportr says the responsible institutions have failed to protect the river and in most cases do not confiscate illegal operators' machinery, so the degradation continues. It says extractors were still working illegally near the river at the village of Dobidol in Rahovec, where digging has split the river into two channels.",
+   "hasLocalSummary": false,
+   "limitations": "Short secondary report of a Preportr investigation; claims are Preportr's. Admin region assumed from Rahovec's location in the Gjakova district. English headline and summary are machine-assisted translations.",
+   "url": "https://www.arbresh.info/ekonomi/drini-i-bardhe-me-i-demtuari-ne-kosove-nga-eksploatues-ilegale-te-reres-dhe-zhavorit/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Drini i Bardhë është lumi më i dëmtuar në Kosovë për shkak të eksploatuesve ilegalë",
+    "në fshatin Dobidol të Rahovecit, i cili nga nxjerrja e rërës dhe zhavorrit është degëzuar në dy drejtime"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "XKX-021",
+   "title": "Prokuroria, Inspektorët dhe Policia në Prizren takohen për luftimin e veprave penale kundër mjedisit",
+   "titleEn": "Prizren prosecutors, inspectors and police meet on environmental crimes including illegal White Drin gravel extraction",
+   "publisher": "Arbresh.info",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-10-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16:44 | 3 Tetor 2024",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Kosovo"
+   ],
+   "basins": [
+    "xk-rivers"
+   ],
+   "counties": [
+    "Prizren"
+   ],
+   "location": "Prizren region",
+   "rivers": [
+    "White Drin"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Enforcement",
+    "Inter-agency coordination",
+    "Illegal extraction",
+    "Separation plants"
+   ],
+   "summary": "The acting chief prosecutor of the Basic Prosecution in Prizren met inspectors from the Independent Commission for Mines and Minerals, municipal inspectors and police to discuss environmental crime in the region. According to the prosecution's statement, he described the many cases of illegal gravel and sand extraction along the bed of the White Drin and the illegal operation of separation plants as worrying. Participants were asked to coordinate on detecting and catching offenders and to seize equipment used in the crimes and the proceeds gained. They agreed to hold similar meetings in future to strengthen cooperation between institutions.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a prosecution press statement; no case figures given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.arbresh.info/lajmet/prokuroria-inspektoret-dhe-policia-ne-prizren-takohen-per-luftimin-e-veprave-penale-kunder-mjedisit/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "shqetësuese janë rastet e shumta të nxjerrjes ilegale të zhavorrit dhe rërës përgjatë shtratit të lumit Drini i Bardhë"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1045,6 +1142,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-10",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

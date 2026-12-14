@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-14",
  "watch": "austria",
  "records": [
   {
@@ -288,6 +288,57 @@
     "Für die Parteistellung im Verfahren braucht es 200 Unterschriften, Huss hat 450 gesammelt"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "AUT-007",
+   "title": "Feststellungsbescheid der Stmk Landesregierung bezüglich Kiesabbau Semlitsch in Dietzen, Marktgemeinde Halbenrain; Berufungen (US 9B/2007/4-17, Halbenrain IV)",
+   "titleEn": "Environmental Senate orders an impact assessment for a wet gravel pit in the Mur floodplain at Halbenrain because of nearby pits",
+   "publisher": "Umweltsenat (Rechtsinformationssystem des Bundes)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2007-09-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Entscheidungsdatum 04.09.2007",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Austria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Styria"
+   ],
+   "location": "Dietzen, Halbenrain municipality, in the Murauen landscape protection area by the Mur",
+   "rivers": [
+    "Mur"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental impact assessment",
+    "Cumulative impacts",
+    "Protected area",
+    "Court ruling"
+   ],
+   "summary": "Austria's Environmental Senate upheld appeals by Halbenrain municipality and the Styrian environmental ombudswoman and ruled that a planned gravel extraction by wet dredging at Dietzen needs an environmental impact assessment in the simplified procedure. The pit would cover 6,8 ha inside the Murauen landscape protection area and borders the Natura 2000 site on the Styrian border stretch of the Mur. The decision notes other approved wet dredging pits within about 5 km and quotes the view that a water surface of more than 6 ha would be a lasting and substantial impairment of a landscape whose character lies in having no gravel pits.",
+   "hasLocalSummary": false,
+   "limitations": "Procedural ruling on whether an impact assessment is needed; it does not approve or refuse the pit. The pit is in the floodplain, not the river channel. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Umse/UMSET_20070904_US_9B_2007_4_17_00/UMSET_20070904_US_9B_2007_4_17_00.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Das Vorhaben beansprucht eine Fläche von 6,8 ha und liegt im Steirischen Landschaftsschutzgebiet Nr. 36",
+    "Im Nahbereich (ca. 5 km) des Vorhabens befinden sich weitere bewilligte Nassbaggerungen",
+    "Die Schaffung einer mehr als 6 ha großen Wasserfläche ist aufgrund der Lage innerhalb des oben beschriebenen Landschaftsraumes als nachhaltige und wesentliche Beeinträchtigung zu bezeichnen",
+    "eine Umweltverträglichkeitsprüfung im vereinfachten Verfahren durchzuführen ist",
+    "Es grenzt im Süden unmittelbar an das Natura 2000-Gebiet"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -340,9 +391,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Umweltsenat (Rechtsinformationssystem des Bundes)",
+   "url": "https://www.ris.bka.gv.at/",
+   "kind": "Official",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-4",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",
