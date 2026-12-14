@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "watch": "papua-new-guinea",
  "records": [
   {
@@ -244,6 +244,104 @@
     "members of the four clans through their Pimi Ropla Association, presented two petitions"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PNG-006",
+   "title": "Busu River’s Continuous Erosion a threat",
+   "titleEn": "Busu River's continuous erosion a threat",
+   "publisher": "EMTV",
+   "authors": "Sharlyne Eri",
+   "category": "News",
+   "date": "2020-04-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: April 23, 2020",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "basins": [
+    "pg-rivers"
+   ],
+   "counties": [
+    "Morobe"
+   ],
+   "location": "Busu Compound, Lae",
+   "rivers": [
+    "Busu River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "riverbank erosion",
+    "displacement",
+    "commercial extraction",
+    "river diversion"
+   ],
+   "summary": "EMTV reported from Lae that the eroding banks of the Busu River were destroying homes and displacing settlers, with Busu Compound among the four worst-hit communities. More than three thousand people had been affected and over twenty houses washed away that year, the report said. It cited a 2014 study naming high flow velocity and flow pattern as the main causes of bank erosion, with human activities also adding to it, and noted that more than five contracted companies were extracting sand and gravel from the river. One of them, PNG Ready Mix Concrete, was helping provincial works and disaster officials try to divert the river back to its former course; two attempts had failed.",
+   "hasLocalSummary": false,
+   "limitations": "Short broadcast news item; it does not say how much the sand and gravel extraction contributes to the erosion beyond the cited study's general mention of human activities, and names no regulator response.",
+   "url": "https://emtv.com.pg/busu-rivers-continuous-erosion-a-threat/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Over three thousand people have been affected so far",
+    "more than twenty houses have been washed away in this year alone",
+    "There are currently over 5 contracted companies extracting sand and gravel from the river.",
+    "A study in 2014 showed that High flow velocity and flowing pattern were found as the main causes"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PNG-007",
+   "title": "Morobe sets sights on Gravel Mining Potential",
+   "titleEn": "Morobe sets sights on gravel mining potential",
+   "publisher": "EMTV",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-01-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: January 31, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "basins": [
+    "pg-rivers"
+   ],
+   "counties": [
+    "Morobe"
+   ],
+   "location": "Yanga Village, Ahi Rural Local Level Government",
+   "rivers": [
+    "Busu River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "provincial government venture",
+    "customary landowners",
+    "mining lease",
+    "revenue sharing"
+   ],
+   "summary": "Morobe's provincial government announced plans to move into gravel quarrying through Morobe Minerals Holdings, the parent of Morobe Alluvial Mining Limited, in partnership with the Kamkipuc clan of Yanga Village in Ahi rural local-level government. The plan would see gravel taken from the banks of the Busu River for roads, river and sea walls, bridges and housing. Governor Ginson Saonu presented it at Yanga Village as a source of jobs and internal revenue, and the company's chief executive said the partnership would be split 50-50 with revenue going to landowners. The clans were urged to settle outstanding issues before an application to the Mineral Resources Authority for a mining lease.",
+   "hasLocalSummary": false,
+   "limitations": "Announcement of a proposed venture based on statements by the provincial government and company; no lease had been applied for and no volumes or environmental assessment are given.",
+   "url": "https://emtv.com.pg/morobe-sets-sights-on-gravel-mining-potential/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "the partnership will be on a Fifty- Fifty percentage (50%-50 %) basis"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -256,9 +354,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "EMTV",
+   "url": "https://emtv.com.pg/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-4",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-3",
    "date": "2026-12-11",

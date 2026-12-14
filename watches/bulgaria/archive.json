@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "bulgaria",
  "records": [
   {
@@ -1918,6 +1918,56 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "BGR-042",
+   "title": "Обвиниха мъж за незаконния добив на инертни материали в коритото на река Струма",
+   "titleEn": "Man charged over illegal extraction of aggregates from the Struma riverbed",
+   "publisher": "Blagoevgrad.eu",
+   "authors": "Денислав Лазаров",
+   "category": "News",
+   "date": "2020-10-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2020-10-12",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Blagoevgrad"
+   ],
+   "location": "Drangovo village, Petrich municipality",
+   "rivers": [
+    "Struma"
+   ],
+   "materials": [
+    "Aggregates",
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "criminal charge",
+    "detention",
+    "concession law",
+    "night-time extraction"
+   ],
+   "summary": "Following the large police and ministry operation against illegal aggregate extraction at Drangovo, the Petrich division of the district prosecutor's office said it was investigating extraction of underground resources without a concession. According to the prosecution, the offence was committed during the night of 10 October in the bed of the Struma river near Drangovo, Petrich municipality, using an excavator and trucks. Witnesses had been questioned, one person had been charged and detained for up to 72 hours, and prosecutors were to ask the court to order custody.",
+   "hasLocalSummary": false,
+   "limitations": "Follow-up on an operation already reported on 11 October 2020; based on a prosecution statement, no conviction reported. English headline and summary are machine-assisted translations.",
+   "url": "https://blagoevgrad.eu/obviniha-mzh-za-nezakonniya-dobiv-na-inertni-materiali-v-koritoto-na-reka-struma/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Същият е задържан за срок до 72 часа",
+    "извършено през нощта на 10 октомври в речното корито на река Струма"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2133,6 +2183,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-11",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",

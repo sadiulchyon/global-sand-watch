@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "romania",
  "records": [
   {
@@ -3399,6 +3399,103 @@
     "aplicându-se sechestru asigurător asupra a 18 autovehicule"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ROU-071",
+   "title": "Galaţi: Amendă de 80.000 lei şi plângere penală pentru o firmă care exploata ilegal albia Siretului",
+   "titleEn": "Galați: 80,000 lei fine and criminal complaint for a firm illegally exploiting the Siret riverbed",
+   "publisher": "Radio România Iași",
+   "authors": "Andreea Drilea (Agerpres)",
+   "category": "News",
+   "date": "2020-04-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 aprilie 2020, 17:02",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Galați"
+   ],
+   "location": "Ionășeşti, Nicorești commune",
+   "rivers": [
+    "Siret"
+   ],
+   "materials": [
+    "Aggregates",
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "fine",
+    "criminal complaint",
+    "water authority",
+    "unlicensed extraction"
+   ],
+   "summary": "Inspectors of the Prut-Bârlad Water Basin Administration and the Galați water management office checked several aggregate extraction companies on the left bank of the Siret river. They found a firm loading mineral aggregates with machinery from the Siret riverbed at Ionășeşti, in Nicorești commune, without the water management permits required for extraction. Police were called, and the company was fined 80,000 lei for extracting aggregates from a riverbed or bank without a water management permit. The basin administration said it would also file a criminal complaint, according to its statement relayed by Agerpres.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the water authority's statement; the outcome of the criminal complaint is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.radioiasi.ro/stiri/regional/galati-amenda-de-80-000-lei-si-plangere-penala-pentru-o-firma-care-exploata-ilegal-albia-siretului/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "s-a ales cu o amendă de 80.000 lei şi cu o plângere penală"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "ROU-072",
+   "title": "Botoşani: Un nou protest faţă de maşile de tonaj greu care cară produse de balastieră din Siret",
+   "titleEn": "Botoșani: new protest against heavy trucks carrying material from a Siret gravel pit",
+   "publisher": "Radio România Iași",
+   "authors": "Andreea Drilea (Agerpres)",
+   "category": "News",
+   "date": "2024-08-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 august 2024, 16:41",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Botoșani"
+   ],
+   "location": "Icușeni, Vorona commune",
+   "rivers": [
+    "Siret"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "protest",
+    "truck traffic",
+    "community conflict",
+    "licensing"
+   ],
+   "summary": "Dozens of residents of Icușeni in Vorona commune protested again against heavy trucks using a farm road that serves a gravel extraction site on the Siret river, saying the traffic damages their homes and asking the mayor for another route. One resident said more than 100 trucks pass each day, raising dust. The mayor told protesters the action was driven by someone whose illegal business was being obstructed and was being exploited politically. Local authorities said the Siret gravel pit is authorised by the national water agency Apele Române and that the commune only had to provide access.",
+   "hasLocalSummary": false,
+   "limitations": "Claims by residents and the mayor are not independently verified; the earlier blockade on 31 July 2024 is reported separately by the same outlet. English headline and summary are machine-assisted translations.",
+   "url": "https://www.radioiasi.ro/stiri/regional/botosani-un-nou-protest-fata-de-masile-de-tonaj-greu-care-cara-produse-de-balastiera-din-siret/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Trec peste 100 de maşini pe zi"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3681,9 +3778,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Radio România Iași",
+   "url": "https://www.radioiasi.ro/",
+   "kind": "News",
+   "languages": [
+    "Romanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-11",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",

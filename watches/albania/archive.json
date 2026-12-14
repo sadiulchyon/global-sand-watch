@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "albania",
  "records": [
   {
@@ -1772,6 +1772,104 @@
     "dy shtetas të tjerë pasi u kapën duke transportuar lëndë drusore"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ALB-038",
+   "title": "Kurbin – Arrestohet në flagrancë 1 shtetas dhe procedohen penalisht 2 të tjerë për krime mjedisore",
+   "titleEn": "Kurbin: excavator owner arrested and two truck drivers prosecuted for digging the Mat riverbed",
+   "publisher": "Albanian State Police (Policia e Shtetit)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-05-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11/05/2022",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Albania"
+   ],
+   "basins": [
+    "al-rivers"
+   ],
+   "counties": [
+    "Lezhë"
+   ],
+   "location": "Fushë Milot, Kurbin",
+   "rivers": [
+    "Mat"
+   ],
+   "materials": [
+    "Gravel",
+    "Aggregates"
+   ],
+   "topics": [
+    "arrest",
+    "tax evasion",
+    "excavators",
+    "riverbed digging"
+   ],
+   "summary": "Kurbin police arrested an excavator owner caught digging aggregates from the bed of the Mat river at Fushë Milot without a permit, on charges of land misuse, concealing income and non-payment of taxes; the police said he had a previous criminal record for the same offences. Two truck drivers carrying the material without documents were referred for prosecution, and the excavator and trucks were seized. The release said Lezhë police had recorded 6 cases of illegal riverbed digging during 2022, with 4 people arrested and 7 others prosecuted while free.",
+   "hasLocalSummary": false,
+   "limitations": "Police press release; no conviction reported. English headline and summary are machine-assisted translations.",
+   "url": "https://asp.gov.al/kurbin-arrestohet-ne-flagrance-1-shtetas-dhe-procedohen-penalisht-2-te-tjere-per-krime-mjedisore/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "procedohen penalisht 2 drejtuesit e kamionëve që transportonin inertet",
+    "Gjatë vitit 2022, janë evidentuar 6 raste të krimit mjedisor",
+    "për të cilat janë arrestuar 4 shtetas dhe janë proceduar në gjendje të lirë 7 të tjerë"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ALB-039",
+   "title": "Kurbin - Vijon operacioni kundër krimeve mjedisore. Procedohen penalisht dhe gjobiten 2 shtetas",
+   "titleEn": "Kurbin: environmental crime operation continues; two people prosecuted and fined for taking gravel from the Mat",
+   "publisher": "Albanian State Police (Policia e Shtetit)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-05-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27/05/2020",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Albania"
+   ],
+   "basins": [
+    "al-rivers"
+   ],
+   "counties": [
+    "Lezhë"
+   ],
+   "location": "Fushë Milot, Kurbin",
+   "rivers": [
+    "Mat"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "enforcement",
+    "fines",
+    "excavators",
+    "riverbed digging"
+   ],
+   "summary": "Kurbin police, working with the national territorial protection inspectorate (IKMT), checked the bed of the Mat river after information that people were digging it and taking gravel illegally. Two local men were caught in the act at Fushë Milot digging, piling and removing gravel from the riverbed and were referred for prosecution while remaining free. The inspectorate fined each of them 2 million new lek, and heavy excavators used to dig the riverbed were blocked. Police said checks would continue against anyone taking aggregates from the Mat without a permit.",
+   "hasLocalSummary": false,
+   "limitations": "Police press release; the suspects were not convicted at the time. Initials of suspects are omitted here. English headline and summary are machine-assisted translations.",
+   "url": "https://asp.gov.al/kurbin-vijon-operacioni-kunder-krimeve-mjedisore-procedohen-penalisht-dhe-gjobiten-2-shtetas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "me masë administrative 2 milionë lekë të reja secili",
+    "duke marrë zhavorrin, procedohen penalisht 2 shtetas"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1917,6 +2015,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

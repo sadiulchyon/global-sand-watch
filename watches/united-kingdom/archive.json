@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "united-kingdom",
  "records": [
   {
@@ -2697,6 +2697,106 @@
     "Over the next six weeks, beaches at Trusthorpe"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "GBR-058",
+   "title": "Shingle to be sprayed onto Pevensey Bay for annual top-up",
+   "titleEn": "Shingle to be sprayed onto Pevensey Bay for annual top-up",
+   "publisher": "Environment Agency (GOV.UK)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-09-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: 4 September 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "England"
+   ],
+   "location": "Pevensey Bay and Sovereign Harbour, East Sussex; dredging at Owers Bank off Littlehampton",
+   "rivers": [
+    "English Channel"
+   ],
+   "materials": [
+    "Shingle",
+    "Gravel"
+   ],
+   "topics": [
+    "beach replenishment",
+    "marine dredging",
+    "coastal flood defence",
+    "Sussex coast"
+   ],
+   "summary": "The Environment Agency announced its annual replenishment of the shingle flood defences at Pevensey Bay, East Sussex. The trailing suction dredger Sospan Dau was to take sediment from Owers Bank, south of Littlehampton, and spray it onto the shore east of Sovereign Harbour at high tide over several weeks. The agency said the ship would bring approximately 30,000 tonnes of shingle in a programme worth about 1 million pounds, protecting more than 3,000 homes and businesses. Contractor VolkerStevin was named as leading beach operations, including moving shingle along the Sussex coast. The notice illustrates how seabed gravel from a licensed offshore bank is used to maintain a coastal barrier.",
+   "hasLocalSummary": false,
+   "limitations": "Agency press notice announcing planned work; it gives no environmental assessment of the Owers Bank extraction and the tonnage is an approximate plan figure.",
+   "url": "https://www.gov.uk/government/news/shingle-to-be-sprayed-onto-pevensey-bay-for-annual-top-up",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "approximately 30,000 tonnes of shingle, dredged offshore near Littlehampton",
+    "worth of essential coastal flood defence work",
+    "protecting more than 3,000 homes and businesses across Sovereign Harbour",
+    "Sospan Dau dredging vessel returns to deliver £1 million"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "GBR-059",
+   "title": "Lincolnshire beach restoration begins following tidal surge",
+   "titleEn": "Lincolnshire beach restoration begins following tidal surge",
+   "publisher": "Environment Agency (GOV.UK)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-04-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: 17 April 2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "England"
+   ],
+   "location": "Lincolnshire coast between Boygrift and Moggs Eye (Trusthorpe, Sutton on Sea, Chapel Six Marshes, Ingoldmells, Huttoft)",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "marine sand dredging",
+    "coastal flood defence",
+    "tidal surge recovery"
+   ],
+   "summary": "After the December tidal surge, the Environment Agency began its annual Lincshore beach nourishment at Boygrift. The agency said the campaign would cost 8.4 million pounds, 2.4 million more than usual, and that 520,000 cubic metres of sand would be pumped from licensed offshore sites onto 20 km of beach between Boygrift and Moggs Eye. The dredger Breughel, with a hopper of 11,650 cubic metres, was to do the work. The release presents offshore marine sand extraction as the source of the Lincolnshire coast's sand defences and notes a review of long-term coastal flood risk management between Saltfleet and Gibraltar Point.",
+   "hasLocalSummary": false,
+   "limitations": "Agency press release; it does not name the offshore licence areas or describe effects of the dredging. Figures are planned quantities.",
+   "url": "https://www.gov.uk/government/news/lincolnshire-beach-restoration-begins-following-tidal-surge",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "campaign will cost £8.4 million - an increase of £2.4 million on the usual",
+    "520,000m³ cubic metres of sand pumped from licensed off-shore sites onto 20km of beach",
+    "It has a hopper capacity of 11,650 cubic metres"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -2952,6 +3052,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-8",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "portugal",
  "records": [
   {
@@ -3550,6 +3550,114 @@
     "O volume a extrair não exceda os 10 m3 por dia"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "PRT-073",
+   "title": "Plano de Extracção de Inertes no Rio Ponsul – Estudo de Impacte Ambiental – Resumo Não Técnico",
+   "titleEn": "Plan to resume sand and gravel extraction from 3 km of the Ponsul river, a Tagus tributary inside a Natura 2000 site: impact study summary",
+   "publisher": "Agência Portuguesa do Ambiente (SIAIA environmental assessment archive); study by Hidroprojecto for Sobritas",
+   "authors": "Hidroprojecto – Engenharia e Gestão, S.A.",
+   "category": "Project",
+   "date": "2005-05-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: DATA: 2005-05-16",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Castelo Branco"
+   ],
+   "location": "Ponsul river between Monte das Corgas and Barroca das Oliveiras, Castelo Branco, Escalos de Baixo and Malpica do Tejo parishes",
+   "rivers": [
+    "Ponsul",
+    "Tagus"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Aggregates"
+   ],
+   "topics": [
+    "impact study",
+    "riverbed extraction",
+    "Natura 2000",
+    "desilting",
+    "construction supply"
+   ],
+   "summary": "The non-technical summary of an environmental impact study for a sand and gravel company sets out a plan to resume extraction along a stretch of about 3Km of the Ponsul river, a tributary of the Tagus near Castelo Branco, inside the Tejo Internacional, Erges and Ponsul special protection area. A survey estimated close to 500 000 cubic metres of alluvial material; the plan would remove 100 000 cubic metres a year in six zones of about 550 m, digging by excavator and crushing the material for construction. The study argues the reach silted up after earlier extraction stopped and that removal would ease flood flows, while keeping a 10-metre strip from the banks.",
+   "hasLocalSummary": false,
+   "limitations": "A proponent's impact study summary, not a decision. The APA SIAIA process list records the outcome of process 1440 in 2005 as 'Desconformidade do EIA' (study found non-conforming), so the plan was not approved on this study; its claimed flood benefits are the proponent's. The national basin tag is the only one available for Portugal. English headline and summary are machine-assisted translations.",
+   "url": "https://siaia.apambiente.pt/AIADOC/AIA1440/286601rpi02020181123132249.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "com cerca de 3Km de comprimento, desde Monte das Corgas",
+    "estimou-se um volume próximo de 500 000 m3 de material aluvionar",
+    "O volume a extrair anualmente será de 100 000m3",
+    "seis áreas de aproximadamente 550 m de comprimento",
+    "tendo sido considerada uma faixa de 10 metros para além da margem"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PRT-074",
+   "title": "Extracção de areias em decadência no Tejo",
+   "titleEn": "Tagus sand extraction in decline as operators lose interest, regional authority says",
+   "publisher": "Água & Ambiente Online (ambienteonline.pt)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2008-10-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16 / Outubro / 2008",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Lisbon and Tagus Valley"
+   ],
+   "location": "Tagus river (navigable reach to Muge)",
+   "rivers": [
+    "Tagus"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregates"
+   ],
+   "topics": [
+    "river sand industry decline",
+    "licensing fees",
+    "navigation",
+    "land-based sand competition",
+    "dredging costs"
+   ],
+   "summary": "The official in charge of aggregate extraction at the Lisbon and Tagus Valley regional coordination commission (CCDR-LVT) told the outlet that river sand extraction on the Tagus was in a terminal phase for lack of economic interest. Up to 22 firms once worked the river; about two million cubic metres were removed three years earlier, half that in 2007. He blamed licensing conditions, the commission's fees and cheaper land-based sand from the Setúbal peninsula. A plan prepared by the national civil engineering laboratory (LNEC) urged revising the fee disparity. Instead of collecting 1,25 euros per cubic metre, the commission expected to pay 5 euros per cubic metre to keep the river desilted, possibly over 5 million euros a year.",
+   "hasLocalSummary": false,
+   "limitations": "Figures and forecasts come from one regional official; the outlet gives no independent data. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ambienteonline.pt/noticias/7109",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Já chegaram a ser 22 as empresas a fazer extracção de areias no rio Tejo",
+    "Há três anos foram retirados do rio dois milhões de m3 de inertes, um valor que, em 2007, desceu para metade.",
+    "Em vez de receber uma taxa de 1,25 euros por cada m3 de areia extraído",
+    "a CCDR-LVT passará a pagar 5 euros por m3",
+    "Anualmente, a entidade poderá ter de desembolsar mais de 5 milhões de euros"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3762,9 +3870,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Agência Portuguesa do Ambiente (SIAIA environmental assessment archive); study by Hidroprojecto for Sobritas",
+   "url": "https://siaia.apambiente.pt/",
+   "kind": "Project",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Água & Ambiente Online (ambienteonline.pt)",
+   "url": "https://www.ambienteonline.pt/",
+   "kind": "News",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-11",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",

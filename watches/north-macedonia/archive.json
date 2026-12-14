@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "north-macedonia",
  "records": [
   {
@@ -1222,6 +1222,53 @@
     "околу пет илјади жители и околу 400 ученици во локалното основно училиште"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "MKD-026",
+   "title": "Приведени двајца дебрани поради нелегален ископ на песок",
+   "titleEn": "Debar residents detained over illegal sand digging on the Radika riverbank",
+   "publisher": "Sloboden Pečat",
+   "authors": "С.Кр.",
+   "category": "News",
+   "date": "2024-01-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: \"datePublished\":\"2024-01-11T11:15:44+00:00\"",
+   "studyPeriod": "Not specified",
+   "language": "Macedonian",
+   "countries": [
+    "North Macedonia"
+   ],
+   "basins": [
+    "mk-rivers"
+   ],
+   "counties": [
+    "Southwestern"
+   ],
+   "location": "Dolno Kosovrasti village, below Boškov Most, Debar",
+   "rivers": [
+    "Radika"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "detention",
+    "illegal extraction",
+    "police",
+    "tractor"
+   ],
+   "summary": "Police from the Debar internal affairs unit detained residents of the village of Dolno Kosovrasti after finding them digging sand illegally on the bank of the Radika river below the Boškov Most bridge, near the village, and loading it onto a tractor, according to the spokesman of the Ohrid internal affairs sector. The article text says three residents were detained, while its headline speaks of two. Police said a charge would be filed once the incident was fully documented.",
+   "hasLocalSummary": false,
+   "limitations": "Short police-based report; the headline and body disagree on the number detained. The page shows only a relative date; the publication date is taken from the page's datePublished metadata. English headline and summary are machine-assisted translations.",
+   "url": "https://www.slobodenpecat.mk/privedeni-dvajca-debrani-poradi-nelegalen-iskop-na-pesok/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "привеле тројца жители од селото Долно Косоврасти"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1324,9 +1371,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sloboden Pečat",
+   "url": "https://www.slobodenpecat.mk/",
+   "kind": "News",
+   "languages": [
+    "Macedonian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "uruguay",
  "records": [
   {
@@ -1013,6 +1013,63 @@
     "rigen a partir del 1º de julio de 2023"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "URY-021",
+   "title": "Resolución S/N/025 Actualización de valores por derecho de extracción de materiales de la DNH",
+   "titleEn": "Resolution S/N/025: 2026 fees for extracting sand, gravel and shell from public riverbeds and coasts",
+   "publisher": "Ministerio de Transporte y Obras Públicas (Uruguay)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-12-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Montevideo, 10 de diciembre de 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [],
+   "location": "Public domain beds, coasts and banks nationwide",
+   "rivers": [
+    "Uruguay River",
+    "Negro River",
+    "Santa Lucía River",
+    "Río de la Plata",
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Shell"
+   ],
+   "topics": [
+    "extraction fees",
+    "permits",
+    "regulation",
+    "national hydrography directorate"
+   ],
+   "summary": "Uruguay's transport and public works minister approved updated per-cubic-metre fees, proposed by the National Hydrography Directorate, for permits to extract sand, gravel and shell from public riverbeds, coasts and banks, effective from 1 January 2026. The update applies a 0,74 % increase. Sand costs 135,90 pesos per cubic metre on the Atlantic and Río de la Plata, 45,10 pesos on the Uruguay, Negro (up to Paso Palmar) and Santa Lucía rivers, and 37,30 pesos in other watercourses. Minimum permits are 25 cubic metres of sand. The resolution notes that most permits on the Atlantic and Río de la Plata coasts have been suspended, although their fees are kept.",
+   "hasLocalSummary": false,
+   "limitations": "Official fee schedule; it shows prices, not extraction volumes. Follows the similar Resolution S/N/023 already held. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gub.uy/ministerio-transporte-obras-publicas/institucional/normativa/resolucion-sn025-actualizacion-valores-derecho-extraccion-materiales-dnh",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "corresponde un aumento de un 0,74 % sobre los precios vigentes",
+    "Océano Atlántico Río de la Plata 135,90 173,20 214,90 42,70",
+    "Río Santa Lucía (hasta desembocadura Río Santa Lucía Chico) 45,10 57,40 79,00 42,70",
+    "Otros Cauces 37,30 43,90 52,30 42,70",
+    "25 m3 (veinticinco metros cúbicos) de Arena",
+    "rigen a partir del 1º de enero de 2026",
+    "aunque se hayan suspendido la mayoría de los permisos en esas zonas"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -1125,9 +1182,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministerio de Transporte y Obras Públicas (Uruguay)",
+   "url": "https://www.gub.uy/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-10",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

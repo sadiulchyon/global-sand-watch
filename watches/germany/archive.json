@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "germany",
  "records": [
   {
@@ -1572,6 +1572,106 @@
     "gegen fünf Transportbetonhersteller aus dem Großraum Freiburg"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "DEU-033",
+   "title": "125.000 Kubikmeter Sand zusätzlich zum Schutz von Norderney",
+   "titleEn": "An extra 125,000 cubic metres of sand to protect Norderney",
+   "publisher": "Niedersächsischer Landesbetrieb für Wasserwirtschaft, Küsten- und Naturschutz (NLWKN)",
+   "authors": "NLWKN Pressestelle",
+   "category": "Official",
+   "date": "2022-06-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: erstellt am: 03.06.2022",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Germany"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Lower Saxony"
+   ],
+   "location": "Norderney, protective dune at the Kugelbake; sand dredged at the Robbenplate and in the Dovetief channel west of the island",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dune reinforcement",
+    "seabed sand extraction",
+    "coastal protection",
+    "storm surge damage"
+   ],
+   "summary": "NLWKN announced it would reinforce the protective dune at the Kugelbake on Norderney after more than 20 minor storm surges caused dune breaks during the winter. It forecast that about 125.000 cubic metres of sand would be needed. The sand was to be dredged by a trailing suction hopper dredger west of the island at the Robbenplate and in the Dovetief fairway, pumped through a 350-metre pipeline into a beach depot and then moved by vehicles into the dune. The ship holds just under 1.000 cubic metres. The agency put the cost at almost 3,7 million euros, paid from the federal-state coastal protection programme, with completion planned by September.",
+   "hasLocalSummary": false,
+   "limitations": "Agency press release with planned quantities; part of the sand comes from a navigation channel (Dovetief) and is used as fill for coastal protection. English headline and summary are machine-assisted translations.",
+   "url": "https://www.nlwkn.niedersachsen.de/norderney2022/125-000-kubikmeter-sand-zusatzlich-zum-schutz-von-norderney-212254.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Rund 125.000 Kubikmeter Sand, so die Prognose des Niedersächsischen Landesbetriebs",
+    "Die mehr als 20 leichten Sturmfluten des zurückliegenden Winters",
+    "mit einer 350 Meter langen Spülleitung und pumpt den Sand zunächst in ein Depot",
+    "Das Schiff fasst knapp 1.000 Kubikmeter Sand.",
+    "Die Finanzierung des knapp 3,7 Millionen Euro teuren Vorhabens auf Norderney"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "DEU-034",
+   "title": "Küstenschutzprojekt auf Langeoog startet planmäßig",
+   "titleEn": "Coastal protection project on Langeoog starts on schedule",
+   "publisher": "Niedersächsischer Landesbetrieb für Wasserwirtschaft, Küsten- und Naturschutz (NLWKN)",
+   "authors": "NLWKN Pressestelle",
+   "category": "Official",
+   "date": "2024-07-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: erstellt am: 15.07.2024",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Germany"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Lower Saxony"
+   ],
+   "location": "Langeoog, East Frisian Islands; sand taken at the Accumer Ee tidal inlet",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "seabed sand extraction",
+    "coastal protection",
+    "Wadden Sea islands"
+   ],
+   "summary": "Lower Saxony's coastal agency NLWKN announced the start of work to rebuild a protective sand depot in front of the dunes on Langeoog after storm surges eroded it during the winter. The agency said 450.000 cubic metres of sand would be pumped ashore, taken by the hopper dredger Ask R of the Danish firm Rohde Nielsen from the eastern side of the Accumer Ee tidal inlet, a spot the project lead said regenerates naturally because of strong tidal currents. The ship's hold carries about 2.700 cubic metres. Work was to run until the end of September, and the project was put at almost six million euros, financed through the federal-state coastal protection programme.",
+   "hasLocalSummary": false,
+   "limitations": "Agency press release; it reports planned quantities and the agency's own view that the extraction site regenerates, without independent assessment. English headline and summary are machine-assisted translations.",
+   "url": "https://www.nlwkn.niedersachsen.de/startseite/hochwasser_kustenschutz/kustenschutz/ausgewahlte_projekte/strandaufspulung_langeoog_2024/kustenschutzprojekt-auf-langeoog-startet-planmassig-233785.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Mit 450.000 Kubikmetern Sand will der Niedersächsische Landesbetrieb",
+    "Der Laderaum der Ask R fasst rund 2.700 Kubikmeter.",
+    "Finanziert wird das knapp sechs Millionen Euro teure Küstenschutzprojekt auf Langeoog"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -1764,9 +1864,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Niedersächsischer Landesbetrieb für Wasserwirtschaft, Küsten- und Naturschutz (NLWKN)",
+   "url": "https://www.nlwkn.niedersachsen.de/",
+   "kind": "Official",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-10",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

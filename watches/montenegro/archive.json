@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "montenegro",
  "records": [
   {
@@ -1894,6 +1894,54 @@
     "prilikom kontrole rijeke zatekli tri kamiona i mašinu"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MNE-040",
+   "title": "NAKON PRIJAVE GRAĐANA U MOJKOVCU: Krivična zbog vađenja šljunka iz korita Tare",
+   "titleEn": "After citizens' report in Mojkovac: criminal complaint over gravel extraction from the Tara riverbed",
+   "publisher": "Večernje novosti",
+   "authors": "Milutin Sekulović",
+   "category": "News",
+   "date": "2023-01-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23. 01. 2023. u 15:04",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Montenegro"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Mojkovac"
+   ],
+   "location": "Mojkovac",
+   "rivers": [
+    "Tara"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "criminal complaint",
+    "citizen report",
+    "protected natural asset",
+    "police"
+   ],
+   "summary": "Police in Mojkovac filed a criminal complaint with the Bijelo Polje basic state prosecutor against a local man suspected of theft of a protected natural asset, according to Montenegro's Police Administration. Acting on a citizens' report of 3 January 2023 that gravel was being extracted from the bed of the Tara river, officers went to the site and found a construction machine and a truck he was driving, its load bed holding sandy material. The prosecutor ordered further measures, which led to the complaint.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a police statement; the suspect has not been convicted, and the quantity extracted is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.novosti.rs/crna-gora/vesti/1194650/nakon-prijave-gradjana-mojkovcu-krivicna-zbog-vadjenja-sljunka-korita-tare",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Postupajući po prijavi građana od 3. januara 2023. godine"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1966,9 +2014,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

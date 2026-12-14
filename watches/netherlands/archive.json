@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "netherlands",
  "records": [
   {
@@ -1932,6 +1932,55 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "lake"
+  },
+  {
+   "id": "NLD-042",
+   "title": "Onderhoud strand Tweede Maasvlakte van start",
+   "titleEn": "Maintenance of the Tweede Maasvlakte beach begins",
+   "publisher": "Rijkswaterstaat",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-08-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Gepubliceerd op: 6 augustus 2026, 15.45 uur",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Netherlands"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "South Holland"
+   ],
+   "location": "Tweede Maasvlakte beach, Port of Rotterdam; sand from selected extraction areas in the North Sea more than 10 km offshore",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "North Sea sand extraction",
+    "coastal maintenance",
+    "Port of Rotterdam"
+   ],
+   "summary": "Rijkswaterstaat announced that from mid-August 2026 dredgers would bring 1.275.000 cubic metres of sand onto the beaches of the Tweede Maasvlakte, with spraying expected to start in the week of 17 August. The agency said trailing suction hopper dredgers take the sand from the North Sea seabed in selected extraction areas more than 10 km from the coast, placing part of it on the seabed just offshore and pumping the rest onto the beach through a temporary pipeline. It described the work as keeping the coast, the port area and the Rotterdam hinterland protected from the sea, and said sand similar to the existing beach sand is used for nature reasons.",
+   "hasLocalSummary": false,
+   "limitations": "Agency announcement of planned work; it does not name the specific North Sea extraction areas or give environmental effects. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rijkswaterstaat.nl/nieuws/archief/2026/08/onderhoud-strand-tweede-maasvlakte-van-start",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Baggerschepen brengen 1.275.000 m 3 zand op de stranden.",
+    "In de week van 17 augustus 2026 start naar verwachting het opspuiten van het zand.",
+    "uit geselecteerde zandwinvakken op meer dan 10 km varen van de kust"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -2067,6 +2116,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-8",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

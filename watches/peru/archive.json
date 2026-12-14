@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "peru",
  "records": [
   {
@@ -2457,6 +2457,105 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "PER-051",
+   "title": "Fiscalía de Medio Ambiente interviene a mineros ilegales en la quebrada de Pariñas",
+   "titleEn": "Environmental prosecutors raid illegal non-metallic mining in the Pariñas ravine bed, Talara",
+   "publisher": "ProActivo (from Correo)",
+   "authors": "Redacción ProActivo",
+   "category": "News",
+   "date": "2019-07-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18/07/2019",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Piura"
+   ],
+   "location": "Casas Negras sector, Pariñas district, Talara",
+   "rivers": [
+    "Quebrada Pariñas"
+   ],
+   "materials": [
+    "Sand",
+    "Crushed stone",
+    "Fill"
+   ],
+   "topics": [
+    "illegal extraction",
+    "arrests",
+    "seizure",
+    "environmental prosecutors"
+   ],
+   "summary": "The Sullana environmental prosecutor's office, with police support, raided the bed of the Pariñas ravine in Talara during an operation against illegal non-metallic mining, according to the report. It said 13 people were detained, 7 dump trucks and 2 front loaders seized, and a construction company's crushing machine immobilised. In an area of about two hectares officers found stockpiles that included 900 cubic metres of fine sand, 100 cubic metres of crushed stone and 500 cubic metres of road base, along with screening equipment. Workers identified with a construction company were found extracting material nearby. Police and the regional energy and mines office called it a major blow against illegal non-metallic mining.",
+   "hasLocalSummary": false,
+   "limitations": "Republication by ProActivo of a Correo report; it gives the prosecutors' and police account, and the outcome of the case is not reported. The ravine is seasonal; the page does not say whether it was flowing. English headline and summary are machine-assisted translations.",
+   "url": "https://proactivo.com.pe/fiscalia-de-medio-ambiente-interviene-a-mineros-ilegales-en-la-quebrada-de-parinas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "se logró detener a 13 personas e incautar 7 volquetes y 2 cargadores frontales",
+    "como 900 m3 de arena fina, 100 m3 de piedra chancada, 500 m3 de afirmado",
+    "en un área de aproximadamente dos hectáreas"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PER-052",
+   "title": "Junín: ANA recomienda prohibición de extracción de material de acarreo en cauces de ríos de la región",
+   "titleEn": "Junín: water authority recommends banning extraction of river material from riverbeds in the Mantaro basin during the rainy season",
+   "publisher": "ProActivo",
+   "authors": "Redacción ProActivo",
+   "category": "News",
+   "date": "2024-01-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23/01/2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Junín"
+   ],
+   "location": "Mantaro basin, Junín region",
+   "rivers": [
+    "Mantaro River"
+   ],
+   "materials": [
+    "River aggregate"
+   ],
+   "topics": [
+    "seasonal ban",
+    "disaster risk",
+    "riverbank defences",
+    "municipal enforcement"
+   ],
+   "summary": "Peru's National Water Authority, through its local Mantaro office, recommended that all district and provincial municipalities in Junín prohibit the extraction of river material (material de acarreo) from rivers of the Mantaro basin until 15 April 2024, as a precaution for the 2023-2024 rainy season. The authority said the measure aimed to prevent harm to river flows, riverbank defences and hydraulic infrastructure and to protect nearby property and residents. It asked municipalities to supervise their areas permanently to stop illegal extractors, and recalled that they may act with the specialised environmental prosecutors to intervene and seize machinery working illegally in riverbeds.",
+   "hasLocalSummary": false,
+   "limitations": "Trade-magazine report of a water authority recommendation; municipalities' response is not reported. English headline and summary are machine-assisted translations.",
+   "url": "https://proactivo.com.pe/junin-ana-recomienda-prohibicion-de-extraccion-de-material-de-acarreo-en-cauces-de-rios-de-la-region/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "en los ríos de la cuenca del Mantaro hasta el 15 de abril del presente año 2024",
+    "ante el peligro inminente que ocasionaría el inicio del período de lluvias 2023-2024"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2679,9 +2778,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "ProActivo (from Correo)",
+   "url": "https://proactivo.com.pe/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-11",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",
