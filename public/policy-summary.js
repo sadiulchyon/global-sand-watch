@@ -1,4 +1,5 @@
 import {esc, fmt, href} from './util.js';
+import {safeUrl} from './core.js';
 import {families, subjects} from './policy-data.js';
 
 // Overview of the collected policy documents: what kind, what subjects they address, when they are dated and
@@ -30,6 +31,65 @@ const segments = (docs,scale) => groups.map(g => {
   const n = docs.filter(d=>groupOf(d)===g).length;
   return n ? `<i class="ps-g${g.n}" style="width:${100*n/scale}%" title="${esc(g.label)}: ${n}"></i>` : '';
 }).join('');
+
+// Key insights (owner, 15 December 2026): what the laws say, read from the private comparison of provisions.
+// Only counts reach the site: per question, how many countries are answered in full, in part or not at all;
+// per tool, which countries have it. Wording here is ours; every number is computed from policy.json.
+const questions = {
+  legal_basis:'Who owns the sand, and which law governs it?',
+  licensing:'Who issues permits, and how?',
+  extraction_rules:'What limits apply: depth, distance, season, machinery?',
+  assessment:'Is an environmental assessment required first?',
+  monitoring:'How is extraction watched and measured?',
+  penalties:'What are the penalties for illegal extraction?',
+  enforcement:'What do records show about enforcement in practice?',
+  trade_revenue:'What royalties, fees and export rules apply?',
+  communities:'Are communities consulted and livelihoods protected?',
+  alternatives:'Does policy promote substitutes or recycling?'
+};
+const tools = {
+  prison:['Prison terms','prison terms','A prison term is stated for extracting without a permit or a closely related offence.'],
+  assessment:['Environmental assessment first','an environmental assessment','An environmental impact assessment or environmental approval is required before extraction, often above a size threshold.'],
+  seizure:['Seizure of equipment','seizure of equipment','Vessels, vehicles or machinery used in illegal extraction can be seized or forfeited.'],
+  substitutes:['Substitutes and recycling','substitutes and recycling','Policy promotes manufactured sand, recycled aggregates or other substitutes for river and coastal sand.'],
+  export:['Limits on sand exports','limits on sand exports','Sand exports are banned, need a licence or approval, or are otherwise restricted.'],
+  tracking:['Electronic tracking','electronic tracking','Position tracking of vessels or trucks, cameras, satellite data or electronic traceability is provided for.'],
+  replenishment:['Replenishment or sand budget study','a replenishment or sand budget study','Extraction is tied to a study of how much sand the river or coast receives.']
+};
+const words = list => list.length>1 ? `${list.slice(0,-1).join(', ')} and ${list.at(-1)}` : list.join('');
+
+function coverage(insights) {
+  const total = insights.countries, label = Object.fromEntries(subjects);
+  const rows = [...insights.coverage].sort((a,b)=>b.full-a.full || a.notFound-b.notFound);
+  const low = rows.filter(r=>r.full*4<=total), gap = [...rows].sort((a,b)=>b.notFound-a.notFound)[0];
+  const body = answer(`<strong>${esc(label[rows[0].id])}</strong> ${rows[0].id==='penalties'?'are':'is'} the best-documented subject: the documents answer the question in full for ${rows[0].full} of ${total} countries, followed by ${esc(label[rows[1].id].toLowerCase())} (${rows[1].full}) and ${esc(label[rows[2].id].toLowerCase())} (${rows[2].full}). The documents say far less about ${esc(words(low.map(r=>`${label[r.id].toLowerCase()} (${r.full})`)))}.${gap.notFound?` On ${esc(label[gap.id].toLowerCase())}, nothing was found for ${gap.notFound} countries.`:''}`) +
+    `<ul class="ps-key" aria-label="How far the documents answer"><li><i class="ps-full"></i>Answered in full</li><li><i class="ps-part"></i>Answered in part</li><li><i class="ps-gap"></i>Nothing found</li></ul>
+    <ol class="ps-bars ps-cover">${rows.map(r=>`<li><a href="${esc(lib({subject:r.id}))}" aria-label="${esc(label[r.id])}: in full ${r.full}, in part ${r.part}, nothing found ${r.notFound+r.none} of ${total} countries">
+      <span class="ps-name"><span>${esc(label[r.id])}<small>${esc(questions[r.id])}</small></span></span>
+      <span class="ps-bar"><i class="ps-full" style="width:${100*r.full/total}%" title="Answered in full: ${r.full}"></i><i class="ps-part" style="width:${100*r.part/total}%" title="Answered in part: ${r.part}"></i><i class="ps-gap" style="width:${100*(r.notFound+r.none)/total}%" title="Nothing found: ${r.notFound+r.none}"></i></span>
+      <b>${r.full}</b></a></li>`).join('')}</ol>`;
+  return figure('answers','Which questions do the laws answer?', body,
+    `Each country’s documents were read against the same ten questions. The number is the count of countries, out of ${total}, whose documents answer the question in full. “In part” and “nothing found” describe the documents that could be collected and read openly; they do not show that a country has no rule. Select a row to open the documents on that subject.`);
+}
+
+function toolbox(insights, countries) {
+  const total = insights.countries, name = Object.fromEntries(countries.map(c=>[c.id,c.country]));
+  const docs = new Map(countries.flatMap(c=>c.documents.map(d=>[d.sid,d])));
+  const example = t => { const d = t.example && docs.get(t.example.sid), url = d && safeUrl(d.url);
+    return d ? `<p class="ps-eg"><span>Example</span> ${esc(t.example.text)}${url?` <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="sr"> (opens in a new tab)</span></a>`:''}</p>` : ''; };
+  const rows = insights.tools.filter(t=>tools[t.id]).sort((a,b)=>b.countries.length-a.countries.length);
+  const oneRegion = rows.map(t=>({t, r:[...new Set(t.countries.map(id=>regionOf(name[id])))]})).filter(x=>x.r.length===1 && x.t.countries.length>1);
+  const short = t => tools[t.id][1], rare = rows.slice(-2).reverse();
+  const body = answer(`The most common tools are <strong>${esc(short(rows[0]))}</strong> (${rows[0].countries.length} of ${total} countries) and <strong>${esc(short(rows[1]))}</strong> (${rows[1].countries.length}). The rarest are ${rare.map(t=>`<strong>${esc(short(t))}</strong> (${t.countries.length})`).join(' and ')}: few countries set out how extraction is measured against what a river or coast can supply.${oneRegion.length?` ${oneRegion.map(x=>`All ${x.t.countries.length} countries with ${esc(short(x.t))} are in ${x.r[0]}.`).join(' ')}`:''}`) +
+    `<ol class="ps-bars ps-tools">${rows.map(t=>{
+      const list = [...t.countries].sort((a,b)=>name[a].localeCompare(name[b]));
+      return `<li><div class="ps-row"><span class="ps-name"><span>${esc(tools[t.id][0])}<small>${esc(tools[t.id][2])}</small></span></span>
+        <span class="ps-bar"><i class="ps-full" style="width:${100*list.length/total}%"></i></span><b>${list.length}</b></div>
+        ${example(t)}<details><summary>${plural(list.length,'country','countries')}</summary><p>${list.map(id=>`<a href="${esc(lib({country:id,subject:t.subject}))}">${esc(name[id])}</a>`).join('')}</p></details></li>`;
+    }).join('')}</ol>`;
+  return figure('tools','Which tools are written into the rules?', body,
+    `A country is counted when a provision of this kind was read in its documents; it may apply nationally or in one state or province, and being written down does not mean it is enforced. A country not listed may still have such a rule in a text that was not collected. Open “countries” to see them; each name opens that country’s documents on the subject.`);
+}
 
 function atGlance(all, countries) {
   const dated = all.filter(d=>year(d)!==null), recent = dated.filter(d=>year(d)>=2010);
@@ -141,11 +201,12 @@ function byScope(all) {
     'Status is recorded at collection. Check the original text for later changes.');
 }
 
-export function policySummary(root, countries) {
+export function policySummary(root, countries, insights) {
   const all = countries.flatMap(c=>c.documents);
   root.innerHTML = `<div class="ps">
     ${atGlance(all,countries)}
-    <nav class="ps-jump" aria-label="Overview figures"><a href="#ps-countries">Countries</a><a href="#ps-types">Types</a><a href="#ps-dates">Dates</a><a href="#ps-subjects">Subjects</a><a href="#ps-scope">Scope and status</a></nav>
+    <nav class="ps-jump" aria-label="Overview figures">${insights?'<a href="#ps-answers">What the laws answer</a><a href="#ps-tools">Tools in the rules</a>':''}<a href="#ps-countries">Countries</a><a href="#ps-types">Types</a><a href="#ps-dates">Dates</a><a href="#ps-subjects">Subjects</a><a href="#ps-scope">Scope and status</a></nav>
+    ${insights?`<h2 class="ps-part-h">Key insights: what the laws say</h2>${coverage(insights)}${toolbox(insights,countries)}<h2 class="ps-part-h">The document collection</h2>`:''}
     ${byCountry(countries)}${byType(all,countries)}${byDate(all)}${bySubject(all,countries)}${byScope(all)}
   </div>`;
   root.querySelectorAll('.ps-jump a').forEach(a=>a.onclick=e=>{

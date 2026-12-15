@@ -225,7 +225,7 @@ export function showPolicies(area,state,params,anchor,toast) {
     </nav>
     <div class="po-content"></div>`;
   const root=area.querySelector('.po-content');
-  if(mode==='overview')policySummary(root,countries); else if(mode==='library')library(root,state,params); else comparison(root,state,params);
+  if(mode==='overview')policySummary(root,countries,state.policy.insights); else if(mode==='library')library(root,state,params); else comparison(root,state,params);
   area.querySelector('[data-copy]').onclick=async()=>{
     const url=location.origin+location.pathname+location.search+({overview:to('overview'),library:state.policyLibrary,compare:state.policyComparison}[mode]);
     try {await navigator.clipboard.writeText(url);toast('Link copied');} catch {toast(url);}
