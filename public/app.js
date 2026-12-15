@@ -418,7 +418,7 @@ function archivePage(params) {
   let sort = ['oldest', 'title', 'river'].includes(params.sort) ? params.sort : 'newest', shown = PAGE;
   let mview = Object.hasOwn(VIEWS, params.view) ? params.view : 'world', mbox = null;
   // Mapped locations are shown from the start; basins and unmapped records wait for their switch. An explicit choice wins at every zoom.
-  let placeMode = params.places || '';
+  let placeMode = params.places || '', studyMode = params.studies || '';
   let noPlaceMode = params.noplace || '', basinMode = params.basins || '';
   // Under the Research filter the country rings are on too: papers naming only a country show there (owner, 15 December 2026).
   const showNoPlace = () => noPlaceMode ? noPlaceMode === 'on' : f.site === 'none' || f.layer === RESEARCH;
@@ -448,7 +448,7 @@ function archivePage(params) {
       </div>
       <div class="atlas-tools">
         <div class="map-key" role="group" aria-label="Map overlays">
-          <button type="button" class="key" data-key="places" aria-pressed="false" title="Show a dot for each location identified in the sources"><i aria-hidden="true"></i>Mapped locations</button>
+          <span class="key-group" role="group" aria-label="Mapped locations"><span class="key-head">Mapped locations</span><button type="button" class="key" data-key="places" aria-pressed="false" title="Show a dot for each place named in a press or official record"><i aria-hidden="true"></i>Press &amp; official</button><button type="button" class="key" data-key="studies" aria-pressed="false" title="Show a dot for each study site named in a research paper"><i aria-hidden="true"></i>Research</button></span>
           <button type="button" class="key" data-key="basins" aria-pressed="false" title="Show reference points for river basins and regions"><i aria-hidden="true"></i>Basins &amp; regions</button>
           <button type="button" class="key" data-key="noplace" aria-pressed="false" title="Show country totals for records without a mapped location"><i aria-hidden="true"></i>Unmapped records</button>
         </div>
@@ -457,7 +457,7 @@ function archivePage(params) {
       </div>
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
-        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals.</p></div>
+        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals.</p></div>
         <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
       </div>
     </section>
@@ -542,7 +542,10 @@ function archivePage(params) {
     $('#export', view).disabled = $('#export-ris', view).disabled = !list.length;
   };
   let theMap;
-  const showPlaces = () => placeMode ? placeMode === 'on' : true;   // dots are on unless switched off (owner, 14 December 2026), research study sites included
+  // Dots are on unless switched off (owner, 14 December 2026); press and official places and research study sites
+  // have their own colour and switch (owner, 15 December 2026).
+  const showPlaces = () => placeMode ? placeMode === 'on' : true;
+  const showStudies = () => studyMode ? studyMode === 'on' : true;
   const focusCountry = id => {
     f.country = id;
     f.site = '';
@@ -577,7 +580,7 @@ function archivePage(params) {
     update();
   };
   const drawMap = () => {
-    const places = showPlaces();
+    const press = showPlaces() && f.layer !== RESEARCH, studies = showStudies() && f.layer !== WATCHED, places = press || studies;
     const sel = f.site === 'none' && f.country ? {kind: 'noplace', id: f.country} :
       f.site ? {kind: 'site', id: f.site} :
       f.river && places && f.country ? {kind: 'river', id: f.river} :
@@ -594,7 +597,7 @@ function archivePage(params) {
     $('.coverage .linked', view)?.classList.remove('linked');
     const map = theMap = countryMap($('.the-map', view), {records: matches, basins: state.registry.basins}, {
       layer: f.layer, view: mview, tip: $('.map-frame .tip', view), selected: sel,
-      places, country: f.country, showBasins: showBasins(), showNoPlace: showNoPlace(), box: mbox, onFrame, onPick: pick
+      places, placeLayers: {press, studies}, country: f.country, showBasins: showBasins(), showNoPlace: showNoPlace(), box: mbox, onFrame, onPick: pick
     });
     $('.zoomer [data-zoom="reset"]', view).hidden = !mbox;
     const labels = map.steps.map((min, i) => {
@@ -613,13 +616,16 @@ function archivePage(params) {
     } else {
       legend.innerHTML = '<b>Records per country</b><span><i class="zero-fill"></i>0</span>' + labels.join('');
     }
-    const on = {places, noplace: showNoPlace(), basins: showBasins()};
+    const on = {places: press, studies, noplace: showNoPlace(), basins: showBasins()};
     view.querySelectorAll('.map-key .key').forEach(b => b.setAttribute('aria-pressed', String(on[b.dataset.key])));
+    $('.map-key [data-key=places]', view).hidden = f.layer === RESEARCH;
+    $('.map-key [data-key=studies]', view).hidden = f.layer === WATCHED;
     const notes = [], {stats} = map;
     if (places && !f.site) {
       if (stats.places) {
         const locations = fmt(stats.places) + (stats.places === 1 ? ' mapped location' : ' mapped locations');
-        const study = stats.studySites ? (stats.studySites === stats.places ? ' Each marks a study site named in a research paper.' : ` Hollow dots (${fmt(stats.studySites)}) mark places named only by research papers as study sites.`) : '';
+        const kinds = [stats.pressSites && `orange dots (${fmt(stats.pressSites)}) mark places named in press and official records`, stats.studySites && `blue dots (${fmt(stats.studySites)}) mark study sites named in research papers`, stats.mixedSites && `blue-ringed orange dots (${fmt(stats.mixedSites)}) mark places named by both`].filter(Boolean);
+        const study = kinds.length ? ' ' + kinds.join('; ').replace(/^./, c => c.toUpperCase()) + '.' : '';
         notes.push(`${locations}.${study} Select a dot to see its records. Zoom in to separate nearby dots.`);
       } else notes.push('No mapped locations in this selection.');
     }
@@ -639,7 +645,7 @@ function archivePage(params) {
     drawResults();
     $('.coverage', view).innerHTML = coveragePanel(current, f, mview);
     history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort,
-      view: mview === 'world' ? '' : mview, places: placeMode, noplace: noPlaceMode, basins: basinMode}));
+      view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode}));
   };
 
   let timer;
@@ -669,7 +675,7 @@ function archivePage(params) {
     clearTimeout(timer);
     for (const k of FILTER_KEYS) f[k] = '';
     form.elements.q.value = '';
-    placeMode = noPlaceMode = basinMode = '';
+    placeMode = studyMode = noPlaceMode = basinMode = '';
     mview = 'world';
     mbox = null;
     update();
@@ -681,6 +687,7 @@ function archivePage(params) {
   $('.map-key', view).addEventListener('click', e => {
     const k = e.target.closest('.key')?.dataset.key;
     if (k === 'places') placeMode = showPlaces() ? 'off' : 'on';
+    else if (k === 'studies') studyMode = showStudies() ? 'off' : 'on';
     else if (k === 'noplace') noPlaceMode = showNoPlace() ? 'off' : 'on';
     else if (k === 'basins') basinMode = showBasins() ? 'off' : 'on';
     else return;

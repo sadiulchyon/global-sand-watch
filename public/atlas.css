@@ -82,8 +82,10 @@ body:has(.archive) .foot-mark { background-image: linear-gradient(180deg, #31534
 .cmap[data-view="world"] .site { stroke-width: .42px; }
 .cmap .sites:has(.sel) .site:not(.sel) { opacity: .46; }
 /* Research study sites: hollow, so they read apart from press and official places (filled). */
-.cmap .site.study { fill: #fffaf0; fill-opacity: .9; stroke: #ba4e20; stroke-width: 1.6px; }
-.cmap[data-view="world"] .site.study { stroke-width: 1.1px; }
+.cmap .site.study { fill: #2266cc; fill-opacity: .9; }
+.cmap .site.mixed { stroke: #2266cc; stroke-width: 1.8px; }
+.cmap[data-view="world"] .site.mixed { stroke-width: 1.2px; }
+.cmap .sites .site.study:is(:hover,:focus-visible,.sel) { fill: #0f3f8f; }
 .cmap .sites .site:is(:hover,:focus-visible,.sel) { fill: #912f0a; fill-opacity: 1; opacity: 1; stroke: #fffaf0; stroke-width: 1.5px; filter: drop-shadow(0 0 2px #192822); }
 .noplace text { font-family: var(--sans); font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
 .noplace .ring { fill: none; stroke: #674979; stroke-width: 1.65px; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; pointer-events: none; }
@@ -159,6 +161,10 @@ body:has(.archive) .foot-mark { background-image: linear-gradient(180deg, #31534
 .atlas-tools { padding: 9px 18px; justify-content: space-between; border-top: 1px solid var(--line); }
 .atlas-tools button { display: inline-flex; align-items: center; min-height: 34px; gap: 8px; color: #425655; font-size: 13px; }
 .atlas-tools .key i { width: 11px; height: 11px; display: inline-block; border-radius: 50%; background: #b95729; }
+.atlas-tools [data-key=studies] i { background: #2266cc; }
+.map-key .key-group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
+.map-key .key-head { font-weight: 600; font-size: .86em; color: var(--muted, #665148); }
+.map-key .key[hidden] { display: none; }
 .atlas-tools [data-key=basins] i { border-radius: 1px; background: #234877; transform: rotate(45deg); width: 10px; height: 10px; }
 .atlas-tools [data-key=noplace] i { background: none; width: 13px; height: 13px; border: 1.5px dashed #674979; }
 .atlas-tools .key::after { content: ''; width: 26px; height: 15px; border-radius: 20px; background: radial-gradient(circle at 7.5px 50%, #fff 4.8px, transparent 5.4px), #a6b6b2; }
