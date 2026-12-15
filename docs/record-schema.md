@@ -50,6 +50,7 @@ Research-literature records (`watches/literature/archive.json`) also carry:
 |---|---|---|
 | `datePrecision` | `day`, `month`, `year` | Journal metadata often gives only a month or year. The date is stored as the first day of that period and displayed at its real precision. |
 | `reported` | object | `amount`, `method`, `area`: extraction figures as reported by the study, from the review table or verbatim from the abstract. |
+| `figures` | object[] | Set by the aggregator from `lenses/extraction-figures.json`: the amount field read into separate figures with unit, period and scale (see that file's `fields`). |
 | `compoundDrivers` | string | Other human pressures the review table notes for the study site. |
 | `evidenceBase` | string[] | Where the source was listed (review table entry, review reference list, UNEP report, OpenAlex search). |
 | `evidenceUrl` | string | Page that was read and checked, when it differs from `url`. |

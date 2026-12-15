@@ -96,6 +96,14 @@ const benefitsFile = path.join(root, 'lenses/benefits.json');
 const benefitLens = existsSync(benefitsFile) ? JSON.parse(readFileSync(benefitsFile, 'utf8')) : {records: {}, categories: []};
 for (const r of records) r.benefits = benefitLens.records[r.gid] || [];
 
+// Extraction figures: each research record's amount field read by hand into separate figures with unit, period and scale
+// (lenses/extraction-figures.json), so the Insights page can put them on common units (public/extraction.js).
+const figuresFile = path.join(root, 'lenses/extraction-figures.json');
+const figureLens = existsSync(figuresFile) ? JSON.parse(readFileSync(figuresFile, 'utf8')) : {figures: []};
+const figuresBy = new Map();
+for (const {id, ...f} of figureLens.figures) { const gid = `literature:${id}`; if (!figuresBy.has(gid)) figuresBy.set(gid, []); figuresBy.get(gid).push(f); }
+for (const r of records) { if (figuresBy.has(r.gid)) r.figures = figuresBy.get(r.gid); else delete r.figures; }
+
 // Reported places: an approximate point per watch record, matched from its location text by scripts/geo/match_places.py.
 const placesFile = path.join(root, 'lenses/places.json');
 const places = existsSync(placesFile) ? JSON.parse(readFileSync(placesFile, 'utf8')).records : {};
@@ -119,6 +127,7 @@ const archive = {
   watches: watchStatus,
   crossWatchDuplicates: crossWatch,
   benefits: {about: benefitLens.about, reviewed: benefitLens.reviewed, categories: benefitLens.categories},
+  figures: {reviewed: figureLens.reviewed, density: figureLens.density, densityNote: figureLens.densityNote, trends: figureLens.trends, excluded: (figureLens.excluded || []).length},
   records
 };
 mkdirSync(path.dirname(outFile), {recursive: true});

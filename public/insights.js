@@ -1,6 +1,7 @@
 import {esc, fmt, href, route, WATCHED, RESEARCH} from './util.js';
 import {WORLD_REGIONS, IMPACT_NAMES, UNEP, UNEP_REPORT, filterRecords, dateLabel} from './core.js';
 import {share, has, unique, tally, count, year, byName, compareThemes, countryMix, histories, benefitRows, extractionRows} from './analysis.js';
+import {normalize, distinct, isExtraction, mass, massRange, depth, SCALES, SHORT_TON, MILE, DENSITY} from './extraction.js';
 
 // A summary and five sections. Each section answers one question, and each figure opens with its answer.
 const tabs = [
@@ -206,6 +207,114 @@ function benefitsView(ctx,q) {
     ${more('What qualifies as a reported benefit?',`<p>${fmt(reviewed.length)} records have manually reviewed benefit tags. One source can report several benefits. Review is ongoing, so untagged records may still describe benefits. Source types use the record category in both collections. Other includes context, opinion and project records. The comparison highlights the largest difference in source shares between records with this benefit and all other records with reviewed benefit tags. Impact topics are keyword matches. Neither the size of the benefit nor the net effect is estimated here.</p><p><b>${esc(active.name)}</b> · ${esc(active.description)}</p>`)}`;
 }
 
+// Extraction figures on common units. Each figure was read by hand from a record's amount field
+// (lenses/extraction-figures.json); public/extraction.js does the arithmetic.
+const LOG = [3, 11];                                  // 1 thousand to 100 billion tonnes
+const logX = (t, us) => Math.min(100, Math.max(0, (Math.log10(us ? t * SHORT_TON : t) - LOG[0]) / (LOG[1] - LOG[0]) * 100));
+const unitChoice = q => select('units', 'Units', [['', 'Metric (tonnes)'], ['us', 'US (short tons)']], q.units === 'us' ? 'us' : '');
+const TICKS = ['1 thousand', '10 thousand', '100 thousand', '1 million', '10 million', '100 million', '1 billion', '10 billion', '100 billion'];
+const median = list => { const s = list.slice().sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : Math.sqrt(s[m - 1] * s[m]); };
+const orders = (a, b) => { const n = Math.floor(Math.log10(b / a)); return n >= 2 ? `more than ${['','ten','a hundred','a thousand','ten thousand','a hundred thousand','a million','ten million','a hundred million'][n] || '10^' + n} times apart` : `within ${(b / a).toFixed(1)} times of each other`; };
+const recordOf = (ctx, id) => ctx.literature.find(r => r.gid === 'literature:' + id);
+const yearsLabel = f => f.years ? (f.years[1] == null ? `since ${f.years[0]}` : f.years[0] === f.years[1] ? String(f.years[0]) : `${f.years[0]}–${f.years[1]}`) : f.over ? `over ${Object.values(f.over)[0]} ${Object.keys(f.over)[0]}` : 'period not stated';
+const basis = f => [f.averaged ? `total over ${f.n} years, averaged` : '', f.assumed ? `tonnes from m³ at ${DENSITY} t/m³` : f.rho ? `source's density ${f.rho} t/m³` : '', f.min ? 'at least' : '', f.max ? 'upper value' : '', f.act && f.act !== 'mining' ? f.act : ''].filter(Boolean).join('; ');
+function figures(ctx) {
+  if (!ctx.figures) ctx.figures = ctx.literature.flatMap(r => (r.figures || []).map(f => normalize({...f, id: r.gid.replace('literature:', '')})));
+  return ctx.figures;
+}
+const dotTitle = (f, us) => `${f.place}: ${massRange(f.t, us)} a ${f.per} (${yearsLabel(f)}). As stated: “${f.text}”.${basis(f) ? ' ' + basis(f) + '.' : ''} ${f.records.join(', ')}`;
+
+function scaleView(ctx, q) {
+  const us = q.units === 'us';
+  const all = figures(ctx), list = distinct(all.filter(isExtraction)), yearly = list.filter(f => f.per === 'year');
+  const sorted = yearly.slice().sort((a, b) => a.mid - b.mid), low = sorted[0], high = sorted.at(-1);
+  const rivers = yearly.filter(f => f.scale === 'river').map(f => f.mid);
+  const assumed = count(yearly, f => f.assumed), averaged = count(yearly, f => f.averaged);
+  const head = subTitle('How large are the reported amounts, on one scale?', unitChoice(q));
+  if (!yearly.length) return head + noData('No extraction figure has been read yet.');
+  const ticks = TICKS.map((label, i) => `<span style="left:${i / (TICKS.length - 1) * 100}%">${label}</span>`).join('');
+  const rows = SCALES.map(([key, label]) => {
+    const g = yearly.filter(f => f.scale === key);
+    if (!g.length) return '';
+    const dots = g.sort((a, b) => a.mid - b.mid).map((f, i) => {
+      const [a, b] = f.t.map(t => logX(t, us)), x = logX(f.mid, us), y = 18 + (i % 5) * 16;
+      return `${b - a > .4 ? `<i class="in-span" style="left:${a}%;width:${b - a}%;top:${y}px"></i>` : ''}<button type="button" class="in-dot${f.averaged ? ' avg' : ''}${f.act && f.act !== 'mining' ? ' alt' : ''}" style="left:${x}%;top:${y}px" data-gid="literature:${esc(f.records[0])}" title="${esc(dotTitle(f, us))}" aria-label="${esc(dotTitle(f, us))}"></button>`;
+    }).join('');
+    return `<div class="in-log-row" style="--h:${Math.min(5, g.length) * 16 + 20}px"><span>${esc(label)}<small>${fmt(g.length)}</small></span><div class="in-log-track">${dots}</div></div>`;
+  }).join('');
+  const noYear = list.filter(f => f.per !== 'year'), other = distinct(all.filter(f => !isExtraction(f)));
+  return head + answer(`The yearly amounts reported in the literature run from <strong>${mass(low.mid, us)}</strong> (${esc(low.place)}) to <strong>${mass(high.mid, us)}</strong> (${esc(high.place)}), ${orders(low.mid, high.mid)}.${rivers.length > 4 ? ` For a whole river the middle figure is ${mass(median(rivers), us)} a year.` : ''}`) +
+    `<div id="lens-scale" class="in-logplot">
+      <div class="in-keyline"><span class="in-key"><i class="in-dot-key"></i>Yearly amount as stated</span><span class="in-key"><i class="in-dot-key avg"></i>Total over a stated period, divided by its years</span><span class="in-key"><i class="in-dot-key alt"></i>Dredging, licensed, illegal share or exports</span><span class="in-context">${us ? 'Short tons' : 'Tonnes'} a year, log scale</span></div>
+      ${rows}<div class="in-log-row in-log-axis"><span></span><div class="in-ticks">${ticks}</div></div>
+      <div class="in-bottom"><span>Each dot is one estimate; choose one to open its source. Several records repeating one estimate count once.</span></div></div>
+    <p class="in-caveat">${fmt(yearly.length)} distinct yearly estimates from ${fmt(new Set(yearly.flatMap(f => f.records)).size)} records. ${fmt(assumed)} are given only in volume and are shown at ${DENSITY} t/m³, the dry density Bravard et al. (2013) use for Mekong sand; real densities differ by place and material. ${fmt(averaged)} are period totals divided by the number of years. Scale follows what each figure covers, so a delta-wide total and one mine sit in different rows.</p>
+    ${more('What is left out, and how figures were read', `<p>${fmt(noYear.filter(f => f.per === 'day').length)} estimates are per day or per month and ${fmt(noYear.filter(f => !f.per).length)} give no period; they are not turned into yearly amounts, since working days and seasons are rarely stated (see the other measures below). ${fmt(other.length)} figures measure sand demand or aggregate production, which include quarries, and are left off the chart. ${fmt(ctx.figureInfo?.excluded || 0)} amounts were set aside because the unit, or whether a total is yearly, is not clear from the text.</p><p>Each figure keeps the words it was read from, and the site checks that they appear in the record. A period such as 2004–2020 counts both end years (17 years), as the Yangtze bulletin study does; a duration the source states, such as ten years for 1998–2008, is used instead. Tons not said to be metric are treated as tonnes; if they are short tons the true amount is 9% lower.</p>`)}`;
+}
+
+function agreeView(ctx, q) {
+  const us = q.units === 'us', names = Object.entries(ctx.figureInfo?.trends || {});
+  if (!names.length) return '';
+  const all = figures(ctx);
+  const keys = new Set(all.filter(f => f.trend).map(f => f.same).filter(Boolean));
+  const series = name => distinct(all.filter(f => isExtraction(f) && f.per === 'year' && f.year && (f.trend === name || keys.has(f.same) && all.some(g => g.trend === name && g.same === f.same))));
+  const options = names.filter(([k]) => series(k).length >= 3).map(([k, v]) => [k, v]);
+  const pick = valid(options, q.series), list = series(pick).sort((a, b) => a.year - b.year || a.mid - b.mid);
+  const head = subTitle('Do estimates for the same place agree?', select('series', 'River or lake', options, pick) + unitChoice(q));
+  const lo = Math.min(...list.map(f => f.t[0])), hi = Math.max(...list.map(f => f.t[1]));
+  const y0 = Math.floor(Math.min(...list.map(f => f.years[0])) / 5) * 5, y1 = Math.ceil(Math.max(...list.map(f => f.years[1])) / 5) * 5;
+  const d0 = Math.floor(Math.log10(us ? lo * SHORT_TON : lo)), d1 = Math.ceil(Math.log10(us ? hi * SHORT_TON : hi));
+  const W = 1100, H = 360, L = 84, R = 16, T = 14, B = 34;
+  const X = yr => L + (yr - y0) / Math.max(1, y1 - y0) * (W - L - R), Y = t => T + (d1 - Math.log10(us ? t * SHORT_TON : t)) / Math.max(1, d1 - d0) * (H - T - B);
+  const grid = [];
+  for (let d = d0; d <= d1; d++) for (const m of [1, 2, 5]) { const v = m * 10 ** d; if (Math.log10(v) > d1 + 1e-9) continue;
+    grid.push(`<line x1="${L}" x2="${W - R}" y1="${Y(v / (us ? SHORT_TON : 1))}" y2="${Y(v / (us ? SHORT_TON : 1))}" class="${m === 1 ? 'major' : ''}"/>${m === 1 || d1 - d0 < 2 ? `<text x="${L - 8}" y="${Y(v / (us ? SHORT_TON : 1)) + 4}" text-anchor="end">${mass(v / (us ? SHORT_TON : 1), us).replace(/ (short tons|t)$/, '')}</text>` : ''}`); }
+  for (let yr = y0; yr <= y1; yr += 5) grid.push(`<text x="${X(yr)}" y="${H - 10}" text-anchor="middle">${yr}</text>`);
+  const marks = list.map(f => {
+    const x = X(f.year), y = Y(f.mid), title = esc(dotTitle(f, us));
+    const span = f.years[1] > f.years[0] ? `<line class="span" x1="${X(f.years[0])}" x2="${X(f.years[1])}" y1="${y}" y2="${y}"/>` : '';
+    const range = f.t[1] / f.t[0] > 1.02 ? `<line class="span" x1="${x}" x2="${x}" y1="${Y(f.t[0])}" y2="${Y(f.t[1])}"/>` : '';
+    const shape = f.act === 'licensed' ? `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" transform="rotate(45 ${x} ${y})"/>` : `<circle cx="${x}" cy="${y}" r="5.5"/>`;
+    return `<g class="mk${f.averaged ? ' avg' : ''}${f.act === 'licensed' ? ' lic' : ''}" data-gid="literature:${esc(f.records[0])}" tabindex="0" role="button" aria-label="${title}"><title>${title}</title>${span}${range}${shape}</g>`;
+  }).join('');
+  const rows = list.map(f => `<tr><th scope="row">${esc(yearsLabel(f))}</th><td>${esc(massRange(f.t, us))}</td><td>${esc(f.text)}<small>${esc(basis(f) || 'as stated')}</small></td><td>${f.records.map(id => { const r = recordOf(ctx, id); return r ? `<button class="link" type="button" data-gid="${esc(r.gid)}">${esc(id)}</button>` : esc(id); }).join(', ')}</td></tr>`).join('');
+  const minF = list.reduce((a, b) => b.mid < a.mid ? b : a), maxF = list.reduce((a, b) => b.mid > a.mid ? b : a);
+  const overlap = list.filter(f => list.some(g => g !== f && g.years[0] <= f.years[1] && f.years[0] <= g.years[1] && g.mid / f.mid >= 3));
+  return head + answer(`${fmt(list.length)} distinct estimates for ${esc(options.find(([k]) => k === pick)[1])} run from <strong>${mass(minF.mid, us)}</strong> a year (${esc(yearsLabel(minF))}) to <strong>${mass(maxF.mid, us)}</strong> (${esc(yearsLabel(maxF))}).${overlap.length ? ` Some cover the same years and still differ more than threefold, so the spread reflects method as well as change.` : ''}`) +
+    `<div id="lens-agree"><div class="in-keyline"><span class="in-key"><i class="in-dot-key"></i>Yearly amount</span><span class="in-key"><i class="in-dot-key avg"></i>Period total ÷ years</span><span class="in-key"><i class="in-dot-key lic"></i>Licensed or legal volume</span><span class="in-context">Lines show the years covered and stated ranges</span></div>
+      <svg class="in-agree" viewBox="0 0 ${W} ${H}" role="img" aria-label="Estimates by year, ${us ? 'short tons' : 'tonnes'} a year on a log scale"><g class="grid">${grid.join('')}</g>${marks}</svg></div>
+    ${more('Read every estimate', table(['Years', us ? 'Short tons a year' : 'Tonnes a year', 'As stated', 'Records'], rows, 'Estimates for one place', 'in-norm'))}`;
+}
+
+function measuresView(ctx, q) {
+  const us = q.units === 'us', all = figures(ctx);
+  const modes = [['', 'Depth removed, where the area is given'], ['km', 'Per kilometre of river, where the reach is given'], ['day', 'Per day, as stated']];
+  const mode = valid(modes, q.measure);
+  const head = subTitle('Other ways to compare', select('measure', 'Measure', modes, mode) + unitChoice(q));
+  const link = f => `<button class="link" type="button" data-gid="literature:${esc(f.id)}">${esc(f.id)}</button>`;
+  let list, cols, row, line;
+  if (mode === 'km') {
+    list = distinct(all.filter(f => f.perKm)).sort((a, b) => b.perKm[0] - a.perKm[0]);
+    const k = us ? MILE : 1, u = us ? 'mile' : 'km';
+    cols = ['Place', 'As stated', `A year per ${u}`, 'Source'];
+    row = f => `<tr><th scope="row">${esc(f.place)}<small>${esc(yearsLabel(f))}, ${us ? (f.km / MILE).toFixed(1) + ' miles' : f.km + ' km'}</small></th><td>${esc(f.text)}</td><td>${esc(massRange(f.perKm.map(x => x * k), us))}<small>${esc(basis(f))}</small></td><td>${link(f)}</td></tr>`;
+    line = list.length ? `Per ${u} of river, reported yearly extraction runs from <strong>${mass(list.at(-1).perKm[0] * k, us)}</strong> (${esc(list.at(-1).place)}) to <strong>${mass(list[0].perKm[0] * k, us)}</strong> (${esc(list[0].place)}).` : '';
+  } else if (mode === 'day') {
+    list = distinct(all.filter(f => f.per === 'day' && isExtraction(f))).sort((a, b) => b.mid - a.mid);
+    cols = ['Place', 'As stated', us ? 'Short tons a day' : 'Tonnes a day', 'Source'];
+    row = f => `<tr><th scope="row">${esc(f.place)}<small>${esc(yearsLabel(f))}</small></th><td>${esc(f.text)}</td><td>${esc(massRange(f.t, us))}<small>${esc([f.kind === 'month' ? 'monthly ÷ 30.4 days' : f.over ? 'total ÷ days' : '', basis(f)].filter(Boolean).join('; '))}</small></td><td>${f.records.map(id => `<button class="link" type="button" data-gid="literature:${esc(id)}">${esc(id)}</button>`).join(', ')}</td></tr>`;
+    line = list.length ? `Daily figures run from <strong>${mass(list.at(-1).mid, us)}</strong> (${esc(list.at(-1).place)}) to <strong>${mass(list[0].mid, us)}</strong> (${esc(list[0].place)}) a day. They are not multiplied up to a year, since working days and seasons are rarely stated.` : '';
+  } else {
+    list = all.filter(f => f.depth).sort((a, b) => b.depth[0] - a.depth[0]);
+    cols = ['Place', 'As stated', 'Area', us ? 'Average depth (ft)' : 'Average depth (m)', 'Source'];
+    const area = m2 => us ? `${fmt(Math.round(m2 / 4046.856))} acres` : m2 >= 1e6 ? `${(m2 / 1e6).toFixed(1)} km²` : `${(m2 / 1e4).toFixed(1)} ha`;
+    row = f => `<tr><th scope="row">${esc(f.place)}</th><td>${esc(f.text)}</td><td>${esc(area(f.area))}</td><td>${esc(depth(f.depth[0], us))}${f.depthAssumed ? `<small>volume from tonnes at ${DENSITY} t/m³</small>` : ''}</td><td>${link(f)}</td></tr>`;
+    line = list.length ? `Where a study gives the area mined, the volume equals an average of <strong>${depth(list.at(-1).depth[0], us)}</strong> (${esc(list.at(-1).place)}) to <strong>${depth(list[0].depth[0], us)}</strong> (${esc(list[0].place)}) of bed removed across that area.` : '';
+  }
+  return head + (list.length ? answer(line) + table(cols, list.map(row).join(''), modes.find(([k]) => k === mode)[1], 'in-norm') : noData('No figure gives this measure.')) +
+    `<p class="in-caveat">${mode === 'km' ? 'Per-kilometre rates use the reach length the text states and spread the amount evenly along it, which mining rarely does.' : mode === 'day' ? 'Monthly amounts are divided by the average month (30.4 days); totals over a stated number of days by those days.' : 'Average depth is volume divided by the area the record gives; pits are deeper at their centre. An area of mining can differ from the area mined.'}</p>`;
+}
+
 function volumes(ctx,q) {
   const all = ctx.literature;
   const groups = extractionRows(all,ctx.basins);
@@ -220,7 +329,8 @@ function volumes(ctx,q) {
   const chart = groups.filter(g=>g.n>=10).sort((a,b)=>b.rate-a.rate||b.n-a.n);
   const intro = `<div class="in-keyline"><b>Share with an entry for extraction amount</b><span class="in-context">Groups with 10+ records</span></div>`;
   const bars = chart.map(g=>`<button type="button" class="in-amount" data-set="basin" data-value="${g.id===basin?'':g.id}" aria-pressed="${g.id===basin}" title="${esc(g.name)}"><span>${esc(g.short)}</span><span class="in-meter"><i class="m1" style="width:${g.rate}%"></i></span><span>${fmt(g.figures)} / ${fmt(g.n)}</span><b>${percent(g.rate)}</b></button>`).join('');
-  const records = amounts.slice(0,q.all==='yes'?amounts.length:6).map(r=>`<tr><th scope="row">${esc(r.countries.join(', ') || 'Several regions')}<small>${esc(r.rivers.slice(0,3).join(', '))}</small></th><td>${esc(r.reported.amount)}</td><td>${esc(r.reported.method || 'No entry')}</td><td><button class="link" type="button" data-gid="${esc(r.gid)}">${esc(r.titleEn || r.title)}</button><small>${esc(dateLabel(r))}</small></td></tr>`).join('');
+  const us = q.units === 'us', common = r => { const list = figures(ctx).filter(f => 'literature:' + f.id === r.gid); return list.length ? list.map(f => `${massRange(f.t, us)}${f.per ? ' a ' + f.per : ', no period stated'}`).join('<br>') : 'Not comparable'; };
+  const records = amounts.slice(0,q.all==='yes'?amounts.length:6).map(r=>`<tr><th scope="row">${esc(r.countries.join(', ') || 'Several regions')}<small>${esc(r.rivers.slice(0,3).join(', '))}</small></th><td>${esc(r.reported.amount)}</td><td>${common(r)}</td><td>${esc(r.reported.method || 'No entry')}</td><td><button class="link" type="button" data-gid="${esc(r.gid)}">${esc(r.titleEn || r.title)}</button><small>${esc(dateLabel(r))}</small></td></tr>`).join('');
   return subTitle('Where are extraction amounts documented?',select('basin','Basin or region',options,basin)) + `<div id="lens-volumes" class="in-split"><div class="in-plot">${intro}${bars}
     <div class="in-bottom"><span>Select a group to read its figures below</span>${basin?button('basin','','All groups ↺'):''}</div></div>
     <aside class="in-reading"><div class="in-kicker">${country ? esc(country) : 'Literature collection'}</div><h3>${esc(options.find(([id])=>id===basin)[1])}</h3>
@@ -230,7 +340,7 @@ function volumes(ctx,q) {
     </aside></div>
     <p class="in-caveat">We count filled entries, including cited estimates and descriptions. An empty field can reflect how a paper was indexed. Adding figures across studies could count the same extraction twice.</p>
     <div class="in-subhead"><h3>Amounts and source notes</h3>${select('country','Filter reported figures by country',countries,country)}</div>
-    ${records?table(['Location','Amount as recorded','Method or citation','Source'],records,'Reported figures','in-volumes'):noData('No figure recorded for this selection.')}
+    ${records?table(['Location','Amount as recorded',us?'In short tons':'In tonnes','Method or citation','Source'],records,'Reported figures','in-volumes'):noData('No figure recorded for this selection.')}
     ${amounts.length>6?button('all',q.all==='yes'?'':'yes',q.all==='yes'?'Show fewer sources −':`Show all ${fmt(amounts.length)} sources +`):''}`;
 }
 
@@ -441,7 +551,7 @@ const SECTIONS = {
   sources: [comparison, coverageView],
   time: [themeYears, trends],
   places: [placeHistory, riversView],
-  volumes: [volumes]
+  volumes: [scaleView, agreeView, measuresView, volumes]
 };
 
 export function insightsPage(view,state,stages,domains,downloadMix) {
@@ -452,7 +562,7 @@ export function insightsPage(view,state,stages,domains,downloadMix) {
   let q = moved ? {...(moved[2] || {})} : {...params};
   delete q.record;
   const {records,archive: data,benefits,registry} = state;
-  const ctx = {records, benefits, stages, domains, basins: registry.basins, last: Number(data.updated.slice(0,4))-1,
+  const ctx = {records, benefits, stages, domains, basins: registry.basins, figureInfo: data.figures, last: Number(data.updated.slice(0,4))-1,
     watch: records.filter(r=>r.layer===WATCHED), literature:records.filter(r=>r.layer===RESEARCH),
     themes:unique(records.flatMap(facets)).sort()};
   for(const [key,s] of Object.entries(sources)) ctx[key] = filterRecords(records,s.filter);
@@ -485,6 +595,7 @@ export function insightsPage(view,state,stages,domains,downloadMix) {
     if(key==='all' && !value && ![...sheet.querySelectorAll('[data-set="topic"]')].slice(0,6).some(el=>el.dataset.value===q.topic))delete q.topic;
     if(key==='basin'){delete q.country;delete q.all;}
     if(key==='country')delete q.all;
+    if(key==='units'||key==='measure'||key==='series')delete q.all;
     if(value) q[key]=value; else delete q[key];
     const control = previous.tagName==='SELECT'? '[data-param="'+key+'"]' : '[data-set="'+key+'"]';
     const offset = previous.getBoundingClientRect().top;
