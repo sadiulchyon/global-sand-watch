@@ -30,9 +30,13 @@ names do not match their shapes are skipped (`BAD_LAYERS`). Read a sample of the
 (15 December 2026); every part of every site appears in that text. `match_study_sites.py` matches a town or admin unit
 with `match_places.place()`, and a lake, delta or bay named as such with Natural Earth 1:10m lakes, geography regions
 (deltas) and marine areas (public domain, github.com/nvkelso/natural-earth-vector). A paper that names only whole rivers
-gets a point near the middle of each river's Natural Earth line inside its country (level "river, approx. centre"),
-except for estuaries, deltas, coasts, tributaries and rivers whose name is shared by two rivers in the country.
+gets a point near the middle of each river's line inside the state it names, else its country (level "river, approx.
+centre"); for an estuary, delta or coast, the end of the line nearest the coast ("river mouth, approx."). No point for
+tributaries or where two rivers of the name lie apart. Lines come from Natural Earth, then, for small rivers, Overture
+Maps water (OpenStreetMap, ODbL), read from its public bucket by `overture_rivers.py` (pyarrow and shapely; results
+cached in the file given to `--overture`). A paper naming a state or province and nothing smaller gets the centre of
+that Natural Earth admin-1 unit (Italian provinces grouped into regions), "state or province, approx. centre".
 
 ```sh
-python3 -I scripts/geo/match_study_sites.py . GEO_FOLDER NE_FOLDER --report report.txt   # NE_FOLDER also needs ne_10m_admin_0_countries and the river layers
+python3 -I scripts/geo/match_study_sites.py . GEO_FOLDER NE_FOLDER --report report.txt --overture overture-cache.json   # NE_FOLDER also needs admin_0 countries, admin_1 states, coastline and the river layers
 ```

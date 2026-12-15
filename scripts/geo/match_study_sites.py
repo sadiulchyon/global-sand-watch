@@ -35,6 +35,8 @@ COUNTRY.update({'vietnam': 'Viet Nam', 'laos': 'Lao PDR', 'usa': 'United States'
                 'drc': 'DR Congo', 'democratic republic of the congo': 'DR Congo', 'timor-leste': 'East Timor', 'timor leste': 'East Timor'})
 NOT_WHOLE_RIVER = re.compile(r'\b(estuary|estuaries|delta|plume|coast|beach|tributary|tributaries|townships|bay|creek|stream|torrent)\b')
 SKIP_RIVERS = {'LIT-0313'}   # possibly fabricated paper, left off the map
+NOT_THIS_RIVER = {'LIT-0237': 'Illinois'}   # the Ozark Illinois River, not the one in Illinois
+SKIP_STATES = {'LIT-0022', 'LIT-0485'}   # Koh Kong left off by hand; an iron-ore report
 FEATURE_RE = re.compile(r'\b(lake|lago|lac|lough|hu|delta|reservoir|lagoon|bay)\b')
 LAKE_WORDS = re.compile(r'\b(lake|lago|lac|lough|hu|reservoir|represa|lagoon|bay)\b')
 SAME = {'taihu': 'tai', 'irrawaddy': 'ayeyarwady'}   # one feature, two spellings (Lake Taihu = Tai Hu)
@@ -136,15 +138,14 @@ def river_key(name):
     return re.sub(r'\s+', ' ', n).strip()
 
 
-def river_point(name, countries, lines, shapes):
-    """A vertex of the named river near the middle of its stretch inside the paper's countries."""
-    parts = lines.get(river_key(name))
-    if not parts: return None
+def pick(parts, scope, mode, coast=None):
+    """Keep the pieces of a river inside the scope; return a vertex near the middle of the river there, or for
+    mode 'mouth' the end of the river nearest the coast. None where two rivers of the name lie apart."""
     def within(x, y):
-        return any(b[0] <= x <= b[2] and b[1] <= y <= b[3] and inside_poly(x, y, rings) for c in countries for b, rings in shapes.get(c, []))
+        return any(b[0] <= x <= b[2] and b[1] <= y <= b[3] and inside_poly(x, y, rings) for b, rings in scope)
     inside = [[(x, y) for x, y, *_ in part if within(x, y)] for part in parts]
     inside = [q for q in inside if q]
-    # Pieces of line that touch (ends within 60 km) form one river. Two rivers of the same name in the country
+    # Pieces of line that touch (ends within 60 km) form one river. Two rivers of the same name in the scope
     # ("Kings River" in Arkansas and in California): no point, unless one holds nearly all of the line.
     group = list(range(len(inside)))
     def root(a):
@@ -162,9 +163,88 @@ def river_point(name, countries, lines, shapes):
     inside = [q for a, q in enumerate(inside) if root(a) == best]
     pts = [pt for q in inside for pt in q]
     if len(pts) < 2: return None
+    if mode == 'mouth' and coast is not None:
+        from shapely.geometry import Point
+        ends = [q[0] for q in inside] + [q[-1] for q in inside]
+        x, y = min(ends, key=lambda e: coast.distance(Point(e)))
+        if coast.distance(Point(x, y)) > .3: return None   # no end of the river near the coast (about 30 km)
+        return round(y, 4), round(x, 4)
     cx, cy = sum(x for x, _ in pts) / len(pts), sum(y for _, y in pts) / len(pts)
     x, y = min(pts, key=lambda q: (q[0] - cx) ** 2 + (q[1] - cy) ** 2)
-    return [round(y, 4), round(x, 4), 'river, approx. centre', name if re.search(r'\b(river|rio|sungai)\b', name, re.I) else name + ' River']
+    return round(y, 4), round(x, 4)
+
+
+def river_label(name):
+    return name if re.search(r'\b(river|rio|sungai|creek|oya|torrent)\b', name, re.I) else name + ' River'
+
+
+def river_variants(name):
+    """"Hanjiang" is also "Han River"; "Songhuajiang" is "Songhua River"."""
+    k = river_key(name)
+    out = [k]
+    m = re.match(r'^([a-z]{2,})(jiang|he|shui)$', k)
+    if m: out.append(m.group(1))
+    return out
+
+
+def load_states(ne):
+    """Natural Earth states and provinces: [(country, names, (bbox, rings) list, representative point, name)].
+    Names are the unit's own name and English name only (alternate names hold parent regions and
+    neighbours: "Piedmont" for each Piedmont province, "Washington" for the District of Columbia).
+    Italian provinces are grouped into their regions, which is the level papers name."""
+    from shapely.geometry import shape
+    from shapely.ops import unary_union
+    iso_name = {v: k for k, v in ISO3.items()}
+    feats = [(iso_name.get(ft['properties'].get('adm0_a3')), ft['properties'], ft['geometry'])
+             for ft in json.loads((ne / 'ne_10m_admin_1_states_provinces.geojson').read_text())['features']]
+    own = {(c, norm(p['name'])) for c, p, g in feats if c and p.get('name')}
+    countries = set(COUNTRY)
+    groups = {}
+    for c, p, g in feats:
+        if not c or not g: continue
+        if p.get('adm0_a3') == 'ITA' and p.get('region'):
+            key, label = (c, p['region']), p['region']
+            names = {norm(p['region']), REGION_EN.get(norm(p['region']), '')}
+        else:
+            key, label = (c, p.get('name'), id(p)), p.get('name')
+            en = norm(p.get('name_en') or '')
+            names = {norm(p.get('name') or '')} | ({en} if (c, en) not in own and en not in countries else set())
+        loose = names | {norm(n) for n in [p.get('name_en'), *(p.get('name_alt') or '').split('|')] if n}
+        ok = lambda n: len(n) >= 4 and n not in countries and not DIRECTION_ONLY.match(n)
+        e = groups.setdefault(key, [c, set(), [], label, set()])
+        e[1] |= {n for n in names if ok(n)}; e[2].append(shape(g)); e[4] |= {n for n in loose if ok(n)}
+    out = []
+    for c, names, geoms, label, loose in groups.values():
+        if not loose: continue
+        g = unary_union(geoms) if len(geoms) > 1 else geoms[0]
+        parts = []
+        for poly in getattr(g, 'geoms', [g]):
+            ring = [list(xy) for xy in poly.exterior.coords]
+            xs, ys = [x for x, _ in ring], [y for _, y in ring]
+            parts.append(((min(xs), min(ys), max(xs), max(ys)), [ring]))
+        rp = g.representative_point()
+        out.append((c, names, parts, (round(rp.y, 4), round(rp.x, 4)), REGION_LABEL.get(label, label), loose))
+    return out
+
+
+REGION_EN = {'toscana': 'tuscany', 'piemonte': 'piedmont', 'lombardia': 'lombardy', 'sicilia': 'sicily',
+             'sardegna': 'sardinia', 'puglia': 'apulia', 'valle d aosta': 'aosta valley', 'trentino alto adige': 'trentino'}
+REGION_LABEL = {'Toscana': 'Tuscany', 'Piemonte': 'Piedmont', 'Lombardia': 'Lombardy', 'Sicilia': 'Sicily',
+                'Sardegna': 'Sardinia', 'Puglia': 'Apulia'}
+
+
+DIRECTION_ONLY = re.compile(r'^(north|south|east|west|central|northern|southern|eastern|western|centre|center|capital|coast|coastal|islands?)( ?(north|south|east|west|central|region|province))?$')
+
+
+def states_named(location, countries, states, rivers=None):
+    """States the location names. With rivers given (for a state-centre point): own names only, and not where
+    the name is the river's ("Mississippi River", "Paraiba do Sul"). Without (to narrow a river search):
+    alternate names too ("Thessaly", "Piedmont")."""
+    loc = ' ' + norm(location) + ' '
+    for v in rivers or ():
+        loc = loc.replace(' ' + norm(v) + ' ', ' | ')
+    i = 1 if rivers is not None else 5
+    return [s for s in states if s[0] in countries and any(f' {n} ' in loc for n in s[i])]
 
 
 def main():
@@ -204,24 +284,65 @@ def main():
             lines.append(f"{lid}\t{site}\t=> {hit[3] + ' (' + hit[2] + ')' if hit else '-'}")
             missed += not hit
         if got: out[f'literature:{lid}'] = got
-    ABOUT = ('Approximate points for the study sites of the research papers, matched by name from the places each paper names (lenses/study-site-hints.json) to geoBoundaries admin units (CC BY 4.0), Natural Earth populated places, lakes and deltas (public domain) by scripts/geo/match_study_sites.py. A point marks the named place or unit, not the exact site. Level "river, approx. centre": the paper names only the river, so the point sits near the middle of its Natural Earth line in the paper\'s country.')
+    ABOUT = ('Approximate points for the study sites of the research papers, matched by name from the places each paper names (lenses/study-site-hints.json) to geoBoundaries admin units (CC BY 4.0), Natural Earth populated places, lakes and deltas (public domain) by scripts/geo/match_study_sites.py. A point marks the named place or unit, not the exact site. Level "river, approx. centre": the paper names only the river, so the point sits near the middle of its line (Natural Earth, or Overture Maps / OpenStreetMap, ODbL) in the paper\'s state or country. "river mouth, approx.": the end of that line nearest the coast, for an estuary, delta or coast. "state or province, approx. centre": the paper names nothing smaller.')
     n = sum(len(v) for v in out.values())
     print(f'{len(out)} of {len(recs)} papers placed, {n} points; {missed} of {sum(len(s) for s in hints.values())} named sites not found')
-    # Papers that name no place but a few whole rivers: a point near the middle of each river in the paper's country.
+    # Papers that name no place but whole rivers: a point near the middle of each river inside the paper's state (when
+    # the location names one) or country, or at the river's mouth for an estuary, delta or coast. Rivers missing from
+    # Natural Earth are looked up in Overture Maps (OpenStreetMap) when --overture is given.
     rivers, shapes = load_rivers(ne)
-    by_river = 0
+    states = load_states(ne)
+    from shapely.geometry import shape
+    from shapely.ops import unary_union
+    coast = unary_union([shape(f['geometry']) for f in json.loads((ne / 'ne_10m_coastline.geojson').read_text())['features']])
+    over = None
+    if '--overture' in sys.argv:
+        from overture_rivers import Overture
+        over = Overture(sys.argv[sys.argv.index('--overture') + 1], river_key)
+    by_river = by_state = 0
     for lid, r in sorted(recs.items()):
         gid = f'literature:{lid}'
-        if gid in out or not r['countries'] or not r['rivers'] or len(r['rivers']) > 4 or lid in SKIP_RIVERS: continue
-        loc = norm(r.get('location') or '')
-        if NOT_WHOLE_RIVER.search(loc): continue   # an estuary, delta, coast or tributary: the middle of the main river would mislead
-        head = norm(re.split(r'[,;(]', r.get('location') or '')[0] + ' ' + (r.get('location') or '').split('(')[-1])
-        named = [v for v in r['rivers'] if river_key(v) and river_key(v) in head]   # only rivers the location itself names as the study river
-        got = [pt for pt in (river_point(v, r['countries'], rivers, shapes) for v in named) if pt]
-        for v in r['rivers']: lines.append(f"{lid}\triver {v}\t=> {'river centre' if any(g[3].startswith(v) for g in got) else '-'}")
-        if got: out[gid] = got; by_river += 1
+        if gid in out or not r['countries'] or lid in SKIP_RIVERS: continue
+        location = r.get('location') or ''
+        loc = norm(location)
+        named_states = [] if lid in SKIP_STATES else states_named(location, r['countries'], states, r['rivers'])
+        scope_states = states_named(location, r['countries'], states)
+        got = []
+        if r['rivers'] and not re.search(r'\b(townships?|national|nationwide|across)\b', loc):
+            mode = 'mouth' if re.search(r'\b(estuary|estuaries|mouths?|plume|delta|coast)\b', loc) else 'centre'
+            head = norm(re.split(r'[,;(]', location)[0] + ' ' + ' '.join(re.findall(r'\(([^)]*)\)', location)))
+            named = [v for v in r['rivers'] if river_key(v) and river_key(v) in head and not re.search(r'\b(lake|bay|estuary)\b', v, re.I)]
+            if not named and not scope_states and 'tributar' not in loc: named = [v for v in r['rivers'] if not re.search(r'\b(lake|bay|estuary)\b', v, re.I)]
+            whole = [b for c in r['countries'] for b in shapes.get(c, [])]
+            scope = [part for st in scope_states for part in st[2]] or whole
+            named = [v for v in named if NOT_THIS_RIVER.get(lid) != v]
+            for v in named:
+                pt, src = None, ''
+                for area in ([scope, whole] if scope is not whole else [whole]):   # the named state, then the country
+                    for k in river_variants(v):
+                        if rivers.get(k): pt = pick(rivers[k], area, mode, coast)
+                        if pt: src = 'Natural Earth'; break
+                    if pt: break
+                if not pt and over and scope:
+                    xs = [b[0][0] for b in scope] + [b[0][2] for b in scope]; ys = [b[0][1] for b in scope] + [b[0][3] for b in scope]
+                    box = (min(xs), min(ys), max(xs), max(ys))
+                    if (box[2] - box[0]) * (box[3] - box[1]) <= 400:   # a state or a country of moderate size
+                        for k in river_variants(v):
+                            parts = over.lines(k if k != river_key(v) else v, box)
+                            pt = pick(parts, scope, mode, coast) if parts else None
+                            if pt: src = 'Overture Maps'; break
+                lines.append(f"{lid}\triver {v} ({mode})\t=> {src or '-'}")
+                if pt and all(abs(pt[0] - g[0]) + abs(pt[1] - g[1]) > 1e-3 for g in got):
+                    got.append([pt[0], pt[1], 'river mouth, approx.' if mode == 'mouth' else 'river, approx. centre', river_label(v)])
+            if got: by_river += 1
+        if not got and named_states and not re.search(r'\b(national|nationwide|across|townships?)\b', loc) or (not got and named_states and 'townships' in loc):
+            # The paper names a state or province and nothing smaller: its centre (owner, 15 December 2026).
+            got = [[st[3][0], st[3][1], 'state or province, approx. centre', st[4]] for st in named_states]
+            lines.append(f"{lid}\tstates {', '.join(st[4] for st in named_states)}\t=> state centre")
+            by_state += 1
+        if got: out[gid] = got
     (repo / 'lenses/study-sites.json').write_text(json.dumps({'about': ABOUT, 'records': dict(sorted(out.items()))}, ensure_ascii=False, separators=(',', ':')) + '\n')
-    print(f'{by_river} more papers placed at the middle of a named river; {len(out)} of {len(recs)} papers placed, {sum(len(v) for v in out.values())} points')
+    print(f'{by_river} more papers placed on a named river, {by_state} at a state centre; {len(out)} of {len(recs)} papers placed, {sum(len(v) for v in out.values())} points')
     if report: report.write_text('\n'.join(lines) + '\n')
 
 
