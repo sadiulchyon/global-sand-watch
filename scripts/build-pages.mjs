@@ -21,4 +21,4 @@ for (const f of assets.filter(f => f.endsWith('.js'))) {
 }
 const index = path.join(out, 'index.html');
 writeFileSync(index, readFileSync(index, 'utf8').replace(/(href|src)="([\w-]+\.(?:css|js))"/g, `$1="$2?v=${v}"`));
-console.log('Built Sand & Gravel Watch into _site/.');
+console.log('Built Global Sand and Gravel Watch into _site/.');
