@@ -5000,6 +5000,107 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "CHL-103",
+   "title": "Por robo de agua y extracción de áridos DGA registra récord de multas en 2023: 756 casos",
+   "titleEn": "Water theft and aggregate extraction: DGA records record fines in 2023, 756 cases",
+   "publisher": "El Desconcierto",
+   "authors": "María del Mar Parra",
+   "category": "News",
+   "date": "2024-01-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29 de enero de 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Valparaíso",
+    "Coquimbo",
+    "Araucanía"
+   ],
+   "location": "National; most cases in Valparaíso, Coquimbo and La Araucanía regions",
+   "rivers": [],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Enforcement",
+    "Fines",
+    "Water Code",
+    "Illegal extraction"
+   ],
+   "summary": "Chile's water directorate (DGA) imposed 756 fines in 2023 for breaches of the Water Code, a record year, according to the public works minister. Fines paid totalled more than 8.700 million pesos, 64% above 2022. Illegal aggregate extraction, water theft and unauthorised works in riverbeds were the offences most often detected, and those fined included mining, sanitation, farming and aggregate companies. Valparaíso had the most resolved inspections (278), followed by Coquimbo (188) and La Araucanía (173). The DGA's head of enforcement said the aim is not revenue; inspections use drones, satellite images and citizen complaints, which started 37% of cases.",
+   "hasLocalSummary": false,
+   "limitations": "The figures cover all Water Code fines, not only aggregate extraction; the article does not break down how many concern aggregates or name specific rivers for them. Figures come from the minister and the DGA. English headline and summary are machine-assisted translations.",
+   "url": "https://eldesconcierto.cl/2024/01/29/por-robo-de-agua-y-extraccion-de-aridos-dga-registra-record-de-multas-en-2023-756-casos",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "La DGA aplicó 756 multas, siendo Valparaíso la región el país con mayor cantidad de fiscalizaciones resueltas (278 fiscalizaciones)",
+    "seguida de Coquimbo (188 fiscalizaciones) y La Araucanía (173 fiscalizaciones)",
+    "Fueron más de $8.700 millones los pagados en multas por infracciones al Código de Aguas el año pasado",
+    "El monto es 64% mayor que el recaudado en 2022",
+    "de las fiscalizaciones realizadas durante el 2023, 37% se originaron por denuncias de la ciudadanía"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-104",
+   "title": "Municipalidad de Negrete aprueba ordenanza para extracción, procesamiento, comercialización y transporte y fiscalización de áridos en cauces y pozos lastreros en la comuna de Negrete",
+   "titleEn": "Negrete municipality approves ordinance on the extraction, processing, sale, transport and inspection of aggregates from riverbeds and gravel pits",
+   "publisher": "Diario Oficial de la República de Chile (Municipalidad de Negrete)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-02-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Viernes 21 de Febrero de 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Biobío"
+   ],
+   "location": "Negrete commune",
+   "rivers": [],
+   "materials": [
+    "Aggregates",
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Municipal ordinance",
+    "Permits",
+    "Royalties",
+    "Riverbank protection",
+    "Fines"
+   ],
+   "summary": "Chile's Official Gazette publishes the Negrete municipality's ordinance governing extraction, processing, sale and transport of aggregates from river channels, riverbanks and gravel pits in the commune. Extraction from riverbeds and streams requires a prior municipal decree, and riverbed projects must follow the public works ministry's technical instructions for mechanised extraction from natural channels. Operators must pay monthly fees of 2% of a monthly tax unit (UTM) per cubic metre extracted, keep a protection strip of at least 100 metres along rivers, lagoons and wetlands, and file closure plans. Breaches, including harm to river ecosystems or dumping waste in channels, go to the local police court and carry fines of 1 to 5 UTM and possible closure.",
+   "hasLocalSummary": false,
+   "limitations": "Legal text only; it names no specific river and gives no data on current extraction or enforcement in Negrete. National basin tag used because no water body is named. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/21/44081/01/2611641.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "deberán pagar mensualmente los derechos (2% de una UTM por metro cubico extraído)",
+    "la cual no podrá ser inferior a 100 mts",
+    "las sanciones consistirán en multas que van desde 1 U.T.M. hasta 5 U.T.M."
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -5362,9 +5463,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario Oficial de la República de Chile (Municipalidad de Negrete)",
+   "url": "https://www.diariooficial.interior.gob.cl/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-14",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-13",
    "date": "2026-12-14",

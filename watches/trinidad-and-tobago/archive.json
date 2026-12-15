@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "trinidad-and-tobago",
  "records": [
   {
@@ -437,6 +437,56 @@
     "at the other two sites, active aggregate processing operations were ongoing"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "TTO-010",
+   "title": "Coastal issues: beach erosion and beach sand mining in Trinidad and Tobago",
+   "titleEn": "Coastal issues: beach erosion and beach sand mining in Trinidad and Tobago",
+   "publisher": "Institute of Marine Affairs (IMA)",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2022-10-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Coastal Issues October 10, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Trinidad and Tobago"
+   ],
+   "basins": [
+    "tt-coast"
+   ],
+   "counties": [
+    "Tobago"
+   ],
+   "location": "Tobago beaches and rivers; Trinidad south, southwest and east coasts",
+   "rivers": [
+    "Tobago coast"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregate"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "prohibition",
+    "turtle nesting",
+    "saltwater intrusion"
+   ],
+   "summary": "In an explainer on coastal problems, the state Institute of Marine Affairs says that in Tobago one of the main drivers of coastal erosion is the quarrying of beaches and rivers for construction aggregate, which weakens bridges, undermines coastal roads, harms tourism and destroys habitat. It states that beach sand mining is prohibited in Trinidad and Tobago but still happens, especially in Tobago, because the island lacks naturally occurring aggregate, and some beach sand is added to mortar for houses. The practice, the institute says, causes beach erosion, strips beach vegetation, disturbs marine turtle nesting grounds, increases wave impact and leads to saltwater intrusion. The page also notes a 30 m building setback from the high water mark.",
+   "hasLocalSummary": false,
+   "limitations": "A general explainer by a state research institute; it names no specific beaches, incidents, volumes or enforcement cases.",
+   "url": "https://www.ima.gov.tt/coastal-issues/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "no structures may be built within 30 m landward of the high water mark",
+    "one of the main influences on coastal erosion is the quarrying of beaches and rivers for construction aggregate"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -469,9 +519,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Institute of Marine Affairs (IMA)",
+   "url": "https://www.ima.gov.tt/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-5",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-4",
    "date": "2026-12-12",

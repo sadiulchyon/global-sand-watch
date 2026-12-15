@@ -2417,6 +2417,107 @@
     "far beyond the scope of a 2021 federal Letter of Advice issued by Fisheries and Oceans Canada (DFO)"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CAN-049",
+   "title": "Beaches Regulations under Nova Scotia's Beaches Act (consolidation to January 2026)",
+   "titleEn": "Beaches Regulations under Nova Scotia's Beaches Act (consolidation to January 2026)",
+   "publisher": "Office of the Registrar of Regulations, Province of Nova Scotia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-01-26",
+   "dateKind": "Updated",
+   "dateEvidence": "Source page: amended to O.I.C. 2026-24 (effective January 26, 2026)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "ca-other"
+   ],
+   "counties": [
+    "Nova Scotia"
+   ],
+   "location": "Beaches designated under the Beaches Act, province-wide",
+   "rivers": [
+    "Nova Scotia coast"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Aggregate"
+   ],
+   "topics": [
+    "regulation",
+    "beach protection",
+    "prohibition",
+    "penalties"
+   ],
+   "summary": "Nova Scotia's unofficial consolidation of the Beaches Regulations, made under the provincial Beaches Act and in force since May 1989, lists restricted activities on beaches. Among them, no person on a beach may wilfully remove or displace sand, gravel or other aggregate, or rock, minerals and fossils, and no one may sell goods or run a business there or damage a watercourse. A person convicted of breaking the regulations faces a penalty of not less than fifty dollars and not more than two thousand dollars. The current consolidation includes amendments up to an order in council that took effect in January 2026; a later note says references to the Department of Lands and Forests now mean the Department of Natural Resources.",
+   "hasLocalSummary": false,
+   "limitations": "Unofficial consolidation of a regulation; it sets the rule but says nothing about how often beach sand is taken or enforced against. The date is that of the latest amendment included, not of the original regulation.",
+   "url": "https://novascotia.ca/just/regulations/regs/beachreg.htm",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "O.I.C. 89-580 (effective May 17, 1989), N.S. Reg. 70/1989",
+    "wilfully remove or displace any rock, mineral, fossil, sand, gravel or other aggregate",
+    "not less than fifty dollars nor more than two thousand dollars"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "CAN-050",
+   "title": "Capitale-Nationale et Chaudière-Appalaches - Les lacs et les cours d’eau, des milieux vivants et protégés",
+   "titleEn": "Capitale-Nationale and Chaudière-Appalaches: lakes and watercourses, living and protected environments (farm fined for taking gravel from the Filkars River)",
+   "publisher": "Ministère du Développement durable, de l'Environnement, de la Faune et des Parcs (Québec)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2013-03-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Charny, le 6 mars 2013",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "ca-other"
+   ],
+   "counties": [
+    "Quebec"
+   ],
+   "location": "Saint-Sylvestre, Chaudière-Appalaches",
+   "rivers": [
+    "Filkars River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "conviction",
+    "fine",
+    "fish habitat",
+    "riverbed gravel removal",
+    "enforcement"
+   ],
+   "summary": "Quebec's environment and wildlife ministry reported convictions obtained after inspections and investigations the previous year by wildlife protection officers into works in fish habitat in the Capitale-Nationale and Chaudière-Appalaches regions. The owner of a farm in Saint-Sylvestre was fined 10 000 dollars for removing the equivalent of 18 truckloads of gravel from the Filkars River. Two companies were also convicted of filling, one in the St Lawrence River. The ministry reminded the public that works that could alter the banks and beds of lakes and rivers or fish habitat may require prior authorisation under provincial wildlife and environment laws, that offenders may also have to pay to restore damaged habitat, and that illegal works can be reported to a confidential hotline.",
+   "hasLocalSummary": false,
+   "limitations": "A short enforcement round-up; it does not say how the gravel was used or when it was taken. English headline and summary are machine-assisted translations.",
+   "url": "https://www.environnement.gouv.qc.ca/infuseur/communique.asp?no=2354",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "a été condamné à une amende de 10 000 $ pour avoir prélevé",
+    "18 voyages de camion de gravier de la rivière Filkars",
+    "à la suite de plusieurs inspections et enquêtes visant à assurer la protection des lacs"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2709,9 +2810,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Office of the Registrar of Regulations, Province of Nova Scotia",
+   "url": "https://novascotia.ca/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministère du Développement durable, de l'Environnement, de la Faune et des Parcs (Québec)",
+   "url": "https://www.environnement.gouv.qc.ca/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-8",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",

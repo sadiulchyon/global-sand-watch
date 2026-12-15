@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "nicaragua",
  "records": [
   {
@@ -97,6 +97,55 @@
     "tienen fecha hasta el 15 de febrero para ponerse al día con sus impuestos"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "NIC-003",
+   "title": "Saqueadores de arena se despachan hermoso en las costas del Gran Lago: no hay cuido de tan importante recurso",
+   "titleEn": "Sand looters help themselves on the shores of the Great Lake: no one protects this important resource",
+   "publisher": "La Verdad Nica",
+   "authors": "Augusto Cermeño",
+   "category": "News",
+   "date": "2019-09-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2019-09-09T00:22:30+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Nicaragua"
+   ],
+   "basins": [
+    "ni-rivers"
+   ],
+   "counties": [
+    "Granada"
+   ],
+   "location": "Shore of Lake Cocibolca at Granada: INTECNA sector and beyond Osagay",
+   "rivers": [
+    "Lake Nicaragua"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal extraction",
+    "lakeshore damage",
+    "enforcement gaps",
+    "municipal police",
+    "fines"
+   ],
+   "summary": "A former Granada municipal police officer told La Verdad that sand is being taken freely from the shores of Lake Cocibolca because neither the municipality nor the environment ministry MARENA watches the coast. He said that on 27 August 2019 he saw an eight-tonne truck with Managua plates leave the INTECNA shore loaded with sacks of sand for sale in Managua. Under an earlier mayor, he said, the shore was guarded around the clock, trucks were made to return the sand, first offenders were fined five thousand córdobas and repeat offenders ten thousand, and trucks could be confiscated. He described large holes and shrinking sand beaches turning into swamps beyond Osagay, and urged that the municipal police be restored.",
+   "hasLocalSummary": false,
+   "limitations": "The account rests on one former municipal police officer; no official responded. The publication date is not shown in the visible text; it is taken from the page's datePublished metadata (2019-09-09), which the checker reads in the page source. English headline and summary are machine-assisted translations.",
+   "url": "https://laverdadnica.com/saqueadores-de-arena-se-despachan-hermoso-en-las-costas-del-gran-lago-no-hay-cuido-de-tan-importante-recurso/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "el martes 27 de agosto 2019, observó que un camión placa de Managua, de ocho toneladas",
+    "se les multaba con cinco mil córdobas, a los por segunda se les multaba con diez mil"
+   ],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -119,9 +168,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "La Verdad Nica",
+   "url": "https://laverdadnica.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-3",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-2",
    "date": "2026-12-12",

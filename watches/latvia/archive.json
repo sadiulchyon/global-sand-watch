@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-14",
  "watch": "latvia",
  "records": [
   {
@@ -92,6 +92,52 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "LVA-003",
+   "title": "Valsts vides dienesta rīkotā semināra “Normatīvo aktu nosacījumiem atbilstoša derīgo izrakteņu ieguve” jautājumi un atbildes",
+   "titleEn": "Questions and answers from the State Environmental Service seminar on lawful mineral extraction, including extraction near rivers and from riverbed cleaning",
+   "publisher": "Valsts vides dienests (State Environmental Service of Latvia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-09-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2021. gada 30. septembra",
+   "studyPeriod": "Not specified",
+   "language": "Latvian",
+   "countries": [
+    "Latvia"
+   ],
+   "basins": [
+    "lv-rivers"
+   ],
+   "counties": [],
+   "location": "Latvia (national)",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "licensing",
+    "river protection zones",
+    "riverbed cleaning",
+    "natural resources tax",
+    "guidance"
+   ],
+   "summary": "Latvia's State Environmental Service published its answers to questions raised at a seminar on lawful extraction of common minerals such as sand and gravel. It states that minerals may not be extracted within a 10-metre strip of a river under the Protection Zone Law, while extraction further out is allowed unless a local plan, impact assessment or nature-area rules add limits, and no agency approval is required for it. The service explains that licence areas may include reserves inside protection zones if the applicant does not ask for them to be excluded. Where minerals obtained from cleaning or deepening the beds of surface water bodies are to be sold, a natural-resource use permit from the service is needed; smaller volumes under 1000 cubic metres follow a separate rule.",
+   "hasLocalSummary": false,
+   "limitations": "General guidance on mineral extraction; river-related rules form only part of the document, and no river, site or case is named. The date shown is the seminar date; the publication date of the answers is not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vvd.gov.lv/lv/media/7809/download",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "nedrīkst 10 m platā joslā no virszemes ūdensobjekta (upes)",
+    "iegūti derīgie izrakteņi mazāk nekā 1000 kubikmetru apjomā"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -114,9 +160,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Valsts vides dienests (State Environmental Service of Latvia)",
+   "url": "https://www.vvd.gov.lv/",
+   "kind": "Official",
+   "languages": [
+    "Latvian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-3",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-2",
    "date": "2026-12-09",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "fiji",
  "records": [
   {
@@ -1641,6 +1641,52 @@
     "That happened last year for maybe two weeks"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "FJI-036",
+   "title": "Faith survives winds of change",
+   "titleEn": "Faith survives winds of change",
+   "publisher": "Pacific Islands News Association (PINA)",
+   "authors": "Ilaitia Turagabeci",
+   "category": "Context",
+   "date": "2024-06-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 12, 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Fiji"
+   ],
+   "basins": [
+    "fj-rivers"
+   ],
+   "counties": [
+    "Western"
+   ],
+   "location": "Sigatoka River mouth, Nadroga; villages of Laselase, Kulukulu and Vunavutu",
+   "rivers": [
+    "Sigatoka River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Dredging spoil sales",
+    "Community opposition",
+    "Customary rights",
+    "River mouth change"
+   ],
+   "summary": "A feature on communities at the mouth of the Sigatoka River describes distress over government flood-mitigation dredging and possible mining near the Sigatoka Sand Dunes. A Kulukulu fisherman told the writer that dredging left large heaps of sand and gravel on both banks, and that individuals like him were selling this extracted material to civil works companies. Villagers of Vunavutu, who claim parts of the dunes, objected; an activist said they oppose any extraction at the river mouth by anyone, local or foreign. A former village headman said the river and coast had changed and that greed had grown since the pandemic lockdowns. Villagers also said sand carried by currents had buried part of the reef.",
+   "hasLocalSummary": false,
+   "limitations": "Feature written with an Earth Journalism Network grant; claims about sales come from one fisherman and are not quantified. The dredging itself was a government flood-mitigation project; the article does not say who licensed the sales or how much was sold.",
+   "url": "https://pina.com.fj/2024/06/12/faith-survives-winds-of-change/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "estuary"
   }
  ],
  "sources": [
@@ -1723,9 +1769,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Pacific Islands News Association (PINA)",
+   "url": "https://pina.com.fj/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-8",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

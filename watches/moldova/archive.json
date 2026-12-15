@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "watch": "moldova",
  "records": [
   {
@@ -628,6 +628,102 @@
     "în intervalul lunilor mai-septembrie 2014"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MDA-014",
+   "title": "Se interzice vânzarea sedimentelor solide obținute la curățarea șenalului navigabil",
+   "titleEn": "Sale of solid sediments from fairway clearance to be banned, Moldovan environment minister says",
+   "publisher": "Timpul.md",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-03-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30 martie 2017",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Moldova"
+   ],
+   "basins": [
+    "md-rivers"
+   ],
+   "counties": [],
+   "location": "Moldova (national); minor beds of rivers",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "navigation dredging",
+    "illegal extraction",
+    "legislation",
+    "criminal code",
+    "river damage"
+   ],
+   "summary": "Moldova's environment minister, Valeriu Munteanu, presented a draft measure banning the sale of solid sediments obtained from clearing navigable channels. He said individuals and companies had illegally extracted and sold sand and gravel from the minor beds of rivers under the pretext of fairway clearance, often where there are no ports and no navigation. Because neither the volumes nor the depths were recorded, the real damage to river ecosystems and to the economy cannot be determined, he said. According to the minister, the works harmed water quality and biodiversity and intensified bed destruction and bank erosion. The draft would also add penalties to the Criminal Code for destroying river beds, lake basins, ponds and reservoirs.",
+   "hasLocalSummary": false,
+   "limitations": "Short report of the minister's statements on a draft measure; rivers and cases are not named, and the outcome of the draft is not reported here. English headline and summary are machine-assisted translations.",
+   "url": "https://timpul.md/articol/se-interzice-vanzarea-sedimentelor-solide-obtinute-la-curatarea-senalului-navigabil-107082.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "MDA-015",
+   "title": "Incalcari flagrante la Portul Fluvial Ungheni",
+   "titleEn": "Flagrant violations at the Ungheni river port: prosecutors open case over sand taken from the Prut and Dniester",
+   "publisher": "Timpul.md",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2010-03-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 martie 2010",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Moldova"
+   ],
+   "basins": [
+    "md-rivers"
+   ],
+   "counties": [
+    "Ungheni"
+   ],
+   "location": "Ungheni river port; Semeni quay on the Prut, Semeni village (Ungheni)",
+   "rivers": [
+    "Prut",
+    "Dniester"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "state enterprise",
+    "riverbed sand",
+    "audit",
+    "criminal investigation",
+    "negligence"
+   ],
+   "summary": "Moldova's Prosecutor General's Office opened a criminal case for negligence against officials of the state enterprise running the Ungheni river port, after a Court of Accounts audit of its management of subsoil resources in 2007-2008, Timpul reports citing the prosecutors. According to the prosecutors, the port extracted some 186 thousand tonnes of sand from the beds of the Prut and Dniester and sold 145 692 tonnes to a single intermediary for just over 7 million lei. The sand was stored on the Semeni quay on the Prut, from where the intermediary resold it to others and made a profit of 2 093 500 lei. Prosecutors put the material loss to the port at more than 2 million lei.",
+   "hasLocalSummary": false,
+   "limitations": "Short report relaying the Prosecutor General's Office; it describes the opening of a negligence case, not its outcome. Figures are the prosecutors'. English headline and summary are machine-assisted translations.",
+   "url": "https://timpul.md/articol/incalcari-flagrante-la-portul-fluvial-ungheni-7252.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "privind gestiunea resurselor naturale subterane in perioada anilor 2007 – 2008",
+    "a extras din albia raurilor Prut si Nistru cantitatea de 186,4 mii tone de nisip",
+    "din care 145 692 tone au fost vandute unui agent economic la pretul de 7 052 730 lei",
+    "obtinand un profit in valoare de 2 093 500 lei",
+    "i-a fost cauzat prejudiciu material in valoare de peste 2 mln. lei"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -733,6 +829,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-6",
    "date": "2026-12-11",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "ecuador",
  "records": [
   {
@@ -1484,6 +1484,56 @@
     "para ser tratada en segundo debate en el pleno del Concejo Cantonal"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ECU-030",
+   "title": "Veedores alertan sobre afectación ambiental en Cantón Sígsig",
+   "titleEn": "Citizen monitors warn of environmental damage in Sígsig canton",
+   "publisher": "Consejo de Participación Ciudadana y Control Social (CPCCS)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-05-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Quito, 10 mayo 2017",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Azuay"
+   ],
+   "location": "Sígsig canton, banks of the Santa Bárbara River",
+   "rivers": [
+    "Santa Bárbara River"
+   ],
+   "materials": [
+    "Aggregates",
+    "Stone"
+   ],
+   "topics": [
+    "Citizen oversight",
+    "Municipal control",
+    "Concessions",
+    "Environmental damage"
+   ],
+   "summary": "Ecuador's Council for Citizen Participation and Social Control received the report of a citizen oversight group that examined how the Sígsig municipality controls aggregate and stone mining concessions on the banks of the Santa Bárbara River in Azuay. With field support from the University of Cuenca's environmental engineering faculty, the three monitors found environmental damage from samples taken at the concessions, which belong to three mining companies. One monitor said the municipality had supposedly suspended the permits temporarily but extraction continued, and asked for a permanent suspension. The group recommended monthly inspections if permits stay in force, and the council urged the Sígsig mayor to fulfil his duty to control the concessions.",
+   "hasLocalSummary": false,
+   "limitations": "A press bulletin summarising the monitors' report; it does not give extraction volumes, sample results or the outcome of the council's instruction. The damage findings are the monitors'. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cpccs.gob.ec/2017/05/veedores-alertan-sobre-afectacion-ambiental-en-canton-sigsig/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Este mecanismo de control social fue conformado por tres ciudadanos en julio de 2016",
+    "concesiones otorgadas a las Mineras María Felicia, Curunca y San Sebastián",
+    "constantes inspecciones de los lugares, con la finalidad de verificar el cumplimiento de las normas establecidas por la ley, al menos una vez al mes"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1666,9 +1716,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Consejo de Participación Ciudadana y Control Social (CPCCS)",
+   "url": "https://www.cpccs.gob.ec/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

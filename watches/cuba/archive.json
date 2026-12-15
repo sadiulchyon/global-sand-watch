@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "cuba",
  "records": [
   {
@@ -460,6 +460,109 @@
     "En el 2016"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "CUB-010",
+   "title": "El 86% de las playas cubanas, en peligro por la erosión y el retroceso de la línea costera",
+   "titleEn": "86% of Cuban beaches endangered by erosion and shoreline retreat",
+   "publisher": "CiberCuba",
+   "authors": "Rafa Perez",
+   "category": "News",
+   "date": "2018-10-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Sábado, 20 Octubre, 2018 - 14:05",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Cuba"
+   ],
+   "basins": [
+    "cu-coast"
+   ],
+   "counties": [
+    "Matanzas"
+   ],
+   "location": "Cuban beaches nationally; Varadero",
+   "rivers": [
+    "Cuban coast",
+    "Varadero beach"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregate"
+   ],
+   "topics": [
+    "coastal erosion",
+    "sand extraction",
+    "legal ban",
+    "beach nourishment",
+    "insular shelf"
+   ],
+   "summary": "Citing research reported by the newspaper Granma, CiberCuba says 86% of the 257 Cuban beaches assessed up to the end of 2017 are eroding. Researchers listed sand extraction among the human causes, alongside building on dunes, badly placed coastal defences, damming or diverting rivers, and damage to reefs and seagrass. A marine scientist said that knowledge gained at Varadero led to Article 16(b) of Decree-Law 212 of 2000, which legally prohibits extracting aggregates from beaches and the Cuban insular shelf. Varadero has since been rebuilt with artificial sand fills, including more than a million cubic metres placed in 1998, and the total now exceeds 3.390 000 cubic metres; the state firm Inversiones Gamma runs the fills.",
+   "hasLocalSummary": false,
+   "limitations": "Secondary report of a Granma article; it gives no figures on how much sand has been extracted illegally or where. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cibercuba.com/noticias/2018-10-20-u73624-e73624-s27061-86-playas-cubanas-peligro-erosion-retroceso-linea-costera",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "de las 257 playas evaluadas en la Isla hasta el cierre del 2017, el 86 % están afectadas",
+    "Artículo 16, inciso B, del decreto Ley 212 del año 2000, la prohibición de extracción de áridos en las playas",
+    "en 1998, con el depósito de más de un millón de metros cúbicos",
+    "La cantidad de arena vertida sobrepasa hoy la cifra de 3.390 000 metros cúbicos"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "CUB-011",
+   "title": "Cuba trabaja por mantener equilibrio y calidad de sus playas",
+   "titleEn": "Cuba works to maintain the balance and quality of its beaches",
+   "publisher": "IPS Cuba",
+   "authors": "Redacción IPS Cuba",
+   "category": "Context",
+   "date": "2025-07-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 1 julio, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Cuba"
+   ],
+   "basins": [
+    "cu-coast"
+   ],
+   "counties": [
+    "Matanzas"
+   ],
+   "location": "Varadero beach; also the Jardines del Rey cays",
+   "rivers": [
+    "Varadero beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach mining history",
+    "national ban",
+    "beach nourishment",
+    "borrow areas",
+    "erosion"
+   ],
+   "summary": "IPS Cuba reports on how Cuba manages its eroding beaches. An official of the state firm Inversiones Gamma said Varadero, the country's main resort beach, was exploited between 1930 and the 1950s and 1960s not only by tourism but also by the construction industry, which damaged it. Once this was recognised as a problem, taking sand for construction was stopped, and in 1980 it was banned nationwide. Since a first sand placement at Varadero in 1987, further fills followed, the largest in 1998, with sand taken from two small borrow zones used only for beach recovery. A new Varadero project, delayed by the pandemic, required updated studies of those borrow areas. Similar work has been done in the northern cays.",
+   "hasLocalSummary": false,
+   "limitations": "Based on one official of a state company; it gives no figures on volumes taken from the borrow zones or on illegal extraction. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ipscuba.net/medio-ambiente/cuba-trabaja-por-mantener-equilibrio-y-calidad-de-sus-playas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "había sido objeto de explotación entre 1930 y 1950-1960, no solo del turismo, sino también de la industria de la construcción",
+    "y en 1980 fue prohibida en todo el país, explicó el directivo",
+    "Desde ese primer vertimiento de 1987, se han realizado otros, el más importante en 1998"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -512,9 +615,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "IPS Cuba",
+   "url": "https://www.ipscuba.net/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-5",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-4",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": "bolivia",
  "records": [
   {
@@ -1308,6 +1308,155 @@
     "que hace tres años esperan la respuesta a su demanda de delimitación del tercio central del río Piraí"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BOL-027",
+   "title": "Ríos de Santa Cruz: Bajo la amenaza de la basura, la extracción de áridos y la deforestación",
+   "titleEn": "Santa Cruz rivers: threatened by rubbish, aggregate extraction and deforestation",
+   "publisher": "Red Uno de Bolivia",
+   "authors": "Stefany Beatriz Guzmán Nuñez",
+   "category": "News",
+   "date": "2024-07-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01/07/2024 16:45",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "Santa Cruz"
+   ],
+   "location": "El Torno municipality, Piraí River banks",
+   "rivers": [
+    "Piraí River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "River degradation",
+    "Uncontrolled extraction",
+    "Municipal concern",
+    "Pollution"
+   ],
+   "summary": "Red Uno reports that rubbish, excessive aggregate extraction and deforestation threaten rivers in Santa Cruz department, citing the Piraí River, which crosses six municipalities, as an example. In El Torno, residents complain of pollution from an illegal dump on private land, while indiscriminate extraction of aggregates from the riverbanks has left a landscape of stones, mud and clay, the report says. El Torno's environment director said extraction has gone on along the Piraí banks for almost 30 years and that the damage from uncontrolled extraction is visible. A biologist quoted in the piece links wider forest loss in the department to drought.",
+   "hasLocalSummary": false,
+   "limitations": "Short television news text; it gives no volumes, operators or enforcement actions for the aggregate extraction, and the duration comes from a municipal official. English headline and summary are machine-assisted translations.",
+   "url": "https://www.reduno.com.bo/noticias/rios-de-santa-cruz-bajo-la-amenaza-de-la-basura-la-extraccion-de-aridos-y-la-deforestacion-202471162432",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "El río Piraí, que atraviesa seis municipios, es un claro ejemplo de esta problemática",
+    "Son caso 30 años que se han realizado de explotación que se ha realizado en las riberas del rio Piraí"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "BOL-028",
+   "title": "Alcaldía emitió 25 multas por la extracción ilegal de áridos en Tarija",
+   "titleEn": "Municipality issued 25 fines for illegal aggregate extraction in Tarija",
+   "publisher": "El País (Tarija)",
+   "authors": "Lorena Pérez Castellanos",
+   "category": "News",
+   "date": "2021-07-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10/07/2021 01:15",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "Tarija"
+   ],
+   "location": "Tarija (Cercado) municipality: San Blas, San Luis, Tolomosa, Santa Ana, Santa Ana la Vieja; El Tejar and San Martín neighbourhoods",
+   "rivers": [
+    "Guadalquivir River",
+    "Tolomosa River",
+    "Santa Ana River",
+    "Yesera River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Municipal enforcement",
+    "Fines",
+    "Illegal extraction",
+    "Municipal law"
+   ],
+   "summary": "Tarija's municipal directorate for basins and aggregates said it issued 25 fines in two months, since May, to individuals caught illegally extracting aggregates, under Municipal Law 149 on the use of aggregates in rivers and tributaries. The fines total about 76 thousand bolivianos. Residents of several neighbourhoods and communities had complained that illegal extraction continued despite the rules. The official said controls cover the Yesera, Tolomosa, Santa Ana and Guadalquivir basins with four staff. Under the law a first fine is 1.500 housing units (UFV), rising to 3.000 for repeat offences and 5 thousand for a third, with possible suspension or revocation of permits. A councillor reported a complaint from Guerrahuayco about a planned aggregate plant.",
+   "hasLocalSummary": false,
+   "limitations": "Figures come from the municipal official; the article does not say which fines were paid or name the rivers where each infraction took place. English headline and summary are machine-assisted translations.",
+   "url": "https://elpais.bo/tarija/20210710_alcaldia-emitio-25-multas-por-la-extraccion-ilegal-de-aridos-en-tarija.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "se emitieron 25 multas en dos meses, las cuales se traducen en unos 76 mil bolivianos",
+    "Ley Municipal N°149 de Aprovechamiento de Áridos y Agregados en ríos y afluentes",
+    "tenemos cuatro personas netamente para el control, seguimiento y redacción de informes",
+    "La multa por primera vez es de 1.500 UFV (Unidad de Fomento a la Vivienda) según la Ley N°149, si es reincidente asciende a 3.000 y por tercera vez la suma es de 5 mil UFV"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "BOL-029",
+   "title": "Tarija: Hallan a cuatro “chancadoras” sacando áridos sin permiso",
+   "titleEn": "Tarija: four crushing plants found extracting aggregates without permits",
+   "publisher": "El País (Tarija)",
+   "authors": "Redacción Central / El País",
+   "category": "News",
+   "date": "2023-05-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11/05/2023 00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "Tarija"
+   ],
+   "location": "Santa Ana River sub-basin, Cercado province",
+   "rivers": [
+    "Santa Ana River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Inspection",
+    "Crushing plants",
+    "Over-extraction",
+    "Flood risk",
+    "Intimidation"
+   ],
+   "summary": "A joint inspection of the Santa Ana River in Tarija's Cercado province by the municipality, the departmental risk directorate, a parliamentary environment commission and the national Pilcomayo and Bermejo technical office found four crushing plants whose paperwork for aggregate extraction from the riverbank was not up to date, the departmental risk director said. Authorities agreed to start administrative proceedings that could lead to closure and licence suspension; an oil spill was ruled out. An opposition deputy said over-extraction is stripping the river bare and could let floods reach homes, and that residents fear the large operators, who intimidate them. The commission chair said operations sit practically on the riverbed and asked for sanctions.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations of intimidation and over-extraction are attributed to legislators; the companies are not named and did not respond in the article. English headline and summary are machine-assisted translations.",
+   "url": "https://elpais.bo/tarija/20230511_tarija-hallan-a-cuatro-chancadoras-sacando-aridos-sin-permiso.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Pudimos verificar hasta cuatro de las chancadoras que no cuentan con su documentación al día"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -1480,9 +1629,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Red Uno de Bolivia",
+   "url": "https://www.reduno.com.bo/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El País (Tarija)",
+   "url": "https://elpais.bo/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-6",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-5",
    "date": "2026-12-13",

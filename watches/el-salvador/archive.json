@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "watch": "el-salvador",
  "records": [
   {
@@ -953,6 +953,112 @@
     "El pasado 23 de abril"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SLV-020",
+   "title": "MC82-1-18 Juzgado Ambiental: Santa Tecla, a las doce horas del veintidós de febrero de dos mil diecinueve",
+   "titleEn": "Environmental Court of Santa Tecla, precautionary measures MC82-1-18: sand extraction suspended in the Huiza River, San Luis Talpa",
+   "publisher": "Juzgado Ambiental de Santa Tecla (Corte Suprema de Justicia, Centro de Documentación Judicial)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2019-02-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Santa Tecla, a las doce horas del veintidós de febrero de dos mil diecinueve (date written in words in the order: 'veintidós de febrero de dos mil diecinueve' = 2019-02-22; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "La Paz"
+   ],
+   "location": "Hacienda of a cooperative, Cantón Tecualuya, San Luis Talpa",
+   "rivers": [
+    "Huiza River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "court order",
+    "precautionary measures",
+    "unpermitted extraction",
+    "riverbed damage",
+    "enforcement"
+   ],
+   "summary": "El Salvador's Environmental Court in Santa Tecla opened precautionary proceedings after an inspection in November 2018 found workers taking sand from the bed of the Huiza River inside a farming cooperative's estate in San Luis Talpa, La Paz. Inspectors saw four trucks of about six cubic metres waiting to load; workers said the cooperative let them extract for five dollars per truckload, and a receipt book showed fifteen trucks had entered that day. Court technical staff warned the activity, carried out without an environmental permit, damages the river ecosystem and could cause it to overflow. The judge ordered the cooperative's representative to keep extraction suspended and issue no authorisations until a permit is obtained, asked the environment ministry to open sanction proceedings, ordered police patrols and sent the file to the Attorney General.",
+   "hasLocalSummary": false,
+   "limitations": "A precautionary ruling, not a final judgment; it does not establish volumes extracted over time. Names in the ruling are given as initials and are not repeated here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/1/2010-2019/2019/02/E75C3.PDF",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "se verificó cuatro camiones de aproximadamente seis metros cúbicos",
+    "pagan cinco dólares de los Estados Unidos de América por cada camionada de arena extraída",
+    "ese día y hora habían ingresado quince camiones",
+    "Acta de Inspección de las 11:15 horas del día 7-XI-2018"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SLV-021",
+   "title": "Extracción de arena en un río impacta a comunidades salvadoreñas",
+   "titleEn": "Sand extraction from a river affects Salvadoran communities",
+   "publisher": "IPS Agencia de Noticias",
+   "authors": "Edgardo Ayala",
+   "category": "Context",
+   "date": "2024-06-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 de junio, 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "San Vicente",
+    "Usulután"
+   ],
+   "location": "Bajo Lempa: San Carlos Lempa (Tecoluca), San Juan de Letrán and El Caulotal (Jiquilisco)",
+   "rivers": [
+    "Lempa River",
+    "Roldán River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "permits",
+    "alleged corruption",
+    "over-extraction",
+    "truck traffic",
+    "flood risk",
+    "bridge damage"
+   ],
+   "summary": "IPS reports that sand mining in the lower Lempa, El Salvador's main river, is weakly regulated and hurting riverside villages. Residents counted at least six extraction points in the Bajo Lempa; from the one at San Carlos Lempa about 60 trucks leave daily, each carrying up to 30 cubic metres, and sand reached 34 dollars per cubic metre in April. Villagers fear dust, noise, road damage and a deeper riverbed that worsens floods. A lawyer alleged bribes for permits. One Jiquilisco operation was licensed in July 2023 to take 22 000 cubic metres in two years, but an anonymous industry source estimated at least 75 000 would be removed. Residents of Linares Caulotal fear a bridge over the Roldán River may collapse under the loaded trucks.",
+   "hasLocalSummary": false,
+   "limitations": "Volumes, truck counts and corruption claims come from residents, a lawyer and an anonymous source; the environment ministry's view is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://ipsnoticias.net/2024/06/extraccion-de-arena-en-un-rio-impacta-a-comunidades-salvadorenas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "en el Bajo Lempa, el último tramo antes de desembocar, se han detectado al menos seis",
+    "del que salen unos 60 camiones al día cargados del material, y cada uno puede transportar hasta 30 metros cúbicos de arena",
+    "En abril, el metro cúbico de arena alcanzó los 34 dólares en el mercado nacional.",
+    "en julio de 2023, para que extrajera del río 22 000 metros cúbicos, en un periodo de dos años",
+    "se van a sacar por lo menos unos 75 000 metros cúbicos o más"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1015,9 +1121,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Juzgado Ambiental de Santa Tecla (Corte Suprema de Justicia, Centro de Documentación Judicial)",
+   "url": "https://www.jurisprudencia.gob.sv/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "IPS Agencia de Noticias",
+   "url": "https://ipsnoticias.net/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-7",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-6",
    "date": "2026-12-12",

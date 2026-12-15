@@ -3071,6 +3071,118 @@
     "el aprovechamiento de 15,000 mts3 de material en el área del Río Yuna"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "DOM-064",
+   "title": "Denuncian extracción de arena en el río Haina",
+   "titleEn": "Residents denounce sand extraction in the Haina River",
+   "publisher": "Listín Diario",
+   "authors": "Rosa Luna",
+   "category": "News",
+   "date": "2026-09-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28/09/2026 00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Dominican Republic"
+   ],
+   "basins": [
+    "do-rivers"
+   ],
+   "counties": [
+    "Santo Domingo"
+   ],
+   "location": "Manoguayabo, Santo Domingo Oeste",
+   "rivers": [
+    "Haina River"
+   ],
+   "materials": [
+    "Sand",
+    "Aggregate"
+   ],
+   "topics": [
+    "illegal extraction",
+    "enforcement gaps",
+    "drownings",
+    "community complaints",
+    "riverbed damage"
+   ],
+   "summary": "Residents of Manoguayabo in Santo Domingo Oeste told Listín Diario that machines keep entering the Haina River bed to take aggregate, working by day, at night and as late as 3:00 and 4:00 in the morning, despite occasional interventions by the authorities. The reporter saw trucks and motor-carts hauling sand from a river crossing, one arriving roughly every 15 minutes. Residents said police and an environmental protection (SENPA) vehicle came briefly, after which extraction resumed, and that they recall only one action by the environment ministry. They blame the pits and pools left by digging for drownings of children, and say the river is losing water. They ask for constant surveillance at each extraction point.",
+   "hasLocalSummary": false,
+   "limitations": "Claims about drownings and the scale of extraction come from residents and were not confirmed by the authorities in the article. English headline and summary are machine-assisted translations.",
+   "url": "https://listindiario.com/la-republica/provincias/20260928/denuncian-extraccion-arena-rio-haina_923958.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "en la noche y hasta las 3:00 y 4:00 de la madrugada",
+    "ingresaba al lugar con al menos 15 minutos de diferencia"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "DOM-065",
+   "title": "Ríos dominicanos: caudales en agonía",
+   "titleEn": "Dominican rivers: flows in agony",
+   "publisher": "Diario Libre",
+   "authors": "Ana Aybar, Balbiery Rosario, Edward Fernández, Irmgard De La Cruz, Ismael Hiraldo, Jesús Vásquez, Paola Wisky",
+   "category": "Context",
+   "date": "2025-11-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-11-04T00:00:00Z",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Dominican Republic"
+   ],
+   "basins": [
+    "do-rivers"
+   ],
+   "counties": [
+    "Santo Domingo",
+    "La Vega",
+    "Monseñor Nouel",
+    "Santiago"
+   ],
+   "location": "Multiple basins: Haina at Los Alcarrizos, Camú at Bayacanes, Tireo at Constanza, Verde in La Vega, Yuna at Bonao and others",
+   "rivers": [
+    "Haina River",
+    "Camú River",
+    "Tireo River",
+    "Verde River",
+    "Yuna River",
+    "Yaque del Norte River",
+    "Nizao River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Aggregate"
+   ],
+   "topics": [
+    "illegal extraction",
+    "aggregate plants",
+    "river degradation",
+    "legislation",
+    "money laundering concerns",
+    "killing"
+   ],
+   "summary": "A Diario Libre investigative special, based on three months of reporting along the Yuna, Yaque del Norte, Camú, Tireo, Haina, Ozama and other rivers, found illegal extraction of materials, garbage and untreated discharges recurring across the country. At Los Alcarrizos, dozens of aggregate plants (granceras) cut into the Haina channel and pile sand near its banks. A Camú resident said more than 100 trucks entered the river to take material, and a man in Tireo said his brother was killed in a conflict with truckers taking sand. The report notes that sand and gravel extraction from riverbeds and floodplains is banned except for state channel works, that the environmental prosecutor warns the trade may be used to launder money, and that a bill proposes up to 10 years in prison.",
+   "hasLocalSummary": false,
+   "limitations": "A multi-river feature; individual claims come from residents, officials and the prosecutor's office. The publication date is not shown in the visible text and is taken from the page's datePublished metadata. English headline and summary are machine-assisted translations.",
+   "url": "https://especiales.diariolibre.com/riosenagonia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "este río sufrió por más de 100 camiones que entraron a sacarle material",
+    "que contempla sanciones de hasta 10 años de cárcel",
+    "Durante tres meses, un equipo de Diario Libre recorrió cuencas y riberas del país"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3173,9 +3285,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Listín Diario",
+   "url": "https://listindiario.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-8",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",
