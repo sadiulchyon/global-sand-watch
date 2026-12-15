@@ -265,6 +265,9 @@
 :is(.ps-cover,.ps-tools) .ps-name small { font-size: 12px; font-weight: 400; color: var(--copy); line-height: 1.4; }
 :is(.ps-cover,.ps-tools) .ps-bar { height: 16px; }
 .ps-tools li + li { border-top: 1px solid var(--line); }
+.ps-eg { margin: 0 6px 6px; font: 400 13px/1.5 var(--sans); color: var(--ink); max-width: 80ch; }
+.ps-eg span:first-child { font: 600 10px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-right: 6px; }
+.ps-eg a { white-space: nowrap; }
 .ps-tools details { padding: 0 6px 8px; font-size: 12.5px; }
 .ps-tools summary { cursor: pointer; color: var(--river); width: fit-content; padding: 2px 0; }
 .ps-tools details p { display: flex; flex-wrap: wrap; gap: 5px 6px; margin: 8px 0 4px; }

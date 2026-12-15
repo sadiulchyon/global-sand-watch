@@ -35,6 +35,7 @@ for (const q of insights.coverage) {
 }
 for (const t of insights.tools) {
   if (!SUBJECTS.includes(t.subject)) errors.push(`insights.json: ${t.id} has unknown subject ${t.subject}`);
+  if (t.example && !countries.some(c => c.documents.some(d => d.sid === t.example.sid))) errors.push(`insights.json: ${t.id} example cites unknown document ${t.example.sid}`);
   for (const id of t.countries) {
     const c = countries.find(x => x.id === id);
     if (!c) errors.push(`insights.json: ${t.id} names unknown country ${id}`);

@@ -1,4 +1,5 @@
 import {esc, fmt, href} from './util.js';
+import {safeUrl} from './core.js';
 import {families, subjects} from './policy-data.js';
 
 // Overview of the collected policy documents: what kind, what subjects they address, when they are dated and
@@ -73,6 +74,9 @@ function coverage(insights) {
 
 function toolbox(insights, countries) {
   const total = insights.countries, name = Object.fromEntries(countries.map(c=>[c.id,c.country]));
+  const docs = new Map(countries.flatMap(c=>c.documents.map(d=>[d.sid,d])));
+  const example = t => { const d = t.example && docs.get(t.example.sid), url = d && safeUrl(d.url);
+    return d ? `<p class="ps-eg"><span>Example</span> ${esc(t.example.text)}${url?` <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="sr"> (opens in a new tab)</span></a>`:''}</p>` : ''; };
   const rows = insights.tools.filter(t=>tools[t.id]).sort((a,b)=>b.countries.length-a.countries.length);
   const oneRegion = rows.map(t=>({t, r:[...new Set(t.countries.map(id=>regionOf(name[id])))]})).filter(x=>x.r.length===1 && x.t.countries.length>1);
   const short = t => tools[t.id][1], rare = rows.slice(-2).reverse();
@@ -81,7 +85,7 @@ function toolbox(insights, countries) {
       const list = [...t.countries].sort((a,b)=>name[a].localeCompare(name[b]));
       return `<li><div class="ps-row"><span class="ps-name"><span>${esc(tools[t.id][0])}<small>${esc(tools[t.id][2])}</small></span></span>
         <span class="ps-bar"><i class="ps-full" style="width:${100*list.length/total}%"></i></span><b>${list.length}</b></div>
-        <details><summary>${plural(list.length,'country','countries')}</summary><p>${list.map(id=>`<a href="${esc(lib({country:id,subject:t.subject}))}">${esc(name[id])}</a>`).join('')}</p></details></li>`;
+        ${example(t)}<details><summary>${plural(list.length,'country','countries')}</summary><p>${list.map(id=>`<a href="${esc(lib({country:id,subject:t.subject}))}">${esc(name[id])}</a>`).join('')}</p></details></li>`;
     }).join('')}</ol>`;
   return figure('tools','Which tools are written into the rules?', body,
     `A country is counted when a provision of this kind was read in its documents; it may apply nationally or in one state or province, and being written down does not mean it is enforced. A country not listed may still have such a rule in a text that was not collected. Open “countries” to see them; each name opens that country’s documents on the subject.`);
