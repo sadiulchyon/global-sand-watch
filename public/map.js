@@ -67,14 +67,14 @@ function labels(vb, pins, t, level) {
 
 
 export function tally(records, layer = '') {
-  const country = new Map(), basin = new Map(), rCountry = new Map(), rBasin = new Map(), noPlace = new Map(), bump = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+  const country = new Map(), basin = new Map(), rCountry = new Map(), rBasin = new Map(), noPlace = new Map(), rNoPlace = new Map(), bump = (m, k) => m.set(k, (m.get(k) || 0) + 1);
   for (const r of records) {
     if (layer && r.layer !== layer) continue;
     const research = r.layer === RESEARCH;
-    for (const c of new Set(r.countries)) { bump(country, c); if (research) bump(rCountry, c); if (!r.place) bump(noPlace, c); }
+    for (const c of new Set(r.countries)) { bump(country, c); if (research) bump(rCountry, c); if (!r.place) { bump(noPlace, c); if (research) bump(rNoPlace, c); } }
     for (const b of new Set(r.basins)) { bump(basin, b); if (research) bump(rBasin, b); }
   }
-  return {country, basin, rCountry, rBasin, noPlace};
+  return {country, basin, rCountry, rBasin, noPlace, rNoPlace};
 }
 
 // Reported places: records placed at the admin unit or town their location text names (lenses/places.json), and
@@ -182,7 +182,8 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     const a = anchor(name, countryShapes[name] || '');
     if (country && country !== name) continue;
     const chosen = selected?.kind === 'noplace' && selected.id === name;
-    if (!a || (!zoomed && n < 10 && !chosen)) continue;
+    // Research view: every country ring shows, so papers naming only a country are on the world map too.
+    if (!a || (!zoomed && n < 10 && !chosen && layer !== RESEARCH)) continue;
     const want = RING_STEPS.find(([min]) => n >= min)[1] * zoom, small = RING_STEPS[2][1] * zoom;
     const free = (r, x = a.x, y = a.y) => !rings.some(o => Math.hypot(o.x - x, o.y - y) < o.r + r + .6 * zoom);
     const r = free(want) || chosen ? want : free(small) ? small : 0;
@@ -191,7 +192,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     const clear = (x, y) => !groups.some(g => Math.hypot(g.x - x, g.y - y) < r + D * 1.3), step = r + D * 1.6;
     const spot = clear(a.x, a.y) ? [a.x, a.y] : [[step, 0], [-step, 0], [0, step], [0, -step], [step * .7, step * .7], [-step * .7, step * .7], [step * .7, -step * .7], [-step * .7, -step * .7]]
       .map(([dx, dy]) => [a.x + dx, a.y + dy]).find(([x, y]) => clear(x, y) && free(r, x, y) && inside(a.pts, x, y)) || [a.x, a.y];
-    rings.push({name, n, x: spot[0], y: spot[1], r});
+    rings.push({name, n, rn: t.rNoPlace.get(name) || 0, x: spot[0], y: spot[1], r});
   }
   const pixel = Math.max(zoom, vb[3] / (host.clientHeight || WORLD.height));
   const dots = placeDots(visibleSites, vb, pixel, selected);
@@ -213,7 +214,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       const kind = site.studies === site.n ? ' study' : site.studies ? ' mixed' : '';   // research study sites read apart from press places
       return `<circle class="site${kind}" cx="${x}" cy="${y}" r="${radius}" data-kind="site" data-id="${site.k}" data-name="${esc(name)}" data-level="${esc(level)}" data-n="${site.n}" data-r="${site.studies}"${nav} role="button" aria-label="${esc(name)}, ${esc(level)}, ${fmt(site.n)} ${site.n === 1 ? 'record' : 'records'}"/>`;
     }).join('')}</g>
-    <g class="rings">${rings.map(o => `<g class="noplace" data-kind="noplace" data-id="${esc(o.name)}" data-name="${esc(o.name)}" data-n="${o.n}" data-r="0" transform="translate(${o.x.toFixed(1)} ${o.y.toFixed(1)})"${tab} role="button" aria-label="${esc(o.name)}: ${fmt(o.n)} records without a mapped place"><circle class="hit" r="${o.r.toFixed(2)}"/><circle class="ring" r="${o.r.toFixed(2)}"/>${zoomed ? `<text font-size="${(o.r * (o.n > 999 ? .58 : o.n > 99 ? .72 : o.n > 9 ? .9 : 1.05)).toFixed(2)}">${o.n}</text>` : ''}</g>`).join('')}</g>
+    <g class="rings">${rings.map(o => `<g class="noplace${o.rn === o.n ? ' study' : ''}" data-kind="noplace" data-id="${esc(o.name)}" data-name="${esc(o.name)}" data-n="${o.n}" data-r="${o.rn}" transform="translate(${o.x.toFixed(1)} ${o.y.toFixed(1)})"${tab} role="button" aria-label="${esc(o.name)}: ${fmt(o.n)} records without a mapped place"><circle class="hit" r="${o.r.toFixed(2)}"/><circle class="ring" r="${o.r.toFixed(2)}"/>${zoomed ? `<text font-size="${(o.r * (o.n > 999 ? .58 : o.n > 99 ? .72 : o.n > 9 ? .9 : 1.05)).toFixed(2)}">${o.n}</text>` : ''}</g>`).join('')}</g>
     <g class="pins">${groups.map(g => {
       const b = g.items[0], many = g.items.length > 1, n = g.items.reduce((sum, x) => sum + (t.basin.get(x.id) || 0), 0), lit = g.items.every(x => x.layer);
       const names = g.items.slice(0, 3).map(x => x.short || x.name).join(', ') + (g.items.length > 3 ? ` and ${g.items.length - 3} more` : '');
@@ -236,7 +237,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   if (tip) {
     const show = (el, x, y) => {
       const n = +el.dataset.n, r = +el.dataset.r, u = +el.dataset.u, kind = el.dataset.kind, recs = n === 1 ? 'record' : 'records';
-      const what = kind === 'noplace' ? `${fmt(n)} ${recs} without a mapped place` :
+      const what = kind === 'noplace' ? (layer === RESEARCH || r === n ? `${fmt(n)} ${n === 1 ? 'study names' : 'studies name'} the country but no site in it` : `${fmt(n)} ${recs} without a mapped place${r ? ` · ${fmt(r)} research` : ''}`) :
         kind === 'stack' ? `${esc(el.dataset.names)} · select to zoom in` :
         kind === 'country' && layer !== RESEARCH ? `${fmt(n)} ${recs}${!layer && r ? ` · ${fmt(r)} research` : ''}<br>${fmt(n - u)} with a mapped place · ${fmt(u)} without` :
         kind === 'basin' && n ? `Basin or region · ${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : recs}${!layer && r ? ` · ${fmt(r)} research` : ''}` :
