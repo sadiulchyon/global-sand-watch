@@ -14,6 +14,8 @@ const STAGES = ['Drivers', 'Extent', 'Impacts', 'Management'], DOMAINS = ['Hydro
 // colour-blind-checked palette for the dark surface, in a fixed order: a group keeps its colour whatever its rank.
 const GROUP_COLORS = {'South Asia': '#338ced', 'Southeast Asia': '#e76624', [RESEARCH]: '#00a888', 'Africa': '#d28e05',
   'Americas': '#e24d8b', 'Europe': '#0aac23', 'East Asia': '#9887ef', 'West & Central Asia': '#eb6263', 'Oceania': '#8d9c98'};
+// The point of a record at a selected site: a research paper can name several study sites.
+const atSite = (r, site) => (r.sites || [r.place]).find(p => p && `${p[0]},${p[1]}` === site) || r.place;
 const groupOf = r => r.layer === RESEARCH ? RESEARCH : r.regions?.[0] || '';
 const colorOf = r => GROUP_COLORS[groupOf(r)] || '#8d9c98';
 
@@ -365,7 +367,7 @@ function coveragePanel(records, filters, regionView) {
   const {country, basin, site, river} = filters;
   const regionName = VIEW_NAMES.find(([id]) => id === regionView)?.[1];
   const heading = site === 'none' ? 'Unmapped records' :
-    site ? [...new Set(records.map(r => r.place?.[3]))].join(' / ') || 'Selected location' :
+    site ? [...new Set(records.map(r => atSite(r, site)?.[3]))].join(' / ') || 'Selected location' :
     river ? river : basin ? state.basinById[basin]?.short || basin :
     country || (regionView === 'world' ? filters.region || 'Global coverage' : regionName);
   const comparison = country ? 'basin' : 'country';
@@ -383,7 +385,7 @@ function coveragePanel(records, filters, regionView) {
   const selected = country || basin || site || river;
   const sourceCounts = [[records.length - studies, 'Press & official'], [studies, 'Research']];
   const isPoint = site && site !== 'none';
-  const context = isPoint ? [country || [...countries].join(', '), ...new Set(records.map(r => r.place?.[2]))].filter(Boolean).join(' · ') :
+  const context = isPoint ? [country || [...countries].join(', '), ...new Set(records.map(r => atSite(r, site)?.[2]))].filter(Boolean).join(' · ') :
     country && (basin || site || river) ? country : '';
   const scope = !selected ? fmt(countries.size) + (countries.size === 1 ? ' country' : ' countries') :
     country && !filters.layer && !site && !basin ? fmt(records.length - studies) + ' press & official · ' + fmt(studies) + ' research' :
@@ -539,7 +541,7 @@ function archivePage(params) {
     $('#export', view).disabled = $('#export-ris', view).disabled = !list.length;
   };
   let theMap;
-  const showPlaces = () => placeMode ? placeMode === 'on' : f.layer !== RESEARCH;   // dots are on unless switched off (owner, 14 December 2026); research records have no place
+  const showPlaces = () => placeMode ? placeMode === 'on' : true;   // dots are on unless switched off (owner, 14 December 2026), research study sites included
   const focusCountry = id => {
     f.country = id;
     f.site = '';
@@ -616,7 +618,8 @@ function archivePage(params) {
     if (places && !f.site) {
       if (stats.places) {
         const locations = fmt(stats.places) + (stats.places === 1 ? ' mapped location' : ' mapped locations');
-        notes.push(`${locations}. Select a dot to see its records. Zoom in to separate nearby dots.`);
+        const study = stats.studySites ? (stats.studySites === stats.places ? ' Each marks a study site named in a research paper.' : ` Hollow dots (${fmt(stats.studySites)}) mark places named only by research papers as study sites.`) : '';
+        notes.push(`${locations}.${study} Select a dot to see its records. Zoom in to separate nearby dots.`);
       } else notes.push('No mapped locations in this selection.');
     }
     if (f.site && f.site !== 'none') notes.push('The dot marks the approximate location named in the source. Use + to zoom in on it.');

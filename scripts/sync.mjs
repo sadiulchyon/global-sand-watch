@@ -99,7 +99,17 @@ for (const r of records) r.benefits = benefitLens.records[r.gid] || [];
 // Reported places: an approximate point per watch record, matched from its location text by scripts/geo/match_places.py.
 const placesFile = path.join(root, 'lenses/places.json');
 const places = existsSync(placesFile) ? JSON.parse(readFileSync(placesFile, 'utf8')).records : {};
-for (const r of records) { if (places[r.gid]) r.place = places[r.gid]; else delete r.place; }
+for (const r of records) { if (places[r.gid]) r.place = places[r.gid]; else delete r.place; delete r.sites; }
+// Study sites of the research papers: one or more points per paper, matched by scripts/geo/match_study_sites.py.
+// The first is the paper's place; `sites` lists them all where there are several.
+const studyFile = path.join(root, 'lenses/study-sites.json');
+const studySites = existsSync(studyFile) ? JSON.parse(readFileSync(studyFile, 'utf8')).records : {};
+for (const r of records) {
+  const s = r.layer === 'Research literature' ? studySites[r.gid] : null;
+  if (!s?.length) continue;
+  r.place = s[0];
+  if (s.length > 1) r.sites = s;
+}
 
 records.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid));
 const archive = {

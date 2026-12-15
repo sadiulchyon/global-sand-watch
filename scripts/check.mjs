@@ -119,6 +119,20 @@ if (existsSync(placesPath)) {
       ok(r && hint.split(',').every(part => text.includes(plain(part.trim()))), `place hints: ${gid} names only places in its own text`);
     }
   }
+  if (existsSync(path.join(root, 'lenses/study-site-hints.json'))) {   // study sites read from each paper's own text: every name must be in it
+    const byGid = new Map(archive.records.map(r => [r.gid, r]));
+    const plain = s => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ');
+    for (const [id, sites] of Object.entries(JSON.parse(read('lenses/study-site-hints.json')).records)) {
+      const r = byGid.get(`literature:${id}`), text = r ? plain([r.location, r.titleEn || r.title, r.summary].join(' ')) : '';
+      // A site read from the abstract or full text must be named in its quoted sentence; a last part naming the country may come from the record.
+      const named = site => typeof site === 'string' ? site.split(',').every(part => text.includes(plain(part.trim()))) :
+        site.quote && site.from && ('lat' in site ? /°|degrees|-?\d+\.\d{3,}/.test(site.quote) && Math.abs(site.lat) <= 90 && Math.abs(site.lon) <= 180 :   // coordinates: the quote gives them
+        site.site.split(',').every((part, i, all) => plain(site.quote).includes(plain(part.trim())) || (i === all.length - 1 && r.countries.includes(part.trim()))));
+      ok(r && sites.every(named), `study sites: ${id} names only places in its own text or quoted sentences`);
+    }
+    const sites = archive.records.filter(r => r.sites);
+    ok(sites.every(r => r.layer === 'Research literature' && r.sites[0] === r.place || JSON.stringify(r.sites[0]) === JSON.stringify(r.place)), 'study sites: several points only on research papers, the first being the place');
+  }
 }
 ok(UNEP_FRONTS.length === 6 && UNEP_FRONTS.every((x, i) => x[0] === i + 1), 'six UNEP 2026 fronts in order');
 ok(UNEP.every((u, i) => u.n === i + 1 && u.label === UNEP_FRONTS[i][1] && u.quote), 'UNEP labels in the browser match the indexing rules');

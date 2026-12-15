@@ -22,3 +22,16 @@ node scripts/sync.mjs && node scripts/check.mjs
 The matcher prefers no point to a wrong one: a name found in more than one place is used only when the text also
 names its district, a record naming places more than 60 km apart gets no point, and a few geoBoundaries layers whose
 names do not match their shapes are skipped (`BAD_LAYERS`). Read a sample of the report before committing a new run.
+
+## Study sites of the research papers
+
+`lenses/study-sites.json` gives research papers (watches/literature) one or more points: the study sites each names.
+`lenses/study-site-hints.json` lists them, read paper by paper from the record's own location, title and summary
+(15 December 2026); every part of every site appears in that text. `match_study_sites.py` matches a town or admin unit
+with `match_places.place()`, and a lake, delta or bay named as such with Natural Earth 1:10m lakes, geography regions
+(deltas) and marine areas (public domain, github.com/nvkelso/natural-earth-vector). A paper that names only a river
+gets no point; the map draws the river line for it.
+
+```sh
+python3 -I scripts/geo/match_study_sites.py . GEO_FOLDER NE_FOLDER --report report.txt
+```

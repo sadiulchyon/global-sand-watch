@@ -77,18 +77,22 @@ export function tally(records, layer = '') {
   return {country, basin, rCountry, rBasin, noPlace};
 }
 
-// Reported places: records placed at the admin unit or town their location text names (lenses/places.json).
+// Reported places: records placed at the admin unit or town their location text names (lenses/places.json), and
+// research papers at the study sites they name (lenses/study-sites.json).
 // Records at the same point share one dot.
 export const siteKey = r => r.place ? `${r.place[0]},${r.place[1]}` : '';
 function sitesOf(records) {
   const sites = new Map();
   for (const r of records) {
     if (!r.place) continue;
-    const k = siteKey(r), s = sites.get(k) || {k, lat: r.place[0], lon: r.place[1], names: new Set(), levels: new Set(), n: 0};
-    s.names.add(r.place[3]);
-    s.levels.add(r.place[2]);
-    s.n++;
-    sites.set(k, s);
+    for (const p of r.sites || [r.place]) {   // a research paper can name several study sites
+      const k = `${p[0]},${p[1]}`, s = sites.get(k) || {k, lat: p[0], lon: p[1], names: new Set(), levels: new Set(), n: 0, studies: 0};
+      s.names.add(p[3]);
+      s.levels.add(p[2]);
+      s.n++;
+      if (r.layer === RESEARCH) s.studies++;
+      sites.set(k, s);
+    }
   }
   return [...sites.values()].sort((a, b) => b.n - a.n);
 }
@@ -206,7 +210,8 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       const {site, x, y, radius, visible} = dot;
       const name = [...site.names].join(' / '), level = [...site.levels].join(' / ');
       const nav = !visible ? ' aria-hidden="true"' : keys ? ` tabindex="${dot === focusDot ? 0 : -1}"` : '';
-      return `<circle class="site" cx="${x}" cy="${y}" r="${radius}" data-kind="site" data-id="${site.k}" data-name="${esc(name)}" data-level="${esc(level)}" data-n="${site.n}"${nav} role="button" aria-label="${esc(name)}, ${esc(level)}, ${fmt(site.n)} ${site.n === 1 ? 'record' : 'records'}"/>`;
+      const kind = site.studies === site.n ? ' study' : site.studies ? ' mixed' : '';   // research study sites read apart from press places
+      return `<circle class="site${kind}" cx="${x}" cy="${y}" r="${radius}" data-kind="site" data-id="${site.k}" data-name="${esc(name)}" data-level="${esc(level)}" data-n="${site.n}" data-r="${site.studies}"${nav} role="button" aria-label="${esc(name)}, ${esc(level)}, ${fmt(site.n)} ${site.n === 1 ? 'record' : 'records'}"/>`;
     }).join('')}</g>
     <g class="rings">${rings.map(o => `<g class="noplace" data-kind="noplace" data-id="${esc(o.name)}" data-name="${esc(o.name)}" data-n="${o.n}" data-r="0" transform="translate(${o.x.toFixed(1)} ${o.y.toFixed(1)})"${tab} role="button" aria-label="${esc(o.name)}: ${fmt(o.n)} records without a mapped place"><circle class="hit" r="${o.r.toFixed(2)}"/><circle class="ring" r="${o.r.toFixed(2)}"/>${zoomed ? `<text font-size="${(o.r * (o.n > 999 ? .58 : o.n > 99 ? .72 : o.n > 9 ? .9 : 1.05)).toFixed(2)}">${o.n}</text>` : ''}</g>`).join('')}</g>
     <g class="pins">${groups.map(g => {
@@ -235,7 +240,8 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
         kind === 'stack' ? `${esc(el.dataset.names)} · select to zoom in` :
         kind === 'country' && layer !== RESEARCH ? `${fmt(n)} ${recs}${!layer && r ? ` · ${fmt(r)} research` : ''}<br>${fmt(n - u)} with a mapped place · ${fmt(u)} without` :
         kind === 'basin' && n ? `Basin or region · ${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : recs}${!layer && r ? ` · ${fmt(r)} research` : ''}` :
-        el.dataset.kind === 'site' ? `${fmt(n)} ${recs} · ${esc(el.dataset.level)}<br>Approximate location` :
+        el.dataset.kind === 'site' ? (r === n ? `${fmt(n)} ${n === 1 ? 'study' : 'studies'} · ${esc(el.dataset.level)}<br>Approximate study site` :
+          `${fmt(n)} ${recs}${r ? ` · ${fmt(r)} research` : ''} · ${esc(el.dataset.level)}<br>Approximate location`) :
         el.dataset.kind === 'river' ? `${fmt(n)} ${n === 1 ? 'record names' : 'records name'} the river without a place. Select to see all records for this river.` : layer ? `${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : 'records'}` : `${fmt(n)} records${r ? ` · ${fmt(r)} research` : ''}`;
       tip.innerHTML = `<strong>${esc(label(el))}</strong>${what}`;
       const frame = tip.parentElement.getBoundingClientRect();
@@ -350,7 +356,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     } else zoomAt(factor);
     commit(true);
   }, stats: {
-    places: sites.length,
+    places: sites.length, studySites: sites.filter(s => s.studies && s.studies === s.n).length,
     noPlace: inLayer.filter(r => !r.place).length, basins: pins.length
   }};
 }

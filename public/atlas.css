@@ -81,6 +81,9 @@ body:has(.archive) .foot-mark { background-image: linear-gradient(180deg, #31534
 .cmap .site { fill: #ba4e20; fill-opacity: .87; stroke: #fffaf0; stroke-width: .75px; vector-effect: non-scaling-stroke; }
 .cmap[data-view="world"] .site { stroke-width: .42px; }
 .cmap .sites:has(.sel) .site:not(.sel) { opacity: .46; }
+/* Research study sites: hollow, so they read apart from press and official places (filled). */
+.cmap .site.study { fill: #fffaf0; fill-opacity: .9; stroke: #ba4e20; stroke-width: 1.6px; }
+.cmap[data-view="world"] .site.study { stroke-width: 1.1px; }
 .cmap .sites .site:is(:hover,:focus-visible,.sel) { fill: #912f0a; fill-opacity: 1; opacity: 1; stroke: #fffaf0; stroke-width: 1.5px; filter: drop-shadow(0 0 2px #192822); }
 .noplace text { font-family: var(--sans); font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
 .noplace .ring { fill: none; stroke: #674979; stroke-width: 1.65px; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; pointer-events: none; }
