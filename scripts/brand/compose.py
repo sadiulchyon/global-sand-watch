@@ -37,6 +37,10 @@ def letter(ch, kind, rng, font=INTER, height=520, coarse=1.0):
         body = f'<path d="{d}" fill="#cfae78"/>' + graded_clip(m, rng, clip)
     elif kind == 'solid':
         body = f'<path d="{d}" fill="#2b6f6a"/>'
+    elif kind == 'ink':
+        body = f'<path d="{d}" fill="#2f2520"/>'
+    elif kind == 'deep':
+        body = f'<path d="{d}" fill="#1f5652"/>'
     return m.shape[1], m.shape[0], defs, body
 
 def water_lines(shape, rng, spacing=26, amp=5, width=5):

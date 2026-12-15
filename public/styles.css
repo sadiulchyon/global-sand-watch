@@ -34,7 +34,7 @@ code { font-size: .9em; background: var(--panel-2); padding: .08em .4em; border-
   background: rgba(8, 26, 23, .55); border: 1px solid var(--line); backdrop-filter: saturate(1.5) blur(18px); -webkit-backdrop-filter: saturate(1.5) blur(18px); box-shadow: 0 20px 40px -24px rgba(0, 0, 0, .6); transition: background .4s; }
 .top.scrolled .top-in { background: rgba(8, 26, 23, .86); }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 600 16px/1 var(--display); letter-spacing: -.01em; white-space: nowrap; }
-.brand-mark { display: block; height: 18px; width: auto; flex: none; }
+.brand-mark { display: block; height: 20px; width: auto; flex: none; }
 .brand-icon { display: block; width: 30px; height: 30px; flex: none; margin-right: -2px; }
 .top nav { display: flex; gap: 6px; margin-left: auto; }
 .top nav a { text-decoration: none; font-size: 14.5px; color: var(--muted); padding: 8px 14px; border-radius: 999px; transition: color .2s, background .2s; }
