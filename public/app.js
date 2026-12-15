@@ -8,6 +8,7 @@ import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view'), dialog = $('#detail');
 const PAGE = 30;
+const ENVIRONMENTS = ['River', 'Estuary & delta', 'Coast & sea', 'Lake & wetland', 'Land pit', 'Not identified'], MATERIAL_KINDS = ['Sand', 'Gravel', 'Other or unspecified'];
 const STAGES = ['Drivers', 'Extent', 'Impacts', 'Management'], DOMAINS = ['Hydrogeomorphic', 'Ecological', 'Socio-economic'];
 
 // Watch records are compared by world region, and the research layer is its own group. The colours are a
@@ -345,6 +346,8 @@ const FACETS = {
   country: {label: 'Country', all: 'All countries', values: r => r.countries},
   region: {label: 'World region', all: 'All world regions', values: r => r.regions || [], order: WORLD_REGIONS},
   category: {label: 'Type', all: 'All types', values: r => [r.category]},
+  env: {label: 'Environment', all: 'All environments', values: r => r.environments || [], order: ENVIRONMENTS},
+  material: {label: 'Sand or gravel', all: 'All materials', values: r => r.materialKinds || [], order: MATERIAL_KINDS},
   watch: {label: 'Collection', all: 'All collections', values: r => [r.watch], name: v => state.watchById[v]?.name || v},
   theme: {label: 'Theme', all: 'All themes', values: r => r.themes},
   stage: {label: 'Stage', all: 'Any stage', values: r => r.stages || [], order: STAGES},
@@ -357,7 +360,7 @@ const FACETS = {
   river: {label: 'River', all: 'All rivers', values: r => r.rivers, limit: 150},
   review: {label: 'Review', all: 'Any review status', values: r => [r.review]}
 };
-const MAIN = ['basin', 'country', 'region', 'category'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+const MAIN = ['basin', 'country', 'region', 'category', 'env', 'material'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
 const LAYERS = [['', 'All'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']];
 let current = [];   // the records in view, for export
 
@@ -850,8 +853,10 @@ function detail(gid) {
     ['Countries', esc(r.countries.join(', '))],
     ['Location', esc(r.location)],
     ['Site type', esc(r.siteType || '')],
+    ['Environment', r.environments?.length ? `${esc(r.environments.join(', '))} <span class="how">(${r.siteType && !/^(mixed|not stated|multiple|unspecified)$/i.test(r.siteType) ? 'from site type' : 'indexed by rule'})</span>` : ''],
     ['Rivers', esc(r.rivers.join(', '))],
     ['Materials', esc(r.materials.join(', '))],
+    ['Sand or gravel', r.materialKinds?.length ? `${esc(r.materialKinds.join(', '))} <span class="how">(indexed by rule)</span>` : ''],
     ['Reported extraction', esc(r.reported?.amount || '')],
     ['Estimation method', esc(r.reported?.method || '')],
     ['Mined area', esc(r.reported?.area || '')],
