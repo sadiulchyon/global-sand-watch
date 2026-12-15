@@ -1,0 +1,277 @@
+{
+ "schemaVersion": 1,
+ "read": "2026-12-15",
+ "countries": 38,
+ "coverage": [
+  {
+   "id": "legal_basis",
+   "full": 31,
+   "part": 7,
+   "none": 0,
+   "notFound": 0
+  },
+  {
+   "id": "licensing",
+   "full": 26,
+   "part": 12,
+   "none": 0,
+   "notFound": 0
+  },
+  {
+   "id": "extraction_rules",
+   "full": 12,
+   "part": 26,
+   "none": 0,
+   "notFound": 0
+  },
+  {
+   "id": "assessment",
+   "full": 19,
+   "part": 18,
+   "none": 0,
+   "notFound": 1
+  },
+  {
+   "id": "monitoring",
+   "full": 6,
+   "part": 32,
+   "none": 0,
+   "notFound": 0
+  },
+  {
+   "id": "penalties",
+   "full": 35,
+   "part": 3,
+   "none": 0,
+   "notFound": 0
+  },
+  {
+   "id": "enforcement",
+   "full": 4,
+   "part": 34,
+   "none": 0,
+   "notFound": 0
+  },
+  {
+   "id": "trade_revenue",
+   "full": 7,
+   "part": 31,
+   "none": 0,
+   "notFound": 0
+  },
+  {
+   "id": "communities",
+   "full": 4,
+   "part": 34,
+   "none": 0,
+   "notFound": 0
+  },
+  {
+   "id": "alternatives",
+   "full": 8,
+   "part": 10,
+   "none": 0,
+   "notFound": 20
+  }
+ ],
+ "tools": [
+  {
+   "id": "prison",
+   "subject": "penalties",
+   "countries": [
+    "australia",
+    "bangladesh",
+    "brazil",
+    "cambodia",
+    "chile",
+    "france",
+    "gambia",
+    "germany",
+    "ghana",
+    "india",
+    "indonesia",
+    "kenya",
+    "malaysia",
+    "mexico",
+    "morocco",
+    "myanmar",
+    "netherlands",
+    "new-zealand",
+    "nigeria",
+    "pakistan",
+    "philippines",
+    "rwanda",
+    "senegal",
+    "singapore",
+    "south-africa",
+    "spain",
+    "sri-lanka",
+    "tanzania",
+    "thailand",
+    "uganda",
+    "united-kingdom",
+    "united-states",
+    "viet-nam"
+   ],
+   "example": {
+    "sid": "IND-P01",
+    "text": "India\u2019s mining act allows up to five years in prison for mining without a lease or permit."
+   }
+  },
+  {
+   "id": "assessment",
+   "subject": "assessment",
+   "countries": [
+    "australia",
+    "brazil",
+    "cambodia",
+    "cape-verde",
+    "chile",
+    "france",
+    "gambia",
+    "germany",
+    "ghana",
+    "india",
+    "indonesia",
+    "italy",
+    "kenya",
+    "laos",
+    "malaysia",
+    "mexico",
+    "morocco",
+    "myanmar",
+    "nepal",
+    "netherlands",
+    "new-zealand",
+    "nigeria",
+    "pakistan",
+    "philippines",
+    "rwanda",
+    "senegal",
+    "south-africa",
+    "spain",
+    "sri-lanka",
+    "tanzania",
+    "uganda",
+    "united-kingdom",
+    "united-states",
+    "viet-nam"
+   ],
+   "example": {
+    "sid": "MYS-P03",
+    "text": "Malaysia requires an assessment for sand mining of 20 hectares or more, on land, in rivers or near the shore."
+   }
+  },
+  {
+   "id": "seizure",
+   "subject": "penalties",
+   "countries": [
+    "bangladesh",
+    "brazil",
+    "cambodia",
+    "cape-verde",
+    "china",
+    "gambia",
+    "germany",
+    "ghana",
+    "india",
+    "indonesia",
+    "kenya",
+    "laos",
+    "malaysia",
+    "morocco",
+    "nigeria",
+    "pakistan",
+    "philippines",
+    "senegal",
+    "sri-lanka",
+    "tanzania",
+    "thailand",
+    "uganda",
+    "viet-nam"
+   ],
+   "example": {
+    "sid": "BGD-P01",
+    "text": "In Bangladesh, dredgers and vehicles used in the offence are forfeited to the government."
+   }
+  },
+  {
+   "id": "substitutes",
+   "subject": "alternatives",
+   "countries": [
+    "cape-verde",
+    "chile",
+    "china",
+    "france",
+    "germany",
+    "india",
+    "italy",
+    "mexico",
+    "netherlands",
+    "singapore",
+    "spain",
+    "sri-lanka",
+    "united-kingdom",
+    "viet-nam"
+   ],
+   "example": {
+    "sid": "VNM-P05",
+    "text": "Viet Nam aims to replace at least 40% of natural construction sand with crushed and recycled sand."
+   }
+  },
+  {
+   "id": "export",
+   "subject": "trade_revenue",
+   "countries": [
+    "bangladesh",
+    "cambodia",
+    "china",
+    "indonesia",
+    "laos",
+    "malaysia",
+    "myanmar",
+    "sri-lanka",
+    "thailand",
+    "viet-nam"
+   ],
+   "example": {
+    "sid": "THA-P07",
+    "text": "Thailand prohibits the export of sand."
+   }
+  },
+  {
+   "id": "tracking",
+   "subject": "monitoring",
+   "countries": [
+    "bangladesh",
+    "cape-verde",
+    "chile",
+    "france",
+    "india",
+    "malaysia",
+    "morocco",
+    "united-kingdom",
+    "viet-nam"
+   ],
+   "example": {
+    "sid": "CPV-P01",
+    "text": "Cabo Verde requires a continuous position-monitoring system on dredging vessels."
+   }
+  },
+  {
+   "id": "replenishment",
+   "subject": "assessment",
+   "countries": [
+    "china",
+    "india",
+    "malaysia",
+    "sri-lanka",
+    "viet-nam"
+   ],
+   "example": {
+    "sid": "IND-P03",
+    "text": "India\u2019s guidelines call for regular replenishment studies to keep deposition and extraction in balance."
+   }
+  }
+ ]
+}

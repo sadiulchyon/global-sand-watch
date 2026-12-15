@@ -18,7 +18,14 @@
    "status": "Amended",
    "url": "https://www.dwir.gov.mm/images/dwir-data/laws_english.pdf",
    "language": "English",
-   "recordId": "myanmar:MMR-008"
+   "recordId": "myanmar:MMR-008",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "extraction_rules",
+    "penalties",
+    "enforcement"
+   ]
   },
   {
    "sid": "MMR-P02",
@@ -33,7 +40,13 @@
    "dateQuote": "(11 July, 2017)",
    "status": "In force",
    "url": "https://faolex.fao.org/docs/pdf/mya227407.pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "penalties",
+    "trade_revenue"
+   ]
   },
   {
    "sid": "MMR-P03",
@@ -48,7 +61,14 @@
    "dateQuote": "(24 December, 2015)",
    "status": "In force",
    "url": "https://faolex.fao.org/docs/pdf/mya201115.pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "penalties",
+    "trade_revenue",
+    "communities"
+   ]
   },
   {
    "sid": "MMR-P04",
@@ -63,7 +83,14 @@
    "dateQuote": "(29 December, 2015)",
    "status": "In force",
    "url": "https://leap.unep.org/sites/default/files/legislation/MMR/Environmental%2520Impa.pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "legal_basis",
+    "assessment",
+    "monitoring",
+    "enforcement",
+    "communities"
+   ]
   },
   {
    "sid": "MMR-P05",
@@ -77,7 +104,10 @@
    "dateQuote": "dated 8 th July 2020",
    "status": "Unknown",
    "url": "https://myanmartradeportal.gov.mm/legal/304",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "trade_revenue"
+   ]
   },
   {
    "sid": "MMR-P06",
@@ -88,7 +118,10 @@
    "jurisdiction": "National",
    "status": "Unknown",
    "url": "https://myanmartradeportal.gov.mm/uploads/legals/2022/3/Notification%20(51-2020).pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "trade_revenue"
+   ]
   }
  ]
 }

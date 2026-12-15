@@ -1,9 +1,11 @@
 import {esc, fmt, href} from './util.js';
 import {dateLabel, safeUrl} from './core.js';
-import {criteria, distinct, comparisonRows, countrySelection, documentDate, indexPolicies, searchPolicies} from './policy-data.js';
+import {policySummary} from './policy-summary.js';
+import {criteria, distinct, subjects, subjectLabel, comparisonRows, countrySelection, documentDate, indexPolicies, searchPolicies} from './policy-data.js';
 
 const icon = path => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`;
 const compareIcon = icon('M3 4h7v16H3zM14 4h7v16h-7zM6 8h1m10 0h1');
+const overviewIcon = icon('M4 20V10M10 20V4M16 20v-7M22 20H2');
 const libraryIcon = icon('M3 4h4v16H3zM10 4h3v16h-3zM16 5l3-1 3 15-3 1z');
 const linkIcon = icon('M10 14l4-4m-5 1-2 2a3.5 3.5 0 0 0 5 5l2-2m-4-8 2-2a3.5 3.5 0 0 1 5 5l-2 2');
 // The country comparison is hidden for now (owner, 14 December 2026); set to true to bring it back.
@@ -19,7 +21,8 @@ function metadata(d, state, compare=false) {
   const record = state.byGid.get(d.recordId);
   const facts = fact('Issuer',d.issuer) + fact('Jurisdiction',d.jurisdiction) +
     fact('Date',documentDate(d)) + fact('Date refers to',d.dateKind) +
-    fact('Status',status(d)) + fact('Language',d.language) + fact('Number',d.number);
+    fact('Status',status(d)) + fact('Language',d.language) + fact('Number',d.number) +
+    fact('Subjects',(d.subjects||[]).map(k=>subjectLabel[k]).join(', '));
   return `<dl class="po-facts">${facts}</dl>
     ${compare && d.host?`<p class="po-host">${esc(d.host)}</p>`:''}
     ${record?`<button type="button" class="link" data-gid="${esc(record.gid)}">View archive record ↗</button>`:''}`;
@@ -147,6 +150,7 @@ function library(root,state,params) {
   const menus = {
     country:[['','All countries'],...countries.map(c=>[c.id,c.country])],
     type:facet('All types',index.map(r=>r.doc.docType)),
+    subject:[['','All subjects'],...subjects],
     status:facet('All statuses',index.map(r=>status(r.doc))),
     language:facet('All languages',index.map(r=>r.doc.language))
   };
@@ -205,22 +209,25 @@ function library(root,state,params) {
 export function showPolicies(area,state,params,anchor,toast) {
   const {countries,updated}=state.policy;
   const total=countries.reduce((n,c)=>n+c.documents.length,0);
-  // Old links to individual country, type or keyword searches still open the library.
-  const browse=!SHOW_COMPARE||anchor==='library'||(!anchor && ['country','q','type','language','status'].some(k=>k in params));
+  // Old links to individual country, type or keyword searches still open the library; a bare address opens the overview.
+  const searched=['country','q','type','subject','language','status'].some(k=>k in params);
+  const mode=anchor==='overview'||(!anchor&&!searched)?'overview':(!SHOW_COMPARE||anchor==='library'||searched)?'library':'compare';
   const compareHref=state.policyComparison || to('compare');
   const libraryHref=state.policyLibrary || to('library');
+  const current=m=>mode===m?' aria-current="page"':'';
   area.innerHTML=`<header class="page-head"><div><p class="eyebrow">Policies</p><h1>Sand extraction policies</h1></div>
     <div class="in-stamp"><strong>${fmt(total)} documents · ${countries.length} countries</strong><span>Updated ${dateLabel({date:updated})}</span></div></header>
     <nav class="po-nav" aria-label="Policies sections">
-      ${SHOW_COMPARE?`<a href="${esc(compareHref)}"${browse?'':' aria-current="page"'}>${compareIcon} Compare countries</a>`:''}
-      <a href="${esc(libraryHref)}"${browse?' aria-current="page"':''}>${libraryIcon} Document library</a>
+      <a href="${esc(to('overview'))}"${current('overview')}>${overviewIcon} Overview</a>
+      ${SHOW_COMPARE?`<a href="${esc(compareHref)}"${current('compare')}>${compareIcon} Compare countries</a>`:''}
+      <a href="${esc(libraryHref)}"${current('library')}>${libraryIcon} Document library</a>
       <button type="button" data-copy>${linkIcon} Copy link</button>
     </nav>
     <div class="po-content"></div>`;
   const root=area.querySelector('.po-content');
-  if(browse)library(root,state,params); else comparison(root,state,params);
+  if(mode==='overview')policySummary(root,countries,state.policy.insights); else if(mode==='library')library(root,state,params); else comparison(root,state,params);
   area.querySelector('[data-copy]').onclick=async()=>{
-    const url=location.origin+location.pathname+location.search+(browse?state.policyLibrary:state.policyComparison);
+    const url=location.origin+location.pathname+location.search+({overview:to('overview'),library:state.policyLibrary,compare:state.policyComparison}[mode]);
     try {await navigator.clipboard.writeText(url);toast('Link copied');} catch {toast(url);}
   };
 }

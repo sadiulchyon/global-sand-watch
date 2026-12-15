@@ -13,7 +13,13 @@
    "jurisdiction": "National",
    "status": "In force",
    "url": "https://aida.ineris.fr/reglementation/livre-v-prevention-pollutions-risques-nuisances-partie-legislative",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "communities",
+    "alternatives"
+   ]
   },
   {
    "sid": "FRA-P02",
@@ -24,7 +30,12 @@
    "jurisdiction": "National",
    "status": "In force",
    "url": "https://aida.ineris.fr/reglementation/livre-i-dispositions-communes-partie-legislative",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "monitoring",
+    "penalties",
+    "communities"
+   ]
   },
   {
    "sid": "FRA-P03",
@@ -35,7 +46,10 @@
    "jurisdiction": "National",
    "status": "In force",
    "url": "https://aida.ineris.fr/reglementation/livre-i-dispositions-communes-partie-reglementaire",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "assessment"
+   ]
   },
   {
    "sid": "FRA-P04",
@@ -46,7 +60,12 @@
    "jurisdiction": "National",
    "status": "In force",
    "url": "https://aida.ineris.fr/reglementation/livre-v-prevention-pollutions-risques-nuisances-titre-i-installations-classees",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "assessment",
+    "communities",
+    "alternatives"
+   ]
   },
   {
    "sid": "FRA-P06",
@@ -58,7 +77,11 @@
    "jurisdiction": "National",
    "status": "In force",
    "url": "https://aida.ineris.fr/reglementation/2510-exploitation-carriere-autre-extraction-materiaux",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "legal_basis",
+    "trade_revenue"
+   ]
   },
   {
    "sid": "FRA-P07",
@@ -73,7 +96,14 @@
    "dateQuote": "JO n° 246 du 22 octobre 1994",
    "status": "Amended",
    "url": "https://aida.ineris.fr/reglementation/arrete-220994-relatif-exploitations-carrieres",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "licensing",
+    "extraction_rules",
+    "assessment",
+    "monitoring",
+    "communities"
+   ]
   },
   {
    "sid": "FRA-P08",
@@ -88,7 +118,10 @@
    "dateQuote": "JO n° 204 du 1er septembre 2017",
    "status": "In force",
    "url": "https://aida.ineris.fr/reglementation/arrete-070717-portant-dematerialisation-lenquete-annuelle-lactivite-exploitations",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "monitoring"
+   ]
   },
   {
    "sid": "FRA-P09",
@@ -103,7 +136,16 @@
    "dateQuote": "JO n° 199 du 28 août 2025",
    "status": "In force",
    "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2025-854-270825-relatif-a-recherche-a-lexploitation-granulats-marins",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "extraction_rules",
+    "assessment",
+    "monitoring",
+    "trade_revenue",
+    "communities"
+   ]
   },
   {
    "sid": "FRA-P10",
@@ -114,7 +156,12 @@
    "jurisdiction": "North Atlantic-Western Channel façade (Brittany, Pays de la Loire)",
    "status": "In force",
    "url": "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/IMG/pdf/annexe_9_202511_vpost_consultations_vdef_cle7c63f3.pdf",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "extraction_rules",
+    "monitoring",
+    "alternatives"
+   ]
   },
   {
    "sid": "FRA-P11",
@@ -128,7 +175,11 @@
    "dateQuote": "Publié le 24 novembre 2016",
    "status": "Unknown",
    "url": "https://www.ecologie.gouv.fr/politiques-publiques/carrieres",
-   "language": "French"
+   "language": "French",
+   "subjects": [
+    "legal_basis",
+    "alternatives"
+   ]
   },
   {
    "sid": "FRA-P12",
@@ -143,7 +194,12 @@
    "status": "Unknown",
    "url": "https://www.centre-val-de-loire.developpement-durable.gouv.fr/IMG/pdf/presentation_orm_2025.pdf",
    "language": "French",
-   "recordId": "france:FRA-008"
+   "recordId": "france:FRA-008",
+   "subjects": [
+    "extraction_rules",
+    "monitoring",
+    "enforcement"
+   ]
   },
   {
    "sid": "FRA-P13",
@@ -159,7 +215,10 @@
    "status": "Unknown",
    "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE97036.pdf",
    "language": "French",
-   "recordId": "france:FRA-004"
+   "recordId": "france:FRA-004",
+   "subjects": [
+    "enforcement"
+   ]
   }
  ]
 }

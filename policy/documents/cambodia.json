@@ -17,7 +17,17 @@
    "dateQuote": "Enacted July 13, 2001",
    "status": "Amended",
    "url": "https://faolex.fao.org/docs/pdf/cam69140.pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "extraction_rules",
+    "assessment",
+    "monitoring",
+    "penalties",
+    "trade_revenue",
+    "communities"
+   ]
   },
   {
    "sid": "KHM-P02",
@@ -30,7 +40,11 @@
    "dateQuote": "this day of 29 June 2007",
    "status": "In force",
    "url": "https://faolex.fao.org/docs/pdf/cam75723.pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "legal_basis",
+    "penalties"
+   ]
   },
   {
    "sid": "KHM-P03",
@@ -44,7 +58,14 @@
    "dateQuote": "as adopted by the National Assembly on 30 May 2023",
    "status": "In force",
    "url": "https://moe.gov.kh/wp-content/uploads/2024/07/Code-on-Environment-and-Natural-Resources.pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "legal_basis",
+    "extraction_rules",
+    "assessment",
+    "penalties",
+    "communities"
+   ]
   },
   {
    "sid": "KHM-P04",
@@ -55,7 +76,10 @@
    "jurisdiction": "National",
    "status": "Amended",
    "url": "https://lpr.adb.org/sites/default/files/resource/%5Bnid%5D/inter-ministerial-prakas-191-on-eia-for-mining.pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "assessment"
+   ]
   },
   {
    "sid": "KHM-P05",
@@ -65,7 +89,13 @@
    "jurisdiction": "National",
    "status": "In force",
    "url": "https://mme.gov.kh/strategic-sectors/mining/permits-and-licenses/open-pits-and-quarry-mining-license",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "licensing",
+    "assessment",
+    "trade_revenue",
+    "communities"
+   ]
   },
   {
    "sid": "KHM-P06",
@@ -76,7 +106,12 @@
    "status": "In force",
    "url": "https://mme.gov.kh/strategic-sectors/mining/permits-and-licenses/administrative-services",
    "language": "English",
-   "recordId": "mekong:MSW-1958"
+   "recordId": "mekong:MSW-1958",
+   "subjects": [
+    "monitoring",
+    "enforcement",
+    "trade_revenue"
+   ]
   },
   {
    "sid": "KHM-P07",
@@ -89,7 +124,13 @@
    "dateQuote": "May, 2018",
    "status": "In force",
    "url": "https://data.opendevelopmentcambodia.net/dataset/0cf87204-51df-453f-a1e7-38ce52acfd28/resource/97a2a6fc-40e9-4e71-959b-f6ab45eeff4e/download/mme_national_mineral_policy-en.pdf",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "licensing",
+    "enforcement",
+    "trade_revenue",
+    "communities"
+   ]
   },
   {
    "sid": "KHM-P08",
@@ -103,7 +144,10 @@
    "dateQuote": "10 Jul 2017",
    "status": "Unknown",
    "url": "https://mme.gov.kh/strategic-sectors/mining/recent-mining-legislation-and-regulations/page/4",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "trade_revenue"
+   ]
   },
   {
    "sid": "KHM-P09",
@@ -116,7 +160,10 @@
    "dateQuote": "23 Nov 2015",
    "status": "Unknown",
    "url": "https://mme.gov.kh/strategic-sectors/mining/recent-mining-legislation-and-regulations/page/4",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "monitoring"
+   ]
   },
   {
    "sid": "KHM-P10",
@@ -130,7 +177,10 @@
    "dateQuote": "29 Apr 2020",
    "status": "Unknown",
    "url": "https://mme.gov.kh/strategic-sectors/mining/recent-mining-legislation-and-regulations/page/3",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "monitoring"
+   ]
   },
   {
    "sid": "KHM-P11",
@@ -141,7 +191,10 @@
    "jurisdiction": "National",
    "status": "Unknown",
    "url": "https://mme.gov.kh/strategic-sectors/mining/recent-mining-legislation-and-regulations/page/3",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "penalties"
+   ]
   },
   {
    "sid": "KHM-P12",
@@ -157,7 +210,10 @@
    "status": "Unknown",
    "url": "https://library.ncdd.gov.kh/detail/3168?lang=km",
    "language": "Khmer",
-   "recordId": "mekong:MSW-1606"
+   "recordId": "mekong:MSW-1606",
+   "subjects": [
+    "trade_revenue"
+   ]
   },
   {
    "sid": "KHM-P13",
@@ -167,7 +223,10 @@
    "jurisdiction": "National",
    "status": "In force",
    "url": "https://mme.gov.kh/strategic-sectors/mining/permits-and-licenses/artisanal-mining-license",
-   "language": "English"
+   "language": "English",
+   "subjects": [
+    "licensing"
+   ]
   }
  ]
 }

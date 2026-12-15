@@ -18,6 +18,14 @@ const topics = [
   ['rivers','Rivers & water',/\b(?:rivers?|streams?|water\w*|flood\w*)\b/i],
   ['coasts','Coasts & seas',/\b(?:coast\w*|marine|seas?|beach\w*|ocean\w*|shore\w*|seabed)\b/i]
 ];
+// Subjects a document was read for: each is backed by a provision quoted from it when the collection was read.
+export const subjects = [
+  ['legal_basis','Legal basis'], ['licensing','Licensing'], ['extraction_rules','Extraction rules'],
+  ['assessment','Environmental assessment'], ['monitoring','Monitoring'], ['penalties','Penalties'],
+  ['enforcement','Enforcement'], ['trade_revenue','Trade and revenue'], ['communities','Communities'],
+  ['alternatives','Alternatives and recycling']
+];
+export const subjectLabel = Object.fromEntries(subjects);
 export const criteria = [
   ['type','Document type'], ['topic','Topic in title'], ['area','Jurisdiction'], ['status','Recorded status'], ['custom','Specific documents']
 ];
@@ -65,5 +73,6 @@ export function searchPolicies(index, filters) {
     (!filters.type || doc.docType===filters.type) &&
     (!filters.status || (doc.status || 'Unknown')===filters.status) &&
     (!filters.language || doc.language===filters.language) &&
+    (!filters.subject || (doc.subjects||[]).includes(filters.subject)) &&
     terms.every(t=>text.includes(t)));
 }
