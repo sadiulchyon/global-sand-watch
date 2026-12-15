@@ -7,6 +7,7 @@ import {readFileSync, existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {adapt, riverFacet, themesFor, lensesFor, listsFor, environmentsFor, materialKindsFor, ENVIRONMENTS, MATERIAL_KINDS, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS, IMPACTS} from './adapters.mjs';
+import {normalize as normalizeFigure, SCALES} from '../public/extraction.js';
 import {UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -112,6 +113,32 @@ const benefitLens = JSON.parse(read('lenses/benefits.json'));
 const benefitNames = benefitLens.categories.map(c => c.name);
 for (const [gid, kinds] of Object.entries(benefitLens.records)) ok(archive.records.some(r => r.gid === gid) && kinds.length && kinds.every(k => benefitNames.includes(k)), `benefits: ${gid} exists and uses known kinds`);
 ok(archive.records.filter(r => r.benefits.length).length >= Object.keys(benefitLens.records).length && archive.benefits?.categories?.length === benefitNames.length, 'benefits merged into the archive');
+if (existsSync(path.join(root, 'lenses/extraction-figures.json'))) {   // extraction figures read from each record's own amount field
+  const lens = JSON.parse(read('lenses/extraction-figures.json'));
+  const byGid = new Map(archive.records.map(r => [r.gid, r]));
+  const scales = SCALES.map(([s]) => s), kinds = ['rate', 'total', 'day', 'month', 'single'], units = ['m3', 't', 'ton', 'ft3'];
+  const acts = ['dredging', 'licensed', 'illegal', 'export', 'demand', 'production'];
+  const num = v => Array.isArray(v) ? v.length === 2 && v.every(x => x > 0) && v[0] <= v[1] : v > 0;
+  for (const f of [...lens.figures, ...lens.excluded]) {
+    const r = byGid.get(`literature:${f.id}`);
+    ok(r && f.text && r.reported?.amount?.includes(f.text), `extraction figures: ${f.id} "${f.text}" is in the record's amount field`);
+  }
+  for (const f of lens.figures) ok(scales.includes(f.scale) && kinds.includes(f.kind) && units.includes(f.unit) && num(f.v) && (!f.t || num(f.t)) &&
+    (!f.act || acts.includes(f.act)) && (!f.trend || f.trend in lens.trends) && (!f.years || f.years[0] <= (f.years[1] ?? 9999)) && f.place,
+    `extraction figures: ${f.id} "${f.text}" is well formed`);
+  const withAmount = archive.records.filter(r => r.layer === 'Research literature' && r.reported?.amount);
+  const seen = new Set([...lens.figures, ...lens.excluded].map(f => `literature:${f.id}`));
+  ok(withAmount.every(r => seen.has(r.gid)), 'extraction figures: every research record with an amount has been read');
+  ok(archive.records.filter(r => r.figures).length === new Set(lens.figures.map(f => f.id)).size, 'extraction figures merged into the archive');
+  // Arithmetic: a yearly rate, a period average over inclusive years, a stated density, a stated tonnage, a per-day total.
+  const n = f => normalizeFigure({place: 'x', scale: 'river', ...f});
+  ok(n({kind: 'rate', v: 31e6, unit: 'm3', rho: 1.6}).t[0] === 31e6 * 1.6 && !n({kind: 'rate', v: 31e6, unit: 'm3', rho: 1.6}).assumed, 'extraction: stated density');
+  ok(n({kind: 'rate', v: 10, unit: 'm3'}).assumed && n({kind: 'rate', v: 10, unit: 'm3'}).t[0] === 16, 'extraction: declared density flagged');
+  ok(Math.abs(n({kind: 'total', v: 756.3e6, unit: 't', years: [2004, 2020]}).t[0] - 44.49e6) < .01e6, 'extraction: period average uses inclusive years (LIT-0055: 756.3 Mt, 44.5 Mt/yr)');
+  ok(n({kind: 'total', v: 200e6, unit: 'm3', years: [1998, 2008], over: {years: 10}}).t[0] === 32e6, 'extraction: a stated duration wins');
+  ok(n({kind: 'rate', v: 9e6, unit: 'm3', t: 17e6}).t[0] === 17e6 && n({kind: 'total', v: 110, unit: 't', over: {days: 11}}).per === 'day', 'extraction: stated tonnage and per-day totals');
+  ok(n({kind: 'single', v: 5, unit: 't'}).per === null && n({kind: 'total', v: 5, unit: 't', years: [2000, null]}).per === null, 'extraction: no period, no rate');
+}
 const placesPath = path.join(root, 'lenses/places.json');
 if (existsSync(placesPath)) {
   const placed = JSON.parse(read('lenses/places.json')).records;
