@@ -17,3 +17,12 @@ Each file: `{schemaVersion, country, watch, updated, documents: [...], retiredId
 | `note`, `recordId` | Notes on the copy used; the archive record for the same document. |
 
 Every address was opened, its robots.txt allowed `Claude-User`, and its date and quoted passages were re-checked by the page checker when it was collected.
+
+## Key insights (`policy/insights.json`)
+
+Counts from the private comparison of provisions, shown at the top of the Policies overview (owner, 15 December 2026). It is written by `tools/policy/insights.py` in the private analysis files, never by hand, and merged into `public/data/policy.json` by `scripts/build-policy.mjs`, which checks it against the documents.
+
+- `coverage`: for each of the ten subjects, the number of countries whose documents answer the question in full (`full`), in part (`part`) or not at all (`notFound`; `none` is for texts that confirm there is no rule). Per-country ratings stay private.
+- `tools`: for each of seven kinds of provision (prison terms, environmental assessment, seizure of equipment, substitutes and recycling, limits on sand exports, electronic tracking, replenishment or sand budget study), the countries in whose documents one was read. The lists were read by hand; re-read them when countries or documents are added.
+
+Labels and sentences are in `public/policy-summary.js`; every number on the page is computed from this file.

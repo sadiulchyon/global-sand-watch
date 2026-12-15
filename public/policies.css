@@ -253,6 +253,23 @@
 .ps-trio { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 28px; }
 .ps-small .ps-bars li > :is(a,span) { grid-template-columns: minmax(80px,1.3fr) minmax(0,1fr) 3ch; }
 .ps-small .ps-bar i { background: var(--sandbar); }
+/* Key insights: how far the documents answer each question, and which tools the rules contain. */
+.ps-part-h { font: 600 11px/1.4 var(--sans); color: var(--accent); text-transform: uppercase; letter-spacing: .12em; margin: 26px 0 10px; }
+.ps-full { --c: var(--river); } .ps-part { --c: color-mix(in srgb, var(--river) 38%, var(--paper)); }
+.ps-gap { --c: transparent; }
+.ps-key i.ps-gap, .ps-bar i.ps-gap { background: repeating-linear-gradient(135deg, color-mix(in srgb,var(--ink) 38%,transparent) 0 1.5px, transparent 1.5px 5px); }
+.ps-key i.ps-gap { outline: 1px solid var(--rule); }
+.ps-cover li > a, .ps-tools .ps-row { grid-template-columns: minmax(200px,360px) minmax(0,1fr) 3ch; padding-block: 7px; }
+.ps-tools .ps-row { display: grid; align-items: center; gap: 12px; padding-inline: 6px; font-size: 13px; }
+:is(.ps-cover,.ps-tools) .ps-name > span { display: grid; gap: 2px; font-weight: 500; }
+:is(.ps-cover,.ps-tools) .ps-name small { font-size: 12px; font-weight: 400; color: var(--copy); line-height: 1.4; }
+:is(.ps-cover,.ps-tools) .ps-bar { height: 16px; }
+.ps-tools li + li { border-top: 1px solid var(--line); }
+.ps-tools details { padding: 0 6px 8px; font-size: 12.5px; }
+.ps-tools summary { cursor: pointer; color: var(--river); width: fit-content; padding: 2px 0; }
+.ps-tools details p { display: flex; flex-wrap: wrap; gap: 5px 6px; margin: 8px 0 4px; }
+.ps-tools details a { padding: 3px 9px; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink); }
+.ps-tools details a:hover { color: var(--river); border-color: var(--river); text-decoration: none !important; }
 @media (max-width: 1000px) { .ps-glance { grid-template-columns: repeat(3, minmax(0,1fr)); } .ps-trio { grid-template-columns: 1fr; } }
 @media (max-width: 620px) {
   .ps-glance { grid-template-columns: repeat(2, minmax(0,1fr)); }
@@ -260,4 +277,7 @@
   .ps-name small { display: none; }
   .ps-columns { gap: 3px; } .ps-columns small { font-size: 10px; writing-mode: vertical-rl; transform: rotate(180deg); }
   .ps-types .ps-wide { display: none; }
+  .ps-cover li > a, .ps-tools .ps-row { grid-template-columns: minmax(0,1fr) 3ch; }
+  :is(.ps-cover,.ps-tools) .ps-name { grid-column: 1 / -1; }
+  :is(.ps-cover,.ps-tools) .ps-name small { display: block; }
 }
