@@ -29,9 +29,10 @@ names do not match their shapes are skipped (`BAD_LAYERS`). Read a sample of the
 `lenses/study-site-hints.json` lists them, read paper by paper from the record's own location, title and summary
 (15 December 2026); every part of every site appears in that text. `match_study_sites.py` matches a town or admin unit
 with `match_places.place()`, and a lake, delta or bay named as such with Natural Earth 1:10m lakes, geography regions
-(deltas) and marine areas (public domain, github.com/nvkelso/natural-earth-vector). A paper that names only a river
-gets no point; the map draws the river line for it.
+(deltas) and marine areas (public domain, github.com/nvkelso/natural-earth-vector). A paper that names only whole rivers
+gets a point near the middle of each river's Natural Earth line inside its country (level "river, approx. centre"),
+except for estuaries, deltas, coasts, tributaries and rivers whose name is shared by two rivers in the country.
 
 ```sh
-python3 -I scripts/geo/match_study_sites.py . GEO_FOLDER NE_FOLDER --report report.txt
+python3 -I scripts/geo/match_study_sites.py . GEO_FOLDER NE_FOLDER --report report.txt   # NE_FOLDER also needs ne_10m_admin_0_countries and the river layers
 ```
