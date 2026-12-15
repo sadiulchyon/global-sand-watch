@@ -41,7 +41,7 @@ Every record in `public/data/archive.json` has this shape. Every collection (cou
 | `place` | [lat, lon, level, name] | Set by the aggregator from `lenses/places.json` (watch records only): the admin unit or town the location text names (or, failing that, the place in `lenses/place-hints.json` read from the record's title and summary), matched by `scripts/geo/match_places.py`. Approximate; absent when no place could be matched safely. |
 | `impacts` | string[] | Set by the aggregator: reported impacts (erosion, bridges and roads, flooding, water, farmland and homes, fish and wildlife, deaths and injuries) matched by keyword rules over topics and titles. |
 | `environments` | string[] | Set by the aggregator: River, Estuary & delta, Coast & sea, Lake & wetland, Land pit, or Not identified. From `siteType` where it names one; otherwise keyword rules over title, topics, location, rivers and materials (a named river counts as River), then the summary. A record can have several. |
-| `materialKinds` | string[] | Set by the aggregator: Sand, Gravel (grains over 2 mm, so pebbles, cobbles, shingle and boulders count), or Other or unspecified (aggregates, stone, soil). From `materials`, title and topics. |
+| `materialKinds` | string[] | Set by the aggregator: Sand, Gravel (grains over 2 mm, so pebbles, cobbles, shingle and boulders count), or Other or unspecified (aggregates, stone, soil). From the record's own title, summary and topics only (not `materials`). |
 | `unep` | number[] | Set by the aggregator: the six fronts for action (1–6) of UNEP's 2026 *Sand and Sustainability* report, matched by keyword rules. |
 
 Research-literature records (`watches/literature/archive.json`) also carry:

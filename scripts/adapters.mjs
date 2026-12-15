@@ -143,13 +143,15 @@ export function environmentsFor(record) {
 
 // Gravel in the sedimentologist's sense: grains coarser than 2 mm, so pebbles, cobbles, shingle and boulders count.
 // Aggregates, "riverbed material", stone and soil name neither and fall under "Other or unspecified".
+// Only the record's own words count (title, summary, topics), not the materials list filled in at collection, which
+// sometimes holds a guess (owner, 15 December 2026).
 export const MATERIAL_KINDS = ['Sand', 'Gravel', 'Other or unspecified'];
 const MATERIAL_RULES = [
   ['Sand', /\bsands?\b|sand-|sable|\barenas?\b|\bareia|sabbia|\bcát\b|\bbalu\b|morang|maurang|jable|\bpasir\b/i],
   ['Gravel', /gravel|pebble|shingle|cobble|boulder|bajri|ballast|ripio|seixo|canto rodado|\bgrava\b|ghiaia|\bkies\b|\bgrit\b|river ?stones?|burgau|\bsỏi\b|\bkerikil\b/i]
 ];
 export function materialKindsFor(record) {
-  const corpus = [record.materials, record.titleEn || record.title, record.topics].flat().filter(Boolean).join(' | ');
+  const corpus = [record.title, record.titleEn, record.summary, record.topics].flat().filter(Boolean).join(' | ');
   const found = MATERIAL_RULES.filter(([, re]) => re.test(corpus)).map(([name]) => name);
   return found.length ? found : ['Other or unspecified'];
 }

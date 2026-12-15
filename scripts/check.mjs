@@ -106,7 +106,7 @@ ok(environmentsFor({siteType: 'estuary'}).join() === 'Estuary & delta' && enviro
 ok(environmentsFor({siteType: 'mixed', title: 'Illegal miners on notice', location: 'Kisumu', rivers: ['Lake Victoria shore'], topics: []}).join() === 'Lake & wetland', 'a lake shore is not the coast');
 ok(environmentsFor({title: 'Police refer extraction to prosecutor', location: 'Zvornik', rivers: ['Drina'], topics: []}).join() === 'River', 'a named river places a record on a river');
 ok(environmentsFor({title: 'Sand mined at Homa Bay', location: 'Homa Bay County', rivers: [], topics: []}).join() === 'Not identified' && environmentsFor({title: 'Sand dredged off Ivory Coast city', rivers: [], topics: []}).join() === 'Not identified', 'Homa Bay and Ivory Coast are not coasts');
-ok(materialKindsFor({materials: ['Sand and gravel mix']}).join() === 'Sand,Gravel' && materialKindsFor({materials: ['Boulders']}).join() === 'Gravel' && materialKindsFor({materials: ['Aggregates']}).join() === 'Other or unspecified', 'sand and gravel indexed');
+ok(materialKindsFor({title: 'Sand and gravel mix seized'}).join() === 'Sand,Gravel' && materialKindsFor({summary: 'Boulders lifted from the riverbed'}).join() === 'Gravel' && materialKindsFor({title: 'Aggregates hauled', materials: ['Gravel']}).join() === 'Other or unspecified', 'sand and gravel indexed from the record text only');
 ok(!lensesFor({topics: [], titleEn: 'Fishermen protest as well as farmers'}).impacts.some(x => /Water|Fish/.test(x)), 'fishermen and as well are not fish or wells');
 const benefitLens = JSON.parse(read('lenses/benefits.json'));
 const benefitNames = benefitLens.categories.map(c => c.name);
