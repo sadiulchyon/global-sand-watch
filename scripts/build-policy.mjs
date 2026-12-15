@@ -8,6 +8,7 @@ import {fileURLToPath} from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dir = path.join(root, 'policy/documents');
 const errors = [], seen = new Set();
+const SUBJECTS = ['legal_basis', 'licensing', 'extraction_rules', 'assessment', 'monitoring', 'penalties', 'enforcement', 'trade_revenue', 'communities', 'alternatives'];
 const countries = readdirSync(dir).filter(f => f.endsWith('.json')).map(f => {
   const c = JSON.parse(readFileSync(path.join(dir, f), 'utf8'));
   for (const r of c.retiredIds || []) { if (seen.has(r.sid)) errors.push(`${f}: ${r.sid} reused`); seen.add(r.sid); }
@@ -16,6 +17,7 @@ const countries = readdirSync(dir).filter(f => f.endsWith('.json')).map(f => {
     if (seen.has(d.sid)) errors.push(`${f}: ${d.sid} reused`);
     seen.add(d.sid);
     for (const k of ['title', 'issuer', 'docType', 'url', 'language']) if (!d[k]) errors.push(`${f}: ${d.sid} has no ${k}`);
+    for (const k of d.subjects || []) if (!SUBJECTS.includes(k)) errors.push(`${f}: ${d.sid} has unknown subject ${k}`);
     if (!/^https?:\/\//.test(d.url || '')) errors.push(`${f}: ${d.sid} address is not a web address`);
   }
   const {retiredIds, schemaVersion, ...rest} = c;

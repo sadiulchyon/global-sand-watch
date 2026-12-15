@@ -16,7 +16,11 @@
    "dateQuote": "根据2016年7月2日第十二届全国人民代表大会常务委员会第二十一次会议通过",
    "status": "In force",
    "url": "https://www.mee.gov.cn/ywgz/fgbz/fl/201610/t20161008_365107.shtml",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "legal_basis",
+    "extraction_rules"
+   ]
   },
   {
    "sid": "CHN-P02",
@@ -30,7 +34,13 @@
    "dateQuote": "2020年12月26日第十三届全国人民代表大会常务委员会第二十四次会议通过",
    "status": "In force",
    "url": "https://www.mee.gov.cn/ywgz/fgbz/fl/202012/t20201227_814985.shtml",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "legal_basis",
+    "extraction_rules",
+    "penalties",
+    "communities"
+   ]
   },
   {
    "sid": "CHN-P03",
@@ -45,7 +55,14 @@
    "dateQuote": "根据2023年7月20日《国务院关于修改和废止部分行政法规的决定》修订",
    "status": "In force",
    "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1684",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "extraction_rules",
+    "monitoring",
+    "penalties"
+   ]
   },
   {
    "sid": "CHN-P04",
@@ -61,7 +78,14 @@
    "status": "In force",
    "url": "http://zfs.mwr.gov.cn/lfdt/202412/t20241230_1788260.html",
    "language": "Chinese",
-   "note": "Text read from the Ministry of Water Resources policy and law department page. It replaced the State Council Gazette copy on gov.cn, which had been found through the robots-closed gov.cn site search (owner decision, 7 December 2026)."
+   "note": "Text read from the Ministry of Water Resources policy and law department page. It replaced the State Council Gazette copy on gov.cn, which had been found through the robots-closed gov.cn site search (owner decision, 7 December 2026).",
+   "subjects": [
+    "licensing",
+    "extraction_rules",
+    "assessment",
+    "monitoring",
+    "communities"
+   ]
   },
   {
    "sid": "CHN-P05",
@@ -76,7 +100,12 @@
    "dateQuote": "根据2026年10月29日《国务院关于修改和废止部分行政法规的决定》第六次修订",
    "status": "In force",
    "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1855",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "legal_basis",
+    "extraction_rules",
+    "trade_revenue"
+   ]
   },
   {
    "sid": "CHN-P06",
@@ -90,7 +119,13 @@
    "dateQuote": "2024年11月8日第十四届全国人民代表大会常务委员会第十二次会议修订",
    "status": "In force",
    "url": "https://www.mee.gov.cn/ywgz/fgbz/fl/202511/t20251107_1132286.shtml",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "penalties",
+    "trade_revenue"
+   ]
   },
   {
    "sid": "CHN-P07",
@@ -120,7 +155,11 @@
    "dateQuote": "2016年11月28日",
    "status": "In force",
    "url": "https://www.court.gov.cn/fabu/xiangqing/31621.html",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "legal_basis",
+    "penalties"
+   ]
   },
   {
    "sid": "CHN-P09",
@@ -135,7 +174,10 @@
    "dateQuote": "发布时间：2022-07-08",
    "status": "In force",
    "url": "https://www.court.gov.cn/fabu/xiangqing/364911.html",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "enforcement"
+   ]
   },
   {
    "sid": "CHN-P10",
@@ -150,7 +192,11 @@
    "status": "In force",
    "url": "https://www.court.gov.cn/fabu/xiangqing/402792.html",
    "language": "Chinese",
-   "recordId": "china:CHN-045"
+   "recordId": "china:CHN-045",
+   "subjects": [
+    "penalties",
+    "enforcement"
+   ]
   },
   {
    "sid": "CHN-P11",
@@ -165,7 +211,10 @@
    "dateQuote": "2023年1月3日",
    "status": "In force",
    "url": "https://www.gov.cn/gongbao/content/2023/content_5747265.htm",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "licensing"
+   ]
   },
   {
    "sid": "CHN-P12",
@@ -177,7 +226,12 @@
    "jurisdiction": "National",
    "status": "In force",
    "url": "https://www.gov.cn/zhengce/zhengceku/2020-03/27/5496182/files/1cab0d1191fb4d33843e4c9b3acff15a.pdf",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "monitoring",
+    "trade_revenue",
+    "alternatives"
+   ]
   },
   {
    "sid": "CHN-P13",
@@ -192,7 +246,10 @@
    "dateQuote": "2026年9月3日生态环境部令第41号公布",
    "status": "Unknown",
    "url": "https://www.mee.gov.cn/gzk/gz/202611/t20261120_1187132.shtml",
-   "language": "Chinese"
+   "language": "Chinese",
+   "subjects": [
+    "assessment"
+   ]
   }
  ]
 }
