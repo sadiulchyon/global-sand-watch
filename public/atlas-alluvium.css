@@ -163,6 +163,8 @@ body:has(.archive) .foot-mark { background-image: linear-gradient(180deg, #543f3
 .atlas-tools button { display: inline-flex; align-items: center; min-height: 34px; gap: 8px; color: #564b42; font-size: 13px; }
 .atlas-tools .key i { width: 11px; height: 11px; display: inline-block; border-radius: 50%; background: #b95729; }
 .atlas-tools [data-key=studies] i { background: #2266cc; }
+.atlas-tools [data-mat=Sand] i { background: radial-gradient(circle at 35% 35%, #efd9ad, #c99550 70%); }
+.atlas-tools [data-mat=Gravel] i { border-radius: 42% 58% 50% 50%; background: radial-gradient(circle at 35% 35%, #c0b19c, #6e625a 75%); }
 .map-key .key-group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
 .map-key .key-head { font-weight: 600; font-size: .86em; color: var(--muted, #665148); }
 .map-key .key[hidden] { display: none; }

@@ -35,6 +35,7 @@ code { font-size: .9em; background: var(--panel-2); padding: .08em .4em; border-
 .top.scrolled .top-in { background: rgba(8, 26, 23, .86); }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 600 16px/1 var(--display); letter-spacing: -.01em; white-space: nowrap; }
 .brand-mark { display: block; height: 22px; width: auto; flex: none; }
+.brand-icon { display: block; width: 30px; height: 30px; flex: none; margin-right: -2px; }
 .top nav { display: flex; gap: 6px; margin-left: auto; }
 .top nav a { text-decoration: none; font-size: 14.5px; color: var(--muted); padding: 8px 14px; border-radius: 999px; transition: color .2s, background .2s; }
 .top nav a:hover { color: var(--text); background: var(--panel); }
@@ -800,3 +801,4 @@ html[data-atlas-palette], html[data-atlas-palette] body { background: var(--page
   .palette-picker > span { margin-right: 1px; }
   .palette-picker label { padding: 7px 3px; }
 }
+@media (max-width: 379px) { .brand-icon { display: none; } }
