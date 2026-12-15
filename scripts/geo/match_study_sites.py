@@ -16,7 +16,8 @@ Usage: python3 -I scripts/geo/match_study_sites.py REPO GEO NE [--report FILE]
 
 A town or admin unit is matched with the same rules as the press records (match_places.place), so a name that is not
 found, or found in more than one place, gives no point. A lake, delta or bay named as such is placed at a point inside
-the largest Natural Earth shape of that name (lakes: in the paper's country). A river named without a place gets no point: the map draws
+the largest Natural Earth shape of that name (lakes: in the paper's country). Coordinates a
+quoted paper gives for its site are used as they are (the middle of a stated range). A river named without a place gets no point: the map draws
 the river line for it instead.
 """
 import json, re, sys
@@ -102,7 +103,12 @@ def main():
         r = recs[lid]
         got = []
         for site in sites:
-            if isinstance(site, dict): site = site['site']   # read from the abstract or full text; the quote is kept in the hints
+            if isinstance(site, dict):   # read from the abstract or full text; the quote is kept in the hints
+                if 'lat' in site:   # coordinates the paper itself gives (the middle of a stated range)
+                    hit = [site['lat'], site['lon'], 'coordinates', site['site']]
+                    if all(abs(hit[0] - g[0]) + abs(hit[1] - g[1]) > 1e-3 for g in got): got.append(hit)
+                    lines.append(f"{lid}\t{site['site']}\t=> coordinates given in the paper"); continue
+                site = site['site']
             parts = [p.strip() for p in site.split(',')]
             country = COUNTRY.get(norm(parts[-1]))
             if country and len(parts) > 1: parts = parts[:-1]
