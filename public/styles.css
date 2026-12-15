@@ -1,4 +1,4 @@
-/* Global Sand Watch: dark, quiet, with the evidence lit like sediment from above. */
+/* Sand & Gravel Watch: dark, quiet, with the evidence lit like sediment from above. */
 :root {
   --bg: #051311; --bg-2: #0a1d1a; --panel: rgba(255, 255, 255, .035); --panel-2: rgba(255, 255, 255, .065);
   --line: rgba(220, 240, 232, .09); --line-2: rgba(220, 240, 232, .16);
@@ -34,6 +34,7 @@ code { font-size: .9em; background: var(--panel-2); padding: .08em .4em; border-
   background: rgba(8, 26, 23, .55); border: 1px solid var(--line); backdrop-filter: saturate(1.5) blur(18px); -webkit-backdrop-filter: saturate(1.5) blur(18px); box-shadow: 0 20px 40px -24px rgba(0, 0, 0, .6); transition: background .4s; }
 .top.scrolled .top-in { background: rgba(8, 26, 23, .86); }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 600 16px/1 var(--display); letter-spacing: -.01em; white-space: nowrap; }
+.brand-mark { display: block; height: 22px; width: auto; flex: none; }
 .top nav { display: flex; gap: 6px; margin-left: auto; }
 .top nav a { text-decoration: none; font-size: 14.5px; color: var(--muted); padding: 8px 14px; border-radius: 999px; transition: color .2s, background .2s; }
 .top nav a:hover { color: var(--text); background: var(--panel); }
@@ -391,7 +392,7 @@ dialog::backdrop { background: rgba(2, 8, 7, .7); backdrop-filter: blur(4px); }
   .river-stage { aspect-ratio: 1.55; }
   .ways-list { grid-template-columns: 1fr; gap: 8px; }
 }
-@media (365px <= width <= 620px) {
+@media (500px <= width <= 620px) {
   body:has(.home) .brand span { display: block; font-size: 12px; }
   body:has(.home) .brand { gap: 5px; padding-inline: 4px; }
   body:has(.home) .top nav a { padding-inline: 8px; }

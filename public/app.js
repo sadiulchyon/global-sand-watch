@@ -195,7 +195,7 @@ function home() {
     ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies']
   ];
   const rest = `
-      <nav class="routes wrap" aria-label="Explore Global Sand Watch">
+      <nav class="routes wrap" aria-label="Explore Sand & Gravel Watch">
         <ul>${ways.map(([path, name, text, go]) => `<li><a href="#${path}"><strong>${name}</strong><span>${esc(text)}</span><em>${go} <i aria-hidden="true">→</i></em></a></li>`).join('')}</ul>
       </nav>
       <section class="latest wrap">
@@ -323,7 +323,7 @@ function basinsHtml() {
     </section>`).join('');
   return `<section class="basins wrap" id="basins">
     <div class="sec-head" data-reveal><div><p class="eyebrow">Basins</p><h2>Basins and countries</h2>
-      <p class="sec-note">Every country and basin is collected and published here by Global Sand Watch, starting from the countries that the research literature and UNEP's reports point to. Basins are grouped by world region, busiest first.</p></div></div>
+      <p class="sec-note">Every country and basin is collected and published here by Sand & Gravel Watch, starting from the countries that the research literature and UNEP's reports point to. Basins are grouped by world region, busiest first.</p></div></div>
     <div id="basin-grid">${regions}</div>
     <div class="sec-head sub" data-reveal><div><h3 class="h-sub">Research coverage beyond the watches</h3>
       <p class="sec-note">Basins and countries where the research literature documents river sand and gravel mining. Most have no watch following the press and official record yet. Numbers count studies.</p></div></div>
@@ -843,7 +843,7 @@ function detail(gid) {
   const url = safeUrl(r.url);
   const coding = r.frameworkSource === 'derived' ? 'indexed by rule' : r.frameworkSource === 'review table' ? 'coded in the review table' : r.frameworkSource;
   const rows = [
-    ['Collected by', w ? `Global Sand Watch (${esc(w.name)}) · record ${esc(r.sourceId)}` : esc(r.watch)],
+    ['Collected by', w ? `Sand & Gravel Watch (${esc(w.name)}) · record ${esc(r.sourceId)}` : esc(r.watch)],
     ['Listed in', esc((r.evidenceBase || []).join('; '))],
     ['Counties / districts', esc((r.counties || []).join(', '))],
     [r.category === 'Research' ? 'Journal / publisher' : 'Publisher', esc([r.publisher, r.authors].filter(Boolean).join(' — '))],
@@ -945,7 +945,7 @@ async function render() {
   cleanup();
   if (dialog.open) dialog.close();
   document.querySelectorAll('[data-nav]').forEach(a => a.dataset.nav === page ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  document.title = title ? `${title} · Global Sand Watch` : 'Global Sand Watch';
+  document.title = title ? `${title} · Sand & Gravel Watch` : 'Sand & Gravel Watch';
   const stop = show(params);
   const unreveal = reveal(view);
   cleanup = () => { stop?.(); unreveal?.(); };

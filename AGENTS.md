@@ -1,4 +1,4 @@
-# Global Sand Watch: working context
+# Sand & Gravel Watch: working context
 
 Context for anyone, person or coding agent, continuing work on this repository. `README.md` explains the site; this file says how the work is done. Keep it short and current.
 
@@ -19,6 +19,7 @@ Three kinds of source feed it:
 - `public/watches.json`: registry of watches and basins. `public/data/archive.json`: generated, never edit by hand.
 - Site: `public/app.js` (views: home, archive with the map, insights, policies), `map.js`, `projection.js`, `core.js`, `styles.css`. Redesign of 12 December 2026 (owner's choice): the sand palette "Alluvium" across the site (`redesign.css`, set by `data-atlas-palette` on `<html>`); home opens with the countries chart (studies per country from Table S1 of Park et al. 2026, Reviews of Geophysics, beside this archive's records; the counts are in `app.js`), then the sediment journey (`sediment-journey.js`, a 3D schematic river in plain WebGL whose steps follow the paper's driver-to-management pathway and link to the archive `stage` filter; still image `media/sediment-journey-still.webp` where WebGL is off) beside the records-by-year chart. The archive map shades countries by record count, with switches under it for mapped places, basins and records naming no place, free zoom and pan, and a Colors switch, Teal (`atlas.css`) or Sand (`atlas-alluvium.css`), kept on the visitor's device. The Method page and the Open data links are hidden for now (owner, 8 December 2026), with copies in the project files under `private-site/`. Map data: `world-shapes.js` and `world-rivers.js`, built by `scripts/map/`. Home field strip: `public/media.json` and `public/media/` (owner's field photos and clips, web copies).
 - Insights (`public/insights.js`, `analysis.js`, `insights.css`; reworked 13 December 2026): Key findings (archive at a glance and six computed findings, each with its main limit), then five sections: What is reported (one region table read as Park et al. stages, damage or themes; benefits; UNEP 2026 six fronts), Who reports it (news, official and research; where research lags the press), Over time, Places and rivers, Extraction figures. Each figure opens with a computed one-line answer (`answer()`); keep it computed, never hand-written numbers. Add a figure to the section whose question it answers rather than a new section; old addresses are mapped in `MOVED`.
+- Name and logo: Sand & Gravel Watch (SGW), renamed from Global Sand Watch on 15 December 2026 (owner's choice, after J. Best's suggestion). The repository and web address keep `global-sand-watch`. Logo files and how to redraw them: `scripts/brand/README.md`.
 - Game: River Patrol, a two-minute arcade chase of dredgers working without a permit, at `#/play` (`public/game-patrol.js`, `game.css`). Deliberately low-key (owner, 13 December 2026): linked only from the footer and opened in a new tab, not in the main nav or on the home page. The slower Sand Budget game stays undeployed on draft PR 15.
 - `scripts/`: `sync.mjs` (build the archive), `check.mjs` (validate), `serve.mjs` (local preview, port 4173), `build-pages.mjs`.
 - `watches/<id>/`: `archive.json`, `collector.json`, `collection-plan.json`, and `removed.json` where records were taken out.
@@ -75,7 +76,7 @@ The goal (owner, 7 December 2026) is a comparative, comprehensive account of how
 
 ## Repository habits
 
-- Every collection lives inside this repository. Do not create separate per-country repositories or sites. Global Sand Watch is independent of the separate Bangladesh and Mekong Sand Watch repositories: do not read from them or change them from work here (owner, 7 December 2026).
+- Every collection lives inside this repository. Do not create separate per-country repositories or sites. Sand & Gravel Watch is independent of the separate Bangladesh and Mekong Sand Watch repositories: do not read from them or change them from work here (owner, 7 December 2026).
 - Pull before importing or auditing. More than one person or agent may push.
 - If a rebase conflicts only in `public/data/archive.json`, take either side, run sync and check, and commit the rebuilt file.
 - Pushing to `main` deploys (`.github/workflows/pages.yml`: sync, check, build, deploy; no schedule). `build-pages.mjs` adds content-hash `?v=` to CSS and JS so a deploy shows without a hard refresh. Confirm the live `data/archive.json` record count afterwards.

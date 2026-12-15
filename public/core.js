@@ -165,7 +165,7 @@ export function ris(records) {
     line('PY', r.date ? r.date.slice(0, 4) : ''),
     line('DA', r.date ? (r.datePrecision === 'year' ? r.date.slice(0, 4) + '///' : r.datePrecision === 'month' ? r.date.slice(0, 7).replace('-', '/') + '//' : r.date.replace(/-/g, '/')) : ''),
     line('DO', r.doi), line('UR', r.url), line('LA', r.language), line('AB', r.summary),
-    line('N1', `Summary written for Global Sand Watch (${r.gid || ''}); not the publisher's abstract.`),
+    line('N1', `Summary written for Sand & Gravel Watch (${r.gid || ''}); not the publisher's abstract.`),
     'ER  - '
   ].filter(Boolean).join('\r\n')).join('\r\n\r\n') + '\r\n';
 }
