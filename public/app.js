@@ -420,7 +420,8 @@ function archivePage(params) {
   // Mapped locations are shown from the start; basins and unmapped records wait for their switch. An explicit choice wins at every zoom.
   let placeMode = params.places || '';
   let noPlaceMode = params.noplace || '', basinMode = params.basins || '';
-  const showNoPlace = () => noPlaceMode ? noPlaceMode === 'on' : f.site === 'none';
+  // Under the Research filter the country rings are on too: papers naming only a country show there (owner, 15 December 2026).
+  const showNoPlace = () => noPlaceMode ? noPlaceMode === 'on' : f.site === 'none' || f.layer === RESEARCH;
   const showBasins = () => basinMode ? basinMode === 'on' : Boolean(f.basin);
   const open = EXTRA.some(k => f[k]);
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
@@ -624,7 +625,7 @@ function archivePage(params) {
     }
     if (f.site && f.site !== 'none') notes.push('The dot marks the approximate location named in the source. Use + to zoom in on it.');
     if (on.basins) notes.push(stats.basins ? 'Diamonds mark basins and regions.' : 'No basin markers for this selection.');
-    if (on.noplace) notes.push(`${fmt(stats.noPlace)} ${stats.noPlace === 1 ? 'record has' : 'records have'} no mapped location. Rings show totals by country.`);
+    if (on.noplace) notes.push(f.layer === RESEARCH ? `${fmt(stats.noPlace)} ${stats.noPlace === 1 ? 'study names' : 'studies name'} no site. Dashed rings count those naming a country; global studies have no ring.` : `${fmt(stats.noPlace)} ${stats.noPlace === 1 ? 'record has' : 'records have'} no mapped location. Rings show totals by country.`);
     if (places && f.country && $('.river-recs .rrec', view)) notes.push('Dashed lines mark rivers named without a specific location.');
     $('.map-hint', view).textContent = notes.join(' ') || (f.country ?
       'Select a basin or region to narrow the record list.' :

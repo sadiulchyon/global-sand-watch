@@ -91,6 +91,9 @@ body:has(.archive) .foot-mark { background-image: linear-gradient(180deg, #543f3
 .noplace .hit { fill: #fffaf4; stroke: #fffaf4; stroke-width: 2px; vector-effect: non-scaling-stroke; }
 .noplace text { fill: #543768; }
 .noplace:is(:hover,:focus-visible,.sel) .ring { stroke: #2c1241; stroke-width: 2.5px; }
+.noplace.study .ring { stroke: #ba4e20; }
+.noplace.study text { fill: #8a3612; }
+.noplace.study:is(:hover,:focus-visible,.sel) .ring { stroke: #6e2a0c; }
 .pin path { fill: #234877; stroke: #fffdf6; stroke-width: 1.15px; vector-effect: non-scaling-stroke; }
 .pin.lit path { fill: #fffdf6; stroke: #234877; }
 .pin:is(:hover,:focus-visible,.sel,.linked) .core { stroke: #122d49; fill: #ffa066; stroke-width: 1.7px; }
