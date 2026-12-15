@@ -2,6 +2,8 @@
 // It only reshapes and labels fields. Summaries, dates, figures and editorial decisions are
 // copied unchanged; nothing is re-written or re-verified here.
 
+import {riverKey} from '../public/core.js';
+
 export const CATEGORIES = ['News', 'Research', 'Official', 'Opinion', 'Project', 'Context'];
 
 const NOT_A_RIVER = /^(no (specific )?river|national|multiple rivers|not (stated|named)|none|n\/a|unspecified)/i;
@@ -103,6 +105,55 @@ export function lensesFor(record) {
   };
 }
 
+// Environment and material: two coarse, rule-based indices for filtering (asked for by J. Best, 14 December 2026).
+// A record can sit in more than one environment and name both materials. The record's own siteType is used first;
+// where it is missing, mixed or not stated, keyword rules read the title, topics, location, rivers and materials,
+// then the summary only if those name nothing.
+export const ENVIRONMENTS = ['River', 'Estuary & delta', 'Coast & sea', 'Lake & wetland', 'Land pit', 'Not identified'];
+const SITE_ENV = [
+  ['River', /^(river|riverbank|riverbed|river ?bed|floodplain|river floodplain|river channel|river channel and mouth|river island|river terrace|stream|creek)$/],
+  ['Estuary & delta', /^(estuary|river mouth|river channel and mouth|delta|lagoon)$/],
+  ['Coast & sea', /^(beach|seabed|nearshore seabed|offshore|coast|coastal|coastal dunes|coastal ridge|dune|dune coast)$/],
+  ['Lake & wetland', /^(lake|lakeshore|reservoir|wetland)$/],
+  ['Land pit', /^(land pit|inland gravel pit|pit|land)$/]
+];
+const ENV_RULES = [
+  ['River', /\brivers?\b|riverbed|riverbank|river-bed|river-bank|\bstreams?\b|stream-?bed|\bcreeks?\b|\bkhad\b|\bnadi\b|\bnodi\b|\bnala\b|nullah|\bwadis?\b|floodplain|alluvial|\bchars?\b|sông|\bríos?\b|\brio\b|fleuve|rivière|\bfiume|\btorrente?\b|\bfluvial|in-?channel|channel (bed|bar|incision)|\bghats?\b|\brij?ek|\brzek|řek|\bfluss|flussbett|\brivier|\bjoki/i],
+  ['Estuary & delta', /estuar|river mouths?|mouths? of the|lagoon|\btidal\b|deltaic|\bdeltas?\b(?! state)|distributar|cửa sông/i],
+  ['Coast & sea', /(?<!ivory |gold )\bcoast(al|line|s)?\b|\bsea\b|seabed|sea-?bed|sea ?sand|marine|offshore|nearshore|\bdunes?\b|\bocean|continental shelf|\bgulf\b|(?<!homa )\bbays?\b|bãi biển/i],
+  ['Lake & wetland', /\blakes?\b|lakeshore|reservoir|wetland|\bhaors?\b|\bbeels?\b|swamp|marsh/i]
+];
+// Beaches and shores belong to the coast unless the text is about a lake (Lake Victoria's beaches, for instance).
+const SHORE = /\bbeach|shore/i;
+function envMatches(text) {
+  const found = ENV_RULES.filter(([, re]) => re.test(text)).map(([name]) => name);
+  if (SHORE.test(text) && !found.includes('Coast & sea') && !found.includes('Lake & wetland')) found.push('Coast & sea');
+  return ENVIRONMENTS.filter(e => found.includes(e));
+}
+export function environmentsFor(record) {
+  const site = String(record.siteType || '').trim().toLowerCase();
+  const fromSite = SITE_ENV.filter(([, re]) => re.test(site)).map(([name]) => name);
+  if (fromSite.length) return fromSite;
+  const main = [record.title, record.titleEn, record.topics, record.location, record.rivers, record.materials].flat().filter(Boolean).join(' | ');
+  let found = envMatches(main);
+  if (riverKey(record) && !found.includes('River')) found = ENVIRONMENTS.filter(e => e === 'River' || found.includes(e));
+  if (!found.length) found = envMatches(record.summary || '');
+  return found.length ? found : ['Not identified'];
+}
+
+// Gravel in the sedimentologist's sense: grains coarser than 2 mm, so pebbles, cobbles, shingle and boulders count.
+// Aggregates, "riverbed material", stone and soil name neither and fall under "Other or unspecified".
+export const MATERIAL_KINDS = ['Sand', 'Gravel', 'Other or unspecified'];
+const MATERIAL_RULES = [
+  ['Sand', /\bsands?\b|sand-|sable|\barenas?\b|\bareia|sabbia|\bcát\b|\bbalu\b|morang|maurang|jable|\bpasir\b/i],
+  ['Gravel', /gravel|pebble|shingle|cobble|boulder|bajri|ballast|ripio|seixo|canto rodado|\bgrava\b|ghiaia|\bkies\b|\bgrit\b|river ?stones?|burgau|\bsỏi\b|\bkerikil\b/i]
+];
+export function materialKindsFor(record) {
+  const corpus = [record.materials, record.titleEn || record.title, record.topics].flat().filter(Boolean).join(' | ');
+  const found = MATERIAL_RULES.filter(([, re]) => re.test(corpus)).map(([name]) => name);
+  return found.length ? found : ['Other or unspecified'];
+}
+
 // Where a research record was found, normalised from evidenceBase so the source lists can be filtered.
 export const SOURCE_LISTS = [
   ['Reviews of Geophysics review: literature table', /^RoG review table/],
@@ -166,6 +217,8 @@ export function adapt(archive, watch) {
     const adapted = fn(record, watch);
     adapted.themes = themesFor(adapted.topics, adapted.materials, adapted.titleEn || adapted.title);
     Object.assign(adapted, lensesFor(adapted));
+    adapted.environments = environmentsFor(adapted);
+    adapted.materialKinds = materialKindsFor(adapted);
     adapted.layer = watch.kind === 'literature' ? 'Research literature' : 'Watch records';
     adapted.lists = listsFor(adapted);
     out.push({gid: `${watch.id}:${raw.id}`, watch: watch.id, sourceId: raw.id, ...adapted});

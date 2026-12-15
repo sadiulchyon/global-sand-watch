@@ -1,6 +1,6 @@
-# Global Sand Watch: press collection brief (hosted countries)
+# Sand & Gravel Watch: press collection brief (hosted countries)
 
-Global Sand Watch is a public, source-backed archive of evidence on sand and gravel extraction, organised by river basin and country. You are collecting **press reports and other primary public sources** for the countries named in your assignment. An independent script re-downloads every page you cite and discards any record whose quotes do not match, so accuracy matters more than volume.
+Sand & Gravel Watch is a public, source-backed archive of evidence on sand and gravel extraction, organised by river basin and country. You are collecting **press reports and other primary public sources** for the countries named in your assignment. An independent script re-downloads every page you cite and discards any record whose quotes do not match, so accuracy matters more than volume.
 
 ## What is in scope
 
@@ -18,7 +18,7 @@ Out of scope: heavy-mineral or "black sand" mining (titanium, ilmenite, zircon, 
 
 Mostly news reports. Also wanted: investigative features, official documents (government orders, guidelines, gazette notices, audit reports, court or tribunal judgments, parliamentary answers), NGO and think-tank reports, and opinion pieces. Prefer the original publisher's page. Spread records across regions, rivers and years (roughly 2005 to 2026); do not write several records on one incident unless each adds new facts. Include local-language sources, not only English.
 
-Whoever assigns your work gives you two folders: `REPO`, the Global Sand Watch repository (read only for you), and `WORKDIR`, where working files go. Skip any URL listed in `WORKDIR/press/existing-urls.txt`.
+Whoever assigns your work gives you two folders: `REPO`, the Sand & Gravel Watch repository (read only for you), and `WORKDIR`, where working files go. Skip any URL listed in `WORKDIR/press/existing-urls.txt`.
 
 ## Hard rules
 

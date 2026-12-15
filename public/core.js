@@ -12,7 +12,7 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'env', 'material', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
 
 // World regions used to group collections on the site. Basin regions in the registry are finer (e.g. "East Africa").
 export const WORLD_REGIONS = ['South Asia', 'Southeast Asia', 'East Asia', 'West & Central Asia', 'Africa', 'Europe', 'Americas', 'Oceania'];
@@ -72,6 +72,8 @@ export function matches(r, f, skip) {
     is('country', v => r.countries.includes(v)) &&
     is('category', v => r.category === v) &&
     is('theme', v => r.themes.includes(v)) &&
+    is('env', v => (r.environments || []).includes(v)) &&
+    is('material', v => (r.materialKinds || []).includes(v)) &&
     is('language', v => r.language === v) &&
     is('river', v => r.rivers.includes(v)) &&
     is('review', v => r.review === v) &&
@@ -134,7 +136,7 @@ export const CSV_COLUMNS = [
   ['Location', r => r.location], ['Counties / districts', r => (r.counties || []).join('; ')], ['Rivers', r => r.rivers.join('; ')],
   ['Title (original)', r => r.title], ['Title (English)', r => r.titleEn],
   ['Publisher', r => r.publisher], ['Category', r => r.category], ['Date', r => r.date || ''],
-  ['Date precision', r => r.date ? r.datePrecision || 'day' : ''], ['Date kind', r => r.dateKind], ['Language', r => r.language], ['Themes (derived)', r => r.themes.join('; ')],
+  ['Date precision', r => r.date ? r.datePrecision || 'day' : ''], ['Date kind', r => r.dateKind], ['Language', r => r.language], ['Environment (derived)', r => (r.environments || []).join('; ')], ['Sand or gravel (derived)', r => (r.materialKinds || []).join('; ')], ['Themes (derived)', r => r.themes.join('; ')],
   ['Stages', r => (r.stages || []).join('; ')], ['Impact domains', r => (r.domains || []).join('; ')], ['Stage and domain coding', r => r.frameworkSource || ''],
   ['Reported impacts (derived)', r => (r.impacts || []).join('; ')], ['Reported benefits (reviewed)', r => (r.benefits || []).join('; ')], ['UNEP 2026 fronts (derived)', r => (r.unep || []).join('; ')], ['Reported extraction', r => r.reported?.amount || ''], ['Listed in', r => (r.evidenceBase || []).join('; ')],
   ['Topics', r => r.topics.join('; ')], ['Materials', r => r.materials.join('; ')],
@@ -163,7 +165,7 @@ export function ris(records) {
     line('PY', r.date ? r.date.slice(0, 4) : ''),
     line('DA', r.date ? (r.datePrecision === 'year' ? r.date.slice(0, 4) + '///' : r.datePrecision === 'month' ? r.date.slice(0, 7).replace('-', '/') + '//' : r.date.replace(/-/g, '/')) : ''),
     line('DO', r.doi), line('UR', r.url), line('LA', r.language), line('AB', r.summary),
-    line('N1', `Summary written for Global Sand Watch (${r.gid || ''}); not the publisher's abstract.`),
+    line('N1', `Summary written for Sand & Gravel Watch (${r.gid || ''}); not the publisher's abstract.`),
     'ER  - '
   ].filter(Boolean).join('\r\n')).join('\r\n\r\n') + '\r\n';
 }

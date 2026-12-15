@@ -6,7 +6,7 @@ import {compareThemes, countryMix, histories, benefitRows, extractionRows} from 
 import {readFileSync, existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {adapt, riverFacet, themesFor, lensesFor, listsFor, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS, IMPACTS} from './adapters.mjs';
+import {adapt, riverFacet, themesFor, lensesFor, listsFor, environmentsFor, materialKindsFor, ENVIRONMENTS, MATERIAL_KINDS, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS, IMPACTS} from './adapters.mjs';
 import {UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -74,7 +74,8 @@ for (const r of archive.records) {
   ok(typeof r.title === 'string' && r.title.trim(), `${r.gid}: has title`);
   ok(typeof r.summary === 'string', `${r.gid}: summary is text`);
   ok(!r.url || safeUrl(r.url), `${r.gid}: url is http(s)`);
-  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep', 'impacts', 'benefits']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
+  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep', 'impacts', 'benefits', 'environments', 'materialKinds']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
+  ok(r.environments.length && r.environments.every(v => ENVIRONMENTS.includes(v)) && r.materialKinds.length && r.materialKinds.every(v => MATERIAL_KINDS.includes(v)), `${r.gid}: environment and material are known values`);
   ok(['Watch records', 'Research literature'].includes(r.layer), `${r.gid}: layer`);
   for (const g of r.alsoIn || []) ok(g !== r.gid, `${r.gid}: alsoIn does not point at itself`);
 }
@@ -101,6 +102,11 @@ const coded = lensesFor({topics: ['erosion'], title: 'T', stages: ['Extent'], do
 ok(coded.stages.join() === 'Extent' && coded.domains.length === 0 && coded.frameworkSource === 'review table', 'review coding is kept, not re-derived');
 ok(IMPACTS.map(x => x[0]).join('|') === IMPACT_NAMES.join('|'), 'impact names in the browser match the indexing rules');
 ok(lensesFor({topics: [], titleEn: 'Bridge pillars exposed as riverbank erodes; two boys drown'}).impacts.join('|') === 'Bank and coastal erosion|Bridges, roads and embankments|Deaths and injuries', 'reported impacts derived');
+ok(environmentsFor({siteType: 'estuary'}).join() === 'Estuary & delta' && environmentsFor({siteType: 'beach'}).join() === 'Coast & sea', 'environment from site type');
+ok(environmentsFor({siteType: 'mixed', title: 'Illegal miners on notice', location: 'Kisumu', rivers: ['Lake Victoria shore'], topics: []}).join() === 'Lake & wetland', 'a lake shore is not the coast');
+ok(environmentsFor({title: 'Police refer extraction to prosecutor', location: 'Zvornik', rivers: ['Drina'], topics: []}).join() === 'River', 'a named river places a record on a river');
+ok(environmentsFor({title: 'Sand mined at Homa Bay', location: 'Homa Bay County', rivers: [], topics: []}).join() === 'Not identified' && environmentsFor({title: 'Sand dredged off Ivory Coast city', rivers: [], topics: []}).join() === 'Not identified', 'Homa Bay and Ivory Coast are not coasts');
+ok(materialKindsFor({materials: ['Sand and gravel mix']}).join() === 'Sand,Gravel' && materialKindsFor({materials: ['Boulders']}).join() === 'Gravel' && materialKindsFor({materials: ['Aggregates']}).join() === 'Other or unspecified', 'sand and gravel indexed');
 ok(!lensesFor({topics: [], titleEn: 'Fishermen protest as well as farmers'}).impacts.some(x => /Water|Fish/.test(x)), 'fishermen and as well are not fish or wells');
 const benefitLens = JSON.parse(read('lenses/benefits.json'));
 const benefitNames = benefitLens.categories.map(c => c.name);

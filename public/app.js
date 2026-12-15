@@ -8,6 +8,7 @@ import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view'), dialog = $('#detail');
 const PAGE = 30;
+const ENVIRONMENTS = ['River', 'Estuary & delta', 'Coast & sea', 'Lake & wetland', 'Land pit', 'Not identified'], MATERIAL_KINDS = ['Sand', 'Gravel', 'Other or unspecified'];
 const STAGES = ['Drivers', 'Extent', 'Impacts', 'Management'], DOMAINS = ['Hydrogeomorphic', 'Ecological', 'Socio-economic'];
 
 // Watch records are compared by world region, and the research layer is its own group. The colours are a
@@ -194,7 +195,7 @@ function home() {
     ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies']
   ];
   const rest = `
-      <nav class="routes wrap" aria-label="Explore Global Sand Watch">
+      <nav class="routes wrap" aria-label="Explore Sand & Gravel Watch">
         <ul>${ways.map(([path, name, text, go]) => `<li><a href="#${path}"><strong>${name}</strong><span>${esc(text)}</span><em>${go} <i aria-hidden="true">→</i></em></a></li>`).join('')}</ul>
       </nav>
       <section class="latest wrap">
@@ -322,7 +323,7 @@ function basinsHtml() {
     </section>`).join('');
   return `<section class="basins wrap" id="basins">
     <div class="sec-head" data-reveal><div><p class="eyebrow">Basins</p><h2>Basins and countries</h2>
-      <p class="sec-note">Every country and basin is collected and published here by Global Sand Watch, starting from the countries that the research literature and UNEP's reports point to. Basins are grouped by world region, busiest first.</p></div></div>
+      <p class="sec-note">Every country and basin is collected and published here by Sand & Gravel Watch, starting from the countries that the research literature and UNEP's reports point to. Basins are grouped by world region, busiest first.</p></div></div>
     <div id="basin-grid">${regions}</div>
     <div class="sec-head sub" data-reveal><div><h3 class="h-sub">Research coverage beyond the watches</h3>
       <p class="sec-note">Basins and countries where the research literature documents river sand and gravel mining. Most have no watch following the press and official record yet. Numbers count studies.</p></div></div>
@@ -345,6 +346,8 @@ const FACETS = {
   country: {label: 'Country', all: 'All countries', values: r => r.countries},
   region: {label: 'World region', all: 'All world regions', values: r => r.regions || [], order: WORLD_REGIONS},
   category: {label: 'Type', all: 'All types', values: r => [r.category]},
+  env: {label: 'Environment', all: 'All environments', values: r => r.environments || [], order: ENVIRONMENTS},
+  material: {label: 'Sand or gravel', all: 'All materials', values: r => r.materialKinds || [], order: MATERIAL_KINDS},
   watch: {label: 'Collection', all: 'All collections', values: r => [r.watch], name: v => state.watchById[v]?.name || v},
   theme: {label: 'Theme', all: 'All themes', values: r => r.themes},
   stage: {label: 'Stage', all: 'Any stage', values: r => r.stages || [], order: STAGES},
@@ -357,7 +360,7 @@ const FACETS = {
   river: {label: 'River', all: 'All rivers', values: r => r.rivers, limit: 150},
   review: {label: 'Review', all: 'Any review status', values: r => [r.review]}
 };
-const MAIN = ['basin', 'country', 'region', 'category'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+const MAIN = ['basin', 'country', 'region', 'category', 'env', 'material'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
 const LAYERS = [['', 'All'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']];
 let current = [];   // the records in view, for export
 
@@ -449,6 +452,7 @@ function archivePage(params) {
       <div class="atlas-tools">
         <div class="map-key" role="group" aria-label="Map overlays">
           <span class="key-group" role="group" aria-label="Mapped locations"><span class="key-head">Mapped locations</span><button type="button" class="key" data-key="places" aria-pressed="false" title="Show a dot for each place named in a press or official record"><i aria-hidden="true"></i>Press &amp; official</button><button type="button" class="key" data-key="studies" aria-pressed="false" title="Show a dot for each study site named in a research paper"><i aria-hidden="true"></i>Research</button></span>
+          <span class="key-group" role="group" aria-label="Material"><span class="key-head">Material</span><button type="button" class="key" data-key="mat" data-mat="Sand" aria-pressed="false" title="Show only records about sand"><i aria-hidden="true"></i>Sand</button><button type="button" class="key" data-key="mat" data-mat="Gravel" aria-pressed="false" title="Show only records about gravel (pebbles, cobbles, boulders)"><i aria-hidden="true"></i>Gravel</button></span>
           <button type="button" class="key" data-key="basins" aria-pressed="false" title="Show reference points for river basins and regions"><i aria-hidden="true"></i>Basins &amp; regions</button>
           <button type="button" class="key" data-key="noplace" aria-pressed="false" title="Show country totals for records without a mapped location"><i aria-hidden="true"></i>Unmapped records</button>
         </div>
@@ -457,7 +461,7 @@ function archivePage(params) {
       </div>
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
-        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals.</p></div>
+        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals.</p></div>
         <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
       </div>
     </section>
@@ -617,7 +621,7 @@ function archivePage(params) {
       legend.innerHTML = '<b>Records per country</b><span><i class="zero-fill"></i>0</span>' + labels.join('');
     }
     const on = {places: press, studies, noplace: showNoPlace(), basins: showBasins()};
-    view.querySelectorAll('.map-key .key').forEach(b => b.setAttribute('aria-pressed', String(on[b.dataset.key])));
+    view.querySelectorAll('.map-key .key').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mat ? f.material === b.dataset.mat : on[b.dataset.key])));
     $('.map-key [data-key=places]', view).hidden = f.layer === RESEARCH;
     $('.map-key [data-key=studies]', view).hidden = f.layer === WATCHED;
     const notes = [], {stats} = map;
@@ -690,6 +694,7 @@ function archivePage(params) {
     else if (k === 'studies') studyMode = showStudies() ? 'off' : 'on';
     else if (k === 'noplace') noPlaceMode = showNoPlace() ? 'off' : 'on';
     else if (k === 'basins') basinMode = showBasins() ? 'off' : 'on';
+    else if (k === 'mat') { const m = e.target.closest('.key').dataset.mat; f.material = f.material === m ? '' : m; }
     else return;
     update();
   });
@@ -840,7 +845,7 @@ function detail(gid) {
   const url = safeUrl(r.url);
   const coding = r.frameworkSource === 'derived' ? 'indexed by rule' : r.frameworkSource === 'review table' ? 'coded in the review table' : r.frameworkSource;
   const rows = [
-    ['Collected by', w ? `Global Sand Watch (${esc(w.name)}) · record ${esc(r.sourceId)}` : esc(r.watch)],
+    ['Collected by', w ? `Sand & Gravel Watch (${esc(w.name)}) · record ${esc(r.sourceId)}` : esc(r.watch)],
     ['Listed in', esc((r.evidenceBase || []).join('; '))],
     ['Counties / districts', esc((r.counties || []).join(', '))],
     [r.category === 'Research' ? 'Journal / publisher' : 'Publisher', esc([r.publisher, r.authors].filter(Boolean).join(' — '))],
@@ -850,8 +855,10 @@ function detail(gid) {
     ['Countries', esc(r.countries.join(', '))],
     ['Location', esc(r.location)],
     ['Site type', esc(r.siteType || '')],
+    ['Environment', r.environments?.length ? `${esc(r.environments.join(', '))} <span class="how">(${r.siteType && !/^(mixed|not stated|multiple|unspecified)$/i.test(r.siteType) ? 'from site type' : 'indexed by rule'})</span>` : ''],
     ['Rivers', esc(r.rivers.join(', '))],
     ['Materials', esc(r.materials.join(', '))],
+    ['Sand or gravel', r.materialKinds?.length ? `${esc(r.materialKinds.join(', '))} <span class="how">(indexed by rule)</span>` : ''],
     ['Reported extraction', esc(r.reported?.amount || '')],
     ['Estimation method', esc(r.reported?.method || '')],
     ['Mined area', esc(r.reported?.area || '')],
@@ -940,7 +947,7 @@ async function render() {
   cleanup();
   if (dialog.open) dialog.close();
   document.querySelectorAll('[data-nav]').forEach(a => a.dataset.nav === page ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  document.title = title ? `${title} · Global Sand Watch` : 'Global Sand Watch';
+  document.title = title ? `${title} · Sand & Gravel Watch` : 'Sand & Gravel Watch';
   const stop = show(params);
   const unreveal = reveal(view);
   cleanup = () => { stop?.(); unreveal?.(); };
