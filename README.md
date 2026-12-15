@@ -1,6 +1,6 @@
-# Sand & Gravel Watch
+# Global Sand and Gravel Watch
 
-One searchable archive of source-backed evidence on river sand extraction, by river basin and country. Every record is kept in this repository: country and basin collections that Sand & Gravel Watch builds itself, and a worldwide layer of research studies.
+One searchable archive of source-backed evidence on river sand extraction, by river basin and country. Every record is kept in this repository: country and basin collections that Global Sand and Gravel Watch builds itself, and a worldwide layer of research studies.
 
 Live site: https://sadiulchyon.github.io/global-sand-watch/
 
@@ -13,7 +13,7 @@ Live site: https://sadiulchyon.github.io/global-sand-watch/
 | **Other hosted countries** (India, China, Viet Nam, the Philippines, Indonesia, Malaysia, Singapore, Taiwan, Nepal, Sri Lanka, Pakistan, the United States, Canada, Brazil, Italy, Spain, Portugal, Greece, Nigeria, Ghana, South Africa, Uganda, Tanzania, Cabo Verde, Argentina, Chile, Colombia, Ecuador, Peru, Mexico, Guatemala, Costa Rica, Jamaica, Morocco, Algeria, Mali, Benin, Cameroon, Myanmar, Thailand, and more as they are added) | Their river basins and coasts; see `public/watches.json`. Where the Mekong collection covers part of a country (China, Viet Nam, Myanmar, Thailand), the country collection covers the rest | Hosted here under `watches/<country>/`: seed collections built with [tools/press](tools/press/) |
 | **Research literature** | River basins and countries worldwide | Hosted here: [data](watches/literature/archive.json), built with [tools/literature](tools/literature/) (run by hand, not by a workflow) |
 
-Sand & Gravel Watch reads nothing from other sites. Every collection lives in this repository under `watches/<id>/`.
+Global Sand and Gravel Watch reads nothing from other sites. Every collection lives in this repository under `watches/<id>/`.
 
 ## Run locally
 
@@ -28,7 +28,7 @@ node scripts/build-pages.mjs   # static site in _site/
 
 The site (`public/`) is a single page with four views, each with its own address: home (`#/`), archive (`#/archive?q=padma&sort=oldest`, every filter in the address), insights (`#/insights`) and method (`#/method`). Any view opens a record with `record=<global ID>`. Addresses of the earlier sites (`#/map…`, `?q=…`, `?record=…`, `#method` and the like) still open the right view.
 
-- **Home:** the headline and search above the fold, then a sideways strip of field photos and clips (`public/media.json`, files in `public/media/`; the owner's own field work, credited "Sand & Gravel Watch field work").
+- **Home:** the headline and search above the fold, then a sideways strip of field photos and clips (`public/media.json`, files in `public/media/`; the owner's own field work, credited "Global Sand and Gravel Watch field work").
 - **Archive:** the world map first (click a country or basin dot to filter; *All evidence / Press & official / Research* and *World / South & Southeast Asia / East Africa / Europe* buttons sit below it), then search with sort, filters, CSV/RIS export, results and the basin cards (a whole card opens its records). A zoomed view filters the records to basins in that region and shows as an entry in the region menu; choosing Europe, South Asia or Southeast Asia in the menu zooms the map. The map draws country labels (hidden on phones) and major rivers. `app.js` draws the views, `map.js` the world map, and `core.js` holds the filtering and export helpers shared with `scripts/check.mjs`.
 
 ## How it works
