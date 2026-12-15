@@ -124,7 +124,10 @@ if (existsSync(placesPath)) {
     const plain = s => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ');
     for (const [id, sites] of Object.entries(JSON.parse(read('lenses/study-site-hints.json')).records)) {
       const r = byGid.get(`literature:${id}`), text = r ? plain([r.location, r.titleEn || r.title, r.summary].join(' ')) : '';
-      ok(r && sites.every(site => site.split(',').every(part => text.includes(plain(part.trim())))), `study sites: ${id} names only places in its own text`);
+      // A site read from the abstract or full text must be named in its quoted sentence; a last part naming the country may come from the record.
+      const named = site => typeof site === 'string' ? site.split(',').every(part => text.includes(plain(part.trim()))) :
+        site.quote && site.from && site.site.split(',').every((part, i, all) => plain(site.quote).includes(plain(part.trim())) || (i === all.length - 1 && r.countries.includes(part.trim())));
+      ok(r && sites.every(named), `study sites: ${id} names only places in its own text or quoted sentences`);
     }
     const sites = archive.records.filter(r => r.sites);
     ok(sites.every(r => r.layer === 'Research literature' && r.sites[0] === r.place || JSON.stringify(r.sites[0]) === JSON.stringify(r.place)), 'study sites: several points only on research papers, the first being the place');

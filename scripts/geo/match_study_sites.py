@@ -102,6 +102,7 @@ def main():
         r = recs[lid]
         got = []
         for site in sites:
+            if isinstance(site, dict): site = site['site']   # read from the abstract or full text; the quote is kept in the hints
             parts = [p.strip() for p in site.split(',')]
             country = COUNTRY.get(norm(parts[-1]))
             if country and len(parts) > 1: parts = parts[:-1]

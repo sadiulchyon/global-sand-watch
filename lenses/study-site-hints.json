@@ -1,5 +1,5 @@
 {
- "about": "Study sites named in each research paper's own location, title or summary, read paper by paper (15 December 2026). Each site is a place phrase, most specific part first; every part appears in the record's text, and nothing is added from outside knowledge. Reviews, laboratory studies and papers that name only a whole country, region or river get none. Used by scripts/geo/match_study_sites.py.",
+ "about": "Study sites named in each research paper's own location, title or summary, read paper by paper (15 December 2026). Each site is a place phrase, most specific part first; every part appears in the record's text, and nothing is added from outside knowledge. Reviews, laboratory studies and papers that name only a whole country, region or river get none. A site given as an object comes from the paper's published abstract or full text: `quote` holds the sentence that names it, verbatim, and `from` says where it was read. Used by scripts/geo/match_study_sites.py.",
  "records": {
   "LIT-0001": [
    "Makueni County, Kenya"
@@ -134,7 +134,17 @@
    "Poyang Lake"
   ],
   "LIT-0073": [
-   "Pearl River Delta"
+   "Pearl River Delta",
+   {
+    "site": "Makou",
+    "quote": "The changed ratio of the streamflow between Makou and Sanshui stations, the major upstream flow control stations, also influenced the water level alterations of the Pearl River delta.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Sanshui",
+    "quote": "The changed ratio of the streamflow between Makou and Sanshui stations, the major upstream flow control stations, also influenced the water level alterations of the Pearl River delta.",
+    "from": "published abstract"
+   }
   ],
   "LIT-0074": [
    "Pearl River Delta"
@@ -211,7 +221,12 @@
    "Yamunanagar district"
   ],
   "LIT-0134": [
-   "Siliguri"
+   "Siliguri",
+   {
+    "site": "Nimtijot village",
+    "quote": "The analysis is based on results of field work consisting of geodetic measurements of the river channel and interviews among the local community from the Nimtijot village.",
+    "from": "published abstract"
+   }
   ],
   "LIT-0138": [
    "Poyang Lake, China"
@@ -590,7 +605,12 @@
    "Mbiuni Ward, Machakos County"
   ],
   "LIT-0425": [
-   "Sedau Village, West Lombok"
+   "Sedau Village, West Lombok",
+   {
+    "site": "Narmada District, West Lombok Regency",
+    "quote": "Sedau Village is one of the villages in Narmada District, West Lombok Regency.",
+    "from": "published abstract"
+   }
   ],
   "LIT-0427": [
    "Mekong Delta"
@@ -729,6 +749,117 @@
   ],
   "LIT-0565": [
    "Bali"
+  ],
+  "LIT-0005": [
+   {
+    "site": "Denman",
+    "quote": "Sedimentologic studies of bed material suggest that the Hunter River upstream of Denman has an armoured gravel bed that is immobile during regulated releases from Glenbawn Dam but is disrupted by moderate but less than bankfull flows.",
+    "from": "published abstract"
+   }
+  ],
+  "LIT-0041": [
+   {
+    "site": "Chaoan",
+    "quote": "A comparative analysis of long-term sequence hydrological data before and after the dam construction at the Chaoan Hydrometric Station indicates that dams have a significant effect on sediment reduction.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Liuhuang",
+    "quote": "Based on the analysis of the annual average water level data of the long-term sequence at the Liuhuang hydrological station, the multi-year average water level in the middle river decreased by 1.91 m mainly because of the sand mining.",
+    "from": "published abstract"
+   }
+  ],
+  "LIT-0111": [
+   {
+    "site": "Olathani",
+    "quote": "Darly is a 65-year-old woman from Olathani, a village located along the Neyyar River in Southern Kerala, who has voiced her opposition to the operations of the sand mining industry for several years.",
+    "from": "published abstract"
+   }
+  ],
+  "LIT-0141": [
+   {
+    "site": "Srandakan",
+    "quote": "The location of the research was carried out at the point of the Srandakan Bridge to the Progo River Estuary.",
+    "from": "published abstract"
+   }
+  ],
+  "LIT-0313": [
+   {
+    "site": "Bamako, Mali",
+    "quote": "This research examined the relationship between sand mining intensity and river channel morphological change along five reaches of the Niger River basin, spanning from the upper catchment near Bamako (Mali) through the middle and lower sections in Nigeria.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Ségou, Mali",
+    "quote": "Results indicated that the middle Niger reach near Ségou experienced the greatest channel bed degradation, averaging 4.4 m of incision over eight years, while the Mopti reach showed the least change at 2.6 m.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Mopti, Mali",
+    "quote": "Results indicated that the middle Niger reach near Ségou experienced the greatest channel bed degradation, averaging 4.4 m of incision over eight years, while the Mopti reach showed the least change at 2.6 m.",
+    "from": "published abstract"
+   }
+  ],
+  "LIT-0328": [
+   {
+    "site": "Sandia",
+    "quote": "In this study, we quantify the impact of sand mining in a bedrock confined alluvial reach of the Narmada River, India, located between two gauge stations, Sandia and Hoshangabad.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Hoshangabad",
+    "quote": "In this study, we quantify the impact of sand mining in a bedrock confined alluvial reach of the Narmada River, India, located between two gauge stations, Sandia and Hoshangabad.",
+    "from": "published abstract"
+   }
+  ],
+  "LIT-0379": [
+   {
+    "site": "Jui",
+    "quote": "In this study, four riparian communities, Jui, Lower Allen Town (Mayemie), Upper Allen Town, and Calaba Town, were evaluated for the socioeconomic and environmental effects of the patterns of natural resource utilisation along the Orugu River in Sierra Leone.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Calaba Town",
+    "quote": "In this study, four riparian communities, Jui, Lower Allen Town (Mayemie), Upper Allen Town, and Calaba Town, were evaluated for the socioeconomic and environmental effects of the patterns of natural resource utilisation along the Orugu River in Sierra Leone.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Upper Allen Town",
+    "quote": "In this study, four riparian communities, Jui, Lower Allen Town (Mayemie), Upper Allen Town, and Calaba Town, were evaluated for the socioeconomic and environmental effects of the patterns of natural resource utilisation along the Orugu River in Sierra Leone.",
+    "from": "published abstract"
+   }
+  ],
+  "LIT-0414": [
+   {
+    "site": "Abeokuta South",
+    "quote": "Abeokuta South, Ifo, Obafemi/Owode and Ado-Odo/Ota have inland sand mining sites with severe degradation, while Sagamu and Ewekoro local governments areas have inland sand mining sites that can be regarded as moderately and less degraded respectively.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Ifo",
+    "quote": "Abeokuta South, Ifo, Obafemi/Owode and Ado-Odo/Ota have inland sand mining sites with severe degradation, while Sagamu and Ewekoro local governments areas have inland sand mining sites that can be regarded as moderately and less degraded respectively.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Obafemi/Owode",
+    "quote": "Abeokuta South, Ifo, Obafemi/Owode and Ado-Odo/Ota have inland sand mining sites with severe degradation, while Sagamu and Ewekoro local governments areas have inland sand mining sites that can be regarded as moderately and less degraded respectively.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Ado-Odo/Ota",
+    "quote": "Abeokuta South, Ifo, Obafemi/Owode and Ado-Odo/Ota have inland sand mining sites with severe degradation, while Sagamu and Ewekoro local governments areas have inland sand mining sites that can be regarded as moderately and less degraded respectively.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Sagamu",
+    "quote": "Abeokuta South, Ifo, Obafemi/Owode and Ado-Odo/Ota have inland sand mining sites with severe degradation, while Sagamu and Ewekoro local governments areas have inland sand mining sites that can be regarded as moderately and less degraded respectively.",
+    "from": "published abstract"
+   },
+   {
+    "site": "Ewekoro",
+    "quote": "Abeokuta South, Ifo, Obafemi/Owode and Ado-Odo/Ota have inland sand mining sites with severe degradation, while Sagamu and Ewekoro local governments areas have inland sand mining sites that can be regarded as moderately and less degraded respectively.",
+    "from": "published abstract"
+   }
   ]
  }
 }
