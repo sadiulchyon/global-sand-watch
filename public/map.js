@@ -94,7 +94,8 @@ function sitesOf(records) {
       sites.set(k, s);
     }
   }
-  return [...sites.values()].sort((a, b) => b.n - a.n);
+  // Research study sites are drawn last, so the fewer blue dots stay visible among the press places.
+  return [...sites.values()].sort((a, b) => Number(Boolean(a.studies)) - Number(Boolean(b.studies)) || b.n - a.n);
 }
 // Records in the country that name a river but no place: the river line is drawn for them, since the text gives no point.
 const riverNames = new Set();
@@ -149,7 +150,7 @@ function cluster(pins, count, reach, alone) {
 }
 const RING_STEPS = [[100, 11], [10, 8], [1, 6]];   // records with no place in a country: ring radius in three steps
 
-export function countryMap(host, {records, basins}, {layer = '', view = 'world', tip = null, selected = null, onPick = null, keys = true, places = false, country = '', showBasins = true, showNoPlace = false, box = null, onFrame = null} = {}) {
+export function countryMap(host, {records, basins}, {layer = '', view = 'world', tip = null, selected = null, onPick = null, keys = true, places = false, placeLayers = {press: true, studies: true}, country = '', showBasins = true, showNoPlace = false, box = null, onFrame = null} = {}) {
   prepareMap();
   if (tip) tip.hidden = true;
   // Keep neighbouring countries selectable while overlay counts reflect the active country.
@@ -160,7 +161,8 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const steps = layer === RESEARCH ? LEVELS.research : LEVELS.all;
   const level = n => n ? steps.filter(s => n >= s).length : 0;
   const pins = basins.filter(b => b.pin && t.basin.get(b.id)).sort((a, b) => Number(Boolean(b.layer)) - Number(Boolean(a.layer)));
-  const sites = places || country ? sitesOf(inLayer) : [];
+  const shown = r => r.layer === RESEARCH ? placeLayers.studies : placeLayers.press;
+  const sites = places || country ? sitesOf(places ? inLayer.filter(shown) : inLayer) : [];
   const visibleSites = places ? sites : [];
   const onRiver = places && country ? riversOf(inLayer) : new Map();
   const region = VIEWS[view] || VIEWS.world;
@@ -358,6 +360,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     commit(true);
   }, stats: {
     places: sites.length, studySites: sites.filter(s => s.studies && s.studies === s.n).length,
+    pressSites: sites.filter(s => !s.studies).length, mixedSites: sites.filter(s => s.studies && s.studies < s.n).length,
     noPlace: inLayer.filter(r => !r.place).length, basins: pins.length
   }};
 }
