@@ -8,6 +8,8 @@ import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view'), dialog = $('#detail');
 const PAGE = 30;
+// Archive "Download CSV" button: hidden for now (owner, 15 December 2026). Set to true to show it again.
+const SHOW_CSV = false;
 const ENVIRONMENTS = ['River', 'Estuary & delta', 'Coast & sea', 'Lake & wetland', 'Land pit', 'Not identified'], MATERIAL_KINDS = ['Sand', 'Gravel', 'Other or unspecified'];
 const STAGES = ['Drivers', 'Extent', 'Impacts', 'Management'], DOMAINS = ['Hydrogeomorphic', 'Ecological', 'Socio-economic'];
 
@@ -483,7 +485,7 @@ function archivePage(params) {
     </form>
     <div class="arch-tools">
       <span class="grow"></span>
-      <button type="button" class="btn-line" id="export" aria-label="Download CSV"><span class="wide">Download </span>CSV</button>
+      ${SHOW_CSV ? `<button type="button" class="btn-line" id="export" aria-label="Download CSV"><span class="wide">Download </span>CSV</button>` : ''}
       <button type="button" class="btn-line" id="export-ris" title="Reference-manager file (RIS) of the records in view" aria-label="References (RIS)"><span class="wide">References (</span>RIS<span class="wide">)</span></button>
     </div>
     <ol class="results" id="results"></ol>
@@ -543,7 +545,7 @@ function archivePage(params) {
     }).join('') || '<li class="empty">No records match. Try clearing a filter.</li>';
     $('#more', view).hidden = list.length <= shown;
     $('#more', view).textContent = `Show more (${fmt(list.length - shown)} remaining)`;
-    $('#export', view).disabled = $('#export-ris', view).disabled = !list.length;
+    for (const b of view.querySelectorAll('#export, #export-ris')) b.disabled = !list.length;
   };
   let theMap;
   // Dots are on unless switched off (owner, 14 December 2026); press and official places and research study sites
@@ -766,7 +768,7 @@ function archivePage(params) {
   });
   $('#sort', view).addEventListener('change', e => { sort = e.target.value; update(); });
   $('#more', view).addEventListener('click', () => { const before = shown; shown += PAGE; drawResults(before); });
-  $('#export', view).addEventListener('click', () => {
+  $('#export', view)?.addEventListener('click', () => {
     const rows = [CSV_COLUMNS.map(([h]) => h), ...current.map(r => CSV_COLUMNS.map(([, fn]) => fn(r)))];
     download(csv(rows), 'text/csv;charset=utf-8', `global-sand-watch-${state.archive.updated}.csv`);
   });
