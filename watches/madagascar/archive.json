@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-14",
  "watch": "madagascar",
  "records": [
   {
@@ -684,6 +684,56 @@
     "Tandis qu’en 2019, des riverains ont bloqué l’accès aux poids lourds"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "MDG-016",
+   "title": "Rn9/Pont de Belalanda - Un danger imminent passé sous silence",
+   "titleEn": "RN9/Belalanda bridge: an imminent danger passed over in silence",
+   "publisher": "Midi Madagasikara (via allAfrica)",
+   "authors": "Francis Ramanantsoa",
+   "category": "News",
+   "date": "2026-11-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17 Novembre 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [
+    "Atsimo-Andrefana"
+   ],
+   "location": "Belalanda bridge on the RN9, about 6 km from Toliara",
+   "rivers": [
+    "Fiherenana River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "riverbed sand extraction",
+    "bridge scour",
+    "infrastructure risk",
+    "weak enforcement",
+    "trucks"
+   ],
+   "summary": "Midi Madagasikara reports that sand extraction from the bed of the Fiherenana River has moved right up to, and even under, the Belalanda bridge on the RN9 about 6 km from Toliara. The riverbed has long supplied building sand for Toliara, and according to on-site observations ten to twenty tipper trucks load there every day. Drivers told the paper the practice took hold after partial rehabilitation of the bridge five years ago, when the riverbed served as a temporary road. A retired engineer warns that digging near the piers can cause scour that undermines the foundations, some of which appear exposed, while thieves strip the gabion mesh protecting the banks. The regional public works director confirmed the risks and said he planned to meet nearby mayors.",
+   "hasLocalSummary": false,
+   "limitations": "Republished by allAfrica from Midi Madagasikara (original page not readable by the checker). Truck numbers come from the reporter's observations and drivers' accounts; no official extraction figures or permit status are given. English headline and summary are machine-assisted translations.",
+   "url": "https://fr.allafrica.com/stories/202611170568.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-14",
+   "figureQuotes": [
+    "Situé à environ 6 km de Toliara, le pont de Belalanda",
+    "une dizaine à une vingtaine de camions-bennes viendraient quotidiennement",
+    "après les travaux de réhabilitation partielle du pont, il y a cinq ans"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -746,9 +796,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Midi Madagasikara (via allAfrica)",
+   "url": "https://fr.allafrica.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-14-5",
+   "date": "2026-12-14",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-4",
    "date": "2026-12-09",
