@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "watch": "peru",
  "records": [
   {
@@ -3051,6 +3051,52 @@
     "Esto está relacionado con las actividades programadas por el 88.º aniversario de Tingo María"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-063",
+   "title": "Ayacucho: Pobladores de Mírmaca piden paralizar la extracción de materiales del río y alertan sobre posibles daños en la microcuenca, las riberas y el puente de la localidad",
+   "titleEn": "Ayacucho: Mírmaca residents ask for a halt to material extraction from their river, warning of damage to banks and bridge",
+   "publisher": "Inforegión (Red de Medios Regionales Perú; from Diario Jornada)",
+   "authors": "Red de Medios Regionales Perú",
+   "category": "News",
+   "date": "2026-08-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado: 03/08/2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Ayacucho"
+   ],
+   "location": "Mírmaca, Páucar del Sara Sara province",
+   "rivers": [
+    "Mírmaca River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "community complaint",
+    "river material extraction",
+    "bridge risk",
+    "permits",
+    "oversight"
+   ],
+   "summary": "Residents of the Mírmaca settlement in Páucar del Sara Sara province, Ayacucho, together with the peasant community and local organisations, asked for extraction and haulage of material from the Mírmaca River to be stopped, saying it could harm the micro-watershed, channel, banks and the local bridge, Inforegión reported from Diario Jornada. They said work began without informing or consulting them, asked the provincial municipality to disclose the permits, technical and legal reports behind it, and called for an immediate inspection with the national water authority, the agriculture ministry and the environmental prosecutor. They also questioned whether the company met legal requirements. No authority had responded by publication.",
+   "hasLocalSummary": false,
+   "limitations": "Republished regional item based on residents' claims; the company and municipality are not quoted, and the material extracted is not specified beyond river material. English headline and summary are machine-assisted translations.",
+   "url": "https://inforegion.pe/ayacucho-pobladores-de-mirmaca-piden-paralizar-la-extraccion-de-materiales-del-rio-y-alertan-sobre-posibles-danos-en-la-microcuenca-las-riberas-y-el-puente-de-la-localidad/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-16",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3313,9 +3359,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Inforegión (Red de Medios Regionales Perú; from Diario Jornada)",
+   "url": "https://inforegion.pe/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-16-14",
+   "date": "2026-12-16",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-13",
    "date": "2026-12-15",
