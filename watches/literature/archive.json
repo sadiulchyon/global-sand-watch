@@ -22372,9 +22372,9 @@
         "sediment supply",
         "policy recommendations"
       ],
-      "summary": "The study combines remote sensing with interviews of residents to examine how gravel mining on the Lubha River in northeast Bangladesh changed the landscape during mining and after it stopped. It identifies four mining periods, with the active channel recovering faster than abandoned channels and the floodplain. Extraction sometimes exceeded natural sediment supply, and residents reported hardships after mining. The authors propose six policy recommendations, including rotational extraction zones with monitoring.",
+      "summary": "The study combines remote sensing with interviews of residents to examine how gravel mining on the Lubha River in northeast Bangladesh changed the landscape during mining and after it stopped. It identifies four mining periods, with the active channel recovering faster than abandoned channels and the floodplain. Extraction sometimes exceeded natural sediment supply, and residents reported hardships after mining. The authors propose six policy recommendations, including rotational extraction zones with monitoring. Over 2012–2021 the authors estimate 7.86 Mt of gravel extracted (0.79 Mt a year), above an average transport rate of 0.58 Mt a year, which they treat as the geomorphologically sustainable extraction rate.",
       "hasLocalSummary": false,
-      "limitations": "A single river, with interviews that show contrasting views and no stated sample size. This summary is based on the published abstract; the full text was not re-read.",
+      "limitations": "A single river; volumes depend on assumed pit depths (5 m for larger pits; 3 m would roughly halve the 2016–2021 total), and small artisanal pits are likely under-detected.",
       "url": "https://doi.org/10.1016/j.crsus.2025.100605",
       "doi": "10.1016/j.crsus.2025.100605",
       "stages": [
@@ -22386,13 +22386,22 @@
         "Hydrogeomorphic",
         "Socio-economic"
       ],
-      "frameworkSource": "AI agent coding of the abstract",
+      "frameworkSource": "AI agent coding of the full text",
       "evidenceBase": [
         "RoG review, reference list"
       ],
       "review": "Accepted",
-      "reviewDetail": "Cited in Park et al. (2026), Reviews of Geophysics, doi:10.1029/2024RG000868; read from the reference lists of the published paper. Date from Crossref or OpenAlex metadata; summary written by an AI agent from the abstract and its figures checked against it. Accepted by the editor on 7 December 2026.",
-      "collectedAt": "2026-12-04"
+      "reviewDetail": "Cited in Park et al. (2026), Reviews of Geophysics, doi:10.1029/2024RG000868; read from the reference lists of the published paper. Date from Crossref or OpenAlex metadata; summary written by an AI agent from the abstract and its figures checked against it. Accepted by the editor on 7 December 2026. Figures added 16 December 2026 from the open-access (CC BY) full text, read in the authors' published PDF; every quoted figure matches it verbatim.",
+      "collectedAt": "2026-12-04",
+      "reported": {
+        "amount": "total extraction is 7.86 Mt or 0.79 Mt year− 1 (4.43 and 3.43 Mt from the active channel and abandoned channels/floodplain) for the full 2012–2021 period; 4.94 Mt (0.82 Mt year− 1) for 2016–2021",
+        "method": "multi-decadal satellite imagery and drone surveys; extraction volume from the change in pit area each dry season, with 5 m assumed depth for larger mechanically excavated pits",
+        "area": "Lubhachorra (Lubha River) near Lubha village"
+      },
+      "figureQuotes": [
+        "our estimate of total extraction is 7.86 Mt or 0.79 Mt year− 1",
+        "the average total transport rate of 0.58 Mt year− 1 (the geomorphologically sustainable extraction rate)"
+      ]
     },
     {
       "id": "LIT-0419",
