@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "Bangladesh",
  "watch": "bangladesh",
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "documents": [
   {
    "sid": "BGD-P01",
@@ -64,6 +64,71 @@
     "monitoring",
     "penalties",
     "enforcement"
+   ]
+  },
+  {
+   "sid": "BGD-P04",
+   "title": "Bangladesh Environment Conservation Act, 1995 (consolidated)",
+   "originalTitle": "বাংলাদেশ পরিবেশ সংরক্ষণ আইন, ১৯৯৫",
+   "issuer": "Parliament of Bangladesh",
+   "docType": "Statute",
+   "number": "Act No. 1 of 1995",
+   "jurisdiction": "National",
+   "date": "1995-02-16",
+   "dateKind": "enactment (date shown on bdlaws)",
+   "dateQuote": "১৬ ফেব্রুয়ারি, ১৯৯৫",
+   "status": "Amended",
+   "url": "https://bdlaws.minlaw.gov.bd/act-print-791.html",
+   "language": "Bengali",
+   "subjects": [
+    "legal_basis",
+    "assessment",
+    "communities"
+   ]
+  },
+  {
+   "sid": "BGD-P05",
+   "title": "Supreme Court of Bangladesh, Appellate Division, Civil Petition for Leave to Appeal No. 860 of 2022 (Government of Bangladesh v. Union Parishad chairman, Lokkhipur, Chandpur; arising out of Writ Petition No. 7545 of 2015)",
+   "originalTitle": "Civil Petition for Leave to Appeal No. 860 of 2022",
+   "issuer": "Supreme Court of Bangladesh, Appellate Division",
+   "docType": "Court judgment",
+   "number": "C.P. No. 860 of 2022",
+   "jurisdiction": "National",
+   "date": "2022-05-29",
+   "dateKind": "date of hearing and judgment",
+   "dateQuote": "The 29th day of May, 2022",
+   "status": "In force",
+   "url": "https://supremecourt.gov.bd/resources/documents/2041242_C_P_No_860_of_2022_Final.pdf",
+   "language": "English",
+   "recordId": "bangladesh:BSW-451d805d11bdab5a",
+   "subjects": [
+    "legal_basis",
+    "licensing",
+    "enforcement",
+    "trade_revenue"
+   ]
+  },
+  {
+   "sid": "BGD-P06",
+   "title": "Supreme Court of Bangladesh, High Court Division, Writ Petition No. 7030 of 2022 (Farid Hasan Mahadi and others v. Government of Bangladesh; Padma river, Rajbari, Pabna and Kushtia)",
+   "originalTitle": "Writ Petition No. 7030 of 2022",
+   "issuer": "Supreme Court of Bangladesh, High Court Division",
+   "docType": "Court judgment",
+   "number": "Writ Petition No. 7030 of 2022",
+   "jurisdiction": "National",
+   "date": "2025-03-18",
+   "dateKind": "judgment",
+   "dateQuote": "Judgment on 18.03.2025",
+   "status": "In force",
+   "url": "https://supremecourt.gov.bd/resources/documents/2157381_WritPetitionNo.7030of2022.pdf",
+   "language": "English",
+   "recordId": "bangladesh:BSW-5d76b69be50c1930",
+   "subjects": [
+    "extraction_rules",
+    "assessment",
+    "monitoring",
+    "enforcement",
+    "communities"
    ]
   }
  ]

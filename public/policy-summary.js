@@ -8,10 +8,10 @@ import {families, subjects} from './policy-data.js';
 // Every sentence above a figure is computed from public/data/policy.json.
 
 const regions = {
-  Africa: ['Cabo Verde','Ghana','Kenya','Morocco','Nigeria','Rwanda','Senegal','South Africa','Tanzania','The Gambia','Uganda'],
-  Asia: ['Bangladesh','Cambodia','China','India','Indonesia','Laos','Malaysia','Myanmar','Nepal','Pakistan','Philippines','Singapore','Sri Lanka','Thailand','Viet Nam'],
-  Europe: ['France','Germany','Italy','Netherlands','Spain','United Kingdom'],
-  Americas: ['Brazil','Chile','Mexico','United States'],
+  Africa: ['Algeria','Benin','Cabo Verde','Ghana','Kenya','Mali','Morocco','Namibia','Nigeria','Rwanda','Senegal','South Africa','Tanzania','The Gambia','Uganda'],
+  Asia: ['Bangladesh','Bhutan','Cambodia','China','Georgia','India','Indonesia','Iran','Laos','Malaysia','Myanmar','Nepal','Pakistan','Philippines','Singapore','South Korea','Sri Lanka','Taiwan','Thailand','Turkey','Uzbekistan','Viet Nam'],
+  Europe: ['Czechia','France','Germany','Italy','Netherlands','Portugal','Romania','Russia','Spain','Ukraine','United Kingdom'],
+  Americas: ['Brazil','Canada','Chile','Colombia','Dominican Republic','Mexico','Peru','United States'],
   Oceania: ['Australia','New Zealand']
 };
 const regionOf = name => Object.keys(regions).find(r => regions[r].includes(name)) || 'Other';
