@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "watch": "guyana",
  "records": [
   {
@@ -564,6 +564,58 @@
     "the men tied up two security guards who were armed with batons"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GUY-013",
+   "title": "EPA exempts proposed 217-acre Gold Hill sand mine from impact study",
+   "titleEn": "EPA exempts proposed 217-acre Gold Hill sand mine from impact study",
+   "publisher": "Kiskadee Watch",
+   "authors": "Staff Editor",
+   "category": "News",
+   "date": "2026-11-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Mon, November 9 2026, 2:05 AM GMT-4",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Guyana"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Upper Demerara-Berbice"
+   ],
+   "location": "Gold Hill, north of Linden, left bank of the Demerara River at Cheong's and Arobaio creeks",
+   "rivers": [
+    "Demerara River",
+    "Cheong's Creek",
+    "Arobaio Creek"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "permits",
+    "environmental impact",
+    "regulation",
+    "construction supply"
+   ],
+   "summary": "Guyana's Environmental Protection Agency (EPA) has exempted CEALT Logistics Inc.'s proposed 217-acre Gold Hill Sand Project from conducting an Environmental Impact Assessment, Kiskadee Watch reported. Located north of Linden on the left bank of the Demerara River at the confluence of Cheong's and Arobaio creeks, the project involves estimated start-up capital of US$444,855 and total proposed investment of US$1.78 million. Developer estimates project initial output at 100,000 tons per year, growing by 10 percent annually, with boat access from Linden and progressive rehabilitation plans. In its October 19, 2026 screening notice, the EPA concluded that expected impacts were medium to low and manageable via buffer zones, staged clearance, dust control, and runoff prevention, while noting that EIA exemption does not equal final project approval.",
+   "hasLocalSummary": false,
+   "limitations": "Summarizes EPA screening notices and the developer's project summary; does not include independent ecological assessments or local community reactions.",
+   "url": "https://kiskadeewatch.com/guyana/epa-exempts-proposed-217-acre-gold-hill-sand-mine-from-impact-study/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "A proposed 217-acre sand-mining operation by CEALT Logistics Inc has been exempted from an Environmental Impact Assessment",
+    "The agency’s notice for the Gold Hill Sand Project was posted on October 19, 2026",
+    "start-up capital at approximately US$444,855 and total proposed investment at US$1.78 million.",
+    "Initial production is projected at 100,000 tons annually, with capacity increasing by 10 per cent each year."
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -596,9 +648,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kiskadee Watch",
+   "url": "https://kiskadeewatch.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-6",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-5",
    "date": "2026-12-12",

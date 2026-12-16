@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "watch": "thailand",
  "records": [
   {
@@ -3863,6 +3863,51 @@
     "หลังใบอนุญาตเดิมหมดอายุเมื่อวันที่ 21 กรกฎาคมที่ผ่านมา"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "THA-080",
+   "title": "แจ้งจับ 4 ผู้ถือครองที่ดิน ส.ป.ก. จ.พังงา ปล่อยกลุ่มทุนบุกรุกตั้งโรงงานทำเหมือง-ดูดทราย",
+   "titleEn": "Phang Nga land reform office files criminal complaints against four landholders over illegal sand-suction plant",
+   "publisher": "Isra News Agency",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-11-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-11-25T09:05:00Z",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "th-other"
+   ],
+   "counties": [
+    "Phang Nga"
+   ],
+   "location": "Na Toei Subdistrict, Thai Mueang District, Phang Nga Province",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Land use",
+    "Enforcement"
+   ],
+   "summary": "The Phang Nga Provincial Agricultural Land Reform Office filed criminal complaints with Thai Mueang police against 4 agricultural land reform holders accused of allowing outside operators to encroach on allocated plots in Na Toei subdistrict to build a mining and sand-suction facility. Following a joint police and land-office boundary survey covering 6 coordinate points straddling the Khok Khrop land reform zone and adjacent land, officials sought criminal charges for theft, property damage, and trespass while initiating proceedings to revoke the landholders' occupancy rights. Authorities reported that formal damage assessments were still underway.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. Reports criminal complaint filing prior to court proceedings; the accused landholders are not named.",
+   "url": "https://www.isranews.org/article/isranews-news/150403-isra-770.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "ส.ป.ก.พังงา แจ้งจับผู้ถือครองที่ดิน 4 รายปล่อยกลุ่มบุคคลบุกรุกตั้งโรงงานดูดทราย ต.นาเตย อ.ท้ายเหมือง",
+    "รายงานผลการตรวจสอบพื้นที่ตามค่าพิกัด 6 จุด พบว่าจุดเกิดเหตุตั้งอยู่คาบเกี่ยวทั้งในเขตปฏิรูปที่ดินโครงการป่าโคกขรบ"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -4065,9 +4110,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Isra News Agency",
+   "url": "https://www.isranews.org/",
+   "kind": "News",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-15",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-14",
    "date": "2026-12-13",

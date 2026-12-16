@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "bosnia",
  "records": [
   {
@@ -2168,6 +2168,60 @@
     "Dva puta godišnje u ovom mestu se održavaju takmičenja u ribolovu"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "BIH-047",
+   "title": "Aktivisti upozoravaju da zbog loših sistemskih rješenja i zakonskih odredbi kojima se pogoduje šljunkarima i interesnim grupama entitetski i budžeti lokalnih zajednica u RS godišnje gube više miliona maraka",
+   "titleEn": "Activists challenge Republika Srpska water agency's record fee claim, citing low river gravel royalties",
+   "publisher": "Odgovorno",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 8. Decembra 2026.",
+   "studyPeriod": "Not specified",
+   "language": "Bosnian",
+   "countries": [
+    "Bosnia and Herzegovina"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Republika Srpska",
+    "Federation of Bosnia and Herzegovina"
+   ],
+   "location": "Republika Srpska, Bosnia and Herzegovina",
+   "rivers": [],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "fees",
+    "governance",
+    "river extraction",
+    "policy",
+    "economics",
+    "public spending"
+   ],
+   "summary": "Public water enterprise Vode Srpske reported record special water-fee revenues exceeding 29 million convertible marks (KM) by November 23, 2026—surpassing the 2025 total of over 25 million KM and projected to top 30 million KM by year-end—prompting pushback from river-protection activists, Odgovorno reported. Under Republika Srpska's Water Law, 30 percent of collected water fees go to municipalities where extraction and water uses occur. While acknowledging improved fee collection partly spurred by seven years of civic reporting, the informal citizens' group For Legal and Controlled Gravel Exploitation argued that Republika Srpska still forfeits millions of marks yearly because riverbed sand and gravel operators typically pay a flat base fee far below contracted fees in the Federation of BiH. The group announced plans to submit a formal reform initiative on gravel royalties and procurement before year-end.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. Water-fee revenue totals published by Vode Srpske aggregate all special water charges and do not isolate river gravel royalties.",
+   "url": "https://odgovorno.ba/aktivisti-upozoravaju-da-zbog-losih-sistemskih-rjesenja-i-zakonskih-odredbi-kojima-se-pogoduje-sljunkarima-i-interesnim-grupama-entitetski-i-budzeti-lokalnih-zajednica-u-rs-godisnje-gube-vise-miliona/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Od vodnih naknada prikupljeno je 29.532.385,71 KM",
+    "prethodnoj 2025. godini koji je iznosio 25.703.460,12 KM",
+    "prihod od posebnih vodnih naknada premašiti iznos od 30 miliona konvertibilnih maraka",
+    "prikupljenih sredstava do 23. novembra u iznosu od 29.532.385,71 KM",
+    "njima pripada 30 odsto od posebnih vodnih naknada koje su prikupljene",
+    "U 2026. godini od ukupno prikupljenih sredstava do 23. novembra u iznosu od 29.532.385,71 KM"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -2353,6 +2407,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-7",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-6",
    "date": "2026-12-14",

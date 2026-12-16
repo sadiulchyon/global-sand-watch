@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "colombia",
  "records": [
   {
@@ -3252,6 +3252,104 @@
     "en un área de 238, 8665 ha, en jurisdicción de los municipios de NARIÑO, SAMANA"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "COL-068",
+   "title": "Pausa minera en Saladoblanco- El peligro sigue intacto",
+   "titleEn": "Mining pause in Saladoblanco: public hearing suspended while seven concession bids including riverbed aggregates stay active",
+   "publisher": "Enredijo Noticias",
+   "authors": "Gerardo Valencia Gutiérrez",
+   "category": "News",
+   "date": "2026-11-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: noviembre 21, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Huila"
+   ],
+   "location": "Saladoblanco, Elías, and Tesalia, Upper Magdalena Basin, Huila",
+   "rivers": [
+    "Magdalena River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Aggregates"
+   ],
+   "topics": [
+    "permits",
+    "community opposition",
+    "public consultation",
+    "river damage"
+   ],
+   "summary": "Colombia's National Mining Agency (ANM) issued Order 0248 on November 20, 2026 preventively suspending a mining public hearing scheduled for November 26 in Saladoblanco, Huila, citing a lack of social conditions following citizen protests and November 11 unrest in neighbouring Elías, Enredijo Noticias reported. Local watchdog Corporación CEAA warned that the pause is strictly temporary and leaves seven already-cleared concession proposals active in the sensitive Upper Magdalena watershed—covering both gold and copper mining and mechanical extraction of riverbed sand and gravel. The report noted that mechanized riverbed aggregate extraction alters channel geomorphology, accelerates bank erosion, threatens bridges and roads, and heightens flash-flood vulnerability in coffee- and food-producing communities.",
+   "hasLocalSummary": false,
+   "limitations": "Regional investigative commentary with strong environmental framing; includes metallic mining alongside riverbed sand and gravel bids and does not quote the ANM or concession applicants directly. English headline and summary are machine-assisted translations.",
+   "url": "https://noticias.enredijo.com/pausa-minera-en-saladoblanco-el-peligro-sigue-intacto/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Mediante el Auto No. 0248 del 20 de noviembre de 2026, la Agencia Nacional de Minería suspendió preventivamente la audiencia pública prevista para el 26 de noviembre",
+    "tras los hechos registrados el pasado 11 de noviembre en el vecino municipio de Elías",
+    "Las siete propuestas de contrato de concesión que ya fueron viabilizadas en Saladoblanco"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "COL-069",
+   "title": "«A nosotros los areneros no nos regalan ni un Supercoco. Ni la Olímpica nos saluda ya. ¡Hombe, alcalde, regálenos 20 o 30 millones de pesos para Navidad!»",
+   "titleEn": "Sinú River sand miners in Montería protest municipal neglect and demand year-end support",
+   "publisher": "La Lengua Caribe",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: diciembre 15, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Córdoba"
+   ],
+   "location": "Sinú River, Montería, Córdoba",
+   "rivers": [
+    "Sinú River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "livelihoods",
+    "artisanal mining",
+    "governance",
+    "construction supply"
+   ],
+   "summary": "Artisanal sand miners working along the Sinú River in Montería, Córdoba voiced frustration over what they described as neglect by municipal authorities, La Lengua Caribe reported. Using humour to highlight an underlying grievance, one sand extractor contrasted city handouts of vests and helmets to motorcycle-taxi drivers with the lack of support for river workers who supply construction sand used to pave city neighbourhoods. Addressing Montería's mayor directly, the worker jokingly asked for 20 to 30 million pesos in Christmas assistance for the sand-mining community.",
+   "hasLocalSummary": false,
+   "limitations": "Brief viral local report based on a single worker's remarks; does not include a response from Montería's municipal administration or data on the number of active Sinú River sand miners. English headline and summary are machine-assisted translations.",
+   "url": "https://lalenguacaribe.co/2026/region/cordoba/a-nosotros-los-areneros-no-nos-regalan-ni-un-supercoco-ni-la-olimpica-nos-saluda-ya-hombe-alcalde-regalenos-20-o-30-millones-de-pesos-para-navidad/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Regálenos 20 o 30 millones de pesos”, manifestó entre risas."
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3454,9 +3552,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Enredijo Noticias",
+   "url": "https://noticias.enredijo.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "La Lengua Caribe",
+   "url": "https://lalenguacaribe.co/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-12",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-11",
    "date": "2026-12-14",

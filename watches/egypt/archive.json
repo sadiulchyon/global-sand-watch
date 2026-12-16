@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "watch": "egypt",
  "records": [
   {
@@ -284,6 +284,106 @@
     "التعديات الصارخة التى أهدرت 40% من مساحة البحيرة"
    ],
    "siteType": "lake"
+  },
+  {
+   "id": "EGY-007",
+   "title": "تآكل شاطئ المعمورة.. رئيس حماية الشواطئ يكشف حقيقة علاقة المشروعات المجاورة بالأزمة",
+   "titleEn": "Egypt's Shore Protection Authority details deep-water marine sand dredging plan for Alexandria beaches",
+   "publisher": "Al-Masry Al-Youm",
+   "authors": "Khaled Mostafa",
+   "category": "News",
+   "date": "2026-12-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: الأحد 13-12-2026 22:08",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Egypt"
+   ],
+   "basins": [
+    "nile"
+   ],
+   "counties": [
+    "Alexandria"
+   ],
+   "location": "El Maamoura and five Alexandria coastal zones",
+   "rivers": [
+    "Mediterranean coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "marine sand",
+    "dredging",
+    "coastal erosion",
+    "public spending"
+   ],
+   "summary": "Egyptian Shore Protection Authority head Mohamed Ghattas announced that authorities will deploy deep-water dredgers off Alexandria to extract marine sand for recurring beach nourishment at eroded El Maamoura beach, Al-Masry Al-Youm reported. Speaking in a television interview, Ghattas denied that neighbouring coastal works caused El Maamoura's erosion, saying the authority protects roughly 120 kilometres of Egyptian coastline following prior impact studies. The El Maamoura intervention combines graded stone barriers with annual sand nourishment estimated to exceed 30 million Egyptian pounds per site. Calling the offshore extraction method a first for Alexandria aimed at minimizing impacts on marine life, Ghattas said an initial restoration plan covers 5 Alexandria coastal zones totalling nearly 5 kilometres with a sand-nourishment budget exceeding 1.25 billion pounds.",
+   "hasLocalSummary": false,
+   "limitations": "Claims regarding ecological safety and causation come solely from the Shore Protection Authority chief during a broadcast interview; no independent sediment study or exact offshore borrow depth is provided. English headline and summary are machine-assisted translations.",
+   "url": "https://www.almasryalyoum.com/news/details/4437278",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "أن الهيئة تتولى حماية نحو 120 كيلومترا من شواطئ مصر، مع دراسة التأثيرات المحتملة",
+    "يعقبها تنفيذ أعمال تغذية رملية، بتكلفة قد تتجاوز 30 مليون جنيه للموقع.",
+    "عن تحديد 5 مناطق مبدئيا بمحافظة الإسكندرية ضمن خطة استعادة الشواطئ، بأطوال إجمالية تقترب من 5 كيلومترات",
+    "لأعمال التغذية بالرمال في هذه المناطق تتجاوز 1.25 مليار جنيه."
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "EGY-008",
+   "title": "لكشف أسباب التآكل.. تفاصيل مشروع إعادة شواطئ الإسكندرية قبل صيف 2027",
+   "titleEn": "Egypt irrigation minister orders El Maamoura sand nourishment completed before summer 2027",
+   "publisher": "Sada El-Balad",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: الأحد 13/ديسمبر/2026 - 11:02 ص",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Egypt"
+   ],
+   "basins": [
+    "nile"
+   ],
+   "counties": [
+    "Alexandria"
+   ],
+   "location": "El Maamoura Beach, Alexandria",
+   "rivers": [
+    "Mediterranean coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "coastal erosion",
+    "governance",
+    "inspection",
+    "climate"
+   ],
+   "summary": "Egypt's Minister of Water Resources and Irrigation, Hani Sewilam, inspected storm-damaged El Maamoura Beach in Alexandria alongside Governor Ayman Attia on December 12, 2026, ordering urgent sand nourishment before the 2027 summer season, Sada El-Balad reported. Recent winter storms and high waves eroded sections of the shoreline and damaged the promenade and beachfront structures. Sewilam directed officials to form a technical committee to determine the causes of the erosion and audit all beachfront facilities for compliance with Egypt's Water Resources and Irrigation Law. He ordered accelerated sand nourishment at El Maamoura under the Alexandria Beach Restoration Project to restore sand equilibrium, alongside interim coastal protection measures to safeguard shoreline infrastructure and investments during the winter storm season.",
+   "hasLocalSummary": false,
+   "limitations": "The report summarizes official ministerial directives and does not disclose sand volumes, borrow sources, or the findings of the technical committee. English headline and summary are machine-assisted translations.",
+   "url": "https://www.elbalad.news/7215638",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "زيارة تفقدية إلى الإسكندرية، السبت 12 ديسمبر 2026، فور عودته من المشاركة",
+    "أعمال التغذية بالرمال بمنطقة المعمورة قبل بداية موسم صيف 2027، وذلك ضمن مكونات مشروع"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -306,9 +406,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Al-Masry Al-Youm",
+   "url": "https://www.almasryalyoum.com/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sada El-Balad",
+   "url": "https://www.elbalad.news/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-3",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-2",
    "date": "2026-12-12",

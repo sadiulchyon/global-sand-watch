@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "bulgaria",
  "records": [
   {
@@ -1968,6 +1968,107 @@
     "извършено през нощта на 10 октомври в речното корито на река Струма"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BGR-043",
+   "title": "Нарушения при добива на чакъл край Септември: Концесията е застрашена?",
+   "titleEn": "Bulgaria flags boundary violations at Septemvri sand and gravel concession, raising termination risk",
+   "publisher": "Iskra.bg",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-11-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18 ноември 2026",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Pazardzhik"
+   ],
+   "location": "Lozyata deposit, Septemvri Municipality, Pazardzhik Province",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "concessions",
+    "enforcement",
+    "illegal mining",
+    "parliament",
+    "regulation"
+   ],
+   "summary": "Boundary violations uncovered at the Lozyata sand and gravel deposit in Septemvri Municipality, Pazardzhik Province, could lead to suspension or early termination of the concession held by BEGA-3 EOOD, Iskra.bg reported citing a November 13, 2026 parliamentary reply by Energy Minister Iva Petrova. Following a July 30 police request from Pazardzhik, ministry officials and Septemvri police conducted an August 13 joint site inspection that revealed discrepancies between approved extraction zones under the 2026 annual work plan and the areas actually disturbed. Officials issued an administrative violation act in absentia on October 29 after the concessionaire failed to appear, with formal service underway before a penalty decree is issued. Minister Petrova confirmed that contractual breaches combined with accumulated interest and penalties provide grounds to initiate suspension or termination proceedings.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. Based on a ministerial parliamentary reply that did not disclose the exact area disturbed outside permitted boundaries or the sum of unpaid penalties.",
+   "url": "https://www.iskra.bg/narusheniya-pri-dobiva-na-chakal-kray-septemvri-kontsesiyata-e-zastrashena/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "писмен отговор на министъра на енергетиката Ива Петрова от 13 ноември 2026 г.",
+    "Концесионер на находището е дружеството „БЕГА-3“ ЕООД",
+    "На 30 юли 2026 г. в Министерството на енергетиката е постъпило писмо",
+    "На 13 август 2026 г. служители на Министерството на енергетиката и Районното управление на МВР в Септември са извършили проверка",
+    "На 29 октомври 2026 г. е съставен акт за установяване на административно нарушение"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "BGR-044",
+   "title": "Нова протестна готовност в пазарджишкото село Огняново",
+   "titleEn": "Ognyanovo villagers prepare renewed protests as 40-tonne aggregate trucks damage Maritsa bridge and homes",
+   "publisher": "Iskra.bg",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-11-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 ноември 2026",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Pazardzhik"
+   ],
+   "location": "Ognyanovo village and Maritsa River bridge, Pazardzhik Province",
+   "rivers": [
+    "Maritsa"
+   ],
+   "materials": [
+    "Aggregates",
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "community opposition",
+    "infrastructure",
+    "safety",
+    "quarrying",
+    "pollution"
+   ],
+   "summary": "Residents of Ognyanovo village in Bulgaria's Pazardzhik Province are preparing to resume protests over heavy 40-tonne trucks hauling mineral aggregates from a nearby quarry through their village, Iskra.bg reported citing Bulgarian National Radio. Villagers report that constant truck traffic has damaged local roads, exposed households to daily noise and dust, cracked home walls through vibrations, and contributed to a detached metal expansion joint on the bridge over the Maritsa River. Compromised for roughly a month, the bridge is restricted to single-lane traffic, causing multiple heavy aggregate trucks to queue on the structure while awaiting oncoming vehicles. Residents say promises made after spring protests went unfulfilled, central street repairs slated for August remain unfinished, and inaction by the Road Infrastructure Agency risks accidents.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. Relies on Bulgarian National Radio reporting of residents' complaints; does not name the quarry operator or include comment from the Road Infrastructure Agency.",
+   "url": "https://www.iskra.bg/nova-protestna-gotovnost-v-pazardzhishkoto-selo-ognyanovo/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "40-тонните камиони, превозващи инертни материали, са допринесли и за отлепването на метална фуга на моста над река Марица"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -2180,9 +2281,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Iskra.bg",
+   "url": "https://www.iskra.bg/",
+   "kind": "News",
+   "languages": [
+    "Bulgarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-12",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-11",
    "date": "2026-12-14",

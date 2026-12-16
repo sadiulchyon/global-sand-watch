@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "new-zealand",
  "records": [
   {
@@ -2230,6 +2230,60 @@
     "CRC241381 - Notification Recommendation Report"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "NZL-045",
+   "title": "Gravel truck nightmare: $100,000 to be spent on seeking a solution",
+   "titleEn": "Canterbury councils commit $100,000 to study alternative haulage routes for Waimakariri River gravel trucks",
+   "publisher": "1News",
+   "authors": "David Hill",
+   "category": "News",
+   "date": "2026-12-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-12-10T03:30:43.511Z",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Canterbury"
+   ],
+   "location": "Clarkville and north bank of Waimakariri River, North Canterbury",
+   "rivers": [
+    "Waimakariri"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "river extraction",
+    "flood risk",
+    "community complaint",
+    "safety",
+    "permits",
+    "public spending"
+   ],
+   "summary": "Environment Canterbury (ECan) and Waimakariri District Council agreed to contribute $50,000 each toward a $100,000, four-month investigation into a permanent haulage route for trucks removing gravel from the north bank of the Waimakariri River, 1News reported. At a December 9 ECan meeting, Clarkville residents testified that up to 250 gravel truck movements per day had used narrow rural roads as little as 4.9m wide since November the previous year, hauling river gravel for projects including the Woodend Bypass. ECan selected the river extraction sites to mitigate flood risk and has granted 17 consents to 12 companies totaling 3.725 million cubic metres; roughly 1.255 million cubic metres have been extracted so far, leaving about 2.47 million cubic metres still permitted subject to minimum bed-level conditions.",
+   "hasLocalSummary": false,
+   "limitations": "Covers the funding decision to study haulage alternatives; route recommendations and construction funding remain pending for up to four months.",
+   "url": "https://www.1news.co.nz/2026/12/10/gravel-truck-nightmare-100000-to-be-spent-on-seeking-a-solution/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "agreed to carry out a $100,000 joint investigation to identify a more permanent gravel haulage route",
+    "The two councils will contribute $50,000 each towards the cost of investigating a longer term route",
+    "addressed an ECan meeting on Wednesday, December 9, saying at the peak there were up to 250 trucks",
+    "roads which are only 4.9m wide in places, with very little grass verge on the sides",
+    "ECan has granted 17 consents to 12 companies to extract gravel from the river, totalling 3.725 million cubic metres.",
+    "Around 1.255 million cubic metres has already been extracted, leaving around 2.47 million cubic metres still to be extracted"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -2332,9 +2386,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "1News",
+   "url": "https://www.1news.co.nz/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-11",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-10",
    "date": "2026-12-14",

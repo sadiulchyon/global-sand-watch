@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "watch": "cameroon",
  "records": [
   {
@@ -1649,6 +1649,56 @@
     "dans un trou de sable de plus d’un mètre de profondeur"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "CMR-035",
+   "title": "Cameroun – Préservation des écosystèmes sur la Dibamba : Un plaidoyer signé à Douala à l’attention de Paul Biya",
+   "titleEn": "Douala Urban Community and UN-Habitat sign plea to protect Dibamba River degraded by sand extraction",
+   "publisher": "Direct Info",
+   "authors": "Direct Info",
+   "category": "News",
+   "date": "2026-12-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-12-01T21:02:41+00:00",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Cameroon"
+   ],
+   "basins": [
+    "cm-rivers"
+   ],
+   "counties": [
+    "Littoral"
+   ],
+   "location": "Douala III, Dibamba, Dizanguè and Yabassi",
+   "rivers": [
+    "Dibamba River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river degradation",
+    "governance",
+    "mangroves",
+    "protection corridor",
+    "conservation"
+   ],
+   "summary": "The Douala Urban Community, four riverside municipalities, UN-Habitat, and urban land agency MAETUR signed an appeal to President Paul Biya on November 30, 2026 seeking national protection for the Dibamba River basin, Direct Info reported. Convened by Douala Mayor Roger Mbassa Ndine and chaired by Littoral Governor Samuel Dieudonné Ivaha Diboua, the meeting cited diagnostic findings that 95 percent of tested water samples failed World Health Organization standards and identified sand extraction alongside bank erosion, siltation, waste dumping, deforestation, and riverside encroachment as key drivers of ecosystem degradation. The plea proposes classifying the Dibamba and its mangroves as national heritage, declaring a 500-metre public-utility corridor along both banks, and creating a dedicated fund to prepare a basin-wide restoration programme.",
+   "hasLocalSummary": false,
+   "limitations": "Sand extraction is cited as one of several pressures in the basin diagnostic without separate extraction volumes or enforcement figures; the appeal awaits presidential action. English headline and summary are machine-assisted translations.",
+   "url": "https://direct-info.net/cameroun-preservation-des-ecosystemes-sur-la-dibamba-un-plaidoyer-signe-a-douala-a-lattention-de-paul-biya/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Un plaidoyer y relatif a été signé le 30 novembre 2026 au Palais de la Culture Sawa, à Douala",
+    "Selon le diagnostic exposé, 95 % des échantillons d’eau analysés ne seraient pas conformes aux normes",
+    "de la déclaration d’utilité publique d’un corridor de 500 mètres de part et d’autre des berges"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1831,9 +1881,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Direct Info",
+   "url": "https://direct-info.net/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-7",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

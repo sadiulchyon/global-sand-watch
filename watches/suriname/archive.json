@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "suriname",
  "records": [
   {
@@ -764,6 +764,56 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "SUR-017",
+   "title": "Reyme eist onderzoek naar concessieverlening in traditionele leefgebieden in Saramacca en Brokopondo",
+   "titleEn": "Lawmaker Reyme demands inquiry into sand excavation and land concessions in traditional Saramacca and Brokopondo territories",
+   "publisher": "Suriname Herald",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 december 2026 om 13:40",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Saramacca",
+    "Brokopondo"
+   ],
+   "location": "Grankreek, Saramacca District (and six villages in Brokopondo)",
+   "rivers": [
+    "Grankreek"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "indigenous rights",
+    "permits",
+    "flood risk",
+    "health",
+    "parliament"
+   ],
+   "summary": "A20 parliamentary faction leader Steven Reyme called in Suriname's National Assembly for a government investigation into land and extraction concessions issued inside traditional community territories in Grankreek, Saramacca, and six villages in Brokopondo, Suriname Herald reported. Reyme relayed complaints from Grankreek residents regarding sand excavations near a local creek, which community members warn could heighten flood risks while abandoned water-filled sand pits pose public health hazards. Reports also cited a 24-hectare land allocation allegedly granted to a company in traditional hunting and communal areas. The community demanded a parliamentary inquiry and suspension of operations pending independent hydrological and environmental assessments, alongside an inquiry into armed intimidation blocking agricultural access in Brokopondo.",
+   "hasLocalSummary": false,
+   "limitations": "Reports parliamentary remarks by an opposition lawmaker; does not identify the company granted the 24-hectare parcel or include a government response. English headline and summary are machine-assisted translations.",
+   "url": "https://www.srherald.com/suriname/2026/12/09/reyme-eist-onderzoek-naar-concessieverlening-in-traditionele-leefgebieden-in-saramacca-en-brokopondo/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "een grondbeschikking voor een terrein van 24 hectare die aan een bedrijf zou zijn verleend.",
+    "A20-fractieleider Steven Reyme wil dat de regering onderzoek doet naar de uitgifte van concessies"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -809,6 +859,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-8",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",

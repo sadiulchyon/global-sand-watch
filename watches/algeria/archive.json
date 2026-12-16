@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "algeria",
  "records": [
   {
@@ -5989,6 +5989,102 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "DZA-123",
+   "title": "Conférence africaine des start-up, ligne ferroviaire minière Est, climat : les instructions du président Tebboune",
+   "titleEn": "President Tebboune orders reuse of port-dredged sand in public works to replace wadi sand",
+   "publisher": "Algerie Eco",
+   "authors": "Rédaction AE",
+   "category": "News",
+   "date": "2026-11-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22 novembre 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Algeria"
+   ],
+   "basins": [
+    "dz-rivers"
+   ],
+   "counties": [],
+   "location": "National (Algiers Council of Ministers; Annaba port project cited)",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dredging",
+    "alternatives",
+    "groundwater",
+    "policy",
+    "wadi sand"
+   ],
+   "summary": "Algerian President Abdelmadjid Tebboune instructed the Council of Ministers on November 22, 2026 to ensure that sand recovered during port dredging operations is reused in public works projects instead of extracting wadi sand, Algerie Eco reported, citing a presidential communiqué. Reviewing progress on the eastern mining railway and the Annaba port mineral quay extension, Tebboune directed authorities to use sand dredged from port depths in construction rather than riverbed wadi sand, whose extraction degrades groundwater tables. He also called for accelerating the operational launch of Algeria's national port-cleaning company, intended to replace foreign dredging contractors that have operated in Algerian ports for decades. The directive forms part of wider Cabinet instructions covering infrastructure and climate adaptation.",
+   "hasLocalSummary": false,
+   "limitations": "The report relies on the presidential Council of Ministers communiqué and does not specify technical standards (such as desalination of marine sand), volumes, or binding enforcement timelines. English headline and summary are machine-assisted translations.",
+   "url": "https://algerie-eco.com/2026/11/22/conference-africaine-des-start-up-ligne-ferroviaire-miniere-est-climat-les-instructions-du-president-tebboune/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "a présidé, ce dimanche 22 novembre, une réunion du Conseil des ministres",
+    "22 novembre 2026"
+   ],
+   "siteType": "mixed"
+  },
+  {
+   "id": "DZA-124",
+   "title": "Ligne ferroviaire minière Est : 30 ouvrages d’art seront livrés « avant fin novembre en cours »",
+   "titleEn": "Annaba port mineral quay expansion deposits over two million cubic metres of marine sand backfill",
+   "publisher": "Algerie Eco",
+   "authors": "Rédaction AE",
+   "category": "News",
+   "date": "2026-11-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19 novembre 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Algeria"
+   ],
+   "basins": [
+    "dz-rivers"
+   ],
+   "counties": [
+    "Annaba"
+   ],
+   "location": "Port of Annaba",
+   "rivers": [
+    "Mediterranean coast"
+   ],
+   "materials": [
+    "Sand",
+    "Rock"
+   ],
+   "topics": [
+    "dredging",
+    "land reclamation",
+    "marine sand",
+    "infrastructure",
+    "port expansion"
+   ],
+   "summary": "Public Works Minister Abdelkader Djellaoui inspected expansion works at the phosphate mineral quay of the Port of Annaba, where marine sand backfilling for an 82-hectare rear platform has reached approximately two point three million cubic metres, Algerie Eco reported. Accompanied by Annaba governor Abdelkrim Lamouri, Djellaoui reviewed dredging and reclamation progress for the new mineral quay linked to the eastern phosphate railway. On-site project data showed 11 million cubic metres dredged out of 13 million planned to reach a 13-metre basin depth, while total fill deposited exceeded three point four million cubic metres. Breakwater armouring has also placed over four million tonnes of rock blocks out of five and a half million planned, alongside soil-consolidation works.",
+   "hasLocalSummary": false,
+   "limitations": "Figures come from on-site ministry briefings during a wider rail and port tour; the report does not identify the marine sand borrow zone or assess environmental impacts of dredging and reclamation. English headline and summary are machine-assisted translations.",
+   "url": "https://algerie-eco.com/2026/11/19/ligne-ferroviaire-miniere-est-30-ouvrages-dart-seront-livres-avant-fin-novembre-en-cours/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Le nouveau quai s’étend sur 1 600 mètres et comprend une plateforme arrière d’une superficie de 82 hectares.",
+    "Le volume de terres excavées s’élève à 11 millions de m³ sur les 13 millions prévus.",
+    "À terme, le bassin portuaire doit atteindre une profondeur de 13 mètres."
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -6141,9 +6237,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Algerie Eco",
+   "url": "https://algerie-eco.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-18",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-17",
    "date": "2026-12-14",

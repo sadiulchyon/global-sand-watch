@@ -1219,6 +1219,110 @@
     "identifica que ocurrió en la noche del 12 de mayo en la zona de San Ramón"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "URY-025",
+   "title": "La extracción de arena en los ríos está bajo nuevas tarifas y restricciones durante 2026",
+   "titleEn": "River sand extraction in Uruguay operates under updated fees and Río de la Plata permit suspensions in 2026",
+   "publisher": "Carmelo Portal",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-11-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-11-01T21:39:10-03:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Colonia"
+   ],
+   "location": "Colonia Department (Playa Seré, Carmelo; Río de la Plata and Uruguay River)",
+   "rivers": [
+    "Río de la Plata",
+    "Uruguay River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "regulation",
+    "fees",
+    "permits",
+    "coastal management"
+   ],
+   "summary": "Uruguay's Ministry of Transport and Public Works (MTOP) updated state extraction royalties for river sand and cobbles while confirming that most sand-extraction permits in the Río de la Plata remain suspended, Carmelo Portal reported. Under the MTOP resolution taking effect on January 1, 2026, sand royalties were set at nearly one hundred thirty-six Uruguayan pesos per cubic metre in the Río de la Plata, just over forty-five pesos in the Uruguay River, and roughly thirty-seven pesos in other waterways, with cobble fees reaching nearly two hundred fifteen pesos in the Río de la Plata and 79 pesos in the Uruguay River. Permits issued by the National Hydrography Directorate generally last three months with volume caps. The issue returned to Colonia's Departmental Board following a complaint linked to Playa Seré in Carmelo.",
+   "hasLocalSummary": false,
+   "limitations": "Cites MTOP's December 2025 fee schedule, which a follow-up ICIplus report on November 2 noted had been further raised in July 2026; does not identify suspended permit holders. English headline and summary are machine-assisted translations.",
+   "url": "https://www.carmeloportal.com/128233-la-extraccion-de-arena-en-los-rios-esta-bajo-nuevas-tarifas-y-restricciones-durante-2026",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "vigente desde el 1.º de enero de 2026, actualizó los importes que deben pagar los titulares",
+    "135,90 pesos por metro cúbico en el Río de la Plata, mientras que en el Río Uruguay asciende a 45,10 pesos. En otros cursos de agua, el importe es de 37,30 pesos.",
+    "En el Río de la Plata alcanza los 214,90 pesos por metro cúbico y en el Río Uruguay, los 79 pesos."
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "URY-026",
+   "title": "Extracción de arena: las tarifas cambiaron en julio y no sustituyen los permisos ambientales",
+   "titleEn": "Sand extraction in Uruguay: royalty fees rose in July and do not replace mandatory environmental permits",
+   "publisher": "ICIplus",
+   "authors": "Alejandra Correa",
+   "category": "Context",
+   "date": "2026-11-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado: 02 Noviembre 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Colonia"
+   ],
+   "location": "Colonia Department (Río de la Plata, Uruguay River, and Santa Lucía River)",
+   "rivers": [
+    "Río de la Plata",
+    "Uruguay River",
+    "Santa Lucía River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "regulation",
+    "fees",
+    "permits",
+    "environmental impact"
+   ],
+   "summary": "Fact-checking local coverage in Colonia, ICIplus reported that Uruguay's Ministry of Transport and Public Works (MTOP) enacted a second 2026 sand-royalty update effective July 1, raising public-domain extraction fees by just over two and a half percent to nearly one hundred forty Uruguayan pesos per cubic metre in the Río de la Plata, just over forty-six pesos in the Uruguay River, and just over thirty-eight pesos in other waterways. Published in the Official Gazette on August 12, the fee schedule does not authorize extraction: most Río de la Plata permits remain suspended, a 1988 resolution bars coastal permits, and projects in major river basins require Prior Environmental Authorization from the Ministry of Environment.",
+   "hasLocalSummary": false,
+   "limitations": "Document-based regulatory explainer; notes that public records examined do not disclose active permit holders, extracted volumes, or inspection results in Colonia. English headline and summary are machine-assisted translations.",
+   "url": "https://iciplus.uy/actualidad/ambiente-y-clima/extraccion-de-arena-las-tarifas-cambiaron-en-julio-y-no-sustituyen-los-permisos-ambientales",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "valores actualizados desde el 1.º de julio de 2026: $139,30 por metro cúbico en el Río de la Plata, $46,20 en el Río Uruguay y $38,20 en otros cauces.",
+    "La resolución posterior dispuso un ajuste del 2,51%.",
+    "publicada en el Diario Oficial el 12 de agosto",
+    "no otorga permisos en la zona de costa del Río de la Plata, según una resolución de 1988."
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1351,9 +1455,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Carmelo Portal",
+   "url": "https://www.carmeloportal.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "ICIplus",
+   "url": "https://iciplus.uy/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-13",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-12",
    "date": "2026-12-15",

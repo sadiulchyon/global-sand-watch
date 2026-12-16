@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "watch": "belarus",
  "records": [
   {
@@ -102,6 +102,53 @@
     "в том числе используется при реконструкции трассы М10 и обновлении моста через Днепр"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BLR-003",
+   "title": "В Пружанском районе под видом сноса зданий вывозили песок на миллионы",
+   "titleEn": "Belarus economic police uncover illegal sand quarry disguised as building demolition in Pruzhany",
+   "publisher": "TOMIN.BY",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-11-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4 ноября 2026",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Belarus"
+   ],
+   "basins": [
+    "by-rivers"
+   ],
+   "counties": [
+    "Brest Region"
+   ],
+   "location": "Pruzhany District, Brest Region",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal mining",
+    "environmental impact",
+    "enforcement",
+    "investigation",
+    "construction supply"
+   ],
+   "summary": "Economic crime officers in Belarus's Brest Region uncovered a multi-year illegal sand mining operation disguised as a building demolition project in Pruzhany District, TOMIN.BY reported citing regional police. According to investigators, a private company's 40-year-old founder and 57-year-old director leased a plot containing derelict structures on the pretext of dismantling them, then brought in heavy machinery to excavate sand commercially. The pair allegedly signed supply contracts and shipped more than 55 thousand tonnes of illegally mined sand to both corporate buyers and private individuals. Specialists assessed environmental damage at over four and a half million Belarusian roubles. Police opened a criminal case for abuse of office or authority, carrying penalties of up to ten years in prison.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. Based on a regional police statement; suspects remain under investigation and the company name and exact site are not disclosed.",
+   "url": "https://tomin.by/news/brest-region/9545-nezakonnaya-dobycha-peska-pruzhany",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "фигурируют двое сообщников — 40-летний учредитель фирмы и ее 57-летний директор.",
+    "с площадки успели вывезти свыше 55 тысяч тонн песка."
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -124,9 +171,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "TOMIN.BY",
+   "url": "https://tomin.by/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-3",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-2",
    "date": "2026-12-11",

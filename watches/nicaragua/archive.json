@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "nicaragua",
  "records": [
   {
@@ -146,6 +146,55 @@
     "se les multaba con cinco mil córdobas, a los por segunda se les multaba con diez mil"
    ],
    "siteType": "lake"
+  },
+  {
+   "id": "NIC-004",
+   "title": "El imperio minero que iluminó una montaña para Ortega y fue confiscado en silencio en Nicaragua",
+   "titleEn": "The sand and stone mining empire that lit a mountain for Ortega and was quietly confiscated in Nicaragua",
+   "publisher": "Infobae",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2026-12-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 03 Dic, 2026 03:56 p. m. EST",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Nicaragua"
+   ],
+   "basins": [
+    "ni-rivers"
+   ],
+   "counties": [
+    "Managua"
+   ],
+   "location": "Cerro Motastepe and western Managua, Nicaragua",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "governance",
+    "concessions",
+    "politics",
+    "construction supply"
+   ],
+   "summary": "Nicaragua's Ortega-Murillo regime quietly dismantled and confiscated the mining conglomerate Inversiones Mineras S.A. (Imisa) and its flagship construction-sand supplier Arenas Nacionales (ANSA), Infobae reported, citing an investigation by Divergentes. Built from four state companies transferred to Sandinista unions in 1992 under longtime manager Walter Antonio Luna Doña, the group came to control more than 18,400 hectares of sand, quarry stone, lime, and gold concessions, supplying much of the Pacific region's construction materials from Cerro Motastepe outside Managua. After Nicaragua re-established diplomatic ties with Beijing and awarded over one million hectares in mining concessions to Chinese companies, the Ministry of Energy and Mines cancelled 12 of Imisa's concessions in January 2026, alleging administrative and tax breaches.",
+   "hasLocalSummary": false,
+   "limitations": "Secondary reporting summarizing an investigation by exiled outlet Divergentes; Nicaraguan authorities issued no public comment on the cancellations. English headline and summary are machine-assisted translations.",
+   "url": "https://www.infobae.com/nicaragua/2026/12/03/el-imperio-minero-que-ilumino-una-montana-para-ortega-y-fue-confiscado-en-silencio-en-nicaragua/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "E n 1992, cuando el Gobierno de Violeta Barrios de Chamorro intentó privatizar las minas estatales",
+    "controlar más de 18,400 hectáreas de territorio nacional",
+    "El Ministerio de Energía y Minas le canceló de un plumazo 12 concesiones",
+    "En enero de 2026, el golpe finalmente alcanzó a Luna."
+   ],
+   "siteType": "inland pit"
   }
  ],
  "sources": [
@@ -178,9 +227,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-4",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-3",
    "date": "2026-12-14",

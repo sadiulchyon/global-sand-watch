@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "honduras",
  "records": [
   {
@@ -1378,6 +1378,53 @@
     "con 15 bultos listos para ser cargados en una volqueta"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HND-029",
+   "title": "Hondureño fallece en incidente con volqueta en río Guayape",
+   "titleEn": "Honduran worker killed in dump-truck rollover while extracting sand from the Guayape River",
+   "publisher": "Once Noticias",
+   "authors": "Elisa Reyes",
+   "category": "News",
+   "date": "2026-12-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2 de diciembre de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Olancho"
+   ],
+   "location": "Las Delicias sector, Guayape River, Juticalpa, Olancho",
+   "rivers": [
+    "Guayape River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "deaths",
+    "safety",
+    "labour",
+    "river extraction"
+   ],
+   "summary": "A 33-year-old Honduran sand worker died during riverbed sand extraction operations on the Guayape River in the Las Delicias sector of Juticalpa, Olancho, Once Noticias reported. According to the Juticalpa Fire Department, Carlos Antonio García—an assistant working with a heavy dump truck used to haul sand—was trapped when the vehicle fell into an excavation hole in the river and nearly overturned onto its left side in the water. Firefighters recovered the victim's body from the river beach. Authorities had not yet determined whether unstable ground collapsed beneath the truck's weight or whether other workers were present, highlighting the workplace hazards faced by river sand extractors operating heavy machinery on uneven channels.",
+   "hasLocalSummary": false,
+   "limitations": "Initial emergency-response report; does not state whether the sand extraction operation was permitted or identify the truck owner. English headline and summary are machine-assisted translations.",
+   "url": "https://oncenoticias.hn/nacionales/mientras-extraia-arena-en-rio-guayape-pierde-la-vida-hondureno-aplastado-por-volqueta-olancho-honduras/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "dejó como resultado la muerte de un hondureño de 33 años, en un hecho registrado en el sector de Las Delicias"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1430,9 +1477,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Once Noticias",
+   "url": "https://oncenoticias.hn/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-9",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-8",
    "date": "2026-12-14",

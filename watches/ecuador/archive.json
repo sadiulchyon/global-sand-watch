@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "ecuador",
  "records": [
   {
@@ -1534,6 +1534,57 @@
     "constantes inspecciones de los lugares, con la finalidad de verificar el cumplimiento de las normas establecidas por la ley, al menos una vez al mes"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "ECU-031",
+   "title": "Ecuador reactiva las concesiones de áridos y pétreos",
+   "titleEn": "Ecuador reopens mining registry for small-scale sand, gravel, and stone concessions in Guayas pilot corridor",
+   "publisher": "Importaciones Ecuador",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2026-12-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Mié, 09/12/2026 - 04:27",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Guayas"
+   ],
+   "location": "Guayaquil–Daule–Samborondón corridor, Guayas",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "regulation",
+    "permits",
+    "sand",
+    "gravel",
+    "protected-areas"
+   ],
+   "summary": "Through Ministerial Agreement MAE-MAE-2026-0047-AM and ARCOM Resolution ARCOM-ARCOM-2026-0017-R, Ecuador began a gradual reopening of its National Mining Registry—closed to new applications since January 2018—with a pilot authorizing small-scale sand, gravel, and crushed-stone concessions in the rapidly urbanizing Guayaquil, Daule, and Samborondón corridor. The Ministry of Environment and Energy cited structural construction-aggregate demand through 2045 and required engineer-designed exploitation plans under ARCOM and municipal oversight. The analysis highlighted environmental tensions around Guayaquil's Cerro Azul protected dry forest, declared in March 2026 over roughly eight hundred eighty hectares where about 84 percent retains natural cover and ministerial studies warn of drainage alteration, erosion, and sedimentation.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.importacionesecuador.com.ec/articulos/ecuador-reactiva-las-concesiones-de-aridos-y-petreos",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "MAE-MAE-2026-0047-AM",
+    "ARCOM-ARCOM-2026-0017-R",
+    "enero de 2018",
+    "período 2024-2045",
+    "marzo de 2026",
+    "880,20 hectáreas",
+    "aproximadamente el 84 %"
+   ]
   }
  ],
  "sources": [
@@ -1726,9 +1777,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Importaciones Ecuador",
+   "url": "https://www.importacionesecuador.com.ec/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-8",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",

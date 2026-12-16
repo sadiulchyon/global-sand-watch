@@ -6967,6 +6967,99 @@
    "collectedAt": "2026-12-15",
    "figureQuotes": [],
    "siteType": "lake"
+  },
+  {
+   "id": "NGA-150",
+   "title": "How 3 children died in Katsina pit collapse",
+   "titleEn": "Three children killed and six injured in Katsina sand pit collapse",
+   "publisher": "Daily Trust",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-12-14T05:05:20+01:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "ng-rivers"
+   ],
+   "counties": [
+    "Katsina"
+   ],
+   "location": "Tama community, Bindawa Local Government Area",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "deaths",
+    "pit collapse",
+    "child labour",
+    "artisanal mining",
+    "safety"
+   ],
+   "summary": "Three children under 15 years old died and six others were injured when a sand excavation pit collapsed in Tama community, Bindawa Local Government Area of Katsina State, while residents dug sand for mud blocks and home repairs, Daily Trust reported. Residents and nearby construction workers rescued trapped victims from beneath the sand; the three boys, including a 13-year-old junior secondary student, were buried on Saturday, while seriously hurt victims were taken to hospitals including the Orthopaedic Hospital in Katsina. Relatives said some children went to the generations-old community pit on a non-school day to earn money. Katsina Governor Dikko Umaru Radda expressed condolences—citing eight injured in his official statement—and warned stakeholders to secure hazardous excavation sites.",
+   "hasLocalSummary": false,
+   "limitations": "The report notes a discrepancy between its lead count of six injured and the governor's condolence statement citing eight injured, and gives Friday while an earlier Daily Trust brief gave Saturday for the collapse. Basin ng-rivers is used per Nigeria basin rules.",
+   "url": "https://dailytrust.com/how-3-children-died-in-katsina-pit-collapse/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Abu Kasim, Abdulmudallib Bashir and Yasir Bishir, all below 15 years.",
+    "death of his nephew, 13-year-old Abdulmudallib Bashir, who was also trapped in the pit."
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "NGA-151",
+   "title": "Tension in Anambra community over planned resumption of sand mining activities",
+   "titleEn": "Anambra community protests planned reopening of sealed sand mining site",
+   "publisher": "The Sun Nigeria",
+   "authors": "Aloysius Attah",
+   "category": "News",
+   "date": "2026-12-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09 December 2026 12:55 am WAT",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "ng-rivers"
+   ],
+   "counties": [
+    "Anambra"
+   ],
+   "location": "Umudimisi village, Umuoru Uga, Aguata Local Government Area",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "protest",
+    "gully erosion",
+    "ban",
+    "deaths",
+    "community resistance"
+   ],
+   "summary": "Hundreds of residents of Umudimisi village in Uga, Aguata Local Government Area of Anambra State, held a peaceful protest against reported plans to reopen a local sand mining site sealed by the state government in September 2026, The Sun Nigeria reported. Umudimisi Development Union chairman Ibeabuchi Umeugochukwu said the community had outlawed sand extraction after gully erosion, environmental degradation, and alleged intimidation and violence against critics. Youth leader Ifeanyi Okpala warned youths were growing restive over alleged efforts by a former community chairman to resume mining at the sealed site. Resident Ngozi Umeigwilo said she had lost relatives buried alive in a landslide at the site and that expanding gullies threatened to swallow her family home. Villagers urged state ministries to uphold the ban.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations of past killings, intimidation, and plans to reopen the sealed site come from community protesters; neither state officials nor the accused former community chairman (whose name is omitted) were quoted. Basin ng-rivers is assigned for inland Aguata.",
+   "url": "https://thesun.ng/tension-in-anambra-community-over-planned-resumption-of-sand-mining-activities/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "community beach sealed off by government in September 2026, owing to safety and ecological concerns"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -7422,6 +7515,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-15",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-14",
    "date": "2026-12-15",

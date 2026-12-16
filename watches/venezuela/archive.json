@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "venezuela",
  "records": [
   {
@@ -951,6 +951,56 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "VEN-021",
+   "title": "Venezuela: plantan más de 17 mil árboles nativos para recuperar el bosque seco degradado por la minería de arena en la península de Macanao",
+   "titleEn": "Venezuela: over 17,000 native trees planted to restore dry forest degraded by sand mining on Macanao Peninsula",
+   "publisher": "Mongabay Latam",
+   "authors": "Emilia Delfino",
+   "category": "Context",
+   "date": "2026-12-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-12-02T14:00:57+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Venezuela"
+   ],
+   "basins": [
+    "ve-rivers"
+   ],
+   "counties": [
+    "Nueva Esparta"
+   ],
+   "location": "Macanao Peninsula (San Francisco, Horcón, Quebrada La Piedra, and Quebrada Chica), Margarita Island, Nueva Esparta",
+   "rivers": [
+    "Quebrada La Piedra",
+    "Quebrada Chica"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "restoration",
+    "deforestation",
+    "biodiversity",
+    "construction supply"
+   ],
+   "summary": "Conservation group Provita and residents of San Francisco and Horcón have planted more than 17 thousand native trees across at least 30 species to rehabilitate dry forests degraded by decades of construction sand mining on Venezuela's Macanao Peninsula, Mongabay Latam reported. Since the 1960s and 1970s, sand quarries supplying concrete for Margarita Island's tourism and urban boom stripped native vegetation from mountain ravines including Quebrada La Piedra and Quebrada Chica. Launched in 2006 as a complement to efforts protecting the endangered yellow-shouldered amazon parrot, Provita's Guayacán restoration project operates community nurseries and replants native guayacán and palo sano trees directly inside former sand-extraction zones.",
+   "hasLocalSummary": false,
+   "limitations": "Focuses on ecological restoration of historical sand-mining scars; does not quantify current sand extraction rates on Margarita Island. English headline and summary are machine-assisted translations.",
+   "url": "https://es.mongabay.com/2026/12/venezuela-plantan-miles-arboles-nativos-recuperar-bosque-seco-degradado-mineria/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Desde 2006, la organización conservacionista Provita ejecuta un proyecto de restauración",
+    "empezó a degradarse en las décadas de 1960 y 1970, debido a la extracción de arena",
+    "sembrado un poco más de 17 000 árboles de por lo menos 30 especies nativas en dos quebradas"
+   ],
+   "siteType": "inland pit"
   }
  ],
  "sources": [
@@ -993,9 +1043,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Mongabay Latam",
+   "url": "https://es.mongabay.com/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-8",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",

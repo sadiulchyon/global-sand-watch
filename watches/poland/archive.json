@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "watch": "poland",
  "records": [
   {
@@ -1992,6 +1992,105 @@
     "Szacowany koszt wszystkich prac to około 15 milionów złotych"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "POL-041",
+   "title": "Wydobycie piasku lub żwiru na własne potrzeby. Jak legalnie prowadzić wydobycie?",
+   "titleEn": "Kielce mining office clarifies legal limits for private sand and gravel extraction in Poland",
+   "publisher": "CKinfo.pl",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2026-12-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 grudnia 2026",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "vistula"
+   ],
+   "counties": [
+    "Świętokrzyskie"
+   ],
+   "location": "Kielce and Chęciny, Świętokrzyskie Voivodeship",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "regulation",
+    "permits",
+    "licensing",
+    "governance"
+   ],
+   "summary": "The District Mining Office in Kielce issued a public reminder outlining legal conditions for individuals extracting sand or gravel for personal use in Świętokrzyskie Voivodeship, CKinfo.pl reported citing the Chęciny municipality. Under Polish mining rules, landowners or perpetual usufruct holders may extract up to 10 cubic metres of sand or gravel per calendar year solely for personal, non-commercial use without selling or transferring the mineral, provided they submit formal notification to the mining office director at least 7 days in advance. The annual 10-cubic-metre cap applies cumulatively across all parcels owned by the individual. Any extraction exceeding this threshold or intended for commercial disposal requires a formal mining concession from the county governor or voivodeship marshal.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. Regulatory guidance notice relayed via local news; does not report enforcement statistics or specific violation cases.",
+   "url": "https://ckinfo.pl/wydobycie-piasku-lub-zwiru-na-wlasne-potrzeby-jak-legalnie-prowadzic-wydobycie/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "dotyczy wydobycia piasku lub żwiru w ilości do 10 m3 w roku kalendarzowym.",
+    "Zgłoszenia zamiaru wydobycia piasku lub żwiru należy dokonać z 7-dniowym wyprzedzeniem."
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "POL-042",
+   "title": "Kopalnia kruszywa w Strzegowie. Mieszkańcy mogą zgłaszać uwagi",
+   "titleEn": "Wolin municipality reopens public consultation on proposed Strzegowo open-pit aggregate mine",
+   "publisher": "Kamienskie.info",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-12-11T12:41:05+01:00",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "pl-oder"
+   ],
+   "counties": [
+    "West Pomeranian"
+   ],
+   "location": "Strzegowo, Wolin Municipality, West Pomeranian Voivodeship",
+   "rivers": [],
+   "materials": [
+    "Aggregates",
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "public consultation",
+    "permits",
+    "quarrying",
+    "environmental impact",
+    "governance"
+   ],
+   "summary": "Wolin's mayor reopened public consultation from December 10 through January 8, 2027 on an environmental decision for a proposed open-pit natural aggregate mine in Strzegowo, Kamienskie.info reported. Planned by Ostromice-based company LENKO on parcel 33/4 in Strzegowo, the environmental review had been suspended in November 2025 pending the investor's environmental impact report and resumed in June 2026. Following supplemental documentation from the developer and project conditions agreed upon by the Regional Director for Environmental Protection in Szczecin, residents can inspect the updated environmental dossier at Wolin Town Hall and submit written, electronic, or oral objections. Municipal officials noted the environmental procedure does not yet authorize extraction, and all public submissions must be reviewed before any decision.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. Reports procedural consultation details; does not disclose the proposed quarry acreage, planned annual aggregate tonnage, or specific environmental conditions.",
+   "url": "https://kamienskie.info/kopalnia-kruszywa-w-strzegowie-mieszkancy-moga-zglaszac-uwagi/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Od 10 grudnia, mieszkańcy mogą zapoznawać się z uzupełnioną dokumentacją środowiskową",
+    "na działce nr 33/4 w obrębie ewidencyjnym Strzegowo.",
+    "W listopadzie 2025 roku zostało ono zawieszone do czasu przedłożenia przez inwestora raportu",
+    "W czerwcu 2026 roku postępowanie wznowiono, umożliwiając również społeczeństwu udział",
+    "Mieszkańcy mają na to czas do 8 stycznia 2027 roku."
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -2274,9 +2373,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "CKinfo.pl",
+   "url": "https://ckinfo.pl/",
+   "kind": "Context",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kamienskie.info",
+   "url": "https://kamienskie.info/",
+   "kind": "News",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-10",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-9",
    "date": "2026-12-12",

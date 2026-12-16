@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "ivory-coast",
  "records": [
   {
@@ -1940,6 +1940,54 @@
     "à l’instar de trois autres zones côtières antérieurement visitées"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "CIV-041",
+   "title": "Côte d’Ivoire-AIP/ Des ONG mobilisent les communautés contre l’érosion côtière et la dégradation de l’environnement à Sassandra",
+   "titleEn": "NGO coalition urges Sassandra coastal villages in Ivory Coast to halt commercial marine sand extraction",
+   "publisher": "Agence Ivoirienne de Presse",
+   "authors": "Landry Koudou",
+   "category": "News",
+   "date": "2026-11-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-11-27T20:09:32+00:00",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "basins": [
+    "ci-coast"
+   ],
+   "counties": [
+    "Gboklè"
+   ],
+   "location": "Bassa, Lebleko and Niézéko villages, Sassandra Department",
+   "rivers": [
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand",
+    "coastal erosion",
+    "NGOs",
+    "mangroves",
+    "community mobilization"
+   ],
+   "summary": "A coalition of three non-governmental organizations toured the coastal villages of Bassa, Lebleko, and Niézéko in Ivory Coast's Sassandra Department on November 26, 2026 to mobilize residents against coastal erosion and commercial marine sand extraction, the Agence Ivoirienne de Presse reported. Bringing together the Degnan Institute of Education for Rural Development, Lean On Me, and the African Programme for Flora Protection, the coalition urged communities participating in a 12-month coastal environmental competition to halt commercial marine sand removal, which coordinator Lago Sylvie Zokou warned weakens the shoreline against sea advance. At Lebleko, where advancing seas threaten homes and cemeteries, organizers launched mangrove tree planting, while University of San Pedro marine researcher Gozoua Emmanuel highlighted coastal vegetation's role in stabilizing soils.",
+   "hasLocalSummary": false,
+   "limitations": "The dispatch does not quantify marine sand extraction volumes or identify operators, and the dateline shows 28 nov 2026 while article metadata records 2026-11-27. English headline and summary are machine-assisted translations.",
+   "url": "https://www.aip.ci/cote-divoire-aip-des-ong-mobilisent-les-communautes-contre-lerosion-cotiere-et-la-degradation-de-lenvironnement-a-sassandra/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "la coalition a effectué, jeudi 26 novembre 2026, une tournée de sensibilisation dans les villages de Bassa, Lebleko et Niézéko, engagés dans un concours de responsabilité environnementale lancé en juillet pour une durée de 12 mois."
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2202,9 +2250,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Agence Ivoirienne de Presse",
+   "url": "https://www.aip.ci/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-8",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",

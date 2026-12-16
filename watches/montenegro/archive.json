@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "montenegro",
  "records": [
   {
@@ -1942,6 +1942,58 @@
     "Postupajući po prijavi građana od 3. januara 2023. godine"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MNE-041",
+   "title": "Šteta od ekološkog kriminala 8,7 miliona eura, država najavljuje strože kazne",
+   "titleEn": "Montenegro counts €8.7 million in environmental crime damages as Morača gravel poaching persists",
+   "publisher": "Radio-Televizija Nikšić",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-11-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25.11.2026.",
+   "studyPeriod": "Not specified",
+   "language": "Montenegrin",
+   "countries": [
+    "Montenegro"
+   ],
+   "basins": [
+    "me-rivers"
+   ],
+   "counties": [
+    "Podgorica"
+   ],
+   "location": "Central Montenegro and Morača River",
+   "rivers": [
+    "Morača"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "illegal mining",
+    "river damage",
+    "enforcement",
+    "fines",
+    "policy",
+    "corruption"
+   ],
+   "summary": "Environmental crime caused an estimated eight point seven million euros in damages across Montenegro in 2026 across 66 criminal complaints, with illegal river gravel extraction concentrated in the central region along the Morača River, Radio-Televizija Nikšić reported. Supreme State Prosecutor's Office figures show prosecutors handled 364 environmental crime cases in the first half of 2026, issuing 41 indictments, dismissing 17 complaints, and keeping 306 cases under preliminary inquiry. Civic activist Vuk Vujisić told public broadcaster TVCG that cumulative natural-resource theft reaches tens of millions of euros annually, blaming inspector shortages, inadequate equipment, and localized corruption. Montenegro's Justice Ministry announced legal amendments raising maximum corporate environmental-crime fines to 24 million euros—or 40 million euros for the gravest offenses—and allowing exclusion of offending firms from public tenders, concessions, and licenses.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. National damage and caseload statistics cover all environmental crimes—including logging and illegal construction—without isolating the monetary share caused solely by gravel extraction.",
+   "url": "https://rtnk.me/drustvo/steta-od-ekoloskog-kriminala-87-miliona-eura-drzava-najavljuje-stroze-kazne/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Tokom ove godine podnijeto je 66 krivičnih prijava zbog ekološkog kriminala, a procijenjena šteta iznosi čak 8,7 miliona eura.",
+    "u prvoj polovini 2026. godine u radu imalo 364 predmeta, od kojih je 41 završen podnošenjem optužnog akta, dok je 17 predmeta okončano odbacivanjem krivične prijave. U fazi izviđaja je 306 predmeta",
+    "iznose od najmanje 24 miliona eura, odnosno 40 miliona eura za najteža djela."
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -2024,9 +2076,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Radio-Televizija Nikšić",
+   "url": "https://rtnk.me/",
+   "kind": "News",
+   "languages": [
+    "Montenegrin"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-8",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",

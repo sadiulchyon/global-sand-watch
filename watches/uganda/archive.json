@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "uganda",
  "records": [
   {
@@ -3511,6 +3511,57 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "lake"
+  },
+  {
+   "id": "UGA-084",
+   "title": "Unregulated artisanal sand mining in Adjumani threatens critical water sources, bridges",
+   "titleEn": "Unregulated artisanal sand mining in Adjumani threatens streams and bridges",
+   "publisher": "Plexii",
+   "authors": "John Unzima",
+   "category": "Context",
+   "date": "2026-11-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Nov 17, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Adjumani"
+   ],
+   "location": "Pachara and Pakele sub-counties, Adjumani District",
+   "rivers": [
+    "Asisi River",
+    "Ayugi River",
+    "Adidi Stream"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal mining",
+    "bridge damage",
+    "cross-border trade",
+    "artisanal mining",
+    "regulation"
+   ],
+   "summary": "Unregulated artisanal sand mining along streams in Uganda's Adjumani District is damaging aquatic habitats, undermining bridge foundations, and supplying cross-border construction markets without oversight or local revenue collection, Plexii reported. Along the Asisi River in Pachara Sub-County, deep digging has left a nearly two-kilometre stretch of degraded riverbed, with a local social worker estimating 20 trucks haul sand daily while women, men, and children work into the night. At the Ayugi River bordering Amuru District, trucks from Gulu City, Elegu, and Nimule in South Sudan extract sand around the clock, and at Adidi Stream in Pakele, excavations beneath Adidi Bridge threaten its collapse. District officials cited limited Environmental Police mobility and said Adjumani is reviewing local ordinances as Uganda develops its Building Substances Bill, 2025.",
+   "hasLocalSummary": false,
+   "limitations": "Truck counts are a local social worker's estimate because sub-county authorities keep no extraction records; the report was produced under a Danida-funded civil society environmental accountability project.",
+   "url": "https://plexii.org/news/mining/unregulated-artisanal-sand-mining-adjumani-threatens-critical-water-sources-bridges",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "An estimated 20 trucks haul sand from the river daily, according to a local social worker.",
+    "The Ministry of Energy and Mineral Development is also developing the Building Substances Bill, 2025 that will regulate sand mining"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3753,9 +3804,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Plexii",
+   "url": "https://plexii.org/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-14",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-13",
    "date": "2026-12-14",

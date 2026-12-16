@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "senegal",
  "records": [
   {
@@ -2293,6 +2293,100 @@
     "malgré l’arrêté ministériel n° 6305 MMITPME-DMG en date du 8 juin 2009"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SEN-049",
+   "title": "Tambacounda : un projet de recherche sur les matériaux de construction en gestation",
+   "titleEn": "Senegal mines minister meets Tambacounda sand operators over shortages and seasonal tributary collection",
+   "publisher": "Agence de Presse Sénégalaise",
+   "authors": "Abdoulaye Diallo",
+   "category": "News",
+   "date": "2026-11-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-11-23T16:24:57+00:00",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Tambacounda"
+   ],
+   "location": "Tambacounda, Sinthiou Malème, Bélé (Bakel) and Nétéboulou",
+   "rivers": [
+    "Gambia River tributaries"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "shortages",
+    "quarries",
+    "permits",
+    "governance",
+    "construction sand"
+   ],
+   "summary": "Senegal's Minister of Mines and Geology, Cheikhou Oumar Seck, met construction-sand operators in Tambacounda on November 23 to address supply shortages and discuss potentially authorizing seasonal collection of excess sand from tributaries of the Gambia River, APS reported. Chaired by departmental prefect Alioune Badara Mbengue, the consultation reviewed municipal quarry allocations, with Seck noting that Bélé in Bakel and Nétéboulou had already granted quarry sites while the mayor of Sinthiou Malème pledged action at the next council meeting. Regional mines director Diéry Abdoul Diallo cited lateritic and clay subsoils alongside municipal council delays as key barriers to opening public sand quarries. Seck announced a forthcoming Directorate of Mines research project on construction materials and promised to consult the environment minister on ecological concerns.",
+   "hasLocalSummary": false,
+   "limitations": "The wire dispatch does not give sand prices, extraction volumes, or independent environmental assessments of seasonal tributary sand removal. Year 2026 is from page metadata; dateline gives 23 nov. English headline and summary are machine-assisted translations.",
+   "url": "https://aps.sn/tambacounda-un-projet-de-recherche-sur-les-materiaux-de-construction-en-gestation/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Tambacounda, 23 nov (APS)"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "SEN-050",
+   "title": "Matériaux de construction : Le prix du sable recule de 10,4 % et entraîne à la baisse les matériaux de base",
+   "titleEn": "Senegal dune sand prices drop over ten percent in Q3 2026 while gravel prices rise",
+   "publisher": "Dakaractu",
+   "authors": "Dakaractu",
+   "category": "News",
+   "date": "2026-11-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-11-08T12:31:00-01:00",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [],
+   "location": "National",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "prices",
+    "markets",
+    "dune sand",
+    "gravel",
+    "supply"
+   ],
+   "summary": "Dune sand prices in Senegal fell by just over ten percent in the third quarter of 2026 compared with the previous quarter, driving a slight decline in the national index of basic building materials, Dakaractu reported, citing the National Agency of Statistics and Demography (ANSD). ANSD attributed the decline to continued easing after 2025 supply disruptions. Nationally, a 16-cubic-metre load of dune sand averaged 79 226 CFA francs, down from 88 836 CFA francs in the second quarter of 2026 and 93 026 CFA francs in the third quarter of 2025. While ordinary cement and rebar also edged lower, gravel moved in the opposite direction, rising over one and a half percent over the quarter.",
+   "hasLocalSummary": false,
+   "limitations": "The report summarizes national average prices from ANSD's construction-cost note without breaking down regional sand prices or identifying specific dune quarries. Site type beach is used for coastal dune sand. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dakaractu.com/Materiaux-de-construction-Le-prix-du-sable-recule-de-104-et-entraine-a-la-baisse-les-materiaux-de-base_a277951.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "les prix des matériaux de base de 1,3 % au troisième trimestre 2026.",
+    "Les 16 m³ de sable de dune coûtent en moyenne nationale 79 226 FCFA, contre 88 836 FCFA au deuxième trimestre 2026 et 93 026 FCFA au troisième trimestre 2025."
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2515,9 +2609,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Agence de Presse Sénégalaise",
+   "url": "https://aps.sn/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-10",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-9",
    "date": "2026-12-14",

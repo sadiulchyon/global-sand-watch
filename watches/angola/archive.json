@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "watch": "angola",
  "records": [
   {
@@ -983,6 +983,52 @@
     "A extracção de inertes em áreas distintas das"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "AGO-021",
+   "title": "Cidadão morre soterrado durante extracção de pedras no Quêssua",
+   "titleEn": "Man dies buried in collapse at aggregate extraction site in Quêssua, Malanje",
+   "publisher": "O País Angola",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-12-12T12:56:37+01:00",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Angola"
+   ],
+   "basins": [
+    "ao-other"
+   ],
+   "counties": [
+    "Malanje"
+   ],
+   "location": "Alto Guiné neighbourhood, Quêssua municipality",
+   "rivers": [],
+   "materials": [
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "deaths",
+    "pit collapse",
+    "aggregates",
+    "safety"
+   ],
+   "summary": "An Angolan citizen died after being buried by a rockfall while extracting stone at an aggregates extraction area in Alto Guiné neighbourhood, Quêssua municipality, Malanje Province, O País Angola reported. Civil Protection and Fire Service teams from Malanje and Quêssua, working alongside the Criminal Investigation Service, recovered the victim's body on Friday, December 11. Authorities said difficult conditions at the collapse site forced rescue personnel to bring in a backhoe excavator to clear debris and retrieve the body, which was then transferred to the Quêssua Municipal Hospital morgue. The brief dispatch did not state whether the extraction site was licensed or whether other workers were present.",
+   "hasLocalSummary": false,
+   "limitations": "The brief report describes stone extraction in an aggregates area (área de exploração de inertes) without naming a river, confirming whether sand or gravel was also extracted, or giving the victim's age or licensing status. English headline and summary are machine-assisted translations.",
+   "url": "https://opais.ao/ultima_hora/cidadao-morre-soterrado-durante-extraccao-de-pedras-no-quessua/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "O corpo do cidadão foi removido nesta sexta-feira, 11, pelos efectivos dos Comandos Municipais"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -1108,6 +1154,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-5",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-4",
    "date": "2026-12-13",

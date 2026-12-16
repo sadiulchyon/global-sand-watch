@@ -6188,6 +6188,101 @@
     "an initiative amounting to RM 25,800, which will be distributed to 43 people from six villages"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "MYS-130",
+   "title": "Seabed Sand Mining Generates Over RM53.38 Mln As Of October",
+   "titleEn": "Malaysia federal revenue from Selangor seabed sand mining surpasses RM53.38 million through October",
+   "publisher": "Bernama",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-11-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25/11/2026 09:41 PM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-coast"
+   ],
+   "counties": [
+    "Selangor"
+   ],
+   "location": "Offshore waters near Port Klang, Selangor",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Revenue",
+    "Monitoring",
+    "Regulation"
+   ],
+   "summary": "Offshore seabed sand mining in federal waters off Selangor generated more than RM53.38 million in federal revenue through October, according to Director General of Federal Lands and Mines Datuk Mohd Fauzi Mohd Yatim. Speaking during a maritime inspection aboard the Marine Department vessel MV Polaris off Port Klang, he credited digital tracking platforms including the Dredging and Disposal Management System (DDMS) with curbing leakage after annual collections climbed from RM15.65 million in 2024 to RM75.15 million the following year. Federal royalties stand at RM1 per cubic metre for domestic sand and RM4.50 per cubic metre for exports, with dredgers continuously tracked in the Exclusive Economic Zone under threat of licence revocation.",
+   "hasLocalSummary": false,
+   "limitations": "State news agency report based on federal agency briefing; does not disclose total extracted seabed sand volumes or environmental impact assessments.",
+   "url": "https://web26.bernama.com/en/news.php?id=2639479",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Seabed sand mining activities in waters off Selangor have generated over RM53.38 million for the federal government as of October this year",
+    "following an increase in revenue from RM15.65 million in 2024 to RM75.15 million last year",
+    "RM1 per cubic metre of sand for domestic use, and RM4.50 per cubic metre for export purposes"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "MYS-131",
+   "title": "Perlombongan Pasir Dasar Laut Sumbang Lebih RM53.38 Juta Kepada Hasil Kerajaan Setakat Oktober",
+   "titleEn": "Malaysia federal seabed sand mining generates over RM53.38 million in revenue through October 2026",
+   "publisher": "BernamaBiz",
+   "authors": "Bernama",
+   "category": "News",
+   "date": "2026-11-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25/11/2026 09:42 PM",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-coast"
+   ],
+   "counties": [
+    "Selangor"
+   ],
+   "location": "Port Klang and offshore waters beyond three nautical miles off Selangor",
+   "rivers": [],
+   "materials": [
+    "Sea sand"
+   ],
+   "topics": [
+    "Marine dredging",
+    "Revenue",
+    "Monitoring technology",
+    "Policy and regulation"
+   ],
+   "summary": "Offshore seabed sand mining beyond Malaysia's three-nautical-mile state limit generated more than RM53.38 million in federal revenue through October 2026, following RM15.65 million in 2024 and RM75.15 million in 2025, Bernama reported during a Port Klang monitoring inspection off Selangor. Federal Lands and Mines Director-General Mohd Fauzi Mohd Yatim credited the revenue growth to digital tracking via the Dredging and Disposal Management System (DDMS) and Executive Information System (EIS), which continuously verify vessel locations and dredged volumes in the Exclusive Economic Zone under the Continental Shelf Act 1966. Royalties are set at RM1 per cubic meter for domestic use and RM4.50 for export, with license revocation threatened for exceeding operating hours or mapped boundaries.",
+   "hasLocalSummary": false,
+   "limitations": "State news agency report relying on a federal media tour and official figures without independent marine-impact assessment. English headline and summary are machine-assisted translations.",
+   "url": "https://bernamabiz.com/news-bm.php?id=2639438",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "EKONOMI • 25/11/2026 09:42 PM Perlombongan Pasir Dasar Laut Sumbang Lebih RM53.38 Juta",
+    "Aktiviti perlombongan pasir dasar laut di luar perairan negeri menyumbang lebih RM53.38 juta kepada hasil Kerajaan Persekutuan setakat Oktober tahun ini",
+    "jumlah kutipan meningkat daripada RM15.65 juta pada 2024 kepada RM75.15 juta pada 2025",
+    "kadar hasil yang dikenakan ialah RM1 bagi setiap meter padu pasir untuk kegunaan tempatan dan RM4.50 bagi setiap meter padu untuk tujuan eksport",
+    "Akta Pelantar Benua 1966 (Akta 83)"
+   ],
+   "siteType": "Seabed / marine"
   }
  ],
  "sources": [
@@ -6420,9 +6515,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "BernamaBiz",
+   "url": "https://bernamabiz.com/",
+   "kind": "News",
+   "languages": [
+    "Malay"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-12",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-11",
    "date": "2026-12-15",
