@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "watch": "malaysia",
  "records": [
   {
@@ -6141,6 +6141,53 @@
     "had destroyed more than 4ha, equivalent to seven football fields"
    ],
    "siteType": "estuary"
+  },
+  {
+   "id": "MYS-129",
+   "title": "Landas Gives Back CSR Programme: RM25,800 distributed to individuals affected by sand dredging",
+   "titleEn": "Landas Gives Back CSR Programme: RM25,800 distributed to individuals affected by sand dredging",
+   "publisher": "DayakDaily",
+   "authors": "Ashley Sim",
+   "category": "News",
+   "date": "2023-02-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Feb 2, 2023 @ 18:44",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-rivers"
+   ],
+   "counties": [
+    "Sarawak"
+   ],
+   "location": "Kampung Segedup, Kampung Paroh, Kampung Maong, Kampung Sandong, Kampung Rantau Panjang and Kampung Sejijak",
+   "rivers": [
+    "not stated"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "compensation",
+    "licensed sand extraction",
+    "livelihoods",
+    "corporate social responsibility"
+   ],
+   "summary": "The Sarawak Land and Survey Department announced an initiative requiring companies licensed to extract sand in Sarawak to contribute to people who have lost income or been affected by sand dredging. At its first handover in Kuching, RM25,800 from the social responsibility fund of Magna Focus Sdn Bhd, a sand extraction licensee operating near the villages concerned, was distributed to 43 people from six villages: Kampung Segedup, Paroh, Maong, Sandong, Rantau Panjang and Sejijak. The report, based on a department press release, does not say which water body is dredged or how incomes were affected.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a government press release; the dredged river is not named, so the national tag is used and the basin is assumed.",
+   "url": "https://dayakdaily.com/landas-gives-back-csr-programme-rm25800-distributed-to-individuals-affected-by-sand-dredging/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "an initiative amounting to RM 25,800, which will be distributed to 43 people from six villages"
+   ],
+   "siteType": "not stated"
   }
  ],
  "sources": [
@@ -6376,6 +6423,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-11",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "australia",
  "records": [
   {
@@ -1254,6 +1254,57 @@
     "they were going to mine 10 hectares of our property boundaries"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "AUS-026",
+   "title": "Law change that helped LNP donor avoid prosecution would be investigated in NSW, former ICAC commissioner says",
+   "titleEn": "Law change that helped LNP donor avoid prosecution would be investigated in NSW, former ICAC commissioner says",
+   "publisher": "ABC News",
+   "authors": "Mark Solomons and Mark Willacy",
+   "category": "News",
+   "date": "2015-01-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted Fri 30 Jan 2015 at 2:56pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-southeast"
+   ],
+   "counties": [
+    "Queensland"
+   ],
+   "location": "Harlin, upper Brisbane River, south-east Queensland",
+   "rivers": [
+    "Brisbane River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "retrospective law change",
+    "political donations",
+    "anti-corruption",
+    "riverbank erosion",
+    "remediation funding"
+   ],
+   "summary": "A former head of the NSW Independent Commission Against Corruption told the ABC that a retrospective change to Queensland's river quarrying law, which made Karreman Quarries' past extraction lawful and ended a planned prosecution, would have been investigated in New South Wales. The change let the company keep taking sand and gravel from the Brisbane River at Harlin, a business the ABC put at more than $15 million a year. Farmers upstream have long blamed the extraction for riverbank erosion, and a Griffith University geomorphologist said it triggered upstream erosion. The report adds that the state had since allocated $1.6 million for riverbank remediation at Harlin and that the company had given $75,000 to the governing party. The deputy premier denied any link to donations.",
+   "hasLocalSummary": false,
+   "limitations": "Follow-up to the ABC's 2014 reporting on the same case (held separately); adds the former ICAC commissioner's view and the remediation funding. Corruption is raised as a question, not found; erosion claims are the farmers' and an academic's.",
+   "url": "https://www.abc.net.au/news/2015-01-30/newman-government-changes-would-be-investigated-in-nsw/6057924",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "a business worth more than $15 million a year to the company",
+    "the Government has allocated $1.6 million of taxpayer funds for riverbank remediation at Harlin",
+    "Karreman Quarries has given $75,000 to the LNP in recent years"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1349,6 +1400,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-8",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",
