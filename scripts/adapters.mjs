@@ -162,7 +162,8 @@ export const SOURCE_LISTS = [
   ['Reviews of Geophysics review: reference lists', /^RoG review(?! table)/],
   ['UNEP (2022) report bibliography', /^UNEP 2022/],
   ['UNEP (2019) report references', /^UNEP 2019/],
-  ['Search for studies since 2025', /^OpenAlex/]
+  ['Search for studies since 2025', /^OpenAlex/],
+  ['Dissertation and core-paper reference lists', /^(Dissertation reference|Reference list of|Crossref\/OpenAlex search while resolving)/]
 ];
 export function listsFor(record) {
   const bases = record.evidenceBase || [];
