@@ -201,14 +201,25 @@ function byScope(all) {
     'Status is recorded at collection. Check the original text for later changes.');
 }
 
-export function policySummary(root, countries, insights) {
+export function policySummary(root, countries) {
   const all = countries.flatMap(c=>c.documents);
   root.innerHTML = `<div class="ps">
     ${atGlance(all,countries)}
-    <nav class="ps-jump" aria-label="Overview figures">${insights?'<a href="#ps-answers">What the laws answer</a><a href="#ps-tools">Tools in the rules</a>':''}<a href="#ps-countries">Countries</a><a href="#ps-types">Types</a><a href="#ps-dates">Dates</a><a href="#ps-subjects">Subjects</a><a href="#ps-scope">Scope and status</a></nav>
-    ${insights?`<h2 class="ps-part-h">Key insights: what the laws say</h2>${coverage(insights)}${toolbox(insights,countries)}<h2 class="ps-part-h">The document collection</h2>`:''}
+    <nav class="ps-jump" aria-label="Overview figures"><a href="#ps-countries">Countries</a><a href="#ps-types">Types</a><a href="#ps-dates">Dates</a><a href="#ps-subjects">Subjects</a><a href="#ps-scope">Scope and status</a></nav>
     ${byCountry(countries)}${byType(all,countries)}${byDate(all)}${bySubject(all,countries)}${byScope(all)}
   </div>`;
+  jump(root);
+}
+// Key insights has its own tab after the overview (owner, 15 December 2026).
+export function policyInsights(root, countries, insights) {
+  root.innerHTML = `<div class="ps">
+    <p class="ps-lede">What the collected laws say, read country by country against the same ten questions. Counts cover ${countries.length} countries and describe the documents that could be collected and read openly.</p>
+    <nav class="ps-jump" aria-label="Key insights figures"><a href="#ps-answers">What the laws answer</a><a href="#ps-tools">Tools in the rules</a></nav>
+    ${coverage(insights)}${toolbox(insights,countries)}
+  </div>`;
+  jump(root);
+}
+function jump(root) {
   root.querySelectorAll('.ps-jump a').forEach(a=>a.onclick=e=>{
     e.preventDefault(); root.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth',block:'start'});
   });
