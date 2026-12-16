@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "germany",
  "records": [
   {
@@ -1779,6 +1779,57 @@
     "2005-2009 313.038,68"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "DEU-037",
+   "title": "Strandaufspülung auf Norderney startet im August",
+   "titleEn": "Beach replenishment on Norderney starts in August",
+   "publisher": "Niedersächsischer Landesbetrieb für Wasserwirtschaft, Küsten- und Naturschutz (NLWKN)",
+   "authors": "NLWKN Pressestelle",
+   "category": "Official",
+   "date": "2025-07-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: erstellt am: 25.07.2025",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Germany"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Lower Saxony"
+   ],
+   "location": "Norderney, western head (Westkopf), between Westbad and Januskopf; sand from the Robbenplate",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal protection",
+    "marine sand",
+    "beach replenishment",
+    "dredging"
+   ],
+   "summary": "The Lower Saxony coastal agency NLWKN announced that it would take sand from the Robbenplate sandbank and pump about 260.000 cubic metres into the groyne fields at the western head of the East Frisian island of Norderney, where surveys had shown a marked drop in beach level. The agency said a low beach risked undermining the promenade and groyne foundations. A Danish-owned hopper dredger would couple to a floating pipeline and pump a sand-water mix onto the beach, working around the clock for about six weeks and raising the beach over about two kilometres. The release notes that such large-scale replenishment was first used in Germany on Norderney in 1951/52 and last on the island in 2019.",
+   "hasLocalSummary": false,
+   "limitations": "Announcement by the agency before the works; no figures on effects of extraction at the Robbenplate. English headline and summary are machine-assisted translations.",
+   "url": "https://www.nlwkn.niedersachsen.de/startseite/aktuelles/presse_und_offentlichkeitsarbeit/pressemitteilungen/strandaufspulung-auf-norderney-startet-im-august-243648.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "260.000 Kubikmeter Sand aus der Robbenplate werden großflächig in die Buhnenfelder",
+    "Die Premiere in Deutschland fand 1951/52 auf Norderney statt",
+    "Zuletzt war die Insel 2019 Schauplatz einer Aufspülung",
+    "Je nach Wetterlage erwartet der Landesbetrieb, dass die erforderlichen Arbeiten etwa sechs Wochen andauern",
+    "Strandniveau so auf einer Gesamtstrecke von zwei Kilometern nach und nach erhöht"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -2004,6 +2055,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-12",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-11",
    "date": "2026-12-14",

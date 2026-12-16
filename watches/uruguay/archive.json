@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "uruguay",
  "records": [
   {
@@ -1119,6 +1119,106 @@
     "En el vuelo del mes de octubre detectaron las primeras imágenes irregulares"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "URY-023",
+   "title": "Ambiente intimó a empresas que alteraron cauce del arroyo Vejiga y las multará por 300 UR",
+   "titleEn": "Environment Ministry orders firms that altered the Vejiga stream's channel to stop and faces them with 300 UR in fines",
+   "publisher": "Subrayado (Canal 10)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-03-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 de marzo de 2023, 19:46hs",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Canelones"
+   ],
+   "location": "Vejiga stream, Santa Lucía River basin",
+   "rivers": [
+    "Vejiga stream",
+    "Santa Lucía River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand companies",
+    "enforcement",
+    "fines",
+    "channel alteration",
+    "drinking-water basin",
+    "restoration order"
+   ],
+   "summary": "Subrayado reports, citing a ministry document it obtained, that Uruguay's Environment Ministry ordered two sand companies to halt work in the Vejiga stream, part of the Santa Lucía River system, and to restore the affected area. The firms had ten working days to submit a restoration plan and to respond, and were liable to fines of 100 UR for temporarily altering the channel and 200 UR for breaching the decree protecting the Santa Lucía basin. The ministry's impact assessment unit found the natural flow had been altered in three zones, slowing or stagnating the water, favouring algae and causing pollution from waste used in the works, though it said the public water supply was not endangered. The case followed a complaint by the Canelones intendant.",
+   "hasLocalSummary": false,
+   "limitations": "Fines were proposed, pending the companies' replies; final amounts are not reported. Companies are not named. Adds the ministry's sanction decision to earlier reports on the same complaint. English headline and summary are machine-assisted translations.",
+   "url": "https://www.subrayado.com.uy/ambiente-intimo-empresas-que-alteraron-cauce-del-arroyo-vejiga-y-las-multara-300-ur-n910397",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "sancionadas con multas\" por 100 UR por la modificación temporal del cauce y 200 UR",
+    "Las empresas intimadas son dos y en el documento expedido por la cartera se desprende que en tres zonas",
+    "Las empresas tienen un plazo de diez días hábiles para presentar un plan de recomposición"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "URY-024",
+   "title": "Orsi insistió con “minería ilegal” que “actúa de noche” para cambiar curso del Santa Lucía",
+   "titleEn": "Orsi insists 'illegal mining' working at night is changing the course of the Santa Lucía",
+   "publisher": "Montevideo Portal",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-05-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14.05.2023 10:18",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Canelones"
+   ],
+   "location": "San Ramón area, Santa Lucía River",
+   "rivers": [
+    "Santa Lucía River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal mining",
+    "night-time extraction",
+    "water crisis",
+    "political dispute",
+    "enforcement"
+   ],
+   "summary": "Montevideo Portal reports that the Canelones intendant, Yamandú Orsi, posted a night-time video of a backhoe moving sand in the Santa Lucía River near San Ramón, labelled by his government as 'illegal mining' that was changing the river's course. Amid the drought and drinking-water crisis, he urged the national executive to use the full weight of the state to control the river. A National Party senator replied that the intendant should act himself. The article recalls that the Environment Ministry had in March upheld Orsi's earlier complaint about a sand company diverting the Vejigas stream, a tributary, and quotes the deputy environment minister saying the impact was less serious than first claimed but real.",
+   "hasLocalSummary": false,
+   "limitations": "Claims come from the Canelones intendant's video and social-media post; no operator is identified and no official finding on this new episode is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.montevideo.com.uy/Noticias/Orsi-insistio-con-mineria-ilegal-que-actua-de-noche-para-cambiar-curso-del-Santa-Lucia-uc853885",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "identifica que ocurrió en la noche del 12 de mayo en la zona de San Ramón"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1254,6 +1354,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-12",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-11",
    "date": "2026-12-14",
