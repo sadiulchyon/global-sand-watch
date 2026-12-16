@@ -3097,6 +3097,104 @@
    "collectedAt": "2026-12-16",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "PER-064",
+   "title": "ALA pone en peligro a poblado de Los Laureles",
+   "titleEn": "Water authority halts Huallaga aggregate extraction agreed by Los Laureles residents, who fear floods",
+   "publisher": "Inforegión",
+   "authors": "Editor",
+   "category": "News",
+   "date": "2015-09-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado: 03/09/2015",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Huánuco"
+   ],
+   "location": "Los Laureles, Tingo María",
+   "rivers": [
+    "Huallaga River"
+   ],
+   "materials": [
+    "Aggregate",
+    "Stone"
+   ],
+   "topics": [
+    "extraction ban",
+    "flood protection",
+    "community agreement",
+    "water authority"
+   ],
+   "summary": "The Local Water Administration (ALA) banned extraction of aggregate from the Huallaga River channel at Los Laureles, near Tingo María, breaking a deal between residents and private firms, Inforegión reported. Under the deal, contractors building a school and Tingo María's hospital would take the material that piles up into a large islet when the river is low and, in return, place large rocks along the bank to protect the village from floods. Another resident reported the deal to the ALA, arguing technical rules were not met, and the authority stopped the works. The residents' leader accused the ALA of ignoring local needs and warned of new flooding with El Niño.",
+   "hasLocalSummary": false,
+   "limitations": "Mainly the residents' leader's view; the ALA's reasons are summarised second-hand. English headline and summary are machine-assisted translations.",
+   "url": "https://inforegion.pe/ala-pone-en-peligro-a-poblado-de-los-laureles/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-16",
+   "figureQuotes": [
+    "prohibió la extracción de material agregado del cauce del río Huallaga"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PER-065",
+   "title": "Fiscalía Ambiental amplía investigación por presunta minería ilegal en el río Tonchima mientras organizaciones convocan a asamblea ciudadana en Rioja",
+   "titleEn": "Environmental prosecutors extend inquiry into suspected illegal extraction on the Tónchima River as Rioja groups call assembly",
+   "publisher": "Inforegión",
+   "authors": "Manuel Boluarte",
+   "category": "News",
+   "date": "2026-10-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado: 18/10/2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "San Martín"
+   ],
+   "location": "Yorongos and Soritor districts, Rioja and Moyobamba provinces",
+   "rivers": [
+    "Tónchima River"
+   ],
+   "materials": [
+    "Aggregate"
+   ],
+   "topics": [
+    "prosecutor investigation",
+    "illegal mining",
+    "riverbank protection",
+    "citizen oversight"
+   ],
+   "summary": "San Martín's environmental prosecutors in Moyobamba extended by 60 days their preliminary investigation into suspected illegal mining on the Tónchima River, seeking testimony and technical reports on damage to the channel. The file includes a 2026 technical report of the ALA Alto Mayo water authority after field inspections at critical points in Yorongos and Soritor districts. Alto Mayo organisations, meanwhile, called a fifth public assembly in Rioja on the river, which they say is degraded by bank erosion, loss of riverside vegetation, excess sediment and irregularities in the extraction of riverbed material. They have requested information on permits, inspections and sanctions for quarries and aggregate extraction since 2020 and want the river's marginal strips marked out.",
+   "hasLocalSummary": false,
+   "limitations": "A preliminary investigation; no one has been charged and the extracted material is not quantified. English headline and summary are machine-assisted translations.",
+   "url": "https://inforegion.pe/fiscalia-ambiental-amplia-investigacion-por-presunta-mineria-ilegal-en-el-rio-tonchima-mientras-organizaciones-convocan-a-asamblea-ciudadana-en-rioja/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-16",
+   "figureQuotes": [
+    "ampliar por 60 días extraordinarios el plazo de la investigación preliminar",
+    "el Informe Técnico N.° 0041-2026 de la Administración Local del Agua (ALA) Alto Mayo",
+    "intervenciones ejecutadas por la ALA Alto Mayo desde el año 2020 a la fecha",
+    "las irregularidades en la extracción de materiales de acarreo"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3372,6 +3470,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-16-15",
+   "date": "2026-12-16",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-16-14",
    "date": "2026-12-16",

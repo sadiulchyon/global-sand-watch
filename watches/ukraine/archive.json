@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "watch": "ukraine",
  "records": [
   {
@@ -4185,6 +4185,106 @@
     "Активісти вже втретє заблокували вивезення"
    ],
    "siteType": "lake"
+  },
+  {
+   "id": "UKR-087",
+   "title": "Біля Хмельницької АЕС три роки незаконно видобували пісок - ДБР",
+   "titleEn": "State Bureau of Investigation: sand illegally extracted for three years near the Khmelnytskyi nuclear plant's cooling pond",
+   "publisher": "LB.ua",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-12-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 грудня 2021 , 16:16",
+   "studyPeriod": "Not specified",
+   "language": "Ukrainian",
+   "countries": [
+    "Ukraine"
+   ],
+   "basins": [
+    "ua-rivers"
+   ],
+   "counties": [
+    "Khmelnytskyi"
+   ],
+   "location": "Khmelnytskyi nuclear power plant, Khmelnytskyi oblast",
+   "rivers": [
+    "Khmelnytskyi NPP cooling pond"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal extraction",
+    "nuclear safety",
+    "abuse of office",
+    "searches"
+   ],
+   "summary": "Ukraine's State Bureau of Investigation in Khmelnytskyi is examining whether officials of two private companies building the Khmelnytskyi nuclear power plant, and law-enforcement officers who may have shielded them, were involved in illegal sand extraction. According to preliminary information, sand was dug in 2018-2021 within the sanitary protection and security zones of the plant's cooling pond, causing the state losses of 78 million hryvnias. The bureau warned that the unlawful use of subsoil could have led to emergencies of a radioactive nature. Searches on 22 December seized accounting, tax and project documents and records of off-the-books accounts. The preliminary charges include abuse of power and illegal mining, punishable by up to 8 years in prison.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations at the investigation stage, as reported by the State Bureau of Investigation; no one is named or charged in the article. English headline and summary are machine-assisted translations.",
+   "url": "https://lb.ua/society/2021/12/23/501681_bilya_hmelnitskoi_aes_tri_roki.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-16",
+   "figureQuotes": [
+    "незаконний видобуток піску здійснювався упродовж 2018-2021 років у санітарно-захисній та охоронних зонах водойми-охолоджувача",
+    "Цим було завдано державі збитків на 78 млн гривень",
+    "22 грудня під час обшуків працівники ДБР вилучили",
+    "позбавлення волі на строк до 8 років з конфіскацією майна"
+   ],
+   "siteType": "lake"
+  },
+  {
+   "id": "UKR-088",
+   "title": "Суд повторно заарештував російське судно, яке незаконно видобувало пісок у Криму",
+   "titleEn": "Kyiv court again seizes Russian vessel that illegally extracted sand off occupied Crimea",
+   "publisher": "LB.ua",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-05-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18 травня 2020 , 11:56",
+   "studyPeriod": "Not specified",
+   "language": "Ukrainian",
+   "countries": [
+    "Ukraine"
+   ],
+   "basins": [
+    "ua-rivers"
+   ],
+   "counties": [
+    "Crimea"
+   ],
+   "location": "Protected zones of the Black Sea off occupied Crimea",
+   "rivers": [
+    "Black Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "vessel arrest",
+    "illegal sea sand extraction",
+    "occupied Crimea",
+    "Kerch bridge"
+   ],
+   "summary": "Kyiv's Pechersk district court on 16 May 2020 granted a National Police request and again seized a Russian vessel that had illegally extracted sand in protected zones of the Black Sea off occupied Crimea, the Prosecutor General's Office said. The vessel had first been seized on 16 July 2018 by an Odesa court as security for damages that experts put at more than 140 million hryvnias, but that court lifted the seizure on 13 May 2020 after the case moved to another investigating body; Crimea's prosecutors are appealing. LB.ua recalls that in May 2018 a Ukrainian court seized the Russian dredger Pechora in the same case, and that the sand was used to build the bridge across the Kerch Strait.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the Prosecutor General's Office statement; the vessel is not named in the article. Follows an earlier 2018 seizure in the same case. English headline and summary are machine-assisted translations.",
+   "url": "https://lb.ua/society/2020/05/18/457761_sud_povtorno_arestoval_rossiyskoe.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-16",
+   "figureQuotes": [
+    "Печерський районний суд Києва 16 травня 2020 року задовольнив клопотання",
+    "Арешт на вказане судно за клопотанням прокуратури АР Крим було накладено 16 липня 2018 року",
+    "сягають більш як 140 млн грн",
+    "13 травня 2020 року цей же суд скасував арешт судна"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -4500,6 +4600,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-16-14",
+   "date": "2026-12-16",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-13",
    "date": "2026-12-15",
