@@ -218,3 +218,10 @@ body:has(.insights, .policies) .d-close button:hover { background: var(--rule); 
   :is(.insights, .policies) .page-head { padding-top: 94px; margin-bottom: 17px; gap: 8px; }
   :is(.insights, .policies) .page-head h1 { font-size: clamp(32px,8.7vw,43px); }
 }
+
+/* Site colors switch in the footer (palettes.css) */
+.site-colors { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; width: fit-content; margin-top: 28px; padding: 2px; border: 1px solid var(--line-2); border-radius: 8px; font-size: 13px; }
+.site-colors span { padding: 0 8px; color: var(--muted); }
+.site-colors button { min-height: 28px; padding: 0 11px; border: 0; border-radius: 6px; background: none; color: var(--muted); font: inherit; cursor: pointer; }
+.site-colors button:hover { background: var(--panel-2); color: var(--text); }
+.site-colors button[aria-pressed="true"] { background: var(--text); color: var(--paper); }

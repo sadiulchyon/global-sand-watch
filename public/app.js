@@ -10,6 +10,8 @@ const view = $('#view'), dialog = $('#detail');
 const PAGE = 30;
 // Archive "Download CSV" button: hidden for now (owner, 15 December 2026). Set to true to show it again.
 const SHOW_CSV = false;
+// Archive "References (RIS)" button: hidden for now (owner, 16 December 2026). Set to true to show it again.
+const SHOW_RIS = false;
 const ENVIRONMENTS = ['River', 'Estuary & delta', 'Coast & sea', 'Lake & wetland', 'Land pit', 'Not identified'], MATERIAL_KINDS = ['Sand', 'Gravel', 'Other or unspecified'];
 const STAGES = ['Drivers', 'Extent', 'Impacts', 'Management'], DOMAINS = ['Hydrogeomorphic', 'Ecological', 'Socio-economic'];
 
@@ -81,6 +83,29 @@ function applyMapColors(value = mapColors) {
   const sand = document.getElementById('atlas-sand');
   if (sand) sand.disabled = mapColors !== 'sand';
   try { localStorage.setItem('gsw-map-colors', mapColors); } catch { /* the choice lasts for this visit */ }
+}
+
+// Site colors: Alluvium (the default, in styles.css and redesign.css) or one of the palettes in palettes.css,
+// shown so that the owner and advisors can compare them (16 December 2026). The archive page keeps its own
+// map colors (Teal or Sand). A link may carry ?colors=quartz; the visitor's choice is kept on their device.
+const SITE_COLORS = [['alluvium', 'Alluvium'], ['quartz', 'Quartz'], ['sounding', 'Sounding'], ['gravel', 'Gravel'], ['core', 'Core']];
+let siteColors = 'alluvium';
+try { siteColors = localStorage.getItem('gsw-site-colors') || siteColors; } catch { /* storage may be closed */ }
+try { const asked = new URLSearchParams(location.search).get('colors'); if (asked) siteColors = asked.toLowerCase(); } catch { /* no address to read */ }
+function applySiteColors(value = siteColors) {
+  siteColors = SITE_COLORS.some(([id]) => id === value) ? value : 'alluvium';
+  const root = document.documentElement;
+  if (siteColors === 'alluvium') delete root.dataset.siteColors; else root.dataset.siteColors = siteColors;
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  if (meta) meta.content = siteColors === 'core' ? 'dark' : 'light';
+  for (const b of document.querySelectorAll('[data-site-colors-pick]')) b.setAttribute('aria-pressed', String(b.dataset.siteColorsPick === siteColors));
+  try { localStorage.setItem('gsw-site-colors', siteColors); } catch { /* the choice lasts for this visit */ }
+}
+function siteColorsSwitch() {
+  const host = document.getElementById('site-colors');
+  if (!host) return;
+  host.innerHTML = `<span>Site colors</span>${SITE_COLORS.map(([id, label]) => `<button type="button" data-site-colors-pick="${id}">${label}</button>`).join('')}`;
+  host.addEventListener('click', e => { const b = e.target.closest('[data-site-colors-pick]'); if (b) applySiteColors(b.dataset.siteColorsPick); });
 }
 
 // Studies per country in the authors' copy of Table S1 of Park et al. (2026), Reviews of Geophysics (336 of the 411 works).
@@ -483,11 +508,11 @@ function archivePage(params) {
         ${EXTRA.map(k => `<label${k === 'from' || k === 'to' ? ' class="yr-pick"' : ''}><span>${FACETS[k]?.label || (k === 'from' ? 'From year' : 'To year')}</span><select name="${k}"></select></label>`).join('')}
       </div>
     </form>
-    <div class="arch-tools">
+    ${SHOW_CSV || SHOW_RIS ? `<div class="arch-tools">
       <span class="grow"></span>
       ${SHOW_CSV ? `<button type="button" class="btn-line" id="export" aria-label="Download CSV"><span class="wide">Download </span>CSV</button>` : ''}
-      <button type="button" class="btn-line" id="export-ris" title="Reference-manager file (RIS) of the records in view" aria-label="References (RIS)"><span class="wide">References (</span>RIS<span class="wide">)</span></button>
-    </div>
+      ${SHOW_RIS ? `<button type="button" class="btn-line" id="export-ris" title="Reference-manager file (RIS) of the records in view" aria-label="References (RIS)"><span class="wide">References (</span>RIS<span class="wide">)</span></button>` : ''}
+    </div>` : ''}
     <ol class="results" id="results"></ol>
     <p class="center"><button type="button" class="more" id="more" hidden>Show more</button></p>
   </section>
@@ -772,7 +797,7 @@ function archivePage(params) {
     const rows = [CSV_COLUMNS.map(([h]) => h), ...current.map(r => CSV_COLUMNS.map(([, fn]) => fn(r)))];
     download(csv(rows), 'text/csv;charset=utf-8', `global-sand-watch-${state.archive.updated}.csv`);
   });
-  $('#export-ris', view).addEventListener('click', () => download(ris(current), 'application/x-research-info-systems;charset=utf-8', `global-sand-watch-${state.archive.updated}.ris`));
+  $('#export-ris', view)?.addEventListener('click', () => download(ris(current), 'application/x-research-info-systems;charset=utf-8', `global-sand-watch-${state.archive.updated}.ris`));
   update();
   const host = $('.the-map', view);
   const size = () => host.clientWidth + 'x' + host.clientHeight;
@@ -977,6 +1002,8 @@ function bind() {
   dialog.addEventListener('close', () => { if (!dialog.open) setParam('record', ''); });
   addEventListener('hashchange', render);
   applyMapColors();
+  siteColorsSwitch();
+  applySiteColors();
   const top = $('.top');
   addEventListener('scroll', () => top.classList.toggle('scrolled', scrollY > 24), {passive: true});
 }
