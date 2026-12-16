@@ -254,7 +254,7 @@
 .ps-small .ps-bars li > :is(a,span) { grid-template-columns: minmax(80px,1.3fr) minmax(0,1fr) 3ch; }
 .ps-small .ps-bar i { background: var(--sandbar); }
 /* Key insights: how far the documents answer each question, and which tools the rules contain. */
-.ps-part-h { font: 600 11px/1.4 var(--sans); color: var(--accent); text-transform: uppercase; letter-spacing: .12em; margin: 26px 0 10px; }
+.ps-lede { font: 400 15px/1.6 var(--sans); color: var(--copy); max-width: 78ch; margin: 0 0 14px; }
 .ps-full { --c: var(--river); } .ps-part { --c: color-mix(in srgb, var(--river) 38%, var(--paper)); }
 .ps-gap { --c: transparent; }
 .ps-key i.ps-gap, .ps-bar i.ps-gap { background: repeating-linear-gradient(135deg, color-mix(in srgb,var(--ink) 38%,transparent) 0 1.5px, transparent 1.5px 5px); }
