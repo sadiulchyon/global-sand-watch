@@ -306,7 +306,11 @@
     {"id":"LIT-0591","text":"The highest volume of 21979.274m3","place":"post dredge site 4, New Calabar River","scale":"site","kind":"single","v":21979.274,"unit":"m3","act":"dredging","area":4708.985},
     {"id":"LIT-0593","text":"about 285,376 m3/year of sand from the littoral zone","place":"Cape Coast","scale":"reach","kind":"rate","v":285376,"unit":"m3"},
     {"id":"LIT-0601","text":"127,818 m3 of sand extracted","place":"Grand Nokoué lagoon complex","scale":"lake","kind":"rate","v":127818,"unit":"m3"},
-    {"id":"LIT-0607","text":"A total of 26,804 tonnes of dry weight sand is dredged","place":"Anyang River at Edebom II","scale":"site","kind":"total","v":26804,"unit":"t","years":[2021,2021],"over":{"months":4},"act":"dredging"}
+    {"id":"LIT-0607","text":"A total of 26,804 tonnes of dry weight sand is dredged","place":"Anyang River at Edebom II","scale":"site","kind":"total","v":26804,"unit":"t","years":[2021,2021],"over":{"months":4},"act":"dredging"},
+    {"id":"LIT-0659","text":"about 30,00,000 cubic meters of gravel from 200 hectares areas are extracted per year","place":"Dauki-Piyain river bed and floodplains, Sylhet","scale":"site","kind":"rate","v":3000000,"unit":"m3","area":2000000,"note":"30,00,000 is Indian digit grouping for 3,000,000"},
+    {"id":"LIT-0668","text":"~25,000 m 3 yr −1","place":"Johnsbach River, Gesäuse","scale":"reach","kind":"rate","v":25000,"unit":"m3"},
+    {"id":"LIT-0693","text":"reaching 40 billion tonnes per year","place":"World","scale":"world","kind":"rate","v":40000000000,"unit":"t"},
+    {"id":"LIT-0701","text":"some 950,000 m3 of sand has been removed","place":"Santa Barbara beach, São Miguel, Azores","scale":"site","kind":"single","v":950000,"unit":"m3"}
   ],
   "excluded": [
     {"id":"LIT-0032","text":"more than 50 × 10⁶ of sand per yr","reason":"no unit"},
