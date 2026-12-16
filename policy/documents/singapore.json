@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "Singapore",
  "watch": "singapore",
- "updated": "2026-12-07",
+ "updated": "2026-12-16",
  "documents": [
   {
    "sid": "SGP-P01",
@@ -217,35 +217,6 @@
    ]
   },
   {
-   "sid": "SGP-P13",
-   "title": "Sustainable Construction (guidebooks and publications page)",
-   "issuer": "Building and Construction Authority",
-   "docType": "Guideline",
-   "jurisdiction": "National",
-   "status": "In force",
-   "url": "https://www1.bca.gov.sg/resources/guidebooks-and-publications/sustainable-construction/",
-   "language": "English",
-   "subjects": [
-    "alternatives"
-   ]
-  },
-  {
-   "sid": "SGP-P14",
-   "title": "Written reply to Parliamentary Question on Research into Incineration Ash and Non-incinerable Waste",
-   "issuer": "Minister for Sustainability and the Environment",
-   "docType": "Report",
-   "jurisdiction": "National",
-   "date": "2020-10-06",
-   "dateKind": "date of the written reply",
-   "dateQuote": "6 October 2020",
-   "status": "Unknown",
-   "url": "https://www.mse.gov.sg/latest-news/parliament-q--a-on-research-into-incineration-ash-and-non-incinerable-waste/",
-   "language": "English",
-   "subjects": [
-    "alternatives"
-   ]
-  },
-  {
    "sid": "SGP-P15",
    "title": "Alliance Concrete Singapore Pte Ltd v Sato Kogyo (S) Pte Ltd [2014] SGCA 35",
    "issuer": "Court of Appeal of Singapore",
@@ -296,6 +267,16 @@
    "subjects": [
     "alternatives"
    ]
+  }
+ ],
+ "retiredIds": [
+  {
+   "sid": "SGP-P13",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
+  },
+  {
+   "sid": "SGP-P14",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
   }
  ]
 }

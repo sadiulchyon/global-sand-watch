@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "Canada",
  "watch": "canada",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "documents": [
   {
    "sid": "CAN-P01",
@@ -144,43 +144,6 @@
    ]
   },
   {
-   "sid": "CAN-P08",
-   "title": "Health, Safety and Reclamation Code for Mines in British Columbia (revised June 2026)",
-   "originalTitle": "Health, Safety and Reclamation Code for Mines in British Columbia (revised June 2026)",
-   "issuer": "Ministry of Mining and Critical Minerals, British Columbia",
-   "docType": "Rules",
-   "jurisdiction": "British Columbia",
-   "date": "2026-06",
-   "dateKind": "revision date on the title page",
-   "dateQuote": "Revised June 2026",
-   "status": "In force",
-   "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/mineral-exploration-mining/documents/health-and-safety/code-review/minescode_june_2026.pdf",
-   "language": "English",
-   "subjects": [
-    "legal_basis",
-    "licensing",
-    "extraction_rules",
-    "assessment"
-   ]
-  },
-  {
-   "sid": "CAN-P09",
-   "title": "Public report on the Fisheries Protection Program monitoring efforts (fiscal year 2015-16)",
-   "originalTitle": "Public report on the Fisheries Protection Program monitoring efforts (fiscal year 2015-16)",
-   "issuer": "Fisheries and Oceans Canada",
-   "docType": "Report",
-   "jurisdiction": "National",
-   "date": "2020-03-26",
-   "dateKind": "page last modified (date shown on the page)",
-   "dateQuote": "2020-03-26",
-   "status": "Unknown",
-   "url": "https://www.dfo-mpo.gc.ca/pnw-ppe/fpp-ppp/index-eng.html",
-   "language": "English",
-   "subjects": [
-    "monitoring"
-   ]
-  },
-  {
    "sid": "CAN-P10",
    "title": "Aggregate Resources Act internal procedure A.R. 2.05.02: Licence Revocation",
    "originalTitle": "Aggregate Resources Act internal procedure A.R. 2.05.02: Licence Revocation",
@@ -200,6 +163,16 @@
     "enforcement",
     "communities"
    ]
+  }
+ ],
+ "retiredIds": [
+  {
+   "sid": "CAN-P08",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
+  },
+  {
+   "sid": "CAN-P09",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
   }
  ]
 }

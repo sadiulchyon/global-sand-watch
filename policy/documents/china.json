@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "China",
  "watch": "china",
- "updated": "2026-12-07",
+ "updated": "2026-12-16",
  "documents": [
   {
    "sid": "CHN-P01",
@@ -128,21 +128,6 @@
    ]
   },
   {
-   "sid": "CHN-P07",
-   "title": "Implementing Regulations of the Mineral Resources Law",
-   "originalTitle": "中华人民共和国矿产资源法实施条例",
-   "issuer": "State Council (published in the State Council Gazette)",
-   "docType": "Rules",
-   "number": "State Council Decree No. 839",
-   "jurisdiction": "National",
-   "date": "2026-05-09",
-   "dateKind": "adoption",
-   "dateQuote": "2026年5月9日国务院第85次常务会议通过",
-   "status": "In force",
-   "url": "https://www.gov.cn/gongbao/2026/issue_12766/202605/content_7070602.html",
-   "language": "Chinese"
-  },
-  {
    "sid": "CHN-P08",
    "title": "Interpretation of the Supreme People's Court and the Supreme People's Procuratorate on Several Issues of Applicable Law in Handling Criminal Cases of Illegal Mining and Destructive Mining",
    "originalTitle": "最高人民法院 最高人民检察院关于办理非法采矿、破坏性采矿刑事案件适用法律若干问题的解释",
@@ -199,24 +184,6 @@
    ]
   },
   {
-   "sid": "CHN-P11",
-   "title": "Ministry of Natural Resources Notice issuing the Trading Rules for the Transfer of Mining Rights",
-   "originalTitle": "自然资源部关于印发矿业权出让交易规则的通知",
-   "issuer": "Ministry of Natural Resources (published in the State Council Gazette)",
-   "docType": "Guideline",
-   "number": "Zi Ran Zi Gui [2023] No. 1",
-   "jurisdiction": "National",
-   "date": "2023-01-03",
-   "dateKind": "issue",
-   "dateQuote": "2023年1月3日",
-   "status": "In force",
-   "url": "https://www.gov.cn/gongbao/content/2023/content_5747265.htm",
-   "language": "Chinese",
-   "subjects": [
-    "licensing"
-   ]
-  },
-  {
    "sid": "CHN-P12",
    "title": "Guiding Opinions on Promoting the Healthy and Orderly Development of the Sand and Gravel Industry",
    "originalTitle": "关于促进砂石行业健康有序发展的指导意见",
@@ -250,6 +217,16 @@
    "subjects": [
     "assessment"
    ]
+  }
+ ],
+ "retiredIds": [
+  {
+   "sid": "CHN-P07",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
+  },
+  {
+   "sid": "CHN-P11",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
   }
  ]
 }

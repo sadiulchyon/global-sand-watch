@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "South Africa",
  "watch": "south-africa",
- "updated": "2026-12-07",
+ "updated": "2026-12-16",
  "documents": [
   {
    "sid": "ZAF-P01",
@@ -49,20 +49,6 @@
     "penalties",
     "trade_revenue",
     "communities"
-   ]
-  },
-  {
-   "sid": "ZAF-P03",
-   "title": "Government record of the Mineral and Petroleum Resources Development Amendment Act 49 of 2008 (commencement details)",
-   "issuer": "South African Government (gov.za)",
-   "docType": "Report",
-   "number": "Act 49 of 2008",
-   "jurisdiction": "National",
-   "status": "In force",
-   "url": "https://www.gov.za/documents/mineral-and-petroleum-resources-development-amendment-act",
-   "language": "English",
-   "subjects": [
-    "licensing"
    ]
   },
   {
@@ -258,8 +244,8 @@
    "status": "Unknown",
    "url": "https://pmg.org.za/committee-question/27494/",
    "language": "English",
-   "host": "NGO-hosted copy: Parliamentary Monitoring Group (pmg.org.za); no government copy open",
    "recordId": "south-africa:ZAF-043",
+   "host": "NGO-hosted copy: Parliamentary Monitoring Group (pmg.org.za); no government copy open",
    "subjects": [
     "monitoring"
    ]
@@ -277,8 +263,8 @@
    "status": "Unknown",
    "url": "https://pmg.org.za/committee-question/39695/",
    "language": "English",
-   "host": "NGO-hosted copy: Parliamentary Monitoring Group (pmg.org.za); no government copy open",
    "recordId": "south-africa:ZAF-045",
+   "host": "NGO-hosted copy: Parliamentary Monitoring Group (pmg.org.za); no government copy open",
    "subjects": [
     "monitoring",
     "enforcement"
@@ -319,6 +305,12 @@
     "monitoring",
     "enforcement"
    ]
+  }
+ ],
+ "retiredIds": [
+  {
+   "sid": "ZAF-P03",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
   }
  ]
 }

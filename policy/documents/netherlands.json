@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "Netherlands",
  "watch": "netherlands",
- "updated": "2026-12-07",
+ "updated": "2026-12-16",
  "documents": [
   {
    "sid": "NLD-P01",
@@ -26,25 +26,6 @@
    ]
   },
   {
-   "sid": "NLD-P02",
-   "title": "Environment and Planning Act as enacted (Staatsblad 2016, 156)",
-   "originalTitle": "Wet van 23 maart 2016, houdende regels over het beschermen en benutten van de fysieke leefomgeving (Omgevingswet)",
-   "issuer": "States General and Crown (Staatsblad)",
-   "docType": "Statute",
-   "number": "Stb. 2016, 156",
-   "jurisdiction": "National",
-   "date": "2016-04-26",
-   "dateKind": "publication in the Staatsblad",
-   "dateQuote": "26-04-2016",
-   "status": "Amended",
-   "url": "https://zoek.officielebekendmakingen.nl/stb-2016-156.html",
-   "language": "Dutch",
-   "subjects": [
-    "legal_basis",
-    "licensing"
-   ]
-  },
-  {
    "sid": "NLD-P03",
    "title": "Environment and Planning (Implementation) Act (Staatsblad 2020, 172)",
    "originalTitle": "Invoeringswet Omgevingswet",
@@ -61,42 +42,6 @@
    "subjects": [
     "legal_basis",
     "penalties"
-   ]
-  },
-  {
-   "sid": "NLD-P04",
-   "title": "Decree fixing the entry into force of the Environment and Planning Act",
-   "originalTitle": "Besluit van 20 maart 2023 tot vaststelling van het tijdstip van inwerkingtreding van de Omgevingswet",
-   "issuer": "Crown (Staatsblad)",
-   "docType": "Order",
-   "number": "Stb. 2023, 89",
-   "jurisdiction": "National",
-   "date": "2023-03-20",
-   "dateKind": "date of the decree",
-   "dateQuote": "20 maart 2023",
-   "status": "In force",
-   "url": "https://zoek.officielebekendmakingen.nl/stb-2023-89.html",
-   "language": "Dutch",
-   "subjects": [
-    "legal_basis"
-   ]
-  },
-  {
-   "sid": "NLD-P05",
-   "title": "Decree on the entry into force of the Implementation Act and related acts (Staatsblad 2023, 113)",
-   "originalTitle": "Besluit van 5 april 2023 (inwerkingtreding Invoeringswet Omgevingswet en aanvullingswetten)",
-   "issuer": "Crown (Staatsblad)",
-   "docType": "Order",
-   "number": "Stb. 2023, 113",
-   "jurisdiction": "National",
-   "date": "2023-04-05",
-   "dateKind": "date of signature",
-   "dateQuote": "05-04-2023",
-   "status": "In force",
-   "url": "https://zoek.officielebekendmakingen.nl/stb-2023-113.html",
-   "language": "Dutch",
-   "subjects": [
-    "legal_basis"
    ]
   },
   {
@@ -233,20 +178,6 @@
    ]
   },
   {
-   "sid": "NLD-P13",
-   "title": "Coastal maintenance (web page)",
-   "originalTitle": "Kustonderhoud",
-   "issuer": "Rijkswaterstaat",
-   "docType": "Report",
-   "jurisdiction": "National",
-   "status": "Unknown",
-   "url": "https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/maatregelen-om-overstromingen-te-voorkomen/kustonderhoud",
-   "language": "Dutch",
-   "subjects": [
-    "legal_basis"
-   ]
-  },
-  {
    "sid": "NLD-P14",
    "title": "What is sand nourishment? (web page)",
    "originalTitle": "Wat is zandsuppletie?",
@@ -259,38 +190,6 @@
    "subjects": [
     "extraction_rules",
     "monitoring"
-   ]
-  },
-  {
-   "sid": "NLD-P15",
-   "title": "Coastline map (web page)",
-   "originalTitle": "Kustlijnkaart",
-   "issuer": "Rijkswaterstaat",
-   "docType": "Report",
-   "jurisdiction": "National",
-   "status": "Unknown",
-   "url": "https://www.rijkswaterstaat.nl/kaarten/kustlijnkaart",
-   "language": "Dutch",
-   "subjects": [
-    "monitoring"
-   ]
-  },
-  {
-   "sid": "NLD-P16",
-   "title": "Economic Offences Act (Wettenbank print of the text valid 1 January to 18 July 2019)",
-   "originalTitle": "Wet op de economische delicten",
-   "issuer": "States General and Crown (copy in the CMS legal database)",
-   "docType": "Statute",
-   "number": "BWBR0002063",
-   "jurisdiction": "National",
-   "date": "2019-01-01",
-   "dateKind": "start of the validity period of the printed text",
-   "dateQuote": "Geldend van 01-01-2019",
-   "status": "Amended",
-   "url": "https://cami.cms.int/sites/default/files/document/cms_nlp_nld_economic_offenses_act_1950.pdf",
-   "language": "Dutch",
-   "subjects": [
-    "penalties"
    ]
   },
   {
@@ -310,6 +209,32 @@
    "subjects": [
     "alternatives"
    ]
+  }
+ ],
+ "retiredIds": [
+  {
+   "sid": "NLD-P02",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
+  },
+  {
+   "sid": "NLD-P04",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
+  },
+  {
+   "sid": "NLD-P05",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
+  },
+  {
+   "sid": "NLD-P13",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
+  },
+  {
+   "sid": "NLD-P15",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
+  },
+  {
+   "sid": "NLD-P16",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
   }
  ]
 }
