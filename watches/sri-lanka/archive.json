@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "watch": "sri-lanka",
  "records": [
   {
@@ -5103,6 +5103,103 @@
     "carry some 350,000 tonnes of sand northward along the shore every year"
    ],
    "siteType": "offshore"
+  },
+  {
+   "id": "LKA-108",
+   "title": "Twenty-five boats used for sand mining torched in Manampitiya",
+   "titleEn": "Twenty-five boats used for sand mining torched in Manampitiya",
+   "publisher": "Ada Derana",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-08-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Aug 16, 2018 12:54 PM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [
+    "North Central"
+   ],
+   "location": "Manampitiya, Polonnaruwa",
+   "rivers": [
+    "Mahaweli River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "arson",
+    "sand boats",
+    "livelihoods",
+    "police investigation"
+   ],
+   "summary": "Ada Derana reports that unidentified people set fire to and destroyed twenty-five boats used for sand mining in the Mahaweli River at Manampitiya, Polonnaruwa, overnight. According to the channel's reporter, 19 of the boats belonged to a private company and 6 to tipper truck owners in the area. The reporter said about 500 labourers who worked at sand mining there were affected and that mining at the site had stopped. Polonnaruwa Police were investigating to arrest the suspects.",
+   "hasLocalSummary": false,
+   "limitations": "Brief report based on the channel's local reporter; it does not say who set the fires or why, or whether the mining was licensed.",
+   "url": "https://adaderana.lk/news/49401",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Twenty-five boats used for sand mining activities in the Mahaweli River",
+    "19 belonging to a private company and 6 boats belonging to tipper truck owners",
+    "around 500 labourers engaged sand mining in the area have been affected"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "LKA-109",
+   "title": "Environmental destruction near Ma Oya",
+   "titleEn": "Environmental destruction near Ma Oya",
+   "publisher": "Newsfirst (News 1st)",
+   "authors": "Staff Writer",
+   "category": "News",
+   "date": "2021-03-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19-03-2021 | 8:46 PM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [
+    "Western"
+   ],
+   "location": "Bolagala, Jambugaswatte, Mullayaya and Ambalayaya, Katana and Divulapitiya divisional secretariats, Gampaha district",
+   "rivers": [
+    "Maha Oya"
+   ],
+   "materials": [
+    "Sand",
+    "Clay"
+   ],
+   "topics": [
+    "riverbank mining",
+    "permit violations",
+    "land degradation",
+    "community complaints"
+   ],
+   "summary": "Newsfirst reports environmental damage in four Grama Niladhari divisions of the Katana and Divulapitiya divisional secretariats in Gampaha district caused by mining of clay and sand on the banks of the Ma Oya (Maha Oya). Residents said some people holding permits were mining outside the prescribed guidelines, and that machines digging clay had damaged 30 or 40 acres of land. According to locals, miners take soil from the riverbank and process it into sand in neighbouring areas. The channel's cameras recorded the damaged land.",
+   "hasLocalSummary": false,
+   "limitations": "Short television report based on residents' complaints; no official response is given and the miners are not identified.",
+   "url": "https://www.newsfirst.lk/2021/03/19/environmental-destruction-near-ma-oya/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "They have damaged 30 or 40 acres of lands by mining clay using machines"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -5318,6 +5415,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-13",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-12",
    "date": "2026-12-13",
