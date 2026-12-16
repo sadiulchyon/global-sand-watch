@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "watch": "turkey",
  "records": [
   {
@@ -2780,6 +2780,53 @@
     "The project, which was planned to continue for five years"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "TUR-057",
+   "title": "Kum ocağında çalışırken nehre düşen Mehmet'in cansız bedenine ulaşıldı",
+   "titleEn": "Body found of teenage sand quarry worker who fell into the Kızılırmak",
+   "publisher": "Demirören Haber Ajansı (DHA)",
+   "authors": "Furkan Kavuklu",
+   "category": "News",
+   "date": "2025-04-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 08.04.2025 - 15:42",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Kayseri"
+   ],
+   "location": "Burunören neighbourhood, Sarıoğlan district",
+   "rivers": [
+    "Kızılırmak"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "worker death",
+    "sand quarry",
+    "labour safety",
+    "investigation"
+   ],
+   "summary": "Rescue teams recovered the body of a 17-year-old worker who had lost his balance and fallen into the Kızılırmak while servicing the oil of a work machine at a sand quarry on the riverbank in Burunören, Sarıoğlan district, Kayseri, DHA reported. AFAD, gendarmerie, fire, medical and volunteer search teams took part, with underwater divers searching the river; the body was found about 26 hours after the fall and taken for autopsy. An investigation into the incident was continuing. This follow-up reports the outcome of the search first reported the day before.",
+   "hasLocalSummary": false,
+   "limitations": "Short news-agency report; it does not say who operated the quarry or whether it was licensed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dha.com.tr/gundem/kum-ocaginda-calisirken-nehre-dusen-mehmetin-cansiz-bedenine-ulasildi-2615119",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-16",
+   "figureQuotes": [
+    "Mehmet Özarslan'ın (17), yaklaşık 26 saat sonra cansız bedenine ulaşıldı"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -2965,6 +3012,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-16-15",
+   "date": "2026-12-16",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-14",
    "date": "2026-12-15",
