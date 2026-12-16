@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "United Kingdom",
  "watch": "united-kingdom",
- "updated": "2026-12-07",
+ "updated": "2026-12-16",
  "documents": [
   {
    "sid": "GBR-P01",
@@ -322,19 +322,6 @@
    ]
   },
   {
-   "sid": "GBR-P21",
-   "title": "Marine (overview page)",
-   "issuer": "The Crown Estate",
-   "docType": "Report",
-   "jurisdiction": "England, Wales and Northern Ireland",
-   "status": "Unknown",
-   "url": "https://www.thecrownestate.co.uk/our-business/marine",
-   "language": "English",
-   "subjects": [
-    "legal_basis"
-   ]
-  },
-  {
    "sid": "GBR-P22",
    "title": "Marine aggregate extraction, saltmarsh footbridge and research project all given green light by MMO (news story)",
    "issuer": "Marine Management Organisation",
@@ -415,6 +402,12 @@
    "subjects": [
     "penalties"
    ]
+  }
+ ],
+ "retiredIds": [
+  {
+   "sid": "GBR-P21",
+   "reason": "Not about sand or gravel extraction, or procedural/duplicate (owner relevance pass, 16 December 2026)"
   }
  ]
 }
