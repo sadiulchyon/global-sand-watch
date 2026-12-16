@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "watch": "ghana",
  "records": [
   {
@@ -7136,6 +7136,57 @@
     "the burning down of 14 tipper trucks, an excavator and several motorbikes"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GHA-159",
+   "title": "Cape Coast beach cries for sea defence wall",
+   "titleEn": "Cape Coast beach cries for sea defence wall",
+   "publisher": "MyJoyOnline (Ghana News Agency)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2018-05-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 May 2018 9:04pm",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ghana"
+   ],
+   "basins": [
+    "gh-coast"
+   ],
+   "counties": [
+    "Central"
+   ],
+   "location": "Anokyin Fawohodzie electoral area, Bakano, Cape Coast Metropolis",
+   "rivers": [
+    "Cape Coast shoreline"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand winning",
+    "coastal erosion",
+    "sea defence",
+    "alleged police bribery",
+    "youth unemployment"
+   ],
+   "summary": "MyJoyOnline, carrying a Ghana News Agency report, says illegal sand mining along the Cape Coast shoreline has left tourist facilities and public buildings exposed to tidal waves. An assembly member said a boys' school had been closed for a year and the old High Court for almost 20 years, while the district hospital, a police station, a resort and Cape Coast Castle were threatened; he called for a sea defence wall of about seven kilometres. He said sand winning had gone on for 30 years, mostly at dawn, with the sand used to mould cement blocks, and that influential people pleaded for arrested winners. A unit committee member alleged that some police took bribes from sand winners; a resident blamed youth unemployment.",
+   "hasLocalSummary": false,
+   "limitations": "Claims come from a local assembly member, a unit committee member and a resident; the bribery allegation against police is unverified and no official response is given. The closures are attributed partly to tidal waves rather than solely to sand removal.",
+   "url": "https://www.myjoyonline.com/cape-coast-beach-cries-for-sea-defence-wall/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-15",
+   "figureQuotes": [
+    "Old Cape Coast High Court for almost 20 years",
+    "construction of a sea defence wall of about seven kilometres",
+    "sand-winning had been going on for the past 30 years",
+    "Philip Quarcoo Boys School for the past one year"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -7468,9 +7519,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "MyJoyOnline (Ghana News Agency)",
+   "url": "https://www.myjoyonline.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-15-15",
+   "date": "2026-12-15",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-14",
    "date": "2026-12-14",
