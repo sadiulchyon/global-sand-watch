@@ -36332,6 +36332,244 @@
       "review": "Accepted",
       "reviewDetail": "Cited in the reference lists of core sand-mining papers used in the dissertation (Chyon 2026) (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
       "collectedAt": "2026-12-16"
+    },
+    {
+      "id": "LIT-0704",
+      "title": "River mining : assessment of the ecological effects of river mining in the Rio Minho and Yallahs rivers, Jamaica",
+      "titleEn": "River mining: assessment of the ecological effects of river mining in the Rio Minho and Yallahs rivers, Jamaica",
+      "publisher": "British Geological Survey (Commissioned Report CR/03/162N)",
+      "authors": "J.M. Weeks; I. Sims; C. Lawson; D.J. Harrison",
+      "category": "Research",
+      "date": "2003-01-01",
+      "dateKind": "Published",
+      "datePrecision": "year",
+      "dateEvidence": "Source page: \"2003 River mining : assessment of the ecological effects of river mining\"",
+      "language": "English",
+      "basins": [
+        "jm-rivers"
+      ],
+      "countries": [
+        "Jamaica"
+      ],
+      "location": "Rio Minho and Yallahs rivers, Jamaica",
+      "rivers": [
+        "Rio Minho",
+        "Yallahs"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "benthic macroinvertebrates",
+        "biodiversity",
+        "instream mining",
+        "habitat loss",
+        "recolonisation"
+      ],
+      "summary": "This British Geological Survey commissioned report, part of a UK aid-funded project on river mining, uses indices of biological diversity to examine how sand and gravel extraction affects the Yallahs and Rio Minho rivers in Jamaica. The authors report major disturbances, both increases and decreases, in the diversity of benthic macroinvertebrates downstream, with the largest change in faunal assemblage at and just below gravel mining sites. Recovery and recolonisation after removal of the stream bed are slow, leaving areas of very low diversity, and the authors identify removal of bed sediment as a serious stressor and call for longer-term studies.",
+      "hasLocalSummary": false,
+      "limitations": "Summary based on the report's abstract on its repository page; the repository marks it as internally reviewed but not externally peer-reviewed, and the authors say longer-term data from more rivers are needed.",
+      "url": "https://nora.nerc.ac.uk/id/eprint/527387/",
+      "doi": "",
+      "evidenceUrl": "",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the source page",
+      "evidenceBase": [
+        "Reference list of core sand-mining papers (Chyon 2026)"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Cited in the reference lists of core sand-mining papers used in the dissertation (Chyon 2026); the report has no DOI. Read from the report's abstract on its repository page, downloaded under its robots.txt rules; the quoted date and every quoted figure were checked verbatim with tools/literature/verify.py before import.",
+      "collectedAt": "2026-12-17",
+      "figureQuotes": []
+    },
+    {
+      "id": "LIT-0705",
+      "title": "River mining : sand and gravel resources of the lower Rio Minho and Yallahs fan-delta, Jamaica",
+      "titleEn": "River mining: sand and gravel resources of the lower Rio Minho and Yallahs fan-delta, Jamaica",
+      "publisher": "British Geological Survey (Commissioned Report CR/03/161N)",
+      "authors": "A.R. Farrant; S.J. Mathers; D.J. Harrison",
+      "category": "Research",
+      "date": "2003-01-01",
+      "dateKind": "Published",
+      "datePrecision": "year",
+      "dateEvidence": "Source page: \"2003 River mining : sand and gravel resources of the lower Rio Minho and Yallahs fan-delta\"",
+      "language": "English",
+      "basins": [
+        "jm-rivers"
+      ],
+      "countries": [
+        "Jamaica"
+      ],
+      "location": "Lower Rio Minho and Yallahs fan-delta, Jamaica",
+      "rivers": [
+        "Rio Minho",
+        "Yallahs"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "resource mapping",
+        "instream mining",
+        "river terraces",
+        "channel incision",
+        "alternative sources"
+      ],
+      "summary": "This British Geological Survey commissioned report maps the sand and gravel resources of the lower Rio Minho and the Yallahs fan-delta in Jamaica, using geological mapping and pits logged and sampled for particle size. It estimates total production from the Rio Minho since 1980 at about 5.25 million tonnes, mostly by instream mining, and finds good-quality alternative resources in the First Terrace deposits beside the channel. On the Yallahs fan-delta, about 4.4 million tonnes of aggregate are estimated to have been produced since 1990, with extraction concentrated in the main channel, which is now incised up to 6 m below the fan surface.",
+      "hasLocalSummary": false,
+      "limitations": "Production figures are estimates; summary based on the report's abstract on its repository page, which marks it as internally reviewed but not externally peer-reviewed.",
+      "url": "https://nora.nerc.ac.uk/id/eprint/527386/",
+      "doi": "",
+      "evidenceUrl": "",
+      "stages": [
+        "Extent",
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the source page",
+      "evidenceBase": [
+        "Reference list of core sand-mining papers (Chyon 2026)"
+      ],
+      "review": "Accepted",
+      "reported": {
+        "amount": "about 5.25 million tonnes"
+      },
+      "reviewDetail": "Cited in the reference lists of core sand-mining papers used in the dissertation (Chyon 2026); the report has no DOI. Read from the report's abstract on its repository page, downloaded under its robots.txt rules; the quoted date and every quoted figure were checked verbatim with tools/literature/verify.py before import.",
+      "collectedAt": "2026-12-17",
+      "figureQuotes": [
+        "total production since 1980 when extraction started, is estimated to be about 5.25 million tonnes",
+        "It is estimated that about 4.4 million tonnes of aggregate has been produced since 1990",
+        "incised up to 6 m below the level of the fan-delta surface"
+      ]
+    },
+    {
+      "id": "LIT-0706",
+      "title": "Biotic environment and sand mining - a case study from Ithikkara River, South West Coast of India",
+      "titleEn": "Biotic environment and sand mining - a case study from Ithikkara River, South West Coast of India",
+      "publisher": "Journal of Industrial Pollution Control 25(2): 133-138",
+      "authors": "S. Sheeba",
+      "category": "Research",
+      "date": "2009-01-01",
+      "dateKind": "Published",
+      "datePrecision": "year",
+      "dateEvidence": "Source page: \"Jr. of Industrial Pollution Control 25 (2) (2009) pp 133-138\"",
+      "language": "English",
+      "basins": [
+        "in-western-ghats"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "Ithikkara river, Kollam and Thiruvananthapuram districts, Kerala, India",
+      "rivers": [
+        "Ithikkara"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "fish diversity",
+        "threatened species",
+        "habitat loss",
+        "turbidity",
+        "kerala rivers"
+      ],
+      "summary": "This paper examines how sand mining from the active channels and floodplain of the Ithikkara river, which drains parts of Kollam and Thiruvananthapuram districts in Kerala, affects its aquatic life. Drawing on earlier surveys of the river's fish, benthic fauna and plankton, the author reports that 16 of the river's 56 fish species can be listed as threatened, with loss of habitat named as a main cause for many of them. The paper links mining of about 350 truck loads of sand per day from some 50 locations to higher turbidity, loss of breeding and spawning grounds and saltwater ingression, and calls for efforts to restore the river.",
+      "hasLocalSummary": false,
+      "limitations": "A short descriptive paper drawing largely on the author's earlier surveys; causal links between mining and species decline are argued rather than measured.",
+      "url": "https://www.icontrolpollution.com/articles/biotic-environment-and-sand-mining-a-case-study-from-ithikkara-river-south-west-coast-of-india-133-138.pdf",
+      "doi": "",
+      "evidenceUrl": "",
+      "stages": [
+        "Extent",
+        "Impacts"
+      ],
+      "domains": [
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the source page",
+      "evidenceBase": [
+        "Reference list of core sand-mining papers (Chyon 2026)"
+      ],
+      "review": "Accepted",
+      "reported": {
+        "amount": "350 truck loads per day"
+      },
+      "reviewDetail": "Cited in the reference lists of core sand-mining papers used in the dissertation (Chyon 2026); the paper has no DOI. Read in full at the source, downloaded under its robots.txt rules; the quoted date and every quoted figure were checked verbatim with tools/literature/verify.py before import.",
+      "collectedAt": "2026-12-17",
+      "figureQuotes": [
+        "out of the 56 fish species, 16 species can be enlisted under threatened fresh water fishes",
+        "Mining of sands to the tune of 350 truck loads per day from about 50 sand mining locations/kadavus"
+      ]
+    },
+    {
+      "id": "LIT-0707",
+      "title": "Assessment of effect of sandmining activities on physicochemical properties and metal concentrations of surface water of Warri River, Niger Delta, Nigeria",
+      "titleEn": "Assessment of effect of sandmining activities on physicochemical properties and metal concentrations of surface water of Warri River, Niger Delta, Nigeria",
+      "publisher": "FUDMA Journal of Sciences 3(1): 72-83",
+      "authors": "G. O. Tesi; J. A. Tesi; A. A. Ogbuta; P. O. Iniaghe; C. I. Enete",
+      "category": "Research",
+      "date": "2019-03-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Source page: \"Vol. 3 No. 1, March, 2019, pp 72 - 83\"",
+      "language": "English",
+      "basins": [
+        "ng-rivers"
+      ],
+      "countries": [
+        "Nigeria"
+      ],
+      "location": "Warri River, Niger Delta, Nigeria",
+      "rivers": [
+        "Warri River"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "water quality",
+        "heavy metals",
+        "health risk",
+        "niger delta"
+      ],
+      "summary": "This study assesses how sand mining affects the surface water of the Warri River in the Niger Delta, Nigeria, sampling water at six sand mining sites along the river between January and December 2016. The authors report that conductivity, turbidity, suspended and total solids, salinity, hardness, biochemical oxygen demand and several heavy metals exceeded World Health Organization limits, while other measures stayed within them. Their health risk assessment finds a potential carcinogenic risk from metals in the water, and water quality index values mark the water as unsuitable for drinking.",
+      "hasLocalSummary": false,
+      "limitations": "One year of water sampling at six sites with no stated unmined reference site, so differences cannot be attributed to sand mining alone.",
+      "url": "https://fjs.fudutsinma.edu.ng/index.php/fjs/article/view/1429",
+      "doi": "",
+      "evidenceUrl": "https://fjs.fudutsinma.org.ng/index.php/fjs/article/download/1429/1100",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Ecological",
+        "Socio-economic"
+      ],
+      "frameworkSource": "AI agent coding of the source page",
+      "evidenceBase": [
+        "OpenAlex search, studies of sand and gravel extraction in Africa (no DOI)"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found by an OpenAlex title-and-abstract search (any year) for sand and gravel extraction studies naming an African country (December 2026); the paper has no DOI. Read in full at the source, downloaded under its robots.txt rules; the quoted date and every quoted figure were checked verbatim with tools/literature/verify.py before import.",
+      "collectedAt": "2026-12-17",
+      "figureQuotes": [
+        "Water samples were collected from six sand mining sites along the Warri River between January and December, 2016"
+      ]
     }
   ],
   "runs": [
@@ -36495,6 +36733,16 @@
       "date": "2026-12-16",
       "records": 682,
       "added": 16
+    },
+    {
+      "date": "2026-12-17",
+      "records": 685,
+      "added": 3
+    },
+    {
+      "date": "2026-12-17",
+      "records": 686,
+      "added": 1
     }
   ]
 }
