@@ -34,7 +34,9 @@ COUNTRY.update({'vietnam': 'Viet Nam', 'laos': 'Lao PDR', 'usa': 'United States'
                 'serbia': 'Republic of Serbia', "cote d'ivoire": 'Ivory Coast', 'cote divoire': 'Ivory Coast', 'korea': 'South Korea',
                 'drc': 'DR Congo', 'democratic republic of the congo': 'DR Congo', 'timor-leste': 'East Timor', 'timor leste': 'East Timor'})
 NOT_WHOLE_RIVER = re.compile(r'\b(estuary|estuaries|delta|plume|coast|beach|tributary|tributaries|townships|bay|creek|stream|torrent)\b')
-SKIP_RIVERS = {'LIT-0313'}   # possibly fabricated paper, left off the map
+SKIP_RIVERS = {'LIT-0313',   # possibly fabricated paper, left off the map
+               'LIT-0002',   # La Puerta River of the Tafí Valley, not the Neuquén river of that name
+               'LIT-0526', 'LIT-0688'}   # an upper Ganga stretch and the Kaveri delta: the river's centre is far from the site
 NOT_THIS_RIVER = {'LIT-0237': 'Illinois'}   # the Ozark Illinois River, not the one in Illinois
 SKIP_STATES = {'LIT-0022', 'LIT-0485'}   # Koh Kong left off by hand; an iron-ore report
 FEATURE_RE = re.compile(r'\b(lake|lago|lac|lough|hu|delta|reservoir|lagoon|bay)\b')
@@ -326,7 +328,7 @@ def main():
                 if not pt and over and scope:
                     xs = [b[0][0] for b in scope] + [b[0][2] for b in scope]; ys = [b[0][1] for b in scope] + [b[0][3] for b in scope]
                     box = (min(xs), min(ys), max(xs), max(ys))
-                    if (box[2] - box[0]) * (box[3] - box[1]) <= 400:   # a state or a country of moderate size
+                    if (box[2] - box[0]) * (box[3] - box[1]) <= 1200:   # a state or a country up to about India's size
                         for k in river_variants(v):
                             parts = over.lines(k if k != river_key(v) else v, box)
                             pt = pick(parts, scope, mode, coast) if parts else None

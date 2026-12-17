@@ -39,7 +39,10 @@ class Overture:
             if not n: continue
             common = n.get('common') or []
             common = dict(common) if isinstance(common, list) else common
-            if any(v and self.key(v) == want for v in (n.get('primary'), common.get('en'))): hits.append(i)
+            names = [n.get('primary')] + list(common.values())
+            # "La Drôme", "Fiume Brenta": a leading article or word for river is not part of the river's name.
+            names += [re.sub(r"^((la|le|les|l'|il|lo|el|los|las|o|a)\s+|l')?((fiume|torrente|fleuve|rivi[eè]re|rivier|r[ií]o|arroyo|ribeir[aã]o)\s+)?", '', v, flags=re.I) for v in names if v]
+            if any(v and self.key(v) == want for v in names): hits.append(i)
         out = []
         if hits:
             geo = self.dataset.to_table(columns=['names', 'geometry'], filter=f).take(hits)
