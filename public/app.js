@@ -3,7 +3,7 @@ import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
 import {FILTER_KEYS, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Load the geographic data only when the Archive is opened.
-let countryMap, SHADES, VIEWS, VIEW_NAMES;
+let countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT;
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -365,13 +365,11 @@ function basinsHtml() {
   </section>`;
 }
 
-// A zoomed map view also filters the records: those filed under a basin whose registry region the view covers.
-const VIEW_REGIONS = {asia: ['South Asia', 'Southeast Asia'], africa: ['East Africa'], europe: ['Europe']};
-const REGION_VIEW = {'South Asia': 'asia', 'Southeast Asia': 'asia', Europe: 'europe'};   // world regions the map can zoom to
+// A continent view also filters the records: those filed under a basin on that continent.
+const isRegionView = v => v !== 'world' && Object.hasOwn(VIEWS, v);
 function inView(records, mview) {
-  const regions = VIEW_REGIONS[mview];
-  if (!regions) return records;
-  return records.filter(r => r.basins.some(id => regions.includes(state.basinById[id]?.region)));
+  if (!isRegionView(mview)) return records;
+  return records.filter(r => r.basins.some(id => continentOf(state.basinById[id]) === mview));
 }
 
 /* ---------- archive ---------- */
@@ -539,7 +537,7 @@ function archivePage(params) {
       sel.innerHTML = `<option value="">${cfg.all}</option>` + opts.map(([v, n]) => `<option value="${esc(v)}">${esc(cfg.name ? cfg.name(v) : v)} (${fmt(n)})</option>`).join('');
       sel.value = f[key];
       // A zoomed map view also shows in the region menu, as its own entry, unless a single region is chosen.
-      if (key === 'region' && VIEW_REGIONS[mview] && !f.region) {
+      if (key === 'region' && isRegionView(mview) && !f.region) {
         sel.insertAdjacentHTML('afterbegin', `<option value="view:${mview}">${esc(VIEW_NAMES.find(([v]) => v === mview)[1])} (${fmt(current.length)})</option>`);
         sel.value = `view:${mview}`;
       }
@@ -561,7 +559,7 @@ function archivePage(params) {
   };
   const drawResults = (from = 0) => {
     const list = current;
-    const active = FILTER_KEYS.filter(k => f[k]).length, where = VIEW_REGIONS[mview] ? ` in ${VIEW_NAMES.find(([v]) => v === mview)[1]}` : '';
+    const active = FILTER_KEYS.filter(k => f[k]).length, where = isRegionView(mview) ? ` in ${VIEW_NAMES.find(([v]) => v === mview)[1]}` : '';
     $('#result-count', view).textContent = `${fmt(list.length)} of ${fmt(state.records.length)} records${where}${active ? ' match the filters' : ''}.`;
     $('#results', view).innerHTML = list.slice(0, shown).map((r, i) => {
       const w = state.watchById[r.watch];
@@ -699,7 +697,7 @@ function archivePage(params) {
       if (el.value.startsWith('view:')) return;
       f.region = el.value;
       mbox = null;
-      mview = REGION_VIEW[el.value] || (el.value ? 'world' : (VIEW_REGIONS[mview] ? 'world' : mview));
+      mview = REGION_CONTINENT[el.value] || (el.value ? 'world' : (isRegionView(mview) ? 'world' : mview));
       update();
       return;
     }
@@ -976,7 +974,7 @@ async function render() {
   const {page, anchor, params} = route();
   if (page === 'archive' && !countryMap) {
     try {
-      ({countryMap, SHADES, VIEWS, VIEW_NAMES} = await import('./map.js'));
+      ({countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT} = await import('./map.js'));
     } catch (error) {
       if (request === navigation) toast('The map could not load. Please refresh to try again.');
       console.error(error);
