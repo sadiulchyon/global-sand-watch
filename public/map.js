@@ -6,9 +6,10 @@ export const LEVELS = {all: [1, 25, 100, 300, 1000], research: [1, 5, 15, 30, 50
 export const SHADES = ['#c7ded2', '#90c5b6', '#50a49e', '#237577', '#104850'];
 export const VIEWS = {
   world: [0, 0, WORLD.width, WORLD.height],
-  asia: extent(62, 40, 122, 2),
-  africa: extent(22, 9, 48, -10),
-  europe: extent(-12, 60, 32, 35)
+  // Each region view holds every country its basins are filed under (watches.json), islands included.
+  asia: extent(58, 39, 141, -11),
+  africa: extent(23, 18, 58, -26),
+  europe: extent(-25, 72, 42, 34)
 };
 export const VIEW_NAMES = [['world', 'World'], ['asia', 'South & Southeast Asia'], ['africa', 'East Africa'], ['europe', 'Europe']];
 // Country labels for the zoomed views: one per country big enough to hold it, at the centroid of its largest outline.
@@ -206,7 +207,9 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const width = host.clientWidth || WORLD.width;
   const ratio = width / (host.clientHeight || WORLD.height);
   const fitFrame = ([x, y, w, h]) => fit(x, y, x + w, y + h, 0, ratio);
-  const vb = !detail ? VIEWS.world : box ? fitFrame(box) : (country && countryBox(country, sites, ratio)) || fitFrame(region);
+  const opening = Boolean(country && (countryShapes[country] || sites.length) || view !== 'world');
+  const home = !opening ? VIEWS.world : (country && countryBox(country, sites, ratio)) || fitFrame(region);
+  const vb = !detail ? VIEWS.world : box ? fitFrame(box) : home;
   const zoom = vb[2] / width;
   const zoomed = detail;
   const tab = keys ? ' tabindex="0"' : '';
@@ -271,7 +274,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const label = el => el.dataset.kind === 'country' ? el.dataset.id : el.dataset.name;
   const pick = el => {
     svg.querySelectorAll('.sel').forEach(x => x.classList.remove('sel'));
-    if (el?.dataset.kind === 'stack') { onPick?.({kind: 'stack', box: el.dataset.box.split(' ').map(Number)}); return; }
+    if (el?.dataset.kind === 'stack') { const box = el.dataset.box.split(' ').map(Number); glide(fit(box[0], box[1], box[0] + box[2], box[1] + box[3], 0, ratio), () => onPick?.({kind: 'stack', box})); return; }
     if (el) { el.classList.add('sel'); el.parentNode.append(el); }   // drawn last, so its outline shows
     onPick?.(el ? {kind: el.dataset.kind, id: el.dataset.id, name: label(el)} : null);
   };
@@ -299,57 +302,112 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     svg.addEventListener('focusout', () => { tip.hidden = true; });
   }
   const choose = el => { if (el) pick(el.classList.contains('sel') ? null : el); };
-  // Free zoom: the frame is moved on the drawn map straight away, then handed to onFrame, which redraws the markers
-  // for the new scale (null: back to the whole world). Buttons, Ctrl or ⌘ + scroll, a trackpad or two-finger pinch,
-  // a double click, and dragging to pan.
-  let cur = [...vb], dragged = false, timer;
+  // Free zoom: the frame moves on the drawn map straight away, eased towards its goal, and is handed to onFrame once it
+  // settles; onFrame redraws the markers for the new scale (null: back to the whole world). Buttons, Ctrl or ⌘ + scroll,
+  // a trackpad or two-finger pinch, a double click, and dragging to pan. While the frame moves, dots, diamonds, rings
+  // and labels keep their size on screen, so nothing jumps when the redraw arrives.
+  let cur = [...vb], dragged = false, timer, goal = null, raf = 0, last = 0, after = null;
   const MIN_W = 0.2;
-  const commit = now => { clearTimeout(timer); const send = () => svg.isConnected && onFrame?.(cur[2] >= WORLD.width - .5 ? null : cur.map(v => +v.toFixed(2))); if (now) send(); else timer = setTimeout(send, 220); };
-  const setFrame = ([x, y, w, h]) => {
-    x = Math.min(Math.max(x, -w * .35), WORLD.width - w * .65); y = Math.min(Math.max(y, -h * .35), WORLD.height - h * .65);   // some of the map stays in the frame
-    cur = [x, y, w, h]; svg.setAttribute('viewBox', cur.join(' ')); if (tip) tip.hidden = true;
+  const worldFrame = fit(0, 0, WORLD.width, WORLD.height, 0, ratio);
+  const clamp = ([x, y, w, h]) => [Math.min(Math.max(x, -w * .35), WORLD.width - w * .65), Math.min(Math.max(y, -h * .35), WORLD.height - h * .65), w, h];   // some of the map stays in the frame
+  const sized = [...svg.querySelectorAll('.site')].map(el => [el, +el.getAttribute('r')]);
+  const moved = [...svg.querySelectorAll('.pins > g, .rings > g')].map(el => [el, el.getAttribute('transform')]);
+  const texts = [...svg.querySelectorAll('.labels text')].map(el => [el, +el.getAttribute('font-size')]);
+  let shownK = 1;
+  const keepSize = () => {
+    const k = cur[2] / vb[2];
+    if (Math.abs(k - shownK) < 1e-4) return;
+    shownK = k;
+    for (const [el, r] of sized) el.setAttribute('r', (r * k).toFixed(4));
+    for (const [el, t] of moved) el.setAttribute('transform', `${t} scale(${k.toFixed(4)})`);
+    for (const [el, s] of texts) el.setAttribute('font-size', (s * k).toFixed(3));
   };
-  const toMap = (cx, cy) => { const b = svg.getBoundingClientRect(), s = Math.max(cur[2] / b.width, cur[3] / b.height);   // the frame is centred in the element
-    return [cur[0] + cur[2] / 2 + (cx - b.left - b.width / 2) * s, cur[1] + cur[3] / 2 + (cy - b.top - b.height / 2) * s, s]; };
-  const zoomAt = (factor, mx = cur[0] + cur[2] / 2, my = cur[1] + cur[3] / 2) => {
-    if (factor > 1 && (cur[2] * factor >= WORLD.width || cur[3] * factor >= WORLD.height * 1.1)) { cur = [...VIEWS.world]; return; }
-    const w = Math.max(cur[2] * factor, MIN_W), k = w / cur[2];
-    setFrame([mx - (mx - cur[0]) * k, my - (my - cur[1]) * k, w, cur[3] * k]);
+  const show = frame => { cur = frame; svg.setAttribute('viewBox', cur.join(' ')); keepSize(); if (tip) tip.hidden = true; };
+  const setFrame = frame => show(clamp(frame));
+  const rect = () => svg.getBoundingClientRect();
+  // Screen point to map point; the frame is centred in the element ("meet").
+  const mapAt = (b, frame, cx, cy) => { const s = Math.max(frame[2] / b.width, frame[3] / b.height);
+    return [frame[0] + frame[2] / 2 + (cx - b.left - b.width / 2) * s, frame[1] + frame[3] / 2 + (cy - b.top - b.height / 2) * s, s]; };
+  const toMap = (cx, cy) => mapAt(rect(), cur, cx, cy);
+  const send = () => {
+    if (!svg.isConnected || !onFrame) return;
+    if (cur[2] >= WORLD.width - .5) { onFrame(null); return; }
+    let frame = cur;
+    if (!detail) {   // the world map sits inside a margin; keep the scale and place when the zoomed map takes the whole frame
+      const before = rect();
+      host.dataset.detail = 'true';
+      const b = rect();
+      if (b.width && b.height) {
+        const [x0, y0] = mapAt(before, cur, b.left, b.top), [x1, y1] = mapAt(before, cur, b.right, b.bottom);
+        frame = [x0, y0, x1 - x0, y1 - y0];
+      }
+    }
+    onFrame(frame.map(v => +v.toFixed(2)));
   };
+  const commit = (wait = 0) => { clearTimeout(timer); timer = setTimeout(send, wait); };
+  // Ease towards the goal, most of the way in a quarter second whatever the frame rate.
+  const step = now => {
+    raf = 0;
+    if (!goal || !svg.isConnected) return;
+    const t = last ? 1 - Math.exp(-(now - last) / 90) : .18;
+    last = now;
+    const next = cur.map((v, i) => v + (goal[i] - v) * t);
+    const near = next.every((v, i) => Math.abs(v - goal[i]) < goal[2] * .003);
+    show(near ? goal : next);
+    if (near) { goal = null; const done = after; after = null; if (done) done(); else commit(160); }
+    else raf = requestAnimationFrame(step);
+  };
+  const glide = (frame, done = null) => {
+    clearTimeout(timer);
+    goal = frame; after = done;
+    if (!raf) { last = 0; raf = requestAnimationFrame(step); }
+  };
+  const stop = () => { goal = null; after = null; if (raf) cancelAnimationFrame(raf); raf = 0; };
+  // The frame scaled by factor about a map point (the centre by default), starting from where the frame is heading.
+  const scaled = (factor, mx, my) => {
+    const from = goal || cur;
+    if (mx === undefined) [mx, my] = [from[0] + from[2] / 2, from[1] + from[3] / 2];
+    if (factor > 1 && (from[2] * factor >= WORLD.width || from[3] * factor >= WORLD.height * 1.1)) return worldFrame;
+    const w = Math.max(from[2] * factor, MIN_W), k = w / from[2];
+    return clamp([mx - (mx - from[0]) * k, my - (my - from[1]) * k, w, from[3] * k]);
+  };
+  const zoomAt = (factor, mx, my) => glide(scaled(factor, mx, my));
   if (onFrame) {
     svg.addEventListener('wheel', e => {
       if (!e.ctrlKey && !e.metaKey) return;   // a plain scroll moves the page
       e.preventDefault();
       const [mx, my] = toMap(e.clientX, e.clientY);
-      zoomAt(Math.exp(Math.max(-100, Math.min(100, e.deltaY)) * .004), mx, my); commit();
+      const dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY;
+      zoomAt(Math.exp(Math.max(-120, Math.min(120, dy)) * .0045), mx, my);
     }, {passive: false});
-    svg.addEventListener('dblclick', e => { if (target(e.target)?.matches('.pin, .noplace, .site, .rrec')) return; const [mx, my] = toMap(e.clientX, e.clientY); zoomAt(.5, mx, my); commit(true); });
-    const touches = new Map(); let last = null, gap = 0;
+    svg.addEventListener('dblclick', e => { if (target(e.target)?.matches('.pin, .noplace, .site, .rrec')) return; const [mx, my] = toMap(e.clientX, e.clientY); zoomAt(e.shiftKey ? 2 : .5, mx, my); });
+    const touches = new Map(); let prev = null, gap = 0;
     const spread = () => { const [a, b] = [...touches.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
     svg.addEventListener('pointerdown', e => {
       if (e.pointerType === 'mouse' && e.button !== 0) return;
-      touches.set(e.pointerId, {x: e.clientX, y: e.clientY}); last = {x: e.clientX, y: e.clientY}; dragged = false;
+      stop(); clearTimeout(timer);
+      touches.set(e.pointerId, {x: e.clientX, y: e.clientY}); prev = {x: e.clientX, y: e.clientY}; dragged = false;
       if (touches.size === 2) gap = spread();
     });
     svg.addEventListener('pointermove', e => {
       if (!touches.has(e.pointerId)) return;
       touches.set(e.pointerId, {x: e.clientX, y: e.clientY});
-      if (touches.size === 2) {
+      if (touches.size === 2) {   // pinch: follow the fingers directly
         const now = spread(), [a, b] = [...touches.values()], [mx, my] = toMap((a.x + b.x) / 2, (a.y + b.y) / 2);
-        if (gap && Math.abs(now - gap) > 2) { zoomAt(gap / now, mx, my); gap = now; dragged = true; }
+        if (gap && Math.abs(now - gap) > 2) { setFrame(scaled(gap / now, mx, my)); gap = now; dragged = true; }
         return;
       }
       if (e.pointerType !== 'mouse' && !detail) return;
-      const dx = e.clientX - last.x, dy = e.clientY - last.y;
+      const dx = e.clientX - prev.x, dy = e.clientY - prev.y;
       if (!dragged && Math.hypot(dx, dy) < 5) return;
       if (!dragged) { dragged = true; svg.setPointerCapture?.(e.pointerId); svg.classList.add('dragging'); }
       const s = toMap(0, 0)[2];
-      setFrame([cur[0] - dx * s, cur[1] - dy * s, cur[2], cur[3]]); last = {x: e.clientX, y: e.clientY};
+      setFrame([cur[0] - dx * s, cur[1] - dy * s, cur[2], cur[3]]); prev = {x: e.clientX, y: e.clientY};
     });
     const lift = e => {
       if (!touches.delete(e.pointerId)) return;
       svg.classList.remove('dragging');
-      if (dragged && !touches.size && cur.some((v, i) => Math.abs(v - vb[i]) > .01)) commit(true);
+      if (dragged && !touches.size && cur.some((v, i) => Math.abs(v - vb[i]) > .01)) commit(60);
     };
     svg.addEventListener('pointerup', lift); svg.addEventListener('pointercancel', lift);
     svg.addEventListener('click', e => { if (dragged) { e.stopImmediatePropagation(); dragged = false; } }, true);
@@ -391,13 +449,13 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       el.parentNode.append(el);
     }
   }
+  // home: glide back to the frame the map opens on (the region, the country or the world), then call done.
   return {steps, zoom: factor => {
     if (factor < 1 && focusDot?.picked) {
-      const w = Math.max(MIN_W, cur[2] * factor), h = w * cur[3] / cur[2];
-      setFrame([focusDot.x - w / 2, focusDot.y - h / 2, w, h]);
+      const from = goal || cur, w = Math.max(MIN_W, from[2] * factor), h = w * from[3] / from[2];
+      glide(clamp([focusDot.x - w / 2, focusDot.y - h / 2, w, h]));
     } else zoomAt(factor);
-    commit(true);
-  }, stats: {
+  }, home: done => glide(home, done), stats: {
     places: sites.length, studySites: sites.filter(s => s.studies && s.studies === s.n).length,
     pressSites: sites.filter(s => !s.studies).length, mixedSites: sites.filter(s => s.studies && s.studies < s.n).length,
     noPlace: inLayer.filter(r => !r.place).length, basins: pins.length, streets: tiled, streetZoom: street.z || 0
