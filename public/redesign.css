@@ -91,7 +91,7 @@ html { scrollbar-color: var(--rule) var(--page); }
 
 /* three ways in, as ruled columns */
 .routes { padding-top: clamp(56px, 7vw, 92px); }
-.routes ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+.routes ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
 .routes li + li { border-left: 1px solid var(--rule); }
 .routes a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 22px clamp(16px, 2.4vw, 30px) 24px; text-decoration: none; color: var(--ink); transition: background .2s; }
 .routes li:first-child a { padding-left: 0; }
@@ -133,20 +133,20 @@ html { scrollbar-color: var(--rule) var(--page); }
 }
 [data-atlas-palette] .foot-mark { font-size: clamp(22px, 6.7vw, 92px); }
 
-/* Insights and Policies take the sand colours through the site's own variables */
-html:has(.insights), html:has(.policies) {
+/* Insights, Policies and Influential papers take the sand colours through the site's own variables */
+html:has(.insights), html:has(.policies), html:has(.papers) {
   --bg: var(--page); --bg-2: var(--paper); --panel: var(--paper); --panel-2: var(--wash);
   --line: color-mix(in srgb, var(--ink) 13%, transparent); --line-2: color-mix(in srgb, var(--ink) 25%, transparent);
   --text: var(--ink); --muted: var(--copy); --dim: var(--dim-t);
   --sand: var(--accent); --sand-2: var(--accent-2); --cyan: var(--river);
   color-scheme: light;
 }
-body:has(.insights), body:has(.policies) { color: var(--text); }
-html:has(.insights) :is(h1, h2, h3), html:has(.policies) :is(h1, h2, h3) { color: var(--ink); }
-html:has(.insights) .top nav a[aria-current], html:has(.policies) .top nav a[aria-current] { background: var(--wash); color: var(--ink); }
-html:has(.insights) :is(.eyebrow, .kicker), html:has(.policies) :is(.eyebrow, .kicker) { color: var(--accent); }
+body:has(.insights), body:has(.policies), body:has(.papers) { color: var(--text); }
+html:has(.insights) :is(h1, h2, h3), html:has(.policies) :is(h1, h2, h3), html:has(.papers) :is(h1, h2, h3) { color: var(--ink); }
+html:has(.insights) .top nav a[aria-current], html:has(.policies) .top nav a[aria-current], html:has(.papers) .top nav a[aria-current] { background: var(--wash); color: var(--ink); }
+html:has(.insights) :is(.eyebrow, .kicker), html:has(.policies) :is(.eyebrow, .kicker), html:has(.papers) :is(.eyebrow, .kicker) { color: var(--accent); }
 
-.archive .page-head h1, .insights h1, .policies h1 { font-family: var(--serif); font-weight: 300; letter-spacing: -.028em; }
+.archive .page-head h1, .insights h1, .policies h1, .papers h1 { font-family: var(--serif); font-weight: 300; letter-spacing: -.028em; }
 
 /* the sediment journey */
 .evidence--river .panels { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); }
@@ -225,3 +225,14 @@ body:has(.insights, .policies) .d-close button:hover { background: var(--rule); 
 .site-colors button { min-height: 28px; padding: 0 11px; border: 0; border-radius: 6px; background: none; color: var(--muted); font: inherit; cursor: pointer; }
 .site-colors button:hover { background: var(--panel-2); color: var(--text); }
 .site-colors button[aria-pressed="true"] { background: var(--text); color: var(--paper); }
+
+/* Street map: OpenStreetMap tiles under the outlines once zoomed in (map.js, streetTiles). The country shading thins so
+   towns, roads and rivers read through; the Natural Earth rivers, graticule and country labels step back. */
+.cmap .streets image { pointer-events: none; }
+.the-map .cmap.tiled .lands path { fill-opacity: .16; }
+.the-map .cmap.tiled .lands path[data-focus=true] { fill-opacity: 0; }
+.the-map .cmap.tiled .lands path.has:is(:hover,:focus-visible) { fill-opacity: .3; }
+.the-map .cmap.tiled .rivers, .the-map .cmap.tiled .graticule, .the-map .cmap.tiled .labels { display: none; }
+.the-map .street-credit { position: absolute; right: 6px; bottom: 4px; margin: 0; padding: 1px 6px; border-radius: 3px; font-size: 11px; line-height: 1.5; color: #333; background: #ffffffd9; pointer-events: auto; }
+.the-map .street-credit a { color: inherit; text-decoration: underline; }
+.atlas-tools [data-key=streets] i { border-radius: 2px; background: linear-gradient(90deg, transparent 45%, #f3c04f 45% 60%, transparent 60%), linear-gradient(0deg, transparent 40%, #fff 40% 55%, transparent 55%), #b9c9a6; box-shadow: inset 0 0 0 1px #8b9a7a; }

@@ -1,5 +1,6 @@
 import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
+import {showPapers} from './papers.js';
 import {FILTER_KEYS, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Load the geographic data only when the Archive is opened.
 let countryMap, SHADES, VIEWS, VIEW_NAMES;
@@ -219,7 +220,8 @@ function home() {
   const ways = [
     ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them, and export them as CSV or references.`, 'Open the archive'],
     ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.', 'Read the insights'],
-    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies']
+    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies'],
+    ['/papers', 'Influential papers', 'Key reports and the most-cited research papers, to start reading.', 'See the papers']
   ];
   const rest = `
       <nav class="routes wrap" aria-label="Explore Global Sand and Gravel Watch">
@@ -449,10 +451,11 @@ function archivePage(params) {
   let mview = Object.hasOwn(VIEWS, params.view) ? params.view : 'world', mbox = null;
   // Mapped locations are shown from the start; basins and unmapped records wait for their switch. An explicit choice wins at every zoom.
   let placeMode = params.places || '', studyMode = params.studies || '';
-  let noPlaceMode = params.noplace || '', basinMode = params.basins || '';
+  let noPlaceMode = params.noplace || '', basinMode = params.basins || '', streetMode = params.streets || '';
   // Under the Research filter the country rings are on too: papers naming only a country show there (owner, 15 December 2026).
   const showNoPlace = () => noPlaceMode ? noPlaceMode === 'on' : f.site === 'none' || f.layer === RESEARCH;
   const showBasins = () => basinMode ? basinMode === 'on' : Boolean(f.basin);
+  const showStreets = () => streetMode !== 'off';   // OpenStreetMap under the outlines once zoomed in (on unless switched off)
   const open = EXTRA.some(k => f[k]);
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
   view.innerHTML = `<section class="archive wrap">
@@ -482,6 +485,7 @@ function archivePage(params) {
           <span class="key-group" role="group" aria-label="Material"><span class="key-head">Material</span><button type="button" class="key" data-key="mat" data-mat="Sand" aria-pressed="false" title="Show only records about sand"><i aria-hidden="true"></i>Sand</button><button type="button" class="key" data-key="mat" data-mat="Gravel" aria-pressed="false" title="Show only records about gravel (pebbles, cobbles, boulders)"><i aria-hidden="true"></i>Gravel</button></span>
           <button type="button" class="key" data-key="basins" aria-pressed="false" title="Show reference points for river basins and regions"><i aria-hidden="true"></i>Basins &amp; regions</button>
           <button type="button" class="key" data-key="noplace" aria-pressed="false" title="Show country totals for records without a mapped location"><i aria-hidden="true"></i>Unmapped records</button>
+          <button type="button" class="key" data-key="streets" aria-pressed="true" title="When zoomed in past a whole-country view, show OpenStreetMap's street map (towns, roads, rivers) under the map"><i aria-hidden="true"></i>Street map</button>
         </div>
         <div class="map-colors" role="group" aria-label="Map colors"><span>Colors</span><button type="button" data-colors="teal">Teal</button><button type="button" data-colors="sand">Sand</button></div>
         <button type="button" class="read-map" aria-expanded="false" aria-controls="map-guide">Map guide <span aria-hidden="true">+</span></button>
@@ -489,7 +493,7 @@ function archivePage(params) {
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
         <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals.</p></div>
-        <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
+        <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Zoomed in past a whole-country view, OpenStreetMap's street map (© OpenStreetMap contributors, ODbL) is drawn underneath, fitted to the Equal Earth frame; switch it off with Street map. Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
       </div>
     </section>
     <p class="map-hint"></p>
@@ -628,7 +632,7 @@ function archivePage(params) {
     $('.coverage .linked', view)?.classList.remove('linked');
     const map = theMap = countryMap($('.the-map', view), {records: matches, basins: state.registry.basins}, {
       layer: f.layer, view: mview, tip: $('.map-frame .tip', view), selected: sel,
-      places, placeLayers: {press, studies}, country: f.country, showBasins: showBasins(), showNoPlace: showNoPlace(), box: mbox, onFrame, onPick: pick
+      places, placeLayers: {press, studies}, country: f.country, showBasins: showBasins(), showNoPlace: showNoPlace(), box: mbox, onFrame, onPick: pick, streets: showStreets()
     });
     $('.zoomer [data-zoom="reset"]', view).hidden = !mbox;
     const labels = map.steps.map((min, i) => {
@@ -647,7 +651,7 @@ function archivePage(params) {
     } else {
       legend.innerHTML = '<b>Records per country</b><span><i class="zero-fill"></i>0</span>' + labels.join('');
     }
-    const on = {places: press, studies, noplace: showNoPlace(), basins: showBasins()};
+    const on = {places: press, studies, noplace: showNoPlace(), basins: showBasins(), streets: showStreets()};
     view.querySelectorAll('.map-key .key').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mat ? f.material === b.dataset.mat : on[b.dataset.key])));
     $('.map-key [data-key=places]', view).hidden = f.layer === RESEARCH;
     $('.map-key [data-key=studies]', view).hidden = f.layer === WATCHED;
@@ -664,6 +668,7 @@ function archivePage(params) {
     if (on.basins) notes.push(stats.basins ? 'Diamonds mark basins and regions.' : 'No basin markers for this selection.');
     if (on.noplace) notes.push(f.layer === RESEARCH ? `${fmt(stats.noPlace)} ${stats.noPlace === 1 ? 'study names' : 'studies name'} no site. Dashed rings count those naming a country; global studies have no ring.` : `${fmt(stats.noPlace)} ${stats.noPlace === 1 ? 'record has' : 'records have'} no mapped location. Rings show totals by country.`);
     if (places && f.country && $('.river-recs .rrec', view)) notes.push('Dashed lines mark rivers named without a specific location.');
+    if (on.streets && !stats.streets) notes.push('Zoom in further to see the OpenStreetMap street map.');
     $('.map-hint', view).textContent = notes.join(' ') || (f.country ?
       'Select a basin or region to narrow the record list.' :
       'Select a country to explore its basins and mapped locations. Shading reflects reporting and research coverage.');
@@ -676,7 +681,7 @@ function archivePage(params) {
     drawResults();
     $('.coverage', view).innerHTML = coveragePanel(current, f, mview);
     history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort,
-      view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode}));
+      view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, streets: streetMode}));
   };
 
   let timer;
@@ -706,7 +711,7 @@ function archivePage(params) {
     clearTimeout(timer);
     for (const k of FILTER_KEYS) f[k] = '';
     form.elements.q.value = '';
-    placeMode = studyMode = noPlaceMode = basinMode = '';
+    placeMode = studyMode = noPlaceMode = basinMode = streetMode = '';
     mview = 'world';
     mbox = null;
     update();
@@ -721,6 +726,7 @@ function archivePage(params) {
     else if (k === 'studies') studyMode = showStudies() ? 'off' : 'on';
     else if (k === 'noplace') noPlaceMode = showNoPlace() ? 'off' : 'on';
     else if (k === 'basins') basinMode = showBasins() ? 'off' : 'on';
+    else if (k === 'streets') streetMode = showStreets() ? 'off' : '';
     else if (k === 'mat') { const m = e.target.closest('.key').dataset.mat; f.material = f.material === m ? '' : m; }
     else return;
     update();
@@ -846,6 +852,9 @@ function policiesPage(params) {
   });
 }
 
+/* ---------- influential papers ---------- */
+function papersPage(params) { showPapers(view, state, params, setParam); }
+
 /* ---------- record dialog ---------- */
 const recordItem = r => `<li><button type="button" class="link" data-gid="${esc(r.gid)}">${esc(clip(r.titleEn || r.title, 110))}</button><span>${esc(state.watchById[r.watch]?.name || r.watch)} · ${esc(r.category)} · ${esc(dateLabel(r))}</span></li>`;
 
@@ -939,7 +948,7 @@ function playPage() {
   return () => { gone = true; stop?.(); };
 }
 
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], play: [playPage, 'River Patrol, a game']};
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], papers: [papersPage, 'Influential papers'], play: [playPage, 'River Patrol, a game']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
 const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/'};
 function upgradeAddress() {

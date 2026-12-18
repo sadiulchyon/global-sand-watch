@@ -62,3 +62,14 @@ export function extent(west, north, east, south) {
   const xs = points.map(p => p[0]), ys = points.map(p => p[1]);
   return [Math.min(...xs), Math.min(...ys), Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)];
 }
+
+// Inverse of project(): map coordinates back to longitude and latitude. Equal Earth y depends on latitude alone,
+// so latitude is found by bisection and longitude follows from x.
+export function unproject(x, y) {
+  let lo = -89.9, hi = 89.9;
+  for (let i = 0; i < 40; i++) { const mid = (lo + hi) / 2; if (project(0, mid)[1] > y) lo = mid; else hi = mid; }
+  const lat = (lo + hi) / 2, theta = Math.asin(k * Math.sin(lat * radians));
+  const [a, b, c, d] = coefficients;
+  const slope = a + 3 * b * theta ** 2 + 7 * c * theta ** 6 + 9 * d * theta ** 8;
+  return [(x - source.width / 2) / scale * k * slope / Math.cos(theta) / radians, lat];
+}

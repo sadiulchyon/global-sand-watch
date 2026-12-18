@@ -119,6 +119,15 @@ for (const r of records) {
   if (s.length > 1) r.sites = s;
 }
 
+// Citation counts of the research papers, for the Influential papers page: OpenAlex cited_by_count, fetched by
+// tools/literature/citations.py into lenses/citations.json (Google Scholar has no open interface).
+const citeFile = path.join(root, 'lenses/citations.json');
+const citeLens = existsSync(citeFile) ? JSON.parse(readFileSync(citeFile, 'utf8')) : {counts: {}, missing: []};
+for (const r of records) {
+  const c = r.gid.startsWith('literature:') ? citeLens.counts[r.gid.slice(11)] : null;
+  if (c) r.citedBy = c.citedBy; else delete r.citedBy;
+}
+
 records.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid));
 const archive = {
   schemaVersion: 1,
@@ -127,6 +136,7 @@ const archive = {
   watches: watchStatus,
   crossWatchDuplicates: crossWatch,
   benefits: {about: benefitLens.about, reviewed: benefitLens.reviewed, categories: benefitLens.categories},
+  citations: {source: citeLens.source, retrieved: citeLens.retrieved, counted: Object.keys(citeLens.counts).length},
   figures: {reviewed: figureLens.reviewed, density: figureLens.density, densityNote: figureLens.densityNote, trends: figureLens.trends, excluded: (figureLens.excluded || []).length},
   records
 };
