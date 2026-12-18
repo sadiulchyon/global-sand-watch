@@ -482,12 +482,6 @@ function archivePage(params) {
         </figure>
         <aside class="coverage" aria-label="Record counts"></aside>
       </div>
-      <div class="timeline" role="group" aria-label="Records over time">
-        <button type="button" class="tl-play" aria-label="Play the records year by year" title="Play the records year by year"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="go" d="M4 2.5v11l9.5-5.5z"/><path class="hold" d="M3.5 2.5h3.2v11H3.5zM9.3 2.5h3.2v11H9.3z"/></svg></button>
-        <p class="tl-read" aria-live="off"><b class="tl-year"></b><span class="tl-count"></span></p>
-        <div class="tl-track"><div class="tl-bars" aria-hidden="true"></div><input type="range" class="tl-range" step="1" aria-label="Show records dated up to this year"><div class="tl-ticks" aria-hidden="true"></div></div>
-        <button type="button" class="tl-all" hidden>All years</button>
-      </div>
       <div class="atlas-tools">
         <div class="map-key" role="group" aria-label="Map overlays">
           <span class="key-group" role="group" aria-label="Mapped locations"><span class="key-head">Mapped locations</span><button type="button" class="key" data-key="places" aria-pressed="false" title="Show a dot for each place named in a press or official record"><i aria-hidden="true"></i>Press &amp; official</button><button type="button" class="key" data-key="studies" aria-pressed="false" title="Show a dot for each study site named in a research paper"><i aria-hidden="true"></i>Research</button></span>
@@ -503,6 +497,12 @@ function archivePage(params) {
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
         <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year: dots from that year are bright, earlier ones faded. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
         <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Zoomed in past a whole-country view, OpenStreetMap's street map (© OpenStreetMap contributors, ODbL) is drawn underneath, fitted to the Equal Earth frame; switch it off with Street map. Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
+      </div>
+      <div class="timeline" role="group" aria-label="Records over time">
+        <button type="button" class="tl-play" aria-label="Play the records year by year" title="Play the records year by year"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="go" d="M4 2.5v11l9.5-5.5z"/><path class="hold" d="M3.5 2.5h3.2v11H3.5zM9.3 2.5h3.2v11H9.3z"/></svg></button>
+        <p class="tl-read" aria-live="off"><b class="tl-year"></b><span class="tl-count"></span></p>
+        <div class="tl-track"><div class="tl-bars" aria-hidden="true"></div><input type="range" class="tl-range" step="1" aria-label="Show records dated up to this year"><div class="tl-ticks" aria-hidden="true"></div></div>
+        <button type="button" class="tl-all" hidden>All years</button>
       </div>
     </section>
     <p class="map-hint"></p>
