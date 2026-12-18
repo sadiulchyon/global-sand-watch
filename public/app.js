@@ -723,7 +723,7 @@ function archivePage(params) {
   });
   $('.zoomer', view).addEventListener('click', e => {
     const z = e.target.closest('[data-zoom]')?.dataset.zoom;
-    if (z === 'reset') { mbox = null; drawMap(); } else if (z) theMap?.zoom(z === 'in' ? .5 : 2);
+    if (z === 'reset') theMap ? theMap.home(() => { mbox = null; drawMap(); }) : (mbox = null, drawMap()); else if (z) theMap?.zoom(z === 'in' ? .5 : 2);
   });
   $('.map-key', view).addEventListener('click', e => {
     const k = e.target.closest('.key')?.dataset.key;
