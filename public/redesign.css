@@ -162,6 +162,37 @@ html:has(.insights) :is(.eyebrow, .kicker), html:has(.policies) :is(.eyebrow, .k
 .sj-pin::before { content: ''; position: absolute; left: 50%; top: calc(100% + 7px); width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: var(--ink); }
 .sj[data-step="journey"] [data-for="journey"], .sj[data-step="drivers"] [data-for="drivers"], .sj[data-step="extent"] [data-for="extent"],
 .sj[data-step="impacts"] [data-for="impacts"], .sj[data-step="management"] [data-for="management"] { opacity: 1; }
+.sj.is-rendered canvas { cursor: default; }
+.sj-flows, .sj-key { display: none; }
+.is-rendered .sj-flows { display: block; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.sj .flow { fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 7 7; opacity: 0; transition: opacity .45s var(--ease-out);
+  filter: drop-shadow(0 0 1.2px rgb(0 0 0 / .45)); animation: sj-flow 1.1s linear infinite; }
+.sj .flow-river { stroke: #f6fbf8; stroke-width: 2; }
+.sj .flow-supply { stroke: #e8901c; stroke-width: 3.2; stroke-dasharray: 10 5; }
+.sj .flow-impact { stroke: #c4282f; stroke-width: 3; stroke-dasharray: 3 6; }
+.sj marker path { stroke: none; }
+.sj .head-river path { fill: #f6fbf8; }
+.sj .head-supply path { fill: #e8901c; }
+.sj .head-impact path { fill: #c4282f; }
+@keyframes sj-flow { to { stroke-dashoffset: -14; } }
+.sj .flow-supply { animation-name: sj-flow-supply; }
+@keyframes sj-flow-supply { to { stroke-dashoffset: -15; } }
+.sj .flow-impact { animation-name: sj-flow-impact; }
+@keyframes sj-flow-impact { to { stroke-dashoffset: -9; } }
+.sj.is-paused .flow { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .sj .flow { animation: none; } }
+.is-rendered .sj-key { display: flex; flex-direction: column; gap: 3px; position: absolute; left: 12px; bottom: 12px; margin: 0; padding: 7px 10px; list-style: none; pointer-events: none;
+  background: color-mix(in srgb, var(--paper) 92%, transparent); border: 1px solid var(--rule); border-radius: 5px; font: 500 11.5px/1.3 var(--sans); color: var(--ink); }
+.sj-key li { display: none; align-items: center; gap: 8px; }
+.sj-key i { flex: none; width: 22px; height: 0; border-top: 3px dashed; }
+.sj-key .key-river i { border-color: #5d8c91; border-top-width: 2px; }
+.sj-key .key-supply i { border-color: #e8901c; }
+.sj-key .key-impact i { border-color: #c4282f; border-top-style: dotted; }
+.sj[data-step="journey"] [data-on~="journey"], .sj[data-step="drivers"] [data-on~="drivers"], .sj[data-step="extent"] [data-on~="extent"],
+.sj[data-step="impacts"] [data-on~="impacts"], .sj[data-step="management"] [data-on~="management"] { opacity: 1; }
+.sj[data-step="journey"] .sj-key [data-on~="journey"], .sj[data-step="drivers"] .sj-key [data-on~="drivers"], .sj[data-step="extent"] .sj-key [data-on~="extent"],
+.sj[data-step="impacts"] .sj-key [data-on~="impacts"], .sj[data-step="management"] .sj-key [data-on~="management"] { display: flex; }
+@media (max-width: 560px) { .is-rendered .sj-key { left: 6px; bottom: 6px; padding: 5px 7px; font-size: 10px; } .sj-key i { width: 16px; } }
 .sj-steps { display: flex; flex-wrap: wrap; gap: 4px; padding: 10px 14px; border-block: 1px solid var(--rule); }
 .sj-steps button { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 6px 12px; border: 1px solid transparent; border-radius: 6px; background: none; color: var(--copy); font: 500 13px/1 var(--sans); cursor: pointer; transition: background .15s, color .15s; }
 .sj-steps button b { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--wash); color: var(--ink); font: 600 11px/1 var(--sans); font-variant-numeric: tabular-nums; }
