@@ -87,6 +87,10 @@ body:has(.archive) .foot-mark { background-image: linear-gradient(180deg, #31534
 .cmap[data-view="world"] .site.mixed { stroke-width: 1.2px; }
 .cmap .sites .site.study:is(:hover,:focus-visible,.sel) { fill: #0f3f8f; }
 .cmap .sites .site:is(:hover,:focus-visible,.sel) { fill: #912f0a; fill-opacity: 1; opacity: 1; stroke: #fffaf0; stroke-width: 1.5px; filter: drop-shadow(0 0 2px #192822); }
+/* Illegal or unregulated switch: every dot shown is a record using such words. */
+.cmap.illicit .site, .cmap.illicit .site.study { fill: #c41e3a; fill-opacity: .9; stroke: #fff; }
+.cmap.illicit .site.mixed { stroke: #fff; stroke-width: .75px; }
+.cmap.illicit .sites .site:is(:hover,:focus-visible,.sel) { fill: #7f0f23; }
 .noplace text { font-family: var(--sans); font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
 .noplace .ring { fill: none; stroke: #674979; stroke-width: 1.65px; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; pointer-events: none; }
 .noplace .hit { fill: #fffaf4; stroke: #fffaf4; stroke-width: 2px; vector-effect: non-scaling-stroke; }
@@ -199,6 +203,7 @@ body:has(.archive) .foot-mark { background-image: linear-gradient(180deg, #31534
 .atlas-tools button { display: inline-flex; align-items: center; min-height: 34px; gap: 8px; color: #425655; font-size: 13px; }
 .atlas-tools .key i { width: 11px; height: 11px; display: inline-block; border-radius: 50%; background: #b95729; }
 .atlas-tools [data-key=studies] i { background: #2266cc; }
+.atlas-tools [data-key=illegal] i { background: #c41e3a; box-shadow: inset 0 0 0 2.5px #fff, 0 0 0 1px #c41e3a; }
 .atlas-tools [data-mat=Sand] i { background: radial-gradient(circle at 35% 35%, #efd9ad, #c99550 70%); }
 .atlas-tools [data-mat=Gravel] i { border-radius: 42% 58% 50% 50%; background: radial-gradient(circle at 35% 35%, #c0b19c, #6e625a 75%); }
 .map-key .key-group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
