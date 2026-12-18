@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "watch": "canada",
  "records": [
   {
@@ -2717,6 +2717,55 @@
     "with at least 30 days’ written notice to the province before starting."
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "CAN-055",
+   "title": "Pulling the Plug",
+   "titleEn": "Pulling the Plug: B.C. government halts plan for Fraser River gravel removal",
+   "publisher": "Rock to Road",
+   "authors": "Peter Caulfield",
+   "category": "News",
+   "date": "2013-12-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: December 2, 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "fraser"
+   ],
+   "counties": [
+    "British Columbia"
+   ],
+   "location": "Lower Fraser River near Chilliwack",
+   "rivers": [
+    "Fraser River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "gravel removal",
+    "flood control",
+    "salmon habitat",
+    "provincial policy"
+   ],
+   "summary": "The trade magazine reports that British Columbia's provincial programme to remove gravel from the lower Fraser River east of Vancouver did not go ahead in 2013, the third year in a row without removal. The plan had proposed taking 230,000 cubic metres near Chilliwack. Emergency Management BC, which manages sediment removal for flood protection, said only one or two contractors received mining permits in an average year. Environmental groups argue the work destroys salmon spawning and rearing areas, and retired UBC geographer Mike Church is quoted saying gravel removal has minimal effect on flood water levels compared with channel alignment.",
+   "hasLocalSummary": false,
+   "limitations": "Trade-press article; reasons for the halt given by an unnamed EMBC spokeswoman and an expert critic; volumes refer to the proposed plan, not removals carried out.",
+   "url": "https://www.rocktoroad.com/pulling-the-plug-2638/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "This is the third year in a row that gravel removal on the river has not been able to proceed",
+    "The 2013 plan had proposed removal of 230,000 cubic metres in the vicinity of Chilliwack",
+    "only one or two contractors received mining permits in an average year"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3069,9 +3118,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Rock to Road",
+   "url": "https://www.rocktoroad.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-10",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-9",
    "date": "2026-12-15",

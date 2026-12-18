@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "watch": "chile",
  "records": [
   {
@@ -6067,6 +6067,449 @@
     "totalizan inversiones del orden de los US$30 millones"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "CHL-124",
+   "title": "Recurso de protección Rol 2917-2023, Junta de Vecinos Cuesta Idahue Carretera con Áridos e Inversiones San Vicente SpA y Municipalidad de Coltauco",
+   "titleEn": "Rancagua Court of Appeals orders a halt to aggregate extraction from the Cachapoal River bank at Idahue, Coltauco",
+   "publisher": "Corte de Apelaciones de Rancagua (Poder Judicial de Chile)",
+   "authors": "First Chamber, Court of Appeals of Rancagua",
+   "category": "Official",
+   "date": "2023-10-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Rancagua, treinta y uno de octubre de dos mil veintitres. (Judgment dated \"Rancagua, treinta y uno de octubre de dos mil veintitres\" = 31 October 2023 (read by hand); confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "O'Higgins"
+   ],
+   "location": "Idahue sector, Coltauco commune",
+   "rivers": [
+    "Cachapoal River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "court ruling",
+    "recurso de protección",
+    "illegal extraction",
+    "municipal oversight",
+    "criminal referral"
+   ],
+   "summary": "Ruling on a protection appeal by a neighbourhood association in Idahue, Coltauco, against an aggregate company and the municipality over extraction from the Cachapoal River bank. The residents said an earlier municipal authorisation covered roughly 19 thousand cubic metres, but the public works ministry's river works unit later found the firm had taken more material and dug deeper than allowed. The court noted a water directorate (DGA) fine of 16 March 2023 and an environment regulator inspection begun after a complaint of 4 April 2023. It ordered the company to stop all extraction from the north bank immediately, rejected the claim against the municipality, which had repeatedly reported the extraction, and referred the case to prosecutors for a possible crime of extracting without environmental assessment.",
+   "hasLocalSummary": false,
+   "limitations": "Court ruling on an urgent protection action; it does not settle criminal or administrative liability. The text layer of the PDF has broken accented characters. English headline and summary are machine-assisted translations.",
+   "url": "https://www.pjud.cl/prensa-y-comunicaciones/docs/download/68167",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "cantidad aproximada de 19 mil metros",
+    "multa de la DGA de 16 de marzo de 2023",
+    "fecha 4 de abril de 2023, en nada obsta a la procedencia"
+   ],
+   "siteType": "riverbank"
+  },
+  {
+   "id": "CHL-125",
+   "title": "Notifica resolución N° 20240600129/2024 exenta, da inicio de proceso de participación ciudadana Declaración de Impacto Ambiental “Extracción mecanizada de áridos en río Tinguiririca, comunas de Nancagua y Santa Cruz” (extracto)",
+   "titleEn": "Official Gazette notice opens public consultation on mechanised aggregate extraction project in the Tinguiririca River at Nancagua and Santa Cruz",
+   "publisher": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental, O'Higgins Region)",
+   "authors": "Regional Director, Servicio de Evaluación Ambiental, O'Higgins Region",
+   "category": "Official",
+   "date": "2024-02-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Martes 20 de Febrero de 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "O'Higgins"
+   ],
+   "location": "Nancagua and Santa Cruz communes, Colchagua province",
+   "rivers": [
+    "Tinguiririca River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "environmental impact declaration",
+    "public consultation",
+    "riverbed extraction",
+    "SEIA"
+   ],
+   "summary": "An extract published in Chile's Official Gazette announces that the O'Higgins regional office of the Environmental Assessment Service opened a 20-working-day citizen participation process on an environmental impact declaration for mechanised aggregate extraction in the Tinguiririca River, in the communes of Nancagua and Santa Cruz. The project, submitted by a machinery company on 5 December 2023, entered the assessment system because it involves extracting aggregates from a watercourse with a total volume over the project's life equal to or above fifty thousand cubic metres. The notice explains how individuals and organisations may submit observations and where the full resolution can be consulted.",
+   "hasLocalSummary": false,
+   "limitations": "Procedural notice only; it does not give the project's planned volume or the outcome of the assessment. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/02/20/43781/01/2455937.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "por un plazo de 20 días hábiles",
+    "formalizada en el Sistema de Evaluación de Impacto Ambiental (en adelante, “SEIA”) con fecha 5 de diciembre de 2023",
+    "sea igual o superior a cincuenta mil metros cúbicos"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-126",
+   "title": "Segundo Tribunal Ambiental, Estado de Chile con Sociedad Servicios Generales Larenas Ltda.",
+   "titleEn": "Second Environmental Court orders aggregate firm to restore the Duqueco River after unauthorised extraction, in the first environmental damage ruling of Chile's new courts",
+   "publisher": "Consejo de Defensa del Estado, Revista de Derecho",
+   "authors": "Consejo de Defensa del Estado",
+   "category": "Official",
+   "date": "2014-11-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29 de noviembre de 2014",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Biobío"
+   ],
+   "location": "Llano Blanco sector downstream of Calderones bridge, Quilleco commune",
+   "rivers": [
+    "Duqueco River"
+   ],
+   "materials": [
+    "Aggregates",
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "environmental damage",
+    "court ruling",
+    "restoration order",
+    "fish habitat",
+    "unauthorised extraction"
+   ],
+   "summary": "The State Defence Council's law review reproduces the Second Environmental Court's judgment in the State of Chile's claim against an aggregate company for environmental damage on the Duqueco River at Quilleco. It describes it as the first ruling on an environmental damage claim in the new environmental court system. The company, which worked the riverbank without authorisation from the water directorate or the municipality, was ordered to restore the channel's hydraulics and the habitat of threatened fish. The claim said extraction had altered the north arm of the river over about 1 km and some 5 hectares, roughly half of an island of river stones and sand, leaving pits and a drop in the riverbed.",
+   "hasLocalSummary": false,
+   "limitations": "Date is that of the judgment as printed in the review (Revista de Derecho No. 32, 2014); the company was tried in absentia. Figures come from the claim and witness evidence in the judgment. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cde.cl/estudiosybiblioteca/wp-content/uploads/sites/15/2023/03/rev-32-12-estado-de-chile-con-sociedad-servicios-generales-larenas-ltda.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "por una extensión aproximada de 1 km y en un área de 5 hectáreas aproximadamente",
+    "su superficie completa es de 5 hectáreas, y que se explotó prácticamente la mitad"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-127",
+   "title": "Notifica resolución de inicio de proceso de participación ciudadana en Declaración de Impacto Ambiental proyecto: \"Extracción mecanizada de áridos en río Maipo km 3+550 a km 5+600 aguas abajo del puente San Ramón\" (extracto)",
+   "titleEn": "Public consultation opened on plan to extract 748.101 m³ of aggregates from the Maipo River below the San Ramón bridge",
+   "publisher": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental)",
+   "authors": "Servicio de Evaluación Ambiental, Región Metropolitana",
+   "category": "Official",
+   "date": "2022-06-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Lunes 13 de Junio de 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Santiago Metropolitan"
+   ],
+   "location": "Puente Alto and Pirque communes, km 3+550 to 5+600 downstream of the San Ramón bridge",
+   "rivers": [
+    "Maipo River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "environmental impact declaration",
+    "public consultation",
+    "riverbed extraction",
+    "Maipo"
+   ],
+   "summary": "The Metropolitan Region office of Chile's Environmental Assessment Service opened a 20-working-day citizen participation process on an environmental impact declaration by a mining company for mechanised extraction of aggregates from the bed of the Maipo River, between km 3+550 and 5+600 downstream of the San Ramón bridge, in Puente Alto and Pirque. The notice says the project would remove 748.101 m³ over 75 months, about 10.000 m³ a month, with the material taken to the company's processing plant. The office found the project imposes environmental burdens on nearby communities: it meets construction needs but would cause negative externalities nearby during construction and operation.",
+   "hasLocalSummary": false,
+   "limitations": "Official Gazette extract of an environmental assessment step; it does not report the outcome of the assessment or any impacts observed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/06/13/43277/01/2141889.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "por un plazo de 20 días hábiles de acuerdo a lo establecido",
+    "El volumen total a extraer es de 748.101 m³-, durante 75 meses de operación, a una tasa mensual promedio de 10.000 m³-."
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-128",
+   "title": "Notificación resolución de calificación ambiental Declaración de Impacto Ambiental proyecto Extracción de áridos río Maipo, sector San Juan (extracto)",
+   "titleEn": "Aggregate extraction project at the Maipo River's San Juan sector rejected by Valparaíso environmental commission",
+   "publisher": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental)",
+   "authors": "Servicio de Evaluación Ambiental, Región de Valparaíso",
+   "category": "Official",
+   "date": "2023-02-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Martes 21 de Febrero de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Valparaíso"
+   ],
+   "location": "San Juan sector, lower Maipo River",
+   "rivers": [
+    "Maipo River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "environmental assessment",
+    "project rejected",
+    "public participation",
+    "riverbed extraction"
+   ],
+   "summary": "Notice in Chile's Official Gazette informing people who submitted observations that the Valparaíso Region evaluation commission gave an unfavourable rating to the environmental impact declaration for an aggregate extraction project in the San Juan sector of the Maipo River, proposed by an aggregate plant company. The rejection was issued by exempt resolution (RCA) of 10 February 2023. Citizens who consider their observations were not properly addressed were given 30 working days to file a complaint with the Executive Director of the Environmental Assessment Service. The notice links to the full resolution and the annex on public participation.",
+   "hasLocalSummary": false,
+   "limitations": "Official Gazette extract of an environmental assessment step; it does not report the outcome of the assessment or any impacts observed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/21/43483/01/2273744.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "mediante la resolución exenta N° 20230500122 (RCA), de fecha 10 de febrero de 2023",
+    "que disponen de un plazo de 30 días hábiles, contados desde la presente notificación"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-129",
+   "title": "Notifica resolución de inicio de proceso de participación ciudadana en la Declaración de Impacto Ambiental: \"Modificación RCA96/2013 por ampliación y continuidad operacional de extracción de áridos con rehabilitación ambiental en cauce de río Aconcagua, Quillota\" (extracto)",
+   "titleEn": "Consultation opened on expansion of aggregate extraction in the Aconcagua River channel at Quillota",
+   "publisher": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental)",
+   "authors": "Servicio de Evaluación Ambiental, Región de Valparaíso",
+   "category": "Official",
+   "date": "2024-11-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Viernes 15 de Noviembre de 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Valparaíso"
+   ],
+   "location": "Quillota commune",
+   "rivers": [
+    "Aconcagua River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "environmental impact declaration",
+    "public consultation",
+    "project expansion",
+    "riverbed extraction"
+   ],
+   "summary": "The Valparaíso Region office of the Environmental Assessment Service opened a 20-working-day citizen participation process, by resolution of 30 October 2024, on a declaration by an aggregate company to modify its 2013 environmental approval in order to expand and continue extracting aggregates, with environmental rehabilitation, from the channel of the Aconcagua River at Quillota. The notice recalls that extraction from a watercourse must be assessed when the total volume over a project's life reaches 50.000 m³ in regions from Valparaíso southwards, or 20.000 m³ from Arica to Coquimbo, and states the project would bring social benefits and negative externalities for nearby localities.",
+   "hasLocalSummary": false,
+   "limitations": "Official Gazette extract of an environmental assessment step; it does not report the outcome of the assessment or any impacts observed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/11/15/43999/01/2567262.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "mediante resolución exenta Nº 202405001196, de fecha 30 de octubre de 2024",
+    "ha resuelto dar inicio a un proceso de participación ciudadana por un plazo de 20 días hábiles",
+    "veinte mil metros cúbicos (20.000 m³) tratándose de las Regiones de Arica y Parinacota a Coquimbo",
+    "o a cincuenta mil metros cúbicos (50.000 m³), tratándose de las Regiones de Valparaíso a Magallanes"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-130",
+   "title": "Notificación resolución de inicio de proceso de participación ciudadana Declaración de Impacto Ambiental (DIA) “Extracción y procesamiento de áridos Georogu”, cuyo proponente es “Constructora Georogu SpA” (extracto)",
+   "titleEn": "Consultation opened on 26-year aggregate extraction plan in the Teno River at Quilvo Alto",
+   "publisher": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental)",
+   "authors": "Servicio de Evaluación Ambiental, Región del Maule",
+   "category": "Official",
+   "date": "2025-03-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jueves 27 de Marzo de 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Maule"
+   ],
+   "location": "Quilvo Alto, between Teno, Romeral and Curicó communes",
+   "rivers": [
+    "Teno River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "environmental impact declaration",
+    "public consultation",
+    "riverbed extraction",
+    "processing plant"
+   ],
+   "summary": "The Maule Region office of the Environmental Assessment Service opened a citizen participation process, by resolution of 14 March 2025, on a construction company's declaration for extracting and processing aggregates from the bed of the Teno River at Quilvo Alto, between the communes of Teno, Romeral and Curicó. Two extraction wedges of 256.230,57 m² and 245.432,42 m² lie 4 kilometres upstream of the bridge where Route 5 South crosses the river. Extraction would run for twenty-six years at a variable rate of up to 30.000 cubic metres a year, feeding a processing plant beside the bridge. Observations could be filed within 20 working days.",
+   "hasLocalSummary": false,
+   "limitations": "Official Gazette extract of an environmental assessment step; it does not report the outcome of the assessment or any impacts observed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/27/44110/01/2624779.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "Con fecha de 14 marzo de 2025, se dictó la resolución exenta digital",
+    "superficies de 256.230,57 m² y de 245.432,42 m² y ambas a 4 kilómetros aguas arriba",
+    "por un período de veintiséis años, con una tasa de extracción anual variable y con un máximo de 30.000 metros cúbicos al año",
+    "será de 20 días hábiles y se contará desde el día siguiente hábil"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-131",
+   "title": "Notifica resolución de inicio de proceso de participación ciudadana en Declaración de Impacto Ambiental denominada “Extracción de áridos Luis Marcelo Gallardo Orellana E.I.R.L.” (extracto)",
+   "titleEn": "Consultation opened on plan to remove up to 760.176 m³ of aggregates from the Cautín River at Lautaro",
+   "publisher": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental)",
+   "authors": "Servicio de Evaluación Ambiental, Región de La Araucanía",
+   "category": "Official",
+   "date": "2026-12-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Viernes 4 de Diciembre de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Araucanía"
+   ],
+   "location": "Lote 4 Fundo el Guindo, Lautaro commune, near Pillanlelbún",
+   "rivers": [
+    "Cautín River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "environmental impact declaration",
+    "public consultation",
+    "riverbed extraction",
+    "project modification"
+   ],
+   "summary": "The Araucanía Region office of the Environmental Assessment Service opened a 20-working-day citizen participation process, by resolution of 25 November 2026, on an environmental impact declaration by an aggregate firm to modify an existing project extracting and processing aggregates from the Cautín River at Lautaro. Over a 10-year life the project would remove up to 760.176 m³ over an extraction area of 7,99 ha on a farm lot reached by a road between Pillanlelbún and Lautaro. The notice explains how residents can submit observations online or at the Temuco office.",
+   "hasLocalSummary": false,
+   "limitations": "Official Gazette extract of an environmental assessment step; it does not report the outcome of the assessment or any impacts observed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/04/44616/01/2913455.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "de fecha 25 de noviembre de 2026, la Directora (S) Regional",
+    "ha resuelto dar inicio a un proceso de participación ciudadana por un plazo de 20 días hábiles",
+    "Considera una vida útil de 10 años, período en el cual el volumen máximo a remover será de 760.176 m³ abarcando una superficie total de extracción de 7,99 ha"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-132",
+   "title": "Notifica resolución de inicio de proceso de participación ciudadana en Declaración de Impacto Ambiental proyecto: \"Extracción mecanizada en ribera sur río Maipo km 3.750 al km 4500 y km 5500 al km 6500 aguas abajo puente Maipo, comuna de Buin\" (extracto)",
+   "titleEn": "Consultation opened on mechanised aggregate extraction from the south bank of the Maipo River at Buin",
+   "publisher": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental)",
+   "authors": "Servicio de Evaluación Ambiental, Región Metropolitana",
+   "category": "Official",
+   "date": "2023-10-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Miércoles 18 de Octubre de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Santiago Metropolitan"
+   ],
+   "location": "Buin commune, south bank downstream of the Maipo bridge",
+   "rivers": [
+    "Maipo River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "environmental impact declaration",
+    "public consultation",
+    "riverbed extraction",
+    "Maipo"
+   ],
+   "summary": "The Metropolitan Region office of the Environmental Assessment Service opened a 20-working-day citizen participation process, by resolution of 10 October 2023, on a mining company's declaration for mechanised extraction of aggregates from the bed of the Maipo River on its south bank downstream of the Maipo bridge, in Buin. The average volume removed would be about 10.000 m³ a month over a project life of 56 months, including 50 months of operation, with no processing or stockpiling in the area. The office judged that the project brings social benefits but negative externalities for nearby localities, which triggered the consultation.",
+   "hasLocalSummary": false,
+   "limitations": "Official Gazette extract of an environmental assessment step; it does not report the outcome of the assessment or any impacts observed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/10/18/43679/01/2390488.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "de fecha 10 de octubre de 2023, se ha resuelto dar inicio a un proceso de participación ciudadana, por un plazo de 20 días hábiles",
+    "el volumen promedio a remover es del orden de 10.000 m³/mes, la vida útil del proyecto es de 56 meses (fase operación 50 meses"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -6459,9 +6902,56 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Corte de Apelaciones de Rancagua (Poder Judicial de Chile)",
+   "url": "https://www.pjud.cl/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental, O'Higgins Region)",
+   "url": "https://www.diariooficial.interior.gob.cl/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Consejo de Defensa del Estado, Revista de Derecho",
+   "url": "https://www.cde.cl/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario Oficial de la República de Chile (Servicio de Evaluación Ambiental)",
+   "url": "https://www.diariooficial.interior.gob.cl/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-19",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 9,
+   "note": "9 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-16-18",
    "date": "2026-12-16",
