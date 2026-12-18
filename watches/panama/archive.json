@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-18",
  "watch": "panama",
  "records": [
   {
@@ -1677,6 +1677,53 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "PAN-035",
+   "title": "Aprehenden a 21 personas extrayendo arena de manera ilegal en Colón",
+   "titleEn": "21 people apprehended illegally extracting sand in Colón",
+   "publisher": "Metro Libre",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-02-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 07 de febrero de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Colón"
+   ],
+   "location": "Costa Abajo de Colón",
+   "rivers": [
+    "Costa Abajo coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Arrests",
+    "Coastal sand extraction",
+    "Environmental prosecutor",
+    "Dump trucks"
+   ],
+   "summary": "Panamanian authorities said 21 people were detained on the morning of 7 February while illegally extracting sand with three dump trucks on the Costa Abajo of Colón. The arrests came in a joint operation by the Public Prosecutor's Office and the National Police, and the environmental prosecutor's office was to bring the detainees before a guarantees judge for the crime against natural resources described as extraction and destruction of coastal resources.",
+   "hasLocalSummary": false,
+   "limitations": "Very short report based on prosecutors' information; the exact beach and the amount of sand are not named. English headline and summary are machine-assisted translations.",
+   "url": "https://www.metrolibre.com/nacionales/aprehenden-a-21-personas-extrayendo-arena-de-manera-ilegal-en-colon-HX3365922",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "fueron detenidas 21 personas que se encontraban extrayendo arena de manera ilegal, en tres camiones volquetes"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1759,9 +1806,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Metro Libre",
+   "url": "https://www.metrolibre.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-10",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-9",
    "date": "2026-12-14",
