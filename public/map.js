@@ -6,12 +6,25 @@ export const LEVELS = {all: [1, 25, 100, 300, 1000], research: [1, 5, 15, 30, 50
 export const SHADES = ['#c7ded2', '#90c5b6', '#50a49e', '#237577', '#104850'];
 export const VIEWS = {
   world: [0, 0, WORLD.width, WORLD.height],
-  // Each region view holds every country its basins are filed under (watches.json), islands included.
-  asia: extent(58, 39, 141, -11),
-  africa: extent(23, 18, 58, -26),
-  europe: extent(-25, 72, 42, 34)
+  // Continents, each framed to hold every country its basins are filed under (watches.json), islands included.
+  africa: extent(-26, 40, 60, -36),
+  asia: extent(25, 56, 150, -11),
+  europe: extent(-25, 72, 45, 34),
+  namerica: extent(-168, 72, -52, 7),
+  samerica: extent(-84, 13, -33, -56),
+  oceania: extent(110, 3, 180, -48)
 };
-export const VIEW_NAMES = [['world', 'World'], ['asia', 'South & Southeast Asia'], ['africa', 'East Africa'], ['europe', 'Europe']];
+export const VIEW_NAMES = [['world', 'World'], ['africa', 'Africa'], ['asia', 'Asia'], ['europe', 'Europe'], ['namerica', 'North America'], ['samerica', 'South America'], ['oceania', 'Oceania']];
+// The continent a basin belongs to, from its registry region; Latin America splits by country.
+const SOUTH_AMERICA = new Set(['Brazil', 'Argentina', 'Chile', 'Colombia', 'Ecuador', 'Peru', 'Bolivia', 'Paraguay', 'Uruguay', 'Guyana', 'Suriname', 'Venezuela']);
+const CONTINENT = {'Europe': 'europe', 'North America': 'namerica', 'Oceania': 'oceania', 'Africa': 'africa', 'East Africa': 'africa', 'West & Central Africa': 'africa',
+  'Southern Africa': 'africa', 'North Africa': 'africa', 'South Asia': 'asia', 'Southeast Asia': 'asia', 'East Asia': 'asia', 'West Asia': 'asia', 'North & Central Asia': 'asia'};
+export function continentOf(basin) {
+  if (!basin) return '';
+  if (basin.region === 'Latin America & Caribbean') return basin.id === 'fr-guiana' || basin.countries?.some(c => SOUTH_AMERICA.has(c)) && basin.id !== 'mx-ca-caribbean' ? 'samerica' : 'namerica';
+  return CONTINENT[basin.region] || '';
+}
+export const REGION_CONTINENT = CONTINENT;
 // Country labels for the zoomed views: one per country big enough to hold it, at the centroid of its largest outline.
 const SHORT = {'Republic of Serbia': 'Serbia', 'Bosnia and Herzegovina': 'Bosnia', 'United Kingdom': 'UK', 'North Macedonia': 'N. Macedonia', 'Lao PDR': 'Laos',
   'Democratic Republic of the Congo': 'DR Congo', 'Central African Republic': 'CAR', 'United Republic of Tanzania': 'Tanzania'};
@@ -151,33 +164,34 @@ function cluster(pins, count, reach, alone) {
 }
 const RING_STEPS = [[100, 11], [10, 8], [1, 6]];   // records with no place in a country: ring radius in three steps
 
-// Street map: past a regional scale (OpenStreetMap zoom 7, about 3° a tile), OpenStreetMap's standard tiles are drawn
+// Street map: once a country is selected, or past about one country's size in free zoom, OpenStreetMap's standard tiles are drawn
 // under the outlines (J. Best, 17 December 2026). The tiles are Web Mercator and this map is Equal Earth, so each tile is
 // placed by the affine map through three of its projected corners; at these scales that is within a pixel or so.
 // Tile usage policy: https://operations.osmfoundation.org/policies/tiles/ (attribution shown on the map).
-export const STREET_MIN_ZOOM = 7;
+// A selected country shows it at any scale (owner, 18 December 2026); free zoom brings it in at about one country's size.
+export const STREET_MIN_ZOOM = 6, STREET_COUNTRY_ZOOM = 3;
 const MAX_TILES = 60, RAD = Math.PI / 180;
 const tileX = (lon, z) => (lon + 180) / 360 * 2 ** z;
 const tileY = (lat, z) => { const s = Math.sin(Math.max(-85.05, Math.min(85.05, lat)) * RAD); return (.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * 2 ** z; };
 const tileLon = (x, z) => x / 2 ** z * 360 - 180;
 const tileLat = (y, z) => Math.atan(Math.sinh(Math.PI * (1 - 2 * y / 2 ** z))) / RAD;
-function streetTiles([x0, y0, w, h], pixel) {
+function streetTiles([x0, y0, w, h], pixel, min = STREET_MIN_ZOOM) {
   const n = unproject(x0 + w / 2, y0)[1], s = unproject(x0 + w / 2, y0 + h)[1];
   if (n < -85 || s > 85) return {z: 0, tiles: []};
   const mid = unproject(x0 + w / 2, y0 + h / 2);
   const perDegree = (project(mid[0] + .01, mid[1])[0] - project(mid[0], mid[1])[0]) / .01 / pixel;   // screen pixels per degree of longitude
   let z = Math.min(18, Math.ceil(Math.log2(perDegree * 360 / 256 * Math.min(2, devicePixelRatio || 1))));
-  if (z < STREET_MIN_ZOOM) return {z, tiles: []};
+  if (z < min) return {z, tiles: []};
   // Bounds of the frame, padded by a quarter on each side so a short pan does not show bare edges before the redraw.
   const px = w * .25, py = h * .25, corners = [[x0 - px, y0 - py], [x0 + w + px, y0 - py], [x0 - px, y0 + h + py], [x0 + w + px, y0 + h + py], [x0 + w / 2, y0 - py], [x0 + w / 2, y0 + h + py]].map(([x, y]) => unproject(x, y));
   const west = Math.max(-180, Math.min(...corners.map(c => c[0]))), east = Math.min(180, Math.max(...corners.map(c => c[0])));
   const north = Math.min(85, Math.max(...corners.map(c => c[1]))), south = Math.max(-85, Math.min(...corners.map(c => c[1])));
   let range;
-  for (; z >= STREET_MIN_ZOOM; z--) {
+  for (; z >= min; z--) {
     range = [Math.floor(tileX(west, z)), Math.min(2 ** z - 1, Math.floor(tileX(east, z))), Math.floor(tileY(north, z)), Math.min(2 ** z - 1, Math.floor(tileY(south, z)))];
     if ((range[1] - range[0] + 1) * (range[3] - range[2] + 1) <= MAX_TILES) break;
   }
-  if (z < STREET_MIN_ZOOM) return {z, tiles: []};
+  if (z < min) return {z, tiles: []};
   const tiles = [];
   for (let ty = range[2]; ty <= range[3]; ty++) for (let tx = range[0]; tx <= range[1]; tx++) {
     const [ax, ay] = project(tileLon(tx, z), tileLat(ty, z)), [bx, by] = project(tileLon(tx + 1, z), tileLat(ty, z)), [cx, cy] = project(tileLon(tx, z), tileLat(ty + 1, z));
@@ -237,7 +251,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const pixel = Math.max(zoom, vb[3] / (host.clientHeight || WORLD.height));
   const dots = placeDots(visibleSites, vb, pixel, selected);
   const focusDot = dots.find(d => d.picked && d.visible) || dots.find(d => d.visible);
-  const street = streets && detail ? streetTiles(vb, pixel) : {tiles: []};
+  const street = streets && detail ? streetTiles(vb, pixel, country ? STREET_COUNTRY_ZOOM : STREET_MIN_ZOOM) : {tiles: []};
   const tiled = street.tiles.length > 0;
   host.dataset.streets = String(tiled);
   const marks = [...dots.filter(d => d.visible).map(d => [d.x, d.y, d.radius]), ...groups.map(g => [g.x, g.y, D * 1.5]), ...rings.map(o => [o.x, o.y, o.r])];
