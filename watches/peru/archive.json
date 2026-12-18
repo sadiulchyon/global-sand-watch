@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "watch": "peru",
  "records": [
   {
@@ -3195,6 +3195,54 @@
     "las irregularidades en la extracción de materiales de acarreo"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-066",
+   "title": "Puno: Sujetos desconocidos agreden a las autoridades y frustran operativo contra extracción de materiales",
+   "titleEn": "Puno: unknown men attack officials and thwart an operation against material extraction",
+   "publisher": "Diario Correo",
+   "authors": "Redacción Diario Correo",
+   "category": "News",
+   "date": "2026-05-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Actualizado el 06/05/2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Puno"
+   ],
+   "location": "Isla-Cantería, Juliaca (San Román province)",
+   "rivers": [
+    "Cabanillas River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Violence against officials",
+    "Municipal enforcement",
+    "Water authority"
+   ],
+   "summary": "Juliaca's municipal environmental office, the National Water Authority and the environmental police were attacked during an operation against illegal extraction of aggregates (sand) at Isla-Cantería. Officers first stopped four dump trucks and an excavator working without authorisation on the left bank of the Cabanillas River. Unknown men in several vehicles then intercepted the officials to free the drivers: four of them assaulted staff, and later a pickup carrying men armed with stones ambushed the convoy taking the trucks to the police station, so the last trucks escaped. The operation was carried out under a municipal ordinance. Authorities noted the plates of the attackers' vehicles and of the trucks and filed a complaint.",
+   "hasLocalSummary": false,
+   "limitations": "Based on the authorities' account; the attackers and operators are not identified and no volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://diariocorreo.pe/edicion/puno/puno-sujetos-desconocidos-agreden-a-las-autoridades-y-frustran-operativo-contra-extraccion-de-materiales-noticia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "intervinieron cuatro volquetes y una excavadora que operaban sin autorización en la margen izquierda del río Cabanillas",
+    "En un primer ataque, cuatro individuos agredieron al personal interviniente"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -3467,9 +3515,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario Correo",
+   "url": "https://diariocorreo.pe/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-16",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-16-15",
    "date": "2026-12-16",

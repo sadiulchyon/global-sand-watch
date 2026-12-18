@@ -6510,6 +6510,105 @@
     "el volumen promedio a remover es del orden de 10.000 m³/mes, la vida útil del proyecto es de 56 meses (fase operación 50 meses"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "CHL-133",
+   "title": "Corte Suprema ordena Superintendencia del Medioambiente investigar eventual afectación a comunidad indígena por extracción de áridos en río Cautín",
+   "titleEn": "Supreme Court orders environment regulator to investigate harm to a Mapuche community from aggregate extraction in the Cautín River",
+   "publisher": "Poder Judicial de Chile",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-06-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22-junio-2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Araucanía"
+   ],
+   "location": "Cautín River, area of the Mapuche community Venancio Huenulao Epu",
+   "rivers": [
+    "Cautín River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Supreme Court",
+    "recurso de protección",
+    "Indigenous community",
+    "environmental enforcement",
+    "riverbed extraction"
+   ],
+   "summary": "Chile's Supreme Court overturned a Temuco Court of Appeals ruling and upheld, in part, a protection appeal by the Mapuche community Venancio Huenulao Epu against mechanised aggregate extraction in the Cautín River by a machinery company. Ruling in case 104.505-2020, the Third Chamber ordered the Environment Superintendency to open an administrative procedure promptly and report to the Temuco court within 30 days. The court noted that, after the project's environmental approval, the company had faced repeated complaints, inspections and even a report to prosecutors over possible illegal water extraction, and found the facts posed a risk to the environment and to the health of people living or working near the river channel.",
+   "hasLocalSummary": false,
+   "limitations": "Judiciary press release; the ruling orders an investigation and does not establish that damage occurred. English headline and summary are machine-assisted translations.",
+   "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/58117",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "En la sentencia (causa rol 104.505-2020), la Tercera Sala del máximo tribunal",
+    "dentro del término de 30 días contados desde esta fecha"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-134",
+   "title": "Notifica resolución de inicio de proceso de participación ciudadana en Declaración de Impacto Ambiental proyecto: \"Continuidad operacional extracción de áridos km 6,5 a km 8 ribera norte río Maipo\"",
+   "titleEn": "Consultation opened on eight more years of aggregate extraction from the Maipo River channel at San Bernardo, km 6.5 to 8",
+   "publisher": "Diario Oficial de la República de Chile",
+   "authors": "Servicio de Evaluación Ambiental, Región Metropolitana",
+   "category": "Official",
+   "date": "2023-05-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Viernes 12 de Mayo de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Santiago Metropolitan"
+   ],
+   "location": "North bank of the Maipo River, km 6.5 to km 8 downstream of the Maipo bridge (Ruta 5), San Bernardo commune",
+   "rivers": [
+    "Maipo River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "environmental impact declaration",
+    "public consultation",
+    "operating life extension",
+    "riverbed extraction"
+   ],
+   "summary": "The Metropolitan Region office of Chile's Environmental Assessment Service opened a 20-working-day citizen consultation on an environmental impact declaration by Ecological Systems S.A. The project would extend by 8 years the operating phase of an aggregate extraction and processing project for ready-mix concrete approved in 2014, to keep taking whole aggregate from the channel of the Maipo River between km 6.5 and km 8 downstream of the Maipo bridge on Ruta 5, in San Bernardo commune. The service found the project creates an environmental burden, bringing social benefits but negative environmental externalities for nearby localities, which triggered the consultation.",
+   "hasLocalSummary": false,
+   "limitations": "Official notice of a consultation; it gives no extraction volume and does not record the outcome. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/05/12/43549/01/2312662.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "por un plazo de 20 días hábiles de acuerdo a lo establecido",
+    "en un plazo de 8 años, para extraer material árido integral desde el cauce",
+    "Resolución de Calificación Ambiental N° 500, de fecha 16 de septiembre de 2014",
+    "en el sector entre los km 6,5 a km 8 aguas abajo del Puente Maipo Ruta 5"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -6942,9 +7041,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Poder Judicial de Chile",
+   "url": "https://www.pjud.cl/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario Oficial de la República de Chile",
+   "url": "https://www.diariooficial.interior.gob.cl/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-20",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-19",
    "date": "2026-12-18",

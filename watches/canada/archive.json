@@ -2766,6 +2766,56 @@
     "only one or two contractors received mining permits in an average year"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CAN-056",
+   "title": "Gravel Mining the Pitt River",
+   "titleEn": "Gravel Mining the Pitt River",
+   "publisher": "Fly Fisherman",
+   "authors": "Mark Hume",
+   "category": "Context",
+   "date": "2012-09-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: September 21, 2012",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "fraser"
+   ],
+   "counties": [
+    "British Columbia"
+   ],
+   "location": "Upper Pitt River valley near the headwaters of Olson Creek; gravel to be barged down Pitt Lake",
+   "rivers": [
+    "Pitt River",
+    "Olson Creek",
+    "Pitt Lake"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "gravel mine proposal",
+    "salmon and trout habitat",
+    "siltation",
+    "federal fisheries review"
+   ],
+   "summary": "A feature by journalist Mark Hume describes a proposal by Mainland Sand and Gravel to open a gravel mine in the upper Pitt River watershed near Vancouver, on leased government land near the headwaters of Olson Creek, a coho spawning tributary. According to the article, the company proposed to extract up to 200 truckloads of gravel per day over a 10-year period, with the gravel barged down Pitt Lake. The Steelhead Society of B.C. warned of siltation of spawning beds and of two small trout lakes drying up. A local guide lobbied the federal fisheries department, which ordered the company to carry out a biophysical inventory and impact assessment.",
+   "hasLocalSummary": false,
+   "limitations": "Advocacy-leaning magazine feature; the online publication date may be later than the original print story, and the outcome of the proposal is not reported. Claims of harm come from the Steelhead Society and local guides.",
+   "url": "https://www.flyfisherman.com/editorial/gravel-mining-the-pitt-river/152336",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "extract up to 200 truckloads of gravel per day from the site over a 10-year period",
+    "will dry up two small trout lakes in the watershed"
+   ],
+   "siteType": "mixed"
   }
  ],
  "sources": [
@@ -3128,9 +3178,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Fly Fisherman",
+   "url": "https://www.flyfisherman.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-11",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-10",
    "date": "2026-12-18",
