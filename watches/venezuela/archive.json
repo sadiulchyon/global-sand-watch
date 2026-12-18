@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "watch": "venezuela",
  "records": [
   {
@@ -1001,6 +1001,51 @@
     "sembrado un poco más de 17 000 árboles de por lo menos 30 especies nativas en dos quebradas"
    ],
    "siteType": "inland pit"
+  },
+  {
+   "id": "VEN-022",
+   "title": "#RíoTáchiraEnvenenado: la destrucción de un ecosistema clave en la frontera de Venezuela",
+   "titleEn": "#RíoTáchiraEnvenenado: the destruction of a key ecosystem on the Venezuelan border",
+   "publisher": "Runrun.es",
+   "authors": "Lorena Meléndez",
+   "category": "Context",
+   "date": "2022-03-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Lorena Meléndez 30/03/2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Venezuela"
+   ],
+   "basins": [
+    "ve-rivers"
+   ],
+   "counties": [
+    "Táchira"
+   ],
+   "location": "Novilleros, Sabana Potrera and Llano de Jorge, Bolívar municipality",
+   "rivers": [
+    "Táchira River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River degradation",
+    "Brick-making",
+    "Sediment",
+    "Weak oversight"
+   ],
+   "summary": "An investigative feature on the Táchira River, which marks the Colombia–Venezuela border, describes how farming, sewage and rubbish degrade the river below its clean source in El Tamá national park. One of the pressures it documents is sand dug from the riverbed near Novilleros, Sabana Potrera and Llano de Jorge in Bolívar municipality to supply the region's pottery and brick industry, from clay and ceramics to bricks and adobe for construction. Experts quoted say the extraction breaks up the soil structure of the river and its surroundings and makes the water turbid, and a local professor says the government has no control of the situation. The feature cites a Venezuelan study describing sand pits as stressors that raise sediment loads and erode riverbeds.",
+   "hasLocalSummary": false,
+   "limitations": "Sand extraction is one of several pressures in a wider feature; no volumes, operators or enforcement are documented. Claims about impacts come from experts and a cited study. English headline and summary are machine-assisted translations.",
+   "url": "https://runrun.es/rr-es-plus/470514/riotachiraenvenenado-la-destruccion-de-un-ecosistema-clave-en-la-frontera-de-venezuela/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1053,9 +1098,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Runrun.es",
+   "url": "https://runrun.es/",
+   "kind": "Context",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-9",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-8",
    "date": "2026-12-15",
