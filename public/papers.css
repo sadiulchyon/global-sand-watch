@@ -4,7 +4,7 @@
 .papers .h-sub { margin-bottom: 18px; }
 .kp { margin-bottom: 56px; }
 .kp-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; border-top: 1px solid var(--ink, var(--text)); }
-.kp-list li { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; padding: 18px 0 20px; border-bottom: 1px solid var(--rule, var(--line)); }
+.kp-list li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 18px 0 20px; border-bottom: 1px solid var(--rule, var(--line)); }
 .kp-kind { font: 500 11.5px var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--sand); padding-top: 4px; }
 .kp-list h3 { margin: 0 0 4px; font: 500 17px/1.3 var(--display); letter-spacing: -.01em; }
 .kp-list h3 a, .kp-list h3 .link { color: var(--text); text-decoration: none; }
@@ -14,7 +14,7 @@
 .cp-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
 .cp-head .h-sub { margin: 0; }
 .cp-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink, var(--text)); }
-.cp-list li { display: grid; grid-template-columns: 34px minmax(0, 1fr) minmax(120px, 220px); gap: 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--rule, var(--line)); }
+.cp-list li { display: grid; grid-template-columns: 42px minmax(0, 1fr) minmax(120px, 220px); gap: 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--rule, var(--line)); }
 .cp-rank { font: 500 18px var(--display); color: var(--dim); text-align: right; }
 .cp-main .link { color: var(--text); font-size: 15.5px; line-height: 1.35; }
 .cp-main .link:hover { color: var(--sand); }
@@ -36,3 +36,5 @@
 .top nav .nav-short { display: none; }
 @media (max-width: 760px) { .top nav .nav-long { display: none; } .top nav .nav-short { display: inline; } }
 @media (max-width: 480px) { .top nav a { padding: 10px 6px; font-size: 13.5px; } }
+.kp-group { margin: 22px 0 10px; font: 600 11px/1.2 var(--sans); letter-spacing: .15em; text-transform: uppercase; color: var(--sand); }
+.cp-rank { font-size: 15px; font-variant-numeric: tabular-nums; }
