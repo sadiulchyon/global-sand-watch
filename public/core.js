@@ -12,7 +12,7 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'env', 'material', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'env', 'material', 'illegal', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
 
 // World regions used to group collections on the site. Basin regions in the registry are finer (e.g. "East Africa").
 export const WORLD_REGIONS = ['South Asia', 'Southeast Asia', 'East Asia', 'West & Central Asia', 'Africa', 'Europe', 'Americas', 'Oceania'];
@@ -74,6 +74,7 @@ export function matches(r, f, skip) {
     is('theme', v => r.themes.includes(v)) &&
     is('env', v => (r.environments || []).includes(v)) &&
     is('material', v => (r.materialKinds || []).includes(v)) &&
+    is('illegal', () => Boolean(r.illicit)) &&
     is('language', v => r.language === v) &&
     is('river', v => r.rivers.includes(v)) &&
     is('review', v => r.review === v) &&

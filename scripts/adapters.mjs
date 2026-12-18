@@ -50,6 +50,11 @@ export const THEMES = [
   ['Stone, gravel & hill cutting', /stone|gravel|quarr|boulder|hill cutting|tila/i],
   ['Ecology & biodiversity', /ecolog|biodivers|dolphin|fish (stock|breed)|habitat|wetland|mangrove|spawning/i]
 ];
+// Wording index for the map's "Illegal or unregulated" switch (owner, 18 December 2026): a record is flagged when its
+// own title, English title, summary or topics use illegal, unregulated or similar words. It reports the wording, not a
+// legal finding.
+export const ILLICIT = /illegal|illicit|unlawful|unauthori[sz]ed|unlicen[sc]ed|unpermitted|non-?permitted|unregulated|uncontrolled|clandestin|smuggl|\bthefts?\b|\bstolen\b|\bsteal(s|ing)?\b|\bloot|mafia|black market|without (a |any |valid |proper |the )?(permits?|licen[cs]es?|permission|authori[sz]ation|approval)|\bno (valid )?(permits?|licen[cs]es?)\b|(beyond|exceed\w*|outside) (the |its |their )?(permitted|licen[cs]ed|approved|allowed|authori[sz]ed)/i;
+export const illicitFor = r => ILLICIT.test([r.title, r.titleEn, r.summary, ...(r.topics || [])].filter(Boolean).join(' | '));
 export function themesFor(...texts) {
   const corpus = texts.flat().filter(Boolean).join(' | ');
   return THEMES.filter(([, re]) => re.test(corpus)).map(([name]) => name);
@@ -222,6 +227,7 @@ export function adapt(archive, watch) {
     Object.assign(adapted, lensesFor(adapted));
     adapted.environments = environmentsFor(adapted);
     adapted.materialKinds = materialKindsFor(adapted);
+    if (illicitFor(adapted)) adapted.illicit = true;
     adapted.layer = watch.kind === 'literature' ? 'Research literature' : 'Watch records';
     adapted.lists = listsFor(adapted);
     out.push({gid: `${watch.id}:${raw.id}`, watch: watch.id, sourceId: raw.id, ...adapted});
