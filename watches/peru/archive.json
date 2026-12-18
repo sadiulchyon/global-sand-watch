@@ -3531,6 +3531,54 @@
     "sacan su grava, arena fina y lo venden a los particulares"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "PER-073",
+   "title": "La Libertad: Inician acciones legales contra empresas que dañaron diques",
+   "titleEn": "La Libertad: legal action against firms that damaged dikes in the San Carlos ravine",
+   "publisher": "Correo",
+   "authors": "Redacción Diario Correo",
+   "category": "News",
+   "date": "2026-11-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Actualizado el 06/11/2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "La Libertad"
+   ],
+   "location": "Quebrada San Carlos, Laredo district, Trujillo province",
+   "rivers": [
+    "Quebrada San Carlos"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Flood protection",
+    "Infrastructure damage",
+    "Legal action"
+   ],
+   "summary": "The mayor of Laredo announced legal action against companies extracting quarry material, including sand, gravel and stone, that he said was damaging flood-prevention works built in the San Carlos ravine (quebrada San Carlos) near Trujillo. After an inspection of the ravine bed with a regional councillor, he said heavy machinery was operating there illegally, that large amounts of gravel had been dumped in the middle of the channel and that the base of two dikes had been damaged. He said the firms work without authorisation and that the prosecutor's office had been informed. The article notes the ravine is protected land that is not respected.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations by the mayor; the companies are not named and no response is reported. A day earlier Correo reported engineers warning that extraction in nearby quarries was affecting the same works. English headline and summary are machine-assisted translations.",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/inician-acciones-legales-contra-empresas-que-danaron-diques-la-libertad-peru-noticia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "Han arrojado gran cantidad de grava en medio del cauce y dañaron la base de dos diques"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -3816,6 +3864,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-18",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-17",
    "date": "2026-12-18",
