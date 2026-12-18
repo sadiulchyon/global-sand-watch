@@ -3,7 +3,7 @@ import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
 import {FILTER_KEYS, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Load the geographic data only when the Archive is opened.
-let countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT;
+let countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT, yearOf;
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -495,8 +495,14 @@ function archivePage(params) {
       </div>
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
-        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals.</p></div>
+        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year: dots from that year are bright, earlier ones faded. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
         <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Zoomed in past a whole-country view, OpenStreetMap's street map (© OpenStreetMap contributors, ODbL) is drawn underneath, fitted to the Equal Earth frame; switch it off with Street map. Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
+      </div>
+      <div class="timeline" role="group" aria-label="Records over time">
+        <button type="button" class="tl-play" aria-label="Play the records year by year" title="Play the records year by year"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="go" d="M4 2.5v11l9.5-5.5z"/><path class="hold" d="M3.5 2.5h3.2v11H3.5zM9.3 2.5h3.2v11H9.3z"/></svg></button>
+        <p class="tl-read" aria-live="off"><b class="tl-year"></b><span class="tl-count"></span></p>
+        <div class="tl-track"><div class="tl-bars" aria-hidden="true"></div><input type="range" class="tl-range" step="1" aria-label="Show records dated up to this year"><div class="tl-ticks" aria-hidden="true"></div></div>
+        <button type="button" class="tl-all" hidden>All years</button>
       </div>
     </section>
     <p class="map-hint"></p>
@@ -580,6 +586,63 @@ function archivePage(params) {
     for (const b of view.querySelectorAll('#export, #export-ris')) b.disabled = !list.length;
   };
   let theMap;
+  // Time layer (owner, 18 December 2026): the map restated for records dated up to a year, played or dragged along the
+  // year bars. It changes the map only; the list keeps every record. Steps run from 2000, the first holding earlier years.
+  let tyear = /^\d{4}$/.test(params.year || '') ? +params.year : null, playing = 0, tl = null;
+  const timeline = $('.timeline', view);
+  const address = () => history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort,
+    view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, streets: streetMode, year: tyear ?? ''}));
+  const drawTimeline = records => {
+    const by = new Map();
+    let undated = 0, last = 0, first = 9999;
+    for (const r of records) { const y = yearOf(r); if (!y) { undated++; continue; } by.set(y, (by.get(y) || 0) + 1); last = Math.max(last, y); first = Math.min(first, y); }
+    timeline.hidden = !last;
+    if (!last) { tl = null; return; }
+    const lo = Math.min(last, Math.max(2000, first)), counts = [];
+    for (let y = lo; y <= last; y++) counts.push(y === lo ? [...by].reduce((sum, [k, n]) => sum + (k <= lo ? n : 0), 0) : by.get(y) || 0);
+    tl = {lo, hi: last, counts, undated, early: first < lo};
+    if (tyear != null) tyear = Math.min(tl.hi, Math.max(tl.lo, tyear));
+    const top = Math.max(...counts), every = counts.length > 16 ? 5 : counts.length > 8 ? 2 : 1;
+    $('.tl-bars', timeline).innerHTML = counts.map(n => `<i style="--h:${(100 * n / top).toFixed(1)}%"></i>`).join('');
+    $('.tl-ticks', timeline).innerHTML = counts.map((n, i) => `<span>${i === 0 || lo + i === last || ((lo + i) % every === 0 && i > 1 && last - lo - i > 1) ? lo + i : ''}</span>`).join('');
+    Object.assign($('.tl-range', timeline), {min: lo, max: last});
+  };
+  const showTime = (animate = true) => {
+    if (!tl) return;
+    const on = tyear != null, at = on ? tyear - tl.lo : tl.counts.length - 1;
+    timeline.dataset.on = String(on);
+    timeline.dataset.playing = String(Boolean(playing));
+    const range = $('.tl-range', timeline), play = $('.tl-play', timeline);
+    range.value = on ? tyear : tl.hi;
+    range.setAttribute('aria-valuetext', on ? `Records to ${tyear}` : 'All years');
+    play.setAttribute('aria-label', playing ? 'Pause' : 'Play the records year by year'); play.title = play.getAttribute('aria-label');
+    $('.tl-bars', timeline).querySelectorAll('i').forEach((bar, i) => { bar.className = !on ? '' : i === at ? 'cur' : i < at ? 'on' : 'off'; });
+    const total = tl.counts.slice(0, at + 1).reduce((a, b) => a + b, 0), n = tl.counts[at];
+    $('.tl-year', timeline).textContent = on ? tyear : 'Over time';
+    $('.tl-count', timeline).textContent = on ? `${fmt(total)} ${total === 1 ? 'record' : 'records'} to ${tyear} · ${fmt(n)} ${tyear === tl.lo && tl.early ? `to ${tyear}` : 'that year'}` : 'Play or drag to see records by year';
+    $('.tl-all', timeline).hidden = !on;
+    if (!on) return;
+    theMap?.time(tyear, tl.lo, animate && !REDUCED);
+    $('.map-hint', view).textContent = `Map shows records dated to ${tyear}; bright dots are from ${tyear === tl.lo && tl.early ? `${tyear} or earlier` : 'that year'}. Dates are publication dates, and recent years are better covered online.${tl.undated ? ` ${fmt(tl.undated)} undated ${tl.undated === 1 ? 'record is' : 'records are'} left out.` : ''} The list below keeps all years.`;
+  };
+  const pause = () => { clearInterval(playing); playing = 0; };
+  const setYear = year => { pause(); const leaving = year == null && tyear != null; tyear = year; address(); if (leaving) drawMap(); else showTime(); };
+  timeline.addEventListener('click', e => {
+    if (!tl) return;
+    if (e.target.closest('.tl-all')) { setYear(null); return; }
+    if (!e.target.closest('.tl-play')) return;
+    if (playing) { pause(); showTime(false); address(); return; }
+    if (tyear == null || tyear >= tl.hi) tyear = tl.lo; else tyear++;
+    playing = setInterval(() => {
+      if (!tl || tyear >= tl.hi) { pause(); showTime(false); address(); return; }
+      tyear++;
+      if (tyear >= tl.hi) pause();
+      showTime();
+      if (!playing) address();
+    }, REDUCED ? 1200 : 800);
+    showTime();
+  });
+  $('.tl-range', timeline).addEventListener('input', e => setYear(+e.target.value));
   // Dots are on unless switched off (owner, 14 December 2026); press and official places and research study sites
   // have their own colour and switch (owner, 15 December 2026).
   const showPlaces = () => placeMode ? placeMode === 'on' : true;
@@ -675,6 +738,8 @@ function archivePage(params) {
     $('.map-hint', view).textContent = notes.join(' ') || (f.country ?
       'Select a basin or region to narrow the record list.' :
       'Select a country to explore its basins and mapped locations. Shading reflects reporting and research coverage.');
+    drawTimeline(f.country ? matches.filter(r => r.countries.includes(f.country)) : matches);
+    showTime(false);
   };
   const update = () => {
     shown = PAGE;
@@ -683,8 +748,7 @@ function archivePage(params) {
     drawFilters();
     drawResults();
     $('.coverage', view).innerHTML = coveragePanel(current, f, mview);
-    history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort,
-      view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, streets: streetMode}));
+    address();
   };
 
   let timer;
@@ -715,6 +779,7 @@ function archivePage(params) {
     for (const k of FILTER_KEYS) f[k] = '';
     form.elements.q.value = '';
     placeMode = studyMode = noPlaceMode = basinMode = streetMode = '';
+    pause(); tyear = null;
     mview = 'world';
     mbox = null;
     update();
@@ -820,6 +885,7 @@ function archivePage(params) {
   resize.observe(host);
   return () => {
     clearTimeout(timer);
+    pause();
     resize.disconnect();
   };
 }
@@ -974,7 +1040,7 @@ async function render() {
   const {page, anchor, params} = route();
   if (page === 'archive' && !countryMap) {
     try {
-      ({countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT} = await import('./map.js'));
+      ({countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT, yearOf} = await import('./map.js'));
     } catch (error) {
       if (request === navigation) toast('The map could not load. Please refresh to try again.');
       console.error(error);

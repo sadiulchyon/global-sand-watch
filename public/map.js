@@ -74,7 +74,7 @@ function labels(vb, pins, t, level) {
     const n = t.country.get(name) || 0;
     if (occupied.some(([px, py, width]) => Math.abs(px - x) < width + half && Math.abs(py - y) < size * 1.5)) continue;
     occupied.push([x, y, half]);
-    out.push(`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="${!n ? 'none' : level(n) >= 4 ? 'dark' : ''}" font-size="${size.toFixed(2)}">${esc(text)}</text>`);
+    out.push(`<text data-c="${esc(name)}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="${!n ? 'none' : level(n) >= 4 ? 'dark' : ''}" font-size="${size.toFixed(2)}">${esc(text)}</text>`);
   }
   return out.join('');
 }
@@ -124,14 +124,15 @@ function riversOf(records) {
 }
 // Keep every distinct coordinate in its original position at every scale.
 // Repeated reports at the same location increase its radius slightly.
+const dotSize = (n, width) => Math.min(3.8, 1.3 + .32 * Math.log2(WORLD.width / width)) * Math.min(1.8, 1 + .18 * Math.log2(n));
+export const yearOf = r => +(r.date || '').slice(0, 4) || 0;
 function placeDots(sites, frame, pixel, selected) {
   const [left, top, width, height] = frame;
-  const base = Math.min(3.8, 1.3 + .32 * Math.log2(WORLD.width / width));
   return sites.map(site => {
     const [x, y] = project(site.lon, site.lat);
     const visible = x >= left && x <= left + width && y >= top && y <= top + height;
     const picked = selected?.kind === 'site' && selected.id === site.k;
-    const radius = pixel * (picked ? 5 : base * Math.min(1.8, 1 + .18 * Math.log2(site.n)));
+    const radius = pixel * (picked ? 5 : dotSize(site.n, width));
     return {site, x, y, radius, visible, picked};
   });
 }
@@ -463,8 +464,53 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       el.parentNode.append(el);
     }
   }
+  // Time layer: the drawn map is restated in place for the records dated up to a year, so playing through the years
+  // costs no redraw. Countries take the shade of their count so far; a dot shows from the first year a record names its
+  // place, bright in a year that names it and dimmed otherwise; rings, diamonds and river lines follow their counts.
+  // The first step also holds every earlier year. Leaving the layer is a redraw by the caller.
+  const dotEls = new Map(sized.map(entry => [entry[0].dataset.id, entry]));
+  const time = (year, first = year, animate = true) => {
+    const entering = !svg.classList.contains('timed');
+    svg.classList.add('timed');
+    const upTo = r => { const y = yearOf(r); return y && y <= year; }, inYear = r => { const y = yearOf(r); return y === year || (year === first && y < first); };
+    const all = tally(records.filter(upTo), layer), sub = inLayer.filter(upTo), tt = country ? tally(sub) : all;
+    for (const el of svg.querySelectorAll('.lands path')) {
+      const name = el.dataset.id, n = all.country.get(name) || 0, lv = level(n);
+      for (let i = 0; i <= 5; i++) el.classList.toggle('l' + i, i === lv);
+      el.style.setProperty('--shade', SHADES[lv - 1] || 'var(--land)');
+      el.dataset.n = n; el.dataset.r = all.rCountry.get(name) || 0; el.dataset.u = all.noPlace.get(name) || 0;
+    }
+    for (const el of svg.querySelectorAll('.labels text')) { const n = all.country.get(el.dataset.c) || 0; el.setAttribute('class', !n ? 'none' : level(n) >= 4 ? 'dark' : ''); }
+    const placed = places ? sub.filter(shown) : sub, so = new Map(sitesOf(placed).map(s => [s.k, s])), now = new Set();
+    for (const r of placed) if (r.place && inYear(r)) for (const p of r.sites || [r.place]) now.add(`${p[0]},${p[1]}`);
+    const group = svg.querySelector('.sites'), front = [];
+    for (const [id, entry] of dotEls) {
+      const el = entry[0], s = so.get(id), was = el.classList.contains('later');
+      el.classList.toggle('later', !s);
+      if (!s) { el.classList.remove('now', 'fresh'); continue; }
+      el.classList.toggle('now', now.has(id));
+      el.classList.toggle('fresh', animate && now.has(id) && (was || entering));
+      el.classList.toggle('study', s.studies === s.n); el.classList.toggle('mixed', s.studies > 0 && s.studies < s.n);
+      el.dataset.n = s.n; el.dataset.r = s.studies;
+      if (!el.classList.contains('sel')) { entry[1] = pixel * dotSize(s.n, vb[2]); el.setAttribute('r', (entry[1] * shownK).toFixed(4)); }
+      if (now.has(id)) front.push(el);
+    }
+    group.append(...front);   // this year's places are drawn over the earlier ones
+    for (const el of svg.querySelectorAll('.rings > g')) {
+      const n = tt.noPlace.get(el.dataset.id) || 0, text = el.querySelector('text');
+      el.classList.toggle('later', !n); el.dataset.n = n; el.dataset.r = tt.rNoPlace.get(el.dataset.id) || 0;
+      if (text) text.textContent = n;
+    }
+    for (const el of svg.querySelectorAll('.pins > g')) {
+      const n = el.dataset.id.split(' ').reduce((sum, id) => sum + (tt.basin.get(id) || 0), 0);
+      el.classList.toggle('later', !n); el.dataset.n = n;
+      if (el.dataset.kind === 'basin') el.dataset.r = tt.rBasin.get(el.dataset.id) || 0;
+    }
+    const lines = onRiver.size ? riversOf(sub) : null;
+    for (const el of svg.querySelectorAll('.rrec')) { const n = lines.get(el.dataset.id) || 0; el.classList.toggle('later', !n); el.dataset.n = n; }
+  };
   // home: glide back to the frame the map opens on (the region, the country or the world), then call done.
-  return {steps, zoom: factor => {
+  return {steps, time, zoom: factor => {
     if (factor < 1 && focusDot?.picked) {
       const from = goal || cur, w = Math.max(MIN_W, from[2] * factor), h = w * from[3] / from[2];
       glide(clamp([focusDot.x - w / 2, focusDot.y - h / 2, w, h]));
