@@ -2,7 +2,9 @@
 .papers { padding-bottom: 72px; }
 .papers .page-head .lede { max-width: 64ch; }
 .papers .h-sub { margin-bottom: 18px; }
-.kp { margin-bottom: 56px; }
+.kp { margin-top: 56px; }
+.kp-intro { max-width: 70ch; margin: -6px 0 18px; font-size: 14.5px; color: var(--muted); }
+.kp-list .kp-cites { margin-top: 4px; font-size: 13px; color: var(--dim); }
 .kp-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; border-top: 1px solid var(--ink, var(--text)); }
 .kp-list li { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; padding: 18px 0 20px; border-bottom: 1px solid var(--rule, var(--line)); }
 .kp-kind { font: 500 11.5px var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--sand); padding-top: 4px; }
@@ -14,8 +16,8 @@
 .cp-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
 .cp-head .h-sub { margin: 0; }
 .cp-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink, var(--text)); }
-.cp-list li { display: grid; grid-template-columns: 34px minmax(0, 1fr) minmax(120px, 220px); gap: 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--rule, var(--line)); }
-.cp-rank { font: 500 18px var(--display); color: var(--dim); text-align: right; }
+.cp-list li { display: grid; grid-template-columns: 46px minmax(0, 1fr) minmax(120px, 220px); gap: 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--rule, var(--line)); }
+.cp-rank { font: 500 16px var(--display); font-variant-numeric: tabular-nums; color: var(--dim); }
 .cp-main .link { color: var(--text); font-size: 15.5px; line-height: 1.35; }
 .cp-main .link:hover { color: var(--sand); }
 .cp-by { margin: 3px 0 0; font-size: 13px; color: var(--dim); }
@@ -28,7 +30,7 @@
 @media (max-width: 760px) {
   .kp-list { grid-template-columns: minmax(0, 1fr); }
   .kp-list li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
-  .cp-list li { grid-template-columns: 26px minmax(0, 1fr); }
+  .cp-list li { grid-template-columns: 40px minmax(0, 1fr); }
   .cp-count { grid-column: 2; justify-content: flex-start; gap: 8px; }
   .cp-count i { position: static; transform: none; max-width: 60%; }
 }
