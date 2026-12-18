@@ -486,6 +486,7 @@ function archivePage(params) {
         <div class="map-key" role="group" aria-label="Map overlays">
           <span class="key-group" role="group" aria-label="Mapped locations"><span class="key-head">Mapped locations</span><button type="button" class="key" data-key="places" aria-pressed="false" title="Show a dot for each place named in a press or official record"><i aria-hidden="true"></i>Press &amp; official</button><button type="button" class="key" data-key="studies" aria-pressed="false" title="Show a dot for each study site named in a research paper"><i aria-hidden="true"></i>Research</button></span>
           <span class="key-group" role="group" aria-label="Material"><span class="key-head">Material</span><button type="button" class="key" data-key="mat" data-mat="Sand" aria-pressed="false" title="Show only records about sand"><i aria-hidden="true"></i>Sand</button><button type="button" class="key" data-key="mat" data-mat="Gravel" aria-pressed="false" title="Show only records about gravel (pebbles, cobbles, boulders)"><i aria-hidden="true"></i>Gravel</button></span>
+          <button type="button" class="key illicit" data-key="illegal" aria-pressed="false" title="Show only records whose title, summary or topics use illegal, unregulated or similar words (unlicensed, without a permit, smuggling, theft, mafia), on the map and in the list"><i aria-hidden="true"></i>Illegal or unregulated</button>
           <button type="button" class="key" data-key="basins" aria-pressed="false" title="Show reference points for river basins and regions"><i aria-hidden="true"></i>Basins &amp; regions</button>
           <button type="button" class="key" data-key="noplace" aria-pressed="false" title="Show country totals for records without a mapped location"><i aria-hidden="true"></i>Unmapped records</button>
           <button type="button" class="key" data-key="streets" aria-pressed="true" title="When zoomed in past a whole-country view, show OpenStreetMap's street map (towns, roads, rivers) under the map"><i aria-hidden="true"></i>Street map</button>
@@ -495,7 +496,7 @@ function archivePage(params) {
       </div>
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
-        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year: dots from that year are bright, earlier ones faded. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
+        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Illegal or unregulated keeps records whose title, summary or topics use such words (unlicensed, without a permit, smuggling, theft, mafia and similar), as red dots. It reflects the source's wording, not a legal finding. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year: dots from that year are bright, earlier ones faded. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
         <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Zoomed in past a whole-country view, OpenStreetMap's street map (© OpenStreetMap contributors, ODbL) is drawn underneath, fitted to the Equal Earth frame; switch it off with Street map. Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
       </div>
       <div class="timeline" role="group" aria-label="Records over time">
@@ -717,7 +718,8 @@ function archivePage(params) {
     } else {
       legend.innerHTML = '<b>Records per country</b><span><i class="zero-fill"></i>0</span>' + labels.join('');
     }
-    const on = {places: press, studies, noplace: showNoPlace(), basins: showBasins(), streets: showStreets()};
+    $('.the-map svg', view)?.classList.toggle('illicit', Boolean(f.illegal));
+    const on = {illegal: Boolean(f.illegal), places: press, studies, noplace: showNoPlace(), basins: showBasins(), streets: showStreets()};
     view.querySelectorAll('.map-key .key').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mat ? f.material === b.dataset.mat : on[b.dataset.key])));
     $('.map-key [data-key=places]', view).hidden = f.layer === RESEARCH;
     $('.map-key [data-key=studies]', view).hidden = f.layer === WATCHED;
@@ -727,7 +729,8 @@ function archivePage(params) {
         const locations = fmt(stats.places) + (stats.places === 1 ? ' mapped location' : ' mapped locations');
         const kinds = [stats.pressSites && `orange dots (${fmt(stats.pressSites)}) mark places named in press and official records`, stats.studySites && `blue dots (${fmt(stats.studySites)}) mark study sites named in research papers`, stats.mixedSites && `blue-ringed orange dots (${fmt(stats.mixedSites)}) mark places named by both`].filter(Boolean);
         const study = kinds.length ? ' ' + kinds.join('; ').replace(/^./, c => c.toUpperCase()) + '.' : '';
-        notes.push(`${locations}.${study} Select a dot to see its records. Zoom in to separate nearby dots.`);
+        if (f.illegal) notes.push(`Red dots: ${locations} named in records that use illegal, unregulated or similar words. Matched by rule on the source's wording, not a legal finding. Select a dot to see its records.`);
+        else notes.push(`${locations}.${study} Select a dot to see its records. Zoom in to separate nearby dots.`);
       } else notes.push('No mapped locations in this selection.');
     }
     if (f.site && f.site !== 'none') notes.push('The dot marks the approximate location named in the source. Use + to zoom in on it.');
@@ -795,6 +798,7 @@ function archivePage(params) {
     else if (k === 'noplace') noPlaceMode = showNoPlace() ? 'off' : 'on';
     else if (k === 'basins') basinMode = showBasins() ? 'off' : 'on';
     else if (k === 'streets') streetMode = showStreets() ? 'off' : '';
+    else if (k === 'illegal') f.illegal = f.illegal ? '' : 'yes';
     else if (k === 'mat') { const m = e.target.closest('.key').dataset.mat; f.material = f.material === m ? '' : m; }
     else return;
     update();
@@ -963,6 +967,7 @@ function detail(gid) {
     ['Environment', r.environments?.length ? `${esc(r.environments.join(', '))} <span class="how">(${r.siteType && !/^(mixed|not stated|multiple|unspecified)$/i.test(r.siteType) ? 'from site type' : 'indexed by rule'})</span>` : ''],
     ['Rivers', esc(r.rivers.join(', '))],
     ['Materials', esc(r.materials.join(', '))],
+    ['Wording', r.illicit ? 'Uses illegal, unregulated or similar words <span class="how">(indexed by rule)</span>' : ''],
     ['Sand or gravel', r.materialKinds?.length ? `${esc(r.materialKinds.join(', '))} <span class="how">(indexed by rule)</span>` : ''],
     ['Reported extraction', esc(r.reported?.amount || '')],
     ['Estimation method', esc(r.reported?.method || '')],
