@@ -418,7 +418,7 @@ function renderer(gl) {
       gl.viewport(0, 0, width, height);
       gl.clearColor(0, 0, 0, 0);
       gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-      const size = Math.min(.52, .7 * height / width);
+      const size = Math.min(.48, .62 * height / width);
       gl.uniform2f(u.scale, size, size * width / height);
       gl.uniform1f(u.yaw, yaw);
       gl.uniform1f(u.pitch, pitch);
@@ -439,7 +439,7 @@ function renderer(gl) {
 // Mounts the model in a figure. Returns a function that removes it.
 // The landscape holds still: one fixed view, no turning. Only what is inside it moves (the water, the loads on
 // the roads, the arrows), and the Pause button or a reduced-motion setting stops that too.
-const YAW = -1.57, PITCH = .85;
+const YAW = -1.15, PITCH = .85;
 const ARROWS = [['river', 'journey drivers extent management'], ['supply', 'drivers extent'], ['impact', 'impacts']];
 export function mountSedimentJourney(figure) {
   const canvas = figure.querySelector('canvas');
