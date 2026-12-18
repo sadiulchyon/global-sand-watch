@@ -241,7 +241,7 @@ function home() {
 
   view.innerHTML = `<div class="home home--palette opt-b">
       <section class="home-hero wrap" aria-labelledby="home-title">
-        ${intro('Sand and gravel mining, <span>country by country</span>')}
+        ${intro('Follow the sand. <span>Find the evidence.</span>')}
         ${flyHtml()}
       </section>
       ${evidence('A river\u2019s sand, from source to sea', 'How sand and gravel travel down a river, where demand and extraction enter, and how the reporting of it has built up year by year.', journeyHtml() + coreHtml(), 'evidence--river')}${rest}</div>`;
