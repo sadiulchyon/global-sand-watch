@@ -1615,6 +1615,54 @@
     "las comunidades realizaron un cabildo abierto en febrero de 2020"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HND-034",
+   "title": "Realizan inspecciones en ríos de la zona central por denuncias de extracción de material no metálico",
+   "titleEn": "Inspections in central-zone rivers after complaints of non-metallic material extraction",
+   "publisher": "Hondudiario",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-06-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: junio 16, 2021 14:34",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Comayagua"
+   ],
+   "location": "Comayagua and La Villa de San Antonio",
+   "rivers": [
+    "Humuya River",
+    "San José River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Inspection",
+    "Permit compliance",
+    "Environmental prosecutor",
+    "Desilting companies"
+   ],
+   "summary": "Following complaints about extraction of non-metallic material from the Humuya and San José rivers around Comayagua and La Villa de San Antonio, Honduras's environmental prosecutor's office inspected the rivers with the geology and mines institute (INGEOMIN), the environment ministry, the municipal environment unit, the human rights commissioner and civil society. The prosecutor said the complaints alleged that two companies carrying out desilting work in the rivers were not respecting the technical conditions of their permits, and that each institution would prepare an opinion to determine whether there was any liability.",
+   "hasLocalSummary": false,
+   "limitations": "Reports an inspection, not its findings; the companies are not named and the material is described only as non-metallic. English headline and summary are machine-assisted translations.",
+   "url": "https://www.hondudiario.com/2021/06/16/realizan-inspecciones-en-rios-de-la-zona-central-por-denuncias-de-extraccion-de-material-no-metalico/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "dos empresas que realizan actividad de desasolvamiento en estos ríos estarían trabajando"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1677,9 +1725,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Hondudiario",
+   "url": "https://www.hondudiario.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-11",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-10",
    "date": "2026-12-18",
