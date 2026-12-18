@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "watch": "paraguay",
  "records": [
   {
@@ -2466,6 +2466,57 @@
     "que posee una dimensión de 200m2, al momento del procedimiento"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "PRY-052",
+   "title": "Ante posible daño ambiental, “mimado” de Marito se expone a 5 años de cárcel",
+   "titleEn": "Businessman close to former president faces up to five years in prison over dredging for sand fill in the Payaguá channel",
+   "publisher": "La Nación (Paraguay)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-11-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13 de noviembre de 2023 a las 12:41",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [
+    "Asunción"
+   ],
+   "location": "Near the Héroes del Chaco bridge, Asunción; lands of the Maká community Fray Bartolomé",
+   "rivers": [
+    "Paraguay River",
+    "Riacho Payaguá"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "hydraulic fill",
+    "dredging",
+    "environmental prosecution",
+    "Indigenous land"
+   ],
+   "summary": "A prosecutor of the environmental crimes unit told a radio and TV programme that a company carrying out hydraulic sand-fill (refulado) works near the Héroes del Chaco bridge was meant to dredge a set area of the Paraguay River but appears to have extracted from the Payaguá channel instead. The Environment Ministry (Mades) inspected the site on 29 August and ordered the dredging stopped after work on 25 September; representatives of the Maká community say images from 9 November show work continuing. The prosecutor said working without authorisation can bring up to 5 years in prison or a fine of up to 2.000 day-wages, and that permits fix the cubic metres that may be taken from a watercourse.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations by the Maká community's representatives and statements by the prosecutor; no charges had been filed at publication. The company's side is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lanacion.com.py/politica/2023/11/13/ante-posible-dano-ambiental-mimado-de-marito-se-expone-a-5-anos-de-carcel/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "el pasado 29 de agosto el Ministerio del Ambiente (Mades)",
+    "Tras los trabajos, efectuados el 25 de setiembre, la cartera de Estado ordenó el cese del dragado",
+    "imágenes captadas el pasado 9 de noviembre que evidencian la continuidad de los trabajos de dragado",
+    "contempla penas de hasta 5 años de pena privativa de libertad o multa que puede ir hasta 2.000 jornales"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2551,6 +2602,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-12",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-11",
    "date": "2026-12-15",

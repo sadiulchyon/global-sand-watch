@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-18",
  "watch": "antigua-and-barbuda",
  "records": [
   {
@@ -191,6 +191,103 @@
     "within a year and a half, those 103 acres were exhausted"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "ATG-005",
+   "title": "Sand extraction shut down after discrepancies found",
+   "titleEn": "Sand extraction shut down after discrepancies found",
+   "publisher": "Antigua Observer",
+   "authors": "Orville Williams",
+   "category": "News",
+   "date": "2019-10-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: October 4, 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Antigua and Barbuda"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Saint George"
+   ],
+   "location": "Maiden Island, off Crabb's",
+   "rivers": [
+    "Maiden Island coast",
+    "North East Marine Management Area"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Seabed sand mining",
+    "Stop order",
+    "Permit breach",
+    "Whistle-blowers"
+   ],
+   "summary": "A commercial sand-extraction operation by the YIDA Group, approved by the Development Control Authority to nourish beaches at its Crabb's property, was halted after whistle-blowers alerted the Fisheries Division. The chief town planner told a post-Cabinet briefing that harvesting from the seabed of the North East Marine Management Area had been refused and the developer was instead allowed to take sand from a clogged boat channel north-west of Maiden Island, after notifying three agencies a week ahead. Work began without notice, and fisheries officers found sand being mined just off the beach rather than from the channel. Operations were stopped pending investigation, and officials said returning the removed sand was being considered.",
+   "hasLocalSummary": false,
+   "limitations": "Account from officials at a government briefing; the company's side and the volume of sand removed are not reported, and no penalties had been set.",
+   "url": "https://antiguaobserver.com/sand-extraction-shut-down-after-discrepancies-found/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "at least a week before commencement of any work"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "ATG-006",
+   "title": "Why sand mining is ruining our coastlines",
+   "titleEn": "Why sand mining is ruining our coastlines",
+   "publisher": "Antigua Observer",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-06-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 13, 2017",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Antigua and Barbuda"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Saint Mary"
+   ],
+   "location": "Ffryes Beach and Turner's Point, Antigua",
+   "rivers": [
+    "Ffryes Beach",
+    "Turner's Point"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal beach sand removal",
+    "Barbuda mining suspension",
+    "Penalties",
+    "Coastal protection"
+   ],
+   "summary": "Antigua's Department of Environment said reports of people removing sand from beaches across Antigua rose after the government announced it would suspend sand mining in Barbuda by December 2017. The director reminded the public that removing beach sand is punishable by up to a year in prison, a fine of $1000 and seizure of the vehicle, and that builders should buy sand from legal sources such as imports from Guyana and Montserrat. The deputy chief environment officer named Ffryes and Turner's Point as places where trucks and backhoes had been seen taking sand, said tourism officers reported boulders being moved, and described sand as the island's buffer against coastal climate impacts.",
+   "hasLocalSummary": false,
+   "limitations": "Interview with environment officials; it reports sightings rather than investigated cases and gives no quantities removed.",
+   "url": "https://antiguaobserver.com/why-sand-mining-is-ruining-our-coastlines/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "punishable by imprisonment of a term up to 1 year, a fine of $1000",
+    "suspend sand mining in Barbuda by December 2017"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -233,9 +330,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Antigua Observer",
+   "url": "https://antiguaobserver.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-3",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-2",
    "date": "2026-12-10",

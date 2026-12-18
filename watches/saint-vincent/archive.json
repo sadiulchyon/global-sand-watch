@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-18",
  "watch": "saint-vincent",
  "records": [
   {
@@ -858,6 +858,54 @@
     "the loading ramp only extends 52 feet into the sea"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "VCT-019",
+   "title": "GESCO now mining for regional export",
+   "titleEn": "GESCO now mining for regional export",
+   "publisher": "Searchlight",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2006-04-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: April 28, 2006",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Vincent and the Grenadines"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Charlotte"
+   ],
+   "location": "Rabacca; GESCO sites at Diamond",
+   "rivers": [
+    "Rabacca"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand export",
+    "State quarry company",
+    "Cricket World Cup construction",
+    "River-bed extraction"
+   ],
+   "summary": "Searchlight reports that regional contractors preparing for the 2007 Cricket World Cup were eyeing the river-washed volcanic sand at Rabacca. The French firm rebuilding Kensington Oval in Barbados had imported 666 tons of Rabacca sand that month, and the state-run General Equipment and Services Corporation (GESCO) said it planned to find other regional markets and expand its mining at Diamond. A turf scientist praised the sand's quality and noted good deposits on the beach. Responding to environmental concerns, GESCO's sales manager said material is dug from beneath the topsoil of the river bed, which is replaced afterwards, and that sales of Rabacca and bay sand had risen.",
+   "hasLocalSummary": false,
+   "limitations": "Based mainly on the state company's own statements; environmental concerns are mentioned but no critics are quoted.",
+   "url": "https://www.searchlight.vc/news/2006/04/28/gesco-now-mining-for-regional-export/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-18",
+   "figureQuotes": [
+    "imported some 666 tons of Rabacca sand into Barbados earlier this month",
+    "mainly in preparation for World Cup Cricket 2007"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -880,9 +928,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Searchlight",
+   "url": "https://www.searchlight.vc/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-18-4",
+   "date": "2026-12-18",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",
