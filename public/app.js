@@ -168,11 +168,18 @@ const JOURNEY_PINS = [   // step, anchor in the model, label, short label for na
   ['impacts', 'impact1', 'Impact 1: the bed cuts down upstream', 'Impact 1'], ['impacts', 'impact2', 'Impact 2: the delta erodes, salt water moves in', 'Impact 2'], ['impacts', 'impact3', 'Impact 3: banks and bridges near the city', 'Impact 3'],
   ['management', 'monitor', 'Survey and monitoring', 'Survey'], ['management', 'limit', 'Extraction limit', 'Limit'], ['management', 'recover', 'Bars rebuild', 'Bars rebuild']
 ];
+const JOURNEY_KEY = [   // the arrows drawn over the model, and the steps that show them
+  ['river', 'journey drivers extent management', 'River flow: water and sand move downstream'],
+  ['supply', 'drivers extent', 'Sand and gravel hauled to the city'],
+  ['impact', 'impacts', 'Effects spread upstream and downstream']
+];
 function journeyHtml() {
   const count = stage => state.records.filter(r => (r.stages || []).includes(stage)).length;
   return `<figure class="river-model sj" aria-labelledby="sj-title" data-step="journey">
     <div class="river-stage">
       <canvas aria-hidden="true"></canvas>
+      <svg class="sj-flows" aria-hidden="true"><defs>${['river', 'supply', 'impact'].map(n => `<marker id="sj-head-${n}" class="head-${n}" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 9 5 1 9z"/></marker>`).join('')}</defs><g class="flow-lines"></g></svg>
+      <ul class="sj-key" aria-hidden="true">${JOURNEY_KEY.map(([name, on, text]) => `<li class="key-${name}" data-on="${on}"><i></i>${text}</li>`).join('')}</ul>
       <div class="sj-pins" aria-hidden="true">${JOURNEY_PINS.map(([step, at, text, short]) => `<span class="sj-pin" data-for="${step}" data-at="${at}"><span>${text}</span><b>${short}</b></span>`).join('')}</div>
     </div>
     <figcaption>
@@ -182,8 +189,6 @@ function journeyHtml() {
           <span>A schematic river, not to scale, after the driver-to-management pathway of Park et al. (2026)</span>
         </div>
         <div class="river-controls" hidden>
-          <button type="button" data-turn="-1" aria-label="Rotate left" title="Rotate left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 4 7l4 4 M4 7h9a6 6 0 0 1 0 12h-3"/></svg></button>
-          <button type="button" data-turn="1" aria-label="Rotate right" title="Rotate right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 3 4 4-4 4 M20 7h-9a6 6 0 0 0 0 12h3"/></svg></button>
           <button type="button" data-motion>Pause</button>
         </div>
       </div>
@@ -201,7 +206,7 @@ function home() {
   const updated = dateLabel({date: state.archive.updated});
   const tally = `<p class="tally"><b>${fmt(r.length)}</b> records with sources, from <b>${fmt(size(x => x.countries))}</b> countries, <b>${fmt(size(x => x.basins))}</b> basins and regions and <b>${fmt(size(x => x.language ? [x.language] : []))}</b> source languages. Updated ${esc(updated)}.</p>
     ${stale.length ? `<p class="synced">${esc(stale.join(', '))} could not be read at the last build; earlier records are shown.</p>` : ''}`;
-  const lede = 'A public archive of press reports, official records and research studies on river and coastal sand and gravel extraction. Every record links to its original publisher.';
+  const lede = 'A public archive of press reports, official records and research studies on river and coastal sand and gravel extraction.';
   const search = `<form class="search" role="search">
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5"/></svg>
       <input name="q" type="search" placeholder="Search a river, place or topic" aria-label="Search the archive"><button>Search</button>

@@ -162,23 +162,24 @@ function build() {
   box([bc, deck, bz], [span, .007, .022], COLOR.concrete, G.fixed, turn);
   for (const k of [-.3, 0, .3]) box([bc + k * span * across[0], waterLevel(bridgeT) - .04, bz + k * span * across[1]], [.012, .068, .014], COLOR.concrete, G.fixed, turn);
   const bridgeEnd = side => [bc + side * span / 2 * across[0], bz + side * span / 2 * across[1]];
-  // upper reach: diggers and trucks on the gravel bars
-  const z1 = zOf(T1), c1 = branch(T1, 0), w1 = halfWidth(T1);
+  // upper reach: diggers and trucks on the gravel bars (drawn larger than life, so they read at this size)
+  const z1 = zOf(T1), c1 = branch(T1, 0), w1 = halfWidth(T1), K = 1.8;
   for (const [dx, dz, a] of [[-.25, -.03, .5], [.3, .045, -.7]]) {
     const x = c1 + dx * w1, z = z1 + dz, y = Math.max(ground(x, z), waterLevel(T1) + .004);
-    box([x, y, z], [.022, .014, .03], COLOR.digger, G.mining, a);
-    box([x + .012 * Math.sin(a), y + .012, z + .012 * Math.cos(a)], [.007, .007, .036], COLOR.crane, G.mining, a + .5, y);
-    box([x + .045, y, z + .02], [.014, .012, .03], COLOR.wall, G.mining, a + 1, y);
-    box([x + .045, y + .012, z + .02], [.012, .007, .018], COLOR.sand, G.mining, a + 1, y);
+    box([x, y, z], [.022 * K, .014 * K, .03 * K], COLOR.digger, G.mining, a);
+    box([x + .012 * K * Math.sin(a), y + .012 * K, z + .012 * K * Math.cos(a)], [.007 * K, .007 * K, .036 * K], COLOR.crane, G.mining, a + .5, y);
+    const tx = x + .05 * K, tz = z + .02 * K;
+    box([tx, y, tz], [.016 * K, .013 * K, .034 * K], COLOR.wall, G.mining, a + 1, y);
+    box([tx, y + .013 * K, tz], [.014 * K, .008 * K, .02 * K], COLOR.sand, G.mining, a + 1, y);
   }
-  // lower reach: dredging barges in the channel
-  const z2 = zOf(T2), c2 = branch(T2, 0), w2 = halfWidth(T2), wl2 = waterLevel(T2);
-  for (const [dx, dz, a] of [[-.2, -.05, .9], [.3, .05, 1.2], [0, .13, 1.0]]) {
+  // lower reach: dredging barges in the channel, each with a load of sand and a crane
+  const z2 = zOf(T2), c2 = branch(T2, 0), w2 = halfWidth(T2), wl2 = waterLevel(T2), D = 1.5;
+  for (const [dx, dz, a] of [[-.25, -.06, .9], [.32, .06, 1.2], [0, .16, 1.0]]) {
     const x = c2 + dx * w2, z = z2 + dz;
-    box([x, wl2 - .004, z], [.032, .014, .075], COLOR.hull, G.mining, a);
-    box([x, wl2 + .01, z + .008], [.022, .013, .04], COLOR.sand, G.mining, a, wl2);
-    box([x - .02 * Math.sin(a), wl2 + .01, z - .02 * Math.cos(a)], [.008, .034, .008], COLOR.crane, G.mining, a, wl2);
-    box([x - .02 * Math.sin(a), wl2 + .042, z - .02 * Math.cos(a)], [.006, .006, .05], COLOR.crane, G.mining, a + .6, wl2);
+    box([x, wl2 - .004, z], [.032 * D, .014 * D, .075 * D], COLOR.hull, G.mining, a);
+    box([x, wl2 + .01 * D, z + .008 * D], [.022 * D, .013 * D, .04 * D], COLOR.sand, G.mining, a, wl2);
+    box([x - .02 * D * Math.sin(a), wl2 + .01 * D, z - .02 * D * Math.cos(a)], [.008 * D, .034 * D, .008 * D], COLOR.crane, G.mining, a, wl2);
+    box([x - .02 * D * Math.sin(a), wl2 + .042 * D, z - .02 * D * Math.cos(a)], [.006 * D, .006 * D, .05 * D], COLOR.crane, G.mining, a + .6, wl2);
   }
   // stockpiles at the landing, and the haul roads into the city
   const landing = [c2 + w2 * 2.6, z2 + .05];
@@ -194,11 +195,11 @@ function build() {
   ribbon(path(bridgeEnd(-1), [bridgeEnd(-1)[0] - .3, bridgeEnd(-1)[1] + .12], .03, 10), .013, ROAD, G.fixed);
   // management: a survey boat, a gauge on the bank, and a marked zone on the bars
   const sz = zOf(T2 + .045), sc = branch(T2 + .045, 0), swl = waterLevel(T2 + .045);
-  box([sc, swl - .002, sz], [.02, .01, .05], COLOR.boat, G.manage, 1.3);
-  box([sc, swl + .008, sz], [.013, .011, .02], COLOR.glass, G.manage, 1.3, swl);
+  box([sc, swl - .002, sz], [.034, .016, .08], COLOR.boat, G.manage, 1.3);
+  box([sc, swl + .014, sz], [.022, .018, .032], COLOR.glass, G.manage, 1.3, swl);
   const gx = c1 - w1 * 1.6, gy = ground(gx, z1 - .08);
-  box([gx, gy, z1 - .08], [.008, .06, .008], COLOR.boat, G.manage);
-  box([gx, gy + .06, z1 - .08], [.022, .012, .022], COLOR.glass, G.manage, 0, gy);
+  box([gx, gy, z1 - .08], [.012, .1, .012], COLOR.boat, G.manage);
+  box([gx, gy + .1, z1 - .08], [.034, .02, .034], COLOR.glass, G.manage, 0, gy);
   const zone = [[-1, -1], [1, -1], [1, 1], [-1, 1], [-1, -1]].map(([a, b]) => [c1 + a * w1 * .62, z1 + b * .075]);
   const edgePoints = zone.flatMap((p, i) => i ? Array.from({length: 8}, (_, k) => [mix(zone[i - 1][0], p[0], (k + 1) / 8), mix(zone[i - 1][1], p[1], (k + 1) / 8)]) : [p]);
   ribbon(edgePoints, .009, ZONE, G.manage, .006);
@@ -210,9 +211,23 @@ function build() {
     city: [city[0], ground(...city) + .17, city[1]],
     extent1: at(T1, 0, .05), extent2: at(T2, 0, .07), pit: [PIT[0], ground(...PIT) + .1, PIT[1]],
     impact1: at(.16, 0, .04), impact2: at(.91, 1, .03), impact3: [bc, deck + .03, bz],
-    monitor: [sc, swl + .05, sz], limit: [c1 - w1 * .62, ground(c1, z1) + .05, z1 - .075], recover: at(.44, 0, .03)
+    monitor: [sc, swl + .05, sz], limit: [c1 - w1 * .62, ground(c1, z1) + .05, z1 - .075], recover: at(.36, 0, .03)
   };
-  return {vertices: new Float32Array(v), triangles: new Uint32Array(tri), anchors};
+  // arrows drawn over the block: the river's flow, sand hauled to the city, and impacts spreading from the mined reach
+  const along = (from, to, k = 0, lift = .014) => {
+    const n = Math.round(Math.abs(to - from) / .008);
+    return Array.from({length: n + 1}, (_, i) => at(mix(from, to, i / n), k, lift));
+  };
+  const flows = {
+    river: along(.04, .9),
+    supply: [[c1, z1], [c2 + w2 * .3, z2 + .06], PIT].map(([x, z]) => {             // arcs from each mined site to the city
+      const from = [x, ground(x, z) + .03, z], to = [city[0] - .02, ground(...city) + .1, city[1]];
+      const lift = .1 + .25 * Math.hypot(to[0] - x, to[2] - z);
+      return Array.from({length: 33}, (_, i) => { const u = i / 32; return [mix(from[0], to[0], u), mix(from[1], to[1], u) + lift * Math.sin(Math.PI * u), mix(from[2], to[2], u)]; });
+    }),
+    impact: [along(T2 - .02, .14, 0, .03), along(T2 + .06, .92, 1, .03)]
+  };
+  return {vertices: new Float32Array(v), triangles: new Uint32Array(tri), anchors, flows};
 }
 
 const LIFT = -.13;
@@ -234,11 +249,7 @@ void main() {
   vec3 p = position;
   float material = a.y;
   info = a; weight = b; sea = c; bed = p.y;
-  if (material < 1.5) {                       // terrain: the bed lowers where it is mined, and water fills what is below the surface
-    float reach = 0.03 + 0.115 * state.z;
-    float cut = b.x * 0.036 * state.z * (1.0 - smoothstep(reach * 0.4, reach, b.w));
-    p.y -= cut + b.y * 0.034 * state.z + b.z * 0.05 * smoothstep(0.0, 0.6, state.y);
-    bed = p.y;
+  if (material < 1.5) {                       // terrain stays still: water fills what is below the surface
     p.y = max(p.y, a.x);
   } else if (material < 2.5) {
     bed = a.w;
@@ -327,9 +338,9 @@ void main() {
   float tone = hash(cell);
   vec2 inCell = fract(vec2(point.x * 15.0 + sin(point.z * 3.2) * 0.5, point.z * 12.0 + sin(point.x * 2.6) * 0.4));
   float hedge = smoothstep(0.06, 0.0, min(min(inCell.x, 1.0 - inCell.x), min(inCell.y, 1.0 - inCell.y)));
-  vec3 fields = mix(vec3(0.60, 0.66, 0.40), vec3(0.83, 0.74, 0.50), smoothstep(0.35, 0.8, tone));
-  fields = mix(fields, vec3(0.44, 0.57, 0.36), step(tone, 0.22));
-  fields = mix(fields, fields * 0.86, hedge * 0.7);
+  vec3 fields = mix(vec3(0.68, 0.70, 0.50), vec3(0.78, 0.74, 0.56), smoothstep(0.35, 0.8, tone));
+  fields = mix(fields, vec3(0.62, 0.67, 0.48), step(tone, 0.22));
+  fields = mix(fields, fields * 0.93, hedge * 0.5);
   vec3 forest = mix(vec3(0.17, 0.33, 0.24), vec3(0.34, 0.47, 0.29), noise(point.xz * 9.0));
   vec3 rock = mix(vec3(0.60, 0.53, 0.44), vec3(0.74, 0.69, 0.61), noise(point.xz * 14.0));
   vec3 marsh = mix(vec3(0.38, 0.53, 0.38), vec3(0.55, 0.62, 0.42), noise(point.xz * 11.0));
@@ -387,7 +398,7 @@ function renderer(gl) {
   gl.linkProgram(program);
   if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(program));
   gl.useProgram(program);
-  const {vertices, triangles, anchors} = build();
+  const {vertices, triangles, anchors, flows} = build();
   const vertexBuffer = gl.createBuffer(), indexBuffer = gl.createBuffer();
   gl.bindBuffer(gl.ARRAY_BUFFER, vertexBuffer);
   gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
@@ -402,12 +413,12 @@ function renderer(gl) {
   gl.enable(gl.DEPTH_TEST);
   const u = Object.fromEntries(['scale', 'yaw', 'pitch', 'time', 'state'].map(n => [n, gl.getUniformLocation(program, n)]));
   return {
-    anchors,
+    anchors, flows,
     draw(width, height, yaw, pitch, seconds, state) {
       gl.viewport(0, 0, width, height);
       gl.clearColor(0, 0, 0, 0);
       gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-      const size = Math.min(.5, .625 * height / width);
+      const size = Math.min(.48, .62 * height / width);
       gl.uniform2f(u.scale, size, size * width / height);
       gl.uniform1f(u.yaw, yaw);
       gl.uniform1f(u.pitch, pitch);
@@ -426,6 +437,10 @@ function renderer(gl) {
 }
 
 // Mounts the model in a figure. Returns a function that removes it.
+// The landscape holds still: one fixed view, no turning. Only what is inside it moves (the water, the loads on
+// the roads, the arrows), and the Pause button or a reduced-motion setting stops that too.
+const YAW = -1.15, PITCH = .85;
+const ARROWS = [['river', 'journey drivers extent management'], ['supply', 'drivers extent'], ['impact', 'impacts']];
 export function mountSedimentJourney(figure) {
   const canvas = figure.querySelector('canvas');
   const gl = canvas.getContext('webgl2', {alpha: true, antialias: true, powerPreference: 'low-power'});
@@ -435,52 +450,59 @@ export function mountSedimentJourney(figure) {
   const pins = [...figure.querySelectorAll('.sj-pin')];
   const tabs = [...figure.querySelectorAll('.sj-steps button')];
   const panels = [...figure.querySelectorAll('.sj-panel')];
+  const flowLayer = figure.querySelector('.sj-flows');
   const controls = figure.querySelector('.river-controls');
   const motion = controls.querySelector('[data-motion]');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const events = new AbortController(), {signal} = events;
-  let running = !calm.matches, touring = running, inView = true, frame = 0, previous = 0, time = 0, held = 0;
-  let step = 0, yaw = -1.02, pitch = .82, targetYaw = yaw, targetPitch = pitch, drag;
+  let running = !calm.matches, inView = true, frame = 0, previous = 0, time = 0, step = 0, placed = '';
   const state = [...STATE[0]];
 
   const requestFrame = () => { if (!frame && inView && !document.hidden && !gl.isContextLost()) frame = requestAnimationFrame(draw); };
-  function setStep(next, byUser) {
+  function setStep(next) {
     step = (next + STEPS.length) % STEPS.length;
-    held = 0;
-    if (byUser) touring = false;
     figure.dataset.step = STEPS[step];
     tabs.forEach((tab, i) => tab.setAttribute('aria-pressed', String(i === step)));
     panels.forEach((panel, i) => { panel.hidden = i !== step; });
     requestFrame();
   }
-  function draw(now) {
-    frame = 0;
-    const elapsed = previous ? (now - previous) / 1000 : 0, delta = Math.min(elapsed, .05);
-    previous = now;
-    if (running && !drag) { time += delta; held += Math.min(elapsed, .5); }
-    if (touring && running && held > 7.5) setStep(step + 1);
-    let moving = false;
-    STATE[step].forEach((goal, i) => {
-      const rate = calm.matches ? 1 : Math.min(1, delta * 1.5);
-      if (Math.abs(goal - state[i]) > .002) { state[i] += (goal - state[i]) * rate; moving = true; } else state[i] = goal;
-    });
-    const orbit = targetYaw + (calm.matches ? 0 : .07 * Math.sin(time * .4));
-    const ease = calm.matches || drag ? 1 : .2;
-    yaw += (orbit - yaw) * ease;
-    pitch += (targetPitch - pitch) * ease;
-    const project = graphics.draw(canvas.width, canvas.height, yaw, pitch, time, state);
+  // Pins and arrows are placed once per canvas size, since the view never changes.
+  function place(project) {
+    const key = `${canvas.width}x${canvas.height}`;
+    if (key === placed) return;
+    placed = key;
     for (const pin of pins) {
       const [x, y] = project(graphics.anchors[pin.dataset.at]);
       pin.style.setProperty('--x', `${(x * 100).toFixed(2)}%`);
       pin.style.setProperty('--y', `${(y * 100).toFixed(2)}%`);
     }
-    if (running || moving || Math.abs(orbit - yaw) > .002 || Math.abs(targetPitch - pitch) > .002) requestFrame();
+    if (!flowLayer) return;
+    const {width, height} = flowLayer.getBoundingClientRect();
+    const line = points => points.map((p, i) => { const [x, y] = project(p); return `${i ? 'L' : 'M'}${(x * width).toFixed(1)} ${(y * height).toFixed(1)}`; }).join('');
+    flowLayer.setAttribute('viewBox', `0 0 ${width.toFixed(1)} ${height.toFixed(1)}`);
+    flowLayer.querySelector('g.flow-lines').innerHTML = ARROWS.map(([name, on]) => {
+      const sets = name === 'river' ? [graphics.flows.river] : graphics.flows[name];
+      return sets.map(points => `<path class="flow flow-${name}" data-on="${on}" d="${line(points)}" marker-end="url(#sj-head-${name})"/>`).join('');
+    }).join('');
+  }
+  function draw(now) {
+    frame = 0;
+    const delta = previous ? Math.min((now - previous) / 1000, .05) : 0;
+    previous = now;
+    if (running) time += delta;
+    let moving = false;
+    STATE[step].forEach((goal, i) => {
+      const rate = calm.matches ? 1 : Math.min(1, delta * 2);
+      if (Math.abs(goal - state[i]) > .002) { state[i] += (goal - state[i]) * rate; moving = true; } else state[i] = goal;
+    });
+    place(graphics.draw(canvas.width, canvas.height, YAW, PITCH, time, state));
+    if (running || moving) requestFrame();
   }
   function setRunning(value) {
     running = value;
-    if (running) { touring = true; held = 0; }
+    figure.classList.toggle('is-paused', !running);
     motion.textContent = running ? 'Pause' : 'Play';
-    motion.setAttribute('aria-label', running ? 'Pause the animation' : 'Play the animation');
+    motion.setAttribute('aria-label', running ? 'Pause the moving water and arrows' : 'Play the moving water and arrows');
     previous = 0;
     requestFrame();
   }
@@ -490,6 +512,7 @@ export function mountSedimentJourney(figure) {
     const density = Math.min(devicePixelRatio, 1.75, 1500 / width);
     canvas.width = Math.round(width * density);
     canvas.height = Math.round(height * density);
+    placed = '';
     requestFrame();
   });
   const visibility = new IntersectionObserver(([entry]) => {
@@ -507,25 +530,8 @@ export function mountSedimentJourney(figure) {
     controls.hidden = true;
     figure.classList.remove('is-rendered');
   }
-  controls.addEventListener('click', event => {
-    const button = event.target.closest('button');
-    if (!button) return;
-    if (button.dataset.turn) { targetYaw += Number(button.dataset.turn) * .4; requestFrame(); }
-    else if (button.dataset.motion !== undefined) setRunning(!running);
-  }, {signal});
-  tabs.forEach((tab, i) => tab.addEventListener('click', () => setStep(i, true), {signal}));
-  canvas.addEventListener('pointerdown', event => {
-    drag = {x: event.clientX, y: event.clientY, yaw: targetYaw, pitch: targetPitch};
-    canvas.setPointerCapture(event.pointerId);
-    canvas.classList.add('dragging');
-  }, {signal});
-  canvas.addEventListener('pointermove', event => {
-    if (!drag) return;
-    targetYaw = drag.yaw + (event.clientX - drag.x) * .006;
-    targetPitch = clamp(drag.pitch + (event.clientY - drag.y) * .004, .5, 1.15);
-    requestFrame();
-  }, {signal});
-  for (const type of ['pointerup', 'pointercancel']) canvas.addEventListener(type, () => { drag = null; canvas.classList.remove('dragging'); requestFrame(); }, {signal});
+  motion.addEventListener('click', () => setRunning(!running), {signal});
+  tabs.forEach((tab, i) => tab.addEventListener('click', () => setStep(i), {signal}));
   canvas.addEventListener('webglcontextlost', event => { event.preventDefault(); stop(); }, {signal});
   document.addEventListener('visibilitychange', () => { previous = 0; requestFrame(); }, {signal});
   calm.addEventListener('change', () => setRunning(!calm.matches), {signal});
