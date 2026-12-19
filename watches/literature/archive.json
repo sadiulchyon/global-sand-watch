@@ -45579,6 +45579,249 @@
       "review": "Accepted",
       "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the published abstract; the summary gives no figures.",
       "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0884",
+      "title": "Study of Sand Mining and Related Environmental Problems along the Nzhelele River in Limpopo Province of South Africa",
+      "titleEn": "Study of Sand Mining and Related Environmental Problems along the Nzhelele River in Limpopo Province of South Africa",
+      "publisher": "International Mine Water Association (IMWA 2017 conference, Lappeenranta)",
+      "authors": "Francis Amponsah-Dacosta; Humphrey Mathada",
+      "category": "Research",
+      "date": "2017-01-01",
+      "dateKind": "Published",
+      "datePrecision": "year",
+      "dateEvidence": "Source page: \"IMWA 2017 Mine Water and Circular Economy\"",
+      "language": "English",
+      "basins": [
+        "limpopo"
+      ],
+      "countries": [
+        "South Africa"
+      ],
+      "location": "Nzhelele River valley, Limpopo Province",
+      "rivers": [
+        "Nzhelele River"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "instream and floodplain sand mining",
+        "illegal sand mining",
+        "riverbank erosion",
+        "regulatory framework",
+        "abandoned pits"
+      ],
+      "summary": "The study maps sand mining along the Nzhelele River in Limpopo, South Africa, reviews the legal framework and assesses impacts through field surveys, aerial photographs, interviews and bank erosion checks. It finds instream mining makes up about 51% of operations and floodplain mining 44%, mostly done by hand (93%). The authors report riverbed pits, collapsing banks, damage to farmland and bridges, and water-filled floodplain pits that endanger children and livestock, and they call for clearer guidelines and local bylaws.",
+      "hasLocalSummary": false,
+      "limitations": "A short conference paper based on mapping, observation and interviews; impacts are described qualitatively without measured erosion or water-quality data.",
+      "url": "http://www.imwa.de/docs/imwa_2017/IMWA2017_Amponsah-Dacosta_1263.pdf",
+      "doi": "",
+      "evidenceUrl": "",
+      "stages": [
+        "Extent",
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Socio-economic"
+      ],
+      "frameworkSource": "AI agent coding of the source page",
+      "evidenceBase": [
+        "RoG review, reference list"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Cited in the reference list of Park et al. (2026), Reviews of Geophysics (December 2026). Read in full at the source (conference), downloaded under its robots.txt rules; the quoted date and every quoted figure were checked verbatim with tools/literature/verify.py before import.",
+      "collectedAt": "2026-12-19",
+      "figureQuotes": [
+        "accounts for about 51% of the sand mining operations along Nzhelele River",
+        "whilst flood plain mining only constitute 44%",
+        "(93%) using rudimentary tools such as picks"
+      ]
+    },
+    {
+      "id": "LIT-0885",
+      "title": "Effects of Gravel Dredging on the Brazos River",
+      "titleEn": "Effects of Gravel Dredging on the Brazos River",
+      "publisher": "Journal of the Southeastern Association of Fish and Wildlife Agencies (Proceedings)",
+      "authors": "Allen Forshage; Neil E. Carter",
+      "category": "Research",
+      "date": "1973-03-01",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Source page: \"Publication date March 1, 1973\"",
+      "language": "English",
+      "basins": [
+        "us-gulf"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "location": "Brazos River, Hood and Somervell Counties, Texas",
+      "rivers": [
+        "Brazos River"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Gravel"
+      ],
+      "topics": [
+        "gravel dredging",
+        "turbidity",
+        "benthic macroinvertebrates",
+        "fish populations",
+        "channel change"
+      ],
+      "summary": "Texas Parks and Wildlife biologists compared water quality, bottom invertebrates and fish on the Brazos River in Hood and Somervell Counties, Texas, before, during and after a gravel dredging operation, in work done in 1971-73. The study finds that dredging shifted the river course, deepened the channel and changed the bed, raised turbidity and settleable solids, and caused major changes in invertebrate and fish populations at the site and further downstream.",
+      "hasLocalSummary": false,
+      "limitations": "A single dredging operation studied over about two years, with floods limiting post-dredging sampling to a few months.",
+      "url": "https://seafwa.org/journal/1973/effects-gravel-dredging-brazos-river",
+      "doi": "",
+      "evidenceUrl": "",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the source page",
+      "evidenceBase": [
+        "RoG review, reference list"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Cited in the reference list of Park et al. (2026), Reviews of Geophysics (December 2026). Read in full at the source (paper), downloaded under its robots.txt rules; the quoted date and every quoted figure were checked verbatim with tools/literature/verify.py before import.",
+      "collectedAt": "2026-12-19",
+      "figureQuotes": [
+        "dredging operation on river fauna was made in 1971-73"
+      ]
+    },
+    {
+      "id": "LIT-0886",
+      "title": "Gravel Disturbance Impacts on Salmon Habitat and Stream Health. Volume 1: Summary Report",
+      "titleEn": "Gravel Disturbance Impacts on Salmon Habitat and Stream Health. Volume 1: Summary Report",
+      "publisher": "Oregon Water Resources Research Institute, Oregon State University (for the Oregon Division of State Lands)",
+      "authors": "Kenneth J. Williamson; David A. Bella; Robert L. Beschta; Gordon Grant; Peter C. Klingeman; Hiram W. Li; Peter O. Nelson",
+      "category": "Research",
+      "date": "1995-03-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Source page: \"March 1995\"",
+      "language": "English",
+      "basins": [
+        "us-pacific"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "location": "Oregon streams, notably the Willamette and Umpqua basins",
+      "rivers": [
+        "Willamette River",
+        "Umpqua River",
+        "Chetco River"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Gravel"
+      ],
+      "topics": [
+        "instream gravel mining",
+        "salmon habitat",
+        "permitting",
+        "gravel recruitment",
+        "cumulative effects"
+      ],
+      "summary": "This state-commissioned review assesses how removal of gravel from Oregon streams affects salmon habitat and stream health, drawing on permit records and the scientific literature. The report finds that the state issued over 4,300 permits for removal of material from waters since 1967, with commercial gravel accounting for about 100 million cubic yards, and permitted yearly removal reaching 4.5 million cubic yards in 1990. It concludes that excessive extraction harms channels and spawning habitat, that removal should stay below natural gravel recruitment, and that cumulative effects are poorly handled by permitting.",
+      "hasLocalSummary": false,
+      "limitations": "A literature and permit review; permitted volumes are not the amounts actually removed, as the report itself notes. Volume 1 summarises the technical Volume II cited in the review.",
+      "url": "https://ir.library.oregonstate.edu/concern/file_sets/x346d5242?locale=en",
+      "doi": "",
+      "evidenceUrl": "https://ir.library.oregonstate.edu/downloads/x346d5242?locale=en",
+      "stages": [
+        "Extent",
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the source page",
+      "reported": {
+        "amount": "reaching 4.5 million cubic yards in 1990"
+      },
+      "evidenceBase": [
+        "RoG review, reference list"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Cited in the reference list of Park et al. (2026), Reviews of Geophysics (December 2026). Read in full at the source (report), downloaded under its robots.txt rules; the quoted date and every quoted figure were checked verbatim with tools/literature/verify.py before import.",
+      "collectedAt": "2026-12-19",
+      "figureQuotes": [
+        "Since 1967, the ODSL has issued over 4,300 permits for removal of material from streams",
+        "removed for commercial gravel (about 100 million cubic yards)",
+        "reaching 4.5 million cubic yards in 1990"
+      ]
+    },
+    {
+      "id": "LIT-0887",
+      "title": "Development of planning and management strategies for dealing with problems of proliferated sand and gravel mining in selected villages of Thulamela Local Municipality, Limpopo Province, South Africa",
+      "titleEn": "Development of planning and management strategies for dealing with problems of proliferated sand and gravel mining in selected villages of Thulamela Local Municipality, Limpopo Province, South Africa",
+      "publisher": "University of Venda",
+      "authors": "Tshepiso Pharea Morema",
+      "category": "Research",
+      "date": "2020-08-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Source page: \"August 2020\"",
+      "language": "English",
+      "basins": [
+        "limpopo"
+      ],
+      "countries": [
+        "South Africa"
+      ],
+      "location": "Thulamela Local Municipality, Vhembe, Limpopo Province",
+      "rivers": [],
+      "siteType": "mixed",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "illegal sand mining",
+        "environmental impact assessment",
+        "permits and enforcement",
+        "rehabilitation",
+        "livelihoods"
+      ],
+      "summary": "This master's dissertation inventories sand and gravel mining in seven villages of Thulamela Local Municipality, Limpopo, where miners take river sand from channels, riverbanks and floodplains. Using interviews with 35 respondents and 11 informants, field surveys of 14 mining sites and a Rapid Impact Assessment Matrix, the study finds landscape degradation, lost vegetation and farmland, erosion, dust and damaged infrastructure. It reports that miners lack permits and authorisations, that inspections are rare, and that the work also gives jobs; it proposes an action plan of awareness, forums, mapping, assessment, enforcement and rehabilitation.",
+      "hasLocalSummary": false,
+      "limitations": "A small descriptive survey of 14 sites using qualitative ratings; some sites are inland pits and no river is named for most sites.",
+      "url": "https://univendspace.univen.ac.za/server/api/core/bitstreams/f0b42a0c-475b-4f92-970d-4796fedc5d5b/content",
+      "doi": "",
+      "evidenceUrl": "",
+      "stages": [
+        "Extent",
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Ecological",
+        "Socio-economic"
+      ],
+      "frameworkSource": "AI agent coding of the source page",
+      "evidenceBase": [
+        "RoG review, reference list"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Cited in the reference list of Park et al. (2026), Reviews of Geophysics (December 2026). Read in full at the source (thesis), downloaded under its robots.txt rules; the quoted date and every quoted figure were checked verbatim with tools/literature/verify.py before import.",
+      "collectedAt": "2026-12-19",
+      "figureQuotes": [
+        "35 respondents and 11 informants",
+        "A total of 14 mining sites were surveyed."
+      ]
     }
   ],
   "runs": [
@@ -45767,6 +46010,11 @@
       "date": "2026-12-18",
       "records": 862,
       "added": 56
+    },
+    {
+      "date": "2026-12-19",
+      "records": 866,
+      "added": 4
     }
   ]
 }
