@@ -228,7 +228,7 @@ function home() {
       <div class="panels">${panels}</div>
     </section>`;
   const ways = [
-    ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them, and export them as CSV or references.`, 'Open the archive'],
+    ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them${SHOW_CSV || SHOW_RIS ? ', and export them' : ''}.`, 'Open the archive'],
     ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.', 'Read the insights'],
     ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies'],
     ['/papers', 'Influential papers', 'Key reports and the most-cited research papers, to start reading.', 'See the papers']
