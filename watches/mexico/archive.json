@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "watch": "mexico",
  "records": [
   {
@@ -5742,6 +5742,99 @@
     "Actualmente sólo dos empresas, que venden material de construcción, cuentan con los permisos"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MEX-115",
+   "title": "Pobladores impiden el saqueo de arena en El Cuyo, Tizimín",
+   "titleEn": "Residents stop sand being taken from El Cuyo, Tizimín",
+   "publisher": "PorEsto",
+   "authors": "Efraín Valencia",
+   "category": "News",
+   "date": "2023-11-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 de Nov de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Yucatán"
+   ],
+   "location": "El Cuyo, Tizimín municipality, Ría Lagartos Biosphere Reserve",
+   "rivers": [
+    "Ría Lagartos"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach and dune sand",
+    "Protected area",
+    "Community resistance",
+    "Permits",
+    "Sea turtle nesting"
+   ],
+   "summary": "Residents of the port of El Cuyo, inside the Ría Lagartos Biosphere Reserve, blocked two gondola trucks loaded with 28 tonnes of sand taken from the shore, which the report says was meant as fill for the livestock show at the Feria Yucatán X'matkuil fair. Residents said the area is a sea turtle nesting zone and protects the coast from storms. According to the report, the workers said the municipal president had told them to take the sand from the dunes and admitted they had no authorisation from the protected-areas commission (Conanp) or the environment ministry (Semarnat). Residents demanded the sand be returned to the beach and said this was the third such removal, after an earlier extraction near the harbour basin for a rodeo ring.",
+   "hasLocalSummary": false,
+   "limitations": "Claims about the mayor's instructions come from residents and workers as reported; the municipality's response is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.poresto.com/yucatan/2023/11/11/pobladores-impiden-el-saqueo-de-arena-en-el-cuyo-tizimin.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "dos góndolas cargadas con 28 toneladas de arena se sacaran de la ribera"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "MEX-116",
+   "title": "Profepa clausura trabajos sobre las dunas de Chabihau por causar daños al ecosistema",
+   "titleEn": "Federal authorities close works on the Chabihau dunes over damage to the coastal ecosystem",
+   "publisher": "PorEsto",
+   "authors": "Alejandro Collí",
+   "category": "News",
+   "date": "2026-09-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 de Sep de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Yucatán"
+   ],
+   "location": "Port of Chabihau, Yobaín municipality",
+   "rivers": [
+    "Chabihau coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Coastal dunes",
+    "Illegal sand extraction",
+    "Closure order",
+    "Semarnat inspection"
+   ],
+   "summary": "Federal environmental authorities closed a property in the port of Chabihau, part of Yobaín municipality on the Yucatán coast, after finding severe damage to the coastal ecosystem allegedly caused by excavation, invasion of dunes and illegal sand extraction. Residents had posted photos of heavy machinery working in a protected zone; when municipal police arrived the operators and machinery had left. Semarnat inspectors then used drones and survey tools to map the affected area and assess damage to native vegetation and the dune structure, placed closure seals on the site and passed the file to legal departments to determine administrative or criminal liability.",
+   "hasLocalSummary": false,
+   "limitations": "Short report; it does not name the owner, give the volume of sand removed or say where it went. The headline credits Profepa while the text describes Semarnat inspectors. English headline and summary are machine-assisted translations.",
+   "url": "https://www.poresto.com/yucatan/2026/9/12/profepa-clausura-trabajos-sobre-las-dunas-de-chabihau-por-causar-danos-al-ecosistema.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -6214,9 +6307,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "PorEsto",
+   "url": "https://www.poresto.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-15",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-14",
    "date": "2026-12-18",
