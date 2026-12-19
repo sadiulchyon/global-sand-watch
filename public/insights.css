@@ -330,3 +330,25 @@
   .in-log-row > span { padding-bottom: 0; }
   .in-log-axis .in-ticks span:nth-child(even) { display: none; }
 }
+
+/* Sand demand (demand.js): country scatters of outside demand data against archive records. */
+.dm-wrap { margin: 14px 0 6px; max-width: 760px; }
+.dm-plot { width: 100%; height: auto; display: block; overflow: visible; font-family: var(--sans); }
+.dm-grid line { stroke: var(--line); stroke-width: 1; }
+.dm-grid text, .dm-axis { fill: var(--muted); }
+.dm-axis { font-weight: 500; }
+.dm-dot { fill: color-mix(in srgb, var(--sandbar) 55%, transparent); stroke: color-mix(in srgb, var(--sandbar) 80%, var(--ink)); stroke-width: .7; }
+.dm-dot.over { fill: color-mix(in srgb, var(--river) 60%, transparent); stroke: var(--river); }
+.dm-dot.under { fill: color-mix(in srgb, var(--accent-2, #7b351f) 45%, transparent); stroke: var(--accent-2, #7b351f); }
+.dm-plot a:is(:hover, :focus-visible) .dm-dot { stroke: var(--ink); stroke-width: 2; }
+.dm-fit { stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 5 4; opacity: .6; }
+.dm-label { fill: var(--ink); font-size: .92em; paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.dm-keyline { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 6px 0 0; color: var(--muted); font-size: 12.5px; }
+.dm-keyline span { display: inline-flex; align-items: center; gap: 6px; }
+.dm-k { width: 10px; height: 10px; border-radius: 50%; background: color-mix(in srgb, var(--sandbar) 55%, transparent); border: 1px solid var(--sandbar); }
+.dm-k.over { background: color-mix(in srgb, var(--river) 60%, transparent); border-color: var(--river); }
+.dm-k.under { background: color-mix(in srgb, var(--accent-2, #7b351f) 45%, transparent); border-color: var(--accent-2, #7b351f); }
+.dm-k.fitk { width: 18px; height: 0; border-radius: 0; background: none; border: 0; border-top: 1.5px dashed var(--ink); opacity: .6; }
+.dm-lists p { margin: 6px 0; font-size: 14px; line-height: 1.55; color: var(--ink); max-width: 92ch; }
+.dm-lists a { color: var(--river); font-weight: 600; }
+@media (max-width: 620px) { .dm-lists p { font-size: 13px; } .dm-keyline { font-size: 11.5px; } }

@@ -293,3 +293,6 @@ body:has(.archive) .basin .chip, body:has(.archive) .cover .on { background: #d9
   .legend { font-size: 10px; gap: 4px; }
   .coverage { grid-template-columns: minmax(0,1fr) minmax(0,1.25fr); padding-inline: 8px; gap: 6px; }
 }
+
+/* Mineral use shading (archive map Shade countries switch). */
+.cmap.demand .lands path { fill: var(--dshade, var(--land)); }

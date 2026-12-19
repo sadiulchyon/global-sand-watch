@@ -268,3 +268,6 @@ html:has(.archive) { --bg: #f1e7da; --bg-2: #fbf5ec; --paper: #fbf5ec; --text: #
 .legend i.s3 { background: #c4854b !important; }
 .legend i.s4 { background: #9c5230 !important; }
 .legend i.s5 { background: #63301f !important; }
+
+/* Mineral use shading (archive map Shade countries switch). */
+.cmap.demand .lands path { fill: var(--dshade, var(--land)); }
