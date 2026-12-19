@@ -168,7 +168,8 @@ export const SOURCE_LISTS = [
   ['UNEP (2022) report bibliography', /^UNEP 2022/],
   ['UNEP (2019) report references', /^UNEP 2019/],
   ['Search for studies since 2025', /^OpenAlex/],
-  ['Dissertation and core-paper reference lists', /^(Dissertation reference|Reference list of|Crossref\/OpenAlex search while resolving)/]
+  ['Dissertation and core-paper reference lists', /^(Dissertation reference|Reference list of|Crossref\/OpenAlex search while resolving)/],
+  ['Literature lists of sand extraction studies', /^Literature lists of sand extraction studies/]
 ];
 export function listsFor(record) {
   const bases = record.evidenceBase || [];
