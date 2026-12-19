@@ -84,3 +84,33 @@
   .feed .feed-status button { gap:4px; }
   .feed .feed-foot { padding-inline:12px; }
 }
+
+/* Keep the centre steady. Only the Latest view has a moving signal. */
+.feed[data-view="Latest"] .feed-status span:first-child {
+  position: relative;
+  gap: 10px;
+}
+.feed[data-view="Latest"] .feed-status span:first-child::before {
+  width: 8px;
+  height: 8px;
+  background: #088666;
+  box-shadow: 0 0 0 3px #08866620;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .feed[data-view="Latest"] .feed-status:has([data-running="true"]:not([hidden])) span:first-child::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: calc(50% - 4px);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #13a67a;
+    pointer-events: none;
+    animation: evidence-ripple 2.6s ease-out infinite;
+  }
+  @keyframes evidence-ripple {
+    0% { transform: scale(1); opacity: .55; }
+    80%, 100% { transform: scale(2.8); opacity: 0; }
+  }
+}

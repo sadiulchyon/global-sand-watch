@@ -218,8 +218,9 @@ export function createFeed(root,state,read) {
       prepare();draw();
     },90);
   }
-  // Advance one headline at a time. Do not move the page, loop back to old
-  // headlines, change the record order or take control from somebody reading.
+  // Move just the list at a fixed reading speed, regardless of headline height.
+  const pixelsPerSecond = 12;
+  const idleDelay = 1600;
   function motionLabel() {
     const control = $('[data-feed=motion]', pane);
     if (!control) return;
@@ -241,27 +242,31 @@ export function createFeed(root,state,read) {
   }
   function restart() {
     stop();
-    if (canMove()) timer = setTimeout(advance, 6500);
+    if (canMove()) timer = setTimeout(advance, idleDelay);
   }
   function advance() {
     if (!canMove()) return;
-    const scroller = $('.feed-scroll',pane);
-    const max = scroller.scrollHeight - scroller.clientHeight;
-    if (max <= 1) return;
-    const top = scroller.getBoundingClientRect().top;
-    const next = Array.from(scroller.querySelectorAll('.entry')).find(el=>el.getBoundingClientRect().top > top+2);
-    const from = scroller.scrollTop;
-    const to = next ? Math.min(max, from + next.getBoundingClientRect().top - top) : max;
-    const start = performance.now();
-    function slide(now) {
-      if (!canMove()) return;
-      const t = reduced.matches ? 1 : Math.min(1, Math.max(0, (now-start)/1050));
-      scroller.scrollTop = from + (to-from)*t*t*(3-2*t);
-      if (t < 1) animation=requestAnimationFrame(slide);
-      else if (to >= max-1) { atEnd=true; motionLabel(); }
-      else restart();
+    const scroller = $('.feed-scroll', pane);
+    if (scroller.scrollHeight <= scroller.clientHeight + 1) return;
+    // Keep fractional progress between frames, even on displays that round
+    // scrollTop to whole pixels. Never catch up with a jump after a stall.
+    let position = scroller.scrollTop;
+    let previous = performance.now();
+    function glide(now) {
+      if (dead || document.hidden || dialog.open || !scroller.isConnected) return;
+      const elapsed = Math.min(80, Math.max(0, now - previous));
+      previous = now;
+      const max = scroller.scrollHeight - scroller.clientHeight;
+      position = Math.min(max, position + elapsed * pixelsPerSecond / 1000);
+      scroller.scrollTop = position;
+      if (position >= max) {
+        atEnd = true;
+        motionLabel();
+        return;
+      }
+      animation = requestAnimationFrame(glide);
     }
-    animation=requestAnimationFrame(slide);
+    animation = requestAnimationFrame(glide);
   }
   const visibility = new IntersectionObserver(([entry])=>{
     onScreen=entry.intersectionRatio>=.45;
