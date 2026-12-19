@@ -34,7 +34,7 @@ export function patrolPage(view, state) {
         <canvas id="rp-canvas" role="img" aria-label="Top-down view of a river with the patrol boat, dredgers, barges and logs."></canvas>
         <div class="sb-card" id="rp-card" role="dialog" aria-modal="false" aria-labelledby="rp-card-title" hidden></div>
       </div>
-      <p class="sb-keys"><kbd>←</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>→</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to steer, or drag on the river · touch a dredger to stop it · <kbd>P</kbd> pause · <kbd>M</kbd> sound</p>
+      <p class="sb-keys"><kbd>←</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>→</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to steer, or move the mouse over the river (drag on touch screens) · touch a dredger to stop it · <kbd>P</kbd> pause · <kbd>M</kbd> sound</p>
     </div>
     <div class="sb-science">
       <h2>Why patrol a river</h2>
@@ -111,7 +111,8 @@ class Patrol {
       this.p.ty = e.clientY - r.top - (e.pointerType === 'touch' ? 46 : 0);   // keep the boat above the finger
     };
     this.canvas.addEventListener('pointerdown', e => { if (this.phase !== 'play') return; this.drag = true; this.canvas.setPointerCapture(e.pointerId); aim(e); });
-    this.canvas.addEventListener('pointermove', e => { if (this.drag || (e.pointerType === 'mouse' && e.buttons)) aim(e); });
+    // A mouse steers by hovering: the boat heads for the pointer, no button needed.
+    this.canvas.addEventListener('pointermove', e => { if (this.phase === 'play' && !this.paused && (this.drag || e.pointerType === 'mouse')) aim(e); });
     const stop = () => { this.drag = false; };
     this.canvas.addEventListener('pointerup', stop);
     this.canvas.addEventListener('pointercancel', stop);
@@ -179,12 +180,12 @@ class Patrol {
     this.showCard(`<p class="sb-card-kicker">Two minutes · day, night, monsoon</p>
       <h2 id="rp-card-title">Stop the pits before the banks go</h2>
       <ul class="sb-how rp-how">
-        <li><span class="rp-ico rp-ico--bad"></span><b>No-permit dredgers</b> dig a pit. Touch one before its ring closes, or the bank caves in.</li>
-        <li><span class="rp-ico rp-ico--ok"></span><b>Licensed barges</b> fly a green flag. Stopping one costs points.</li>
-        <li><span class="rp-ico rp-ico--log"></span><b>Logs</b> stall your engine. Sandbars block the way.</li>
-        <li><span class="rp-ico rp-ico--drone"></span><b>Drones</b> light up every dredger for a few seconds. You'll need them at night.</li>
+        <li><span class="rp-ico rp-ico--bad"></span><span><b>No-permit dredgers</b> dig a pit. Touch one before its ring closes, or the bank caves in.</span></li>
+        <li><span class="rp-ico rp-ico--ok"></span><span><b>Licensed barges</b> fly a green flag. Stopping one costs points.</span></li>
+        <li><span class="rp-ico rp-ico--log"></span><span><b>Logs</b> stall your engine. Sandbars block the way.</span></li>
+        <li><span class="rp-ico rp-ico--drone"></span><span><b>Drones</b> light up every dredger for a few seconds. You'll need them at night.</span></li>
       </ul>
-      <p>Steer with the arrow keys or WASD, or drag on the river. Catch dredgers in a row to build a combo.</p>
+      <p>Steer with the mouse (the boat follows the pointer), the arrow keys or WASD, or drag on a touch screen. Catch dredgers in a row to build a combo.</p>
       <button type="button" class="sb-go" data-go="start">Start patrol</button>`);
   }
 
