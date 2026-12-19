@@ -34,6 +34,13 @@
       "name": "Crossref",
       "url": "https://www.crossref.org/",
       "use": "DOIs, titles, journals, authors and publication dates."
+    },
+    {
+      "id": "geosand",
+      "name": "Geosand: a global geo-located and topic-tagged database of all academic literature on sand extraction up to 2023 (Martin, Noorbhai, Bendixen and Iversen, Zenodo, 2026)",
+      "url": "https://doi.org/10.5281/zenodo.24022691",
+      "licence": "CC BY 4.0",
+      "use": "List of sand extraction studies to 2024 used to find papers; its country and setting tags used as a starting point. Each paper was then looked up and summarised from its own abstract."
     }
   ],
   "records": [
@@ -36570,6 +36577,2547 @@
       "figureQuotes": [
         "Water samples were collected from six sand mining sites along the Warri River between January and December, 2016"
       ]
+    },
+    {
+      "id": "LIT-0708",
+      "title": "A review on the driving forces of water decline and its impacts on the environment in Poyang Lake, China",
+      "titleEn": "A review on the driving forces of water decline and its impacts on the environment in Poyang Lake, China",
+      "publisher": "Journal of Water and Climate Change",
+      "authors": "Qiyue Li; Geying Lai; Adam Thomas Devlin",
+      "category": "Research",
+      "date": "2020-11-02",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2020, 11, 2]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Poyang Lake, China",
+      "rivers": [
+        "Poyang Lake"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "lake water decline",
+        "three gorges dam",
+        "climate change",
+        "water quality",
+        "migratory birds"
+      ],
+      "summary": "This literature review examines why water levels in Poyang Lake, China's largest freshwater lake, have fallen since 2000 and what the decline means for the lake environment. The authors conclude that operation of the Three Gorges Dam is the root cause, with climate change and heavy sand mining making the fall worse. They report that lower water has degraded water quality and may endanger habitat used by migratory birds and the Yangtze finless porpoise.",
+      "hasLocalSummary": false,
+      "limitations": "A literature review that does not separate the part of the water decline due to sand mining from dam and climate effects. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.2166/wcc.2020.216",
+      "doi": "10.2166/wcc.2020.216",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0709",
+      "title": "Analysis of the effect of unsteady reservoir flow and sand excavation on the channel conditions of the Yangtze River (Yibin-Chongqing)",
+      "titleEn": "Analysis of the effect of unsteady reservoir flow and sand excavation on the channel conditions of the Yangtze River (Yibin-Chongqing)",
+      "publisher": "SN Applied Sciences",
+      "authors": "Shuai-shuai Zhang; Sheng-fa Yang; Shi-yu Zeng; Xin-yu Liu",
+      "category": "Research",
+      "date": "2022-04-13",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2022, 4, 13]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Upper Yangtze River from Yibin to Chongqing, China",
+      "rivers": [
+        "Yangtze"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "hydrodynamic modelling",
+        "unsteady flow",
+        "riverbed lowering",
+        "water level decline",
+        "shingle beaches"
+      ],
+      "summary": "The paper reviews numerical methods for unsteady open-channel flow and builds an implicit iterative one-dimensional model for the upper Yangtze River between Yibin and Chongqing. It simulates three typical flow processes and tests how sand excavation affects water levels under flood, normal and low-water conditions. The authors report that concentrated excavation has removed many shingle beaches and lowered the riverbed sharply, and that excessive, disorderly excavation has dropped water levels in this reach by 0.5–2.0 m.",
+      "hasLocalSummary": false,
+      "limitations": "Largely model-based; the abstract does not say how the water level fall was attributed to excavation. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1007/s42452-022-05032-w",
+      "doi": "10.1007/s42452-022-05032-w",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0710",
+      "title": "Assessing Hydrological and Sedimentation Effects from Bottom Topography Change in a Complex River–Lake System of Poyang Lake, China",
+      "titleEn": "Assessing Hydrological and Sedimentation Effects from Bottom Topography Change in a Complex River–Lake System of Poyang Lake, China",
+      "publisher": "Water",
+      "authors": "Xuchun Ye; Qiang Guo; Zengxin Zhang; Chongyu Xu",
+      "category": "Research",
+      "date": "2019-07-18",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2019, 7, 18]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Poyang Lake, China",
+      "rivers": [
+        "Poyang Lake"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "lake bed topography",
+        "sand mining volume",
+        "water level decline",
+        "neural network model",
+        "lake outflow"
+      ],
+      "summary": "Using lake-bed elevation models and a neural network framework, the study measures how sand mining reshaped the bottom of Poyang Lake, China, and how lake hydrology responded over 2000–2011. The authors estimate that 97% of the net change in bottom topography was removed directly by commercial sand mining. Mining enlarged the central lake and widened and deepened the northern outflow channel, raising mean outflow by 182.74 m3/s and lowering water levels by 0.23 m–0.61 m, with marked spatial and seasonal variation.",
+      "hasLocalSummary": false,
+      "limitations": "Covers 2000–2011 and relies on modelling; the abstract says environmental impacts still need study. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/w11071489",
+      "doi": "10.3390/w11071489",
+      "stages": [
+        "Extent",
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "reported": {
+        "amount": "11.54 × 10⁸ m3/year (about 0.96 × 10⁸ m3/year or 1.58 × 10⁸ t/year sediment)"
+      },
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0711",
+      "title": "Assessment of government supervision on the loss of sea sand resource in China",
+      "titleEn": "Assessment of government supervision on the loss of sea sand resource in China",
+      "publisher": "Economic Research-Ekonomska Istraživanja",
+      "authors": "Yingnan Liu; Changbiao Zhong; Bin Bai; Yan Zhou",
+      "category": "Research",
+      "date": "2021-09-29",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2021, 9, 29]]",
+      "language": "English",
+      "basins": [
+        "cn-coast"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Offshore waters, China",
+      "rivers": [],
+      "siteType": "seabed",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "illegal mining",
+        "sea sand",
+        "law enforcement",
+        "linear programming model",
+        "construction demand"
+      ],
+      "summary": "This policy study looks at the loss of offshore sea sand in China to illegal mining, which it links to strong construction demand and limits on river sand mining. The authors build a simplified linear programming model, with variables for how severe illegal mining is and how skilled enforcement officers are, to weigh resource losses against enforcement costs. The model projects sand losses under different enforcement capacities and finds a least-cost control option, and the paper discusses measures to improve regulation.",
+      "hasLocalSummary": false,
+      "limitations": "Model-based with designed variables; the abstract states no field data on mining volumes or enforcement. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1080/1331677x.2021.1977672",
+      "doi": "10.1080/1331677x.2021.1977672",
+      "stages": [
+        "Drivers",
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0712",
+      "title": "Channel instability and hydrogeomorphic adjustment in alluvial reach of Kangsabati River, India using Digital Shoreline Analysis System and Acoustic Doppler Current Profiler",
+      "titleEn": "Channel instability and hydrogeomorphic adjustment in alluvial reach of Kangsabati River, India using Digital Shoreline Analysis System and Acoustic Doppler Current Profiler",
+      "publisher": "Geocarto International",
+      "authors": "Raj Kumar Bhattacharya; Nilanjana Das Chatterjee; Kousik Das",
+      "category": "Research",
+      "date": "2022-08-10",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2022, 8, 10]]",
+      "language": "English",
+      "basins": [
+        "gbm"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "Alluvial reach of the Kangsabati River, India",
+      "rivers": [
+        "Kangsabati"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "bank erosion",
+        "channel migration",
+        "super-critical flow",
+        "shoreline analysis",
+        "acoustic doppler measurements"
+      ],
+      "summary": "The study tracks channel change along the alluvial reach of the Kangsabati River, India, over 1990–2020 using the Digital Shoreline Analysis System across 454 mouza, and measures flow during bankfull discharge with an Acoustic Doppler Current Profiler. Shoreline analysis shows accretion area falling and erosion area rising. Flow measurements indicate that sand mining caused super-critical flow and that mined bed slopes increased hydraulic action, widening the channel and eroding banks, especially in the middle and lower segments, while bridges and embankments produced the highest boundary shear.",
+      "hasLocalSummary": false,
+      "limitations": "A single river reach; the mining effect is inferred from hydraulic measurements at transects. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1080/10106049.2022.2107712",
+      "doi": "10.1080/10106049.2022.2107712",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0713",
+      "title": "Combined Impacts of Sand Mining Activities: The Nandu River Downstream Segment",
+      "titleEn": "Combined Impacts of Sand Mining Activities: The Nandu River Downstream Segment",
+      "publisher": "Advanced Materials Research",
+      "authors": "Shu Wei Jiang; Abuduhelili Haibier; Yong Xin Wu",
+      "category": "Research",
+      "date": "2013-03-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2013, 3]]",
+      "language": "English",
+      "basins": [
+        "cn-national"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Downstream segment of the Nandu River, Hainan, China",
+      "rivers": [
+        "Nandu"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "illegal mining",
+        "river regime",
+        "delta erosion",
+        "fish habitat",
+        "construction demand"
+      ],
+      "summary": "This paper describes sand mining in the downstream segment of the Nandu River in Hainan province, China, where fast urban construction pushed up demand and prices for river sand and led to illegal and unauthorised extraction. Using measured data and field investigation, it examines effects on river regime, flood safety, flow, delta growth and water quality. The study reports falling water levels, slower flow, retreat of the delta coastline, harm to fish habitat, and adverse effects on infrastructure, waterway safety and social stability.",
+      "hasLocalSummary": false,
+      "limitations": "The abstract gives no figures, period or details of the measured data behind its findings. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.4028/www.scientific.net/amr.671-674.3134",
+      "doi": "10.4028/www.scientific.net/amr.671-674.3134",
+      "stages": [
+        "Drivers",
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Ecological",
+        "Socio-economic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0714",
+      "title": "Decoding Chambal River Shoreline Transformations: A Comprehensive Analysis Using Remote Sensing, GIS, and DSAS",
+      "titleEn": "Decoding Chambal River Shoreline Transformations: A Comprehensive Analysis Using Remote Sensing, GIS, and DSAS",
+      "publisher": "Water",
+      "authors": "Saurabh Singh; Gowhar Meraj; Pankaj Kumar; Suraj Kumar Singh; Shruti Kanga; Brian Alan Johnson; Deepak Kumar Prajapat; Jatan Debnath; Dhrubajyoti Sahariah",
+      "category": "Research",
+      "date": "2023-05-07",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 5, 7]]",
+      "language": "English",
+      "basins": [
+        "gbm"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "Sewarpali and Chandilpura, Chambal River, India",
+      "rivers": [
+        "Chambal"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "illegal mining",
+        "riverbank erosion",
+        "remote sensing",
+        "shoreline change"
+      ],
+      "summary": "The study measures bank erosion and accretion where illegal sand mining occurs along the Chambal River, India, chosen from a National Chambal Sanctuary report to the National Green Tribunal. It applies the Digital Shoreline Analysis System to Landsat and Sentinel-2A images from 1990 to 2020, using water indices to trace banks. All illegal mining sites showed erosion, highest at Sewarpali at 1.26 m/year, while Chandilpura had the most accretion at 0.63 m/year. Unmined sites changed far less, at −0.18 m/year erosion and 0.19 m/year accretion.",
+      "hasLocalSummary": false,
+      "limitations": "Satellite-based with no field validation stated, at a limited set of sites. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/w15091793",
+      "doi": "10.3390/w15091793",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0715",
+      "title": "Degraded functional structure of macroinvertebrates caused by commercial sand dredging practices in a flood plain lake",
+      "titleEn": "Degraded functional structure of macroinvertebrates caused by commercial sand dredging practices in a flood plain lake",
+      "publisher": "Environmental Pollution",
+      "authors": "Xingliang Meng; Juanjuan Chen; Zhengfei Li; Zhenyuan Liu; Xuankong Jiang; Yihao Ge; Keith M. Cooper; Zhicai Xie",
+      "category": "Research",
+      "date": "2020-08-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2020, 8]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "South Dongting Lake, China",
+      "rivers": [
+        "Dongting Lake"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sand dredging",
+        "macroinvertebrates",
+        "functional traits",
+        "recovery",
+        "turbidity"
+      ],
+      "summary": "Based on a 4-year survey in South Dongting Lake, China, the study examines how commercial sand dredging changed the functional structure of macroinvertebrate communities and how they recovered. Within the dredged area, functional structure became simpler, with some trait categories lost and trait values reduced, while the adjacent area saw increases in traits such as small body size linked to disturbance like higher turbidity. One year after dredging stopped, the authors observed marked recovery, with most lost traits returning.",
+      "hasLocalSummary": false,
+      "limitations": "One lake, with recovery followed for only one year after dredging stopped. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.envpol.2020.114415",
+      "doi": "10.1016/j.envpol.2020.114415",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract from the Semantic Scholar API, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0716",
+      "title": "Depocentre transfer in the Lingdingyang estuary: Interferences from natural and anthropogenic forcings",
+      "titleEn": "Depocentre transfer in the Lingdingyang estuary: Interferences from natural and anthropogenic forcings",
+      "publisher": "Ocean & Coastal Management",
+      "authors": "Kanglin Chen; Haoyan Dong; Liangwen Jia; Zixiao He",
+      "category": "Research",
+      "date": "2020-03-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2020, 3]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lingdingyang estuary, South China",
+      "rivers": [],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "estuary morphodynamics",
+        "depocentre migration",
+        "land reclamation",
+        "sediment deposition"
+      ],
+      "summary": "Using bathymetry from digital charts spanning 1955–2015 and records from hydrological stations, the study analyses how sediment depocentres shifted in the Lingdingyang estuary, South China. The authors divide the period into three stages: natural processes, intensive reclamation from 1989 to 2006, and a stage dominated by large-scale dredging of channels or sand mining from 2006 to 2015. Many temporary depocentres formed in the middle shoal during the mining stage, while reduced river sediment supply cut mean annual deposition from ~0.61 million m3/year to ~0.29 million m3/year.",
+      "hasLocalSummary": false,
+      "limitations": "Chart-based analysis in which sand mining is not separated from channel dredging. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.ocecoaman.2019.105064",
+      "doi": "10.1016/j.ocecoaman.2019.105064",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract from the Semantic Scholar API, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0717",
+      "title": "Development of a framework for sand auditing of the Chaliyar River basin, Kerala, India using HEC-HMS and HEC-RAS model coupling",
+      "titleEn": "Development of a framework for sand auditing of the Chaliyar River basin, Kerala, India using HEC-HMS and HEC-RAS model coupling",
+      "publisher": "International Journal of River Basin Management",
+      "authors": "Abhijith Sathya; Santosh G. Thampi; N. R. Chithra",
+      "category": "Research",
+      "date": "2021-05-08",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2021, 5, 8]]",
+      "language": "English",
+      "basins": [
+        "in-western-ghats"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "Chaliyar River basin, Kerala, India",
+      "rivers": [
+        "Chaliyar"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sand auditing",
+        "sediment yield",
+        "hydrological modelling",
+        "sediment transport modelling",
+        "regulation"
+      ],
+      "summary": "Noting that extraction for construction has degraded rivers in Kerala and that current estimates of mineable sand lack a scientific basis, the study builds a framework for sand auditing and demonstrates it on the Chaliyar River, India. Runoff, soil erosion (using MUSLE) and sediment routing were modelled in HEC-HMS, and hydraulics and sediment transport in HEC-RAS. The authors report that both models performed reasonably well, and they produced a sand audit report and a sand volume map.",
+      "hasLocalSummary": false,
+      "limitations": "Model-based; the abstract reports no mineable volumes or independent field checks. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1080/15715124.2021.1909604",
+      "doi": "10.1080/15715124.2021.1909604",
+      "stages": [
+        "Extent",
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0718",
+      "title": "Environment Monitoring of Offshore Sand Mining in Pearl River Estuary",
+      "titleEn": "Environment Monitoring of Offshore Sand Mining in Pearl River Estuary",
+      "publisher": "Procedia Environmental Sciences",
+      "authors": "Minqiang Tang; Zhiqiang Zhang; Yuqing Xing",
+      "category": "Research",
+      "date": "2011-01-01",
+      "dateKind": "Published",
+      "datePrecision": "year",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2011]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Offshore sand mining area, Pearl River estuary, China",
+      "rivers": [],
+      "siteType": "seabed",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "offshore sand mining",
+        "mining pits",
+        "sub-bottom profiling",
+        "sedimentation",
+        "environmental monitoring"
+      ],
+      "summary": "Drawing on monitoring data from a sea-floor sand mining zone in the Pearl River estuary, China, the study classifies seabed landforms into four types (shore, coarse mining pit, smooth mining pit and semi-deep terrain) that match stages of mining. Sub-bottom profiles show mining mainly alters water depth, landforms and shallow sediment, while fine clay and silt settle away from the mining centre. Comparing surveys from March 2009 and September 2010, the authors find sediment collecting in low-lying places, up to 3m thick, and less than 1m a year in semi-deep water.",
+      "hasLocalSummary": false,
+      "limitations": "One mining area compared across only two surveys. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.proenv.2011.09.225",
+      "doi": "10.1016/j.proenv.2011.09.225",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0719",
+      "title": "Evolution of the Chenglingji–Datong Channel in the Middle and Lower Reaches of the Yangtze River and Its Drivers",
+      "titleEn": "Evolution of the Chenglingji–Datong Channel in the Middle and Lower Reaches of the Yangtze River and Its Drivers",
+      "publisher": "Water",
+      "authors": "Xiaoai Dai; Wenyu Li; Shijin Chen; Jianwen Zeng; Chenbo Tong; Jiayun Zhou; Tianyu Xiang; Junjun Zhang; Cheng Li; Yakang Ye; Li Xu; Xiaoli Jiang",
+      "category": "Research",
+      "date": "2023-04-11",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 4, 11]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Chenglingji to Datong, middle and lower Yangtze River, China",
+      "rivers": [
+        "Yangtze"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "channel evolution",
+        "remote sensing",
+        "riverbed scouring",
+        "three gorges dam"
+      ],
+      "summary": "Using Landsat images from 1989–2019 and a water index with visual interpretation, the study follows how the Yangtze River channel between Chenglingji and Datong changed over 31 years, alongside hydrological and weather data. Plan-form change was small overall but marked locally, with considerable vertical scouring. The authors find that geology, bank protection and riverside vegetation made banks more resistant, whereas heavy floods, the Three Gorges Reservoir and in-channel sand mining made the channel easier to scour, and that sediment transport is driven mainly by human activities.",
+      "hasLocalSummary": false,
+      "limitations": "The effect of sand mining is not quantified separately from dam and flood effects. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/w15081484",
+      "doi": "10.3390/w15081484",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0720",
+      "title": "Grain size and organic geochemistry of recent sediments in Lingding Bay, Pearl River Delta, China: implications for sediment dispersal and depositional processes perturbed by human activities",
+      "titleEn": "Grain size and organic geochemistry of recent sediments in Lingding Bay, Pearl River Delta, China: implications for sediment dispersal and depositional processes perturbed by human activities",
+      "publisher": "Anthropocene Coasts",
+      "authors": "Xiuquan Yuan; Qingshu Yang; Michael E. Meadows; Xiangxin Luo; Zhanghua Wang",
+      "category": "Research",
+      "date": "2023-03-20",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 3, 20]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lingding Bay, Pearl River Delta, China",
+      "rivers": [
+        "Pearl River"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand",
+        "Silt"
+      ],
+      "topics": [
+        "estuarine sedimentation",
+        "grain size",
+        "organic geochemistry",
+        "land reclamation",
+        "sand mining"
+      ],
+      "summary": "Surface sediments in Lingding Bay at the Pearl River mouth were sampled in a dry season (December 2016) and a flood season (August 2017) and analysed for grain size and organic geochemistry. The authors identify two mud depocentres in the bay and a seasonal rise in land-derived organic carbon. They read this as a regime shift toward stronger river influence, which they link to recent human pressure including land reclamation and sand mining. Dry-season coarsening and more mud export are interpreted as responses to the bay becoming shallower.",
+      "hasLocalSummary": false,
+      "limitations": "Two sampling campaigns only, and the role of sand mining is inferred rather than measured separately from reclamation. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1139/anc-2021-0001",
+      "doi": "10.1139/anc-2021-0001",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0721",
+      "title": "How Does Human Activity Shape the Largest Estuarine Bay of the Pearl River Estuary, South China (1964–2019)",
+      "titleEn": "How Does Human Activity Shape the Largest Estuarine Bay of the Pearl River Estuary, South China (1964–2019)",
+      "publisher": "Water",
+      "authors": "Zhiyuan Han; Heng Wang; Hualiang Xie; Huaiyuan Li; Wendan Li",
+      "category": "Research",
+      "date": "2023-11-29",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 11, 29]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lingding Bay, Pearl River Estuary, China",
+      "rivers": [
+        "Pearl River"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "estuarine morphology",
+        "sand dredging",
+        "bathymetric change",
+        "land reclamation",
+        "remote sensing"
+      ],
+      "summary": "Using bathymetric surveys, remote sensing images, GIS and empirical orthogonal function analysis, this study traces how Lingding Bay in the Pearl River Estuary changed from 1964 to 2019. The bay shrank through shore reclamation. Before 2007 it silted slowly, but after 2007 heavy sand dredging deepened the East Trough and Middle Shoal and raised water volume. The authors report that sediment lost to dredging since 2007 far exceeded four decades of earlier deposition, and argue the eroded areas may not recover quickly even under a dredging ban.",
+      "hasLocalSummary": false,
+      "limitations": "Based on bathymetric and image records of one bay; dredged volumes are not given in the abstract. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/w15234143",
+      "doi": "10.3390/w15234143",
+      "stages": [
+        "Extent",
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0722",
+      "title": "Human impacts on riverbed morphology and hydrology in the lower reaches of the West River, China",
+      "titleEn": "Human impacts on riverbed morphology and hydrology in the lower reaches of the West River, China",
+      "publisher": "River Research and Applications",
+      "authors": "Ming Zhang; Xiaoxiang Feng; Tao Yan; Xin Wang",
+      "category": "Research",
+      "date": "2022-03-10",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2022, 3, 10]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lower West River between Wuzhou and Zhaoqing, China",
+      "rivers": [
+        "West River"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "riverbed incision",
+        "channel capacity",
+        "low water level",
+        "tidal reach",
+        "sand mining management"
+      ],
+      "summary": "The study examines channel change and low water levels in the lower West River between Wuzhou and Zhaoqing, China, using channel survey and hydrological data. Between 2004 and 2014 the mean bed fell by 2.21 m, and the authors attribute 87.4% of the bed lowering to sand mining, with natural scour and waterway works playing smaller roles. Most cross-sections showed downcutting, and low water levels dropped in the 44-km section above Ducheng but changed little in the tidal reach below.",
+      "hasLocalSummary": false,
+      "limitations": "Covers one river reach, and the split of bed lowering among causes rests on the authors' budget method. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1002/rra.3960",
+      "doi": "10.1002/rra.3960",
+      "stages": [
+        "Extent",
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0723",
+      "title": "Identification of sand dredges in Yangtze River based on ASAR remote sensing data",
+      "titleEn": "Identification of sand dredges in Yangtze River based on ASAR remote sensing data",
+      "publisher": "2009 17th International Conference on Geoinformatics",
+      "authors": "Xuejun Cheng; Youchuan Wan; Bo Cao",
+      "category": "Research",
+      "date": "2009-08-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2009, 8]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Chenglingji, Yangtze River, China",
+      "rivers": [
+        "Yangtze"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "remote sensing",
+        "dredger detection",
+        "radar imagery",
+        "monitoring"
+      ],
+      "summary": "This conference paper develops a method to find and locate sand dredging vessels in ASAR radar images of the Yangtze River, using Chenglingji as the test area. A software module written in IDL applies filtering, morphological processing, edge detection, region growing and ship shape features. Compared with field monitoring, the authors report an accuracy of 80%-90% in identifying the vessels, suggesting radar imagery can support tracking of dredging boats on the river.",
+      "hasLocalSummary": false,
+      "limitations": "Tested in a single area, and accuracy is given only as a range against field monitoring. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1109/geoinformatics.2009.5293528",
+      "doi": "10.1109/geoinformatics.2009.5293528",
+      "stages": [
+        "Extent",
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0724",
+      "title": "Impact of sand mining on the carbon sequestration and nitrogen removal ability of soil in the riparian area of Lijiang River, China",
+      "titleEn": "Impact of sand mining on the carbon sequestration and nitrogen removal ability of soil in the riparian area of Lijiang River, China",
+      "publisher": "Environmental Pollution",
+      "authors": "Yunbin Qin; Zhihao Chen; Bangjing Ding; Zhengkui Li",
+      "category": "Research",
+      "date": "2020-06-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2020, 6]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Riparian zone of the Lijiang River, China",
+      "rivers": [
+        "Lijiang"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "riparian soils",
+        "soil carbon",
+        "nitrogen removal",
+        "microbial communities"
+      ],
+      "summary": "The study compares riparian soils in sand mining areas and neighbouring forest along the Lijiang River, China, measuring soil organic carbon, three nitrogen-removal processes and carbon-fixing bacteria to 0-40 cm depth. Soil carbon density in mined areas was 2.59 t ha-1 against 80.42 t ha-1 in forest, and nitrogen-removal rates were sharply lower. The authors estimate that roughly 12 ha of mined riparian land released about 933.96 t of stored soil carbon, and they call for weighing benefits and damage before approving more mining.",
+      "hasLocalSummary": false,
+      "limitations": "Compares mined and forest plots in one riparian area, without data from before mining. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.envpol.2020.114220",
+      "doi": "10.1016/j.envpol.2020.114220",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract from the Semantic Scholar API, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0725",
+      "title": "Integration of α, β and γ components of macroinvertebrate taxonomic and functional diversity to measure of impacts of commercial sand dredging",
+      "titleEn": "Integration of α, β and γ components of macroinvertebrate taxonomic and functional diversity to measure of impacts of commercial sand dredging",
+      "publisher": "Environmental Pollution",
+      "authors": "Xingliang Meng; Keith M. Cooper; Zhenyuan Liu; Zhengfei Li; Juanjuan Chen; Xuankong Jiang; Yihao Ge; Zhicai Xie",
+      "category": "Research",
+      "date": "2021-01-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2021, 1]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Second largest freshwater lake in China",
+      "rivers": [],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sand dredging",
+        "macroinvertebrates",
+        "functional diversity",
+        "recovery",
+        "benthic habitat"
+      ],
+      "summary": "Over four years, the authors tracked macroinvertebrate communities in dredged, adjacent and reference areas of China's second largest freshwater lake to see how commercial sand dredging affects alpha, beta and gamma components of taxonomic and functional diversity. After three years of dredging, all components fell within the dredged area, and a clear recovery followed one year after dredging stopped. Losses were linked to removal of substrate and fauna and to deeper water and less clay; the authors recommend before-after-control-impact designs.",
+      "hasLocalSummary": false,
+      "limitations": "One lake over four years, and the authors note that the design could not fully exclude natural disturbance. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.envpol.2020.116059",
+      "doi": "10.1016/j.envpol.2020.116059",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract from the Semantic Scholar API, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0726",
+      "title": "Intensive Anthropogenic Influence on the Morphological Evolution of Estuarine Tidal Channels",
+      "titleEn": "Intensive Anthropogenic Influence on the Morphological Evolution of Estuarine Tidal Channels",
+      "publisher": "Journal of Coastal Research",
+      "authors": "Yanwen Xu; Liangqiu Cheng; Jinhai Zheng; Yuliang Zhu; Yao Wu; Jian Shi; Wei Zhang",
+      "category": "Research",
+      "date": "2019-06-24",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2019, 6, 24]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lingding Bay, Pearl River Estuary, China",
+      "rivers": [
+        "Pearl River"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "tidal channels",
+        "estuarine morphology",
+        "sand mining",
+        "land reclamation",
+        "navigation dredging"
+      ],
+      "summary": "Drawing on navigation charts and topographic maps dating back to the 1960s, the study examines decadal changes of the tidal channels in Lingding Bay, Pearl River Estuary. Over 50 years the channels underwent net erosion with alternating phases, and five channel types are identified. The authors link the most unstable reach, the upper east channel, mainly to unplanned sand mining, while the west channel deepened as the navigation route. Empirical orthogonal function analysis points to dredging, sand excavation and reclamation as major drivers.",
+      "hasLocalSummary": false,
+      "limitations": "Chart-based analysis of one estuary that does not separate the effects of each human activity. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.2112/jcoastres-d-18-00136.1",
+      "doi": "10.2112/jcoastres-d-18-00136.1",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0727",
+      "title": "Inter- and intra-annual trend analysis of water level and flow in the middle and lower reaches of the Ganjiang River, China",
+      "titleEn": "Inter- and intra-annual trend analysis of water level and flow in the middle and lower reaches of the Ganjiang River, China",
+      "publisher": "Hydrological Sciences Journal",
+      "authors": "Di Zhu; Yadong Mei; Yue Ben; Xinfa Xu",
+      "category": "Research",
+      "date": "2020-07-28",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2020, 7, 28]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Xiajiang and Waizhou stations, middle and lower Ganjiang River, China",
+      "rivers": [
+        "Ganjiang",
+        "Poyang Lake"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "water level decline",
+        "trend analysis",
+        "hydrology",
+        "sand mining"
+      ],
+      "summary": "The study applies a trend method called Moving Average over Shifting Horizon to flow and water level records at the Xiajiang and Waizhou stations for 1976 to 2016 on the Ganjiang River, the largest tributary of Poyang Lake. It finds a statistically significant fall in water level through the year at Waizhou and a large change in the relation between flow and level. The authors name reduced sediment load, large-scale sand mining and falling Poyang Lake levels as the main causes.",
+      "hasLocalSummary": false,
+      "limitations": "Two gauging stations; causes are identified but the abstract gives no separate share for sand mining. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1080/02626667.2020.1788716",
+      "doi": "10.1080/02626667.2020.1788716",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0728",
+      "title": "Landsat-Based Long-Term Monitoring of Total Suspended Matter Concentration Pattern Change in the Wet Season for Dongting Lake, China",
+      "titleEn": "Landsat-Based Long-Term Monitoring of Total Suspended Matter Concentration Pattern Change in the Wet Season for Dongting Lake, China",
+      "publisher": "Remote Sensing",
+      "authors": "Zhubin Zheng; Yunmei Li; Yulong Guo; Yifan Xu; Ge Liu; Chenggong Du",
+      "category": "Research",
+      "date": "2015-10-23",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2015, 10, 23]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Dongting Lake, China",
+      "rivers": [
+        "Dongting Lake"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "remote sensing",
+        "suspended matter",
+        "water quality",
+        "sand mining policy"
+      ],
+      "summary": "Using in situ data and more than three decades of Landsat images, the study builds a near-infrared algorithm to map total suspended matter in Dongting Lake, China, in the wet season from 1978 to 2013. Areas of sand mining tended to match zones of high suspended matter. The authors find that more sand mining, tied to fast economic growth, has shaped the suspended matter pattern since 2000 through sediment resuspension, and that changes may also relate to sand mining policy and to lower water levels after the Three Gorges Dam.",
+      "hasLocalSummary": false,
+      "limitations": "Wet-season images only, and links to sand mining rest on spatial and temporal association. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/rs71013975",
+      "doi": "10.3390/rs71013975",
+      "stages": [
+        "Extent",
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0729",
+      "title": "Metal speciation in sediments and bioaccumulation in edible bivalves to assess metal toxicity in a sand mining impacted tropical (Aghanashini) estuary, southern India",
+      "titleEn": "Metal speciation in sediments and bioaccumulation in edible bivalves to assess metal toxicity in a sand mining impacted tropical (Aghanashini) estuary, southern India",
+      "publisher": "Marine Pollution Bulletin",
+      "authors": "Sarang S. Deep; Maheshwar Ramakant Nasnodkar",
+      "category": "Research",
+      "date": "2023-09-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2023, 9]]",
+      "language": "English",
+      "basins": [
+        "in-western-ghats"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "Aghanashini estuary, southern India",
+      "rivers": [
+        "Aghanashini"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "heavy metals",
+        "bioaccumulation",
+        "bivalves",
+        "sediment pollution",
+        "human health"
+      ],
+      "summary": "This study examines metal speciation in sediment cores and metal levels in edible bivalves in the Aghanashini estuary of southern India, an estuary subject to extensive sand mining. Enrichment factors and geoaccumulation indices showed moderate to severe enrichment of nickel and copper and high copper pollution. Large bioavailable fractions suggested non-natural sources, and the authors argue that sand mining likely raises metal availability to fauna. Iron, manganese, zinc, copper and nickel in three bivalve species indicated toxicity to the bivalves and possibly to people.",
+      "hasLocalSummary": false,
+      "limitations": "Two sediment cores in one estuary, and the role of sand mining is inferred without a comparison site. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.marpolbul.2023.115455",
+      "doi": "10.1016/j.marpolbul.2023.115455",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract from the Semantic Scholar API, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0730",
+      "title": "Modelling the Impacts of Bathymetric Changes on Water Level in China’s Largest Freshwater Lake",
+      "titleEn": "Modelling the Impacts of Bathymetric Changes on Water Level in China’s Largest Freshwater Lake",
+      "publisher": "Water",
+      "authors": "Lingyan Qi; Jiacong Huang; Junfeng Gao; Zhen Cui",
+      "category": "Research",
+      "date": "2019-07-16",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2019, 7, 16]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lake Poyang, China",
+      "rivers": [
+        "Poyang Lake"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "water level decline",
+        "hydrodynamic modelling",
+        "bathymetric change",
+        "lake ecosystem"
+      ],
+      "summary": "Using the Environmental Fluid Dynamics Code, the study simulates how bathymetric change affects water levels and flow in Lake Poyang, China's largest freshwater lake, across three typical hydrological years. Bathymetric change lowered water levels during low-water periods, more strongly in dry and wet years than in moderate ones, with the effect concentrated in the main channel. Flow velocities also slowed. The authors attribute these shifts in level and velocity to bed changes driven by sand mining.",
+      "hasLocalSummary": false,
+      "limitations": "Scenario modelling of three years; bathymetric change is not split among its causes in the abstract. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/w11071469",
+      "doi": "10.3390/w11071469",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0731",
+      "title": "Modulation of sediment load recovery downstream of Three Gorges Dam in the Yangtze River",
+      "titleEn": "Modulation of sediment load recovery downstream of Three Gorges Dam in the Yangtze River",
+      "publisher": "Anthropocene Coasts",
+      "authors": "Chunyan Zhu; Yuning Zhang; Dirk Sebastiaan van Maren; Weiming Xie; Leicheng Guo; Xianye Wang; Qing He",
+      "category": "Research",
+      "date": "2023-01-20",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 1, 20]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Middle and lower Yangtze River, Dongting Lake and Poyang Lake, China",
+      "rivers": [
+        "Yangtze",
+        "Dongting Lake",
+        "Poyang Lake"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sediment budget",
+        "river-lake interaction",
+        "three gorges dam",
+        "sand mining"
+      ],
+      "summary": "Using field data, the study quantifies sediment gains and losses in the river-lake system of the middle and lower Yangtze below the Three Gorges Dam, focusing on Dongting and Poyang Lakes. Dongting Lake turned from net deposition to erosion in 2006 and Poyang Lake in 2000, both returning to deposition after 2017 and 2018. The authors find that sand mining drives the abrupt shifts at Poyang Lake and, with natural adjustment, matters strongly at Dongting Lake, while riverbed erosion remains the main sediment source.",
+      "hasLocalSummary": false,
+      "limitations": "Data-based sediment budget at basin scale; the abstract gives no separate volume for sand mining. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1007/s44218-022-00015-1",
+      "doi": "10.1007/s44218-022-00015-1",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0732",
+      "title": "Monitoring total suspended solids concentration in Poyang Lake via machine learning and Landsat images",
+      "titleEn": "Monitoring total suspended solids concentration in Poyang Lake via machine learning and Landsat images",
+      "publisher": "Journal of Hydrology: Regional Studies",
+      "authors": "Jiaxin Chen; Jue Huang; Xiang Zhang; Junjie Chen; Xiaoling Chen",
+      "category": "Research",
+      "date": "2023-10-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2023, 10]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Poyang Lake, Jiangxi Province, China",
+      "rivers": [
+        "Poyang Lake"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "remote sensing",
+        "machine learning",
+        "suspended solids",
+        "water quality",
+        "sand mining"
+      ],
+      "summary": "The study compares empirical, semi-analytical and machine learning models for retrieving total suspended solids in Poyang Lake, China, and applies the best, a back propagation neural network, to Landsat images from 1988 to 2022. Suspended solids rose over the period and were higher in the dry season. Before 2001, concentrations tracked precipitation and wind speed; afterwards the authors identify sand mining (r = 0.66) as the main driver of year-to-year changes.",
+      "hasLocalSummary": false,
+      "limitations": "The role of sand mining rests on correlation with suspended solids. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.ejrh.2023.101499",
+      "doi": "10.1016/j.ejrh.2023.101499",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0733",
+      "title": "Morphological adjustments of the Yamuna River in the Himalayan foothills in response to natural and anthropogenic stresses",
+      "titleEn": "Morphological adjustments of the Yamuna River in the Himalayan foothills in response to natural and anthropogenic stresses",
+      "publisher": "Hydrological Processes",
+      "authors": "Anshul Yadav; Richard J. Boothroyd; Gregory H. Sambrook Smith; Sumit Sen",
+      "category": "Research",
+      "date": "2023-07-04",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 7, 4]]",
+      "language": "English",
+      "basins": [
+        "gbm"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "46 km reach from Dakpathar Barrage to Hathni Kund Barrage, Himalayan foothills, India",
+      "rivers": [
+        "Yamuna"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "channel narrowing",
+        "remote sensing",
+        "flow regulation",
+        "sand mining",
+        "google earth engine"
+      ],
+      "summary": "Using Landsat imagery from 1989 to 2021 in Google Earth Engine and declassified CORONA images, the study measures channel change along a 46 km Himalayan foothill reach of the Yamuna River between Dakpathar and Hathni Kund barrages. The active channel narrowed sharply after 2013, by 67% in mean width, coinciding with the Lakhwar-Vyasi Dam, and imagery showed a substantial rise in sand mining after 2015. The authors argue that flow regulation and more mining together have altered river form.",
+      "hasLocalSummary": false,
+      "limitations": "Image-based study of one reach that cannot separate the effects of the dam and of mining. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1002/hyp.14934",
+      "doi": "10.1002/hyp.14934",
+      "stages": [
+        "Extent",
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0734",
+      "title": "Morphological change and its response to human activities in the estuary of Minjiang River, China, since last early century",
+      "titleEn": "Morphological change and its response to human activities in the estuary of Minjiang River, China, since last early century",
+      "publisher": "Earth Surface Processes and Landforms",
+      "authors": "Huiquan Lu; Chengtao Wang; Feng Cai; Chengqiang Wu; Jingjing Bao; Yongling Zheng; Chao Cao",
+      "category": "Research",
+      "date": "2023-04-25",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 4, 25]]",
+      "language": "English",
+      "basins": [
+        "cn-southeast"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Minjiang River estuary and subaqueous delta, China",
+      "rivers": [
+        "Minjiang"
+      ],
+      "siteType": "delta",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "delta morphology",
+        "subaqueous delta",
+        "land reclamation",
+        "reservoirs",
+        "sand mining"
+      ],
+      "summary": "The study reconstructs how the underwater delta of the Minjiang River in China developed from 1910 to 2010 using bathymetric and river discharge data, looking at reservoirs, training walls, land reclamation and sand mining. Shoals grew slightly overall but alternated between erosion and deposition in step with sediment supply and human activity. The northern delta responded mostly to falling sediment load and the southern part to reclamation, and the delta adjusted to lower sediment input in under 10 years.",
+      "hasLocalSummary": false,
+      "limitations": "Historical chart analysis in which sand mining is one of several combined human pressures. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1002/esp.5595",
+      "doi": "10.1002/esp.5595",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0735",
+      "title": "Morphological change of the mouth bar in relation to natural and anthropogenic interferences",
+      "titleEn": "Morphological change of the mouth bar in relation to natural and anthropogenic interferences",
+      "publisher": "Continental Shelf Research",
+      "authors": "Yong He; Yao Wu; Chen Lu; Menwu Wu; Ying Chen; Yugui Yang",
+      "category": "Research",
+      "date": "2019-03-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2019, 3]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Modaomen Estuary, Pearl River Delta, China",
+      "rivers": [
+        "Pearl River"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "mouth bar",
+        "estuarine morphology",
+        "sand excavation",
+        "land reclamation"
+      ],
+      "summary": "Based on seven maritime charts from the 1960s to 2016, the study traces the mouth bar and its two side channels in the Modaomen Estuary, a river-dominated outlet of the Pearl River Delta. This bar was near equilibrium before 1990 but eroded afterwards, and the part above the -4 m isobath almost vanished. Empirical orthogonal function analysis linked falling river sediment supply to only 13.4% of the change, so the authors conclude that land reclamation at scale and heavy sand excavation are the main causes.",
+      "hasLocalSummary": false,
+      "limitations": "Seven charts only, and human causes are inferred from what sediment supply does not explain. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.csr.2019.01.015",
+      "doi": "10.1016/j.csr.2019.01.015",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract from the Semantic Scholar API, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0736",
+      "title": "Morphological Evolution of the Lingding Channel in the Pearl River Estuary over the Last Decades",
+      "titleEn": "Morphological Evolution of the Lingding Channel in the Pearl River Estuary over the Last Decades",
+      "publisher": "Journal of Coastal Research",
+      "authors": "Zhiyuan Han; Hualiang Xie; Huaiyuan Li; Wendan Li; Xianhua Wen; Mingxiao Xie",
+      "category": "Research",
+      "date": "2020-09-09",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2020, 9, 9]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Fanshi Shoal and Lingding Channel, Lingding Bay, Pearl River Estuary, China",
+      "rivers": [
+        "Pearl River"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sand dredging",
+        "navigation channel",
+        "estuarine morphology",
+        "turbidity"
+      ],
+      "summary": "Drawing on bed surveys and satellite images for 1965 to 2016, the study examines how the Lingding Channel, the main channel of Lingding Bay at the Pearl River mouth, has changed. Reclamation and river sediment extended the West Shoal eastward and narrowed the channel, while regulation works deepened it. Over the last 10 years, extensive sand dredging at Fanshi Shoal created many big, deep, irregular holes near the channel. The authors warn that this may affect channel stability and that dredging plumes could raise siltation.",
+      "hasLocalSummary": false,
+      "limitations": "Descriptive morphological study; effects on siltation are suggested, not measured. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.2112/jcoastres-d-19-00187.1",
+      "doi": "10.2112/jcoastres-d-19-00187.1",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0737",
+      "title": "Navigational safety at risk: The impact of sand Mining in a key waterway in China",
+      "titleEn": "Navigational safety at risk: The impact of sand Mining in a key waterway in China",
+      "publisher": "River Research and Applications",
+      "authors": "Ming Zhang",
+      "category": "Research",
+      "date": "2023-05-16",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 5, 16]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Xiangshuikan reach, Caowei River, Dongting Lake area, China",
+      "rivers": [
+        "Caowei River"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "illegal mining",
+        "riverbed incision",
+        "headcuts",
+        "navigation safety"
+      ],
+      "summary": "The study looks at why navigation worsened after 2016 in the Xiangshuikan reach of the Caowei River, part of China's planned high-grade waterway network in the Dongting Lake area, using topographic, hydrological and flow surveys. The river has been scoured since 2006, and the authors attribute deep bed cutting, up to 15.47 m, to illegal sand mining that removed fine sand beneath a clay layer and left two very large headcuts. Steep water surface gradients and fast, disordered flow near the upstream headcut made upstream travel harder.",
+      "hasLocalSummary": false,
+      "limitations": "Single reach, and illegal sand mining is named as the likely, not proven, cause. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1002/rra.4156",
+      "doi": "10.1002/rra.4156",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Socio-economic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0738",
+      "title": "Not biting the dust: using a tripartite model of organized crime to examine India’s Sand Mafia",
+      "titleEn": "Not biting the dust: using a tripartite model of organized crime to examine India’s Sand Mafia",
+      "publisher": "International Journal of Comparative and Applied Criminal Justice",
+      "authors": "Aunshul Rege",
+      "category": "Research",
+      "date": "2015-08-28",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2015, 8, 28]]",
+      "language": "English",
+      "basins": [
+        "in-other"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "India",
+      "rivers": [],
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "illegal mining",
+        "organized crime",
+        "sand mafia",
+        "enforcement",
+        "governance"
+      ],
+      "summary": "This paper builds a three-part model of organized crime and applies it to India's sand mafia, which mines sand illegally for building and is said to earn about USD 17 million a month. Through a review of 75 media and environmental documents from 2010 to 2015, it finds the groups are fragmented with shifting membership and rely on violence, political ties and the ability to regenerate. Weak manpower and enforcement, fast development and little acceptance of sand alternatives worsen the problem; the authors discuss stricter rules, an independent regulator and local empowerment.",
+      "hasLocalSummary": false,
+      "limitations": "Based on media and environmental documents rather than field data. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1080/01924036.2015.1082486",
+      "doi": "10.1080/01924036.2015.1082486",
+      "stages": [
+        "Drivers",
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0739",
+      "title": "Numerical Study of Remote Sensed Dredging Impacts on the Suspended Sediment Transport in China’s Largest Freshwater Lake",
+      "titleEn": "Numerical Study of Remote Sensed Dredging Impacts on the Suspended Sediment Transport in China’s Largest Freshwater Lake",
+      "publisher": "Water",
+      "authors": "Jianzhong Lu; Haijun Li; Xiaoling Chen; Dong Liang",
+      "category": "Research",
+      "date": "2019-11-21",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2019, 11, 21]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Northern Poyang Lake, China",
+      "rivers": [
+        "Poyang Lake"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sand dredging",
+        "suspended sediment",
+        "hydrodynamic modelling",
+        "remote sensing",
+        "turbidity"
+      ],
+      "summary": "The study builds a hydrodynamic model linked to a two-dimensional sediment transport model for Poyang Lake, China, with sand dredging sites taken from satellite images as point sources. After calibration and validation against hydrological data and remote sensing, it simulates several dredging intensities. Results show that dredging most affected the north of the lake and the waterway, about 730 km2 in total, and was a main cause of high turbidity there, with a spatial pattern that matched remote sensing.",
+      "hasLocalSummary": false,
+      "limitations": "Model-based, with dredging represented as point sources detected from images. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/w11122449",
+      "doi": "10.3390/w11122449",
+      "stages": [
+        "Extent",
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0740",
+      "title": "Peak Water Level Response to Channel Deepening Depends on Interaction Between Tides and the River Flow",
+      "titleEn": "Peak Water Level Response to Channel Deepening Depends on Interaction Between Tides and the River Flow",
+      "publisher": "Journal of Geophysical Research: Oceans",
+      "authors": "Shiyu Bao; Wei Zhang; Jie Qin; Jinhai Zheng; Hui Lv; Xi Feng; Yanwen Xu; A. J. F. Hoitink",
+      "category": "Research",
+      "date": "2022-04-05",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2022, 4, 5]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Pearl River Delta, China",
+      "rivers": [
+        "Pearl River"
+      ],
+      "siteType": "delta",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "channel deepening",
+        "peak water levels",
+        "flood risk",
+        "tidal dynamics",
+        "sand mining"
+      ],
+      "summary": "Using hydrological data from before and after sand mining and a hydrodynamic model, the study examines how channel deepening by sand mining has changed peak water levels across the Pearl River Delta. It identifies three regions: in river-dominated areas peak levels fell, lowering flood risk; in a transition area mining raised peak levels; and in the tide-dominated coast changes followed sea level rise and reclamation. A linear regression of subtidal water levels helps separate the effects of bed lowering, tides interacting with river flow, tidal amplification and rising sea level.",
+      "hasLocalSummary": false,
+      "limitations": "Relies on modelling and regression for one delta. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1029/2021jc017625",
+      "doi": "10.1029/2021jc017625",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0741",
+      "title": "Price Investigation of Sand and Gravel from River Dredging as a Form of Public Works",
+      "titleEn": "Price Investigation of Sand and Gravel from River Dredging as a Form of Public Works",
+      "publisher": "2013 Fifth International Conference on Measuring Technology and Mechatronics Automation",
+      "authors": "Chao-Chung Cheng; Hui-Mi Hsu; Yu-Hsing Lin",
+      "category": "Research",
+      "date": "2013-01-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2013, 1]]",
+      "language": "English",
+      "basins": [
+        "tw-rivers"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "location": "Taiwan",
+      "rivers": [],
+      "siteType": "river",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "aggregate prices",
+        "river dredging",
+        "public works",
+        "construction demand",
+        "market analysis"
+      ],
+      "summary": "This conference paper investigates the sand and gravel market in Taiwan, where river dredging run as public works supplies aggregate for construction while restoring riverbeds. It notes that local limits on sand mining, aimed at environmental protection and curbing illegal mining, and a 2007 ban by mainland China on selling sand and gravel to Taiwan pushed up prices. The authors analyse profits along the chain from public works agencies to aggregate plants and concrete batching plants and propose prices that match market demand.",
+      "hasLocalSummary": false,
+      "limitations": "Market and profit analysis; the abstract gives no data sources or volumes. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1109/icmtma.2013.206",
+      "doi": "10.1109/icmtma.2013.206",
+      "stages": [
+        "Drivers",
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0742",
+      "title": "Redistribution of the Suspended Sediment at the Apex Bifurcation in the Pearl River Network, South China",
+      "titleEn": "Redistribution of the Suspended Sediment at the Apex Bifurcation in the Pearl River Network, South China",
+      "publisher": "Journal of Coastal Research",
+      "authors": "Wei Zhang; Jing Du; Jinhai Zheng; Xiaoyan Wei; Yuliang Zhu",
+      "category": "Research",
+      "date": "2014-01-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2014, 1]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Apex bifurcation of the Pearl River Delta, South China",
+      "rivers": [
+        "Pearl River",
+        "West River",
+        "North River"
+      ],
+      "siteType": "delta",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "riverbed incision",
+        "sediment redistribution",
+        "delta bifurcation",
+        "dams",
+        "wavelet analysis"
+      ],
+      "summary": "The study examines how water and suspended sediment divide where the Pearl River network first branches in southern China, using long-term gauge records and wavelet analysis from 1959 to 2005. It finds that since the 1990s a larger share of water and sediment has flowed toward the North River branch. The authors attribute this shift mainly to riverbed lowering caused by heavy sand mining in the lower river, together with reduced sediment supply from upstream dams, and estimate the loss of load to the West River network between 1992 and 2005.",
+      "hasLocalSummary": false,
+      "limitations": "The role of sand mining is inferred from gauge records and spectral analysis rather than measured mining volumes. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.2112/jcoastres-d-13-00002.1",
+      "doi": "10.2112/jcoastres-d-13-00002.1",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0743",
+      "title": "Remote Monitoring of PSD Slope Under the Influence of Sand Dredging Activities in Lake Hongze Based on Landsat-8/OLI Data and VIIRS/DNB Night-Time Light Composite Data",
+      "titleEn": "Remote Monitoring of PSD Slope Under the Influence of Sand Dredging Activities in Lake Hongze Based on Landsat-8/OLI Data and VIIRS/DNB Night-Time Light Composite Data",
+      "publisher": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "authors": "Shaohua Lei; Jie Xu; Yunmei Li; Chenggong Du; Meng Mu; Shuai Zeng; Song Miao; Shun Bi; Qiao Wang; Heng Lyu",
+      "category": "Research",
+      "date": "2019-11-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2019, 11]]",
+      "language": "English",
+      "basins": [
+        "huai"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lake Hongze, Jiangsu, China",
+      "rivers": [
+        "Lake Hongze"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sand dredging",
+        "remote sensing",
+        "night-time light",
+        "suspended particles",
+        "water quality"
+      ],
+      "summary": "The study uses satellite data to track sand dredging and its effect on suspended particles in Lake Hongze, China. Night-time light imagery from VIIRS was used to count working dredgers, and Landsat-8 OLI band ratios were used to estimate the particle size distribution (PSD) slope. The authors report that the red-to-green reflectance ratio retrieved the PSD slope reliably, and that the slope rises by 0.21 for every 100 working sand dredgers in the affected area.",
+      "hasLocalSummary": false,
+      "limitations": "The abstract is short and gives little detail on field validation or the period covered. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1109/jstars.2019.2915532",
+      "doi": "10.1109/jstars.2019.2915532",
+      "stages": [
+        "Extent",
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0744",
+      "title": "Research on Suspended Sediment Characteristics of Lingding Bay based on GF-1 Remote Sensing Images",
+      "titleEn": "Research on Suspended Sediment Characteristics of Lingding Bay based on GF-1 Remote Sensing Images",
+      "publisher": "2021 13th International Conference on Measuring Technology and Mechatronics Automation (ICMTMA)",
+      "authors": "LI Huai-yuan; HAN Zhi-yuan",
+      "category": "Research",
+      "date": "2021-01-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2021, 1]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lingding Bay, Pearl River Estuary, China",
+      "rivers": [
+        "Pearl River"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sand dredging",
+        "suspended sediment",
+        "remote sensing",
+        "turbidity",
+        "channel siltation"
+      ],
+      "summary": "The study builds a formula for estimating suspended sediment concentration in Lingding Bay, in the Pearl River Estuary, from GF-1 satellite images and field measurements. It maps surface concentration patterns and transport and then considers the effect of turbid plumes from sand dredging. The authors find that large-scale dredging has clearly raised sediment concentrations over the middle shoal, and that the turbid water can be carried by tides into the Lingding and Tonggu navigation channels, where it may add to siltation.",
+      "hasLocalSummary": false,
+      "limitations": "Dredging effects are discussed from satellite-derived concentration maps; the abstract does not give dates or quantify dredging. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1109/icmtma52658.2021.00073",
+      "doi": "10.1109/icmtma52658.2021.00073",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0745",
+      "title": "Response of Fish Assemblages to Habitat Changes and Fishing Activity in a Tributary of the Jinsha River in Southwest China",
+      "titleEn": "Response of Fish Assemblages to Habitat Changes and Fishing Activity in a Tributary of the Jinsha River in Southwest China",
+      "publisher": "North American Journal of Fisheries Management",
+      "authors": "Zhi Yang; Qiguang Zhu; Yao Jin; Huiyuan Tang; Hong Liu; Chengyan Wan; Xiaojuan Chen",
+      "category": "Research",
+      "date": "2020-08-02",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2020, 8, 2]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Heishui River, tributary of the Jinsha River, southwest China",
+      "rivers": [
+        "Heishui River",
+        "Jinsha River"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "fish assemblages",
+        "instream mining",
+        "reservoir impoundment",
+        "overfishing",
+        "habitat"
+      ],
+      "summary": "The study analyses fish survey and environmental data collected over 10 years in the Heishui River, a free-flowing tributary of the Jinsha River (upper Yangtze) in southwest China. Using multivariate models, it weighs instream gravel and sand mining, downstream reservoir impoundment, fishing, flow and climate as drivers of fish assemblage change. The authors find that instream gravel and sand mining was the strongest factor, explaining 34.12% of the variation, and call for tighter control of mining in the tributary.",
+      "hasLocalSummary": false,
+      "limitations": "Effects of mining are inferred statistically from co-varying factors in one tributary, not from controlled comparison. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1002/nafm.10473",
+      "doi": "10.1002/nafm.10473",
+      "stages": [
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0746",
+      "title": "River adjustments in response to human activities: A case study of the lower Beijiang River, China",
+      "titleEn": "River adjustments in response to human activities: A case study of the lower Beijiang River, China",
+      "publisher": "Earth Surface Processes and Landforms",
+      "authors": "Can Ding; Dong Huang; Haibin Li; Xinchi Chen",
+      "category": "Research",
+      "date": "2023-12-14",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 12, 14]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Lower Beijiang River to the Sixianjiao confluence, Pearl River Delta, China",
+      "rivers": [
+        "Beijiang",
+        "Xijiang",
+        "Pearl River"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "riverbed incision",
+        "flow diversion",
+        "hydrodynamic modelling",
+        "mining controls",
+        "dams"
+      ],
+      "summary": "The study traces hydrological and channel changes in the lower Beijiang River, a major tributary of the Pearl River, using a hydrodynamic model and bed survey data. It finds that upstream dams and in-channel sand mining caused deep riverbed incision, with about 239.8 million m3 of bed degradation between 1999 and 2012. After mining was strictly controlled, degradation slowed in 2012–2020 and some sections gained sediment. The authors report that incision altered stage-discharge relations and raised the share of flow diverted into the Beijiang at Sixianjiao.",
+      "hasLocalSummary": false,
+      "limitations": "Mining and dam effects are not separated in the stated incision volume, and part of the analysis is model-based. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1002/esp.5717",
+      "doi": "10.1002/esp.5717",
+      "stages": [
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0747",
+      "title": "Sand and Gravel Mining in the Upstream of the Yangtze River and Its Effects on the Three Gorges Reservoir",
+      "titleEn": "Sand and Gravel Mining in the Upstream of the Yangtze River and Its Effects on the Three Gorges Reservoir",
+      "publisher": "World Environmental and Water Resources Congress 2015",
+      "authors": "Jing Lu; Chun-jing Liu; Jian-Zhao Guan; Lei Liu; Hui-fang Liu",
+      "category": "Research",
+      "date": "2015-05-14",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2015, 5, 14]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Upper Yangtze River above the Three Gorges Reservoir, China",
+      "rivers": [
+        "Yangtze"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "construction aggregates",
+        "reservoir sedimentation",
+        "waterway stability",
+        "river management"
+      ],
+      "summary": "This paper looks at sand and gravel mining in the upper Yangtze River, where channel sediment has long supplied construction along the river. It sets out to describe the characteristics of this mining after the Three Gorges Project began operating, and its effects on the reservoir. The authors present this as a reference for keeping the waterway stable and for managing the Three Gorges reservoir as a whole.",
+      "hasLocalSummary": false,
+      "limitations": "The abstract states aims only and reports no methods, data or results. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1061/9780784479162.178",
+      "doi": "10.1061/9780784479162.178",
+      "stages": [
+        "Extent",
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0748",
+      "title": "Sand Mining Detection - Using IOT",
+      "titleEn": "Sand Mining Detection - Using IOT",
+      "publisher": "2020 7th International Conference on Smart Structures and Systems (ICSSS)",
+      "authors": "R. Ramya; M. Nivetha kumari",
+      "category": "Research",
+      "date": "2020-07-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2020, 7]]",
+      "language": "English",
+      "basins": [
+        "in-other"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "India",
+      "rivers": [],
+      "siteType": "mixed",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "illegal mining",
+        "internet of things",
+        "monitoring",
+        "enforcement",
+        "sand mafia"
+      ],
+      "summary": "This paper addresses illegal sand mining in India, which it describes as widespread along river banks and coastal areas and linked to so-called sand mafias. The authors propose an internet-of-things system that detects mining activity in rivers and on land and sends a text message alert giving the location to nearby police, government offices and senior officials. The work presents a design idea for enforcement support.",
+      "hasLocalSummary": false,
+      "limitations": "It is a design proposal; the abstract reports no testing or field deployment. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1109/icsss49621.2020.9202088",
+      "doi": "10.1109/icsss49621.2020.9202088",
+      "stages": [
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0749",
+      "title": "Sand Mining Monitoring andAnalysis of the Yangtze River Based on Multi-Beam Bathymetry",
+      "titleEn": "Sand Mining Monitoring and Analysis of the Yangtze River Based on Multi-Beam Bathymetry",
+      "publisher": "Advanced Materials Research",
+      "authors": "Xian Quan Han; Cheng Xing; Yong Tan",
+      "category": "Research",
+      "date": "2013-09-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2013, 9]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Sand mining reach in the Yangtze River basin, China",
+      "rivers": [
+        "Yangtze"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "multi-beam bathymetry",
+        "mining monitoring",
+        "volume measurement",
+        "survey methods"
+      ],
+      "summary": "The paper explains how multi-beam bathymetry works and how it can be used to monitor river sand and gravel resources, including the survey techniques and data processing steps. A case study at a sand mining reach in the Yangtze River basin is used to show that the method can measure mining quantitatively and reliably.",
+      "hasLocalSummary": false,
+      "limitations": "A single case study is described, and the abstract gives no figures on accuracy or volumes. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.4028/www.scientific.net/amr.779-780.1441",
+      "doi": "10.4028/www.scientific.net/amr.779-780.1441",
+      "stages": [
+        "Extent",
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0750",
+      "title": "Seasonal changes in the local distribution of Yangtze finless porpoises related to fish presence",
+      "titleEn": "Seasonal changes in the local distribution of Yangtze finless porpoises related to fish presence",
+      "publisher": "Marine Mammal Science",
+      "authors": "Satoko Kimura; Tomonari Akamatsu; Songhai Li; Lijun Dong; Kexiong Wang; Ding Wang; Nobuaki Arai",
+      "category": "Research",
+      "date": "2011-07-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2011, 7]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Confluence of the Yangtze River and Poyang Lake, China",
+      "rivers": [
+        "Yangtze",
+        "Poyang Lake"
+      ],
+      "siteType": "river",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "finless porpoise",
+        "sand dredging ban",
+        "passive acoustics",
+        "cetacean conservation"
+      ],
+      "summary": "Using passive acoustic surveys between May 2007 and August 2010 close to where Poyang Lake joins the Yangtze, the study looks at what shapes the seasonal distribution of the endangered Yangtze finless porpoise. Factors tested were fish presence, sand dredging, shipping and bridges. The authors find porpoises were detected more where fish were present, while detections did not differ between the dredging period and the dredging ban in 2008, and ship traffic and bridges showed no clear effect.",
+      "hasLocalSummary": false,
+      "limitations": "Dredging is one of several factors, compared over a single ban year at one site. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1111/j.1748-7692.2011.00490.x",
+      "doi": "10.1111/j.1748-7692.2011.00490.x",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Ecological"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0751",
+      "title": "Towards a solid-fluid territory: Sand dredging, volumetric practices, and earthly elements",
+      "titleEn": "Towards a solid-fluid territory: Sand dredging, volumetric practices, and earthly elements",
+      "publisher": "Political Geography",
+      "authors": "Chi-Mao Wang",
+      "category": "Research",
+      "date": "2023-10-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2023, 10]]",
+      "language": "English",
+      "basins": [
+        "tw-rivers"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "location": "Taiwan Strait",
+      "rivers": [],
+      "siteType": "seabed",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "sand dredging",
+        "ocean governance",
+        "territory",
+        "geopolitics",
+        "marine sand"
+      ],
+      "summary": "This conceptual paper uses the dispute over sand dredging in the Taiwan Strait to rethink ideas of ocean territory and governance. It notes that Taiwan has expelled dredgers and sand carriers since 2020 but has not stopped sand loss. The author proposes treating the sea as a solid-fluid territory shaped by geological processes, resources and volumetric practices, and argues that state security practices complicate how these shifting materials are managed and how boundaries are drawn.",
+      "hasLocalSummary": false,
+      "limitations": "It is a theoretical argument illustrated by one controversy, without reported empirical data in the abstract. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.polgeo.2023.102965",
+      "doi": "10.1016/j.polgeo.2023.102965",
+      "stages": [
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0752",
+      "title": "Study of the Long-Term Morphological Evolution of the Modaomen Channel in the Pearl River Delta, China",
+      "titleEn": "Study of the Long-Term Morphological Evolution of the Modaomen Channel in the Pearl River Delta, China",
+      "publisher": "Water",
+      "authors": "Zhiyuan Han; Huaiyuan Li; Hualiang Xie; Shuhua Zuo; Ting Xu",
+      "category": "Research",
+      "date": "2022-04-20",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2022, 4, 20]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Modaomen Channel, Pearl River Delta, China",
+      "rivers": [
+        "Modaomen Channel",
+        "Pearl River"
+      ],
+      "siteType": "delta",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "channel deepening",
+        "morphological evolution",
+        "saltwater intrusion",
+        "tidal dynamics",
+        "channel regulation"
+      ],
+      "summary": "The study examines how the Modaomen Channel of the Pearl River Delta changed from 1962 to 2017. It finds that before 1977 the channel evolved mainly through natural processes with slow siltation, but afterwards human activity such as sand mining and channel regulation made it deepen sharply and become wider and deeper. The authors note that deepening helped flood discharge and shipping but strengthened tidal dynamics and saltwater intrusion.",
+      "hasLocalSummary": false,
+      "limitations": "Sand mining and channel regulation are treated together, so their separate effects are not shown in the abstract. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/w14091331",
+      "doi": "10.3390/w14091331",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0753",
+      "title": "Technologies of a humble natural resource: The sand mining industry and marginal value in Bombay/Mumbai, 1920-2020",
+      "titleEn": "Technologies of a humble natural resource: The sand mining industry and marginal value in Bombay/Mumbai, 1920-2020",
+      "publisher": "History and Technology",
+      "authors": "Rachel Sturman",
+      "category": "Research",
+      "date": "2023-10-02",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2023, 10, 2]]",
+      "language": "English",
+      "basins": [
+        "in-other"
+      ],
+      "countries": [
+        "India"
+      ],
+      "location": "Bombay/Mumbai city region, Maharashtra, India",
+      "rivers": [],
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "construction demand",
+        "sand mafia",
+        "urbanisation",
+        "labour",
+        "informal economy"
+      ],
+      "summary": "Drawing on archival and ethnographic research, this article traces sand mining for construction in the Bombay/Mumbai city region from the early twentieth century, when reinforced cement concrete created demand for sand. It argues that, despite growth of cities and infrastructure, the industry has stayed small-scale, uses small technologies and is controlled by regional powerholders working at the legal margins. The author finds that it draws value from devalued labour and from delegitimised or tactical ways of operating.",
+      "hasLocalSummary": false,
+      "limitations": "A qualitative historical case of one city region; the abstract does not name extraction sites or give volumes. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1080/07341512.2023.2298526",
+      "doi": "10.1080/07341512.2023.2298526",
+      "stages": [
+        "Drivers",
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0754",
+      "title": "Study on the Morphological Evolution of the Oujiang Estuary, China, in the 21st Century",
+      "titleEn": "Study on the Morphological Evolution of the Oujiang Estuary, China, in the 21st Century",
+      "publisher": "Journal of Marine Science and Engineering",
+      "authors": "Bohu Zhang; Zhiyong Zhang; Fuyuan Chen; Kun He",
+      "category": "Research",
+      "date": "2023-02-08",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2023, 2, 8]]",
+      "language": "English",
+      "basins": [
+        "cn-southeast"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Oujiang Estuary, Wenzhou, Zhejiang, China",
+      "rivers": [
+        "Oujiang"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "riverbed incision",
+        "estuary morphology",
+        "tidal range",
+        "reclamation",
+        "flood discharge"
+      ],
+      "summary": "Using topographic surveys from 2002 to 2019, the study analyses how the Oujiang Estuary in China changed under natural forces and human activity. It reports net erosion of 163.44 million m3 and falling bed levels in all three sections of the estuary. The authors identify sand mining as the direct cause of riverbed lowering, which increased tidal power and further scouring, and they also link reclamation such as the Wenzhou shoal project to faster local currents.",
+      "hasLocalSummary": false,
+      "limitations": "Based on four survey years; the abstract gives no mining volumes to tie the erosion directly to extraction. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3390/jmse11020378",
+      "doi": "10.3390/jmse11020378",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0755",
+      "title": "Spatiotemporal relationships of threatened cetaceans and anthropogenic threats in the lower Yangtze system",
+      "titleEn": "Spatiotemporal relationships of threatened cetaceans and anthropogenic threats in the lower Yangtze system",
+      "publisher": "Frontiers in Conservation Science",
+      "authors": "Lisa M. W. Mogensen; Zhigang Mei; Yujiang Hao; Michael A. Hudson; Ding Wang; Samuel T. Turvey",
+      "category": "Research",
+      "date": "2022-11-02",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[2022, 11, 2]]",
+      "language": "English",
+      "basins": [
+        "yangtze"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Poyang Lake and adjoining Yangtze mainstem, China",
+      "rivers": [
+        "Poyang Lake",
+        "Yangtze"
+      ],
+      "siteType": "lake",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "finless porpoise",
+        "sand-mining disturbance",
+        "bycatch",
+        "protected areas",
+        "interview survey"
+      ],
+      "summary": "The study combines boat surveys of Yangtze finless porpoises, fishing and sand-mining with interviews in fishing communities across Poyang Lake and the nearby Yangtze mainstem. It finds that threats were common inside reserves, with more fishing and sand-mining seen seasonally in reserves than outside. Porpoises were found nearer to fishing during summer, and farther from sand-mining during winter, than expected, which the authors read as possible entanglement and disturbance risks.",
+      "hasLocalSummary": false,
+      "limitations": "Spatial associations indicate possible risk but do not demonstrate direct harm from sand-mining. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3389/fcosc.2022.929959",
+      "doi": "10.3389/fcosc.2022.929959",
+      "stages": [
+        "Extent",
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Ecological",
+        "Socio-economic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
+    },
+    {
+      "id": "LIT-0756",
+      "title": "The characteristics and causes of increasingly severe saltwater intrusion in Pearl River Estuary",
+      "titleEn": "The characteristics and causes of increasingly severe saltwater intrusion in Pearl River Estuary",
+      "publisher": "Estuarine, Coastal and Shelf Science",
+      "authors": "Bingjun Liu; Sihan Peng; Yeying Liao; Hailong Wang",
+      "category": "Research",
+      "date": "2019-05-01",
+      "dateKind": "Published",
+      "datePrecision": "month",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2019, 5]]",
+      "language": "English",
+      "basins": [
+        "pearl"
+      ],
+      "countries": [
+        "China"
+      ],
+      "location": "Pearl River Estuary, China",
+      "rivers": [
+        "Pearl River"
+      ],
+      "siteType": "estuary",
+      "materials": [
+        "Sand"
+      ],
+      "topics": [
+        "saltwater intrusion",
+        "sand dredging",
+        "tidal dynamics",
+        "water supply"
+      ],
+      "summary": "Drawing on long-term records of channel bathymetry, hydrology and weather, the study investigates worsening saltwater intrusion in the Pearl River Estuary, China. It reports higher salinity, longer and earlier periods above the national standard, longer intrusion distance and stronger stratification. The authors attribute this to uneven sand dredging, together with rising tides and shifting wind directions, finding that uneven dredging reduced the river's ability to dilute and flush out saltwater.",
+      "hasLocalSummary": false,
+      "limitations": "The abstract does not give the period or quantify how much of the change is due to dredging. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1016/j.ecss.2019.02.041",
+      "doi": "10.1016/j.ecss.2019.02.041",
+      "stages": [
+        "Impacts"
+      ],
+      "domains": [
+        "Hydrogeomorphic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Literature lists of sand extraction studies to 2024"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found through a published list of sand extraction studies to 2024 (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract from the Semantic Scholar API, with every figure checked against it.",
+      "collectedAt": "2026-12-18"
     }
   ],
   "runs": [
@@ -36743,6 +39291,11 @@
       "date": "2026-12-17",
       "records": 686,
       "added": 1
+    },
+    {
+      "date": "2026-12-18",
+      "records": 735,
+      "added": 49
     }
   ]
 }
