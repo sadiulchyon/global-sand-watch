@@ -4,7 +4,9 @@ import {showPapers} from './papers.js';
 import {FILTER_KEYS, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
-let homeAtlas;
+// The feed can be disabled separately, leaving Option A and its original sidebar intact.
+const feedEnabled = document.documentElement.dataset.evidenceFeed === 'on';
+let homeAtlas, createFeed;
 let countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT, yearOf;
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
 
@@ -442,7 +444,7 @@ function coveragePanel(records, filters, regionView) {
     <p class="coverage-total">${fmt(records.length)} <span>${records.length === 1 ? 'record' : 'records'}</span></p>
     ${(country && !showRanks) || isPoint ? '' : `<p class="coverage-scope">${scope}</p>`}
   </div>
-  ${homeAtlas?.matchingRecords(records, showRanks ? (country ? 'Basins' : 'Countries') : 'Evidence types') || ''}
+  ${createFeed ? '' : homeAtlas?.matchingRecords(records, showRanks ? (country ? 'Basins' : 'Countries') : 'Evidence types') || ''}
   ${showRanks ? `<div class="coverage-breakdown" tabindex="-1">
     <h3>${country ? 'Basins & regions' : 'Countries'} by record count</h3>
     <ol>${rows.join('')}</ol>
@@ -700,6 +702,7 @@ function archivePage(params) {
     }
     update();
   };
+  const feed = createFeed?.($('.archive', view), state, () => ({current, f, mview, mbox}));
   const drawMap = () => {
     const press = showPlaces() && f.layer !== RESEARCH, studies = showStudies() && f.layer !== WATCHED, places = press || studies;
     const sel = f.site === 'none' && f.country ? {kind: 'noplace', id: f.country} :
@@ -762,6 +765,7 @@ function archivePage(params) {
       'Select a country to explore its basins and mapped locations. Shading reflects reporting and research coverage.');
     drawTimeline(f.country ? matches.filter(r => r.countries.includes(f.country)) : matches);
     showTime(false);
+    feed?.schedule();
   };
   const update = () => {
     shown = PAGE;
@@ -772,6 +776,7 @@ function archivePage(params) {
     const coverage = $('.coverage', view);
     coverage.innerHTML = coveragePanel(current, f, mview);
     coverage.scrollTop = 0;
+    feed?.reset();
     address();
   };
 
@@ -858,7 +863,7 @@ function archivePage(params) {
   }
   $('.coverage', view).addEventListener('click', event => {
     const button = event.target.closest('button');
-    if (!button || button.dataset.gid) return;
+    if (!button || button.dataset.gid || button.hasAttribute("data-feed")) return;
     if (button.matches('.show-breakdown')) {
       const panel = button.closest('.coverage');
       const breakdown = panel.querySelector('.coverage-breakdown');
@@ -926,6 +931,7 @@ function archivePage(params) {
     clearTimeout(timer);
     pause();
     resize.disconnect();
+    feed?.dispose();
   };
 }
 
@@ -1094,6 +1100,15 @@ async function render() {
       if (request === navigation) toast('The map could not load. Please refresh to try again.');
       console.error(error);
       return;
+    }
+    if (request !== navigation) return;
+  }
+  if (page === 'archive' && homeAtlas && feedEnabled && !createFeed) {
+    try {
+      ({createFeed} = await import('./evidence-feed.js'));
+      $('#evidence-feed-css').media = 'all';
+    } catch (error) {
+      console.warn('Using the original archive sidebar because the feed could not load.', error);
     }
     if (request !== navigation) return;
   }
