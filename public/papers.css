@@ -34,7 +34,6 @@
 }
 /* Main nav: "Papers" on narrow screens, so four links fit. */
 .top nav .nav-short { display: none; }
-@media (max-width: 760px) { .top nav .nav-long { display: none; } .top nav .nav-short { display: inline; } }
-@media (max-width: 480px) { .top nav a { padding: 10px 6px; font-size: 13.5px; } }
+@media (max-width: 1000px) { .top nav .nav-long { display: none; } .top nav .nav-short { display: inline; } }
 .kp-group { margin: 22px 0 10px; font: 600 11px/1.2 var(--sans); letter-spacing: .15em; text-transform: uppercase; color: var(--sand); }
 .cp-rank { font-size: 15px; font-variant-numeric: tabular-nums; }

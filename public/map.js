@@ -232,13 +232,24 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const visibleSites = places ? sites : [];
   const onRiver = places && country ? riversOf(inLayer) : new Map();
   const region = VIEWS[view] || VIEWS.world;
-  const detail = box ? box[2] < WORLD.width : Boolean(country && (countryShapes[country] || sites.length) || view !== 'world');
+  const opening = Boolean(country && (countryShapes[country] || sites.length) || view !== 'world');
+  // Phones held upright: the whole world would be a thin strip, so the world view opens taller and zoomed in a little,
+  // on 105° W to 150° E (central North America to Japan), and pans sideways. Zooming out past it shows the whole world.
+  const upright = onFrame && !opening && innerWidth <= 650 && innerHeight > innerWidth;
+  const detail = box ? box[2] < WORLD.width : opening || upright;
   host.dataset.detail = String(detail);
+  host.dataset.upright = String(Boolean(upright));
   const width = host.clientWidth || WORLD.width;
   const ratio = width / (host.clientHeight || WORLD.height);
   const fitFrame = ([x, y, w, h]) => fit(x, y, x + w, y + h, 0, ratio);
-  const opening = Boolean(country && (countryShapes[country] || sites.length) || view !== 'world');
-  const home = !opening ? VIEWS.world : (country && countryBox(country, sites, ratio)) || fitFrame(region);
+  const tall = () => {
+    const [x0] = project(-108, 38), [x1] = project(148, 38), cx = (x0 + x1) / 2;
+    let w = x1 - x0, h = w / ratio;
+    if (h > WORLD.height) { h = WORLD.height; w = h * ratio; }
+    const cy = (project(0, 75)[1] + project(0, -48)[1]) / 2, y = Math.min(Math.max(cy - h / 2, 0), WORLD.height - h);
+    return [cx - w / 2, y, w, h];
+  };
+  const home = upright ? tall() : !opening ? VIEWS.world : (country && countryBox(country, sites, ratio)) || fitFrame(region);
   const vb = !detail ? VIEWS.world : box ? fitFrame(box) : home;
   const zoom = vb[2] / width;
   const zoomed = detail;
@@ -362,7 +373,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const toMap = (cx, cy) => mapAt(rect(), cur, cx, cy);
   const send = () => {
     if (!svg.isConnected || !onFrame) return;
-    if (cur[2] >= WORLD.width - .5) { onFrame(null); return; }
+    if (cur[2] >= WORLD.width - .5) { onFrame(upright ? [...VIEWS.world] : null); return; }
     let frame = cur;
     if (!detail) {   // the world map sits inside a margin; keep the scale and place when the zoomed map takes the whole frame
       const before = rect();

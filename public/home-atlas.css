@@ -26,23 +26,14 @@
 }
 @media(max-width:650px){
 .opening { padding-top: 94px; }
-.opening .map-frame { aspect-ratio: 1.65; }
+.opening .map-frame { aspect-ratio: 1.45; }
 .zoom-set { display: flex; top: 2px; right: 2px; }
 .zoom-set button { height: 26px; width: 29px; font-size: 16px; }
 .opening .the-map { inset: 25px 0 0; }
 .opening p { font-size: 14px; }
 }
 @media(max-width:650px) {
-  body:has(.opening) .top .brand span { display: none; }
-  body:has(.opening) .top .brand { gap: 4px; padding: 0; }
-  body:has(.opening) .top-in { gap: 3px; padding: 7px; }
-  body:has(.opening) .top nav a { font: 500 12px system-ui; padding: 9px 5px; }
-  body:has(.opening) .top nav svg { display: none; }
   .opening .search input { font-size: 16px; }
-}
-@media(max-width:365px) {
-  body:has(.opening) .top .brand .brand-icon { display: none; }
-  body:has(.opening) .top nav a { padding-inline: 3px; }
 }
 .opening .dot-key { display: flex; position: absolute; bottom: 65px; left: 20px; gap: 16px; font-size: 12px; color: #173f3e; font-weight: 550; }
 .dot-key span:before { display: inline-block; content: ''; width: 10px; height: 10px; border: 1px solid white; box-shadow: 0 0 0 1px #0002; border-radius: 50%; margin-right: 6px; background: #f55916; vertical-align: -1px; }
@@ -81,17 +72,12 @@ body:has(.archive) .archive .page-head { padding-top: 96px; margin: 0 0 12px; al
 @media(max-width:650px){
 body:has(.archive) .archive .page-head { padding-top: 84px; gap: 8px; }
 .opening .dot-key { font-size: 11px; }
-.opening .map-frame { aspect-ratio: 1.65; }
+.opening .map-frame { aspect-ratio: 1.45; }
 .opening .guide { font-size: 12px; }
 }
 @media(min-width:700px){.opening .cmap[data-view=world] .site { transform-box: fill-box; transform-origin: center; transform: scale(1.46); }}
 @media(max-width:650px) {
- body:has(.archive) .top-in { gap: 3px; padding: 7px; }
- body:has(.archive) .top .brand { gap: 4px; padding: 0; }
- body:has(.archive) .top nav a { font: 500 12px system-ui; padding: 9px 5px; }
- body:has(.archive) .top .brand span { display: none; }
 }
-@media(max-width:365px){body:has(.archive) .top .brand-icon{display:none}}
 .flight .cmap .sites .site { transform-box: fill-box; transform-origin: center; transform: scale(var(--pin-scale,1)); }
 
 .opening .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; padding: 13px 8px; color: #294c48; background: #ffffff65; border-top: 1px solid #28494222; }
