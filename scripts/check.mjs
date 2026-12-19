@@ -80,6 +80,32 @@ for (const r of archive.records) {
   ok(['Watch records', 'Research literature'].includes(r.layer), `${r.gid}: layer`);
   for (const g of r.alsoIn || []) ok(g !== r.gid, `${r.gid}: alsoIn does not point at itself`);
 }
+// One record per source (owner, 19 December 2026). A research paper (by DOI or title) is held once on the whole site:
+// if it is in the literature layer it stays there, and a watch's copy is taken out with tools/press/remove.py after
+// moving any tags it adds. A press or official page may be held once per watch; two country watches may each file the
+// same page (they must, since a watch's records carry its own country), and sync links them with alsoIn.
+{
+  const {canonicalUrl: canon} = await import('../collector/search-plan.mjs');
+  const doiKey = r => (String(r.doi || '').match(/10\.\d{4,9}\/\S+/) || String(r.url || '').match(/(10\.\d{4,9}\/[^\s?#]+)/)?.slice(1) || [''])[0].toLowerCase().replace(/\.(html?|pdf|xml)$/, '').replace(/[.,;)/]+$/, '');
+  const urlKey = r => r.url ? canon(r.url).toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/\/+$/, '') : '';
+  const titleKey = r => String(r.titleEn || r.title || '').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const seen = new Map();
+  const claim = (key, r) => {
+    if (!key) return;
+    const prior = seen.get(key);
+    ok(!prior, `duplicate source: ${r.gid} and ${prior?.gid} share ${key}; keep one record (literature first) and remove the other with tools/press/remove.py`);
+    seen.set(key, r);
+  };
+  for (const r of archive.records) {
+    const research = r.category === 'Research' || r.watch === 'literature';
+    claim(urlKey(r) && (research ? `url:${urlKey(r)}` : `url in ${r.watch}:${urlKey(r)}`), r);
+    claim(doiKey(r) && `doi:${doiKey(r)}`, r);
+    if (research) {
+      const t = titleKey(r);
+      if (t.length >= 30) claim(`research title:${t}`, r);
+    }
+  }
+}
 for (const w of archive.watches) {
   const n = archive.records.filter(r => r.watch === w.id).length;
   ok(n === w.records, `${w.id}: record count matches status (${n})`);
