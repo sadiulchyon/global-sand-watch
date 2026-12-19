@@ -2,7 +2,9 @@ import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
 import {FILTER_KEYS, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
-// Load the geographic data only when the Archive is opened.
+// Set data-home-atlas="off" in index.html to restore the original two layouts.
+const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
+let homeAtlas;
 let countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT, yearOf;
 import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js';
 
@@ -210,12 +212,13 @@ function home() {
   const search = `<form class="search" role="search">
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5"/></svg>
       <input name="q" type="search" placeholder="Search a river, place or topic" aria-label="Search the archive"><button>Search</button>
-    </form>
-    <p class="try">Try ${suggestions(3).map(v => `<a href="${href('/archive', {q: v})}">${esc(v)}</a>`).join('')}</p>`;
+    </form>`;
+  const examples = `<p class="try">Try ${suggestions(3).map(v => `<a href="${href('/archive', {q: v})}">${esc(v)}</a>`).join('')}</p>`;
   const intro = title => `<div class="home-intro">
       <h1 id="home-title">${title}</h1>
       <p class="lede">${lede}</p>
       ${search}
+      ${examples}
       ${tally}
     </div>`;
   const evidence = (title, text, panels, cls = '') => `<section class="evidence wrap ${cls}" aria-labelledby="evidence-title">
@@ -245,13 +248,14 @@ function home() {
       </section>`;
 
   view.innerHTML = `<div class="home home--palette opt-b">
-      <section class="home-hero wrap" aria-labelledby="home-title">
+      ${homeAtlas ? homeAtlas.opening(r, search, flyHtml(), tally) : `<section class="home-hero wrap" aria-labelledby="home-title">
         ${intro('Follow the sand. <span>Find the evidence.</span>')}
         ${flyHtml()}
-      </section>
+      </section>`}
       ${evidence('A river\u2019s sand, from source to sea', 'How sand and gravel travel down a river, where demand and extraction enter, and how the reporting of it has built up year by year.', journeyHtml() + coreHtml(), 'evidence--river')}${rest}</div>`;
 
-  $('.home-intro form', view).addEventListener('submit', e => {
+  const stopMap = homeAtlas?.mountHome(state);
+  if (!homeAtlas) $('.home-intro form', view).addEventListener('submit', e => {
     e.preventDefault();
     location.hash = href('/archive', {q: e.target.q.value.trim()});
   });
@@ -273,7 +277,7 @@ function home() {
   import('./sediment-journey.js').then(({mountSedimentJourney}) => {
     if (model.isConnected) stop = mountSedimentJourney(model);
   }).catch(error => console.warn('The sediment journey could not start.', error));
-  return () => { stop?.(); seen?.disconnect(); };
+  return () => { stopMap?.(); stop?.(); seen?.disconnect(); };
 }
 
 // A sideways strip of openly licensed photos and videos from the field (public/media.json), each with its credit.
@@ -438,10 +442,11 @@ function coveragePanel(records, filters, regionView) {
     <p class="coverage-total">${fmt(records.length)} <span>${records.length === 1 ? 'record' : 'records'}</span></p>
     ${(country && !showRanks) || isPoint ? '' : `<p class="coverage-scope">${scope}</p>`}
   </div>
-  ${showRanks ? `<div class="coverage-breakdown">
+  ${homeAtlas?.matchingRecords(records, showRanks ? (country ? 'Basins' : 'Countries') : 'Evidence types') || ''}
+  ${showRanks ? `<div class="coverage-breakdown" tabindex="-1">
     <h3>${country ? 'Basins & regions' : 'Countries'} by record count</h3>
     <ol>${rows.join('')}</ol>
-  </div>` : records.length ? `<div class="coverage-breakdown">
+  </div>` : records.length ? `<div class="coverage-breakdown" tabindex="-1">
     <h3>Evidence types</h3>
     ${sourceCounts.map(([n, name]) => `<p>${name}<b>${fmt(n)}</b></p>`).join('')}
   </div>` : '<p class="coverage-empty">Try clearing a filter to widen the search.</p>'}
@@ -452,6 +457,17 @@ function archivePage(params) {
   const f = Object.fromEntries(FILTER_KEYS.map(k => [k, params[k] || '']));
   let sort = ['oldest', 'title', 'river'].includes(params.sort) ? params.sort : 'newest', shown = PAGE;
   let mview = Object.hasOwn(VIEWS, params.view) ? params.view : 'world', mbox = null;
+  // A named river can span several countries. Zoom without adding a country filter.
+  const searchFrame = () => homeAtlas && f.q && !f.country && !f.site && !f.basin && mview === 'world'
+    ? homeAtlas.riverFrame(state.records, f.q) : null;
+  let riverBox = searchFrame();
+  mbox = riverBox;
+  const refreshRiverBox = () => {
+    // Preserve a manually panned or zoomed view when refining a search.
+    const follow = !mbox || mbox === riverBox;
+    riverBox = searchFrame();
+    if (follow) mbox = riverBox;
+  };
   // Mapped locations are shown from the start; basins and unmapped records wait for their switch. An explicit choice wins at every zoom.
   let placeMode = params.places || '', studyMode = params.studies || '';
   let noPlaceMode = params.noplace || '', basinMode = params.basins || '', baseMode = params.base || (params.streets === 'off' ? 'off' : '');
@@ -464,7 +480,8 @@ function archivePage(params) {
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
   view.innerHTML = `<section class="archive wrap">
     <header class="page-head">
-      <div><p class="eyebrow">Archive</p><h1>Explore the evidence</h1></div>
+      ${homeAtlas ? '<a class="to-world" href="#/">← Home map</a><h1 class="sr">Explore the evidence</h1>' :
+        '<div><p class="eyebrow">Archive</p><h1>Explore the evidence</h1></div>'}
       <div class="seg" role="group" aria-label="Evidence">${LAYERS.map(([v, t]) => `<button type="button" data-layer="${esc(v)}">${t === 'All' ? 'All evidence' : t}</button>`).join('')}</div>
     </header>
     <section class="atlas" aria-label="Geographic coverage">
@@ -532,6 +549,7 @@ function archivePage(params) {
     <p class="center"><button type="button" class="more" id="more" hidden>Show more</button></p>
   </section>
   ${basinsHtml()}`;
+  homeAtlas?.attachMap();
   const form = $('#filters', view);
   $('#sort', view).value = sort;
 
@@ -751,7 +769,9 @@ function archivePage(params) {
     drawMap();
     drawFilters();
     drawResults();
-    $('.coverage', view).innerHTML = coveragePanel(current, f, mview);
+    const coverage = $('.coverage', view);
+    coverage.innerHTML = coveragePanel(current, f, mview);
+    coverage.scrollTop = 0;
     address();
   };
 
@@ -772,11 +792,18 @@ function archivePage(params) {
     timer = setTimeout(() => {
       if (el.name === 'country') focusCountry(el.value);
       else f[el.name] = el.value.trim();
+      if (homeAtlas && el.name === 'q') refreshRiverBox();
       if (el.name === 'basin') basinMode = '';
       update();
     }, el.name === 'q' ? 220 : 0);
   });
-  form.addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); f.q = form.elements.q.value.trim(); update(); });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    clearTimeout(timer);
+    f.q = form.elements.q.value.trim();
+    if (homeAtlas) refreshRiverBox();
+    update();
+  });
   form.addEventListener('reset', e => {
     e.preventDefault();
     clearTimeout(timer);
@@ -831,7 +858,14 @@ function archivePage(params) {
   }
   $('.coverage', view).addEventListener('click', event => {
     const button = event.target.closest('button');
-    if (!button) return;
+    if (!button || button.dataset.gid) return;
+    if (button.matches('.show-breakdown')) {
+      const panel = button.closest('.coverage');
+      const breakdown = panel.querySelector('.coverage-breakdown');
+      panel.scrollTop += breakdown.getBoundingClientRect().top - panel.getBoundingClientRect().top;
+      breakdown.focus({preventScroll: true});
+      return;
+    }
     if (button.matches('.see-results')) {
       form.scrollIntoView({behavior: REDUCED ? 'auto' : 'smooth', block: 'start'});
       form.elements.q.focus({preventScroll: true});
@@ -1044,6 +1078,15 @@ async function render() {
   upgradeAddress();
   const request = ++navigation;
   const {page, anchor, params} = route();
+  if (atlasEnabled && !homeAtlas && (!page || page === 'archive')) {
+    try {
+      homeAtlas = await import('./home-atlas.js');
+      $('#home-atlas-css').media = 'all';
+    } catch (error) {
+      console.warn('Using the original layout because the home map could not load.', error);
+    }
+    if (request !== navigation) return;
+  }
   if (page === 'archive' && !countryMap) {
     try {
       ({countryMap, SHADES, VIEWS, VIEW_NAMES, continentOf, REGION_CONTINENT, yearOf} = await import('./map.js'));
@@ -1059,6 +1102,7 @@ async function render() {
   if (dialog.open) dialog.close();
   document.querySelectorAll('[data-nav]').forEach(a => a.dataset.nav === page ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   document.title = title ? `${title} · Global Sand and Gravel Watch` : 'Global Sand and Gravel Watch';
+  const origin = homeAtlas?.captureMap(page);
   const stop = show(params);
   const unreveal = reveal(view);
   cleanup = () => { stop?.(); unreveal?.(); };
@@ -1067,6 +1111,7 @@ async function render() {
   if (target) { target.classList.add('in'); target.scrollIntoView(); } else window.scrollTo(0, 0);
   if (!first) view.focus({preventScroll: true});
   first = false;
+  if (!anchor && !params.record) homeAtlas?.transition(origin);
   if (params.record) detail(params.record);
 }
 

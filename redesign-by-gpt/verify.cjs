@@ -1,0 +1,118 @@
+/* Run against a local Pages build. No third-party tiles needed for the interaction tests. */
+const {chromium} = require('playwright');
+const assert = require('node:assert/strict');
+const url = 'http://127.0.0.1:4191/';
+(async () => {
+  const browser = await chromium.launch({channel:'chrome'});
+  try {
+    const page = await browser.newPage({viewport:{width:1320,height:880}});
+    const errors = [];
+    page.on('pageerror', error => { errors.push(error.message); console.log(error.stack); });
+    page.on('console', message => { if (message.type()==='warning') console.log(message.text().slice(0,160)); });
+    page.setDefaultTimeout(12000);
+    await page.route('https://**', route => route.abort());
+    const find = s => page.locator(s).first();
+    const click = s => find(s).click();
+    const ready = s => find(s).waitFor();
+    const settle = () => page.locator('.flight').waitFor({state:'detached'});
+    const shot = name => page.screenshot({path:'qa-'+name+'.png'});
+    const hasStreet = async () => {
+      assert.equal(await find('[data-base=street]').getAttribute('aria-pressed'),'true');
+      assert.match(await find('.base-street .streets image').getAttribute('href'),/^https:\/\/tile\.openstreetmap\.org\//);
+      await ready('.street-credit');
+    };
+    await page.goto(url);
+    await ready('.opening .site');
+    console.log('Home points', await page.locator('.opening .site').count());
+    await page.evaluate(()=>{window.homeMap=document.querySelector('.the-map')});
+    await shot('home');
+    await find('.lands [data-id="India"]').dispatchEvent('click');
+    await ready('.rail');
+    await settle();
+    await hasStreet();
+    assert(await page.evaluate(()=>homeMap===document.querySelector('.the-map')));
+    await shot('archive');
+    await click('.story');
+    await ready('dialog[open]');
+    await page.keyboard.press('Escape');
+    await click('.show-breakdown');
+    assert(await find('.coverage').evaluate(e=>e.scrollTop>0));
+    await click('.coverage .see-results');
+    await ready('.arch-search input:focus');
+    await click('.toggle');
+    await ready('#more-filters');
+    await page.selectOption('#sort','oldest');
+    assert.equal(await find('.story').getAttribute('data-gid'),await find('.rec button').getAttribute('data-gid'));
+    await click('#more');
+    assert.equal(await page.locator('.rec').count(),60);
+    await click('.read-map');
+    await ready('#map-guide');
+    for(const base of ['terrain','satellite','street']){
+      await click('[data-base='+base+']');
+      await ready('.base-'+base);
+    }
+    await click('[data-base=street]');
+    assert(page.url().includes('base=off'));
+    await page.reload();
+    await ready('.coverage-total');
+    assert.equal(await find('[data-base=street]').getAttribute('aria-pressed'),'false');
+    await click('[data-base=street]');
+    await hasStreet();
+    for (const key of ['basins','places','studies','noplace','illegal']){
+      const selector='[data-key='+key+']';
+      const was=await find(selector).getAttribute('aria-pressed');
+      await click(selector);
+      assert.notEqual(await find(selector).getAttribute('aria-pressed'),was);
+      await click(selector);
+    }
+    await click('[data-mat=Sand]');
+    await click('[data-mat=Sand]');
+    await click('[data-colors=sand]');
+    await click('.tl-play');await click('.tl-play');
+    await click('.tl-all');
+    await click('.clear');
+    await click('.seg [data-layer="Research literature"]');
+    await ready('.site.study');
+    await click('.seg [data-layer=""]');
+    await click('[data-zoom=in]');
+    await ready('[data-zoom=reset]');
+    await click('[data-zoom=reset]');
+    await page.selectOption('#map-view','africa');
+    await ready('.coverage [data-rank]');
+    await click('.coverage [data-rank]');
+    assert(page.url().includes('country='));
+    console.log('Controls, comparison, results, record dialog and links passed');
+    await click('.to-world');await ready('.opening .site');await settle();
+    await shot('sand');
+    await find('.opening .site').dispatchEvent('click');
+    await ready('.rail');await settle();
+    assert(page.url().includes('site='));
+    await click('[data-colors=teal]');
+    await page.emulateMedia({reducedMotion:'reduce'});
+    await page.setViewportSize({width:390,height:940});
+    await click('.to-world');await ready('.opening .site');
+    await shot('mobile');
+    await page.fill('.home-intro input','Padma');await page.press('.home-intro input','Enter');
+    await ready('.rail');
+    console.log('River search', page.url(), await find('.coverage-total').innerText());
+    assert(!page.url().includes('country='));
+    await ready('.the-map[data-detail=true]');
+    assert.equal(await page.locator('.flight').count(),0);
+    assert.equal(await page.evaluate(()=>document.body.scrollWidth),390);
+    await shot('mobile-archive');
+    await page.route(url,async route=>{
+      const response=await route.fetch();
+      const body=(await response.text()).replace('data-home-atlas="on"','data-home-atlas="off"');
+      await route.fulfill({response,body});
+    });
+    await page.goto(url+'#/');
+    await page.reload();
+    await ready('.home-hero .fly');
+    await click('nav [data-nav=archive]');
+    await ready('.archive .page-head .eyebrow');
+    assert.equal(await page.locator('.rail').count(),0);
+    await find('.lands [data-id="India"]').dispatchEvent('click');await hasStreet();
+    assert.deepEqual(errors,[]);
+    console.log('Mobile, reduced motion and rollback passed');
+  } finally {await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
