@@ -216,7 +216,7 @@ function streetTiles([x0, y0, w, h], pixel, min = STREET_MIN_ZOOM, base = BASEMA
   return {z, tiles};
 }
 
-export function countryMap(host, {records, basins}, {layer = '', view = 'world', tip = null, selected = null, onPick = null, keys = true, places = false, placeLayers = {press: true, studies: true}, country = '', showBasins = true, showNoPlace = false, box = null, onFrame = null, streets = ''} = {}) {
+export function countryMap(host, {records, basins}, {layer = '', view = 'world', tip = null, selected = null, onPick = null, keys = true, places = false, placeLayers = {press: true, studies: true}, country = '', showBasins = true, showNoPlace = false, box = null, onFrame = null, streets = '', shade = null} = {}) {
   prepareMap();
   if (tip) tip.hidden = true;
   // Keep neighbouring countries selectable while overlay counts reflect the active country.
@@ -272,12 +272,15 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const tiled = street.tiles.length > 0;
   host.dataset.streets = String(tiled);
   const marks = [...dots.filter(d => d.visible).map(d => [d.x, d.y, d.radius]), ...groups.map(g => [g.x, g.y, D * 1.5]), ...rings.map(o => [o.x, o.y, o.r])];
-  host.innerHTML = `<svg class="cmap${country ? ' local-map' : ''}${tiled ? ` tiled base-${streets}` : ''}" data-view="${detail ? 'box' : 'world'}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Archive records by country. Select a shaded country to explore its records.">
+  host.innerHTML = `<svg class="cmap${shade ? ' demand' : ''}${country ? ' local-map' : ''}${tiled ? ` tiled base-${streets}` : ''}" data-view="${detail ? 'box' : 'world'}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Archive records by country. Select a shaded country to explore its records.">
     <path class="graticule" aria-hidden="true" d="${graticule}"/>
     ${tiled ? `<g class="streets" aria-hidden="true">${street.tiles.map(t => `<image href="${t.url}" width="1.004" height="1.004" preserveAspectRatio="none" transform="matrix(${t.m.join(' ')})"/>`).join('')}</g>` : ''}
     <g class="lands">${Object.entries(countryShapes).map(([name, p]) => {
       const n = countries.country.get(name) || 0;
-      return `<path d="${p}" class="l${level(n)}${n ? ' has' : ''}" style="--shade:${SHADES[level(n) - 1] || 'var(--land)'}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${countries.rCountry.get(name) || 0}" data-u="${countries.noPlace.get(name) || 0}" ${country === name ? 'data-focus="true"' : ''}${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
+      // Optional shading by an outside measure (shade.value), in its own classes and colours; records stay selectable.
+      const dv = shade ? shade.value(name) : null, dl = dv == null ? 0 : shade.steps.filter(m => dv >= m).length;
+      const cls = shade ? `d${dl}` : `l${level(n)}`, fill = shade ? `--dshade:${shade.colors[dl - 1] || 'var(--land)'}` : `--shade:${SHADES[level(n) - 1] || 'var(--land)'}`;
+      return `<path d="${p}" class="${cls}${n ? ' has' : ''}" style="${fill}" data-kind="country" data-id="${esc(name)}" data-n="${n}" data-r="${countries.rCountry.get(name) || 0}" data-u="${countries.noPlace.get(name) || 0}" ${country === name ? 'data-focus="true"' : ''}${n ? `${tab} role="button" aria-label="${esc(name)}: ${fmt(n)} records"` : ''}/>`;
     }).join('')}</g>
     <g class="rivers" aria-hidden="true">${rivers.filter(([rank, name]) => rank <= (zoomed ? 5 : 1) || (zoomed && named.has(name))).map(([rank, , d]) => `<path d="${d}" class="r${Math.min(rank, 4)}"/>`).join('')}</g>
     <g class="river-recs">${rivers.filter(([, name]) => onRiver.has(name)).map(([, name, d]) => `<path d="${d}" class="rrec" data-kind="river" data-id="${esc(name)}" data-name="${esc(name)}" data-n="${onRiver.get(name)}" data-r="0"${tab} role="button" aria-label="${esc(name)}: ${fmt(onRiver.get(name))} records name the river but no place"/>`).join('')}</g>
@@ -319,7 +322,8 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
         el.dataset.kind === 'site' ? (r === n ? `${fmt(n)} ${n === 1 ? 'study' : 'studies'} · ${esc(el.dataset.level)}<br>Approximate study site` :
           `${fmt(n)} ${recs}${r ? ` · ${fmt(r)} research` : ''} · ${esc(el.dataset.level)}<br>Approximate location`) :
         el.dataset.kind === 'river' ? `${fmt(n)} ${n === 1 ? 'record names' : 'records name'} the river without a place. Select to see all records for this river.` : layer ? `${fmt(n)} ${layer === RESEARCH ? (n === 1 ? 'study' : 'studies') : 'records'}` : `${fmt(n)} records${r ? ` · ${fmt(r)} research` : ''}`;
-      tip.innerHTML = `<strong>${esc(label(el))}</strong>${what}`;
+      const extra = shade && kind === 'country' ? `<br>${shade.tip(el.dataset.id)}` : '';
+      tip.innerHTML = `<strong>${esc(label(el))}</strong>${what}${extra}`;
       const frame = tip.parentElement.getBoundingClientRect();
       tip.hidden = false;
       const half = tip.offsetWidth / 2 + 8;
@@ -492,8 +496,10 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     const all = tally(records.filter(upTo), layer), sub = inLayer.filter(upTo), tt = country ? tally(sub) : all;
     for (const el of svg.querySelectorAll('.lands path')) {
       const name = el.dataset.id, n = all.country.get(name) || 0, lv = level(n);
-      for (let i = 0; i <= 5; i++) el.classList.toggle('l' + i, i === lv);
-      el.style.setProperty('--shade', SHADES[lv - 1] || 'var(--land)');
+      if (!shade) {
+        for (let i = 0; i <= 5; i++) el.classList.toggle('l' + i, i === lv);
+        el.style.setProperty('--shade', SHADES[lv - 1] || 'var(--land)');
+      }
       el.dataset.n = n; el.dataset.r = all.rCountry.get(name) || 0; el.dataset.u = all.noPlace.get(name) || 0;
     }
     for (const el of svg.querySelectorAll('.labels text')) { const n = all.country.get(el.dataset.c) || 0; el.setAttribute('class', !n ? 'none' : level(n) >= 4 ? 'dark' : ''); }

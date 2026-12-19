@@ -1,6 +1,7 @@
 import {esc, fmt, href, route, WATCHED, RESEARCH} from './util.js';
 import {WORLD_REGIONS, IMPACT_NAMES, UNEP, UNEP_REPORT, filterRecords, dateLabel} from './core.js';
 import {share, has, unique, tally, count, year, byName, compareThemes, countryMix, histories, benefitRows, extractionRows} from './analysis.js';
+import {recordsVsDemand, useVsIncome} from './demand.js';
 import {normalize, distinct, isExtraction, mass, massRange, depth, SCALES, SHORT_TON, MILE, DENSITY} from './extraction.js';
 
 // A summary and five sections. Each section answers one question, and each figure opens with its answer.
@@ -10,7 +11,8 @@ const tabs = [
   ['sources', 'Who reports it', 'M3 6h18M3 12h18M3 18h18M8 4v4m8 2v4m-5 2v4'],
   ['time', 'Over time', 'M3 18l6-7 4 3 8-10m-6 0h6v6'],
   ['places', 'Places & rivers', 'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0ZM14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z'],
-  ['volumes', 'Extraction figures', 'M3 20h18M5 16V9h3v7M11 16V4h3v12m3 0v-5h3v5']
+  ['volumes', 'Extraction figures', 'M3 20h18M5 16V9h3v7M11 16V4h3v12m3 0v-5h3v5'],
+  ['demand', 'Sand demand', 'M3 20h18M6 20l3-9h6l3 9M9 11l1.5-5h3L15 11']
 ];
 // Addresses used by earlier versions of this page: the section each now lives in, the figure to scroll to,
 // and the view of that figure to open.
@@ -551,7 +553,8 @@ const SECTIONS = {
   sources: [comparison, coverageView],
   time: [themeYears, trends],
   places: [placeHistory, riversView],
-  volumes: [scaleView, agreeView, measuresView, volumes]
+  volumes: [scaleView, agreeView, measuresView, volumes],
+  demand: [recordsVsDemand, useVsIncome]
 };
 
 export function insightsPage(view,state,stages,domains,downloadMix) {
@@ -562,7 +565,7 @@ export function insightsPage(view,state,stages,domains,downloadMix) {
   let q = moved ? {...(moved[2] || {})} : {...params};
   delete q.record;
   const {records,archive: data,benefits,registry} = state;
-  const ctx = {records, benefits, stages, domains, basins: registry.basins, figureInfo: data.figures, last: Number(data.updated.slice(0,4))-1,
+  const ctx = {records, benefits, stages, domains, basins: registry.basins, figureInfo: data.figures, demand: data.demand, last: Number(data.updated.slice(0,4))-1,
     watch: records.filter(r=>r.layer===WATCHED), literature:records.filter(r=>r.layer===RESEARCH),
     themes:unique(records.flatMap(facets)).sort()};
   for(const [key,s] of Object.entries(sources)) ctx[key] = filterRecords(records,s.filter);

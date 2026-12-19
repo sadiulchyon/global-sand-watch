@@ -128,6 +128,11 @@ for (const r of records) {
   if (c) r.citedBy = c.citedBy; else delete r.citedBy;
 }
 
+// Construction-mineral demand by country (lenses/sand-demand.json, built by scripts/demand/build_demand.py), for the
+// Sand demand section of Insights and the map's Mineral use shading. External data, not archive evidence.
+const demandFile = path.join(root, 'lenses/sand-demand.json');
+const demand = existsSync(demandFile) ? JSON.parse(readFileSync(demandFile, 'utf8')) : null;
+
 records.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid));
 const archive = {
   schemaVersion: 1,
@@ -138,6 +143,7 @@ const archive = {
   benefits: {about: benefitLens.about, reviewed: benefitLens.reviewed, categories: benefitLens.categories},
   citations: {source: citeLens.source, retrieved: citeLens.retrieved, counted: Object.keys(citeLens.counts).length},
   figures: {reviewed: figureLens.reviewed, density: figureLens.density, densityNote: figureLens.densityNote, trends: figureLens.trends, excluded: (figureLens.excluded || []).length},
+  ...(demand ? {demand} : {}),
   records
 };
 mkdirSync(path.dirname(outFile), {recursive: true});
