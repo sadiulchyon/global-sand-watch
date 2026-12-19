@@ -266,4 +266,12 @@ body:has(.insights, .policies) .d-close button:hover { background: var(--rule); 
 .the-map .cmap.tiled .rivers, .the-map .cmap.tiled .graticule, .the-map .cmap.tiled .labels { display: none; }
 .the-map .street-credit { position: absolute; right: 6px; bottom: 4px; margin: 0; padding: 1px 6px; border-radius: 3px; font-size: 11px; line-height: 1.5; color: #333; background: #ffffffd9; pointer-events: auto; }
 .the-map .street-credit a { color: inherit; text-decoration: underline; }
-.atlas-tools [data-key=streets] i { border-radius: 2px; background: linear-gradient(90deg, transparent 45%, #f3c04f 45% 60%, transparent 60%), linear-gradient(0deg, transparent 40%, #fff 40% 55%, transparent 55%), #b9c9a6; box-shadow: inset 0 0 0 1px #8b9a7a; }
+/* Basemap choice (owner, 19 December 2026): Street, Terrain (OpenTopoMap) or Satellite (Sentinel-2 mosaic). Over the
+   satellite image the shading steps back further and outlines turn light so the ground reads. */
+.atlas-tools [data-key=base] i { border-radius: 2px; }
+.atlas-tools [data-base=street] i { background: linear-gradient(90deg, transparent 45%, #f3c04f 45% 60%, transparent 60%), linear-gradient(0deg, transparent 40%, #fff 40% 55%, transparent 55%), #b9c9a6; box-shadow: inset 0 0 0 1px #8b9a7a; }
+.atlas-tools [data-base=terrain] i { background: radial-gradient(circle at 60% 60%, #c9b48a 0 22%, #d9cba3 23% 45%, #e6dfc0 46% 68%, #b9cf9f 69%); box-shadow: inset 0 0 0 1px #8b9a7a; }
+.atlas-tools [data-base=satellite] i { background: linear-gradient(135deg, #3d5a3a 0 35%, #7a6f4e 36% 50%, #6d8aa0 51% 62%, #4b6b45 63%); box-shadow: inset 0 0 0 1px #3c4a38; }
+.the-map .cmap.base-satellite .lands path { fill-opacity: .06; stroke: #fffc; }
+.the-map .cmap.base-satellite .lands path[data-focus=true] { fill-opacity: 0; stroke: #fff; }
+.the-map .street-credit { max-width: calc(100% - 12px); }
