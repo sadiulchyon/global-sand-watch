@@ -170,18 +170,33 @@ const RING_STEPS = [[100, 11], [10, 8], [1, 6]];   // records with no place in a
 // placed by the affine map through three of its projected corners; at these scales that is within a pixel or so.
 // Tile usage policy: https://operations.osmfoundation.org/policies/tiles/ (attribution shown on the map).
 // A selected country shows it at any scale (owner, 18 December 2026); free zoom brings it in at about one country's size.
+// Terrain and satellite basemaps (owner, 19 December 2026) use the same placement. Terrain: OpenTopoMap (CC BY-SA, name
+// opentopomap.org; https://opentopomap.org/about). Satellite: EOxCloudless Sentinel-2 mosaic, 10 m pixels, free for
+// non-commercial use with the attribution below (CC BY-NC-SA 4.0; https://cloudless.eox.at/license-non-commercial).
+// Satellite uses Esri World Imagery (sub-metre in many places) instead when ESRI_KEY holds an ArcGIS Location Platform
+// API key, which Esri's terms require for that service (restrict the key to this site's address in the Esri dashboard).
 export const STREET_MIN_ZOOM = 6, STREET_COUNTRY_ZOOM = 3;
+export const ESRI_KEY = '';
+const EOX = 'EOxCloudless 2024 <a href="https://cloudless.eox.at" target="_blank" rel="noopener">cloudless.eox.at</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024)';
+const OSM = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
+export const BASEMAPS = {
+  street: {name: 'Street map', max: 18, url: (z, x, y) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png`, credit: `Street map ${OSM}`},
+  terrain: {name: 'Terrain', max: 17, url: (z, x, y) => `https://tile.opentopomap.org/${z}/${x}/${y}.png`, credit: `Terrain: map data ${OSM}, SRTM; style © <a href="https://opentopomap.org" target="_blank" rel="noopener">OpenTopoMap</a> (CC BY-SA)`},
+  satellite: ESRI_KEY
+    ? {name: 'Satellite', max: 19, url: (z, x, y) => `https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}?token=${ESRI_KEY}`, credit: 'Satellite: Esri, Maxar, Earthstar Geographics, and the GIS User Community'}
+    : {name: 'Satellite', max: 17, url: (z, x, y) => `https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/GoogleMapsCompatible/${z}/${y}/${x}.jpg`, credit: `Satellite: ${EOX}`}
+};
 const MAX_TILES = 60, RAD = Math.PI / 180;
 const tileX = (lon, z) => (lon + 180) / 360 * 2 ** z;
 const tileY = (lat, z) => { const s = Math.sin(Math.max(-85.05, Math.min(85.05, lat)) * RAD); return (.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * 2 ** z; };
 const tileLon = (x, z) => x / 2 ** z * 360 - 180;
 const tileLat = (y, z) => Math.atan(Math.sinh(Math.PI * (1 - 2 * y / 2 ** z))) / RAD;
-function streetTiles([x0, y0, w, h], pixel, min = STREET_MIN_ZOOM) {
+function streetTiles([x0, y0, w, h], pixel, min = STREET_MIN_ZOOM, base = BASEMAPS.street) {
   const n = unproject(x0 + w / 2, y0)[1], s = unproject(x0 + w / 2, y0 + h)[1];
   if (n < -85 || s > 85) return {z: 0, tiles: []};
   const mid = unproject(x0 + w / 2, y0 + h / 2);
   const perDegree = (project(mid[0] + .01, mid[1])[0] - project(mid[0], mid[1])[0]) / .01 / pixel;   // screen pixels per degree of longitude
-  let z = Math.min(18, Math.ceil(Math.log2(perDegree * 360 / 256 * Math.min(2, devicePixelRatio || 1))));
+  let z = Math.min(base.max, Math.ceil(Math.log2(perDegree * 360 / 256 * Math.min(2, devicePixelRatio || 1))));
   if (z < min) return {z, tiles: []};
   // Bounds of the frame, padded by a quarter on each side so a short pan does not show bare edges before the redraw.
   const px = w * .25, py = h * .25, corners = [[x0 - px, y0 - py], [x0 + w + px, y0 - py], [x0 - px, y0 + h + py], [x0 + w + px, y0 + h + py], [x0 + w / 2, y0 - py], [x0 + w / 2, y0 + h + py]].map(([x, y]) => unproject(x, y));
@@ -196,12 +211,12 @@ function streetTiles([x0, y0, w, h], pixel, min = STREET_MIN_ZOOM) {
   const tiles = [];
   for (let ty = range[2]; ty <= range[3]; ty++) for (let tx = range[0]; tx <= range[1]; tx++) {
     const [ax, ay] = project(tileLon(tx, z), tileLat(ty, z)), [bx, by] = project(tileLon(tx + 1, z), tileLat(ty, z)), [cx, cy] = project(tileLon(tx, z), tileLat(ty + 1, z));
-    tiles.push({url: `https://tile.openstreetmap.org/${z}/${tx}/${ty}.png`, m: [bx - ax, by - ay, cx - ax, cy - ay, ax, ay].map(v => +v.toFixed(5))});
+    tiles.push({url: base.url(z, tx, ty), m: [bx - ax, by - ay, cx - ax, cy - ay, ax, ay].map(v => +v.toFixed(5))});
   }
   return {z, tiles};
 }
 
-export function countryMap(host, {records, basins}, {layer = '', view = 'world', tip = null, selected = null, onPick = null, keys = true, places = false, placeLayers = {press: true, studies: true}, country = '', showBasins = true, showNoPlace = false, box = null, onFrame = null, streets = false} = {}) {
+export function countryMap(host, {records, basins}, {layer = '', view = 'world', tip = null, selected = null, onPick = null, keys = true, places = false, placeLayers = {press: true, studies: true}, country = '', showBasins = true, showNoPlace = false, box = null, onFrame = null, streets = ''} = {}) {
   prepareMap();
   if (tip) tip.hidden = true;
   // Keep neighbouring countries selectable while overlay counts reflect the active country.
@@ -252,11 +267,12 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const pixel = Math.max(zoom, vb[3] / (host.clientHeight || WORLD.height));
   const dots = placeDots(visibleSites, vb, pixel, selected);
   const focusDot = dots.find(d => d.picked && d.visible) || dots.find(d => d.visible);
-  const street = streets && detail ? streetTiles(vb, pixel, country ? STREET_COUNTRY_ZOOM : STREET_MIN_ZOOM) : {tiles: []};
+  const base = BASEMAPS[streets === true ? 'street' : streets];
+  const street = base && detail ? streetTiles(vb, pixel, country ? STREET_COUNTRY_ZOOM : STREET_MIN_ZOOM, base) : {tiles: []};
   const tiled = street.tiles.length > 0;
   host.dataset.streets = String(tiled);
   const marks = [...dots.filter(d => d.visible).map(d => [d.x, d.y, d.radius]), ...groups.map(g => [g.x, g.y, D * 1.5]), ...rings.map(o => [o.x, o.y, o.r])];
-  host.innerHTML = `<svg class="cmap${country ? ' local-map' : ''}${tiled ? ' tiled' : ''}" data-view="${detail ? 'box' : 'world'}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Archive records by country. Select a shaded country to explore its records.">
+  host.innerHTML = `<svg class="cmap${country ? ' local-map' : ''}${tiled ? ` tiled base-${streets}` : ''}" data-view="${detail ? 'box' : 'world'}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Archive records by country. Select a shaded country to explore its records.">
     <path class="graticule" aria-hidden="true" d="${graticule}"/>
     ${tiled ? `<g class="streets" aria-hidden="true">${street.tiles.map(t => `<image href="${t.url}" width="1.004" height="1.004" preserveAspectRatio="none" transform="matrix(${t.m.join(' ')})"/>`).join('')}</g>` : ''}
     <g class="lands">${Object.entries(countryShapes).map(([name, p]) => {
@@ -283,7 +299,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
         ? `<g class="pin stack${lit ? ' lit' : ''}" data-kind="stack" data-id="${esc(g.items.map(x => x.id).join(' '))}" data-name="${g.items.length} basins and regions" data-names="${esc(names)}" data-box="${zoomTo}" data-n="${n}" data-r="0" transform="translate(${g.x.toFixed(1)} ${g.y.toFixed(1)})"${tab} role="button" aria-label="${g.items.length} basins or regions close together (${esc(names)}): select to zoom in"><path class="under" d="${diamond(D * 1.25)}" transform="translate(${(D * .55).toFixed(2)} ${(-D * .55).toFixed(2)})"/><path class="core" d="${diamond(D * 1.25)}"/></g>`
         : `<g class="pin${b.layer ? ' lit' : ''}" data-kind="basin" data-id="${esc(b.id)}" data-name="${esc(b.name)}" data-n="${n}" data-r="${t.rBasin.get(b.id) || 0}" transform="translate(${g.x.toFixed(1)} ${g.y.toFixed(1)})"${tab} role="button" aria-label="${esc(b.name)}: ${fmt(n)} records"><path class="core" d="${diamond(D)}"/></g>`;
     }).join('')}</g>
-  </svg>${tiled ? '<p class="street-credit">Street map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</p>' : ''}`;
+  </svg>${tiled ? `<p class="street-credit">${base.credit}</p>` : ''}`;
   const svg = host.querySelector('svg');
   const target = el => el?.closest?.('.pin, .noplace, .site, .rrec, path.has');
   const label = el => el.dataset.kind === 'country' ? el.dataset.id : el.dataset.name;
