@@ -379,6 +379,8 @@ function inView(records, mview) {
 }
 
 /* ---------- archive ---------- */
+// Phones get shorter placeholders so they are not cut off.
+const phone = () => matchMedia('(max-width: 620px)').matches;
 const FACETS = {
   basin: {label: 'Basin', all: 'All basins', values: r => r.basins, name: v => state.basinById[v]?.name || v},
   country: {label: 'Country', all: 'All countries', values: r => r.countries},
@@ -530,7 +532,7 @@ function archivePage(params) {
     <form class="filters" id="filters" role="search">
       <p class="arch-count" id="result-count" aria-live="polite"></p>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-        <input name="q" type="search" placeholder="Rivers, places, publishers, topics" aria-label="Search the archive" value="${esc(f.q)}">
+        <input name="q" type="search" placeholder="${phone() ? 'River, place or topic' : 'Rivers, places, publishers, topics'}" aria-label="Search the archive" value="${esc(f.q)}">
         <label class="sort-in"><span class="sr">Sort</span><select id="sort" aria-label="Sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option><option value="river">River A–Z</option></select></label>
         <button type="submit">Search</button></div>
       <div class="arch-bar">
@@ -562,7 +564,7 @@ function archivePage(params) {
       if (cfg.order) opts.sort((a, b) => cfg.order.indexOf(a[0]) - cfg.order.indexOf(b[0]));
       if (f[key] && !opts.some(([v]) => v === f[key])) opts.unshift([f[key], 0]);
       const sel = form.elements[key];
-      sel.innerHTML = `<option value="">${cfg.all}</option>` + opts.map(([v, n]) => `<option value="${esc(v)}">${esc(cfg.name ? cfg.name(v) : v)} (${fmt(n)})</option>`).join('');
+      sel.innerHTML = `<option value="">${phone() ? cfg.label : cfg.all}</option>` + opts.map(([v, n]) => `<option value="${esc(v)}">${esc(cfg.name ? cfg.name(v) : v)} (${fmt(n)})</option>`).join('');
       sel.value = f[key];
       // A zoomed map view also shows in the region menu, as its own entry, unless a single region is chosen.
       if (key === 'region' && isRegionView(mview) && !f.region) {

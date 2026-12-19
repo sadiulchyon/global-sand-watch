@@ -255,6 +255,7 @@ body:has(.archive) .basin .chip, body:has(.archive) .cover .on { background: #d9
   .map-stage::before { aspect-ratio: 1.68; }
   .the-map[data-detail=false] { inset: 44px 3px 9px; }
   .map-stage:has([data-detail=true])::before { aspect-ratio: 1.12; }
+  .map-stage:has([data-upright=true])::before { aspect-ratio: 1.35; }
   .map-stage:has([data-detail=true]) { padding-top: 45px; }
   .the-map[data-detail=true] { top: 45px; border-top: 1px solid var(--line); }
   .map-region { left: 9px; top: 8px; }

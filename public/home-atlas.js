@@ -52,7 +52,9 @@ export function opening(records, form, chart, tally) {
 export function mountHome({records, registry}) {
   const host = attachMap();
   const form = $('.opening form');
-  if (matchMedia('(max-width:650px)').matches) form.elements.q.placeholder = 'River, place or topic';
+  if (matchMedia('(max-width:650px), (max-height:520px)').matches) form.elements.q.placeholder = 'River, place or topic';
+  // On upright phones the map opens zoomed in (map.js), so say how to see the rest.
+  if (innerWidth <= 650 && innerHeight > innerWidth) $('.opening .guide span').insertAdjacentText('beforeend', ' Swipe sideways or pinch to see more.');
   let map, box, active = true;
   function draw() {
     if (!active) return;

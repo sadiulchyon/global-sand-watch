@@ -1,0 +1,37 @@
+/* Phones and tablets (19 December 2026). Loaded last, so these rules win; remove the link in index.html to roll back
+   the CSS part. The taller world map on upright phones is in map.js (`upright`). */
+
+/* Phones and small tablets turned sideways: the header scrolls away and the maps fit the screen height. */
+@media (max-height: 520px) and (orientation: landscape) {
+  .top { position: absolute; top: 8px; }
+  .top-in { height: 48px; }
+  .opening { padding-top: 74px; }
+  .opening .home-intro { flex-direction: row; align-items: center; margin-bottom: 14px; }
+  .opening .search { width: 44%; }
+  .opening h1 { font-size: 30px; }
+  .opening .map-frame { aspect-ratio: auto; height: calc(100svh - 74px); }
+  body:has(.archive) .archive .page-head { padding-top: 70px; }
+  .archive .map-stage { max-height: calc(100svh - 24px); }
+}
+
+/* Archive on phones: search and sort side by side without cutting the words off; a taller feed. */
+@media (max-width: 620px) {
+  .archive .sort-in select { max-width: 138px; padding: 9px 28px 9px 11px; background-position: right 10px center; }
+  .archive .arch-search input { min-width: 0; }
+  .archive .coverage { height: 360px; }
+  .pick select { padding-inline: 12px 30px; background-position: right 11px center; }
+}
+
+/* Policies: the region table fits a phone card. */
+@media (max-width: 480px) {
+  .ps-table :is(th, td) { padding: 7px 5px; }
+  .ps-table thead th { letter-spacing: .03em; }
+}
+
+/* River Patrol on phones: the instructions and Start button come before the river, not under it. */
+@media (max-width: 640px) {
+  .sb-stage { display: flex; flex-direction: column; }
+  .sb-stage .sb-card { order: -1; border-top: 0; border-bottom: 1px solid var(--rule); }
+}
+/* Touch screens have no keyboard hint to read. */
+@media (hover: none) and (pointer: coarse) { .sb-keys { display: none; } }
