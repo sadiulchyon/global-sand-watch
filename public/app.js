@@ -509,6 +509,7 @@ function archivePage(params) {
           <span class="key-group" role="group" aria-label="Mapped locations"><span class="key-head">Mapped locations</span><button type="button" class="key" data-key="places" aria-pressed="false" title="Show a dot for each place named in a press or official record"><i aria-hidden="true"></i>Press &amp; official</button><button type="button" class="key" data-key="studies" aria-pressed="false" title="Show a dot for each study site named in a research paper"><i aria-hidden="true"></i>Research</button></span>
           <span class="key-group" role="group" aria-label="Material"><span class="key-head">Material</span><button type="button" class="key" data-key="mat" data-mat="Sand" aria-pressed="false" title="Show only records about sand"><i aria-hidden="true"></i>Sand</button><button type="button" class="key" data-key="mat" data-mat="Gravel" aria-pressed="false" title="Show only records about gravel (pebbles, cobbles, boulders)"><i aria-hidden="true"></i>Gravel</button></span>
           <button type="button" class="key illicit" data-key="illegal" aria-pressed="false" title="Show only records whose title, summary or topics use illegal, unregulated or similar words (unlicensed, without a permit, smuggling, theft, mafia), on the map and in the list"><i aria-hidden="true"></i>Illegal or unregulated</button>
+          <button type="button" class="key harm" data-key="harm" aria-pressed="false" title="Show only records whose source reports people killed or injured: collapses, drownings in pits, crashes with sand trucks and boats, and violence over the trade. Each record was read by hand"><i aria-hidden="true"></i>Deaths &amp; injuries</button>
           <button type="button" class="key" data-key="basins" aria-pressed="false" title="Show reference points for river basins and regions"><i aria-hidden="true"></i>Basins &amp; regions</button>
           <button type="button" class="key" data-key="noplace" aria-pressed="false" title="Show country totals for records without a mapped location"><i aria-hidden="true"></i>Unmapped records</button>
           <span class="key-group" role="group" aria-label="Shade countries by"><span class="key-head">Shade countries</span><button type="button" class="key" data-key="shade" data-shade="" aria-pressed="true" title="Shade countries by the number of archive records naming them"><i aria-hidden="true"></i>Records</button><button type="button" class="key" data-key="shade" data-shade="minerals" aria-pressed="false" title="Shade countries by non-metallic minerals used per person a year (UN, 2019–22): mostly sand, gravel and crushed rock. Outside data, not archive evidence"><i aria-hidden="true"></i>Mineral use</button></span>
@@ -748,7 +749,8 @@ function archivePage(params) {
       legend.innerHTML = '<b>Records per country</b><span><i class="zero-fill"></i>0</span>' + labels.join('');
     }
     $('.the-map svg', view)?.classList.toggle('illicit', Boolean(f.illegal));
-    const on = {illegal: Boolean(f.illegal), places: press, studies, noplace: showNoPlace(), basins: showBasins()};
+    $('.the-map svg', view)?.classList.toggle('harm', Boolean(f.harm));
+    const on = {illegal: Boolean(f.illegal), harm: Boolean(f.harm), places: press, studies, noplace: showNoPlace(), basins: showBasins()};
     view.querySelectorAll('.map-key .key').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mat ? f.material === b.dataset.mat : b.dataset.base ? basemap() === b.dataset.base : b.dataset.key === 'shade' ? shadeMode === b.dataset.shade : on[b.dataset.key])));
     $('.map-key [data-key=places]', view).hidden = f.layer === RESEARCH;
     $('.map-key [data-key=studies]', view).hidden = f.layer === WATCHED;
@@ -758,7 +760,8 @@ function archivePage(params) {
         const locations = fmt(stats.places) + (stats.places === 1 ? ' mapped location' : ' mapped locations');
         const kinds = [stats.pressSites && `orange dots (${fmt(stats.pressSites)}) mark places named in press and official records`, stats.studySites && `blue dots (${fmt(stats.studySites)}) mark study sites named in research papers`, stats.mixedSites && `blue-ringed orange dots (${fmt(stats.mixedSites)}) mark places named by both`].filter(Boolean);
         const study = kinds.length ? ' ' + kinds.join('; ').replace(/^./, c => c.toUpperCase()) + '.' : '';
-        if (f.illegal) notes.push(`Red dots: ${locations} named in records that use illegal, unregulated or similar words. Matched by rule on the source's wording, not a legal finding. Select a dot to see its records.`);
+        if (f.harm) notes.push(`Black dots: ${locations} named in records whose source reports people killed or injured (${fmt(current.length)} records${f.harm === 'yes' ? ', each read by hand' : ''}). Select a dot to see its records.`);
+        else if (f.illegal) notes.push(`Red dots: ${locations} named in records that use illegal, unregulated or similar words. Matched by rule on the source's wording, not a legal finding. Select a dot to see its records.`);
         else notes.push(`${locations}.${study} Select a dot to see its records. Zoom in to separate nearby dots.`);
       } else notes.push('No mapped locations in this selection.');
     }
@@ -839,6 +842,7 @@ function archivePage(params) {
     else if (k === 'basins') basinMode = showBasins() ? 'off' : 'on';
     else if (k === 'base') { const b = e.target.closest('.key').dataset.base; baseMode = basemap() === b ? 'off' : b === 'street' ? '' : b; }
     else if (k === 'illegal') f.illegal = f.illegal ? '' : 'yes';
+    else if (k === 'harm') f.harm = f.harm ? '' : 'yes';
     else if (k === 'shade') shadeMode = e.target.closest('.key').dataset.shade;
     else if (k === 'mat') { const m = e.target.closest('.key').dataset.mat; f.material = f.material === m ? '' : m; }
     else return;
@@ -1016,6 +1020,7 @@ function detail(gid) {
     ['Environment', r.environments?.length ? `${esc(r.environments.join(', '))} <span class="how">(${r.siteType && !/^(mixed|not stated|multiple|unspecified)$/i.test(r.siteType) ? 'from site type' : 'indexed by rule'})</span>` : ''],
     ['Rivers', esc(r.rivers.join(', '))],
     ['Materials', esc(r.materials.join(', '))],
+    ['People harmed', r.harm?.length ? `${esc(r.harm.join(', '))} reported <span class="how">(read by hand)</span>` : ''],
     ['Wording', r.illicit ? 'Uses illegal, unregulated or similar words <span class="how">(indexed by rule)</span>' : ''],
     ['Sand or gravel', r.materialKinds?.length ? `${esc(r.materialKinds.join(', '))} <span class="how">(indexed by rule)</span>` : ''],
     ['Reported extraction', esc(r.reported?.amount || '')],
