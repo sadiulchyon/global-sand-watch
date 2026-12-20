@@ -315,7 +315,17 @@
     {"id":"LIT-0705","text":"about 5.25 million tonnes","place":"Rio Minho, Jamaica","scale":"river","kind":"single","v":5250000,"unit":"t","note":"total production since extraction started in 1980"},
     {"id":"LIT-0760","text":"sand mining activities during 2003-2013) is 5,578,470 m3","place":"Lontar village, Serang District","scale":"site","kind":"total","v":5578470,"unit":"m3","years":[2003,2013]},
     {"id":"LIT-0779","text":"During 2006 and 2007, 35.0 × 10⁶ m3 of marine sand was extracted","place":"Gyeonggi Bay","scale":"region","kind":"total","v":35000000,"unit":"m3","years":[2006,2007]},
-    {"id":"LIT-0781","text":"approximately 220 million m3 sand was extracted between 2009 and 2013","place":"Port of Rotterdam extension sand extraction site, North Sea","scale":"site","kind":"total","v":220000000,"unit":"m3","years":[2009,2013]}
+    {"id":"LIT-0781","text":"approximately 220 million m3 sand was extracted between 2009 and 2013","place":"Port of Rotterdam extension sand extraction site, North Sea","scale":"site","kind":"total","v":220000000,"unit":"m3","years":[2009,2013]},
+    {"id":"LIT-0922","text":"~50 million m3, roughly 130 million tonnes of sand","place":"Sakarya River, Adapazarı Plain","scale":"site","kind":"single","v":50000000,"unit":"m3","t":130000000,"max":true},
+    {"id":"LIT-0985","text":"officially reported sand-mining rate was 1.12 Mm3/yr","place":"Vu Gia Thu Bon River basin","scale":"river","kind":"rate","v":1120000,"unit":"m3","act":"licensed"},
+    {"id":"LIT-0985","text":"newly proposed empirical formula estimated 4.4 Mm3/yr","place":"Vu Gia Thu Bon River basin","scale":"river","kind":"rate","v":4400000,"unit":"m3"},
+    {"id":"LIT-1083","text":"the volume of gravel mined, which amounts to ≈ 1 million m3","place":"Gállego River","scale":"river","kind":"single","v":1000000,"unit":"m3"},
+    {"id":"LIT-1089","text":"6.4 × 10⁶m3","place":"Lower Ôi River","scale":"reach","kind":"total","v":6400000,"unit":"m3","years":[1958,1963]},
+    {"id":"LIT-1098","text":"about 50 thousand cubic metres","place":"Dez River between the Dez diversion dam and Hamid-Abad Bridge","scale":"reach","kind":"single","v":50000,"unit":"m3"},
+    {"id":"LIT-1142","text":"the annual controlled extraction volume of 6.4 million tons","place":"Anhui section of the Yangtze River","scale":"reach","kind":"rate","v":6400000,"unit":"ton","act":"licensed"},
+    {"id":"LIT-1213","text":"over 20 million tonnes/year","place":"Continental shelf around Great Britain","scale":"country","kind":"rate","v":20000000,"unit":"t","min":true,"act":"dredging"},
+    {"id":"LIT-1215","text":"approximately 53 million m3 of sand and gravel are extracted from licensed areas of the seabed","place":"ICES Area, North-east Atlantic","scale":"region","kind":"rate","v":53000000,"unit":"m3","act":"licensed"},
+    {"id":"LIT-1228","text":"an annual sediment mining of 16 million tons","place":"Shi-ting River","scale":"river","kind":"rate","v":16000000,"unit":"ton"}
   ],
   "excluded": [
     {"id":"LIT-0706","text":"350 truck loads per day","reason":"truck loads, no volume or mass unit"},
@@ -334,6 +344,9 @@
     {"id":"LIT-0533","text":"(27-45 million cubic metres)","reason":"not stated what the range measures"},
     {"id":"LIT-0570","text":"mean production of 74,556 m 3","reason":"it is not stated whether the mean production is per year or over the whole 2012-2018 period"},
     {"id":"LIT-0710","text":"11.54 × 10⁸ m3/year","reason":"net change of lake bottom topography, of which 97% is attributed to sand mining; the bracketed sediment figures do not match it, so the amount mined is unclear"},
-    {"id":"LIT-0802","text":"a total of 24.3 million cubic meters of sea sand","reason":"planned total of a collection project; no period stated"}
+    {"id":"LIT-0802","text":"a total of 24.3 million cubic meters of sea sand","reason":"planned total of a collection project; no period stated"},
+    {"id":"LIT-0940","text":"3.1 million yd³","reason":"cubic yards, a unit the lens does not hold; one borrow-area removal for nourishment"},
+    {"id":"LIT-1036","text":"ten to twenty millions of cubic meters","reason":"projected demand, figure in words with no period"},
+    {"id":"LIT-1164","text":"(17,100 m3)","reason":"biennial amount compared with deposition; period of two years, not a yearly rate"}
   ]
 }
