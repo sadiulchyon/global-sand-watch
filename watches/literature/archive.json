@@ -67802,6 +67802,109 @@
       "review": "Accepted",
       "reviewDetail": "Found by a OpenAlex search for studies of river and coastal sand and gravel extraction (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in OpenAlex metadata, with every figure checked against it.",
       "collectedAt": "2026-12-19"
+    },
+    {
+      "id": "LIT-1317",
+      "title": "Assessment of offshore sand and gravel bodies for dredging",
+      "titleEn": "Assessment of offshore sand and gravel bodies for dredging",
+      "publisher": "Geological Society, London, Engineering Geology Special Publications",
+      "authors": "Ian Selby; Klaas Ooms",
+      "category": "Research",
+      "date": "1998-02-09",
+      "dateKind": "Published",
+      "datePrecision": "day",
+      "dateEvidence": "Crossref metadata (published-online): \"date-parts\": [[1998, 2, 9]]",
+      "language": "English",
+      "basins": [
+        "global"
+      ],
+      "countries": [],
+      "location": "",
+      "rivers": [],
+      "siteType": "seabed",
+      "materials": [
+        "Sand",
+        "Gravel"
+      ],
+      "topics": [
+        "marine aggregate dredging",
+        "resource assessment",
+        "seismic profiling",
+        "site investigation",
+        "environmental mitigation"
+      ],
+      "summary": "This paper sets out how offshore sand and gravel deposits should be investigated before they are dredged for aggregate. The author argues that high resolution seismic profiles, interpreted first, should guide where cone penetration tests and samples are taken, rather than relying on a fixed sampling grid. The data are combined into a three-dimensional model to estimate the resource, and dredging constraints and overflow losses are then applied to give a reserve volume. The paper warns that a superficial site investigation can lead to delays, uneven cargo quality and unforeseen environmental problems.",
+      "hasLocalSummary": false,
+      "limitations": "A methodological guidance paper with no named field site or case data stated in the abstract. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.1144/gsl.eng.1998.013.01.02",
+      "doi": "10.1144/gsl.eng.1998.013.01.02",
+      "stages": [
+        "Extent",
+        "Management"
+      ],
+      "domains": [],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Crossref search, studies of river and coastal sand and gravel extraction worldwide (December 2026)"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found by a Crossref search for studies of river and coastal sand and gravel extraction (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in Crossref metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "id": "LIT-1318",
+      "title": "\"Logique d'exploitation\" ou \"logique de protection\" dans la vallée de la moyenne Moselle. Le paysage révélateur des conflits spatiaux liés à l'extraction des alluvions. / Exploitation or protection in the middle Moselle valley ? The landscape as an indicator of spatial conflicts linked to gravel extradion.",
+      "titleEn": "Exploitation or protection in the middle Moselle valley? The landscape as an indicator of spatial conflicts linked to gravel extraction",
+      "publisher": "Géocarrefour",
+      "authors": "Simon Edelblutte",
+      "category": "Research",
+      "date": "2000-01-01",
+      "dateKind": "Published",
+      "datePrecision": "year",
+      "dateEvidence": "Crossref metadata (published-print): \"date-parts\": [[2000]]",
+      "language": "English",
+      "basins": [
+        "fr-rhine"
+      ],
+      "countries": [
+        "France"
+      ],
+      "location": "Middle Moselle valley between Epinal and Nancy, France",
+      "rivers": [
+        "Moselle"
+      ],
+      "siteType": "floodplain",
+      "materials": [
+        "Gravel"
+      ],
+      "topics": [
+        "alluvial gravel quarries",
+        "land-use conflict",
+        "landscape change",
+        "gravel pit lakes",
+        "river management"
+      ],
+      "summary": "This study looks at alluvial gravel quarrying along the middle Moselle valley in France, between Epinal and Nancy, where 60 km of valley contain chains of artificial ponds left by the quarries. The author reviews the history of quarrying in the valley, the problems it raised and the responses adopted, to explain why some stretches were quarried and others kept as farmland and forest. The study describes conflicting interests between quarry owners, communes, environmental groups and the Water Agency over the river system.",
+      "hasLocalSummary": false,
+      "limitations": "A qualitative historical and landscape review of one valley; the abstract reports no measured data. This summary is based on the published abstract; the full text was not read.",
+      "url": "https://doi.org/10.3406/geoca.2000.2481",
+      "doi": "10.3406/geoca.2000.2481",
+      "stages": [
+        "Extent",
+        "Impacts",
+        "Management"
+      ],
+      "domains": [
+        "Hydrogeomorphic",
+        "Socio-economic"
+      ],
+      "frameworkSource": "AI agent coding of the abstract",
+      "evidenceBase": [
+        "Crossref search, studies of river and coastal sand and gravel extraction worldwide (December 2026)"
+      ],
+      "review": "Accepted",
+      "reviewDetail": "Found by a Crossref search for studies of river and coastal sand and gravel extraction (December 2026). DOI and date from Crossref metadata; summary written by an AI agent from the abstract in Crossref metadata, with every figure checked against it.",
+      "collectedAt": "2026-12-19"
     }
   ],
   "runs": [
@@ -68000,6 +68103,11 @@
       "date": "2026-12-19",
       "records": 1295,
       "added": 78
+    },
+    {
+      "date": "2026-12-19",
+      "records": 1297,
+      "added": 2
     }
   ]
 }
