@@ -1,7 +1,7 @@
 import {esc, fmt, href, route, WATCHED, RESEARCH} from './util.js';
 import {WORLD_REGIONS, IMPACT_NAMES, UNEP, UNEP_REPORT, filterRecords, dateLabel} from './core.js';
 import {share, has, unique, tally, count, year, byName, compareThemes, countryMix, histories, benefitRows, extractionRows} from './analysis.js';
-import {overTime, recordsVsDemand, useVsIncome} from './demand.js';
+import {overTime, recordsVsDemand} from './demand.js';
 import {normalize, distinct, isExtraction, mass, massRange, depth, SCALES, SHORT_TON, MILE, DENSITY} from './extraction.js';
 
 // A summary and five sections. Each section answers one question, and each figure opens with its answer.
@@ -554,7 +554,7 @@ const SECTIONS = {
   time: [themeYears, trends],
   places: [placeHistory, riversView],
   volumes: [scaleView, agreeView, measuresView, volumes],
-  demand: [overTime, recordsVsDemand, useVsIncome]
+  demand: [overTime, recordsVsDemand]
 };
 
 export function insightsPage(view,state,stages,domains,downloadMix) {

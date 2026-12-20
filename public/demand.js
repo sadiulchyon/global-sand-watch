@@ -13,7 +13,6 @@ const one = n => n < 10 ? n.toFixed(1) : fmt(Math.round(n));
 
 const MEASURES = [['minerals', 'Non-metallic minerals used (UN)'], ['cement', 'Cement × 6.5 (sand and gravel in concrete)']];
 const LAYERS = [['', 'All records'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']];
-const AXES = [['gdp', 'GDP per person'], ['urban', 'Urban share']];
 
 function ranks(a) {
   const idx = a.map((v, i) => [v, i]).sort((x, y) => x[0] - y[0]), r = new Array(a.length);
@@ -109,26 +108,6 @@ export function recordsVsDemand(ctx, q) {
     <div class="dm-lists"><p><strong>More ${what} than demand predicts:</strong> ${list(over)}.</p><p><strong>Fewer than demand predicts:</strong> ${list(under)}.</p></div>
     <p class="in-caveat">Each dot is a country; select one to open its records. ${fmt(none)} ${none === 1 ? 'country' : 'countries'} with demand data ${none === 1 ? 'has' : 'have'} no ${what} and ${none === 1 ? 'is' : 'are'} not drawn. Record counts measure how much is reported and studied, not how much is mined.</p>
     ${notes(ctx, measure)}`;
-}
-
-// Figure 2: how does use per person relate to income or urban share?
-export function useVsIncome(ctx, q) {
-  if (!ctx.demand) return '';
-  const measure = valid(MEASURES, q.measure), axis = valid(AXES, q.axis), narrow = innerWidth < 620;
-  const all = rows(ctx, measure, '').filter(r => r.per && r[axis]);
-  const rho = spearman(all.map(r => r[axis]), all.map(r => r.per));
-  const other = AXES.find(([k]) => k !== axis)[0], rho2 = spearman(all.map(r => r[other]), all.map(r => r.per));
-  const top = all.slice().sort((a, b) => b.per - a.per).slice(0, 3);
-  const named = new Set((narrow ? ['China', 'India', 'United States', 'Nigeria'] : ['China', 'India', 'Bangladesh', 'United States', 'Viet Nam', 'Nigeria', 'Saudi Arabia', 'Cambodia']).concat(top.slice(0, narrow ? 1 : 3).map(r => r.name)));
-  const unit = measure === 'cement' ? 'implied concrete sand and gravel' : 'non-metallic minerals used';
-  const pts = all.map(r => ({x: r[axis], y: r.per, r: size(r.rec) * .55 + 1.6, name: r.name, href: href('/archive', {country: r.name}),
-    title: `${r.name}: ${one(r.per)} t of ${unit} per person a year; ${axis === 'gdp' ? `GDP $${fmt(Math.round(r.gdp))}` : `${Math.round(r.urban)}% urban`}; ${fmt(r.rec)} records`, label: named.has(r.name) ? short(r.name) : ''}));
-  return subTitle('Where is sand used most, per person?', select('axis', 'Compare with', AXES, axis)) +
-    answer(`${unit[0].toUpperCase() + unit.slice(1)} per person rise with ${axis === 'gdp' ? 'income' : 'urban share'} ${strength(rho)} (ρ ${rho.toFixed(2)}, ${fmt(all.length)} countries), and with ${other === 'gdp' ? 'income' : 'urban share'} ${strength(rho2)} (ρ ${rho2.toFixed(2)}). The highest are ${top.map(r => `${esc(r.name)} (${one(r.per)} t)`).join(', ')}.`) +
-    `<div class="dm-wrap">${scatter(pts, {xLabel: axis === 'gdp' ? 'GDP per person (constant 2015 US$, log scale)' : 'Urban population (% of total)', yLabel: `${measure === 'cement' ? 'Concrete sand and gravel' : 'Minerals used'} (t per person a year)`, logX: axis === 'gdp', narrow,
-      xFmt: axis === 'gdp' ? v => v >= 1000 ? fmt(v / 1000) + 'k' : fmt(v) : v => v + '%', yFmt: v => String(+v.toPrecision(2))})}
-      <p class="dm-keyline"><span>Dot size: archive records naming the country</span></p></div>
-    <p class="in-caveat">Each dot is a country of more than half a million people; select one to open its records.</p>`;
 }
 
 function notes(ctx, measure) {
