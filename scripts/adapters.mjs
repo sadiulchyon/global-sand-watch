@@ -167,7 +167,7 @@ export const SOURCE_LISTS = [
   ['Reviews of Geophysics review: reference lists', /^RoG review(?! table)/],
   ['UNEP (2022) report bibliography', /^UNEP 2022/],
   ['UNEP (2019) report references', /^UNEP 2019/],
-  ['OpenAlex searches for studies', /^OpenAlex/],
+  ['Searches of OpenAlex, Semantic Scholar and Crossref', /^(OpenAlex|Semantic Scholar|Crossref search,)/],
   ['Dissertation and core-paper reference lists', /^(Dissertation reference|Reference list of|Crossref\/OpenAlex search while resolving)/],
   ['Literature lists of sand extraction studies', /^Literature lists of sand extraction studies/]
 ];
