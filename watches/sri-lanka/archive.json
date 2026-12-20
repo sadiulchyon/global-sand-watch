@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "watch": "sri-lanka",
  "records": [
   {
@@ -5246,6 +5246,52 @@
     "The 27-year-old suspect has been arrested at around 11.30 this morning (November 29)"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "LKA-111",
+   "title": "Police crack down on illegal sand storage yards in Kinniya",
+   "titleEn": "Police crack down on illegal sand storage yards in Kinniya",
+   "publisher": "News 1st (Newsfirst)",
+   "authors": "Staff Writer",
+   "category": "News",
+   "date": "2025-09-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11-09-2025 | 9:07 AM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [
+    "Eastern"
+   ],
+   "location": "Kandakadu, Kinniya, Trincomalee district",
+   "rivers": [
+    "Mahaweli River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Police raid",
+    "Unlicensed stockpiles",
+    "Permits"
+   ],
+   "summary": "Police in Trincomalee took legal action against 17 unauthorised sand storage yards in Kandakadu, Kinniya, which residents said had operated illegally for a long time despite repeated complaints. Many people in the area extract and transport sand from the Mahaweli River legally, but several operators had been stockpiling sand without valid permits, the report says. Residents raised the matter with the deputy inspector general in charge of Trincomalee District, prompting police to raid the sites, and the authorities said the unauthorised storage yards were dismantled.",
+   "hasLocalSummary": false,
+   "limitations": "Brief report; the yards' operators and the outcome of the legal action are not given.",
+   "url": "https://newsfirst.lk/2025/09/11/police-crack-down-on-illegal-sand-storage-yards-in-kinniya",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-20",
+   "figureQuotes": [
+    "took legal action against 17 unauthorized sand storage yards operating in Kandakadu, Kinniya"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -5458,9 +5504,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "News 1st (Newsfirst)",
+   "url": "https://newsfirst.lk/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-20-15",
+   "date": "2026-12-20",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-19-14",
    "date": "2026-12-19",
