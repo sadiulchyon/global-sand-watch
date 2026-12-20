@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "watch": "chile",
  "records": [
   {
@@ -6901,6 +6901,103 @@
     "Sesión Ordinaria Nº 11, de fecha 10 de junio de 2022"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CHL-141",
+   "title": "Fiscalizan extracción de áridos en Huechupín",
+   "titleEn": "Water directorate inspects aggregate extraction firms at Huechupín on the Ñuble River",
+   "publisher": "La Discusión",
+   "authors": "Mario Andrés Diaz Llano",
+   "category": "News",
+   "date": "2019-10-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published Octubre 2, 2019 14:06 PM",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Ñuble"
+   ],
+   "location": "Huechupín, road to Quinchamalí, Chillán",
+   "rivers": [
+    "Ñuble River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "inspection",
+    "water code infractions",
+    "community complaints",
+    "riverbed aggregate extraction"
+   ],
+   "summary": "Chile's water directorate (DGA) carried out inspections during September of companies extracting aggregate in the Huechupín area, about 20 kilometres along the road to Quinchamalí near Chillán, after residents and community groups raised concern that unauthorised works might be altering the channel of the Ñuble River and harming biodiversity. Of the five companies inspected, the DGA found situations that could be infractions of the water code and notified their legal representatives, who had 15 days to respond before any sanctions were decided. The regional public works secretary said sanctioning processes would be opened if breaches were confirmed.",
+   "hasLocalSummary": false,
+   "limitations": "Report based on the authority's statement; the outcome of the cases is not given and the companies are not named or heard. English headline and summary are machine-assisted translations.",
+   "url": "https://ladiscusion.cl/fiscalizan-extraccion-de-aridos-en-huechupin/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-20",
+   "figureQuotes": [
+    "ubicado en el kilómetro 20 camino a Quinchamalí",
+    "Entre las cinco empresas que se pudieron inspeccionar",
+    "plazo legal de 15 días para recibir los descargos"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CHL-142",
+   "title": "Seremi asegura apoyo para afectados por planta de áridos en El Huape",
+   "titleEn": "Environment secretary pledges support to residents affected by aggregate plants at El Huape near the Chillán–Ñuble confluence",
+   "publisher": "La Discusión",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-05-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published Mayo 27, 2019 20:48 PM",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Ñuble"
+   ],
+   "location": "Huape, Huechupín and Quinchamalí, west of Chillán",
+   "rivers": [
+    "Ñuble River",
+    "Chillán River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "community complaints",
+    "river channel damage",
+    "environmental regulator",
+    "aggregate plants"
+   ],
+   "summary": "Ñuble's regional environment secretary met leaders from rural Huape, Huechupín and Quinchamalí, west of Chillán, who complained about some ten aggregate plants within less than 12 kilometres. Residents' adviser said the worst problems were at the confluence of the Chillán and Ñuble rivers, where one company was allegedly causing severe damage to the channel and ecosystem, and he handed officials of the environment superintendency and assessment service evidence of cuts made in the river course and works apparently outside the rules. Officials agreed to study the material; residents also raised concerns about two large projects under environmental assessment.",
+   "hasLocalSummary": false,
+   "limitations": "Allegations by residents and their adviser; the companies' views are not given and no official finding is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://ladiscusion.cl/seremi-asegura-apoyo-para-afectados-por-planta-de-aridos-en-el-huape/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-20",
+   "figureQuotes": [
+    "presencia de una decena de plantas de áridos en una distancia menor a 12 kilómetros"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -7386,6 +7483,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-20-23",
+   "date": "2026-12-20",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-19-22",
    "date": "2026-12-19",

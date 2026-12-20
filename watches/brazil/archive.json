@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "watch": "brazil",
  "records": [
   {
@@ -11482,6 +11482,54 @@
     "deverá pagar multa diária no valor de R$ 5 mil"
    ],
    "siteType": "reservoir"
+  },
+  {
+   "id": "BRA-237",
+   "title": "MPCE volta a pedir suspensão da retirada de areia das dunas da Sabiaguaba",
+   "titleEn": "Ceará prosecutors again ask court to halt sand removal from the Sabiaguaba dunes",
+   "publisher": "Ministério Público do Estado do Ceará",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-07-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 de julho de 2021",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Brazil"
+   ],
+   "basins": [
+    "br-rivers"
+   ],
+   "counties": [
+    "Ceará"
+   ],
+   "location": "Sabiaguaba, Fortaleza, between the Cocó River bridge and highway CE-040",
+   "rivers": [
+    "Sabiaguaba dunes",
+    "Cocó River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dune sand removal",
+    "public civil action",
+    "non-compliance with court order",
+    "protected area"
+   ],
+   "summary": "Ceará state prosecutors asked a court again, under an existing public civil action, to order an immediate stop to sand removal from the Sabiaguaba dunes in Fortaleza. They say the state public works superintendency was not complying with a court order allowing sediment to be cleared only when needed along the stretch between the Cocó River bridge and highway CE-040. Instead, prosecutors allege, it was removing sand from the base and the face of the dune, destabilising it and causing significant environmental damage according to a report by the state environment agency. The agency had also not responded to a proposed wildlife overpass.",
+   "hasLocalSummary": false,
+   "limitations": "Prosecutors' press release; the state agency's response is not given. The sand is removed in road maintenance; the release does not say how it is used. English headline and summary are machine-assisted translations.",
+   "url": "https://mpce.mp.br/mpce-volta-a-pedir-suspensao-da-retirada-de-areia-das-dunas-da-sabiaguaba/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-20",
+   "figureQuotes": [
+    "no trecho compreendido entre a Ponte do Rio Cocó e a Rodovia CE-040"
+   ],
+   "siteType": "coast"
   }
  ],
  "sources": [
@@ -12407,6 +12455,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-20-21",
+   "date": "2026-12-20",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-19-20",
    "date": "2026-12-19",
