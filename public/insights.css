@@ -370,3 +370,8 @@
 .ts-k.cem { border-color: var(--accent-2, #7b351f); }
 @media (max-width: 900px) { .ts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .ts-grid { grid-template-columns: 1fr; } }
+.ts-grid.many { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 14px; }
+.ts-grid.many .ts-panel figcaption { font-size: 12px; }
+.ts-grid.many .ts-panel figcaption span { white-space: normal; display: block; }
+@media (max-width: 900px) { .ts-grid.many { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .ts-grid.many { grid-template-columns: 1fr 1fr; } .ts-grid.many .ts-panel figcaption span { white-space: normal; } }

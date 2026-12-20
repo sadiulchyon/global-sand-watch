@@ -188,7 +188,7 @@ function panel(t, big) {
   const xt = t.years.map((y, i) => y % (big ? 5 : 10) === 0 ? `<text x="${(X(i) + bw / 2).toFixed(1)}" y="${H - 6}" text-anchor="middle">${y}</text>` : '').join('');
   const yt = `<text x="${L - 4}" y="${T + 3}" text-anchor="end">${fmt(mr)}</text><text x="${L - 4}" y="${H - B}" text-anchor="end">0</text>`;
   const rho = (c, what) => c ? `${what} ρ ${c.level.toFixed(2)}` : `${what} —`;
-  return `<figure class="ts-panel${big ? ' big' : ''}"><figcaption><a href="${esc(href('/archive', {country: t.name}))}">${esc(t.name)}</a> <span>${fmt(t.total)} records · ${rho(t.g, 'GDP')} · ${rho(t.k, 'cement')}</span></figcaption>
+  return `<figure class="ts-panel${big ? ' big' : ''}"><figcaption>${t.all ? `<a href="${esc(href('/archive', {}))}">${esc(t.name)}</a>` : `<a href="${esc(href('/archive', {country: t.name}))}">${esc(t.name)}</a>`} <span>${fmt(t.total)} records · ${rho(t.g, 'GDP')} · ${rho(t.k, 'cement')}</span></figcaption>
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.name)}: records per year, GDP and cement, ${t.years[0]}–${t.years[n - 1]}" style="font-size:${fs}px">
       <g class="dm-grid"><line x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/><line x1="${L}" x2="${W - R}" y1="${T}" y2="${T}"/>${xt}${yt}</g>
       <g>${bars}</g><path class="ts-cem" d="${path(t.cem, mc)}"/><path class="ts-gdp" d="${path(t.gdp, mg)}"/></svg></figure>`;
@@ -200,23 +200,38 @@ export function overTime(ctx, q) {
   const layer = valid(LAYERS, q.dlayer ?? ''), end = ctx.last, by = yearly(ctx, layer);
   const pool = Object.entries(d.countries).filter(([n, c]) => c.gdpYears && c.cementYears && (by.get(n) ? [...by.get(n)].filter(([y]) => y >= START && y <= end).reduce((s, [, v]) => s + v, 0) : 0) >= 40)
     .map(([n, c]) => track(n, c, by.get(n), d.firstYear, end)).sort((a, b) => b.total - a.total);
-  const choices = [['key', 'Six key countries'], ...pool.map(t => [t.name, t.name])];
-  const pick = valid(choices, q.tsc ?? 'key');
-  const shown = pick === 'key' ? KEY.map(n => pool.find(t => t.name === n)).filter(Boolean) : pool.filter(t => t.name === pick);
+  // All countries combined: every dated record once, beside GDP and cement summed over all countries with data.
+  const allRec = new Map(), sum = key => {
+    const out = [];
+    for (const c of Object.values(d.countries)) (c[key] || []).forEach((v, i) => { if (v != null) out[i] = (out[i] || 0) + v; });
+    return out;
+  };
+  for (const r of ctx.records) {
+    if (layer && r.layer !== layer) continue;
+    const y = Number((r.date || '').slice(0, 4));
+    if (y) allRec.set(y, (allRec.get(y) || 0) + 1);
+  }
+  const world = track('All countries combined', {gdpYears: sum('gdpYears'), cementYears: sum('cementYears')}, allRec, d.firstYear, end);
+  world.all = true;
+  const choices = [['all', 'All countries combined'], ['key', 'Six key countries'], ['grid', `All ${pool.length} countries side by side`], ...pool.map(t => [t.name, t.name])];
+  const pick = valid(choices, q.tsc ?? 'all');
+  const shown = pick === 'all' ? [world] : pick === 'key' ? KEY.map(n => pool.find(t => t.name === n)).filter(Boolean) : pick === 'grid' ? pool : pool.filter(t => t.name === pick);
   const what = layer === RESEARCH ? 'research papers' : layer === WATCHED ? 'press and official records' : 'records';
   const head = subTitle('Do records grow with the economy and with cement?', select('tsc', 'Countries', choices, pick) + select('dlayer', 'Records', LAYERS, layer));
   if (!shown.length) return head + `<p class="in-empty">Too few dated ${what} for this choice.</p>`;
   const med = a => { const s = a.filter(v => v != null).sort((x, y) => x - y); return s.length ? s[Math.floor((s.length - 1) / 2)] : null; };
   const gL = pool.map(t => t.g?.level), kL = pool.map(t => t.k?.level), gC = pool.map(t => t.g?.change), kC = pool.map(t => t.k?.change);
   const ok = a => a.filter(v => v != null && v >= .5).length, has = a => a.filter(v => v != null).length;
-  const lead = shown.length === 1
+  const lead = pick === 'all'
+    ? (() => { const t = world; return `Taken together, ${what} a year follow world GDP ${strength(t.g.level)} (ρ ${t.g.level.toFixed(2)}) and cement ${strength(t.k.level)} (ρ ${t.k.level.toFixed(2)}), ${START}–${end}. Country by country, counts rise with GDP in ${fmt(ok(gL))} of ${fmt(has(gL))} countries with at least 40 dated ${what} and with cement in ${fmt(ok(kL))}; year-to-year changes hardly line up (median ρ ${med(gC).toFixed(2)} with GDP, ${med(kC).toFixed(2)} with cement), so much of the match is a shared upward trend.`; })()
+    : shown.length === 1
     ? (() => { const t = shown[0]; return `In ${esc(t.name)}, ${what} a year ${t.g ? `follow GDP ${strength(t.g.level)} (ρ ${t.g.level.toFixed(2)})` : 'have no GDP series to compare'} and ${t.k ? `cement ${strength(t.k.level)} (ρ ${t.k.level.toFixed(2)})` : 'no cement series'}, ${START}–${end}. Year-to-year changes line up ${t.g ? strength(t.g.change) : '—'} with GDP (ρ ${t.g ? t.g.change.toFixed(2) : '—'}) and ${t.k ? strength(t.k.change) : '—'} with cement (ρ ${t.k ? t.k.change.toFixed(2) : '—'}).`; })()
     : `Across the ${fmt(pool.length)} countries with at least 40 dated ${what}, yearly counts rise with GDP in ${fmt(ok(gL))} of ${fmt(has(gL))} (ρ ≥ 0.5; median ρ ${med(gL).toFixed(2)}) and with cement in ${fmt(ok(kL))} of ${fmt(has(kL))} (median ρ ${med(kL).toFixed(2)}), ${START}–${end}. Year-to-year changes line up much less (median ρ ${med(gC).toFixed(2)} with GDP, ${med(kC).toFixed(2)} with cement), so much of the match is a shared upward trend.`;
   const table = pool.map(t => `<tr><th scope="row">${link(t.name, esc(t.name), layer)}</th><td>${fmt(t.total)}</td><td>${t.g ? t.g.level.toFixed(2) : '—'}</td><td>${t.g ? t.g.change.toFixed(2) : '—'}</td><td>${t.k ? t.k.level.toFixed(2) : '—'}</td><td>${t.k ? t.k.change.toFixed(2) : '—'}</td></tr>`).join('');
   return head + answer(lead) +
-    `<div class="ts-grid${shown.length === 1 ? ' one' : ''}">${shown.map(t => panel(t, shown.length === 1)).join('')}</div>
+    `<div class="ts-grid${shown.length === 1 ? ' one' : pick === 'grid' ? ' many' : ''}">${shown.map(t => panel(t, shown.length === 1)).join('')}</div>
     <p class="dm-keyline"><span><i class="ts-k bar"></i>${what[0].toUpperCase() + what.slice(1)} per year (by publication date)</span><span><i class="ts-k gdp"></i>GDP (constant US$)</span><span><i class="ts-k cem"></i>Cement production</span></p>
     <p class="in-caveat">Each line is scaled to its own highest year, so the chart compares shapes, not amounts; the bar scale is printed on the left. ρ is the Spearman rank correlation of yearly values, ${START}–${end}. Counts depend on what was published and is still online, which also grows year by year, and on when the archive's collections were run.</p>
-    ${more('Sources and all countries', `<p><strong>GDP.</strong> ${esc(d.sources.gdpYears)}</p><p><strong>Cement.</strong> ${esc(d.sources.cementYears)}</p><p>“Changes” correlates the year-to-year differences, which removes the shared trend.</p>
+    ${more('Sources and all countries', `<p><strong>GDP.</strong> ${esc(d.sources.gdpYears)}</p><p><strong>Cement.</strong> ${esc(d.sources.cementYears)}</p><p>The combined chart counts every dated record once and adds GDP and cement over all ${fmt(Object.keys(d.countries).length)} countries with data.</p><p>“Changes” correlates the year-to-year differences, which removes the shared trend.</p>
       <div class="in-scroll" tabindex="0" role="region" aria-label="Correlation by country"><table class="in-table"><thead><tr><th scope="col">Country</th><th scope="col">${esc(what[0].toUpperCase() + what.slice(1))}, ${START}–${end}</th><th scope="col">GDP ρ</th><th scope="col">GDP changes ρ</th><th scope="col">Cement ρ</th><th scope="col">Cement changes ρ</th></tr></thead><tbody>${table}</tbody></table></div>`)}`;
 }
