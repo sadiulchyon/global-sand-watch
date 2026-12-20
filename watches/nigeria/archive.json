@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-20",
  "watch": "nigeria",
  "records": [
   {
@@ -7060,6 +7060,54 @@
     "community beach sealed off by government in September 2026, owing to safety and ecological concerns"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "NGA-152",
+   "title": "NSCDC arrests two for illegal dredging",
+   "titleEn": "NSCDC arrests two for illegal dredging",
+   "publisher": "Juliana Francis Blog",
+   "authors": "Juliana Francis",
+   "category": "News",
+   "date": "2014-12-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Monday, December 15, 2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "ng-rivers"
+   ],
+   "counties": [
+    "Ogun"
+   ],
+   "location": "Okesokori-Ikereku-Idan, Abeokuta",
+   "rivers": [
+    "Ogun River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal dredging",
+    "River sand",
+    "Arrests",
+    "Building damage",
+    "Critical infrastructure"
+   ],
+   "summary": "The Nigeria Security and Civil Defence Corps (NSCDC) in Ogun State arrested two men it said were caught dredging sand from the Ogun River at Okesokori-Ikereku-Idan in Abeokuta, an area that hosts a State Water Corporation pipeline. The corps' spokesperson said a tipper loaded with sand, phones and shovels were recovered. He said the dredging was illegal and that residents had petitioned the command because erosion from repeated dredging had weakened the foundations of their houses. According to the spokesperson, the arrested men claimed they had state government approval, which the corps said it would investigate.",
+   "hasLocalSummary": false,
+   "limitations": "Crime journalist's blog post relaying the NSCDC spokesperson's account; the suspects' claim of state approval had not been checked, and no court outcome is reported. Volumes of sand taken are not given.",
+   "url": "https://julianafrancis.blogspot.com/2014/12/nscdc-arrests-two-for-illegal-dredging.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-20",
+   "figureQuotes": [
+    "arrested two men for illegal dredging in Okesokori-Ikereku-Idan Abeokuta"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -7512,9 +7560,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Juliana Francis Blog",
+   "url": "https://julianafrancis.blogspot.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-20-16",
+   "date": "2026-12-20",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-15",
    "date": "2026-12-15",
