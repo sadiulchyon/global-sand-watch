@@ -75,7 +75,7 @@ for (const r of archive.records) {
   ok(typeof r.title === 'string' && r.title.trim(), `${r.gid}: has title`);
   ok(typeof r.summary === 'string', `${r.gid}: summary is text`);
   ok(!r.url || safeUrl(r.url), `${r.gid}: url is http(s)`);
-  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep', 'impacts', 'benefits', 'environments', 'materialKinds']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
+  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep', 'impacts', 'benefits', 'harm', 'environments', 'materialKinds']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
   ok(r.environments.length && r.environments.every(v => ENVIRONMENTS.includes(v)) && r.materialKinds.length && r.materialKinds.every(v => MATERIAL_KINDS.includes(v)), `${r.gid}: environment and material are known values`);
   ok(['Watch records', 'Research literature'].includes(r.layer), `${r.gid}: layer`);
   for (const g of r.alsoIn || []) ok(g !== r.gid, `${r.gid}: alsoIn does not point at itself`);
@@ -139,6 +139,16 @@ const benefitLens = JSON.parse(read('lenses/benefits.json'));
 const benefitNames = benefitLens.categories.map(c => c.name);
 for (const [gid, kinds] of Object.entries(benefitLens.records)) ok(archive.records.some(r => r.gid === gid) && kinds.length && kinds.every(k => benefitNames.includes(k)), `benefits: ${gid} exists and uses known kinds`);
 ok(archive.records.filter(r => r.benefits.length).length >= Object.keys(benefitLens.records).length && archive.benefits?.categories?.length === benefitNames.length, 'benefits merged into the archive');
+const harmLens = JSON.parse(read('lenses/casualties.json'));
+const recordByGid = new Map(archive.records.map(r => [r.gid, r]));
+const squash = t => String(t || '').replace(/\s+/g, ' ');
+for (const [gid, h] of Object.entries(harmLens.records)) {
+  const r = recordByGid.get(gid);
+  ok(r && h.kinds.length && h.kinds.every(k => harmLens.kinds.includes(k)), `casualties: ${gid} exists and uses known kinds`);
+  ok(r && squash([r.titleEn || r.title, r.summary].join(' ')).includes(squash(h.words)), `casualties: ${gid} words are in the record`);
+}
+for (const gid of Object.keys(harmLens.setAside || {})) ok(!harmLens.records[gid], `casualties: ${gid} is not both kept and set aside`);
+ok(archive.records.filter(r => r.harm.length).length === Object.keys(harmLens.records).length, 'casualties merged into the archive');
 if (existsSync(path.join(root, 'lenses/extraction-figures.json'))) {   // extraction figures read from each record's own amount field
   const lens = JSON.parse(read('lenses/extraction-figures.json'));
   const byGid = new Map(archive.records.map(r => [r.gid, r]));

@@ -96,6 +96,12 @@ const benefitsFile = path.join(root, 'lenses/benefits.json');
 const benefitLens = existsSync(benefitsFile) ? JSON.parse(readFileSync(benefitsFile, 'utf8')) : {records: {}, categories: []};
 for (const r of records) r.benefits = benefitLens.records[r.gid] || [];
 
+// People killed or injured: a reviewed list (lenses/casualties.json, candidates from tools/casualties/candidates.mjs),
+// not a rule, because keyword rules also catch dead rivers, fish kills, death threats and laws on deaths.
+const harmFile = path.join(root, 'lenses/casualties.json');
+const harmLens = existsSync(harmFile) ? JSON.parse(readFileSync(harmFile, 'utf8')) : {records: {}, kinds: []};
+for (const r of records) r.harm = harmLens.records[r.gid]?.kinds || [];
+
 // Extraction figures: each research record's amount field read by hand into separate figures with unit, period and scale
 // (lenses/extraction-figures.json), so the Insights page can put them on common units (public/extraction.js).
 const figuresFile = path.join(root, 'lenses/extraction-figures.json');
@@ -141,6 +147,7 @@ const archive = {
   watches: watchStatus,
   crossWatchDuplicates: crossWatch,
   benefits: {about: benefitLens.about, reviewed: benefitLens.reviewed, categories: benefitLens.categories},
+  harm: {about: harmLens.about, reviewed: harmLens.reviewed, kinds: harmLens.kinds},
   citations: {source: citeLens.source, retrieved: citeLens.retrieved, counted: Object.keys(citeLens.counts).length},
   figures: {reviewed: figureLens.reviewed, density: figureLens.density, densityNote: figureLens.densityNote, trends: figureLens.trends, excluded: (figureLens.excluded || []).length},
   ...(demand ? {demand} : {}),
