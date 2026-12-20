@@ -162,7 +162,7 @@ function panel(t, big) {
   const bw = (W - L - R) / n, X = i => L + i * bw, Y = (v, max) => T + (1 - v / max) * (H - T - B);
   const mr = Math.max(1, ...t.rec), mg = Math.max(...t.gdp.filter(v => v != null)), mc = Math.max(...t.cem.filter(v => v != null));
   const bars = t.rec.map((v, i) => v ? `<rect class="ts-bar" x="${(X(i) + bw * .12).toFixed(1)}" y="${Y(v, mr).toFixed(1)}" width="${(bw * .76).toFixed(1)}" height="${(H - B - Y(v, mr)).toFixed(1)}"><title>${t.years[i]}: ${fmt(v)} records</title></rect>` : '').join('');
-  const path = (vals, max) => isFinite(max) ? vals.map((v, i) => v == null ? null : `${(X(i) + bw / 2).toFixed(1)},${Y(v, max).toFixed(1)}`).filter(Boolean).map((p, i) => (i ? 'L' : 'M') + p).join('') : '';
+  const path = (vals, max) => isFinite(max) && max > 0 ? vals.map((v, i) => v == null ? null : `${(X(i) + bw / 2).toFixed(1)},${Y(v, max).toFixed(1)}`).filter(Boolean).map((p, i) => (i ? 'L' : 'M') + p).join('') : '';
   const fs = big ? 11 : 9.5;
   const xt = t.years.map((y, i) => y % (big ? 5 : 10) === 0 ? `<text x="${(X(i) + bw / 2).toFixed(1)}" y="${H - 6}" text-anchor="middle">${y}</text>` : '').join('');
   const yt = `<text x="${L - 4}" y="${T + 3}" text-anchor="end">${fmt(mr)}</text><text x="${L - 4}" y="${H - B}" text-anchor="end">0</text>`;
