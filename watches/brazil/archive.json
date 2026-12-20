@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "watch": "brazil",
  "records": [
   {
@@ -11434,6 +11434,54 @@
     "A extração foi embargada em julho de 2017"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BRA-236",
+   "title": "Serviço de Saneamento deverá reverter danos ambientais em Pelotas",
+   "titleEn": "Pelotas sanitation service must reverse environmental damage from irregular sand extraction near the Santa Bárbara reservoir",
+   "publisher": "Ministério Público do Estado do Rio Grande do Sul",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2012-10-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 04/10/2012 10:10",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Brazil"
+   ],
+   "basins": [
+    "br-rivers"
+   ],
+   "counties": [
+    "Rio Grande do Sul"
+   ],
+   "location": "Pelotas",
+   "rivers": [
+    "Santa Bárbara reservoir"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Court ruling",
+    "Public civil action",
+    "Municipal sand extraction",
+    "Restoration order",
+    "Permanent preservation area"
+   ],
+   "summary": "Rio Grande do Sul state prosecutors report that a local court upheld their public civil action against Pelotas' municipal sanitation authority, Sanep, over irregular sand extraction carried out by the municipality without environmental licences in a permanent preservation area near the banks of the Santa Bárbara reservoir, on land owned by Sanep. Investigators found pits, cleared vegetation and erosion at the site, and the authority had taken no steps to restore it, according to the prosecutors. The judge ordered Sanep to restore the degraded area under a technical project, with a daily fine of R$ 5 thousand for non-compliance, to be paid into the municipal environmental fund.",
+   "hasLocalSummary": false,
+   "limitations": "A prosecutors' press release describing a first-instance ruling; it gives no extraction volumes or dates of the mining, and the defendant's view is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mprs.mp.br/noticias/ambiente/29867/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "deverá pagar multa diária no valor de R$ 5 mil"
+   ],
+   "siteType": "reservoir"
   }
  ],
  "sources": [
@@ -12359,6 +12407,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-20",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-19",
    "date": "2026-12-18",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-19",
  "watch": "sri-lanka",
  "records": [
   {
@@ -5200,6 +5200,52 @@
     "They have damaged 30 or 40 acres of lands by mining clay using machines"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "LKA-110",
+   "title": "Tipper driver who ran over a police constable during a raid on illegal sand mining near the Deduru Oya arrested",
+   "titleEn": "Tipper driver who ran over a police constable during a raid on illegal sand mining near the Deduru Oya arrested",
+   "publisher": "Ada Derana",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-11-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Nov 29, 2020 02:15 PM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [],
+   "location": "Kobaigane, Nikaweratiya, Kurunegala district",
+   "rivers": [
+    "Deduru Oya"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "police death",
+    "illegal sand mining",
+    "raid",
+    "arrest"
+   ],
+   "summary": "Ada Derana reports that a police constable of the Kobaigane police station, aged thirty-two, was killed when a tipper truck ran him over at about midnight during a raid on illegal sand mining near the Deduru Oya at Kobaigane, Nikaweratiya. Police found the tipper in the Kuliyapitiya area that morning and arrested its 27-year-old operator, who police said had earlier charges of illegal sand mining. He was to be produced before the Nikaweratiya Magistrate's Court, which would also hold the inquest.",
+   "hasLocalSummary": false,
+   "limitations": "Police spokesperson's account soon after the incident; court outcome not known. Unrecognised province names omitted: North Western Province.",
+   "url": "https://adaderana.lk/news/69533",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "A 32-year-old police constable attached to the Kobaigane Police Station",
+    "The 27-year-old suspect has been arrested at around 11.30 this morning (November 29)"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -5415,6 +5461,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-14",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-13",
    "date": "2026-12-15",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "watch": "colombia",
  "records": [
   {
@@ -4386,6 +4386,104 @@
     "un volumen de producción anual de ciento veinte mil metros cúbicos por año (120.000 m³/año)"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "COL-091",
+   "title": "Notificación por aviso: auto de trámite por el cual se ordena el inicio de un procedimiento sancionatorio ambiental",
+   "titleEn": "Valle del Cauca environmental authority opens sanction proceedings over machine extraction of river material from the Morales River at El Picacho, Tuluá",
+   "publisher": "Corporación Autónoma Regional del Valle del Cauca (CVC)",
+   "authors": "CVC Dirección Ambiental Regional Centro Norte",
+   "category": "Official",
+   "date": "2025-10-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Tuluá, 24 de octubre de 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Valle del Cauca"
+   ],
+   "location": "El Picacho, Tuluá municipality",
+   "rivers": [
+    "Morales River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Sanction proceedings",
+    "Illegal extraction",
+    "Seizure",
+    "Heavy machinery"
+   ],
+   "summary": "The Valle del Cauca regional environmental authority (CVC) published a notice of an order opening environmental sanction proceedings over extraction of river-carried material from the Morales River. According to the police report it cites, a dump-truck driver was caught in the act in the bed of the Morales River at El Picacho, Tuluá, extracting material with heavy machinery and without any permit, and the material was seized. The authority's watershed unit then issued a technical opinion on the facts before the order was made. The notice was posted because personal notification had failed.",
+   "hasLocalSummary": false,
+   "limitations": "An administrative notice opening proceedings; the facts are as reported by the police and no finding of liability has been made. The seizure was small. The individuals named in the notice are not named here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cvc.gov.co/sites/default/files/2025-10/Notificaci%C3%B3n%20por%20Aviso%20-%20Jes%C3%BAs%20Orlando%20Manzano%20Reyes.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "con un volumen aproximado de dos metros cúbicos (2 m³) de material incautado",
+    "auto de trámite del 03 de octubre de 2025"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "COL-092",
+   "title": "Resolución por medio de la cual se impone una medida preventiva",
+   "titleEn": "Cornare imposes preventive measure after excavator and dump trucks found taking beach material from the Santo Domingo River in Cocorná",
+   "publisher": "Corporación Autónoma Regional de las Cuencas de los Ríos Negro y Nare (Cornare)",
+   "authors": "Cornare, Subdirección General de Servicio al Cliente",
+   "category": "Official",
+   "date": "2025-03-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10/03/2025 16:07:21",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Antioquia"
+   ],
+   "location": "Vereda Santa Cruz, Cocorná municipality",
+   "rivers": [
+    "Santo Domingo River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Preventive measure",
+    "Illegal extraction",
+    "Heavy machinery",
+    "Channel obstruction"
+   ],
+   "summary": "Cornare, the regional environmental authority for the Negro and Nare basins, imposed a preventive measure after a complaint that works with heavy machinery for extracting material were blocking and narrowing the channel of the Santo Domingo River at vereda Santa Cruz, Cocorná. Its inspectors found a tracked backhoe and dump trucks on a riverside property, reportedly used to extract and haul beach material taken from the river. The resolution notes that the property lies in the Samaná Norte watershed plan, and that the activities inside the river fell in areas of environmental importance, ecological restoration and natural hazard.",
+   "hasLocalSummary": false,
+   "limitations": "A preventive measure based on an inspection; responsibility has not been established. The same stretch of river was the subject of an earlier Cornare measure in 2022; this one follows a new complaint in 2025. The date is the document's filing stamp. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cornare.gov.co/boletin_oficial/2025/marzo/res/RE-00883-2025.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "una maquina retro excavadora tipo oruga y 2 volquetas",
+    "queja con radicado No.SCQ-131-0139-2025 del 30 de enero de 2025"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -4651,6 +4749,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-17",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-16",
    "date": "2026-12-18",

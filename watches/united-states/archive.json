@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "watch": "united-states",
  "records": [
   {
@@ -26533,6 +26533,105 @@
     "the annual extraction of 40,000 cubic yards of sand and gravel from Trinity River gravel bars"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "USA-567",
+   "title": "The Surface Mining of Sand and Gravel on the Mad River",
+   "titleEn": "The Surface Mining of Sand and Gravel on the Mad River: supplemental EIR filed by Humboldt County (1993)",
+   "publisher": "CEQAnet (California State Clearinghouse), for the County of Humboldt",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1993-05-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Received 5/5/1993",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United States"
+   ],
+   "basins": [
+    "us-pacific"
+   ],
+   "counties": [
+    "California"
+   ],
+   "location": "Arcata and Blue Lake, Humboldt County",
+   "rivers": [
+    "Mad River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental review",
+    "Instream gravel mining",
+    "Extraction volumes",
+    "County permits"
+   ],
+   "summary": "Humboldt County lodged a supplemental environmental impact report with California's State Clearinghouse in May 1993 for surface mining of sand and gravel on the Mad River. The project covers the annual extraction of sand and gravel from the river between the old Swasey Dam site and the railroad bridge downstream of the highway bridge, near Arcata and Blue Lake; the listing gives the annual ceiling as 510,00 cubic yards, apparently a typing error. The state review period ran from 5 May to 18 June 1993. The project file holds 62 documents.",
+   "hasLocalSummary": false,
+   "limitations": "A database listing of a filed environmental document; the report itself is not online and the listing does not show what was approved or extracted. The volume figure as printed (510,00) appears to be mistyped and is reported as given.",
+   "url": "https://ceqanet.lci.ca.gov/1992083049/2",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "THE ANNUAL EXTRACTION OF UP TO 510,00 CUBIC YARDS OF SAND AND GRAVEL FROM THE MAD RIVER",
+    "State Review Period End 6/18/1993",
+    "62 Documents in Project"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "USA-568",
+   "title": "Lake or Streambed Alteration Agreement No. 1600-2014-0068-R1 - Willow Creek/McKnight Gravel Extraction Project",
+   "titleEn": "Streambed alteration agreement for gravel extraction from the Willow Creek and McKnight bars of the Trinity River (2014)",
+   "publisher": "CEQAnet (California State Clearinghouse), for the California Department of Fish and Wildlife, Northern Region",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-09-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Received 9/24/2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United States"
+   ],
+   "basins": [
+    "us-pacific"
+   ],
+   "counties": [
+    "California"
+   ],
+   "location": "Willow Creek, Humboldt County",
+   "rivers": [
+    "Trinity River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Instream gravel mining",
+    "Streambed alteration agreement",
+    "Extraction volumes",
+    "Commercial aggregate"
+   ],
+   "summary": "The California Department of Fish and Wildlife filed a notice of determination for a streambed alteration agreement covering commercial aggregate extraction from the channel of the Trinity River near Willow Creek in Humboldt County. The permittee proposed to remove up to 40,000 cubic yards of gravel from the Willow Creek bar and up to 10,000 cubic yards from the McKnight bar, through two encroachments into the channel. The department, acting as a responsible agency, approved the agreement on 16 September 2014 and found that the project would not have a significant effect on the environment, with mitigation measures made a condition of approval.",
+   "hasLocalSummary": false,
+   "limitations": "A notice of determination; it gives proposed maximum volumes, not amounts actually removed, and does not describe the river's condition.",
+   "url": "https://ceqanet.lci.ca.gov/1992102839/2",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "remove up to 40,000 cubic yards of gravel from the Willow Creek bar",
+    "up to 10,000 cubic yards of gravel from the McKnight bar",
+    "Approved On 9/16/2014"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -28275,9 +28374,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "CEQAnet (California State Clearinghouse), for the County of Humboldt",
+   "url": "https://ceqanet.lci.ca.gov/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "CEQAnet (California State Clearinghouse), for the California Department of Fish and Wildlife, Northern Region",
+   "url": "https://ceqanet.lci.ca.gov/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-22",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "removal-2026-12-18-21",
    "date": "2026-12-18",

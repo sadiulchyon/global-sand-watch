@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-19",
  "watch": "philippines",
  "records": [
   {
@@ -6197,6 +6197,54 @@
     "Almost 2,000 residents from various sectors of this town staged a rally"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PHL-130",
+   "title": "9 men nabbed for ‘quarrying’",
+   "titleEn": "9 men nabbed for 'quarrying'",
+   "publisher": "The Freeman (Philstar.com)",
+   "authors": "Mylen P. Manto",
+   "category": "News",
+   "date": "2019-07-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: July 4, 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Cebu"
+   ],
+   "location": "Barangay Kaluangan, Asturias",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal quarrying",
+    "arrests",
+    "provincial quarry ban",
+    "trucks seized"
+   ],
+   "summary": "The Freeman reports that nine people were arrested on a Tuesday afternoon for allegedly quarrying illegally in Barangay Kaluangan, Asturias, Cebu, a little over a day after Governor Gwen Garcia issued a memorandum stopping all quarrying in the province. Police said the suspects were caught extracting sand and gravel from the river and loading it into three trucks, and that charges were being prepared for the provincial prosecutor. The governor said Memorandum Circular No. 4-2019, issued on June 30, aimed to end unabated illegal quarrying and the environmental degradation that worsens calamities.",
+   "hasLocalSummary": false,
+   "limitations": "Police allegations at arrest; the river is not named on the page.",
+   "url": "https://www.philstar.com/the-freeman/cebu-news/2019/07/04/1931828/9-men-nabbed-quarrying",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "nine persons were arrested Tuesday afternoon for their alleged involvement in illegal quarrying",
+    "extracting sand and gravel in the river and loading it into three trucks",
+    "Memorandum Circular No. 4-2019 last June 30"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -6632,6 +6680,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-14",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-13",
    "date": "2026-12-15",

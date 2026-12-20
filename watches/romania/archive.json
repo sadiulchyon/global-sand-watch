@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-19",
  "watch": "romania",
  "records": [
   {
@@ -4217,6 +4217,108 @@
     "Bărbatul a fost obligat să achite statului suma de 200 de lei, reprezentând cheltuieli judiciare."
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "ROU-087",
+   "title": "Firmă din Cluj obligată definitiv să plătească 35.000 de lei pentru exploatare ilegală de agregate minerale din albia unui râu",
+   "titleEn": "Cluj firm finally ordered to pay a 35,000 lei fine for illegal extraction of aggregates from a riverbed at Aghireș",
+   "publisher": "Actual de Cluj",
+   "authors": "Actual de Cluj",
+   "category": "News",
+   "date": "2026-08-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: aug. 11, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Cluj"
+   ],
+   "location": "Aghireș, Cluj county",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "fine upheld",
+    "court ruling",
+    "bank instability",
+    "groundwater exposed"
+   ],
+   "summary": "Actual de Cluj reports that the Cluj Tribunal definitively rejected a company's appeal against a 35,000 lei fine from the Someș-Tisa basin water administration. Inspectors acting on a complaint on 8 June 2022 found the firm digging sand and gravel with two excavators directly in the major bed of a watercourse at Aghireș without a water-management permit, taking it to its sorting plant. The digging had reached groundwater, and about 500 metres of bank had been covered with stripped material, some of it sliding into the water. The firm argued it only bought gravel, but the courts upheld the fine.",
+   "hasLocalSummary": false,
+   "limitations": "The watercourse is not named in the article; the company is not named. English headline and summary are machine-assisted translations.",
+   "url": "https://actualdecluj.ro/firma-din-cluj-obligata-definitiv-sa-plateasca-35-000-de-lei-pentru-exploatare-ilegala-de-agregate-minerale-din-albia-unui-rau/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "amendată cu 35.000 de lei",
+    "pe 8 iunie 2022",
+    "Activitatea se desfășura cu două excavatoare",
+    "pe o lungime de circa 500 de metri"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "ROU-088",
+   "title": "Râuri distruse de explatări ilegale în Bistrița-Năsăud: Garda de Mediu depune plângere penală",
+   "titleEn": "Rivers damaged by illegal extraction in Bistrița-Năsăud: Environmental Guard files criminal complaints",
+   "publisher": "Stiripesurse (citing AGERPRES)",
+   "authors": "Mirea Andreea",
+   "category": "News",
+   "date": "2025-04-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicat: 08-04-2025",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Bistrița-Năsăud"
+   ],
+   "location": "Bistrița-Năsăud county",
+   "rivers": [
+    "Someșul Mare",
+    "Anieș",
+    "Budac"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "criminal complaint",
+    "unidentified offenders",
+    "inspections",
+    "fines"
+   ],
+   "summary": "Stiripesurse, citing AGERPRES, reports that the Bistrița-Năsăud county Environmental Guard had filed criminal complaints since the start of the year over three cases of illegal extraction from riverbeds. Inspectors found pits from which gravel had been taken illegally on the Someșul Mare, Anieș and Budac rivers; the offenders could not be identified, so the police were asked to investigate. In the first quarter the office, with seven commissioners, carried out 156 inspections, imposing 11 fines worth 144.500 lei and seven warnings, and suspended four firms with expired environmental permits.",
+   "hasLocalSummary": false,
+   "limitations": "Agency statement; the fines are for all inspections, not only gravel extraction. English headline and summary are machine-assisted translations.",
+   "url": "https://www.stiripesurse.ro/rauri-distruse-de-explatari-ilegale-in-bistrita-nasaud-garda-de-mediu-depune-plangere-penala_3641575.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "acte de sesizare penală pentru trei situaţii de exploatări ilegale din albiile unor râuri",
+    "deservită de şapte comisari, a efectuat 156 de controale, în urma cărora au fost aplicate 11 amenzi, în valoare de 144.500 de lei, şi şapte avertismente",
+    "au fost dispuse patru suspendări de activitate"
+   ],
+   "siteType": "river channel"
   }
  ],
  "sources": [
@@ -4599,9 +4701,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Actual de Cluj",
+   "url": "https://actualdecluj.ro/",
+   "kind": "News",
+   "languages": [
+    "Romanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Stiripesurse (citing AGERPRES)",
+   "url": "https://www.stiripesurse.ro/",
+   "kind": "News",
+   "languages": [
+    "Romanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-13",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-12",
    "date": "2026-12-15",
