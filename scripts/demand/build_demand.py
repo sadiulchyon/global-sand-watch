@@ -5,6 +5,8 @@ Inputs, in this folder:
   un-minerals-2019-2022.csv  UN SDG 12.2.2 domestic material consumption of non-metallic minerals
                              (UNEP IRP Global Material Flows Database), mean of 2019-2022, with
                              World Bank GDP per person (constant 2015 US$), urban share and population.
+  gdp-by-year.csv            World Bank WDI NY.GDP.MKTP.KD (GDP, constant 2015 US$) by year from 2000.
+  cement-co2-by-year.csv     Global Carbon Project cement process CO2 (Mt, via Our World in Data co2-data) by year from 2000.
   cement-2019-2023.csv       cement (USGS tonnage, or Global Carbon Project process CO2 x 2.14),
                              mean of 2019-2023, and whether the country has clinker kilns.
 Countries over 0.5 million people. Archive record counts are not stored: the site counts them live.
@@ -55,6 +57,21 @@ for name, e in out.items():
         if e.get(k) is not None:
             e[k] = round(e[k])
 
+# Year-by-year series from 2000, for the over-time chart: GDP (US$) and cement (t, process CO2 x 2.14).
+FIRST = 2000
+CO2_TO_CEMENT = 2.14
+byiso = {e['iso3']: e for e in out.values()}
+def series(fname, col, scale):
+    got = {}
+    for r in csv.DictReader(open(here / fname, encoding='utf-8')):
+        if r['iso3'] in byiso and num(r[col]) is not None:
+            got.setdefault(r['iso3'], {})[int(r['year'])] = num(r[col]) * scale
+    return got
+for key, got in (('gdpYears', series('gdp-by-year.csv', 'gdp_2015usd', 1)), ('cementYears', series('cement-co2-by-year.csv', 'cement_co2_mt', 1e6 * CO2_TO_CEMENT))):
+    for iso, ys in got.items():
+        last = max(ys)
+        byiso[iso][key] = [float(f'{ys[y]:.3g}') if y in ys else None for y in range(FIRST, last + 1)]
+
 doc = {
     'about': 'Construction-mineral demand by country, for comparison with the archive (T45, 18 December 2026). '
              'Non-metallic minerals are mostly sand, gravel and crushed rock, but also limestone and clay.',
@@ -64,7 +81,10 @@ doc = {
         'gdp': 'World Bank WDI NY.GDP.PCAP.KD (GDP per person, constant 2015 US$), mean of 2019-2022.',
         'urban': 'World Bank WDI SP.URB.TOTL.IN.ZS (urban population, % of total), mean of 2019-2022.',
         'pop': 'World Bank WDI SP.POP.TOTL, mean of 2019-2022.',
+        'gdpYears': 'World Bank WDI NY.GDP.MKTP.KD (GDP, constant 2015 US$), each year from 2000.',
+        'cementYears': 'Global Carbon Project cement process CO2 (via Our World in Data co2-data) x 2.14 t cement per t CO2, each year from 2000. Tracks clinker made in the country, so countries that import clinker sit too low.',
     },
+    'firstYear': FIRST,
     'concreteFactor': 6.5,
     'countries': dict(sorted(out.items())),
 }

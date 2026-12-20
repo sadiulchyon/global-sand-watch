@@ -352,3 +352,21 @@
 .dm-lists p { margin: 6px 0; font-size: 14px; line-height: 1.55; color: var(--ink); max-width: 92ch; }
 .dm-lists a { color: var(--river); font-weight: 600; }
 @media (max-width: 620px) { .dm-lists p { font-size: 13px; } .dm-keyline { font-size: 11.5px; } }
+.ts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 18px; margin: 14px 0 4px; max-width: 1080px; }
+.ts-grid.one { grid-template-columns: 1fr; max-width: 760px; }
+.ts-panel { margin: 0; }
+.ts-panel figcaption { font-size: 13px; color: var(--muted); margin: 0 0 2px; line-height: 1.35; }
+.ts-panel figcaption a { color: var(--ink); font-weight: 600; margin-right: 4px; }
+.ts-panel figcaption span { white-space: nowrap; }
+.ts-panel svg { width: 100%; height: auto; display: block; font-family: var(--sans); overflow: visible; }
+.ts-bar { fill: color-mix(in srgb, var(--sandbar) 60%, transparent); }
+.ts-bar:hover { fill: var(--sandbar); }
+.ts-gdp, .ts-cem { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.ts-gdp { stroke: var(--river); stroke-dasharray: 5 3; }
+.ts-cem { stroke: var(--accent-2, #7b351f); }
+.ts-k { display: inline-block; width: 18px; height: 0; border-top: 2px solid; }
+.ts-k.bar { width: 10px; height: 10px; border: 0; background: color-mix(in srgb, var(--sandbar) 60%, transparent); }
+.ts-k.gdp { border-color: var(--river); border-top-style: dashed; }
+.ts-k.cem { border-color: var(--accent-2, #7b351f); }
+@media (max-width: 900px) { .ts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .ts-grid { grid-template-columns: 1fr; } }
