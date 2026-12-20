@@ -325,7 +325,10 @@
     {"id":"LIT-1142","text":"the annual controlled extraction volume of 6.4 million tons","place":"Anhui section of the Yangtze River","scale":"reach","kind":"rate","v":6400000,"unit":"ton","act":"licensed"},
     {"id":"LIT-1213","text":"over 20 million tonnes/year","place":"Continental shelf around Great Britain","scale":"country","kind":"rate","v":20000000,"unit":"t","min":true,"act":"dredging"},
     {"id":"LIT-1215","text":"approximately 53 million m3 of sand and gravel are extracted from licensed areas of the seabed","place":"ICES Area, North-east Atlantic","scale":"region","kind":"rate","v":53000000,"unit":"m3","act":"licensed"},
-    {"id":"LIT-1228","text":"an annual sediment mining of 16 million tons","place":"Shi-ting River","scale":"river","kind":"rate","v":16000000,"unit":"ton"}
+    {"id":"LIT-1228","text":"an annual sediment mining of 16 million tons","place":"Shi-ting River","scale":"river","kind":"rate","v":16000000,"unit":"ton"},
+    {"id":"LIT-1242","text":"an average annual rate of ~42 Mm3","place":"Tiền River and the Vietnamese Mekong Delta","scale":"delta","kind":"rate","v":42000000,"unit":"m3"},
+    {"id":"LIT-1256","text":"estimated to remove 40 to 50 billion metric tons of sand each year","place":"World","scale":"world","kind":"rate","v":[40000000000,50000000000],"unit":"t"},
+    {"id":"LIT-1271","text":"In 2008, the dredged area totaled 137.9 km2, extracting 21.24 million tons of sand and gravel","place":"Licensed marine aggregate areas, UK waters","scale":"country","kind":"rate","v":21240000,"unit":"ton","years":[2008,2008],"act":"dredging","area":137900000}
   ],
   "excluded": [
     {"id":"LIT-0706","text":"350 truck loads per day","reason":"truck loads, no volume or mass unit"},
