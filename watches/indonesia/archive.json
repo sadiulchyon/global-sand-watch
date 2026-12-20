@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-19",
  "watch": "indonesia",
  "records": [
   {
@@ -13907,6 +13907,56 @@
     "sejak izin terbit pada Februari 2024"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "IDN-287",
+   "title": "KKP Hentikan dan Periksa Kapal Isap Pasir Laut Berbendera Belanda di Teluk Jakarta",
+   "titleEn": "Fisheries ministry stops and inspects Dutch-flagged sea-sand dredger in Jakarta Bay",
+   "publisher": "Metro TV News (Medcom)",
+   "authors": "Achmad Zulfikar Fazli",
+   "category": "News",
+   "date": "2023-10-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29 October 2023 06:12",
+   "studyPeriod": "Not specified",
+   "language": "Indonesian",
+   "countries": [
+    "Indonesia"
+   ],
+   "basins": [
+    "id-coast"
+   ],
+   "counties": [
+    "Banten"
+   ],
+   "location": "Jakarta Bay; dredging off Pulau Tunda, Banten; sand intended for reclamation at Kalibaru",
+   "rivers": [
+    "Jakarta Bay",
+    "Waters off Pulau Tunda"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sea sand dredging",
+    "no marine spatial permit",
+    "vessel sealed",
+    "reclamation fill"
+   ],
+   "summary": "Metro TV News reports that the fisheries ministry's surveillance directorate stopped and inspected the Dutch-flagged suction dredger MV Vox Maxima in Jakarta Bay on suspicion of dredging sea sand without the marine spatial-use approval (PKKPRL) or a ministry permit. The director general said a patrol vessel had watched it dredging off Pulau Tunda, Banten; the ship was carrying 24 thousand cubic metres of sand from one trip, meant for a roughly 100-hectare port reclamation at Kalibaru. The chartering company was told to complete its permits, and its parent company's director called it a misunderstanding. The vessel, with 40 crew, was sealed and escorted to Tanjung Priok.",
+   "hasLocalSummary": false,
+   "limitations": "Ministry's account at the time of the stop; the outcome of the case is not reported. English headline and summary are machine-assisted translations. Unrecognised province names omitted: DKI Jakarta.",
+   "url": "https://www.metrotvnews.com/read/b3JCrj9y-kkp-hentikan-dan-periksa-kapal-isap-pasir-laut-berbendera-belanda-di-teluk-jakarta",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "membawa muatan pasir laut sebanyak 24 ribu meter kubik",
+    "reklamasi proyek Pelindo kurang lebih 100 hektare di Kalibaru",
+    "menampung 40 awak kapal telah disegel"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -15099,9 +15149,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Metro TV News (Medcom)",
+   "url": "https://www.metrotvnews.com/",
+   "kind": "News",
+   "languages": [
+    "Indonesian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-15",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-14",
    "date": "2026-12-15",

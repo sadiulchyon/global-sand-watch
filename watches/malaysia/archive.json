@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-19",
  "watch": "malaysia",
  "records": [
   {
@@ -6283,6 +6283,52 @@
     "Akta Pelantar Benua 1966 (Akta 83)"
    ],
    "siteType": "Seabed / marine"
+  },
+  {
+   "id": "MYS-132",
+   "title": "PH pantau kerja korek pasir di Melaka: Norhizam",
+   "titleEn": "Melaka government monitoring sand dredging near the Rembau river: Norhizam",
+   "publisher": "Sinar Harian",
+   "authors": "Nor Farhana Yaacob",
+   "category": "News",
+   "date": "2019-04-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 08 Apr 2019 4:20 pm",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-rivers"
+   ],
+   "counties": [],
+   "location": "Near the Rembau river, Melaka Tengah",
+   "rivers": [
+    "Sungai Rembau"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dredging permit",
+    "trial period",
+    "compensation",
+    "water turbidity",
+    "state oversight"
+   ],
+   "summary": "Sinar Harian reports that Melaka's state executive councillor for agriculture said the state would not allow river dredging and deepening, but that a sand dredging and river deepening project near the Rembau river had been approved by the previous government and had to continue, since stopping it would mean paying compensation. The state allowed it a six-month trial under monitoring and would stop it if it harmed the river, for example by making the water murky. He said he would find out how the dredging company had been approved.",
+   "hasLocalSummary": false,
+   "limitations": "Statement by a state politician; the company and permitted volumes are not named. English headline and summary are machine-assisted translations. Unrecognised state names omitted: Melaka.",
+   "url": "https://www.sinarharian.com.my/ampArticle/22427",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-19",
+   "figureQuotes": [
+    "kita benarkan projek itu dijalankan dalam percubaan selama enam bulan"
+   ],
+   "siteType": "river channel"
   }
  ],
  "sources": [
@@ -6528,6 +6574,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-19-13",
+   "date": "2026-12-19",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-12",
    "date": "2026-12-15",
