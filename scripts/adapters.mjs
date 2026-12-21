@@ -55,6 +55,32 @@ export const THEMES = [
 // legal finding.
 export const ILLICIT = /illegal|illicit|unlawful|unauthori[sz]ed|unlicen[sc]ed|unpermitted|non-?permitted|unregulated|uncontrolled|clandestin|smuggl|\bthefts?\b|\bstolen\b|\bsteal(s|ing)?\b|\bloot|mafia|black market|without (a |any |valid |proper |the )?(permits?|licen[cs]es?|permission|authori[sz]ation|approval)|\bno (valid )?(permits?|licen[cs]es?)\b|(beyond|exceed\w*|outside) (the |its |their )?(permitted|licen[cs]ed|approved|allowed|authori[sz]ed)/i;
 export const illicitFor = r => ILLICIT.test([r.title, r.titleEn, r.summary, ...(r.topics || [])].filter(Boolean).join(' | '));
+// Enforcement steps a record reports (Insights, "How far does enforcement go?"): read by rule, sentence by sentence,
+// from the English title and summary. A step counts only where the sentence states it as done: wording that is
+// negated (no arrests), possible (could be fined, up to five years) or asked for (demanded the arrest of) is skipped.
+// Convictions and sentences are not set here; they come from a list read by hand (lenses/enforcement.json), because
+// most keyword matches for prison terms describe what a law allows.
+export const STEPS = [
+  ['Seizure', /\b(seiz(ed|es|ing|ures?)|impound(ed|s|ing)?|confiscat(ed|es|ing|ions?)|forfeit(ed|ure)?)\b/gi],
+  ['Arrest', /\b(arrest(ed|s|ing)?|detain(ed|s|ing)?|detentions?|apprehend(ed|s|ing)?|nabbed|taken into custody|remanded|(police|judicial) custody|sent to (jail|prison))\b/gi],
+  ['Case or charge', /\b(charged (with|under|over|for|in)|(was|were|been) charged|charges (were|was|have been|had been) (filed|brought|laid|framed|pressed)|prosecut(ed|es|ing|ions?)|indict(ed|ments?)|first information reports?|cases? (was |were |has been |have been |had been )?(registered|filed|lodged|opened|booked)|(registered|filed|lodged|opened) (a |an |\d+ |two |three |four |five |several |criminal |police |separate |new )*(cases?|criminal complaints?|criminal proceedings)|booked|charge ?sheet(ed|s)?|criminal (cases?|proceedings|investigations?|complaints?)|(stood|on|went on|put on|facing) trial)\b|\bFIRs?\b/g],
+  ['Fine', /\b(fined|fines? (of|totall?ing|worth|amounting)|fines (were|was) (imposed|levied|issued|collected)|(imposed|levied|issued|collected|slapped|handed) (a |an |\w+ )?(fines?|penalt(y|ies))|penalt(y|ies) (of|totall?ing|worth|amounting)|penalt(y|ies) (was|were) (imposed|levied|collected)|penali[sz]ed|in fines|in penalties)\b/gi]
+];
+// Case-sensitive, so that the month of May and names are not read as "may". A cue counts only inside the same clause
+// (no comma between it and the step) and at most three words before it.
+const STEP_OFF_BEFORE = /\b([Nn]o|[Nn]ot|[Nn]ever|[Ww]ithout|[Nn]one|[Nn]obody|[Nn]o one|yet to|failed? to|fails to|unable to|will|would|could|can|cannot|may|might|should|must|shall|to be|liable (to|for)|faces?|faced|facing|false|fake|fabricated|extort\w*|public[- ]interest|risks?|risked|threaten\w*|[Dd]emand\w*|[Cc]alls? for|called for|calling for|[Uu]rg\w+|sought|seeks?|seeking|warn\w* (of|that|against|about)|[Ii]f|[Uu]nless|whether|powers? to|allows?( for)?|provid\w+ for|propos\w+|plans? to|vow\w*|pledg\w*|promis\w*|punishable (by|with)|carr(y|ies|ying)|maximum|subject to|instead of|rather than|lack of|absence of|order\w* to|directed to|instructed to|asked to|want\w*|avoid\w*|escap\w*|fear\w* of|threat of|for fear of|efforts? to|continu\w+ to|trying to|tried to|way to|in order to|[Oo]n conviction( on)?)\s+([^\s,;:]+\s+){0,3}$|\bto\s+$/;
+const STEP_OFF_AFTER = /^\s*([^\s,;:]+\s+){0,2}(of )?(up to|as high as|as much as)\b|^\s+warrants?\b|^\W*([^\s;:]+\s+){0,5}(would be|will be|to follow)\b/i;
+export const sentencesOf = r => [r.titleEn || r.title, r.summary].filter(Boolean).join(' || ').split(/(?<=[.!?;])\s+|\s*\|\|\s*/).map(s => s.trim()).filter(Boolean);
+export const SENTENCE_STEP = 'Conviction or sentence';
+export function stepsFor(r) {
+  const found = [];
+  const sentences = sentencesOf(r);
+  for (const [name, re] of STEPS) {
+    const stated = sentences.some(s => [...s.matchAll(re)].some(m => !STEP_OFF_BEFORE.test(s.slice(0, m.index)) && !STEP_OFF_AFTER.test(s.slice(m.index + m[0].length))));
+    if (stated) found.push(name);
+  }
+  return found;
+}
 export function themesFor(...texts) {
   const corpus = texts.flat().filter(Boolean).join(' | ');
   return THEMES.filter(([, re]) => re.test(corpus)).map(([name]) => name);

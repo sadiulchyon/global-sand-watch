@@ -1,7 +1,7 @@
 import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
-import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
+import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
 // The feed can be disabled separately, leaving Option A and its original sidebar intact.
@@ -408,6 +408,7 @@ const FACETS = {
   domain: {label: 'Impact domain', all: 'Any impact domain', values: r => r.domains || [], order: DOMAINS},
   impact: {label: 'Reported impact', all: 'Any reported impact', values: r => r.impacts || [], order: IMPACT_NAMES},
   benefit: {label: 'Reported benefit', all: 'Any reported benefit', values: r => r.benefits || []},
+  step: {label: 'Enforcement step', all: 'Any enforcement step', values: r => r.steps || [], order: ENFORCEMENT_STEPS},
   unep: {label: 'UNEP 2026 front', all: 'Any front', values: r => (r.unep || []).map(String), order: UNEP.map(u => String(u.n)), name: v => `${v}. ${UNEP[v - 1]?.label || ''}`},
   list: {label: 'Research source list', all: 'Any source list', values: r => r.lists || []},
   source: {label: 'Source', all: 'All sources', values: r => [r.outlet], limit: 300},
@@ -415,7 +416,7 @@ const FACETS = {
   river: {label: 'River', all: 'All rivers', values: r => r.rivers, limit: 150},
   review: {label: 'Review', all: 'Any review status', values: r => [r.review]}
 };
-const MAIN = ['basin', 'country', 'region', 'category', 'env', 'material'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'source', 'language', 'river', 'review', 'from', 'to'];
+const MAIN = ['basin', 'country', 'region', 'category', 'env', 'material'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'step', 'unep', 'list', 'source', 'language', 'river', 'review', 'from', 'to'];
 const LAYERS = [['', 'All'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']];
 let current = [];   // the records in view, for export
 
@@ -1030,6 +1031,7 @@ function detail(gid) {
     ['Rivers', esc(r.rivers.join(', '))],
     ['Materials', esc(r.materials.join(', '))],
     ['People harmed', r.harm?.length ? `${esc(r.harm.join(', '))} reported <span class="how">(read by hand)</span>` : ''],
+    ['Enforcement reported', r.steps?.length ? `${esc(r.steps.join(', '))} <span class="how">(indexed by rule; convictions read by hand)</span>` : ''],
     ['Wording', r.illicit ? 'Uses illegal, unregulated or similar words <span class="how">(indexed by rule)</span>' : ''],
     ['Sand or gravel', r.materialKinds?.length ? `${esc(r.materialKinds.join(', '))} <span class="how">(indexed by rule)</span>` : ''],
     ['Reported extraction', esc(r.reported?.amount || '')],

@@ -6,9 +6,9 @@ import {compareThemes, countryMix, histories, benefitRows, extractionRows} from 
 import {readFileSync, existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {adapt, riverFacet, themesFor, lensesFor, listsFor, environmentsFor, materialKindsFor, ENVIRONMENTS, MATERIAL_KINDS, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS, IMPACTS} from './adapters.mjs';
+import {adapt, stepsFor, riverFacet, themesFor, lensesFor, listsFor, environmentsFor, materialKindsFor, ENVIRONMENTS, MATERIAL_KINDS, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS, IMPACTS} from './adapters.mjs';
 import {normalize as normalizeFigure, SCALES} from '../public/extraction.js';
-import {UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
+import {UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = p => readFileSync(path.join(root, p), 'utf8');
@@ -75,7 +75,7 @@ for (const r of archive.records) {
   ok(typeof r.title === 'string' && r.title.trim(), `${r.gid}: has title`);
   ok(typeof r.summary === 'string', `${r.gid}: summary is text`);
   ok(!r.url || safeUrl(r.url), `${r.gid}: url is http(s)`);
-  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep', 'impacts', 'benefits', 'harm', 'environments', 'materialKinds']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
+  for (const k of ['countries', 'rivers', 'topics', 'themes', 'materials', 'stages', 'domains', 'unep', 'impacts', 'benefits', 'harm', 'steps', 'environments', 'materialKinds']) ok(Array.isArray(r[k]), `${r.gid}: ${k} is a list`);
   ok(r.environments.length && r.environments.every(v => ENVIRONMENTS.includes(v)) && r.materialKinds.length && r.materialKinds.every(v => MATERIAL_KINDS.includes(v)), `${r.gid}: environment and material are known values`);
   ok(['Watch records', 'Research literature'].includes(r.layer), `${r.gid}: layer`);
   for (const g of r.alsoIn || []) ok(g !== r.gid, `${r.gid}: alsoIn does not point at itself`);
@@ -149,6 +149,16 @@ for (const [gid, h] of Object.entries(harmLens.records)) {
 }
 for (const gid of Object.keys(harmLens.setAside || {})) ok(!harmLens.records[gid], `casualties: ${gid} is not both kept and set aside`);
 ok(archive.records.filter(r => r.harm.length).length === Object.keys(harmLens.records).length, 'casualties merged into the archive');
+const stepLens = JSON.parse(read('lenses/enforcement.json'));
+for (const [gid, s] of Object.entries(stepLens.records)) {
+  const r = recordByGid.get(gid);
+  ok(r && r.layer === 'Watch records' && squash([r.titleEn || r.title, r.summary].join(' ')).includes(squash(s.words)), `enforcement: ${gid} is a watch record and its words are in the record`);
+}
+for (const gid of Object.keys(stepLens.setAside || {})) ok(!stepLens.records[gid], `enforcement: ${gid} is not both kept and set aside`);
+ok(archive.records.filter(r => r.steps.includes(archive.enforcement.steps.at(-1))).length === Object.keys(stepLens.records).length, 'convictions and sentences merged into the archive');
+ok(archive.enforcement.steps.join() === ENFORCEMENT_STEPS.join(), 'the site lists the enforcement steps the build sets');
+ok(archive.records.every(r => r.steps.every(s => archive.enforcement.steps.includes(s))) && archive.enforcement.prison.length > 0, 'enforcement steps use known names and the prison list is filled');
+ok(stepsFor({summary: 'Police seized two dredgers and arrested three men in May.'}).join() === 'Seizure,Arrest' && !stepsFor({summary: 'Offenders face a fine of up to Tk 10 lakh. No arrests were made, and residents demanded the seizure of the dredgers.'}).length, 'enforcement steps count only what is stated as done');
 if (existsSync(path.join(root, 'lenses/extraction-figures.json'))) {   // extraction figures read from each record's own amount field
   const lens = JSON.parse(read('lenses/extraction-figures.json'));
   const byGid = new Map(archive.records.map(r => [r.gid, r]));
