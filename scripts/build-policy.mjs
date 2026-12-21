@@ -43,6 +43,10 @@ for (const t of insights.tools) {
   }
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+// Questions kept off the site (owner, 21 December 2026): enforcement in practice is not something laws
+// document; it is measured from the press records instead. insights.py may still write it; it is dropped here.
+const HIDDEN_QUESTIONS = ['enforcement'];
+insights.coverage = insights.coverage.filter(q => !HIDDEN_QUESTIONS.includes(q.id));
 const updated = countries.map(c => c.updated || '').sort().pop() || '';
 writeFileSync(path.join(root, 'public/data/policy.json'), JSON.stringify({schemaVersion: 2, updated, countries, insights}) + '\n');
 console.log(`Policy documents: ${countries.reduce((n, c) => n + c.documents.length, 0)} from ${countries.length} countries -> public/data/policy.json`);
