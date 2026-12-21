@@ -79,7 +79,7 @@ FAR_KM, HOMONYM_KM = 60, 40
 # Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
-REVIEWED_WRONG = {'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
+REVIEWED_WRONG = {'india:IND-2491', 'china:CHN-1254', 'brazil:BRA-225', 'dominican-republic:DOM-007', 'viet-nam:VNM-162', 'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
                   'bangladesh:BSW-bdb198762c8e0ec6', 'mekong:MSW-190', 'liberia:LBR-014',
                   # run 4 (8 December 2026): several places or a river name read as one place
                   'bangladesh:BSW-8299ef20a8cc5fa3', 'guinea:GIN-023', 'dominican-republic:DOM-016', 'mekong:MSW-1809',
@@ -93,7 +93,14 @@ ALIASES = {
  'IND': {'trichy': 'tiruchirappalli', 'narmadapuram': 'hoshangabad', 'keonjhar': 'kendujhar', 'burdwan': 'barddhaman',
          'bardhaman': 'barddhaman', 'kutch': 'kachchh', 'prayagraj': 'allahabad', 'balasore': 'baleshwar', 'belagavi': 'belgaum',
          'kalaburagi': 'gulbarga', 'shivamogga': 'shimoga', 'mysuru': 'mysore', 'ballari': 'bellary', 'tumakuru': 'tumkur',
-         'gurugram': 'gurgaon', 'balodabazar-bhatapara': 'baloda bazar', 'balodabazar': 'baloda bazar'},
+         'gurugram': 'gurgaon', 'balodabazar-bhatapara': 'baloda bazar', 'balodabazar': 'baloda bazar',
+         # renamed or respelled districts (checked against the lists, 21 December 2026)
+         'chhatrapati sambhajinagar': 'aurangabad', 'sambhajinagar': 'aurangabad', 'ahilyanagar': 'ahmadnagar',
+         'ahmednagar': 'ahmadnagar', 'nellore': 'sri potti sriramulu nellore', 'spsr nellore': 'sri potti sriramulu nellore',
+         'narsinghpur': 'narsimhapur', 'botad': 'batod', 'pauri garhwal': 'garhwal', 'pauri': 'garhwal', 'darjeeling': 'darjiling',
+         'chhota udepur': 'chhota udaipur', 'gondia': 'gondiya', 'yadadri bhuvanagiri': 'yadadri bhongiri',
+         'yadadri-bhuvanagiri': 'yadadri bhongiri', 'jayashankar bhupalpally': 'jayashankar', 'nuh': 'mewat',
+         'ayodhya': 'faizabad', 'dang': 'the dangs', 'bhadohi': 'sant ravidas nagar'},
 }
 # Viet Nam merged its provinces on 1 July 2025 (63 to 34). The place lists hold the old provinces, so a new province
 # stands for all the old ones merged into it (Government of Viet Nam, en.baochinhphu.vn, 15 April 2025).
@@ -232,10 +239,16 @@ def wanted_level(raw, iso):
     return None
 
 def place(location, C, iso):
+    location = re.sub(r'(?i)\bpolice district\b', 'police area', location)   # "Nurpur police district" is no district
     al = ALIASES.get(iso, {})
     # An alias replaces a name only where the name is not itself a district, or is not found at all.
     parts = [(raw, al[p] if p in al and p not in C.units and (DISTRICT_WORD.search(raw) or not (p in C.exact or p in C.loose)) else p)
              for raw, p in split_parts(location)]
+    # "East Godavari district", "West Kamrup": keep a direction word that is part of a unit's name ("north of Patna" loses it)
+    def whole(raw, p):
+        w = re.sub(r'\s+', ' ', re.sub(r'\b\d+\b', ' ', ADMIN_RE.sub(' ', norm(raw)))).strip(' -')
+        return w if p and w != p and w.endswith(' ' + p) and STATE_DIRECTION.match(w) and (w in C.units or w in C.exact) else p
+    parts = [(raw, whole(raw, p)) for raw, p in parts]
     ra = REGION_ALIASES.get(iso, {})
     parts = [(raw, ra[p] if p in ra and (PROVINCE_WORD.search(raw) or p in ('south moravia', 'central bohemia', 'south bohemia', 'vysocina')) else p) for raw, p in parts]
     # Scopes: parts that name a province or district of this country. Candidates must lie inside one of them.
@@ -465,6 +478,24 @@ def _place_chn(location, C):
     if any(all(km(picked[0][1:3], c[1:3]) > CHN_PREF_KM for c in es) for es in cities): return None
     return picked[0]
 
+# A location that names a district but not its state ("Humboldt County", "Sirmaur district") is read again with the state
+# or province the record files it under (its `counties` field, one entry only). Parts with a feature word (river, beach,
+# basin) are left out of that second reading, so "San Jacinto River basin" is not San Jacinto County, and the point must lie
+# in that state; a village needs its district named too.
+STATE_DIRECTION = re.compile(r'^(north|south|east|west|northern|southern|eastern|western|central|upper|lower)\b')
+
+def place_with_state(location, state, C, iso):
+    s = norm(state)
+    if not s or s in norm(location) or STATE_DIRECTION.match(s): return None   # "North Carolina" would read as Carolina
+    keep = [c for c in re.split(r'[;,]', location) if c.strip() and not SKIP_RE.search(norm(c))]
+    if not keep: return None
+    hit = place(', '.join(keep) + ', ' + state + ' province', C, iso)
+    if not hit or hit[0] == 'ADM1': return None
+    own = re.sub(r' (province|state|region)$', '', norm(hit[3]))
+    if not (similar(norm(hit[3]), s) or similar(own, s)): return None
+    if hit[0] in ('ADM4', 'ADM5') and not (hit[4] and any(similar(clean(x), hit[4]) for x in re.split(r'[;,()]', location))): return None
+    return hit
+
 def main():
     repo, geo = Path(sys.argv[1]), Path(sys.argv[2])
     report = Path(sys.argv[sys.argv.index('--report') + 1]) if '--report' in sys.argv else None
@@ -483,10 +514,20 @@ def main():
         if loc and iso == 'CHN' and iso in idx:   # where both find a point and they lie apart, the China check wins: it tests
             alt = place_chn(loc, idx[iso])       # the province ("Baoshan District, Shanghai" is not Baoshan in Yunnan)
             if alt and (not hit or km(hit[1:3], alt[1:3]) > FAR_KM): hit = alt
+        states = r.get('counties') or []
         if not hit and hint and iso in idx:   # the place read from the record's title and summary
-            hit, loc = place(hint, idx[iso], iso), 'HINT ' + hint
-            if not hit and iso == 'CHN': hit = place_chn(hint, idx[iso])
+            hit = place(hint, idx[iso], iso) or (place_chn(hint, idx[iso]) if iso == 'CHN' else None)
+            if hit: loc = 'HINT ' + hint
+        if not hit and len(states) == 1 and iso in idx:   # then both again, with the record's state or province
+            for text, tag in ((loc, ''), (hint, 'HINT ')):
+                hit = place_with_state(text, states[0], idx[iso], iso) if text else None
+                if hit: loc = tag + text + ' + ' + states[0]; break
         if hit:
+            # a district found under its older name ("Aurangabad") is shown as the record names it ("Chhatrapati Sambhajinagar")
+            own = norm(re.sub(r'\([^)]*\)', ' ', hit[5]))
+            for old, new in ALIASES.get(iso, {}).items():
+                if new == own and re.search(r'\b' + re.escape(old) + r'\b', norm(loc)):
+                    hit = hit[:5] + (old.title(),); break
             stats[iso][1] += 1
             level = 'county' if hit[0] == 'ADM1' and iso in ADM1_COUNTIES else LEVELS[hit[0]]
             out[r['gid']] = [round(hit[1], 4), round(hit[2], 4), level, hit[5]]
