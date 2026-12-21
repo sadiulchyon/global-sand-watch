@@ -54,17 +54,6 @@ function reveal(root) {
   return () => io.disconnect();
 }
 /* ---------- home ---------- */
-// Newest dated press and official records, one per country, so the list shows the spread of the archive.
-function latest(n = 4) {
-  const seen = new Set(), out = [];
-  for (const r of sortRecords(state.records.filter(x => x.date && !['year', 'month'].includes(x.datePrecision) && x.layer === WATCHED), 'newest')) {
-    const key = r.countries[0] || r.watch;
-    if (seen.has(key)) continue;
-    seen.add(key); out.push(r);
-    if (out.length === n) break;
-  }
-  return out;
-}
 // Search suggestions: the most-reported rivers, one per basin.
 function suggestions(n = 5) {
   const count = new Map(), basin = new Map();
@@ -237,12 +226,6 @@ function home() {
       <nav class="routes wrap" aria-label="Explore Global Sand and Gravel Watch">
         <ul>${ways.map(([path, name, text, go]) => `<li><a href="#${path}"><strong>${name}</strong><span>${esc(text)}</span><em>${go} <i aria-hidden="true">→</i></em></a></li>`).join('')}</ul>
       </nav>
-      <section class="latest wrap">
-        <div class="sec-head"><h2 class="h-sub">Latest from the rivers</h2><a class="text-link" href="#/archive">All records <span aria-hidden="true">→</span></a></div>
-        <ol class="latest-list">${latest(4).map(x => `<li><button type="button" data-gid="${esc(x.gid)}">
-          <time datetime="${esc(x.date)}">${esc(dateLabel(x))}</time><span class="t">${esc(x.titleEn || x.title)}</span><span class="where">${esc(place(x))}</span>
-        </button></li>`).join('')}</ol>
-      </section>
       <section class="field" aria-label="Photos and videos from the field" hidden>
         <div class="wrap field-head"><h2 class="h-sub">From the field</h2>
           <div class="field-nav"><button type="button" class="fbtn" data-dir="-1" aria-label="Previous">←</button><button type="button" class="fbtn" data-dir="1" aria-label="Next">→</button></div></div>
