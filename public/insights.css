@@ -385,3 +385,25 @@
 .in-outlets td.in-count { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
 .in-outlets thead th:nth-child(2), .in-outlets td.in-count { text-align: right; }
 .in-outlets td.in-count { padding-right: 22px; }
+
+/* How far enforcement goes: a ladder of steps, and the same steps by country. */
+.in-ladder { list-style: none; margin: 0; padding: 0; }
+.in-ladder li { display: grid; grid-template-columns: minmax(170px,230px) 1fr 58px 76px; gap: 4px 16px; align-items: center; padding: 13px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+.in-ladder li:last-child { border-bottom: 1px solid var(--line); }
+.in-step { display: grid; grid-template-columns: 1.6em 1fr; font-weight: 600; color: var(--ink); }
+.in-step b { grid-row: 1 / span 2; color: var(--dim); font-weight: 500; }
+.in-step small { grid-column: 2; font-weight: 400; font-size: 11.5px; color: var(--muted); }
+.in-ladder .in-meter { height: 15px; }
+.in-ladder strong { text-align: right; font: 500 17px/1 var(--serif); color: var(--river); }
+.in-ladder .in-hand strong { color: var(--accent); }
+.in-ladder a, .in-ladder li > span:last-child { text-align: right; font-size: 12.5px; color: var(--b); font-weight: 600; white-space: nowrap; }
+.in-steps { min-width: 760px; }
+.in-steps td.in-plain { background: none; color: var(--text); }
+.in-steps tr.in-on th { box-shadow: inset 3px 0 0 var(--river); }
+.in-action.in-pick { all: unset; cursor: pointer; font-weight: 600; color: var(--b); }
+.in-action.in-pick:hover { text-decoration: underline; }
+.in-action.in-pick:focus-visible { outline: 2px solid var(--river); outline-offset: 2px; }
+@media(max-width:620px) {
+  .in-ladder li { grid-template-columns: 1fr 50px 66px; grid-template-areas: 'step pct n' 'bar bar bar'; }
+  .in-ladder .in-step { grid-area: step; } .in-ladder .in-meter { grid-area: bar; height: 10px; } .in-ladder strong { grid-area: pct; }
+}

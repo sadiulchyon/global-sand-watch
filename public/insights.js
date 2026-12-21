@@ -20,7 +20,7 @@ const MOVED = {
   tables:['reported'], frameworks:['reported','lens-regions',{lens:'framework'}], framework:['reported','lens-regions',{lens:'framework'}],
   impacts:['reported','lens-regions',{lens:'impacts'}], compare:['reported','lens-regions',{lens:'compare'}],
   unep:['reported','lens-unep'], benefits:['reported','lens-benefits'], gaps:['sources','lens-gaps'], outlets:['sources','lens-outlets'],
-  trends:['time','lens-mix'], enforcement:['time','lens-enforcement'], timeline:['time'], rivers:['places','lens-rivers']
+  trends:['time','lens-mix'], enforcement:['time','lens-enforcement'], steps:['reported','lens-steps'], timeline:['time'], rivers:['places','lens-rivers']
 };
 const NOT_RIVER = /coast|ocean|\bsea\b|marine|lake|gulf|bay\b|beach|island|not named|unspecified|various/i;
 const tallyBy = (rows, values) => { const m = new Map(); for (const r of rows) for (const v of values(r)) m.set(v, (m.get(v) || 0) + 1); return m; };
@@ -465,6 +465,60 @@ function unepView(ctx) {
     <div class="in-cards">${cards}</div></div>`;
 }
 
+// How far reported enforcement goes. Of the watch records that use illegal or unregulated wording, the share that
+// report each step, from seizure to sentence, set beside what the laws on the Policies page allow. Seizure, arrest,
+// case and fine are indexed by rule; convictions and sentences come from a list read by hand (lenses/enforcement.json).
+const STEP_NOTES = {'Seizure': 'Equipment, vehicles or sand taken', 'Arrest': 'Arrest, detention or custody', 'Case or charge': 'Case filed, charge or prosecution', 'Fine': 'Fine or penalty imposed', 'Conviction or sentence': 'A court convicts or jails someone'};
+function enforcementView(ctx, q) {
+  const info = ctx.enforcement, title = 'How far does enforcement go?';
+  const base = ctx.watch.filter(r => r.illicit);
+  if (!info?.steps?.length || !base.length) return subTitle(title) + noData('No enforcement steps are indexed.');
+  const steps = info.steps, last = steps.at(-1), lower = s => s.toLowerCase();
+  const groups = new Map();
+  for (const r of base) for (const c of r.countries) { if (!groups.has(c)) groups.set(c, []); groups.get(c).push(r); }
+  const stepCount = rows => ({n: rows.length, k: Object.fromEntries(steps.map(s => [s, count(rows, r => r.steps.includes(s))])), none: count(rows, r => !r.steps.length)});
+  const countries = [...groups].filter(([, rows]) => rows.length >= 100).map(([name, rows]) => ({name, ...stepCount(rows), prison: info.prison.includes(name)}))
+    .sort((a, b) => b.n - a.n || byName(a, b));
+  const place = countries.find(c => c.name === q.where);
+  const all = stepCount(base), t = place || all;
+  const filter = {layer: WATCHED, illegal: 'yes', ...(place ? {country: place.name} : {})};
+  const rate = (x, s) => share(x.k[s], x.n);
+  const ranked = steps.slice().sort((a, b) => t.k[b] - t.k[a]), most = ranked[0], least = ranked.at(-1);
+  const where = place ? ` from ${esc(place.name)}` : '';
+  let said = `Of ${fmt(t.n)} press and official records${where} on illegal or unregulated mining, <strong>${esc(lower(most))}</strong> is the step reported most (${pct(rate(t, most))}) and <strong>${esc(lower(least))}</strong> the least (${pct(rate(t, least))}). ${pct(share(t.none, t.n))} report none of the five steps.`;
+  const lead = countries[0], peak = countries.slice().sort((a, b) => rate(b, last) - rate(a, last))[0];
+  if (!place && lead) said += ` ${esc(lead.name)} has the most such records (${fmt(lead.n)}): ${pct(rate(lead, steps[0]))} report a ${esc(lower(steps[0]))} and ${percent(rate(lead, last))} a ${esc(lower(last))}.${peak && peak !== lead ? ` The share is highest in ${esc(peak.name)} (${pct(rate(peak, last))}).` : ''}`;
+  const top = Math.max(...steps.map(s => rate(t, s)), 1), scale = Math.ceil(top / 10) * 10;
+  const ladder = steps.map((s, i) => `<li${s === last ? ' class="in-hand"' : ''}><span class="in-step"><b>${i + 1}</b>${esc(s)}<small>${esc(STEP_NOTES[s] || '')}</small></span>
+    <span class="in-meter"><i class="${s === last ? 'm0' : 'm1'}" style="width:${(rate(t, s) / scale * 100).toFixed(1)}%"></i></span>
+    <strong>${percent(rate(t, s))}</strong>${numberLink({...filter, step: s}, t.k[s], `${s}${place ? ', ' + place.name : ''}`, fmt(t.k[s]) + ' ↗')}</li>`).join('');
+  // What the law allows: prison in the laws read for the Policies page, against sentences reported.
+  const withLaw = countries.filter(c => c.prison), rare = withLaw.filter(c => rate(c, last) < 1);
+  const lawLink = `<a href="${esc(href('/policies/insights'))}">See what the laws provide →</a>`;
+  const reading = place
+    ? `<div class="in-kicker">${esc(place.name)}</div><div class="in-big">${percent(rate(place, last))}<small>of records report a ${esc(lower(last))}</small></div>
+      <p>${place.prison ? `The laws read for ${esc(place.name)} provide prison for illegal extraction.` : `Prison is not among the provisions found in the laws read for ${esc(place.name)}; it may sit in a law outside the library.`} Across all countries the share is ${percent(rate(all, last))}.</p><p>${button('where', '', 'Show all countries')}</p>`
+    : `<div class="in-kicker">Against the law</div><div class="in-big">${fmt(info.prison.length)}<small>of ${fmt(info.lawsRead)} countries’ laws provide prison</small></div>
+      <p>${withLaw.length ? `${fmt(withLaw.length)} of the ${fmt(countries.length)} countries in the table below are among them. In ${fmt(rare.length)} of those ${fmt(withLaw.length)}, fewer than 1 record in 100 reports a ${esc(lower(last))}${rare.length ? ': ' + esc(rare.slice(0, 5).map(c => c.name).join(', ')) + (rare.length > 5 ? ' and others' : '') : ''}.` : ''}</p><p>${lawLink}</p>`;
+  // Before and after the midpoint of the last ten full years, to show whether the top step moves with time.
+  const mid = ctx.last - 5, rowsOf = place ? groups.get(place.name) : base;
+  const early = stepCount(rowsOf.filter(r => year(r) && year(r) <= mid)), late = stepCount(rowsOf.filter(r => year(r) > mid));
+  const steady = early.n >= 50 && late.n >= 50 ? ` Dated up to ${mid}, ${percent(rate(early, last))} of such records report a ${esc(lower(last))}; dated since, ${percent(rate(late, last))}.` : '';
+  const heat = x => Math.min(1, (x || 0) / 40);
+  const cols = ['Country', 'Records', ...steps.map(s => esc(s)), 'Prison in the laws read'];
+  const body = countries.map(c => `<tr${place === c ? ' class="in-on"' : ''}><th scope="row">${button('where', place === c ? '' : c.name, esc(c.name), 'in-pick')}</th><td class="in-plain">${fmt(c.n)}</td>${steps.map(s =>
+    `<td style="--intensity:${heat(rate(c, s)).toFixed(3)}">${numberLink({layer: WATCHED, illegal: 'yes', country: c.name, step: s}, c.k[s], `${c.name}, ${s}, out of ${fmt(c.n)}`, percent(rate(c, s)))}</td>`).join('')}<td class="in-plain">${c.prison ? 'Yes' : '<span title="Not among the provisions found in the laws read; it may sit in a law outside the library">not in the laws read</span>'}</td></tr>`).join('');
+  return subTitle(title) + `<div id="lens-steps">${answer(said)}
+    <p class="in-caveat">Press and official records that use illegal, unregulated or similar words. A record counts for every step it reports, so the rows do not add up.</p>
+    <div class="in-split"><div class="in-plot"><ol class="in-ladder" aria-label="Share of records reporting each enforcement step">${ladder}</ol>
+      <div class="in-bottom"><span>${fmt(t.none)} of ${fmt(t.n)} records report none of these steps.${steady}</span></div></div>
+      <aside class="in-reading">${reading}</aside></div>
+    ${countries.length ? `<div class="in-subhead"><h3>Country by country</h3><p>Countries with at least 100 such records. Select a country to read its ladder.</p></div>` + table(cols, body, 'Enforcement steps by country', 'in-matrix in-steps') : ''}
+    ${more('How the steps are read, and what they cannot show', `<p>Seizure, arrest, case and fine are matched by rule in each record’s English title and summary, sentence by sentence. Wording that is negated (no arrests), possible (could be fined, up to five years) or only asked for (demanded the seizure) is skipped. A hand check of 180 matches found about one in ten wrong.</p>
+      <p>Convictions and sentences were read one by one${info.reviewed ? ` (list reviewed ${esc(dateLabel({date: info.reviewed}))})` : ''}. ${esc(info.about || '')}</p>
+      <p>A raid is reported the day it happens. A verdict comes years later and draws less coverage, and a summary may leave out a step its source reports. The figure shows what the record holds, not court statistics. “Prison in the law” marks countries whose laws in the Policies library provide prison for illegal extraction; elsewhere it may sit in a law outside the library.</p>`)}</div>`;
+}
+
 function impactsView(ctx) {
   return subTitle('What is extraction reported to damage?') + `<div id="lens-impacts">${matrix(ctx,'impacts')}<p class="in-caveat">These are keyword matches in topics and titles. They can include risk, prevention and mitigation as well as damage, and they show what sources report, not how often damage occurs.</p></div>`;
 }
@@ -598,7 +652,7 @@ function outletsView(ctx, q) {
 
 const SECTIONS = {
   findings: [findings],
-  reported: [regionView, benefitsView, unepView],
+  reported: [regionView, enforcementView, benefitsView, unepView],
   sources: [outletsView, comparison, coverageView],
   time: [themeYears, trends],
   places: [placeHistory, riversView],
@@ -614,7 +668,7 @@ export function insightsPage(view,state,stages,domains,downloadMix) {
   let q = moved ? {...(moved[2] || {})} : {...params};
   delete q.record;
   const {records,archive: data,benefits,registry} = state;
-  const ctx = {records, benefits, stages, domains, basins: registry.basins, figureInfo: data.figures, demand: data.demand, last: Number(data.updated.slice(0,4))-1,
+  const ctx = {records, benefits, stages, domains, basins: registry.basins, figureInfo: data.figures, demand: data.demand, enforcement: data.enforcement, last: Number(data.updated.slice(0,4))-1,
     watch: records.filter(r=>r.layer===WATCHED), literature:records.filter(r=>r.layer===RESEARCH),
     themes:unique(records.flatMap(facets)).sort()};
   for(const [key,s] of Object.entries(sources)) ctx[key] = filterRecords(records,s.filter);

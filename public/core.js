@@ -12,7 +12,9 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'env', 'material', 'illegal', 'harm', 'source', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
+// Enforcement steps a watch record can report, in the order they follow one another (set in scripts/adapters.mjs).
+export const ENFORCEMENT_STEPS = ['Seizure', 'Arrest', 'Case or charge', 'Fine', 'Conviction or sentence'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'env', 'material', 'illegal', 'harm', 'step', 'source', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
 
 // World regions used to group collections on the site. Basin regions in the registry are finer (e.g. "East Africa").
 export const WORLD_REGIONS = ['South Asia', 'Southeast Asia', 'East Asia', 'West & Central Asia', 'Africa', 'Europe', 'Americas', 'Oceania'];
@@ -96,6 +98,7 @@ export function matches(r, f, skip) {
     is('material', v => (r.materialKinds || []).includes(v)) &&
     is('illegal', () => Boolean(r.illicit)) &&
     is('harm', v => v === 'yes' ? Boolean(r.harm?.length) : (r.harm || []).includes(v)) &&
+    is('step', v => (r.steps || []).includes(v)) &&
     is('source', v => outletKey(r.publisher) === outletKey(v)) &&
     is('language', v => r.language === v) &&
     is('river', v => r.rivers.includes(v)) &&

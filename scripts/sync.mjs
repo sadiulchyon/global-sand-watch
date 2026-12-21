@@ -11,7 +11,7 @@ import {createHash} from 'node:crypto';
 import {existsSync, readFileSync, writeFileSync, mkdirSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {adapt} from './adapters.mjs';
+import {adapt, stepsFor, STEPS, SENTENCE_STEP} from './adapters.mjs';
 import {worldRegion} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -102,6 +102,20 @@ const harmFile = path.join(root, 'lenses/casualties.json');
 const harmLens = existsSync(harmFile) ? JSON.parse(readFileSync(harmFile, 'utf8')) : {records: {}, kinds: []};
 for (const r of records) r.harm = harmLens.records[r.gid]?.kinds || [];
 
+// Enforcement steps a watch record reports. Seizure, arrest, case and fine are read by rule (stepsFor in adapters.mjs);
+// convictions and sentences come from a list read by hand (lenses/enforcement.json, candidates from
+// tools/enforcement/candidates.mjs), because most keyword matches for prison terms describe what a law allows.
+// The archive also carries which countries' laws were read and which of them provide prison (policy/insights.json),
+// so Insights can set what is reported beside what the law allows.
+const stepFile = path.join(root, 'lenses/enforcement.json');
+const stepLens = existsSync(stepFile) ? JSON.parse(readFileSync(stepFile, 'utf8')) : {records: {}};
+for (const r of records) r.steps = r.layer === 'Watch records' ? [...stepsFor(r), ...(stepLens.records[r.gid] ? [SENTENCE_STEP] : [])] : [];
+const lawFile = path.join(root, 'policy/insights.json');
+const lawInsights = existsSync(lawFile) ? JSON.parse(readFileSync(lawFile, 'utf8')) : {tools: []};
+const lawCountry = id => { const f = path.join(root, 'policy/documents', id + '.json'); return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).country : null; };
+const lawIds = [...new Set(lawInsights.tools.flatMap(t => t.countries))];
+const prisonIds = lawInsights.tools.find(t => t.id === 'prison')?.countries || [];
+
 // Extraction figures: each research record's amount field read by hand into separate figures with unit, period and scale
 // (lenses/extraction-figures.json), so the Insights page can put them on common units (public/extraction.js).
 const figuresFile = path.join(root, 'lenses/extraction-figures.json');
@@ -148,6 +162,7 @@ const archive = {
   crossWatchDuplicates: crossWatch,
   benefits: {about: benefitLens.about, reviewed: benefitLens.reviewed, categories: benefitLens.categories},
   harm: {about: harmLens.about, reviewed: harmLens.reviewed, kinds: harmLens.kinds},
+  enforcement: {about: stepLens.about, reviewed: stepLens.reviewed, steps: [...STEPS.map(([name]) => name), SENTENCE_STEP], lawsRead: lawInsights.countries || 0, prison: prisonIds.map(lawCountry).filter(Boolean).sort()},
   citations: {source: citeLens.source, retrieved: citeLens.retrieved, counted: Object.keys(citeLens.counts).length},
   figures: {reviewed: figureLens.reviewed, density: figureLens.density, densityNote: figureLens.densityNote, trends: figureLens.trends, excluded: (figureLens.excluded || []).length},
   ...(demand ? {demand} : {}),
