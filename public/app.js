@@ -489,12 +489,12 @@ function archivePage(params) {
   };
   // Mapped locations are shown from the start; basins and unmapped records wait for their switch. An explicit choice wins at every zoom.
   let placeMode = params.places || '', studyMode = params.studies || '';
-  let noPlaceMode = params.noplace || '', basinMode = params.basins || '', baseMode = params.base || (params.streets === 'off' ? 'off' : ''), shadeMode = params.shade === 'minerals' ? 'minerals' : '';
+  let noPlaceMode = params.noplace || '', basinMode = params.basins || '', baseMode = params.base || (params.streets === 'off' ? 'off' : '');
   // Under the Research filter the country rings are on too: papers naming only a country show there (owner, 15 December 2026).
   const showNoPlace = () => noPlaceMode ? noPlaceMode === 'on' : f.site === 'none' || f.layer === RESEARCH;
   const showBasins = () => basinMode ? basinMode === 'on' : Boolean(f.basin);
   // Basemap under the outlines once zoomed in: street map unless the visitor picks terrain or satellite, or switches it off.
-  const basemap = () => ['terrain', 'satellite', 'off'].includes(baseMode) ? (baseMode === 'off' ? '' : baseMode) : 'street';
+  const basemap = () => ['hillshade', 'terrain', 'satellite', 'off'].includes(baseMode) ? (baseMode === 'off' ? '' : baseMode) : 'street';
   const open = EXTRA.some(k => f[k]);
   const years = [...new Set(state.records.map(r => r.date?.slice(0, 4)).filter(Boolean))].sort();
   view.innerHTML = `<section class="archive wrap">
@@ -527,8 +527,7 @@ function archivePage(params) {
           <button type="button" class="key harm" data-key="harm" aria-pressed="false" title="Show only records whose source reports people killed or injured: collapses, drownings in pits, crashes with sand trucks and boats, and violence over the trade. Each record was read by hand"><i aria-hidden="true"></i>Deaths &amp; injuries</button>
           <button type="button" class="key" data-key="basins" aria-pressed="false" title="Show reference points for river basins and regions"><i aria-hidden="true"></i>Basins &amp; regions</button>
           <button type="button" class="key" data-key="noplace" aria-pressed="false" title="Show country totals for records without a mapped location"><i aria-hidden="true"></i>Unmapped records</button>
-          <span class="key-group" role="group" aria-label="Shade countries by"><span class="key-head">Shade countries</span><button type="button" class="key" data-key="shade" data-shade="" aria-pressed="true" title="Shade countries by the number of archive records naming them"><i aria-hidden="true"></i>Records</button><button type="button" class="key" data-key="shade" data-shade="minerals" aria-pressed="false" title="Shade countries by non-metallic minerals used per person a year (UN, 2019–22): mostly sand, gravel and crushed rock. Outside data, not archive evidence"><i aria-hidden="true"></i>Mineral use</button></span>
-          <span class="key-group" role="group" aria-label="Basemap, shown once zoomed in"><span class="key-head">Basemap</span><button type="button" class="key" data-key="base" data-base="street" aria-pressed="true" title="Once zoomed in, show OpenStreetMap's street map (towns, roads, rivers) under the map. Select again to turn off"><i aria-hidden="true"></i>Street</button><button type="button" class="key" data-key="base" data-base="terrain" aria-pressed="false" title="Once zoomed in, show OpenTopoMap's terrain map (contours, hill shading) under the map. Select again to turn off"><i aria-hidden="true"></i>Terrain</button><button type="button" class="key" data-key="base" data-base="satellite" aria-pressed="false" title="Once zoomed in, show a cloud-free Sentinel-2 satellite mosaic (10 m pixels) under the map. Select again to turn off"><i aria-hidden="true"></i>Satellite</button></span>
+          <span class="key-group" role="group" aria-label="Basemap, shown once zoomed in"><span class="key-head">Basemap</span><button type="button" class="key" data-key="base" data-base="street" aria-pressed="true" title="Once zoomed in, show an OpenStreetMap street map with English labels (towns, roads, rivers) under the map. Select again to turn off"><i aria-hidden="true"></i>Street</button><button type="button" class="key" data-key="base" data-base="hillshade" aria-pressed="false" title="Once zoomed in, show a plain light relief map (hill shading, water) under the map. Select again to turn off"><i aria-hidden="true"></i>Hillshade</button><button type="button" class="key" data-key="base" data-base="terrain" aria-pressed="false" title="Once zoomed in, show OpenTopoMap's terrain map (contours, hill shading) under the map. Select again to turn off"><i aria-hidden="true"></i>Terrain</button><button type="button" class="key" data-key="base" data-base="satellite" aria-pressed="false" title="Once zoomed in, show a cloud-free Sentinel-2 satellite mosaic (10 m pixels) under the map. Select again to turn off"><i aria-hidden="true"></i>Satellite</button></span>
         </div>
         <div class="map-colors" role="group" aria-label="Map colors"><span>Colors</span><button type="button" data-colors="teal">Teal</button><button type="button" data-colors="sand">Sand</button></div>
         <button type="button" class="read-map" aria-expanded="false" aria-controls="map-guide">Map guide <span aria-hidden="true">+</span></button>
@@ -632,7 +631,7 @@ function archivePage(params) {
   let tyear = /^\d{4}$/.test(params.year || '') ? +params.year : null, playing = 0, tl = null;
   const timeline = $('.timeline', view);
   const address = () => history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort,
-    view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, base: baseMode, shade: shadeMode, year: tyear ?? ''}));
+    view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, base: baseMode, year: tyear ?? ''}));
   const drawTimeline = records => {
     const by = new Map();
     let undated = 0, last = 0, first = 9999;
@@ -740,8 +739,7 @@ function archivePage(params) {
     $('.coverage .linked', view)?.classList.remove('linked');
     const map = theMap = countryMap($('.the-map', view), {records: matches, basins: state.registry.basins}, {
       layer: f.layer, view: mview, tip: $('.map-frame .tip', view), selected: sel,
-      places, placeLayers: {press, studies}, country: f.country, showBasins: showBasins(), showNoPlace: showNoPlace(), box: mbox, onFrame, onPick: pick, streets: basemap(),
-      shade: shadeMode && state.archive.demand ? mineralShade(state.archive.demand) : null
+      places, placeLayers: {press, studies}, country: f.country, showBasins: showBasins(), showNoPlace: showNoPlace(), box: mbox, onFrame, onPick: pick, streets: basemap()
     });
     $('.zoomer [data-zoom="reset"]', view).hidden = !mbox;
     const labels = map.steps.map((min, i) => {
@@ -757,16 +755,13 @@ function archivePage(params) {
       legend.innerHTML = `<span><b>${fmt(placed)}</b> with a mapped place</span>
         <i class="location-share" aria-hidden="true" style="--share:${share}%"></i>
         <span><b>${fmt(current.length - placed)}</b> without</span>`;
-    } else if (shadeMode && state.archive.demand) {
-      legend.innerHTML = '<b>Non-metallic minerals used, t per person a year (UN, 2019–22)</b><span><i class="zero-fill"></i>no data</span>' +
-        MINERAL_STEPS.map((min, i) => `<span><i style="background:${MINERAL_COLORS[i]}"></i>${MINERAL_STEPS[i + 1] ? `${min}–${MINERAL_STEPS[i + 1]}` : `${min}+`}</span>`).join('');
     } else {
       legend.innerHTML = '<b>Records per country</b><span><i class="zero-fill"></i>0</span>' + labels.join('');
     }
     $('.the-map svg', view)?.classList.toggle('illicit', Boolean(f.illegal));
     $('.the-map svg', view)?.classList.toggle('harm', Boolean(f.harm));
     const on = {illegal: Boolean(f.illegal), harm: Boolean(f.harm), places: press, studies, noplace: showNoPlace(), basins: showBasins()};
-    view.querySelectorAll('.map-key .key').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mat ? f.material === b.dataset.mat : b.dataset.base ? basemap() === b.dataset.base : b.dataset.key === 'shade' ? shadeMode === b.dataset.shade : on[b.dataset.key])));
+    view.querySelectorAll('.map-key .key').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mat ? f.material === b.dataset.mat : b.dataset.base ? basemap() === b.dataset.base : on[b.dataset.key])));
     $('.map-key [data-key=places]', view).hidden = f.layer === RESEARCH;
     $('.map-key [data-key=studies]', view).hidden = f.layer === WATCHED;
     const notes = [], {stats} = map;
@@ -839,7 +834,7 @@ function archivePage(params) {
     clearTimeout(timer);
     for (const k of FILTER_KEYS) f[k] = '';
     form.elements.q.value = '';
-    placeMode = studyMode = noPlaceMode = basinMode = baseMode = shadeMode = '';
+    placeMode = studyMode = noPlaceMode = basinMode = baseMode = '';
     pause(); tyear = null;
     mview = 'world';
     mbox = null;
@@ -858,7 +853,6 @@ function archivePage(params) {
     else if (k === 'base') { const b = e.target.closest('.key').dataset.base; baseMode = basemap() === b ? 'off' : b === 'street' ? '' : b; }
     else if (k === 'illegal') f.illegal = f.illegal ? '' : 'yes';
     else if (k === 'harm') f.harm = f.harm ? '' : 'yes';
-    else if (k === 'shade') shadeMode = e.target.closest('.key').dataset.shade;
     else if (k === 'mat') { const m = e.target.closest('.key').dataset.mat; f.material = f.material === m ? '' : m; }
     else return;
     update();
@@ -1187,23 +1181,4 @@ try {
 } catch (error) {
   console.error(error);
   view.innerHTML = '<div class="load-error wrap" role="alert"><strong>The archive could not be loaded.</strong> Reload the page; if it persists, check <code>data/archive.json</code>.</div>';
-}
-
-// Mineral use shading for the archive map (outside data from lenses/sand-demand.json; see Insights, Sand demand).
-const MINERAL_STEPS = [0, 1, 3, 6, 12];
-const MINERAL_COLORS = ['#e4e7f0', '#bcc4dc', '#8f9bc4', '#626fa3', '#363f72'];
-function mineralShade(demand) {
-  const per = name => {
-    const c = demand.countries[name];
-    return c && c.minerals && c.pop && !c.doubt ? c.minerals / c.pop : null;
-  };
-  return {
-    steps: MINERAL_STEPS.slice(0), colors: MINERAL_COLORS,
-    value: per,
-    tip: name => {
-      const c = demand.countries[name], v = per(name);
-      if (c?.doubt) return 'Mineral use: left out (doubtful source figure)';
-      return v == null ? 'Mineral use: no data' : `${v < 10 ? v.toFixed(1) : Math.round(v)} t of non-metallic minerals per person a year`;
-    }
-  };
 }

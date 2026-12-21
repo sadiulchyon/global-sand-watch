@@ -165,10 +165,12 @@ function cluster(pins, count, reach, alone) {
 }
 const RING_STEPS = [[100, 11], [10, 8], [1, 6]];   // records with no place in a country: ring radius in three steps
 
-// Street map: once a country is selected, or past about one country's size in free zoom, OpenStreetMap's standard tiles are drawn
+// Street map: once a country is selected, or past about one country's size in free zoom, OpenStreetMap street tiles are drawn
 // under the outlines (J. Best, 17 December 2026). The tiles are Web Mercator and this map is Equal Earth, so each tile is
 // placed by the affine map through three of its projected corners; at these scales that is within a pixel or so.
-// Tile usage policy: https://operations.osmfoundation.org/policies/tiles/ (attribution shown on the map).
+// The street tiles are EOX::Maps' OpenStreetMap rendering, labelled in English (owner, 21 December 2026; OSM's own tiles use
+// local scripts). Hillshade is EOX::Maps Terrain Light, a plain light relief. EOX asks only for attribution and a link
+// back (https://maps.eox.at). Both stop sharpening past zoom 15.
 // A selected country shows it at any scale (owner, 18 December 2026); free zoom brings it in at about one country's size.
 // Terrain and satellite basemaps (owner, 19 December 2026) use the same placement. Terrain: OpenTopoMap (CC BY-SA, name
 // opentopomap.org; https://opentopomap.org/about). Satellite: EOxCloudless Sentinel-2 mosaic, 10 m pixels, free for
@@ -178,9 +180,11 @@ const RING_STEPS = [[100, 11], [10, 8], [1, 6]];   // records with no place in a
 export const STREET_MIN_ZOOM = 6, STREET_COUNTRY_ZOOM = 3;
 export const ESRI_KEY = '';
 const EOX = 'EOxCloudless 2024 <a href="https://cloudless.eox.at" target="_blank" rel="noopener">cloudless.eox.at</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024)';
+const EOXMAPS = '© <a href="https://maps.eox.at" target="_blank" rel="noopener">EOX::Maps</a>';
 const OSM = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
 export const BASEMAPS = {
-  street: {name: 'Street map', max: 18, url: (z, x, y) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png`, credit: `Street map ${OSM}`},
+  street: {name: 'Street map', max: 15, url: (z, x, y) => `https://tiles.maps.eox.at/wmts/1.0.0/osm_3857/default/GoogleMapsCompatible/${z}/${y}/${x}.jpg`, credit: `Street map: data ${OSM}; rendering ${EOXMAPS}`},
+  hillshade: {name: 'Hillshade', max: 15, url: (z, x, y) => `https://tiles.maps.eox.at/wmts/1.0.0/terrain-light_3857/default/GoogleMapsCompatible/${z}/${y}/${x}.jpg`, credit: `Hillshade: Terrain Light, data ${OSM} and others; rendering ${EOXMAPS}`},
   terrain: {name: 'Terrain', max: 17, url: (z, x, y) => `https://tile.opentopomap.org/${z}/${x}/${y}.png`, credit: `Terrain: map data ${OSM}, SRTM; style © <a href="https://opentopomap.org" target="_blank" rel="noopener">OpenTopoMap</a> (CC BY-SA)`},
   satellite: ESRI_KEY
     ? {name: 'Satellite', max: 19, url: (z, x, y) => `https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}?token=${ESRI_KEY}`, credit: 'Satellite: Esri, Maxar, Earthstar Geographics, and the GIS User Community'}
