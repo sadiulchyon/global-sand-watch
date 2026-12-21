@@ -12,7 +12,7 @@ export function safeUrl(value) {
   catch { return ''; }
 }
 
-export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'env', 'material', 'illegal', 'harm', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
+export const FILTER_KEYS = ['q', 'layer', 'watch', 'region', 'basin', 'country', 'category', 'env', 'material', 'illegal', 'harm', 'source', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'site', 'language', 'river', 'review', 'from', 'to'];
 
 // World regions used to group collections on the site. Basin regions in the registry are finer (e.g. "East Africa").
 export const WORLD_REGIONS = ['South Asia', 'Southeast Asia', 'East Asia', 'West & Central Asia', 'Africa', 'Europe', 'Americas', 'Oceania'];
@@ -41,6 +41,26 @@ export const UNEP = [
   {n: 5, label: 'Financial system reform', page: 53, quote: 'Clear biodiversity and social safeguards need to be embedded in lending and guarantee processes.'},
   {n: 6, label: 'Data, transparency, accountability & social justice', page: null, quote: 'Greater transparency and community engagement are needed to strengthen sand governance.'}
 ];
+
+// Outlet: the publisher's name without the notes sometimes added after it (a domain, a news agency, "(English)",
+// the office that issued a notice), so that "Liberty Times (LTN)" and "Liberty Times" count as one source.
+const outletStem = p => {
+  const s = String(p || '').trim(), stem = s.split(/\s*[(;]|\s+—\s+|,\s+(?:account|government|media|from|via|citing|lead agency|notice)\b/i)[0].trim().replace(/[.,:]+$/, '');
+  return stem || s;
+};
+const keyCache = new Map();
+export const outletKey = p => { let k = keyCache.get(p); if (k === undefined) { k = normalize(outletStem(p)).replace(/[’‘`´]/g, "'"); keyCache.set(p, k); } return k; };
+// Sets r.outlet on every record: the most common spelling among the records of each outlet.
+export function setOutlets(records) {
+  const seen = new Map();
+  for (const r of records) {
+    const k = outletKey(r.publisher), stem = outletStem(r.publisher);
+    if (!seen.has(k)) seen.set(k, new Map());
+    seen.get(k).set(stem, (seen.get(k).get(stem) || 0) + 1);
+  }
+  const name = new Map([...seen].map(([k, m]) => [k, [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0]]));
+  for (const r of records) r.outlet = name.get(outletKey(r.publisher)) || '';
+}
 
 const searchCache = new WeakMap();
 function corpus(r) {
@@ -76,6 +96,7 @@ export function matches(r, f, skip) {
     is('material', v => (r.materialKinds || []).includes(v)) &&
     is('illegal', () => Boolean(r.illicit)) &&
     is('harm', v => v === 'yes' ? Boolean(r.harm?.length) : (r.harm || []).includes(v)) &&
+    is('source', v => outletKey(r.publisher) === outletKey(v)) &&
     is('language', v => r.language === v) &&
     is('river', v => r.rivers.includes(v)) &&
     is('review', v => r.review === v) &&
