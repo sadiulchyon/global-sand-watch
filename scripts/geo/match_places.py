@@ -360,6 +360,111 @@ def place(location, C, iso):
         if km(top[1][1:3], c[1:3]) > FAR_KM: return holder(top[1], top[0], c, p)
     return top[1]
 
+# China: the place lists hold counties (ADM3, "Wenchuan County") and county-level pinyin units (ADM2, "Wenchuanxian",
+# "Changdeshi"), but no prefecture layer, so "Shaowu city, Nanping prefecture, Fujian" finds no unit that holds Shaowu and
+# place() gives up. This fallback, used only where place() finds nothing, takes the most specific county the text names,
+# kept only if it lies in the province named and in the province of, and near, every city named. Towns, townships and
+# villages are not in the lists and are never matched to a county of that name; "Nanchang reach of the Gan River" counts
+# as Nanchang. It prefers no point to a wrong one: a county or district it cannot place, a county far from the city named
+# with it, a name held by places far apart, or two provinces named, and the record gets no point.
+CHN_SMALL = re.compile(r'\b(town|towns|township|townships|village|villages|subdistrict|subdistricts|sub-district|street|community|reach|reaches|bridge|wharf|pier|islands?|shoals?|dock|port|farm|works|section|hamlet|site|zone|area|areas)\b')
+CHN_REACH = re.compile(r"^(?:the )?([a-z' -]+?) (?:reach|reaches|section|waters|stretch)(?: of\b.*)?$")
+CHN_ADMIN = re.compile(r'\b(county|counties|district|districts|city|banner|prefecture|league)\b')
+CHN_ALIASES = {'kundulun': 'hondlon'}   # checked against the lists, 21 December 2026
+CHN_SHOWN = {'Hondlon District': 'Kundulun District'}   # shown under the name the records use
+CHN_PREF_KM = 200
+
+def chn_prov(s):
+    s = norm(s).replace('guangzhou province', 'guangdong').replace('nei mongol', 'inner').replace('xizang', 'tibet')
+    return s.split()[0] if s else ''
+
+def chn_units(C):
+    """Pinyin county-level and city units: "Baotoushi" also answers to "baotou"."""
+    if not hasattr(C, 'pinyin'):
+        C.pinyin = defaultdict(list)
+        for k, es in list(C.exact.items()):
+            for e in es:
+                if e[0] == 'ADM2':
+                    m = re.match(r'^([a-z]{3,}?)(shi|hsi)$', k.replace(' ', ''))
+                    if m: C.pinyin[m.group(1)].append(e)
+    return C.pinyin
+
+def place_chn(location, C):
+    e = _place_chn(location, C)
+    if e and e[0] == 'ADM2':   # "Baotoushi" is shown as "Baotou"
+        m = re.match(r'^(.{3,}?)(shi|hsi)$', e[5])
+        if m: e = e[:5] + (m.group(1),)
+    if e and e[5] in CHN_SHOWN: e = e[:5] + (CHN_SHOWN[e[5]],)
+    return e
+
+def _place_chn(location, C):
+    pinyin = chn_units(C)
+    if REGION_RE.search(norm(location)): return None
+    def city_of(q):   # a prefecture or other city: Natural Earth town, pinyin "...shi" unit, or "... City" county-level unit
+        q = CHN_ALIASES.get(q, q)
+        return [e for e in C.exact.get(q, []) if e[0] == 'town'] + pinyin.get(q.replace(' ', ''), []) + \
+               [e for e in C.exact.get(q + ' city', []) if e[0] == 'ADM3']
+    def one(es): return es if es and all(km(es[0][1:3], e[1:3]) <= HOMONYM_KM for e in es) else []
+    provinces, cities, counties, reaches = set(), [], [], 0
+    for raw, p in split_parts(location):
+        m = CHN_REACH.match(raw)
+        if m and not ADMIN_RE.search(m.group(1)) and not SKIP_RE.search(m.group(1)):   # "Nanchang reach", "Anqing reach of the Yangtze"
+            q = clean(m.group(1)); reaches += 1
+            if any(e[0] == 'ADM1' for e in C.exact.get(q, []) + C.loose.get(q, [])): provinces.add(q); continue
+            es = one(city_of(q))
+            if es: cities.append(es); continue
+            return None   # a reach of a place we cannot pin down
+        if p and re.search(r'\b(section|sections|waters|reach|reaches|river|rivers)\b', raw) and \
+                any(e[0] == 'ADM1' for e in C.exact.get(p.split()[0], []) + C.loose.get(p.split()[0], [])):
+            provinces.add(p.split()[0]); continue   # "Anhui river section"
+        m = re.search(r'\b(?:in|of) ([a-z]+(?: [a-z]+)?)$', norm(raw))
+        if m and any(e[0] == 'ADM1' for e in C.exact.get(m.group(1), []) + C.loose.get(m.group(1), [])):
+            provinces.add(chn_prov(m.group(1))); continue   # "Yellow River reaches in Henan"
+        if not p or CHN_SMALL.search(raw) or SKIP_RE.search(raw): continue
+        p = re.sub(r'^off ', '', re.sub(r'\s+', ' ', SUFFIX_RE.sub(' ', p)).strip())   # "shuifu city" = Shuifu
+        p = CHN_ALIASES.get(p, p)
+        adm1 = [e for e in C.exact.get(p, []) + C.loose.get(p, []) if e[0] == 'ADM1']
+        if adm1 and not re.search(r'\b(county|district|city)\b', raw): provinces.add(chn_prov(adm1[0][3] or adm1[0][5])); continue
+        county = [e for e in C.exact.get(p, []) + C.loose.get(p, []) if e[0] == 'ADM3']
+        if re.search(r'\b(prefecture|league)\b', raw):
+            es = one([e for e in city_of(p) if e[0] != 'ADM3'])
+            if es: cities.append(es)
+            continue   # a prefecture we cannot place, or one sharing its name with a county ("Garze"), only sets no scope
+        if not re.search(r'\b(county|counties|district|districts|banner)\b', raw):
+            es = city_of(p)   # with any county of that name: "Huai'an" is also a county in Hebei; a scope needs only one to fit
+            if es and not (re.search(r'\bcity\b', raw) and county):
+                cities.append(es + county); continue
+        if county: counties.append((raw, county))
+        elif CHN_ADMIN.search(raw): return None   # a named county or district we cannot place
+    if len(provinces) > 1 or len(cities) > 2: return None   # several provinces or cities: a record about many places
+    def fits(e):
+        if provinces and chn_prov(e[3]) not in provinces: return False
+        return all(any(km(e[1:3], c[1:3]) <= CHN_PREF_KM and chn_prov(c[3]) == chn_prov(e[3]) for c in es) for es in cities)
+    picked = []
+    for raw, es in counties:
+        named = CHN_ADMIN.search(raw)
+        ok = one([e for e in es if fits(e)])
+        if ok and (provinces or cities or named): picked.append(ok[0]); continue
+        if not named and not one(es): continue   # a bare name held by several places: left out
+        return None   # a county far from the city or outside the province named, or a bare name with nothing to check it against
+    if not counties and len(cities) == 2:   # "Xinyi, Maoming": a county-level city named with its prefecture
+        for i in (0, 1):
+            other = cities[1 - i]
+            if any(e[0] == 'town' for e in cities[i]): continue   # a prefecture city (Natural Earth lists it), not a county
+            ok = one([e for e in cities[i] if e[0] in ('ADM2', 'ADM3') and (not provinces or chn_prov(e[3]) in provinces)
+                      and any(km(e[1:3], c[1:3]) <= CHN_PREF_KM and chn_prov(c[3]) == chn_prov(e[3]) for c in other)])
+            if ok: return ok[0] if reaches <= 1 else None
+        return None
+    if not counties:   # no county: the city, if only one is named
+        if len(cities) != 1: return None
+        es = one([e for e in cities[0] if not provinces or chn_prov(e[3]) in provinces])
+        if not es: return None
+        picked = [next((e for e in es if e[0] == 'town'), es[0])]
+    elif not picked or reaches > 1: return None
+    if any(km(picked[0][1:3], e[1:3]) > FAR_KM for e in picked): return None
+    if any(all(km(picked[0][1:3], c[1:3]) > CHN_PREF_KM for c in es) for es in cities): return None
+    return picked[0]
+
 def main():
     repo, geo = Path(sys.argv[1]), Path(sys.argv[2])
     report = Path(sys.argv[sys.argv.index('--report') + 1]) if '--report' in sys.argv else None
@@ -375,8 +480,12 @@ def main():
         if not iso: continue
         stats[iso][0] += 1
         hit = place(loc, idx[iso], iso) if iso in idx and loc else None
+        if loc and iso == 'CHN' and iso in idx:   # where both find a point and they lie apart, the China check wins: it tests
+            alt = place_chn(loc, idx[iso])       # the province ("Baoshan District, Shanghai" is not Baoshan in Yunnan)
+            if alt and (not hit or km(hit[1:3], alt[1:3]) > FAR_KM): hit = alt
         if not hit and hint and iso in idx:   # the place read from the record's title and summary
             hit, loc = place(hint, idx[iso], iso), 'HINT ' + hint
+            if not hit and iso == 'CHN': hit = place_chn(hint, idx[iso])
         if hit:
             stats[iso][1] += 1
             level = 'county' if hit[0] == 'ADM1' and iso in ADM1_COUNTIES else LEVELS[hit[0]]
