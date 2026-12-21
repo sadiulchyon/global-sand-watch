@@ -22,7 +22,7 @@ Every address was opened, its robots.txt allowed `Claude-User`, and its date and
 
 Counts from the private comparison of provisions, shown at the top of the Policies overview (owner, 15 December 2026). It is written by `tools/policy/insights.py` in the private analysis files, never by hand, and merged into `public/data/policy.json` by `scripts/build-policy.mjs`, which checks it against the documents.
 
-- `coverage`: for each of the ten subjects, the number of countries whose documents answer the question in full (`full`), in part (`part`) or not at all (`notFound`; `none` is for texts that confirm there is no rule). Per-country ratings stay private.
+- `coverage`: for each subject, the number of countries whose documents answer the question in full (`full`), in part (`part`) or not at all (`notFound`; `none` is for texts that confirm there is no rule). Per-country ratings stay private. `scripts/build-policy.mjs` drops the enforcement question before publishing (owner, 21 December 2026: laws rarely document enforcement in practice; the press records measure it), so the site shows nine.
 - `tools`: for each of seven kinds of provision (prison terms, environmental assessment, seizure of equipment, substitutes and recycling, limits on sand exports, electronic tracking, replenishment or sand budget study), the countries in whose documents one was read. The lists were read by hand; re-read them when countries or documents are added. Each has one `example`: a sentence in our own words and the document it comes from.
 
 Labels and sentences are in `public/policy-summary.js`; every number on the page is computed from this file.
