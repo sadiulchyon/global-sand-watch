@@ -367,7 +367,7 @@ function researchLag(ctx, minimum = 30, most = 1) {
     .filter(r => r.a >= minimum && r.b <= most).sort((x,y) => y.a - x.a || byName(x,y));
 }
 
-// Six readings of the archive in plain words. Every number is computed from the records on the page,
+// Readings of the archive in plain words. Every number is computed from the records on the page,
 // and every sentence that depends on a direction is chosen from the data.
 function findings(ctx) {
   const cards = [];
@@ -396,22 +396,7 @@ function findings(ctx) {
       `${esc(low[0])} impacts appear in ${pct(low[1])} of press and official records, against ${pct(high[1])} for ${esc(high[0].toLowerCase())} impacts. In the research literature, ${esc(low[0].toLowerCase())} impacts appear in ${pct(low[2])} of studies.`,
       'A low share shows what gets reported, not how much harm occurs. Tags come from keywords in titles and topics.', to('reported',{lens:'framework'}), 'See the stages and impacts'); }
 
-  // 4. Most places are reported once.
-  const last = ctx.last, first = last - 9, places = histories(ctx.news.filter(r => year(r) >= first && year(r) <= last), first, last);
-  if (places.length) { const once = count(places, p => p.years.size === 1), many = count(places, p => p.years.size >= 5);
-    add(pct(share(once,places.length)), 'of mapped places', 'Most places make the news once, and a few never leave it',
-      `Of ${fmt(places.length)} mapped places in news reports from ${first} to ${last}, ${fmt(once)} appear in a single year. ${fmt(many)} ${many === 1 ? 'place appears' : 'places appear'} in five or more years.`,
-      'A place that drops out of the news has not necessarily stopped being mined. It may only have stopped being covered.', to('places'), 'See the place histories'); }
-
-  // 5. The theme whose apparent trend depends most on which countries are covered.
-  const mixes = ctx.themes.map(t => { const m = countryMix(ctx.news, t, ctx.last); return m.rows.length ? {t, m, seen:m.rates[1]-m.rates[0], held:m.fixed-m.rates[0]} : null; })
-    .filter(Boolean).sort((a,b) => Math.abs(b.seen-b.held) - Math.abs(a.seen-a.held));
-  if (mixes.length) { const {t, m, seen, held} = mixes[0];
-    add(delta(seen) + ' → ' + delta(held), 'points, before and after the check', 'Some trends come from coverage, not from the rivers',
-      `The share of news reports on <strong>${esc(t.toLowerCase())}</strong> moved by ${delta(seen)} percentage points between ${m.start}–${m.mid-1} and ${m.mid}–${m.last}. When each country keeps its earlier share of the coverage, the change is ${delta(held)}.`,
-      'The archive grew country by country, so any change over time should be checked against the mix of countries before it is read as a change in mining.', to('time',{theme:t}), 'Test a theme yourself'); }
-
-  // 6. Where research lags behind the press record.
+  // 4. Where research lags behind the press record.
   const lag = researchLag(ctx);
   if (lag.length) add(fmt(lag.length), lag.length === 1 ? 'country' : 'countries', 'In many countries the press record has no research beside it',
     `${fmt(lag.length)} ${lag.length === 1 ? 'country has' : 'countries have'} at least 30 press or official records and no more than one study in the literature collection. The largest are ${lag.slice(0,3).map(r => `${esc(r.name)} (${fmt(r.a)} records, ${r.b} ${r.b === 1 ? 'study' : 'studies'})`).join(', ')}.`,
@@ -420,7 +405,7 @@ function findings(ctx) {
   const countries = unique(ctx.records.flatMap(r => r.countries)).length;
   const glance = [[fmt(countries),'countries',href('/archive')],[fmt(ctx.news.length),'news reports',href('/archive',NEWS)],[fmt(ctx.official.length),'official records',href('/archive',sources.official.filter)],[fmt(ctx.literature.length),'studies',href('/archive',{layer:RESEARCH})]]
     .map(([n,label,link]) => `<a href="${esc(link)}"><b>${n}</b><span>${label}</span></a>`).join('');
-  return `<nav class="in-glance" aria-label="The archive at a glance">${glance}</nav>` + subTitle('What the archive shows, and how far to trust it') + `<p class="in-caveat">Six readings of ${fmt(ctx.records.length)} records. The numbers are recalculated whenever records are added. The archive counts what sources report, so each finding comes with its main limit.</p>
+  return `<nav class="in-glance" aria-label="The archive at a glance">${glance}</nav>` + subTitle('What the archive shows, and how far to trust it') + `<p class="in-caveat">${["No","One","Two","Three","Four"][cards.length] ?? cards.length} readings of ${fmt(ctx.records.length)} records. The numbers are recalculated whenever records are added. The archive counts what sources report, so each finding comes with its main limit.</p>
     <div class="in-findings">${cards.join('')}</div>`;
 }
 
