@@ -375,3 +375,13 @@
 .ts-grid.many .ts-panel figcaption span { white-space: normal; display: block; }
 @media (max-width: 900px) { .ts-grid.many { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .ts-grid.many { grid-template-columns: 1fr 1fr; } .ts-grid.many .ts-panel figcaption span { white-space: normal; } }
+
+/* Sources of the records (Who reports it) */
+.in-find input { font: inherit; font-size: 14px; padding: 7px 10px; min-width: 12em; border: 1px solid var(--line); border-radius: 8px; background: var(--paper, #fff); color: var(--ink); }
+.in-outlets :is(td,th) { text-align: left; }
+.in-outlets th[scope="row"] { font-weight: 600; max-width: 22em; }
+.in-outlets td { vertical-align: top; }
+.in-outlets .in-dim { color: var(--muted); font-variant-numeric: tabular-nums; }
+.in-outlets td.in-count { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.in-outlets thead th:nth-child(2), .in-outlets td.in-count { text-align: right; }
+.in-outlets td.in-count { padding-right: 22px; }
