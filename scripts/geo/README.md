@@ -23,6 +23,13 @@ The matcher prefers no point to a wrong one: a name found in more than one place
 names its district, a record naming places more than 60 km apart gets no point, and a few geoBoundaries layers whose
 names do not match their shapes are skipped (`BAD_LAYERS`). Read a sample of the report before committing a new run.
 
+China needs its own check (`place_chn`, 21 December 2026): the lists hold counties but no prefectures, so "Shaowu city,
+Nanping prefecture, Fujian" finds no unit holding Shaowu. Where `place()` finds nothing, or finds a point more than 60 km
+from it, the matcher takes the most specific county named, kept only if it lies in the province named and in the province
+of, and within 200 km of, every city named ("Nanchang reach of the Gan River" counts as Nanchang). Towns and villages are
+not in the lists and are never matched to a county of that name; a county it cannot place, two provinces, or more than two
+cities named give no point.
+
 ## Study sites of the research papers
 
 `lenses/study-sites.json` gives research papers (watches/literature) one or more points: the study sites each names.
