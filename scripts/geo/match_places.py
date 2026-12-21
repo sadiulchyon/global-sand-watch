@@ -100,7 +100,7 @@ ALIASES = {
          'narsinghpur': 'narsimhapur', 'botad': 'batod', 'pauri garhwal': 'garhwal', 'pauri': 'garhwal', 'darjeeling': 'darjiling',
          'chhota udepur': 'chhota udaipur', 'gondia': 'gondiya', 'yadadri bhuvanagiri': 'yadadri bhongiri',
          'yadadri-bhuvanagiri': 'yadadri bhongiri', 'jayashankar bhupalpally': 'jayashankar', 'nuh': 'mewat',
-         'ayodhya': 'faizabad', 'dang': 'the dangs', 'bhadohi': 'sant ravidas nagar'},
+         'ayodhya': 'faizabad', 'dang': 'the dangs', 'bhadohi': 'sant ravidas nagar', 'sribhumi': 'karimganj'},
 }
 # Viet Nam merged its provinces on 1 July 2025 (63 to 34). The place lists hold the old provinces, so a new province
 # stands for all the old ones merged into it (Government of Viet Nam, en.baochinhphu.vn, 15 April 2025).
