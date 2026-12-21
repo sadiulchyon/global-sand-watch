@@ -216,16 +216,9 @@ function home() {
       <div class="evidence-head"><h2 id="evidence-title">${title}</h2><p>${text}</p></div>
       <div class="panels">${panels}</div>
     </section>`;
-  const ways = [
-    ['/archive', 'Archive', `Explore ${fmt(r.length)} records on the map, search and sort them${SHOW_CSV || SHOW_RIS ? ', and export them' : ''}.`, 'Open the archive'],
-    ['/insights', 'Insights', 'What the evidence shows, read through two published frameworks.', 'Read the insights'],
-    ['/policies', 'Policies', 'Laws, rules, guidelines, court judgments and audits on sand extraction, collected country by country from primary sources.', 'Browse the policies'],
-    ['/papers', 'Influential papers', 'Key reports and the most-cited research papers, to start reading.', 'See the papers']
-  ];
+  // The menu links carry each section's one-line description as hover text; the archive one gives the live count.
+  $('header [data-nav="archive"]')?.setAttribute('title', `Explore ${fmt(r.length)} records on the map, search and sort them${SHOW_CSV || SHOW_RIS ? ', and export them' : ''}.`);
   const rest = `
-      <nav class="routes wrap" aria-label="Explore Global Sand and Gravel Watch">
-        <ul>${ways.map(([path, name, text, go]) => `<li><a href="#${path}"><strong>${name}</strong><span>${esc(text)}</span><em>${go} <i aria-hidden="true">→</i></em></a></li>`).join('')}</ul>
-      </nav>
       <section class="field" aria-label="Photos and videos from the field" hidden>
         <div class="wrap field-head"><h2 class="h-sub">From the field</h2>
           <div class="field-nav"><button type="button" class="fbtn" data-dir="-1" aria-label="Previous">←</button><button type="button" class="fbtn" data-dir="1" aria-label="Next">→</button></div></div>
