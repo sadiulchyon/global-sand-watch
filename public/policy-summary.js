@@ -42,7 +42,6 @@ const questions = {
   assessment:'Is an environmental assessment required first?',
   monitoring:'How is extraction watched and measured?',
   penalties:'What are the penalties for illegal extraction?',
-  enforcement:'What do records show about enforcement in practice?',
   trade_revenue:'What royalties, fees and export rules apply?',
   communities:'Are communities consulted and livelihoods protected?',
   alternatives:'Does policy promote substitutes or recycling?'
@@ -56,11 +55,13 @@ const tools = {
   tracking:['Electronic tracking','electronic tracking','Position tracking of vessels or trucks, cameras, satellite data or electronic traceability is provided for.'],
   replenishment:['Replenishment or sand budget study','a replenishment or sand budget study','Extraction is tied to a study of how much sand the river or coast receives.']
 };
+const numberWords = ['no','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];
+const asWord = n => numberWords[n] || fmt(n);
 const words = list => list.length>1 ? `${list.slice(0,-1).join(', ')} and ${list.at(-1)}` : list.join('');
 
 function coverage(insights) {
   const total = insights.countries, label = Object.fromEntries(subjects);
-  const rows = [...insights.coverage].sort((a,b)=>b.full-a.full || a.notFound-b.notFound);
+  const rows = insights.coverage.filter(r=>questions[r.id]).sort((a,b)=>b.full-a.full || a.notFound-b.notFound);
   const low = rows.filter(r=>r.full*4<=total), gap = [...rows].sort((a,b)=>b.notFound-a.notFound)[0];
   const body = answer(`<strong>${esc(label[rows[0].id])}</strong> ${rows[0].id==='penalties'?'are':'is'} the best-documented subject: the documents answer the question in full for ${rows[0].full} of ${total} countries, followed by ${esc(label[rows[1].id].toLowerCase())} (${rows[1].full}) and ${esc(label[rows[2].id].toLowerCase())} (${rows[2].full}). The documents say far less about ${esc(words(low.map(r=>`${label[r.id].toLowerCase()} (${r.full})`)))}.${gap.notFound?` On ${esc(label[gap.id].toLowerCase())}, nothing was found for ${gap.notFound} countries.`:''}`) +
     `<ul class="ps-key" aria-label="How far the documents answer"><li><i class="ps-full"></i>Answered in full</li><li><i class="ps-part"></i>Answered in part</li><li><i class="ps-gap"></i>Nothing found</li></ul>
@@ -69,7 +70,7 @@ function coverage(insights) {
       <span class="ps-bar"><i class="ps-full" style="width:${100*r.full/total}%" title="Answered in full: ${r.full}"></i><i class="ps-part" style="width:${100*r.part/total}%" title="Answered in part: ${r.part}"></i><i class="ps-gap" style="width:${100*(r.notFound+r.none)/total}%" title="Nothing found: ${r.notFound+r.none}"></i></span>
       <b>${r.full}</b></a></li>`).join('')}</ol>`;
   return figure('answers','Which questions do the laws answer?', body,
-    `Each country’s documents were read against the same ten questions. The number is the count of countries, out of ${total}, whose documents answer the question in full. “In part” and “nothing found” describe the documents that could be collected and read openly; they do not show that a country has no rule. Select a row to open the documents on that subject.`);
+    `Each country’s documents were read against the same ${asWord(rows.length)} questions. The number is the count of countries, out of ${total}, whose documents answer the question in full. “In part” and “nothing found” describe the documents that could be collected and read openly; they do not show that a country has no rule. Select a row to open the documents on that subject.`);
 }
 
 function toolbox(insights, countries) {
@@ -213,7 +214,7 @@ export function policySummary(root, countries) {
 // Key insights has its own tab after the overview (owner, 15 December 2026).
 export function policyInsights(root, countries, insights) {
   root.innerHTML = `<div class="ps">
-    <p class="ps-lede">What the collected laws say, read country by country against the same ten questions. Counts cover ${countries.length} countries and describe the documents that could be collected and read openly.</p>
+    <p class="ps-lede">What the collected laws say, read country by country against the same ${asWord(insights.coverage.filter(r=>questions[r.id]).length)} questions. Counts cover ${countries.length} countries and describe the documents that could be collected and read openly.</p>
     <nav class="ps-jump" aria-label="Key insights figures"><a href="#ps-answers">What the laws answer</a><a href="#ps-tools">Tools in the rules</a></nav>
     ${coverage(insights)}${toolbox(insights,countries)}
   </div>`;

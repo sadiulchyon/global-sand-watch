@@ -149,7 +149,7 @@ for (const r of records) {
 }
 
 // Construction-mineral demand by country (lenses/sand-demand.json, built by scripts/demand/build_demand.py), for the
-// Sand demand section of Insights and the map's Mineral use shading. External data, not archive evidence.
+// Sand demand section of Insights (the map's Mineral use shading was removed, owner, 21 December 2026). External data, not archive evidence.
 const demandFile = path.join(root, 'lenses/sand-demand.json');
 const demand = existsSync(demandFile) ? JSON.parse(readFileSync(demandFile, 'utf8')) : null;
 

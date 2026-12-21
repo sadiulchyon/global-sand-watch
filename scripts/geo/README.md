@@ -30,6 +30,13 @@ of, and within 200 km of, every city named ("Nanchang reach of the Gan River" co
 not in the lists and are never matched to a county of that name; a county it cannot place, two provinces, or more than two
 cities named give no point.
 
+Three more rules (21 December 2026). A location naming a district but not its state ("Humboldt County", "Sirmaur
+district") is read again with the record's own state or province (`counties`, when it holds one), leaving out parts with
+a feature word and keeping the point only if it lies in that state (`place_with_state`); hints are tried before that. A
+leading direction word stays when it is part of a unit's name ("East Godavari", "West Garo Hills"). Renamed Indian districts
+("Chhatrapati Sambhajinagar", "Ahilyanagar") are in `ALIASES` and shown under the record's name. A "police district" is not
+a district.
+
 ## Study sites of the research papers
 
 `lenses/study-sites.json` gives research papers (watches/literature) one or more points: the study sites each names.
