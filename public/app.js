@@ -1,6 +1,7 @@
 import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
+import {showCompare} from './compare.js';
 import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
@@ -988,6 +989,21 @@ function policiesPage(params) {
   });
 }
 
+/* ---------- compare two countries ---------- */
+// Loads the public policy list once, shared with the Policies page.
+function loadPolicy() {
+  return state.policy ? Promise.resolve(state.policy) : fetch('data/policy.json', {cache: 'no-cache'}).then(r => {
+    if (!r.ok) throw new Error('policy');
+    return r.json();
+  }).then(data => (state.policy = data));
+}
+function comparePage(params) {
+  let gone = false;
+  view.innerHTML = '<p class="loading wrap">Loading…</p>';
+  loadPolicy().catch(() => null).then(() => { if (!gone) showCompare(view, state, params, setParam); });
+  return () => { gone = true; };
+}
+
 /* ---------- influential papers ---------- */
 function papersPage(params) { showPapers(view, state, params, setParam); }
 
@@ -1087,7 +1103,7 @@ function playPage() {
   return () => { gone = true; stop?.(); };
 }
 
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], papers: [papersPage, 'Influential papers'], play: [playPage, 'River Patrol, a game']};
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], papers: [papersPage, 'Influential papers'], compare: [comparePage, 'Compare countries'], play: [playPage, 'River Patrol, a game']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
 const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/'};
 function upgradeAddress() {

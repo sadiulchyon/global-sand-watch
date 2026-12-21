@@ -134,19 +134,19 @@ html { scrollbar-color: var(--rule) var(--page); }
 [data-atlas-palette] .foot-mark { font-size: clamp(22px, 6.7vw, 92px); }
 
 /* Insights, Policies and Influential papers take the sand colours through the site's own variables */
-html:has(.insights), html:has(.policies), html:has(.papers) {
+html:has(.insights), html:has(.policies), html:has(.papers), html:has(.compare) {
   --bg: var(--page); --bg-2: var(--paper); --panel: var(--paper); --panel-2: var(--wash);
   --line: color-mix(in srgb, var(--ink) 13%, transparent); --line-2: color-mix(in srgb, var(--ink) 25%, transparent);
   --text: var(--ink); --muted: var(--copy); --dim: var(--dim-t);
   --sand: var(--accent); --sand-2: var(--accent-2); --cyan: var(--river);
   color-scheme: light;
 }
-body:has(.insights), body:has(.policies), body:has(.papers) { color: var(--text); }
-html:has(.insights) :is(h1, h2, h3), html:has(.policies) :is(h1, h2, h3), html:has(.papers) :is(h1, h2, h3) { color: var(--ink); }
-html:has(.insights) .top nav a[aria-current], html:has(.policies) .top nav a[aria-current], html:has(.papers) .top nav a[aria-current] { background: var(--wash); color: var(--ink); }
-html:has(.insights) :is(.eyebrow, .kicker), html:has(.policies) :is(.eyebrow, .kicker), html:has(.papers) :is(.eyebrow, .kicker) { color: var(--accent); }
+body:has(.insights), body:has(.policies), body:has(.papers), body:has(.compare) { color: var(--text); }
+html:has(.insights) :is(h1, h2, h3), html:has(.policies) :is(h1, h2, h3), html:has(.papers) :is(h1, h2, h3), html:has(.compare) :is(h1, h2, h3) { color: var(--ink); }
+html:has(.insights) .top nav a[aria-current], html:has(.policies) .top nav a[aria-current], html:has(.papers) .top nav a[aria-current], html:has(.compare) .top nav a[aria-current] { background: var(--wash); color: var(--ink); }
+html:has(.insights) :is(.eyebrow, .kicker), html:has(.policies) :is(.eyebrow, .kicker), html:has(.papers) :is(.eyebrow, .kicker), html:has(.compare) :is(.eyebrow, .kicker) { color: var(--accent); }
 
-.archive .page-head h1, .insights h1, .policies h1, .papers h1 { font-family: var(--serif); font-weight: 300; letter-spacing: -.028em; }
+.archive .page-head h1, .insights h1, .policies h1, .papers h1, .compare h1 { font-family: var(--serif); font-weight: 300; letter-spacing: -.028em; }
 
 /* the sediment journey */
 .evidence--river .panels { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); }
@@ -242,9 +242,9 @@ html:has(.insights) :is(.eyebrow, .kicker), html:has(.policies) :is(.eyebrow, .k
 }
 :is(.insights, .policies) :is(select,button,a,summary,input):focus-visible { outline: 2px solid var(--river); outline-offset: 2px; }
 :is(.insights, .policies) :is(select,button,a,summary,input) { scroll-margin-top: 100px; }
-body:has(.insights, .policies) #detail { background: var(--paper); color: var(--ink); }
-body:has(.insights, .policies) .d-close button { background: var(--wash); color: var(--ink); }
-body:has(.insights, .policies) .d-close button:hover { background: var(--rule); }
+body:has(.insights, .policies, .compare) #detail { background: var(--paper); color: var(--ink); }
+body:has(.insights, .policies, .compare) .d-close button { background: var(--wash); color: var(--ink); }
+body:has(.insights, .policies, .compare) .d-close button:hover { background: var(--rule); }
 @media (max-width: 815px) {
   :is(.insights, .policies) .page-head { padding-top: 94px; margin-bottom: 17px; gap: 8px; }
   :is(.insights, .policies) .page-head h1 { font-size: clamp(32px,8.7vw,43px); }
