@@ -1,7 +1,7 @@
 import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
-import {FILTER_KEYS, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
+import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
 // The feed can be disabled separately, leaving Option A and its original sidebar intact.
@@ -36,6 +36,7 @@ async function load() {
   Object.assign(state, {registry, archive, records: archive.records, benefits: archive.benefits?.categories || []});
   state.watchById = Object.fromEntries(registry.watches.map(w => [w.id, w]));
   state.basinById = Object.fromEntries(registry.basins.map(b => [b.id, b]));
+  setOutlets(archive.records);
   state.byGid = new Map(archive.records.map(r => [r.gid, r]));
   state.collections = registry.watches.filter(w => archive.records.some(r => r.watch === w.id));
 }
@@ -219,10 +220,15 @@ function home() {
   // The menu links carry each section's one-line description as hover text; the archive one gives the live count.
   $('header [data-nav="archive"]')?.setAttribute('title', `Explore ${fmt(r.length)} records on the map, search and sort them${SHOW_CSV || SHOW_RIS ? ', and export them' : ''}.`);
   const rest = `
-      <section class="field" aria-label="Photos and videos from the field" hidden>
-        <div class="wrap field-head"><h2 class="h-sub">From the field</h2>
-          <div class="field-nav"><button type="button" class="fbtn" data-dir="-1" aria-label="Previous">←</button><button type="button" class="fbtn" data-dir="1" aria-label="Next">→</button></div></div>
-        <ul class="field-track" tabindex="0"></ul>
+      <section class="field" aria-labelledby="field-title" hidden>
+        <div class="wrap field-head"><h2 class="h-sub" id="field-title">From the field</h2>
+          <p>Photos and drone footage from fieldwork on six rivers in northeast Bangladesh, 2023 and 2024.</p></div>
+        <div class="wrap"><ul class="field-grid"></ul></div>
+        <dialog class="field-view" aria-label="Photo viewer">
+          <figure><div class="fv-media"></div><figcaption><span class="fc-place"></span><span class="fc-cap"></span><span class="fc-credit"></span></figcaption></figure>
+          <button type="button" class="fv-close" aria-label="Close">×</button>
+          <button type="button" class="fv-step" data-dir="-1" aria-label="Previous">←</button><button type="button" class="fv-step" data-dir="1" aria-label="Next">→</button>
+        </dialog>
       </section>`;
 
   view.innerHTML = `<div class="home home--palette opt-b">
@@ -258,24 +264,56 @@ function home() {
   return () => { stopMap?.(); stop?.(); seen?.disconnect(); };
 }
 
-// A sideways strip of openly licensed photos and videos from the field (public/media.json), each with its credit.
+// Field photos and drone clips (public/media.json) in a mosaic; clips loop silently while in view, and any tile opens a large viewer with its caption and credit.
 async function fieldStrip(section) {
   let items = [];
   try { items = await (await fetch('media.json', {cache: 'no-cache'})).json(); } catch { return; }
   if (!Array.isArray(items) || !items.length || !section.isConnected) return;
-  const track = $('.field-track', section);
-  track.innerHTML = items.map(m => {
+  const grid = $('.field-grid', section), dlg = $('.field-view', section);
+  const label = m => [m.place, m.date?.slice(0, 4)].filter(Boolean).join(' · ');
+  const credit = m => [m.credit ? `${m.type === 'video' ? 'Video' : 'Photo'}: ${esc(m.credit)}` : '', m.license ? (m.licenseUrl ? `<a href="${esc(m.licenseUrl)}" rel="noopener noreferrer license" target="_blank">${esc(m.license)}</a>` : esc(m.license)) : '',
+    m.pageUrl ? `<a href="${esc(m.pageUrl)}" rel="noopener noreferrer" target="_blank">source</a>` : ''].filter(Boolean).join(' · ');
+  grid.innerHTML = items.map((m, i) => {
     const media = m.type === 'video'
-      ? `<video controls preload="none" playsinline${m.poster ? ` poster="${esc(m.poster)}"` : ''} src="${esc(m.src)}" aria-label="${esc(m.caption)}"></video>`
-      : `<img src="${esc(m.src)}" alt="${esc(m.caption)}" loading="lazy" decoding="async"${m.width ? ` width="${+m.width}" height="${+m.height}"` : ''}>`;
-    const credit = [m.credit ? `${m.type === 'video' ? 'Video' : 'Photo'}: ${esc(m.credit)}` : '', m.license ? (m.licenseUrl ? `<a href="${esc(m.licenseUrl)}" rel="noopener noreferrer license" target="_blank">${esc(m.license)}</a>` : esc(m.license)) : '',
-      m.pageUrl ? `<a href="${esc(m.pageUrl)}" rel="noopener noreferrer" target="_blank">source</a>` : ''].filter(Boolean).join(' · ');
-    return `<li class="fcard"><figure>${media}<figcaption><span class="fc-place">${esc([m.place, m.date?.slice(0, 4)].filter(Boolean).join(' · '))}</span><span class="fc-cap">${esc(m.caption)}</span><span class="fc-credit">${credit}</span></figcaption></figure></li>`;
+      ? `<video muted loop playsinline preload="none"${m.poster ? ` poster="${esc(m.poster)}"` : ''} src="${esc(m.src)}" aria-hidden="true"></video><span class="ft-play" aria-hidden="true"></span>`
+      : `<img src="${esc(m.src)}"${m.srcset ? ` srcset="${esc(m.srcset)}" sizes="(max-width: 720px) 50vw, 600px"` : ''} alt="" loading="lazy" decoding="async"${m.width ? ` width="${+m.width}" height="${+m.height}"` : ''}>`;
+    return `<li class="ftile${m.size ? ` ftile--${esc(m.size)}` : ''}"><button type="button" data-i="${i}" aria-label="${esc(m.caption)} ${esc(label(m))}">${media}<span class="ft-place">${esc(m.place?.split(',')[0] || '')}</span></button></li>`;
   }).join('');
   section.hidden = false;
-  section.addEventListener('click', e => {
-    const b = e.target.closest('.fbtn');
-    if (b) track.scrollBy({left: +b.dataset.dir * Math.max(track.clientWidth * .8, 280), behavior: REDUCED ? 'auto' : 'smooth'});
+  // Clips play only while on screen, and never for visitors who ask for reduced motion.
+  const vids = [...grid.querySelectorAll('video')];
+  if (!REDUCED && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), {threshold: .35});
+    vids.forEach(v => io.observe(v));
+  }
+  let at = 0;
+  const show = i => {
+    at = (i + items.length) % items.length;
+    const m = items[at];
+    $('.fv-media', dlg).innerHTML = m.type === 'video'
+      ? `<video controls autoplay muted loop playsinline${m.poster ? ` poster="${esc(m.poster)}"` : ''} src="${esc(m.src)}" aria-label="${esc(m.caption)}"></video>`
+      : `<img src="${esc(m.src)}" alt="${esc(m.caption)}">`;
+    $('.fc-place', dlg).textContent = label(m);
+    $('.fc-cap', dlg).textContent = m.caption;
+    $('.fc-credit', dlg).innerHTML = credit(m);
+  };
+  grid.addEventListener('click', e => {
+    const b = e.target.closest('[data-i]');
+    if (!b) return;
+    show(+b.dataset.i);
+    vids.forEach(v => v.pause());
+    dlg.showModal();
+  });
+  dlg.addEventListener('click', e => {
+    const s = e.target.closest('.fv-step');
+    if (s) return show(at + +s.dataset.dir);
+    if (e.target.closest('.fv-close') || e.target === dlg) dlg.close();
+  });
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(at + (e.key === 'ArrowLeft' ? -1 : 1)); } });
+  dlg.addEventListener('close', () => {
+    $('.fv-media', dlg).innerHTML = '';
+    if (!REDUCED) vids.forEach(v => { const r = v.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) v.play().catch(() => {}); });
+    grid.querySelector(`[data-i="${at}"]`)?.focus();
   });
 }
 
@@ -372,11 +410,12 @@ const FACETS = {
   benefit: {label: 'Reported benefit', all: 'Any reported benefit', values: r => r.benefits || []},
   unep: {label: 'UNEP 2026 front', all: 'Any front', values: r => (r.unep || []).map(String), order: UNEP.map(u => String(u.n)), name: v => `${v}. ${UNEP[v - 1]?.label || ''}`},
   list: {label: 'Research source list', all: 'Any source list', values: r => r.lists || []},
+  source: {label: 'Source', all: 'All sources', values: r => [r.outlet], limit: 300},
   language: {label: 'Language', all: 'All languages', values: r => [r.language]},
   river: {label: 'River', all: 'All rivers', values: r => r.rivers, limit: 150},
   review: {label: 'Review', all: 'Any review status', values: r => [r.review]}
 };
-const MAIN = ['basin', 'country', 'region', 'category', 'env', 'material'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+const MAIN = ['basin', 'country', 'region', 'category', 'env', 'material'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'source', 'language', 'river', 'review', 'from', 'to'];
 const LAYERS = [['', 'All'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']];
 let current = [];   // the records in view, for export
 

@@ -19,10 +19,11 @@ const tabs = [
 const MOVED = {
   tables:['reported'], frameworks:['reported','lens-regions',{lens:'framework'}], framework:['reported','lens-regions',{lens:'framework'}],
   impacts:['reported','lens-regions',{lens:'impacts'}], compare:['reported','lens-regions',{lens:'compare'}],
-  unep:['reported','lens-unep'], benefits:['reported','lens-benefits'], gaps:['sources','lens-gaps'],
+  unep:['reported','lens-unep'], benefits:['reported','lens-benefits'], gaps:['sources','lens-gaps'], outlets:['sources','lens-outlets'],
   trends:['time','lens-mix'], enforcement:['time','lens-enforcement'], timeline:['time'], rivers:['places','lens-rivers']
 };
 const NOT_RIVER = /coast|ocean|\bsea\b|marine|lake|gulf|bay\b|beach|island|not named|unspecified|various/i;
+const tallyBy = (rows, values) => { const m = new Map(); for (const r of rows) for (const v of values(r)) m.set(v, (m.get(v) || 0) + 1); return m; };
 const answer = html => `<p class="in-takeaway">${html}</p>`;
 const pct = n => n.toFixed(n < 10 ? 1 : 0) + '%';
 const NEWS = {layer: WATCHED, category:'News'};
@@ -547,10 +548,58 @@ function coverageView(ctx,q) {
     ${more('See every country in both collections',full,!!q.coverage)}</div>`;
 }
 
+// Every outlet, agency and journal the records come from (owner, 21 December 2026). An outlet's countries are the
+// countries its records name, not where it is based, which the records do not state.
+const OUTLET_TYPES = [['', 'All types'], ['News', 'News'], ['Official', 'Official'], ['Research', 'Research'], ['other', 'Other']];
+const MAIN_TYPES = ['News', 'Official', 'Research'];
+function outletsView(ctx, q) {
+  const type = valid(OUTLET_TYPES, q.otype), region = valid(regionOptions, q.oregion);
+  const ofType = r => !type || (type === 'other' ? !MAIN_TYPES.includes(r.category) : r.category === type);
+  const pool = ctx.records.filter(r => r.outlet && ofType(r) && (!region || (r.regions || []).includes(region)));
+  const countryList = [['', 'All countries'], ...[...tallyBy(pool, r => r.countries)].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([c, n]) => [c, `${c} (${fmt(n)})`])];
+  const country = valid(countryList, q.ocountry);
+  const term = String(q.oq || '').trim().toLowerCase();
+  const rows = new Map();
+  for (const r of pool) {
+    if (country && !r.countries.includes(country)) continue;
+    let o = rows.get(r.outlet);
+    if (!o) rows.set(r.outlet, o = {name: r.outlet, n: 0, types: new Map(), countries: new Map(), languages: new Map(), first: 9999, last: 0});
+    o.n++;
+    o.types.set(r.category, (o.types.get(r.category) || 0) + 1);
+    for (const c of r.countries) o.countries.set(c, (o.countries.get(c) || 0) + 1);
+    if (r.language) o.languages.set(r.language, (o.languages.get(r.language) || 0) + 1);
+    const y = year(r); if (y) { o.first = Math.min(o.first, y); o.last = Math.max(o.last, y); }
+  }
+  const all = [...rows.values()].sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
+  const shown = term ? all.filter(o => o.name.toLowerCase().includes(term)) : all;
+  const total = all.reduce((t, o) => t + o.n, 0), single = count(all, o => o.n === 1), top10 = all.slice(0, 10).reduce((t, o) => t + o.n, 0);
+  const controls = select('otype', 'Source type', OUTLET_TYPES, type) + select('oregion', 'World region', regionOptions, region) + select('ocountry', 'Country', countryList, country) +
+    `<label class="in-choice in-find"><span class="sr">Find a source</span><input type="search" data-param="oq" value="${esc(q.oq || '')}" placeholder="Find a source" aria-label="Find a source"></label>`;
+  const head = subTitle('Which outlets, agencies and journals do the records come from?', controls);
+  if (!all.length) return head + noData('No records match. Try another type or region.');
+  const lead = all[0];
+  const said = answer(`${fmt(total)} records come from <strong>${fmt(all.length)}</strong> ${all.length === 1 ? 'source' : 'different sources'}. ${all.length > 1 ? `The largest, ${esc(lead.name)}, supplied ${fmt(lead.n)} (${pct(share(lead.n, total))}); ` : ''}${all.length > 10 ? `the ten largest together supplied ${pct(share(top10, total))}, and ${fmt(single)} sources supplied a single record.` : ''}`);
+  const limit = Math.max(25, Math.min(Number(q.on) || 25, shown.length));
+  const ranked = (m, k) => [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, k);
+  const filters = name => ({source: name, country, region, ...(type && type !== 'other' ? {category: type} : {})});
+  const row = o => {
+    const cs = ranked(o.countries, 3), more = o.countries.size - cs.length;
+    const kind = ranked(o.types, 1)[0][0];
+    return `<tr><th scope="row">${esc(o.name)}</th><td class="in-count">${numberLink(filters(o.name), o.n, o.name)}</td><td>${esc(kind)}</td>
+      <td>${cs.map(([c, n]) => `${esc(c)} <span class="in-dim">${fmt(n)}</span>`).join(', ')}${more > 0 ? ` <span class="in-dim">+${more} more</span>` : ''}</td>
+      <td>${esc(ranked(o.languages, 2).map(([l]) => l).join(', '))}</td>
+      <td>${o.last ? (o.first === o.last ? o.first : `${o.first}–${o.last}`) : '—'}</td></tr>`;
+  };
+  const list = shown.length ? table(['Source', 'Records', 'Type', 'Countries its records name', 'Language', 'Years'], shown.slice(0, limit).map(row).join(''), 'Sources of the records', 'in-outlets') : noData(`No source name contains “${esc(q.oq)}”.`);
+  const step = shown.length > limit ? button('on', String(limit + 100), `Show ${fmt(Math.min(100, shown.length - limit))} more of ${fmt(shown.length)} +`) : '';
+  return head + `<div id="lens-outlets">${said}${list}${step}
+    <p class="in-caveat">Countries are those the records name, not where a source is based. A source's name is read from each record without the notes sometimes added to it (a news agency, a web address), so its editions and syndicated reports count together. Select a count to open those records in the archive.</p></div>`;
+}
+
 const SECTIONS = {
   findings: [findings],
   reported: [regionView, benefitsView, unepView],
-  sources: [comparison, coverageView],
+  sources: [outletsView, comparison, coverageView],
   time: [themeYears, trends],
   places: [placeHistory, riversView],
   volumes: [scaleView, agreeView, measuresView, volumes],
@@ -598,6 +647,8 @@ export function insightsPage(view,state,stages,domains,downloadMix) {
     if(key==='all' && !value && ![...sheet.querySelectorAll('[data-set="topic"]')].slice(0,6).some(el=>el.dataset.value===q.topic))delete q.topic;
     if(key==='basin'){delete q.country;delete q.all;}
     if(key==='country')delete q.all;
+    if(key==='otype'||key==='oregion'){delete q.ocountry;delete q.on;}
+    if(key==='ocountry'||key==='oq')delete q.on;
     if(key==='units'||key==='measure'||key==='series')delete q.all;
     if(value) q[key]=value; else delete q[key];
     const control = previous.tagName==='SELECT'? '[data-param="'+key+'"]' : '[data-set="'+key+'"]';
