@@ -1,7 +1,7 @@
 import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
-import {FILTER_KEYS, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
+import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
 // The feed can be disabled separately, leaving Option A and its original sidebar intact.
@@ -36,6 +36,7 @@ async function load() {
   Object.assign(state, {registry, archive, records: archive.records, benefits: archive.benefits?.categories || []});
   state.watchById = Object.fromEntries(registry.watches.map(w => [w.id, w]));
   state.basinById = Object.fromEntries(registry.basins.map(b => [b.id, b]));
+  setOutlets(archive.records);
   state.byGid = new Map(archive.records.map(r => [r.gid, r]));
   state.collections = registry.watches.filter(w => archive.records.some(r => r.watch === w.id));
 }
@@ -372,11 +373,12 @@ const FACETS = {
   benefit: {label: 'Reported benefit', all: 'Any reported benefit', values: r => r.benefits || []},
   unep: {label: 'UNEP 2026 front', all: 'Any front', values: r => (r.unep || []).map(String), order: UNEP.map(u => String(u.n)), name: v => `${v}. ${UNEP[v - 1]?.label || ''}`},
   list: {label: 'Research source list', all: 'Any source list', values: r => r.lists || []},
+  source: {label: 'Source', all: 'All sources', values: r => [r.outlet], limit: 300},
   language: {label: 'Language', all: 'All languages', values: r => [r.language]},
   river: {label: 'River', all: 'All rivers', values: r => r.rivers, limit: 150},
   review: {label: 'Review', all: 'Any review status', values: r => [r.review]}
 };
-const MAIN = ['basin', 'country', 'region', 'category', 'env', 'material'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'language', 'river', 'review', 'from', 'to'];
+const MAIN = ['basin', 'country', 'region', 'category', 'env', 'material'], EXTRA = ['watch', 'theme', 'stage', 'domain', 'impact', 'benefit', 'unep', 'list', 'source', 'language', 'river', 'review', 'from', 'to'];
 const LAYERS = [['', 'All'], [WATCHED, 'Press & official'], [RESEARCH, 'Research']];
 let current = [];   // the records in view, for export
 
