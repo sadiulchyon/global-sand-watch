@@ -100,7 +100,13 @@ ALIASES = {
          'narsinghpur': 'narsimhapur', 'botad': 'batod', 'pauri garhwal': 'garhwal', 'pauri': 'garhwal', 'darjeeling': 'darjiling',
          'chhota udepur': 'chhota udaipur', 'gondia': 'gondiya', 'yadadri bhuvanagiri': 'yadadri bhongiri',
          'yadadri-bhuvanagiri': 'yadadri bhongiri', 'jayashankar bhupalpally': 'jayashankar', 'nuh': 'mewat',
-         'ayodhya': 'faizabad', 'dang': 'the dangs', 'bhadohi': 'sant ravidas nagar', 'sribhumi': 'karimganj'},
+         'ayodhya': 'faizabad', 'dang': 'the dangs', 'bhadohi': 'sant ravidas nagar', 'sribhumi': 'karimganj',
+         # 22 December 2026
+         'shravasti': 'shrawasti', 'kasganj': 'kanshiram nagar', 'cooch behar': 'koch bihar', 'purba bardhaman': 'barddhaman',
+         'east champaran': 'purba champaran', 'sps nellore': 'sri potti sriramulu nellore', 'east singhbhum': 'purbi singhbhum',
+         'anantapuramu': 'anantapur', 'ysr kadapa': 'kadapa', 'unakoti': 'unokoti', 'sepahijala': 'sipahijula',
+         'koderma': 'kodarma', 'purnea': 'purnia', 'mehsana': 'mahesana', 'dahod': 'dohad', 'lakhimpur kheri': 'kheri',
+         'mohali': 'sahibzada ajit singh nagar', 'sas nagar': 'sahibzada ajit singh nagar'},
 }
 # Viet Nam merged its provinces on 1 July 2025 (63 to 34). The place lists hold the old provinces, so a new province
 # stands for all the old ones merged into it (Government of Viet Nam, en.baochinhphu.vn, 15 April 2025).
