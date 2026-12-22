@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "united-kingdom",
  "records": [
   {
@@ -3310,6 +3310,57 @@
     "the scheme was completed on September 30, 2025"
    ],
    "siteType": "coastal"
+  },
+  {
+   "id": "GBR-070",
+   "title": "Hearing set on easing conditions for sand and gravel extraction from Lough Neagh",
+   "titleEn": "Hearing set on easing conditions for sand and gravel extraction from Lough Neagh",
+   "publisher": "Planning Appeals Commission, Northern Ireland",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-03-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 March 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "uk-rivers"
+   ],
+   "counties": [
+    "Northern Ireland"
+   ],
+   "location": "Lough Neagh, Northern Ireland",
+   "rivers": [
+    "Lough Neagh"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "planning conditions",
+    "sand dredging",
+    "public hearing",
+    "lake"
+   ],
+   "summary": "Northern Ireland's Planning Appeals Commission set out case 2023/M0003, an application to extract, transport and work sand and gravel from Lough Neagh without complying with condition number 07 and condition number 12 of planning approval LA03/2017/0310/F. The material would come from distinct areas in the north-west of the lough totalling some 3.1km 2, and silt and fine material would be put back. The commission said it would hold a hearing on Wednesday 25th June 2025.",
+   "hasLocalSummary": false,
+   "limitations": "The notice announces the hearing; it does not give the outcome or the content of the conditions.",
+   "url": "https://www.pacni.gov.uk/news/2023m0003-lough-neagh",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "2023/M0003",
+    "without complying with condition number 07 and condition number 12 of planning approval LA03/2017/0310/F",
+    "totalling some 3.1km 2",
+    "hearing at 10:30am on Wednesday 25th June 2025"
+   ],
+   "siteType": "lake bed"
   }
  ],
  "sources": [
@@ -3592,9 +3643,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Planning Appeals Commission, Northern Ireland",
+   "url": "https://www.pacni.gov.uk/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-11",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-10",
    "date": "2026-12-15",

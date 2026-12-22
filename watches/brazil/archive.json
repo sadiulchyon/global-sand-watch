@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "watch": "brazil",
  "records": [
   {
@@ -11530,6 +11530,51 @@
     "no trecho compreendido entre a Ponte do Rio Cocó e a Rodovia CE-040"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "BRA-238",
+   "title": "Extração irregular de areia é identificada às margens do Rio Grande",
+   "titleEn": "Ubatuba and environmental police seize raft used to take sand from the bed of the Rio Grande",
+   "publisher": "Municipality of Ubatuba (Prefeitura Municipal de Ubatuba)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-01-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30 de janeiro de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Brazil"
+   ],
+   "basins": [
+    "br-rivers"
+   ],
+   "counties": [
+    "São Paulo"
+   ],
+   "location": "Jardim Carolina, Ubatuba, São Paulo",
+   "rivers": [
+    "Rio Grande"
+   ],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "illegal extraction",
+    "seizure",
+    "municipal enforcement",
+    "riverbed sand"
+   ],
+   "summary": "The municipality of Ubatuba, on the São Paulo coast, reports a joint action with the state environmental police against irregular sand extraction in the Jardim Carolina district. The city environment department had found signs that a raft was being used to take sand from the bed of the Rio Grande. Officers seized and destroyed the equipment. The municipality says such extraction is an administrative offence and an environmental crime that worsens erosion and silting of the river.",
+   "hasLocalSummary": false,
+   "limitations": "The page does not say how much sand was taken or whether anyone was charged. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ubatuba.sp.gov.br/destaques/extracaoirregular30jan/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [],
+   "siteType": "river bed"
   }
  ],
  "sources": [
@@ -12452,9 +12497,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipality of Ubatuba (Prefeitura Municipal de Ubatuba)",
+   "url": "https://www.ubatuba.sp.gov.br/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-22",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-20-21",
    "date": "2026-12-20",

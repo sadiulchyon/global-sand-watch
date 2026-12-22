@@ -1357,6 +1357,56 @@
     "2030"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "AUS-028",
+   "title": "New South Wales planners recommend tenfold expansion of Howlong sand and gravel quarry by the Murray River",
+   "titleEn": "New South Wales planners recommend tenfold expansion of Howlong sand and gravel quarry by the Murray River",
+   "publisher": "New South Wales Department of Planning and Environment",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-12-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 6/12/2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-southeast"
+   ],
+   "counties": [
+    "New South Wales"
+   ],
+   "location": "Howlong, New South Wales",
+   "rivers": [
+    "Murray River"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "state significant development",
+    "flood hazard",
+    "quarry expansion",
+    "environmental assessment"
+   ],
+   "summary": "The New South Wales planning department's assessment report on the Howlong Sand & Gravel Project recommended approval. The quarry has worked for at least 50 years and produces up to 30,000 tonnes per annum; its owner sought up to 300,000 tonnes per annum over a 30-year period. The main concerns were flooding, water and truck traffic. The project was changed to keep a buffer area from the Murray River and to move hazardous materials off the floodplain, while levees around the pits will alter flood behaviour.",
+   "hasLocalSummary": false,
+   "limitations": "The date is the day the recommendation was signed; the final determination followed.",
+   "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-8804%2120221215T225108.962+GMT",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Extraction has been occurring for at least 50 years",
+    "up to 30,000 tonnes per annum of sand and gravel products",
+    "increase production to up to 300,000 tonnes per annum over a 30-year period"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -1449,9 +1499,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "New South Wales Department of Planning and Environment",
+   "url": "https://majorprojects.planningportal.nsw.gov.au/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-10",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-9",
    "date": "2026-12-22",

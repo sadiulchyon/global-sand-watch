@@ -3872,7 +3872,7 @@
       "siteUrl": null,
       "repositoryUrl": null,
       "collectionPlan": "watches/czechia/collection-plan.json",
-      "collection": "Hosted by Global Sand and Gravel Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
       "hosted": true,
       "archivePath": "watches/czechia/archive.json",
       "region": "Europe"
@@ -3923,7 +3923,7 @@
       "siteUrl": null,
       "repositoryUrl": null,
       "collectionPlan": "watches/denmark/collection-plan.json",
-      "collection": "Hosted by Global Sand and Gravel Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
       "hosted": true,
       "archivePath": "watches/denmark/archive.json",
       "region": "Europe"
@@ -3973,7 +3973,7 @@
       "siteUrl": null,
       "repositoryUrl": null,
       "collectionPlan": "watches/ireland/collection-plan.json",
-      "collection": "Hosted by Global Sand and Gravel Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-08 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
       "hosted": true,
       "archivePath": "watches/ireland/archive.json",
       "region": "Europe"
@@ -4788,6 +4788,31 @@
       "hosted": true,
       "archivePath": "watches/cayman-islands/archive.json",
       "region": "Americas"
+    },
+    {
+      "id": "norway",
+      "name": "Norway",
+      "prefix": "NOR",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Norway"
+      ],
+      "basins": [
+        "no-rivers"
+      ],
+      "defaultBasin": "no-rivers",
+      "languages": [
+        "Norwegian"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/norway/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-22 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/norway/archive.json",
+      "region": "Europe"
     },
     {
       "id": "literature",
@@ -8541,6 +8566,23 @@
         31.8
       ],
       "note": "Sand taken from the Gaza coast and dunes and from wadis in Gaza and the West Bank."
+    },
+    {
+      "id": "no-rivers",
+      "name": "Norway: rivers, fjords and coast",
+      "short": "Norway",
+      "region": "Europe",
+      "countries": [
+        "Norway"
+      ],
+      "covered": [
+        "Norway"
+      ],
+      "pin": [
+        9.0,
+        61.0
+      ],
+      "note": "Gravel and sand taken from rivers such as the Glomma and Gudbrandsdalslågen, river deltas, fjords and the seabed."
     },
     {
       "id": "kh-coastal",

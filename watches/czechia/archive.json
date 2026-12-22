@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "czechia",
  "records": [
   {
@@ -3303,6 +3303,106 @@
     "Všechna čtyři jezera tu mají být hotová zhruba za 25 let"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "CZE-077",
+   "title": "Prodloužení platnosti stanoviska EIA: Pokračování těžby v lokalitě Hulín",
+   "titleEn": "Ministry extends environmental approval for wet gravel-sand mining at Hulín to 2025",
+   "publisher": "Ministry of the Environment of the Czech Republic",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-02-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17. února 2020",
+   "studyPeriod": "Not specified",
+   "language": "Czech",
+   "countries": [
+    "Czechia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Zlín Region"
+   ],
+   "location": "Hulín, Zlín Region",
+   "rivers": [
+    "Morava"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "environmental impact assessment",
+    "wet extraction",
+    "mining expansion",
+    "groundwater protection"
+   ],
+   "summary": "The Czech environment ministry extended its environmental approval for continued mining at Hulín, where Českomoravský štěrk digs gravel-sand from water. The project adds 60.43 ha to the working area and raises maximum output from 530,000 t to 800,000 t a year. The site lies in the protected groundwater area of the Quaternary of the river Morava. The ministry found no change since the original assessment that could cause new significant effects and set the approval to run to 17 February 2025.",
+   "hasLocalSummary": false,
+   "limitations": "The river Morava is named through the protected groundwater area; the text does not give the distance to the channel. Numbers in the summary keep the format used in the source. English headline and summary are machine-assisted translations.",
+   "url": "https://portal.cenia.cz/eiasea/download/RUlBX01aUDI0Ml9wcm9kbG91emVuaVN0YW5ET0NfMTY3MTUyMzI5NDM2MzA3Njc1NS5wZGY/MZP242_prodlouzeniStan.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "rozšíření plochy dobývání o 60,43 ha",
+    "z 530 000 t za rok na 800 000 tun za rok",
+    "tedy do 17. února 2025"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "CZE-078",
+   "title": "Pískovna Tišice - rozšíření těžby",
+   "titleEn": "Czech ministry gives environmental opinion on extending the Tišice gravel-sand pit in the Elbe floodplain",
+   "publisher": "Ministry of the Environment of the Czech Republic",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2011-08-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17. srpna 2011",
+   "studyPeriod": "Not specified",
+   "language": "Czech",
+   "countries": [
+    "Czechia"
+   ],
+   "basins": [
+    "cz-rivers"
+   ],
+   "counties": [
+    "Central Bohemian Region"
+   ],
+   "location": "Tišice, Central Bohemian Region",
+   "rivers": [
+    "Elbe"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "environmental impact assessment",
+    "mining expansion",
+    "floodplain",
+    "reclamation"
+   ],
+   "summary": "The Czech environment ministry issued its opinion on extending the Tišice gravel-sand pit. The extension covers 6.90 ha with 518,300 m3 of extractable material, while output stays at up to 150,000 t a year. The opinion says a binding statement on intervention in a protected landscape element, the floodplain of the river Elbe, is needed before mining can be permitted. Part of the dug area would remain as water and the rest would be filled with excavated soil.",
+   "hasLocalSummary": false,
+   "limitations": "The opinion is not itself a mining permit. Numbers in the summary keep the format used in the source. English headline and summary are machine-assisted translations.",
+   "url": "https://portal.cenia.cz/eiasea/download/RUlBX09WMTA5NV96YXZlcnlTdGFuRE9DXzEucGRm/OV1095_zaveryStan.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Celkem 6,90 ha 518 300 m3",
+    "zachována ve výši do 150 000 t/rok",
+    "údolní niva řeky Labe"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -3375,9 +3475,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of the Environment of the Czech Republic",
+   "url": "https://portal.cenia.cz/",
+   "kind": "Official",
+   "languages": [
+    "Czech"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-3",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-2",
    "date": "2026-12-13",

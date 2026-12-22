@@ -1218,6 +1218,106 @@
     "ročnou ťažbou 250 000 t., s rezervou ± 20%"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "SVK-026",
+   "title": "Plán likvidácie štrkoviska lokalita \"Pod búdami\"",
+   "titleEn": "Water institute opinion on closing the Pod búdami gravel pit beside the Váh at Malá Bytča",
+   "publisher": "Water Research Institute, Slovakia (Výskumný ústav vodného hospodárstva)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-02-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: V Bratislave, dňa 3. 2. 2022",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Žilina"
+   ],
+   "location": "Malá Bytča, Bytča, Žilina Region",
+   "rivers": [
+    "Váh"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "pit closure",
+    "groundwater",
+    "water framework directive",
+    "reclamation"
+   ],
+   "summary": "Slovakia's Water Research Institute assessed the plan to close the Pod búdami gravel-sand pit at Malá Bytča, whose operator is Kamenivo Slovakia. The surface water body of the Váh is about 50 metres away and the pit touches groundwater in the river's alluvium. The northern cell of the pit is to be filled in and the southern cell left as open water. Filling the northern part needs 39,057 m3 of material in all. The opinion was requested by the Žilina district office under the Water Act.",
+   "hasLocalSummary": false,
+   "limitations": "The document assesses closure of the pit, not new extraction. Numbers in the summary keep the format used in the source. English headline and summary are machine-assisted translations.",
+   "url": "https://minv.sk/swift_data/source/miestna_statna_sprava/okres_zilina/zivotne_prostredie/ochrana_krajiny/spravne_konania/2022_02_23_6.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "je vzdialený cca 50 metrov od predmetnej lokality",
+    "Spolu: 39 057 m3"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "SVK-027",
+   "title": "Dobývanie ložiska nevyhradeného nerastu štrkopieskov v lokalite Rakúsy – záväzné stanovisko",
+   "titleEn": "Slovak water authority accepts gravel-sand extraction at Rakúsy in the Poprad river basin",
+   "publisher": "District Office Prešov, Slovakia (Okresný úrad Prešov)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-06-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23.06.2025",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Prešov Region"
+   ],
+   "location": "Rakúsy, Kežmarok, Prešov Region",
+   "rivers": [
+    "Čierna voda",
+    "Poprad"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "water authority opinion",
+    "groundwater",
+    "gravel pit",
+    "water framework directive"
+   ],
+   "summary": "The Prešov district office issued a binding water-law opinion on a further stage of gravel-sand extraction at Rakúsy, in the Poprad river sub-basin, for the company VEDOS Kechnec. Extractable reserves are put at 176,085 m3, or 325,757 tonnes. The nearest stream, the Čierna voda, is about 90 m away and is not directly affected. The assessment expects no significant change in the level of groundwater in the river deposits if preventive measures are kept.",
+   "hasLocalSummary": false,
+   "limitations": "The Poprad drains to the Vistula, not the Danube; the basin tag is the only one available for Slovakia. Numbers in the summary keep the format used in the source. English headline and summary are machine-assisted translations.",
+   "url": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_presov/odbor_starostlivosti_o_zivotne_prostredie/statna_vodna_sprava/16/2025/OSZP2_2025_47879_4_BM.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "ťažiteľné ......................................................................... 176 085 m3",
+    "325 757 ton",
+    "cca 90 m"
+   ],
+   "siteType": "floodplain deposit"
   }
  ],
  "sources": [
@@ -1400,9 +1500,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Water Research Institute, Slovakia (Výskumný ústav vodného hospodárstva)",
+   "url": "https://minv.sk/",
+   "kind": "Official",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "District Office Prešov, Slovakia (Okresný úrad Prešov)",
+   "url": "https://www.minv.sk/",
+   "kind": "Official",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-8",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-7",
    "date": "2026-12-22",

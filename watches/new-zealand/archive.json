@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "new-zealand",
  "records": [
   {
@@ -2284,6 +2284,101 @@
     "Around 1.255 million cubic metres has already been extracted, leaving around 2.47 million cubic metres still to be extracted"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "NZL-046",
+   "title": "Hawke's Bay council consults on a single consent for gravel taken from its rivers",
+   "titleEn": "Hawke's Bay council consults on a single consent for gravel taken from its rivers",
+   "publisher": "Hawke's Bay Regional Council",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-03-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published: 17 March 2017",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Hawke's Bay"
+   ],
+   "location": "Hawke's Bay",
+   "rivers": [
+    "Ngaruroro River",
+    "Tukituki River"
+   ],
+   "materials": [
+    "gravel"
+   ],
+   "topics": [
+    "gravel management",
+    "resource consent",
+    "flood capacity",
+    "public consultation"
+   ],
+   "summary": "Hawke's Bay Regional Council announced consultation on a new gravel management plan and a proposal for one global consent, in place of separate consents for each extractor. It says gravel is taken mostly from riverbeds for roads and construction, on average 550-600,000 cubic metres a year, most of it from the Ngaruroro. The amount had fallen with the regional economy. Less extraction lets gravel build up and reduces flood capacity, as in the upper Tukituki rivers, so the council wants to steer where gravel is removed.",
+   "hasLocalSummary": false,
+   "limitations": "The council manages both flood protection and gravel allocation, and the figure is its own average.",
+   "url": "https://www.hbrc.govt.nz/our-council/news/archive/article/264/consulting-on-gravel-plan-",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "On average, 550-600,000 cubic metres of gravel is taken"
+   ],
+   "siteType": "river bed"
+  },
+  {
+   "id": "NZL-047",
+   "title": "Greater Wellington grants river works consent allowing gravel to be taken from Wainuiomata River beaches",
+   "titleEn": "Greater Wellington grants river works consent allowing gravel to be taken from Wainuiomata River beaches",
+   "publisher": "Greater Wellington Regional Council",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-05-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date Granted: 14 May 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Wellington"
+   ],
+   "location": "Wainuiomata River, Wellington",
+   "rivers": [
+    "Wainuiomata River"
+   ],
+   "materials": [
+    "gravel"
+   ],
+   "topics": [
+    "resource consent",
+    "flood protection",
+    "gravel extraction",
+    "river management"
+   ],
+   "summary": "Greater Wellington Regional Council granted its own flood protection department a consent for river management on the Wainuiomata River. For the first time on this river it includes gravel extraction, only from dry beaches; the applicant sought approximately 1,500m3 per year on average, taken when needed to keep the channel clear. The officers' report expected minimal effects on water quality because the quantities are small, though trucks crossing the river could stir up some sediment.",
+   "hasLocalSummary": false,
+   "limitations": "The council is both applicant and regulator. The report says there were no current plans to extract gravel, so the volume is a possible amount only. The report does not state how the gravel would be used.",
+   "url": "https://www.gw.govt.nz/assets/Documents/2022/03/Officers-Report-WGN150094-Wainuiomata-River.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "approximately 1,500m3 per year on average from exposed gravel beaches"
+   ],
+   "siteType": "river bed"
   }
  ],
  "sources": [
@@ -2396,9 +2491,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Hawke's Bay Regional Council",
+   "url": "https://www.hbrc.govt.nz/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Greater Wellington Regional Council",
+   "url": "https://www.gw.govt.nz/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-12",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-11",
    "date": "2026-12-15",

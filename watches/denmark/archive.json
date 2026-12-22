@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "denmark",
  "records": [
   {
@@ -1226,6 +1226,109 @@
     "så må der ikke sandsuges mere i et område i det sydlige Køge Bugt efter 1. december i år"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "DNK-028",
+   "title": "Lille stigning i indvinding fra havet",
+   "titleEn": "Danish seabed extraction rose to 6.8 million m3 in 2014, most of it fill sand",
+   "publisher": "Statistics Denmark (Danmarks Statistik)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2015-09-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9. september 2015",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "north-sea",
+    "dk-baltic"
+   ],
+   "counties": [],
+   "location": "Danish waters",
+   "rivers": [
+    "North Sea",
+    "Kattegat"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "marine aggregates",
+    "statistics",
+    "fill sand",
+    "coastal protection"
+   ],
+   "summary": "Statistics Denmark reports that extraction of raw materials from the Danish seabed, leaving out oil and gas, rose by 5 per cent from 2013 to 2014 to 6.8 million m3. Fill sand was the largest item at 3.6 million m3 and is typically used for construction projects and coastal protection. The North Sea supplied most, 3.3 million m3, followed by the Kattegat with 1.6 million m3. Small amounts were landed abroad, mainly in the Netherlands.",
+   "hasLocalSummary": false,
+   "limitations": "National statistics; no single extraction site is described. Numbers in the summary keep the format used in the source. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dst.dk/nyt/19273",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "fra 2013 til 2014 med 5 pct. til 6,8 mio. m 3",
+    "Fyldsand er fortsat den største post med 3,6 mio. m 3",
+    "3,3 mio. m 3 råstoffer fra Nordsøens havbund",
+    "hvor 1,6 mio. m 3 råstoffer blev indvundet"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "DNK-029",
+   "title": "Stort fald i indvindingen af fyldsand fra havet",
+   "titleEn": "Danish seabed extraction fell 39 per cent in 2013 as less fill sand was needed for coasts",
+   "publisher": "Statistics Denmark (Danmarks Statistik)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-12-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11. december 2014",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "north-sea",
+    "dk-baltic"
+   ],
+   "counties": [],
+   "location": "Danish waters",
+   "rivers": [
+    "North Sea",
+    "Baltic Sea",
+    "Øresund"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "marine aggregates",
+    "statistics",
+    "fill sand",
+    "coastal protection"
+   ],
+   "summary": "Statistics Denmark reports that extraction of raw materials from the seabed, leaving out oil and gas, fell by 39 per cent from 2012 to 2013, to just under 6.5 million m3 from 10.5 million m3. The main cause was fill sand, down 53 per cent, because much coastal protection work had already been done in 2012. Most fill sand comes from the North Sea and is placed along the west coast of Jutland to stop the sea eroding the shore.",
+   "hasLocalSummary": false,
+   "limitations": "National statistics; no single extraction site is described. Numbers in the summary keep the format used in the source. English headline and summary are machine-assisted translations.",
+   "url": "https://www.dst.dk/nyt/18849",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Fra 2012 til 2013 er indvindingen af råstoffer fra havet, eksklusive olie og gas, faldet med 39 pct.",
+    "som faldt med 53 pct. fra 2012 til 2013",
+    "på knap 6,5 mio. m 3",
+    "mod 10,5 mio. m 3 i 2012"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -1308,9 +1411,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Statistics Denmark (Danmarks Statistik)",
+   "url": "https://www.dst.dk/",
+   "kind": "Official",
+   "languages": [
+    "Danish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-5",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-4",
    "date": "2026-12-13",

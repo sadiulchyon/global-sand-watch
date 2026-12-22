@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "watch": "ireland",
  "records": [
   {
@@ -192,6 +192,57 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "IRL-005",
+   "title": "Irish planning inspector advises refusing gravel pit extension by the Owenbeg River, Laois",
+   "titleEn": "Irish planning inspector advises refusing gravel pit extension by the Owenbeg River, Laois",
+   "publisher": "An Bord Pleanála",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-07-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14th July 2017",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ireland"
+   ],
+   "basins": [
+    "ie-rivers"
+   ],
+   "counties": [
+    "Laois"
+   ],
+   "location": "Lower Grennan, Attanagh, Co. Laois",
+   "rivers": [
+    "Owenbeg River",
+    "River Nore"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "planning appeal",
+    "pit extension",
+    "special area of conservation",
+    "groundwater"
+   ],
+   "summary": "A planning inspector recommended that An Bord Pleanála refuse Ashfield Haulage permission to extend a sand and gravel pit at Lower Grennan, Attanagh, County Laois. The company proposed to take 312,500m3 (562,500 tonnes), and a bank berm separates the pit from the watercourse. The protected River Barrow and River Nore area is approximately 120 metres to the south. The inspector was not satisfied that the project, alone or with others, would leave the protected site unharmed.",
+   "hasLocalSummary": false,
+   "limitations": "This is the inspector's report and recommendation; the board's final decision is a separate document.",
+   "url": "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/248/r248088.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "It is proposed to extract 312,500m3 (562,500 tonnes)",
+    "with a bank berm separating the quarry from the watercourse",
+    "approximately 120 metres to the south of the site"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -234,9 +285,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "An Bord Pleanála",
+   "url": "https://www.pleanala.ie/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-5",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-4",
    "date": "2026-12-14",

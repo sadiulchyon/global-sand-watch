@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "watch": "colombia",
  "records": [
   {
@@ -4484,6 +4484,52 @@
     "queja con radicado No.SCQ-131-0139-2025 del 30 de enero de 2025"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "COL-093",
+   "title": "CAR impone dos medidas preventivas a actividades mineras en Guaduas",
+   "titleEn": "Regional authority halts unauthorised mining and truck traffic in the Seco river at Guaduas",
+   "publisher": "El Dorado Radio, Government of Cundinamarca",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-10-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: octubre 26, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Cundinamarca"
+   ],
+   "location": "Guaduas, Cundinamarca",
+   "rivers": [
+    "Río Seco"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "preventive measure",
+    "environmental authority",
+    "river crossing"
+   ],
+   "summary": "The Cundinamarca regional environmental authority, CAR, imposed preventive measures on mining in Guaduas, according to the department's public radio station. It ordered a halt to unauthorised activities linked to the extraction of river-borne material and suspended the passage of machinery and dump trucks through the Seco river. The measures concern a road opened across the channel without permission. Inspectors were checking the environmental duties of mines that take sand, gravel and stone from the river bed for construction.",
+   "hasLocalSummary": false,
+   "limitations": "The page reports the authority's action and gives no volume. English headline and summary are machine-assisted translations.",
+   "url": "https://eldoradoradio.cundinamarca.gov.co/noticias/car-impone-dos-medidas-preventivas-a-actividades-mineras-en-guaduas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [],
+   "siteType": "river channel"
   }
  ],
  "sources": [
@@ -4746,9 +4792,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Dorado Radio, Government of Cundinamarca",
+   "url": "https://eldoradoradio.cundinamarca.gov.co/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-18",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-19-17",
    "date": "2026-12-19",

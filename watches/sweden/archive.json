@@ -884,6 +884,51 @@
     "staten har därför rätt till ersättning för den sand som återförs"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "SWE-019",
+   "title": "Yttrande över remiss av ansökan om tillstånd enligt kontinentalsockellagen för uttag av sand på Sandhammar bank",
+   "titleEn": "Swedish weather and water agency says evidence is too thin to judge sand extraction at Sandhammar bank",
+   "publisher": "Swedish Meteorological and Hydrological Institute (SMHI)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-01-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Datum: 2026-01-26",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Sandhammar bank, off Ystad, Skåne",
+   "rivers": [
+    "Baltic Sea"
+   ],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "agency opinion",
+    "eutrophication",
+    "permit application"
+   ],
+   "summary": "Sweden's meteorological and hydrological institute commented on an application under the Continental Shelf Act to take sand from Sandhammar bank in the Baltic Sea, off Ystad. It sees a risk that nutrients and organic carbon would spread into the water and wants the cumulative effect considered. The claim that the work would add no nutrients lacks scientific support in the documents, it says. It could therefore not recommend whether the work should be allowed or on what conditions.",
+   "hasLocalSummary": false,
+   "limitations": "The opinion does not state how much sand the applicant wants to take. English headline and summary are machine-assisted translations.",
+   "url": "https://www.smhi.se/download/18.3b0c31d719c28a35067df5/1770819482151/Yttrande%20%C3%B6ver%20%E2%80%93%20Remiss%20av%20ans%C3%B6kan%20om%20tillst%C3%A5nd%20enligt%20kontinentalsockellagen%20f%C3%B6r%20uttag%20av%20sand%20p%C3%A5%20Sandhammar%20bank%20i%20%C3%96stersj%C3%B6n%20i%20Ystads%20kommun.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -996,9 +1041,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Swedish Meteorological and Hydrological Institute (SMHI)",
+   "url": "https://www.smhi.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-8",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-7",
    "date": "2026-12-22",
