@@ -41,6 +41,17 @@ leading direction word stays when it is part of a unit's name ("East Godavari", 
 ("Chhatrapati Sambhajinagar", "Ahilyanagar") are in `ALIASES` and shown under the record's name. A "police district" is not
 a district.
 
+More rules (22 December 2026). "Sub-division", "sub-district" and "tahasil" are sub-district words, not division or
+district. A district name held in several states counts in the state the text names ("Humboldt County, California"). With
+a district named, a village or sub-district must lie in that district, not just in the state named with it ("Rajnagar
+village, Balasore district, Odisha"). Open sea named by a port or island ("EEZ ... off Yokji Island, Tongyeong") gets no
+point. Korean "X County" or "X City" is X-gun or X-si; an Indonesian "district" is a kecamatan, which the lists lack, so
+the regency gives the point, and "East Kolaka Regency" is Kolaka Timur (`country_form`). In China a county-level city named
+with its prefecture is found even when Natural Earth lists both as towns ("Jinshi, Changde", "Pingdu, Qingdao"). Italy has
+its own reading (`place_ita`): a comune counts when it lies near the province named with it, or is the only place named
+and its name is held once; more than three comuni, or provinces apart, give no point; a province alone gives its own point.
+About 45 more renamed or respelled Indian districts are in `ALIASES`.
+
 ## Study sites of the research papers
 
 `lenses/study-sites.json` gives research papers (watches/literature) one or more points: the study sites each names.

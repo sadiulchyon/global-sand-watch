@@ -60,7 +60,7 @@ ISO3 = {
  'Turks and Caicos Islands':'TCA'}
 
 ADMIN_WORDS = r"""village|villages|union|unions|upazila|upazilas|district|districts|division|divisions|province|provinces|
- commune|communes|ward|wards|county|counties|sub-county|subcounty|sub county|sub-counties|constituency|tehsil|tehsils|taluka|taluk|
+ commune|communes|ward|wards|county|counties|sub-county|subcounty|sub county|sub-counties|constituency|tehsil|tehsils|tahasil|tahsil|taluka|taluk|
  mandal|block|blocks|municipality|municipalities|region|regions|state|sector|sectors|cell|cells|zone|locality|prefecture|regency|
  kabupaten|kecamatan|desa|barangay|moo|mouza|thana|police station|gram|panchayat|parish|department|departement|governorate|wilaya|
  oblast|rayon|raion|subdistrict|sub-district|quarter|neighbourhood|neighborhood|settlement|hamlet|lga|local government area|
@@ -95,7 +95,11 @@ REVIEWED_WRONG = {'india:IND-4287', 'india:IND-4223', 'india:IND-2491', 'china:C
                   'bangladesh:BSW-8299ef20a8cc5fa3', 'guinea:GIN-023', 'dominican-republic:DOM-016', 'mekong:MSW-1809',
                   'mekong:MSW-1983', 'mekong:MSW-584', 'mexico:MEX-026', 'morocco:MAR-007', 'morocco:MAR-012', 'morocco:MAR-049',
                   'morocco:MAR-050', 'philippines:PHL-031', 'viet-nam:VNM-012', 'viet-nam:VNM-019', 'united-states:USA-188',
-                  'mekong:MSW-566', 'indonesia:IDN-041'}
+                  'mekong:MSW-566', 'indonesia:IDN-041',
+                  # 22 December 2026: several places far apart, or several sub-districts read as one of them
+                  'belarus:BLR-006', 'tunisia:TUN-001', 'finland:FIN-005', 'north-korea:PRK-010', 'india:IND-3501', 'united-states:USA-470',
+                  'indonesia:IDN-169', 'italy:ITA-148', 'india:IND-2498', 'india:IND-2745', 'india:IND-2420',
+                  'south-korea:KOR-099', 'india:IND-2407', 'mekong:MSW-942'}
 # Current or common names that the place lists hold under an older spelling (checked against the lists, 8 December 2026).
 ALIASES = {
  'BLR': {'mozyr': 'mazyr'}, 'SAU': {'al-makhwah': 'al mukhwah', 'makhwah': 'al mukhwah', 'muzahimiyah': 'al muzahimiyah'},
@@ -118,7 +122,20 @@ ALIASES = {
          'east champaran': 'purba champaran', 'sps nellore': 'sri potti sriramulu nellore', 'east singhbhum': 'purbi singhbhum',
          'anantapuramu': 'anantapur', 'ysr kadapa': 'kadapa', 'unakoti': 'unokoti', 'sepahijala': 'sipahijula',
          'koderma': 'kodarma', 'purnea': 'purnia', 'mehsana': 'mahesana', 'dahod': 'dohad', 'lakhimpur kheri': 'kheri',
-         'mohali': 'sahibzada ajit singh nagar', 'sas nagar': 'sahibzada ajit singh nagar'},
+         'mohali': 'sahibzada ajit singh nagar', 'sas nagar': 'sahibzada ajit singh nagar',
+         # 22 December 2026, T65
+         'ropar': 'rupnagar', 'tiruchy': 'tiruchirappalli', 'badwani': 'barwani', 'rajamahendravaram': 'rajahmundry',
+         'west champaran': 'pashchim champaran', 'jalore': 'jalor', 'raigad': 'raigarh', 'dholpur': 'dhaulpur',
+         'bhadradri kothagudem': 'bhadradri', 'bhadradri-kothagudem': 'bhadradri', 'amroha': 'jyotiba phule nagar',
+         'jajpur': 'jajapur', 'budgam': 'badgam', 'vijayapura': 'bijapur', 'west singhbhum': 'pashchimi singhbhum',
+         'jogulamba gadwal': 'jogulamba', 'ferozepur': 'firozpur', 'south dinajpur': 'dakshin dinajpur',
+         'dantewada': 'dakshin bastar dantewada', 'beed': 'bid', 'chittorgarh': 'chittaurgarh',
+         'kumuram bheem asifabad': 'komaram bheem', 'nabarangpur': 'nabarangapur', 'baloda bazar-bhatapara': 'baloda bazar',
+         'howrah': 'haora', 'west midnapore': 'paschim medinipur', 'sivagangai': 'sivaganga', 'chhotaudepur': 'chhota udaipur',
+         'paschim bardhaman': 'paschim barddhaman', 'nawanshahr': 'shahid bhagat singh nagar', 'sonepat': 'sonipat',
+         'angul': 'anugul', 'badaun': 'budaun', 'malda': 'maldah', 'tiruvallur': 'thiruvallur', 'shamli': 'samli',
+         'villupuram': 'viluppuram', 'tirupattur': 'tirupathur', 'kanker': 'uttar bastar kanker', 'bengaluru urban': 'bangalore',
+         'bangalore urban': 'bangalore', 'balrampur-ramanujganj': 'balrampur', 'balrampur ramanujganj': 'balrampur'},
 }
 # Viet Nam merged its provinces on 1 July 2025 (63 to 34). The place lists hold the old provinces, so a new province
 # stands for all the old ones merged into it (Government of Viet Nam, en.baochinhphu.vn, 15 April 2025).
@@ -235,7 +252,7 @@ def split_parts(location):
     return out
 
 DISTRICT_WORD = re.compile(r'\b(district|districts|county|counties|province|provinces|division|divisions|zila|zilla|state|states|region|regions|regency|prefecture|governorate|wilaya|department|departement|oblast|tinh)\b')
-SUBDISTRICT_WORD = re.compile(r'\b(upazila|upazilas|tehsil|tehsils|taluka|taluk|block|blocks|mandal|sub-county|subcounty|commune|communes|huyen|amphoe|srok|municipality|municipio|thana)\b')
+SUBDISTRICT_WORD = re.compile(r'\b(upazila|upazilas|tehsil|tehsils|tahasil|tahsil|taluka|taluk|block|blocks|mandal|sub-county|subcounty|commune|communes|huyen|amphoe|srok|municipality|municipio|thana|kecamatan|subdivision|subdivisions|subdistrict|subdistricts)\b')
 
 PROVINCE_WORD = re.compile(r'\b(province|provinces|tinh|state|states|region|regions|division|divisions|governorate|wilaya|oblast)\b')
 ADM1_COUNTIES = {'KEN', 'LBR'}   # counties are first-level units there
@@ -256,8 +273,26 @@ def wanted_level(raw, iso):
     if DISTRICT_WORD.search(raw): return 'ADM2'
     return None
 
+# Names the lists hold in another form: Korean "Ongjin County" is Ongjin-gun, Indonesian "East Kolaka Regency" is Kolaka Timur.
+COUNTRY_FORMS = {'KOR', 'IDN'}
+IDN_DIRECTIONS = {'east': 'timur', 'west': 'barat', 'north': 'utara', 'south': 'selatan', 'central': 'tengah',
+                  'southeast': 'tenggara', 'southwest': 'barat daya', 'northwest': 'barat laut', 'northeast': 'timur laut'}
+def country_form(raw, p, C, iso):
+    if not p: return p
+    if iso == 'IDN':   # before the bare name: "East Kolaka" is not Kolaka
+        m = re.match(r'^(east|west|north|south|central|southeast|southwest|northwest|northeast) (.+)$', re.sub(r'\s+', ' ', ADMIN_RE.sub(' ', norm(raw))).strip())
+        if m and m.group(2) + ' ' + IDN_DIRECTIONS[m.group(1)] in C.units: return m.group(2) + ' ' + IDN_DIRECTIONS[m.group(1)]
+    if p in C.units: return p
+    if iso == 'KOR' and re.search(r'\b(county|city)\b', norm(raw)):   # "Geumsan" alone may be Geumsan-ri, not Geumsan-gun
+        for suffix in ('-gun', '-si', '-gu'):
+            if p + suffix in C.units: return p + suffix
+    return p
+
 def place(location, C, iso):
     location = re.sub(r'(?i)\bpolice district\b', 'police area', location)   # "Nurpur police district" is no district
+    location = re.sub(r'(?i)\bsub[- ]?(division|district)(s?)\b', r'sub\1\2', location)   # "Deoli sub-division" is no division
+    if iso == 'IDN': location = re.sub(r'(?i)\bdistricts?\b', 'kecamatan', location)   # an Indonesian "district" is a kecamatan
+    if re.search(r'\b(eezs?|exclusive economic zones?)\b', norm(location)): return None   # open sea named by a port or island
     al = ALIASES.get(iso, {})
     # An alias replaces a name only where the name is not itself a district, or is not found at all.
     parts = [(raw, al[p] if p in al and p not in C.units and (DISTRICT_WORD.search(raw) or not (p in C.exact or p in C.loose)) else p)
@@ -267,10 +302,13 @@ def place(location, C, iso):
         w = re.sub(r'\s+', ' ', re.sub(r'\b\d+\b', ' ', ADMIN_RE.sub(' ', norm(raw)))).strip(' -')
         return w if p and w != p and w.endswith(' ' + p) and STATE_DIRECTION.match(w) and (w in C.units or w in C.exact) else p
     parts = [(raw, whole(raw, p)) for raw, p in parts]
+    if iso in COUNTRY_FORMS: parts = [(raw, country_form(raw, p, C, iso)) for raw, p in parts]
     ra = REGION_ALIASES.get(iso, {})
     parts = [(raw, ra[p] if p in ra and (PROVINCE_WORD.search(raw) or p in ('south moravia', 'central bohemia', 'south bohemia', 'vysocina')) else p) for raw, p in parts]
     # Scopes: parts that name a province or district of this country. Candidates must lie inside one of them.
     scopes, explicit, weak = [], set(), set()
+    # "Humboldt County, California": a district name held in several states counts in the state the text names
+    named_states = {e[3] for _, p in parts if p for e in C.units.get(p, []) if e[0] == 'ADM1' and e[3]}
     for raw, p in parts:
         if not p: continue
         if SUBDISTRICT_WORD.search(raw) or re.search(r'\b(village|villages|union|ward|commune|cell|barangay|mouza|sub-county)\b', raw): weak.add(p)
@@ -279,6 +317,8 @@ def place(location, C, iso):
             units = [e for k in fuzzy([k for k in C.units if ' ' in k or len(k) > 4], p) for e in C.units[k]]
         want = wanted_level(raw, iso)
         if want and any(e[0] == want for e in units): units = [e for e in units if e[0] == want]
+        if named_states and len({(round(e[1]), round(e[2])) for e in units}) > 2 and any(e[0] != 'ADM1' and e[3] in named_states for e in units):
+            units = [e for e in units if e[3] in named_states]
         if units and len({(round(e[1]), round(e[2])) for e in units}) <= 2:
             scopes += [(p, e) for e in units]
             if want and p not in weak: explicit.add(p)
@@ -327,6 +367,9 @@ def place(location, C, iso):
     def in_scope(c, own):
         others = [(p, e) for p, e in scopes if p != own]
         if not others: return True
+        # with a district named, the state alone does not hold a place ("Rajnagar village, Balasore district, Odisha"
+        # is not the Rajnagar of Kendrapara, also in Odisha)
+        if RANK[c[0]] >= 3 and iso not in ADM1_COUNTIES and any(e[0] != 'ADM1' for _, e in others): others = [(p, e) for p, e in others if e[0] != 'ADM1']
         for p, e in others:
             if inside(c, p, e) or inside(e, own, c): return True   # c lies in that unit, or that unit lies in c
             if not c[3] and not c[4] and km(c[1:3], e[1:3]) <= 50: return True
@@ -481,7 +524,12 @@ def _place_chn(location, C):
     if not counties and len(cities) == 2:   # "Xinyi, Maoming": a county-level city named with its prefecture
         for i in (0, 1):
             other = cities[1 - i]
-            if any(e[0] == 'town' for e in cities[i]): continue   # a prefecture city (Natural Earth lists it), not a county
+            # a prefecture city (Natural Earth lists it), not a county, unless only it is also a county-level unit
+            # ("Jinshi City", ADM3) and the other is not ("Jinshi, Changde", "Pingdu, Qingdao")
+            def county_city(es, os):   # "Jinshi City", or "Wafangdian District" under the pinyin unit "Wafangdianshi"
+                return any(e[0] == 'ADM3' and (e[5].endswith(' City') or (e[4] or '').replace(' ', '') == norm(e[5]).rsplit(' ', 1)[0].replace(' ', '') + 'shi')
+                           and any(km(e[1:3], c[1:3]) <= CHN_PREF_KM for c in os) for e in es)
+            if any(e[0] == 'town' for e in cities[i]) and not (county_city(cities[i], other) and not county_city(other, cities[i])): continue
             ok = one([e for e in cities[i] if e[0] in ('ADM2', 'ADM3') and (not provinces or chn_prov(e[3]) in provinces)
                       and any(km(e[1:3], c[1:3]) <= CHN_PREF_KM and chn_prov(c[3]) == chn_prov(e[3]) for c in other)])
             if ok: return ok[0] if reaches <= 1 else None
@@ -514,6 +562,39 @@ def place_with_state(location, state, C, iso):
     if hit[0] in ('ADM4', 'ADM5') and not (hit[4] and any(similar(clean(x), hit[4]) for x in re.split(r'[;,()]', location))): return None
     return hit
 
+# Italy: the lists hold provinces (ADM3) and comuni (ADM4) but no province for each comune, so "Rocca di Neto, province of
+# Crotone" finds nothing in place(). Here a comune counts when it lies near the province named with it (or is the only
+# place named and its name is held once); with several comuni named they must lie together. A province alone gives its
+# own point. Provinces far apart, or a province that cannot be found, give no point.
+ITA_PROVINCES = {'reggio emilia': 'reggio nellemilia', 'reggio calabria': 'reggio di calabria', 'pesaro urbino': 'pesaro e urbino',
+                 'bolzano': 'bolzano bozen', 'monza': 'monza e della brianza'}
+ITA_NEAR_KM = 80
+def place_ita(location, C):
+    if not location or REGION_RE.search(norm(location)): return None
+    provinces, comuni, named = [], [], 0
+    for raw, p in split_parts(location):
+        n = norm(raw)
+        m = re.search(r'\bprovinces? of (.+)$', n) or re.search(r'^(?:the )?(.+?) province$', n)
+        if m:
+            q = re.sub(r'\s+', ' ', m.group(1).replace("'", '')).strip()
+            q = ITA_PROVINCES.get(q, q)
+            es = [e for e in C.exact.get(q, []) + C.loose.get(q, []) if e[0] == 'ADM3']
+            if not es: return None
+            provinces.append(es[0]); continue
+        if not p or SKIP_RE.search(raw): continue
+        named += 1
+        es = [e for e in C.exact.get(p, []) if e[0] == 'ADM4']
+        if es: comuni.append(es)
+    if any(km(provinces[0][1:3], e[1:3]) > ITA_NEAR_KM for e in provinces): return None
+    if provinces:
+        picked = [one[0] for one in ([e for e in es if km(e[1:3], provinces[0][1:3]) <= ITA_NEAR_KM] for es in comuni) if len(one) == 1]
+    else:
+        picked = [es[0] for es in comuni if len(es) == 1] if named == 1 else []
+    if len(comuni) > 3: return None   # a reach past several comuni ("Maserada sul Piave, Cimadolmo, Breda di Piave, ...")
+    if picked:
+        return None if any(km(picked[0][1:3], e[1:3]) > FAR_KM for e in picked) else picked[0]
+    return ('ADM2',) + provinces[0][1:] if provinces and not comuni else None
+
 def main():
     repo, geo = Path(sys.argv[1]), Path(sys.argv[2])
     report = Path(sys.argv[sys.argv.index('--report') + 1]) if '--report' in sys.argv else None
@@ -540,6 +621,11 @@ def main():
             for text, tag in ((loc, ''), (hint, 'HINT ')):
                 hit = place_with_state(text, states[0], idx[iso], iso) if text else None
                 if hit: loc = tag + text + ' + ' + states[0]; break
+        if not hit and iso == 'ITA' and iso in idx:
+            hit = place_ita(loc, idx[iso])
+            if not hit and hint:
+                hit = place_ita(hint, idx[iso])
+                if hit: loc = 'HINT ' + hint
         if hit:
             # a district found under its older name ("Aurangabad") is shown as the record names it ("Chhatrapati Sambhajinagar")
             own = norm(re.sub(r'\([^)]*\)', ' ', hit[5]))
