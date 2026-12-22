@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "watch": "mauritius",
  "records": [
   {
@@ -663,6 +663,51 @@
     "interdiction de cette pratique par le gouvernement en 2001"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "MUS-015",
+   "title": "Controversial Move : Extracting 1 Million Tons of Sand to Save Shores",
+   "titleEn": "Oceanographer criticises Mauritius budget plan to allow sand extraction for beach restoration",
+   "publisher": "News Moris",
+   "authors": "News Moris Editor",
+   "category": "News",
+   "date": "2024-06-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22/06/2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Mauritius"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [],
+   "location": "Bain-Boeuf, Mon-Choisy, Le Morne, Grand-Sable, La Prairie, Grande-Rivière-Sud-Est and Baie-du-Cap, Mauritius",
+   "rivers": [],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "sand extraction ban",
+    "coastal erosion",
+    "marine biodiversity"
+   ],
+   "summary": "Mauritius's 2024-2025 budget announced plans to allow sand extraction to rebuild eroded beaches, and News Moris reports concern about the move. The government said it would restore approximately 5 kilometres of coastline, including Bain-Boeuf, Mon-Choisy, Le Morne, Grand-Sable, La Prairie, Grande-Rivière-Sud-Est and Baie-du-Cap. Oceanographer and environmental engineer Vassen Kauppaymuthoo called the plan a fundamental mistake. He said sand extraction was banned in 2001 on the basis of scientific data, that it raises turbidity and harms corals and the marine plants that hold the sea floor in place, and that the added sand would return to the sea with waves and tides. He called instead for vulnerability assessments and nature-based restoration.",
+   "hasLocalSummary": false,
+   "limitations": "The 1 million tons in the headline is not explained in the passage used here. The scientific claims are the expert's.",
+   "url": "https://newsmoris.com/controversial-move-extracting-1-million-tons-of-sand-to-save-shores/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "The 2024-2025 budget has announced plans to allow sand extraction",
+    "coastal restoration works on approximately 5 kilometers of coastline",
+    "sand extraction was banned in 2001"
+   ],
+   "siteType": "Lagoon and beach"
   }
  ],
  "sources": [
@@ -735,9 +780,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "News Moris",
+   "url": "https://newsmoris.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-6",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

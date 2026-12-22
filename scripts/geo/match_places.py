@@ -76,7 +76,7 @@ BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4')
               # letters with diacritics lost in the source ("Kri63nky", "Doln  Srnie"), checked 9 December 2026
               ('CZE', 'ADM3'), ('CZE', 'ADM4'), ('SVK', 'ADM3'), ('SVK', 'ADM4')}
 # Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
-ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA', 'CZE', 'NRU', 'PLW', 'TON'}
+ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA', 'CZE', 'NRU', 'PLW', 'TON', 'COM'}
 # "Olomouc region" means the region (kraj), which the place lists name differently from its capital city's district.
 REGION_ALIASES = {'CZE': {'usti nad labem': 'ustecky kraj', 'hradec kralove': 'kralovehradecky kraj', 'pardubice': 'pardubicky kraj',
     'liberec': 'liberecky kraj', 'olomouc': 'olomoucky kraj', 'zlin': 'zlinsky kraj', 'south moravia': 'jihomoravsky kraj',

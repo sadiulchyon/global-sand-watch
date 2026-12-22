@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "watch": "central-african-republic",
  "records": [
   {
@@ -735,6 +735,53 @@
     "owns 14 pirogues, which he rents out"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CAF-016",
+   "title": "Centrafrique : la rivière Mambéré, source de revenus pour de nombreux jeunes de Nola",
+   "titleEn": "Mambéré River is a source of income, including sand extraction, for many young people in Nola",
+   "publisher": "Radio Ndeke Luka",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-01-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13 janvier 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Central African Republic"
+   ],
+   "basins": [
+    "cf-rivers"
+   ],
+   "counties": [
+    "Sangha-Mbaéré"
+   ],
+   "location": "Nola, Central African Republic",
+   "rivers": [
+    "Mambéré"
+   ],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "livelihoods",
+    "artisanal sand extraction",
+    "river transport",
+    "youth employment"
+   ],
+   "summary": "Radio Ndeke Luka describes how young people in Nola make a living from the Mambéré River by fishing, extracting sand and ferrying passengers across by pirogue, since there is no bridge. The reporter met a young man on the bank preparing to unload a pirogue full of sand with a metal bucket. He said he had already spent four years in the trade and sells the sand to residents of Nola, which lets him eat and meet some of his needs. Young people who earn a living from the river urged others to take up income-generating activities to reduce unemployment in the town.",
+   "hasLocalSummary": false,
+   "limitations": "The page gives no volume or price for the sand and does not discuss environmental effects. English headline and summary are machine-assisted translations.",
+   "url": "https://www.radiondekeluka.org/39845-centrafrique-la-riviere-mambere-source-de-revenus-pour-de-nombreux-jeunes-de-nola",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "avoir passé quatre années déjà dans ce métier"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -810,6 +857,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-6",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-5",
    "date": "2026-12-10",

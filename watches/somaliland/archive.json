@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "somaliland",
  "records": [
   {
@@ -150,6 +150,52 @@
     "Before we used to collect soil from a place eight km away"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SML-004",
+   "title": "Somaliland: Ministry of Energy and Minerals evalute mining activites in Selel region",
+   "titleEn": "Somaliland ministry inspects sand harvesting in the Briisle Valley, Salal region",
+   "publisher": "Somaliland Current",
+   "authors": "Goth",
+   "category": "News",
+   "date": "2022-10-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 October 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Somaliland"
+   ],
+   "basins": [
+    "horn-africa"
+   ],
+   "counties": [
+    "Salal"
+   ],
+   "location": "Briisle Valley, Sayla (Zeila) district, Salal, Somaliland",
+   "rivers": [],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "inspection",
+    "licensing",
+    "taxes",
+    "flood hazard",
+    "jobs"
+   ],
+   "summary": "The mining department of Somaliland's Ministry of Energy and Minerals sent geologists and mining engineers on a five-day trip to the Briisle Valley and surrounding areas in Sayla district, Salal region. They were to make sure that sand harvesting and transport follow the law, that health and the environment are protected, that the promised jobs are created and that taxes are paid. They were also to check for companies without the rights required by the mining laws, and to raise public awareness of the hazards that can come from the valleys in the rainy season.",
+   "hasLocalSummary": false,
+   "limitations": "A ministry notice of the visit's aims; it reports no findings. The page calls the material sand soil.",
+   "url": "https://somalilandcurrent.com/somaliland-ministry-of-energy-and-minerals-evalute-mining-activites-in-selel-region/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "on a five-day working trip to the Briisle"
+   ],
+   "siteType": "Valley"
   }
  ],
  "sources": [
@@ -185,6 +231,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-3",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-2",
    "date": "2026-12-13",

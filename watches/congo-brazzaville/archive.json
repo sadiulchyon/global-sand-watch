@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "congo-brazzaville",
  "records": [
   {
@@ -833,6 +833,151 @@
     "dans un delai de 48 heures, l'autortte administrative locale"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "COG-018",
+   "title": "Journal officiel de la République du Congo N° 37-2021 (arrêtés n° 21466 et 21474 à 21476)",
+   "titleEn": "Congo renews a river sand permit at Mpila and authorises sand dredging at Mami Wata, Brazzaville",
+   "publisher": "Journal officiel de la République du Congo",
+   "authors": "Ministère des industries minières et de la géologie",
+   "category": "Official",
+   "date": "2021-09-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jeudi 16 septembre 2021",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Brazzaville"
+   ],
+   "location": "Mpila and Mami Wata, Brazzaville, Congo",
+   "rivers": [],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "permits",
+    "sand dredging",
+    "royalties",
+    "environmental assessment"
+   ],
+   "summary": "Orders of 1 September 2021 published in the Congo's official journal cover several sand sites in Brazzaville. Order 21466 renews for five years the river sand (sable fluviatile) quarry of Ju Cheng International at Mpila, with an area of 5.10 ha. Orders 21474 to 21476 allow Starstone Congo to take sand by dredging at Mami Wata and a nearby bridge for five years, over areas of 10 ha, 4 ha and 6 ha. Both companies must pay the state a royalty of 5% of the market price of a cubic metre of sand, plus an annual surface fee, and send quarterly production reports. Starstone must present an environmental study.",
+   "hasLocalSummary": false,
+   "limitations": "The orders name the sites but not the river. Two of the Starstone orders print the same coordinates for different areas; 5.10 ha is written with a decimal comma as in the source. Permitted areas, not extracted volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://sgg.cg/JO/2021/congo-jo-2021-37.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "est renouvelée pour une période de cinq ans",
+    "La superficie est de 5,10 ha",
+    "d’une superficie de 10 ha dont les",
+    "d’une superficie de 4 ha dont les coordonnées",
+    "d’une superficie de 6 ha dont les coordonnées",
+    "Arrêté n° 21474 du 1er septembre 2021",
+    "Arrêté n° 21476 du 1er septembre 2021",
+    "redevance de 5% du prix du mètre cube de sable sur le marché"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "COG-019",
+   "title": "Arrêté n° 11433 du 15 septembre 2023 portant attribution à la société Carrière moderne d’Afrique (C.M.A) d’une autorisation d’ouverture et d’exploitation d’une carrière de sable fluviatile, sise à Bissindza",
+   "titleEn": "Congo authorises a river sand quarry at Bissindza, Pool",
+   "publisher": "Journal officiel de la République du Congo",
+   "authors": "Ministère des industries minières et de la géologie",
+   "category": "Official",
+   "date": "2023-09-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jeudi 28 septembre 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Pool"
+   ],
+   "location": "Bissindza, Goma Tsé-Tsé, Pool, Congo",
+   "rivers": [],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "permits",
+    "river sand",
+    "royalties",
+    "environmental assessment"
+   ],
+   "summary": "Order 11433 of 15 September 2023, published in the Congo's official journal, authorises the company Carrière moderne d'Afrique to open and work a river sand (sable fluviatile) quarry at Bissindza, in the Goma Tsé-Tsé sub-prefecture of the Pool department. The permit covers 7 ha and runs for five years, renewable. The company must send production reports at the end of each quarter to the general directorate of mines, which uses them to settle the royalty.",
+   "hasLocalSummary": false,
+   "limitations": "The order says river sand but does not name the river. It sets out a permit, not extracted volumes. The same issue holds other sand and sandstone permits that are not described here. English headline and summary are machine-assisted translations.",
+   "url": "https://sgg.cg/JO/2023/congo-jo-2023-39.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "est autorisée à exploiter pour une période de cinq ans renouvelable",
+    "cie de 7ha, dont les coordonnées géographiques sont les suivantes"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "COG-020",
+   "title": "Arrêté n° 7600 du 16 juillet 2020 portant attribution à la Société Transport Services (STS) d’une autorisation d’ouverture et d’exploitation d’une carrière de gravier et de sable fluviatile située entre Mindou et Magnes",
+   "titleEn": "Congo authorises river sand and gravel extraction between Mindou and Magnes, Kouilou",
+   "publisher": "Journal officiel de la République du Congo",
+   "authors": "Ministère des mines et de la géologie",
+   "category": "Official",
+   "date": "2020-08-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jeudi 6 août 2020",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Kouilou"
+   ],
+   "location": "Between Mindou and Magnes, Kakamoéka, Kouilou, Congo",
+   "rivers": [],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "permits",
+    "river sand",
+    "royalties",
+    "inspection"
+   ],
+   "summary": "Order 7600 of 16 July 2020, published in the Congo's official journal, authorises Société Transport Services (STS) to work a quarry of gravel and river sand (sable fluviatile) between the villages of Mindou and Magnes, in the Kakamoéka sub-prefecture of the Kouilou department. The permit runs for five years and is renewable; the order gives coordinates for the extraction beaches. The company must send quarterly production reports to the departmental mines office and pay the state a royalty of 5% of the market price of a cubic metre of sand, plus an annual surface fee. Mines officials are to inspect the quarry every year.",
+   "hasLocalSummary": false,
+   "limitations": "The order says river sand but does not name the river. It sets out a permit, not extracted volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://sgg.cg/JO/2020/congo-jo-2020-31.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "est autorisée à exploiter pour une période de cinq ans renouvelable",
+    "redevance de 5% du prix du mètre cube de sable pratiqué sur le marché"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -885,9 +1030,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Journal officiel de la République du Congo",
+   "url": "https://sgg.cg/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-8",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

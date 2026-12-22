@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "somalia",
  "records": [
   {
@@ -54,6 +54,54 @@
     "The nearest alternative place to buy sand is 80 kms away"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SOM-002",
+   "title": "Conflict-displaced women and men in Merka camps do back breaking work to feed their families",
+   "titleEn": "Displaced families dig gravel and stones by hand at the beach near Merka",
+   "publisher": "Radio Ergo",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-02-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: February 1, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Somalia"
+   ],
+   "basins": [
+    "horn-africa"
+   ],
+   "counties": [
+    "Lower Shabelle"
+   ],
+   "location": "El-jalle, near Merka, Lower Shabelle, Somalia",
+   "rivers": [],
+   "materials": [
+    "gravel",
+    "stone"
+   ],
+   "topics": [
+    "livelihoods",
+    "displaced people",
+    "manual extraction",
+    "working conditions"
+   ],
+   "summary": "Radio Ergo reports that hundreds of men and women displaced by conflict and drought in Somalia's Lower Shabelle region set off each morning from El-jalle, near Merka, with metal rods, hammers and sacks to dig for gravel and stones. One woman walks two kilometres to the beach to work and says diggers guard their own spots. She earns $40 each time she fills a truck, which takes her at least 10 days, while men fill one in seven. A man there said he digs up to 10 metres into the earth and works more than 10 hours a day. The income pays for food, rent and schooling.",
+   "hasLocalSummary": false,
+   "limitations": "The page uses both gravel and stones for the material. Earnings are workers' own statements.",
+   "url": "https://radioergo.org/en/2025/02/conflict-displaced-women-and-men-in-merka-camps-do-back-breaking-work-to-feed-their-families/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "who walks two kilometres to the beach from her home",
+    "men are able to fill a truck with stones in seven days, it takes her at least 10 days, meaning that she earns $40",
+    "He digs up to 10 metres into the earth to extract the stones, spending more than 10 hours a day"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -69,6 +117,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-2",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-1",
    "date": "2026-12-13",
