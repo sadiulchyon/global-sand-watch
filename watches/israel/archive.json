@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "israel",
  "records": [
   {
@@ -98,6 +98,60 @@
     "תופעת גניבת החול הפכה בשנות ה־90 למכת מדינה"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "ISR-003",
+   "title": "החול כפי יכולתך",
+   "titleEn": "Sand to the best of your ability: report calls for a policy on marine sand mining",
+   "publisher": "Zavit",
+   "authors": "Tamar Shtratzer",
+   "category": "Context",
+   "date": "2015-07-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 1.7.2015",
+   "studyPeriod": "Not specified",
+   "language": "Hebrew",
+   "countries": [
+    "Israel"
+   ],
+   "basins": [
+    "il-coast"
+   ],
+   "counties": [
+    "Haifa District",
+    "Southern District"
+   ],
+   "location": "Mediterranean seabed off Israel; Haifa Bay and Ashdod ports",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand mining",
+    "port construction",
+    "expert committee",
+    "royalties",
+    "ecological impact",
+    "coastal retreat"
+   ],
+   "summary": "Zavit reports on an expert committee of the Israel Society of Ecology and Environmental Sciences that studied marine sand mining. The committee, with more than 30 participants, met six times between November 2013 and October 2014. The article says approved sand reserves would run out in 5 to 10 years and that demand for the new ports at Ashdod and Haifa had already led to approval of sand mining at sea, contrary to a 1999 policy paper that said it should be banned in water shallower than 30 metres. The committee warned of faster shoreline retreat and harm to seabed life, and urged royalties, prior surveys of each site and research alongside the Haifa Bay works.",
+   "hasLocalSummary": false,
+   "limitations": "Reports an expert committee's findings; no volumes for the port works are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.zavit.org.il/שעון-החול-הימי/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "צפויות להיגמר תוך 10-5 שנים",
+    "הוועדה התכנסה שש פעמים בין נובמבר 2013 לאוקטובר 2014",
+    "יותר מ-30 מדענים",
+    "באזורים שעומקם פחות מ-30 מטרים",
+    "(מ-1999)"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -120,9 +174,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Zavit",
+   "url": "https://www.zavit.org.il/",
+   "kind": "Context",
+   "languages": [
+    "Hebrew"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-2",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-1",
    "date": "2026-12-13",

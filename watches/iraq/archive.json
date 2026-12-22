@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "iraq",
  "records": [
   {
@@ -991,6 +991,54 @@
     "من تجاوزات كبيرة على محرماها التي تقع ضمن نطاق دائري يمتد 3كم من خلال وجود مقالع للحصى والرمل"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "IRQ-021",
+   "title": "Anbar quarry near Hit supplies gravel for projects across Iraq",
+   "titleEn": "Anbar quarry near Hit supplies gravel for projects across Iraq",
+   "publisher": "964media",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-12-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-12-19",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Iraq"
+   ],
+   "basins": [
+    "tigris-euphrates"
+   ],
+   "counties": [
+    "Anbar Governorate"
+   ],
+   "location": "Suwaib area, east of Hit, near the Euphrates",
+   "rivers": [
+    "Euphrates"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "gravel quarry",
+    "washing with river water",
+    "concrete supply",
+    "asphalt and block production"
+   ],
+   "summary": "The outlet visits the Aqeeq gravel and crusher plant in the Suwaib area east of Hit in Anbar, where material dug from a quarry near the Euphrates is washed and sorted into large stone, gravel, small aggregate and sand. The manager said output can reach 15 trailer loads per hour and that buyers come from Ramadi, Baghdad and southern governorates. He said the plant washes its material with water from the river, which he considers an advantage over plants that depend on wells. The products go into foundations, concrete, asphalt and building blocks. An operator described stripping the top soil first to reach the good layer.",
+   "hasLocalSummary": false,
+   "limitations": "Company-side account of a quarry near the river, not in its channel; the page does not discuss permits or environmental effects.",
+   "url": "https://en.964media.com/43495/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "production can reach up to 15 trailer loads per hour"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -1113,9 +1161,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "964media",
+   "url": "https://en.964media.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-9",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-8",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "watch": "estonia",
  "records": [
   {
@@ -101,6 +101,108 @@
     "mitmelt tuhandelt ruutmeetrilt mitu kihti liiva ära lükanud"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "EST-003",
+   "title": "Pranglis liiva kaevandamine oli illegaalne",
+   "titleEn": "Inspectorate finds that sand dredging off Prangli island for Muuga harbour was illegal",
+   "publisher": "Postimees",
+   "authors": "Küllike Rooväli",
+   "category": "News",
+   "date": "2004-01-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2004-01-30T00:01:00+02:00",
+   "studyPeriod": "Not specified",
+   "language": "Estonian",
+   "countries": [
+    "Estonia"
+   ],
+   "basins": [
+    "ee-coast"
+   ],
+   "counties": [
+    "Harju"
+   ],
+   "location": "Off Prangli island; Naissaare sand deposit; Muuga harbour",
+   "rivers": [
+    "Baltic Sea",
+    "Gulf of Finland"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal seabed mining",
+    "harbour construction",
+    "environmental inspectorate",
+    "fine"
+   ],
+   "summary": "Estonia's environmental inspectorate, acting on a complaint from Prangli islanders, found that the dredger Coastway had illegally taken 34,640 cubic metres of sand from the seabed near the island between 28 November and 3 December of the previous year. The sand was for a coal terminal at Muuga harbour ordered by the Port of Tallinn. The inspectorate put the loss to the state at 100,456 kroons and said the sand came from outside the permitted deposit. It also found that the same ship had started taking sand from the Naissaare deposit on 8 November, before the permit took effect on 3 December. The main contractor, Merko, was fined 5000 kroons.",
+   "hasLocalSummary": false,
+   "limitations": "These are the inspectorate's findings; a criminal inquiry was still open, and the newspaper reported in November 2004 that the police investigator had found the builder not at fault. English headline and summary are machine-assisted translations.",
+   "url": "https://www.postimees.ee/1396055/pranglis-liiva-kaevandamine-oli-illegaalne",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "34 640 kuupmeetrit liiva",
+    "28. novembrist 3. detsembrini Prangli saare juures",
+    "kahju 100 456 krooni",
+    "liiva juba 8. novembril",
+    "määrati 5000-kroonine trahv"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "EST-004",
+   "title": "Süvendatud meri õõnestab Prangli saare liivaranda",
+   "titleEn": "Sea washes away a sand spit on Prangli a year after seabed sand was dredged nearby",
+   "publisher": "Postimees",
+   "authors": "Küllike Rooväli",
+   "category": "News",
+   "date": "2004-11-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2004-11-22T00:01:00+02:00",
+   "studyPeriod": "Not specified",
+   "language": "Estonian",
+   "countries": [
+    "Estonia"
+   ],
+   "basins": [
+    "ee-coast"
+   ],
+   "counties": [
+    "Harju"
+   ],
+   "location": "Liivsäär spit and Kaguotsa dunes, Prangli island, Viimsi",
+   "rivers": [
+    "Baltic Sea",
+    "Gulf of Finland"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach erosion",
+    "seabed sand dredging",
+    "harbour construction",
+    "island coast"
+   ],
+   "summary": "A year after the dredger Coastway took sand from the seabed beside Prangli island for a coal terminal at Muuga harbour, the sea had removed the end of the island's Liivsäär spit, according to Viimsi's environmental inspector, Fred Lainjärv. He said the waves had probably carried the beach sand into the pit cut in the nearby seabed, and that nearby dunes had become lower and flatter. The municipality asked the environment ministry for thorough, longer-term studies of the erosion. The environmental inspectorate had alleged that 34,640 cubic metres were dredged illegally, but the police investigator found the builder not at fault.",
+   "hasLocalSummary": false,
+   "limitations": "The link between dredging and erosion is the inspector's opinion; a resident quoted in the article says it is very hard to prove. The estimate of sand lost is garbled in the archived page and is left out. English headline and summary are machine-assisted translations.",
+   "url": "https://www.postimees.ee/1445973/suvendatud-meri-oonestab-prangli-saare-liivaranda",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "34 640 kuupmeetrit liiva",
+    "Lained uhtusid selle minema ilmselt lähedale merepõhja uuristatud süviku täiteks",
+    "politseiuurija leidis"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -116,6 +218,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-2",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-1",
    "date": "2026-12-14",

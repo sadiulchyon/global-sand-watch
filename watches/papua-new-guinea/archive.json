@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "watch": "papua-new-guinea",
  "records": [
   {
@@ -342,6 +342,57 @@
     "the partnership will be on a Fifty- Fifty percentage (50%-50 %) basis"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "PNG-008",
+   "title": "People affected by floods",
+   "titleEn": "People affected by floods",
+   "publisher": "The National",
+   "authors": "['Hezron Kising']",
+   "category": "News",
+   "date": "2020-03-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 13, 2020",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "basins": [
+    "pg-rivers"
+   ],
+   "counties": [
+    "Morobe Province"
+   ],
+   "location": "Poasang community, Busu River, Lae, Morobe Province, Papua New Guinea",
+   "rivers": [
+    "Busu River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Gravel extraction",
+    "Bank erosion",
+    "Flooding",
+    "Displacement"
+   ],
+   "summary": "More than 100 people living along the Busu River in Morobe Province are affected by repeated flooding that residents blame on companies digging gravel from the river, The National reports. On the Tuesday before the report, the river washed away two houses in the Poasang community; another 13 were washed away or removed in January and February. A resident since the 1960s said constant gravel extraction near the banks had changed the river's course and that he had moved his house three times in five years. A ward councillor said landowners had brought the companies in and asked them to dig away from homes.",
+   "hasLocalSummary": false,
+   "limitations": "The link between gravel extraction and the change in the river's course is made by residents and a councillor; the companies are not quoted.",
+   "url": "https://www.thenational.com.pg/people-affected-by-floods/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "MORE than 100 people",
+    "two houses from the Poasang community",
+    "Another 13 houses",
+    "since 1960s",
+    "three times in the last five years"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -367,6 +418,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-5",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-4",
    "date": "2026-12-14",

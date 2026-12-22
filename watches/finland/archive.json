@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "finland",
  "records": [
   {
@@ -347,6 +347,108 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "seabed"
+  },
+  {
+   "id": "FIN-008",
+   "title": "Utlåtande om programmet för miljökonsekvensbedömning, täkt av stenmaterial i havsområden utanför Pernå-Lovisa",
+   "titleEn": "Authority reviews plan to take marine sand and gravel off Pernaja and Loviisa",
+   "publisher": "Nylands miljöcentral (Uusimaa Regional Environment Centre)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2005-10-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19.10.2005",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Finland"
+   ],
+   "basins": [
+    "fi-rivers"
+   ],
+   "counties": [
+    "Uusimaa"
+   ],
+   "location": "Seabed off Pernaja and Loviisa, near Hamnskär and the Tainio lighthouse",
+   "rivers": [
+    "Gulf of Finland"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "marine aggregate extraction",
+    "environmental impact assessment",
+    "harbour construction",
+    "fisheries"
+   ],
+   "summary": "Finland's regional environment centre for Uusimaa gave its statement on the assessment programme for a plan by the state enterprise unit Morenia to extract between 600,000 and 800,000 cubic metres of marine sand and gravel a year off Pernaja and Loviisa. The areas lie about 4 km from Hamnskär and 2 km from the Tainio lighthouse, in water up to 40 metres deep. The statement links the project to large needs for material at Kotka harbour. Pernaja's building and environment board noted that marine sand would ease pressure on gravel eskers on land, while an owner of local waters objected, citing harm to the seabed and fish breeding.",
+   "hasLocalSummary": false,
+   "limitations": "This is a statement on the assessment programme, not a permit; it does not show whether extraction took place. Comments are those of the bodies consulted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ymparisto.fi/sites/default/files/documents/uus2004r18_r.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "utvinna 600 000-800 000 kubikmeter fast mått",
+    "belägna ca 4 kilometer sydväst om",
+    "ca 2 km öster om Tainio fyr",
+    "varierar från några till 40 meter",
+    "minskar på trycket på användning av grus från åsar"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "FIN-009",
+   "title": "Perämeren merihiekan nosto: Ympäristövaikutusten arviointiohjelma",
+   "titleEn": "Assessment programme for taking up to 20 million cubic metres of marine sand in the Bothnian Bay",
+   "publisher": "Morenia Oy / FCG Suunnittelukeskus Oy, published by the Finnish environmental administration",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2007-09-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Oulu 14.9.2007",
+   "studyPeriod": "Not specified",
+   "language": "Finnish",
+   "countries": [
+    "Finland"
+   ],
+   "basins": [
+    "fi-rivers"
+   ],
+   "counties": [
+    "North Ostrobothnia"
+   ],
+   "location": "Suurhiekka-Pitkämatala off Ii and Simo, Merikallat off Hailuoto, off Tauvo and off Yppäri, Bothnian Bay",
+   "rivers": [
+    "Bothnian Bay"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "marine aggregate extraction",
+    "environmental impact assessment",
+    "landing harbours",
+    "alternatives"
+   ],
+   "summary": "The company Morenia set out how it would assess the effects of extracting sand and gravel from the seabed of the Bothnian Bay, giving an expected shortage of natural sand and gravel near the coast as the reason. Four areas were to be studied, off Ii and Simo, Hailuoto, Siikajoki and Raahe, and Pyhäjoki, between 10 and 30 kilometres from shore. The largest amount assessed was 20 million cubic metres over 15 years. Material would be landed at harbours including Ajos in Kemi, Oulu, Raahe and Kalajoki. The alternatives were to use all the areas, two, only one, or none.",
+   "hasLocalSummary": false,
+   "limitations": "This is the developer's own plan for an assessment and does not show that extraction took place. The authority's 2010 statement on the later assessment report is a separate document. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ymparisto.fi/sites/default/files/documents/peramerenmerihiekkayvaohjelma.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "enimmillään 20 milj. m3 15 vuoden aikana",
+    "10-30 kilometrin etäisyydelle rannikosta",
+    "odotettavissa niukkuutta luonnon hiekka- ja"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -389,9 +491,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Nylands miljöcentral (Uusimaa Regional Environment Centre)",
+   "url": "https://www.ymparisto.fi/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Morenia Oy / FCG Suunnittelukeskus Oy, published by the Finnish environmental administration",
+   "url": "https://www.ymparisto.fi/",
+   "kind": "Project",
+   "languages": [
+    "Finnish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-3",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-2",
    "date": "2026-12-13",

@@ -1,0 +1,74 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-22",
+ "watch": "tonga",
+ "records": [
+  {
+   "id": "TON-001",
+   "title": "Video: Tonga builds its climate resilience",
+   "titleEn": "Video: Tonga builds its climate resilience",
+   "publisher": "The American Ceramic Society",
+   "authors": "['Lisa McDonald']",
+   "category": "Context",
+   "date": "2021-12-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: December 15, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Tonga"
+   ],
+   "basins": [
+    "to-coast"
+   ],
+   "counties": [
+    "Tongatapu"
+   ],
+   "location": "Tongatapu, Tonga",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand shortage",
+    "Offshore mining",
+    "Permits",
+    "Alternative materials"
+   ],
+   "summary": "The American Ceramic Society's news site describes a sand shortage in Tonga as demand grows for cyclone-resilient building. Quoting The Diplomat, it says the building industry has exhausted the country's sand reserves and that offshore mining has accelerated land erosion and destroyed the seabed of the main island, Tongatapu. Under the Land (Removal of Sand) Regulations 1936, dredging sand from Crown land or any other holding needs a permit signed by the land minister, but the rule has been hard to enforce for want of an alternative. A Tongan organisation had ordered 40 tons of ferronickel slag from New Caledonia as a substitute, for use in building materials.",
+   "hasLocalSummary": false,
+   "limitations": "The statements on offshore mining and erosion are quoted from an article in The Diplomat, which could not be opened.",
+   "url": "https://ceramics.org/ceramic-tech-today/ceramic-video/video-tonga-builds-its-climate-resilience",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "The Land (Removal of Sand) Regulations 1936",
+    "40 tons of ferronickel slag"
+   ],
+   "siteType": "seabed"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The American Ceramic Society",
+   "url": "https://ceramics.org/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-22-1",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

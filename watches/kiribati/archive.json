@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "kiribati",
  "records": [
   {
@@ -200,6 +200,57 @@
     "the survey was undertaken as part of the government"
    ],
    "siteType": "lagoon"
+  },
+  {
+   "id": "KIR-005",
+   "title": "'No safe place': Kiribati seeks donors to raise islands from encroaching seas",
+   "titleEn": "'No safe place': Kiribati seeks donors to raise islands from encroaching seas",
+   "publisher": "PINA (Pacific Islands News Association), from the Guardian",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-11-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: November 21, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kiribati"
+   ],
+   "basins": [
+    "ki-coast"
+   ],
+   "counties": [
+    "Gilbert Islands"
+   ],
+   "location": "Tarawa lagoon, Gilbert Islands, Kiribati",
+   "rivers": [
+    "Tarawa lagoon"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Land raising",
+    "Seabed dredging",
+    "Climate adaptation",
+    "Funding"
+   ],
+   "summary": "Kiribati wants wealthy nations to pay for raising its islands with sand and rock dug from the seabed, President Taneti Maamau told the Guardian in a report carried by PINA. He said the cost would run into the billions of dollars. Consultants advised raising land by three to five metres against storm surge, but the government considers up to three metres acceptable. Even that would need a very large seabed dredging operation, and only one dredger was available. The report says sand and gravel gather naturally in Tarawa's lagoon and could be used, while the work would be harder on remote islands.",
+   "hasLocalSummary": false,
+   "limitations": "Describes a plan without funding; no dredging volume is given.",
+   "url": "https://pina.com.fj/2022/11/21/no-safe-place-kiribati-seeks-donors-to-raise-islands-from-encroaching-seas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "in the billions",
+    "three to five metres",
+    "up to three metres",
+    "only one dredger"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -232,9 +283,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "PINA (Pacific Islands News Association), from the Guardian",
+   "url": "https://pina.com.fj/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-4",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-3",
    "date": "2026-12-13",

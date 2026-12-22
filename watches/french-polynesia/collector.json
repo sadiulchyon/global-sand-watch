@@ -1,0 +1,50 @@
+{
+  "watch": "french-polynesia",
+  "country": "French Polynesia",
+  "idPrefix": "PYF",
+  "label": "French Polynesia",
+  "basins": [
+    {
+      "id": "pacific-small",
+      "name": "Smaller Pacific islands: beaches, lagoons and rivers"
+    }
+  ],
+  "counties": [
+    "Moorea (Windward Islands)",
+    "Tahiti (Windward Islands)"
+  ],
+  "adminLabel": "island",
+  "rivers": [
+    "Mapuaura River",
+    "Paea lagoon",
+    "Punaruu River",
+    "Taharu'u River",
+    "Te'avaro beach",
+    "Tiapa River"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "French Polynesia sand mining",
+    "illegal sand mining French Polynesia river",
+    "extraction de matériaux rivière Tahiti",
+    "extraction de sable lagon"
+  ],
+  "historicalSearches": [
+    "French Polynesia sand mining river",
+    "extraction de matériaux rivière Tahiti"
+  ],
+  "focusedSearches": [
+    "Smaller Pacific islands: beaches, lagoons and rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate|extraction",
+  "scope": "Only include sources substantively about sand and gravel extraction in French Polynesia. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under pacific-small.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "pacific-small"
+}
