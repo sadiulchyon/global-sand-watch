@@ -439,3 +439,35 @@ a.in-marker::after { content: ''; position: absolute; inset: -5px; }
   .in-regions td:nth-child(3) a::before { content: 'Damage'; }
   .in-regions td:nth-child(4)::before { content: 'Named most: '; color: var(--muted); }
 }
+
+/* Where are benefits reported: one map with two readings (benefit-map.js). */
+.bm-switch { display: inline-flex; border: 1px solid var(--line-2); border-radius: 8px; overflow: hidden; }
+.bm-switch button { padding: 8px 14px; border: 0; background: none; color: var(--muted); font: 500 13px var(--sans); cursor: pointer; }
+.bm-switch button + button { border-left: 1px solid var(--line-2); }
+.bm-switch button:hover { color: var(--ink); }
+.bm-switch button[aria-pressed="true"] { background: var(--b); color: var(--paper); }
+.bm-map { display: block; width: 100%; height: auto; margin: 14px 0 10px; }
+.bm-land { stroke: color-mix(in srgb, var(--ink) 34%, var(--paper)); stroke-width: .6; vector-effect: non-scaling-stroke; }
+.bm-land:hover { stroke: var(--ink); stroke-width: 1.4; }
+.bm-beach { --tone: var(--ink); --s0: 5%; --s1: 13%; --s2: 24%; --s3: 40%; }
+.bm-income { --tone: var(--river); --s0: 7%; --s1: 24%; --s2: 45%; --s3: 70%; --s4: 100%; }
+.bm-map .s-1, .bm-swatch.s-1 { fill: var(--paper); background: var(--paper); }
+.s0 { --s: var(--s0); } .s1 { --s: var(--s1); } .s2 { --s: var(--s2); } .s3 { --s: var(--s3); } .s4 { --s: var(--s4); }
+.bm-land:not(.s-1) { fill: color-mix(in srgb, var(--tone) var(--s), var(--paper)); }
+.bm-swatch { width: 18px; height: 12px; border: 1px solid color-mix(in srgb, var(--ink) 34%, var(--paper)); background: color-mix(in srgb, var(--tone) var(--s), var(--paper)); }
+.bm-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); }
+.bm-legend b { font-weight: 600; color: var(--ink); }
+.bm-dot, .bm-halo { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-width: var(--w); }
+.bm-halo { stroke: var(--paper); stroke-width: calc(var(--w) + 1.6px); }
+.bm-map .added, .bm-map .taken { --w: 6px; } .bm-map .work { --w: 4.6px; }
+.bm-map .added { stroke-linecap: square; }
+.bm-dot { cursor: pointer; }
+.bm-dot.added { stroke: var(--river); } .bm-dot.taken { stroke: var(--sandbar); } .bm-dot.work { stroke: var(--ink); }
+.bm-dot:hover { --w: 11px; }
+.bm-pin { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+.bm-pin.added { border-radius: 1px; background: var(--river); } .bm-pin.taken { background: var(--sandbar); } .bm-pin.work { background: var(--ink); }
+.bm-head { margin: 18px 0 4px; font: 600 13.5px var(--sans); }
+@media(max-width:620px) {
+  .bm-map .added, .bm-map .taken { --w: 3.6px; } .bm-map .work { --w: 3px; }
+  .bm-switch { flex: 1 0 100%; } .bm-switch button { flex: 1; white-space: nowrap; }
+}

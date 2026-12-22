@@ -2,6 +2,7 @@ import {esc, fmt, href, route, WATCHED, RESEARCH} from './util.js';
 import {WORLD_REGIONS, IMPACT_NAMES, UNEP, UNEP_REPORT, filterRecords, dateLabel} from './core.js';
 import {share, has, unique, tally, count, year, byName, compareThemes, countryMix, histories, benefitRows, extractionRows} from './analysis.js';
 import {overTime, recordsVsDemand} from './demand.js';
+import {benefitMapView} from './benefit-map.js';
 import {normalize, distinct, isExtraction, mass, massRange, depth, SCALES, SHORT_TON, MILE, DENSITY} from './extraction.js';
 
 // A summary and five sections. Each section answers one question, and each figure opens with its answer.
@@ -20,7 +21,7 @@ const tabs = [
 const MOVED = {
   tables:['reported'], frameworks:['reported','lens-regions',{lens:'framework'}], framework:['reported','lens-regions',{lens:'framework'}],
   impacts:['reported','lens-damage'], compare:['reported','lens-regions',{lens:'compare'}],
-  unep:['reported','lens-unep'], benefits:['reported','lens-benefits'], gaps:['sources','lens-gaps'], outlets:['sources','lens-outlets'],
+  unep:['reported','lens-unep'], benefits:['reported','lens-benefits'], 'benefits-map':['reported','lens-benefit-map'], gaps:['sources','lens-gaps'], outlets:['sources','lens-outlets'],
   trends:['time','lens-mix'], enforcement:['time','lens-enforcement'], steps:['reported','lens-steps'], timeline:['time'], rivers:['places','lens-rivers']
 };
 const NOT_RIVER = /coast|ocean|\bsea\b|marine|lake|gulf|bay\b|beach|island|not named|unspecified|various/i;
@@ -197,6 +198,8 @@ function benefitsView(ctx) {
       <span>${esc(r.name)}</span><span class="in-meter" aria-hidden="true"><i class="m1" style="width:${share(r.n,max)}%"></i></span><b>${fmt(r.n)}<span class="sr"> records</span></b></a>`).join('')}</div>
     <p class="in-caveat">Number of records, read by hand. One record can report several benefits.</p></div>`;
 }
+
+const benefitPlaces = (ctx, q) => benefitMapView(ctx, q, subTitle, answer);
 
 // Extraction figures on common units. Each figure was read by hand from a record's amount field
 // (lenses/extraction-figures.json); public/extraction.js does the arithmetic.
@@ -649,7 +652,7 @@ function outletsView(ctx, q) {
 
 const SECTIONS = {
   findings: [findings],
-  reported: [topicsView, damageView, benefitsView, enforcementView, regionView, detailView],
+  reported: [topicsView, damageView, benefitsView, benefitPlaces, enforcementView, regionView, detailView],
   sources: [outletsView, comparison, coverageView],
   time: [themeYears, trends],
   places: [placeHistory, riversView],
