@@ -967,7 +967,7 @@ function download(text, type, name) {
 
 /* ---------- insights ---------- */
 function insightsPage() {
-  showInsights(view, state, STAGES, DOMAINS, rows => download(csv(rows), 'text/csv;charset=utf-8', 'country-mix.csv'));
+  showInsights(view, state, STAGES, DOMAINS, rows => download(csv(rows), 'text/csv;charset=utf-8', 'country-mix.csv'), {countries: compareTab});
 }
 
 /* ---------- policies ---------- */
@@ -997,11 +997,10 @@ function loadPolicy() {
     return r.json();
   }).then(data => (state.policy = data));
 }
-function comparePage(params) {
-  let gone = false;
-  view.innerHTML = '<p class="loading wrap">Loading…</p>';
-  loadPolicy().catch(() => null).then(() => { if (!gone) showCompare(view, state, params, setParam); });
-  return () => { gone = true; };
+// Drawn in the Insights "Compare countries" tab.
+function compareTab(sheet) {
+  sheet.innerHTML = '<p class="loading">Loading…</p>';
+  loadPolicy().catch(() => null).then(() => { if (sheet.isConnected) showCompare(sheet, state, route().params, setParam); });
 }
 
 /* ---------- influential papers ---------- */
@@ -1103,7 +1102,7 @@ function playPage() {
   return () => { gone = true; stop?.(); };
 }
 
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], papers: [papersPage, 'Influential papers'], compare: [comparePage, 'Compare countries'], play: [playPage, 'River Patrol, a game']};
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], papers: [papersPage, 'Influential papers'], play: [playPage, 'River Patrol, a game']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
 const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/'};
 function upgradeAddress() {
@@ -1113,6 +1112,9 @@ function upgradeAddress() {
   } else if (/^#\/map(\/|\?|$)/.test(location.hash)) {
     // The map now heads the archive page; its filters (basin, country, layer, view) carry over.
     history.replaceState(null, '', location.pathname + location.search + location.hash.replace(/^#\/map(\/basins)?/, (m, b) => b ? '#/archive/basins' : '#/archive'));
+  } else if (/^#\/compare(\?|$)/.test(location.hash)) {
+    // The country comparison now lives in Insights.
+    history.replaceState(null, '', location.pathname + location.search + location.hash.replace(/^#\/compare/, '#/insights/countries'));
   } else if (OLD_ANCHORS[location.hash.slice(1)]) {
     history.replaceState(null, '', `${location.pathname}${location.search}#${OLD_ANCHORS[location.hash.slice(1)]}`);
   }

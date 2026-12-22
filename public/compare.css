@@ -14,7 +14,7 @@
 .cx-swap { height: 42px; width: 42px; border-radius: 50%; border: 1px solid var(--rule, var(--line)); background: var(--paper); color: var(--ink); font-size: 18px; cursor: pointer; }
 .cx-swap:hover { border-color: var(--cb); color: var(--cb); }
 .cx-jump { position: sticky; top: 64px; z-index: 3; display: flex; gap: 4px 18px; flex-wrap: wrap; padding: 10px 0; margin-bottom: 8px;
-  background: var(--page, var(--bg)); border-bottom: 1px solid var(--line); font: 500 13.5px var(--sans); }
+  background: var(--paper); border-bottom: 1px solid var(--line); font: 500 13.5px var(--sans); }
 .cx-jump a { color: var(--muted); text-decoration: none; }
 .cx-jump a:hover { color: var(--cb); }
 .cx-legend { display: grid; grid-template-columns: 1fr minmax(150px, 220px) 1fr; margin: 18px 0 0; font: 600 17px/1.2 var(--display); }
@@ -97,7 +97,6 @@
   .cx-cols { grid-template-columns: 1fr; }
   .cx-tools thead th:first-child, .cx-tools td:first-child, .cx-tools thead th:last-child, .cx-tools td:last-child { width: 25%; }
 }
-/* Five menu links do not fit a phone's header; Compare stays in the footer there. */
-@media (max-width: 480px) { .top nav .nav-compare { display: none; } }
 @media (max-width: 760px) { .cx-legend { display: flex; justify-content: space-between; } }
 .cx-few { margin: 10px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--wash); font-size: 13.5px; color: var(--ink); }
+.compare .in-figure-head { margin-bottom: 18px; }

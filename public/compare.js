@@ -237,7 +237,7 @@ function demand(A, B, data) {
     `UN SDG indicator 12.2.2 (mean of 2019–2022), cement production and World Bank figures, as on the Insights <a href="${esc(href('/insights/demand'))}">Sand demand</a> tab.`);
 }
 
-export function showCompare(view, state, params, setParam) {
+export function showCompare(host, state, params, setParam) {
   const policy = state.policy;
   const ctx = {records: state.records, demand: state.archive.demand, policy: policy?.countries || [],
     prison: new Set((state.archive.enforcement?.prison || []).map(n => POLICY_NAME[n] || n)),
@@ -249,12 +249,12 @@ export function showCompare(view, state, params, setParam) {
   const basinName = id => state.basinById[id]?.name || id;
   let a = names.includes(params.a) ? params.a : names[0], b = names.includes(params.b) && params.b !== a ? params.b : names.find(n => n !== a);
   let layer = LAYERS.some(([v]) => v === params.layer) ? params.layer : '';
-  const root = document.createElement('section');
-  root.className = 'compare wrap';
-  view.replaceChildren(root);
+  const root = document.createElement('div');
+  root.className = 'compare';
+  host.replaceChildren(root);
   const draw = () => {
     const A = profile(a, ctx, layer), B = profile(b, ctx, layer);
-    root.innerHTML = `<header class="page-head cx-head"><div><p class="eyebrow">Compare</p><h1>Two countries side by side</h1></div></header>
+    root.innerHTML = `<header class="in-figure-head"><h2>Two countries side by side</h2></header>
       <form class="cx-pick" aria-label="Countries to compare">
         <label class="cx-a"><span>Country A</span><select name="a">${opts(choice, a)}</select></label>
         <button type="button" class="cx-swap" aria-label="Swap the two countries" title="Swap">⇄</button>
