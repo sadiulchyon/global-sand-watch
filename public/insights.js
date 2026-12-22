@@ -19,7 +19,7 @@ const tabs = [
 // and the view of that figure to open.
 const MOVED = {
   tables:['reported'], frameworks:['reported','lens-regions',{lens:'framework'}], framework:['reported','lens-regions',{lens:'framework'}],
-  impacts:['reported','lens-regions',{lens:'impacts'}], compare:['reported','lens-regions',{lens:'compare'}],
+  impacts:['reported','lens-damage'], compare:['reported','lens-regions',{lens:'compare'}],
   unep:['reported','lens-unep'], benefits:['reported','lens-benefits'], gaps:['sources','lens-gaps'], outlets:['sources','lens-outlets'],
   trends:['time','lens-mix'], enforcement:['time','lens-enforcement'], steps:['reported','lens-steps'], timeline:['time'], rivers:['places','lens-rivers']
 };
@@ -42,7 +42,7 @@ const valid = (list, value) => list.some(([v]) => v === value) ? value : list[0]
 const archive = (filters, text, title = '') => `<a href="${esc(href('/archive', filters))}"${title ? ` title="${esc(title)}" aria-label="${esc(title)}"` : ''}>${text}</a>`;
 const numberLink = (filters, n, label, text = fmt(n)) => n ? archive(filters, text, `${label}, ${fmt(n)} ${n === 1 ? 'record' : 'records'}`) : `<span>${text}</span>`;
 const mark = (i, name) => `<span class="in-key"><i class="in-marker m${i}"></i>${name}</span>`;
-const more = (label, body, open = false) => `<details class="in-more"${open ? ' open' : ''}><summary>${label}</summary><div class="in-notes">${body}</div></details>`;
+const more = (label, body, attrs = '') => `<details class="in-more" ${attrs}><summary>${label}</summary><div class="in-notes">${body}</div></details>`;
 const subTitle = (title, controls = '') => `<header class="in-figure-head"><h2>${title}</h2><div class="in-controls">${controls}</div></header>`;
 const button = (param, value, label, cls = '') => `<button type="button" data-set="${param}" data-value="${esc(value)}" class="in-action ${cls}">${label}</button>`;
 const strip = (items, total) => `<span class="in-strip" aria-hidden="true">${items.map((v,i) => `<i class="m${i}" style="width:${share(v,total)}%"></i>`).join('')}</span>`;
@@ -183,32 +183,16 @@ function placeHistory(ctx,q) {
     ${more('Location matching and coverage',`<p>${fmt(mapped)} of ${fmt(pool.length)} news reports in the period have a mapped location. Points represent approximate locations at different administrative levels. A country label appears when exactly one country is common to all the reports at that point. Each coordinate counts once per distinct publication year. Ties are sorted by total reports, then by name. The summary includes every location, including those outside the displayed ranking.</p>`)}`;
 }
 
-function benefitsView(ctx,q) {
+// Benefits come from a list read by hand (lenses/benefits.json), so they are shown as counts, not as shares.
+function benefitsView(ctx) {
   const {rows,reviewed} = benefitRows(ctx.records,ctx.benefits);
-  const head = subTitle('Who reports benefits from extraction?');
+  const head = subTitle('What benefits are reported?');
   if (!rows.length) return head + noData('No reviewed benefit records.');
-  const harm = count(reviewed, r => r.impacts?.length);
-  const title = head + answer(`${fmt(reviewed.length)} records report a benefit, most often <strong>${esc(rows[0].name.toLowerCase())}</strong> (${fmt(rows[0].n)}). ${pct(share(harm,reviewed.length))} of them also mention a kind of damage, so benefit and harm are often reported together.`);
-  const active = rows.find(b=>b.name===q.benefit)||rows[0];
-  const kinds = ['News','Official','Research','Other'];
-  const mentions = IMPACT_NAMES.map(name=>[name,tally(active.list,'impacts',name)]).filter(([,n])=>n).sort((a,b)=>b[1]-a[1]);
-  const rowsHtml = rows.map(r=>`<button class="in-benefit" data-set="benefit" data-value="${esc(r.name)}" type="button" aria-pressed="${r===active}" title="${kinds.map((t,i)=>t+' '+fmt(r.parts[i])).join(' · ')}">
-    <span>${esc(r.name)}</span>${strip(r.parts,r.n)}<b>${fmt(r.n)}</b></button>`).join('');
-  const selected = {benefit:active.name};
-  const c = active.contrast;
-  const authors = ['News reports','Official records','Research records','Other sources'];
-  const contrast = c ? `<p>${authors[c.i]} account for <strong>${percent(c.selected)}</strong> of this group, compared with ${percent(c.rest)} of the other ${fmt(reviewed.length - active.n)} records with reviewed benefits.</p>` : '';
-  return title + `<div class="in-split" id="lens-benefits"><div class="in-plot"><div class="in-keyline">${kinds.map((t,i)=>mark(i,t)).join('')}<span class="in-context">Share by source type</span></div>
-    <div class="in-benefit in-scale"><span>Benefit reported</span>${axis(100)}<span>Records</span></div>${rowsHtml}
-    <div class="in-bottom"><span>Choose a row to explore the sources</span></div>
-    </div><aside class="in-reading">
-      <div class="in-kicker">Source breakdown</div><h3>${esc(active.name)}</h3>${contrast}
-      <div class="in-links">${kinds.map((label,i)=>`<div>${mark(i,label)}${i<3?numberLink({...selected,category:label},active.parts[i],label):fmt(active.parts[i])}</div>`).join('')}</div>
-      <p>${archive(selected,`View all ${fmt(active.n)} records ↗`)}</p>
-    </aside></div>
-    <div class="in-annotation"><strong>${fmt(active.overlap)} of ${fmt(active.n)}</strong> also mention at least one impact topic. ${mentions.length?`The most common is ${archive({...selected,impact:mentions[0][0]},esc(mentions[0][0].toLowerCase())+' ('+fmt(mentions[0][1])+')')}.`:''} A mention may describe a problem the project aims to address.</div>
-    ${more('See all related impact topics',mentions.length?`<div class="in-related">${mentions.map(([name,n])=>archive({...selected,impact:name},esc(name)+` <b>${fmt(n)}</b>`)).join('')}</div>`:'No impact topics in this category.')}
-    ${more('What qualifies as a reported benefit?',`<p>${fmt(reviewed.length)} records have manually reviewed benefit tags. One source can report several benefits. Review is ongoing, so untagged records may still describe benefits. Source types use the record category in both collections. Other includes context, opinion and project records. The comparison highlights the largest difference in source shares between records with this benefit and all other records with reviewed benefit tags. Impact topics are keyword matches. Neither the size of the benefit nor the net effect is estimated here.</p><p><b>${esc(active.name)}</b> · ${esc(active.description)}</p>`)}`;
+  const harm = count(reviewed, r => r.impacts.length), max = rows[0].n;
+  return head + `<div id="lens-benefits">${answer(`${fmt(reviewed.length)} records report a benefit, most often <strong>${esc(rows[0].name.toLowerCase())}</strong> (${fmt(max)}). ${pct(share(harm,reviewed.length))} of them also mention damage.`)}
+    <div class="in-simple">${rows.map(r => `<a class="in-bar" href="${esc(href('/archive',{benefit:r.name}))}" title="${esc(r.description)}">
+      <span>${esc(r.name)}</span><span class="in-meter" aria-hidden="true"><i class="m1" style="width:${share(r.n,max)}%"></i></span><b>${fmt(r.n)}<span class="sr"> records</span></b></a>`).join('')}</div>
+    <p class="in-caveat">Number of records, read by hand. One record can report several benefits.</p></div>`;
 }
 
 // Extraction figures on common units. Each figure was read by hand from a record's amount field
@@ -395,7 +379,7 @@ function findings(ctx) {
   if (kinds.length > 1 && ctx.watch.length && ctx.literature.length) { const [low, ...rest] = kinds, high = rest.at(-1);
     add(pct(low[1]), 'of press and official records', `${esc(low[0])} harm is the least visible in the press`,
       `${esc(low[0])} impacts appear in ${pct(low[1])} of press and official records, against ${pct(high[1])} for ${esc(high[0].toLowerCase())} impacts. In the research literature, ${esc(low[0].toLowerCase())} impacts appear in ${pct(low[2])} of studies.`,
-      'A low share shows what gets reported, not how much harm occurs. Tags come from keywords in titles and topics.', to('reported',{lens:'framework'}), 'See the stages and impacts'); }
+      'A low share shows what gets reported, not how much harm occurs. Tags come from keywords in titles and topics.', to('framework'), 'See the stages and impacts'); }
 
   // 4. Where research lags behind the press record.
   const lag = researchLag(ctx);
@@ -410,107 +394,120 @@ function findings(ctx) {
     <div class="in-findings">${cards.join('')}</div>`;
 }
 
-// One table of shares by world region, read three ways. The answer above it is computed from the table.
-const LENSES = [['framework','Stages of the mining system (Park et al.)'],['impacts','Kinds of damage reported'],['compare','Themes']];
-function regionView(ctx,q) {
-  const key = valid(LENSES,q.lens);
-  const field = key==='impacts'?'impact':key==='compare'?'theme':'';
-  const vars = field ? (key==='impacts'?IMPACT_NAMES:ctx.themes).map(t=>[field,t]) : [...ctx.stages.map(t=>['stage',t]), ...ctx.domains.map(t=>['domain',t])];
-  const rate = (rows,[k,t]) => share(tally(rows,k+'s',t),rows.length) || 0;
-  const rows = vars.map(v => ({v, w:rate(ctx.watch,v), l:rate(ctx.literature,v)}));
-  const name = r => `<strong>${esc(tagLabel(r.v[1]).toLowerCase())}</strong>`;
-  const top = rows.slice().sort((a,b)=>b.w-a.w)[0], lean = rows.slice().sort((a,b)=>(b.l-b.w)-(a.l-a.w))[0];
-  let peak = null;
-  for (const region of WORLD_REGIONS) { const list = getRows(ctx.watch,region); if (list.length < 200) continue;
-    for (const r of rows) { const x = rate(list,r.v); if (!peak || x - r.w > peak.x - peak.r.w) peak = {region, r, x}; } }
-  const text = `In press and official records, ${name(top)} is the most common (${pct(top.w)}).` +
-    (lean && lean.l - lean.w > 5 && lean !== top ? ` The research literature leans most toward ${name(lean)} (${pct(lean.l)} of studies, against ${pct(lean.w)} of watch records).` : '') +
-    (peak && peak.x - peak.r.w > 5 ? ` ${esc(peak.region)} stands out on ${name(peak.r)} (${pct(peak.x)}).` : '');
-  const notes = {
-    framework:'The first four rows are stages of the mining system and the last three are kinds of impact, as defined in the review. Watch tags use keyword rules. Literature tags mix the review’s own coding, machine-assisted coding and keyword rules.',
-    impacts:'Keyword matches in topics and titles. They can include risk, prevention and mitigation as well as damage, and they show what sources report, not how often damage occurs.',
-    compare:'Themes are derived by rule from topics and English titles, so a record can carry several.'};
-  return `<p class="in-lede">The archive is read through two published frameworks: the drivers, extent, impacts and management sequence of the 2026 <a href="https://doi.org/10.1029/2024RG000868"><cite>Reviews of Geophysics</cite> review of river sand and gravel mining</a> by Park et al., and the six fronts for action of UNEP’s ${UNEP_REPORT.year} report <a href="${esc(UNEP_REPORT.url)}"><cite>${esc(UNEP_REPORT.title)}</cite></a>, which estimates that “around 50 billion tonnes of sand are extracted every year” (p. 2). Select any figure to open the records behind it.</p>` +
-    subTitle('What does each region’s evidence talk about?', select('lens','Read the table by',LENSES,key)) +
-    `<div id="lens-regions">${answer(text)}${matrix(ctx,key)}<p class="in-caveat">${notes[key]}</p></div>`;
+// What is reported: two charts that share one form, press and official records beside studies.
+// Each row is a topic with a plain name, the archive filter behind it and the test that filter applies.
+const press = {layer:WATCHED}, studies = {layer:RESEARCH};
+const STAGE_TEXT = {Drivers:['Why sand is needed','drivers'], Extent:['How much is taken','extent'], Impacts:['What mining damages','impacts'], Management:['How mining is governed','management']};
+function pairChart(ctx, rows, first) {
+  const top = Math.min(100, Math.max(20, Math.ceil(Math.max(...rows.flatMap(r => [r.w, r.l]))/20)*20));
+  const cell = (r, i) => { const n = i ? r.ln : r.wn;
+    return `<b class="${i ? 'in-b' : 'in-a'}"><span class="sr">${i ? 'Studies' : 'Press and official'} </span>${numberLink({...(i ? studies : press),...r.filter}, n, `${r.name}, ${i ? 'studies' : 'press and official'}`, pct(i ? r.l : r.w))}</b>`; };
+  return `<div class="in-simple"><div class="in-keyline">${mark(0,'Press and official records')}${mark(1,'Research studies')}</div>
+    <div class="in-pair-row in-scale"><span>${first}</span>${axis(top)}<span class="in-a">Press</span><span class="in-b">Studies</span></div>
+    ${rows.map(r => `<div class="in-pair-row"><span>${esc(r.name)}${r.note ? `<small>${esc(r.note)}</small>` : ''}</span>
+      <span class="in-track${Math.abs(r.w-r.l)/top < .025 ? ' in-near' : ''}" aria-hidden="true"><i class="in-range" style="left:${Math.min(r.w,r.l)/top*100}%;width:${Math.abs(r.w-r.l)/top*100}%"></i><i class="in-marker m0" style="left:${r.w/top*100}%"></i><i class="in-marker m1" style="left:${r.l/top*100}%"></i></span>${cell(r,0)}${cell(r,1)}</div>`).join('')}</div>`;
+}
+const pairRow = (ctx, name, filter, test, note = '') => {
+  const wn = count(ctx.watch, test), ln = count(ctx.literature, test);
+  return {name, note, filter, wn, ln, w: share(wn, ctx.watch.length) || 0, l: share(ln, ctx.literature.length) || 0};
+};
+const maxBy = (rows, value) => rows.reduce((a, b) => value(b) > value(a) ? b : a);
+
+function topicsView(ctx) {
+  const rows = ctx.stages.map(s => pairRow(ctx, STAGE_TEXT[s]?.[0] || s, {stage:s}, r => has(r,'stages',s), STAGE_TEXT[s]?.[1]));
+  const w = maxBy(rows, r => r.w), l = maxBy(rows, r => r.l), least = maxBy(rows, r => -r.w);
+  const name = r => `<strong>${esc(r.name.toLowerCase())}</strong>`;
+  return subTitle('What do the records talk about?') + `<div id="lens-topics">
+    ${answer(`${w === l ? `Press records and studies both talk most about ${name(w)} (${pct(w.w)} and ${pct(l.l)}).` : `Press and official records talk most about ${name(w)} (${pct(w.w)}). Studies talk most about ${name(l)} (${pct(l.l)}).`} The press says least about ${name(least)} (${pct(least.w)}).`)}
+    ${pairChart(ctx, rows, 'Topic')}
+    <p class="in-caveat">Share of ${fmt(ctx.watch.length)} press and official records and ${fmt(ctx.literature.length)} studies. A record can cover several topics. Select a number to open its records. Topics follow <a href="https://doi.org/10.1029/2024RG000868">Park et al. (2026)</a>.</p></div>`;
 }
 
-// UNEP's six fronts, each with the report's opening line for it and the records that bear on it.
-function unepView(ctx) {
-  const cards = UNEP.map(u => {
-    const w = tally(ctx.watch,'unep',u.n), l = tally(ctx.literature,'unep',u.n);
-    return `<article class="in-card"><span class="in-num" aria-hidden="true">${u.n}</span><h3>${esc(u.label)}</h3><q>${esc(u.quote)}</q>
-      <p>${numberLink({layer:WATCHED,unep:u.n},w,u.label+' · watch records',fmt(w)+' watch records')} · ${numberLink({layer:RESEARCH,unep:u.n},l,u.label+' · studies',fmt(l)+' studies')}</p></article>`;
-  }).join('');
-  const by = UNEP.map(u => ({u, w:tally(ctx.watch,'unep',u.n), l:tally(ctx.literature,'unep',u.n)}));
-  const most = by.slice().sort((a,b)=>b.w-a.w)[0], least = by.slice().sort((a,b)=>a.w-b.w)[0], thin = by.slice().sort((a,b)=>a.l-b.l)[0];
-  const front = x => `front ${x.u.n}, <strong>${esc(x.u.label.toLowerCase())}</strong>`;
-  return subTitle(`Which of UNEP’s six fronts for action does the evidence bear on?`) + `<div id="lens-unep">
-    ${answer(`Records bear most often on ${front(most)} (${fmt(most.w)} watch records), and least on ${front(least)} (${fmt(least.w)}). Research is thinnest on ${front(thin)}, with ${fmt(thin.l)} studies.`)}
-    <p class="in-caveat">The ${UNEP_REPORT.year} report finds “two fundamental fault lines in global sand governance”, strategic recognition and biodiversity mainstreaming, which “give rise to five persistent gaps”; “Closing them requires coordinated action across six fronts” (pp. XIII–XIV). Each card quotes the report’s opening line for that front and counts the records whose topics or titles bear on it. This is a keyword index of relevant evidence. It does not assess whether any country acts on a front.</p>
-    <div class="in-cards">${cards}</div></div>`;
+// Deaths and injuries come from the list read by hand (lenses/casualties.json); the other kinds are matched by rule.
+const DAMAGE = IMPACT_NAMES.map(name => name === 'Deaths and injuries' ? [name, {harm:'yes'}, r => r.harm.length] : [name, {impact:name}, r => has(r,'impacts',name)]);
+function damageView(ctx) {
+  const rows = DAMAGE.map(d => pairRow(ctx, ...d)).sort((a,b) => b.w - a.w);
+  const lean = maxBy(rows, r => r.l - r.w), away = maxBy(rows, r => r.w - r.l);
+  const name = r => `<strong>${esc(r.name.toLowerCase())}</strong>`;
+  return subTitle('What damage is reported?') + `<div id="lens-damage">
+    ${answer(`${rows[0].l >= Math.max(...rows.map(r => r.l)) ? 'Both sources' : 'Press and official records'} name ${name(rows[0])} most.` +
+      (lean.l > lean.w && lean !== rows[0] ? ` Studies pay more attention to ${name(lean)} (${pct(lean.l)} against ${pct(lean.w)}).` : '') +
+      (away.w > away.l && away !== rows[0] ? ` The press pays more attention to ${name(away)} (${pct(away.w)} against ${pct(away.l)}).` : ''))}
+    ${pairChart(ctx, rows, 'Damage')}
+    <p class="in-caveat">A mention can be a risk or a repair as well as damage done. It does not show how often damage occurs.</p></div>`;
+}
+
+// One line per region: how much of its press record is about illegal mining and damage, and the damage named most.
+function regionView(ctx) {
+  const rows = WORLD_REGIONS.map(name => {
+    const list = getRows(ctx.watch,name), rate = test => share(count(list,test),list.length) || 0;
+    const [kind, filter, test] = maxBy(DAMAGE, d => rate(d[2]));
+    return {name, n:list.length, illegal:rate(r => r.illicit), damage:rate(r => has(r,'stages','Impacts')), kind, filter, most:rate(test)};
+  }).filter(r => r.n).sort((a,b) => b.n - a.n);
+  const cell = (r, filter, x, label) => `<td><a href="${esc(href('/archive',{...press,region:r.name,...filter}))}" title="${esc(r.name)}, ${label}"><span class="in-meter" aria-hidden="true"><i class="m1" style="width:${x}%"></i></span><b>${pct(x)}</b></a></td>`;
+  const body = rows.map(r => `<tr><th scope="row">${archive({...press,region:r.name},esc(r.name))}<small>${fmt(r.n)} records</small></th>
+    ${cell(r,{illegal:'yes'},r.illegal,'illegal or unregulated')}${cell(r,{stage:'Impacts'},r.damage,'damage')}
+    <td>${archive({...press,region:r.name,...r.filter},esc(r.kind))} <small>${pct(r.most)}</small></td></tr>`).join('');
+  const big = rows.filter(r => r.n >= 200), ill = maxBy(big, r => r.illegal), dam = maxBy(big, r => r.damage);
+  return subTitle('How do regions differ?') + `<div id="lens-by-region">
+    ${answer(`Illegal or unregulated mining is mentioned most in <strong>${esc(ill.name)}</strong> (${pct(ill.illegal)}), and damage in <strong>${esc(dam.name)}</strong> (${pct(dam.damage)}).`)}
+    ${table(['Region','Illegal or unregulated','Mentions damage','Damage named most'],body,'Press and official records by region','in-regions')}
+    <p class="in-caveat">Share of each region’s press and official records.</p></div>`;
+}
+
+// The full tables, folded under the charts.
+const LENSES = [['framework','Topics and kinds of impact'],['impacts','Kinds of damage'],['compare','Themes']];
+function detailView(ctx,q) {
+  const unep = UNEP.map(u => `<tr><th scope="row">${u.n}. ${esc(u.label)}<small>“${esc(u.quote)}”</small></th>${[[press,ctx.watch],[studies,ctx.literature]].map(([f,rows]) => {
+    const n = tally(rows,'unep',u.n); return `<td>${numberLink({...f,unep:u.n},n,u.label)}</td>`; }).join('')}</tr>`).join('');
+  return subTitle('Full tables and methods') + `<div class="in-folds">` +
+    more('Every topic by region', select('lens','Read the table by',LENSES,valid(LENSES,q.lens)) + matrix(ctx,valid(LENSES,q.lens)), 'id="lens-regions"') +
+    enforcementTable(ctx) +
+    more('Records by UNEP’s six fronts for action', `<p>Fronts and quotes are from UNEP’s ${UNEP_REPORT.year} report <a href="${esc(UNEP_REPORT.url)}"><cite>${esc(UNEP_REPORT.title)}</cite></a>. Counts are records whose topics or titles bear on a front. They do not assess whether any country acts on it.</p>` +
+      table(['Front','Press and official','Studies'],unep,'Records by UNEP front','in-unep'), 'id="lens-unep"') +
+    more('How the records are read', `<p><b>Topics and damage.</b> Press and official records are tagged by keyword rules in topics and titles. Study tags mix the coding of Park et al. (2026), machine-assisted coding and keyword rules. Deaths and injuries are read by hand.</p>
+      <p><b>Benefits.</b> Read by hand, and the review is ongoing, so other records may also describe benefits. Neither the size of a benefit nor the net effect is estimated.</p>
+      <p><b>Enforcement.</b> Seizure, arrest, case and fine are matched by rule in each record’s English title and summary, sentence by sentence. Wording that is negated (no arrests), possible (could be fined) or only asked for (demanded the seizure) is skipped. A hand check of 180 matches found about one in ten wrong. Convictions and sentences were read one by one${ctx.enforcement?.reviewed ? ` (list reviewed ${esc(dateLabel({date: ctx.enforcement.reviewed}))})` : ''}. ${esc(ctx.enforcement?.about || '')}</p>
+      <p>A raid is reported the day it happens. A verdict comes years later and draws less coverage. The figures show what the records hold, not court statistics.</p>`, 'id="lens-methods"') + `</div>`;
 }
 
 // How far reported enforcement goes. Of the watch records that use illegal or unregulated wording, the share that
 // report each step, from seizure to sentence, set beside what the laws on the Policies page allow. Seizure, arrest,
 // case and fine are indexed by rule; convictions and sentences come from a list read by hand (lenses/enforcement.json).
 const STEP_NOTES = {'Seizure': 'Equipment, vehicles or sand taken', 'Arrest': 'Arrest, detention or custody', 'Case or charge': 'Case filed, charge or prosecution', 'Fine': 'Fine or penalty imposed', 'Conviction or sentence': 'A court convicts or jails someone'};
+const stepCount = (rows, steps) => ({n: rows.length, k: Object.fromEntries(steps.map(s => [s, count(rows, r => r.steps.includes(s))])), none: count(rows, r => !r.steps.length)});
+function enforcementCountries(ctx) {
+  const {steps, prison} = ctx.enforcement, groups = new Map();
+  for (const r of ctx.watch) if (r.illicit) for (const c of r.countries) { if (!groups.has(c)) groups.set(c, []); groups.get(c).push(r); }
+  return [...groups].filter(([, rows]) => rows.length >= 100).map(([name, rows]) => ({name, ...stepCount(rows, steps), prison: prison.includes(name)}))
+    .sort((a, b) => b.n - a.n || byName(a, b));
+}
 function enforcementView(ctx, q) {
   const info = ctx.enforcement, title = 'How far does enforcement go?';
   const base = ctx.watch.filter(r => r.illicit);
   if (!info?.steps?.length || !base.length) return subTitle(title) + noData('No enforcement steps are indexed.');
-  const steps = info.steps, last = steps.at(-1), lower = s => s.toLowerCase();
-  const groups = new Map();
-  for (const r of base) for (const c of r.countries) { if (!groups.has(c)) groups.set(c, []); groups.get(c).push(r); }
-  const stepCount = rows => ({n: rows.length, k: Object.fromEntries(steps.map(s => [s, count(rows, r => r.steps.includes(s))])), none: count(rows, r => !r.steps.length)});
-  const countries = [...groups].filter(([, rows]) => rows.length >= 100).map(([name, rows]) => ({name, ...stepCount(rows), prison: info.prison.includes(name)}))
-    .sort((a, b) => b.n - a.n || byName(a, b));
-  const place = countries.find(c => c.name === q.where);
-  const all = stepCount(base), t = place || all;
+  const steps = info.steps, countries = enforcementCountries(ctx), place = countries.find(c => c.name === q.where);
+  const t = place || stepCount(base, steps), rate = s => share(t.k[s], t.n), lower = s => s.toLowerCase();
   const filter = {layer: WATCHED, illegal: 'yes', ...(place ? {country: place.name} : {})};
-  const rate = (x, s) => share(x.k[s], x.n);
-  const ranked = steps.slice().sort((a, b) => t.k[b] - t.k[a]), most = ranked[0], least = ranked.at(-1);
-  const where = place ? ` from ${esc(place.name)}` : '';
-  let said = `Of ${fmt(t.n)} press and official records${where} on illegal or unregulated mining, <strong>${esc(lower(most))}</strong> is the step reported most (${pct(rate(t, most))}) and <strong>${esc(lower(least))}</strong> the least (${pct(rate(t, least))}). ${pct(share(t.none, t.n))} report none of the five steps.`;
-  const lead = countries[0], peak = countries.slice().sort((a, b) => rate(b, last) - rate(a, last))[0];
-  if (!place && lead) said += ` ${esc(lead.name)} has the most such records (${fmt(lead.n)}): ${pct(rate(lead, steps[0]))} report a ${esc(lower(steps[0]))} and ${percent(rate(lead, last))} a ${esc(lower(last))}.${peak && peak !== lead ? ` The share is highest in ${esc(peak.name)} (${pct(rate(peak, last))}).` : ''}`;
-  const top = Math.max(...steps.map(s => rate(t, s)), 1), scale = Math.ceil(top / 10) * 10;
-  const ladder = steps.map((s, i) => `<li${s === last ? ' class="in-hand"' : ''}><span class="in-step"><b>${i + 1}</b>${esc(s)}<small>${esc(STEP_NOTES[s] || '')}</small></span>
-    <span class="in-meter"><i class="${s === last ? 'm0' : 'm1'}" style="width:${(rate(t, s) / scale * 100).toFixed(1)}%"></i></span>
-    <strong>${percent(rate(t, s))}</strong>${numberLink({...filter, step: s}, t.k[s], `${s}${place ? ', ' + place.name : ''}`, fmt(t.k[s]) + ' ↗')}</li>`).join('');
-  // What the law allows: prison in the laws read for the Policies page, against sentences reported.
-  const withLaw = countries.filter(c => c.prison), rare = withLaw.filter(c => rate(c, last) < 1);
-  const lawLink = `<a href="${esc(href('/policies/insights'))}">See what the laws provide →</a>`;
-  const reading = place
-    ? `<div class="in-kicker">${esc(place.name)}</div><div class="in-big">${percent(rate(place, last))}<small>of records report a ${esc(lower(last))}</small></div>
-      <p>${place.prison ? `The laws read for ${esc(place.name)} provide prison for illegal extraction.` : `Prison is not among the provisions found in the laws read for ${esc(place.name)}; it may sit in a law outside the library.`} Across all countries the share is ${percent(rate(all, last))}.</p><p>${button('where', '', 'Show all countries')}</p>`
-    : `<div class="in-kicker">Against the law</div><div class="in-big">${fmt(info.prison.length)}<small>of ${fmt(info.lawsRead)} countries’ laws provide prison</small></div>
-      <p>${withLaw.length ? `${fmt(withLaw.length)} of the ${fmt(countries.length)} countries in the table below are among them. In ${fmt(rare.length)} of those ${fmt(withLaw.length)}, fewer than 1 record in 100 reports a ${esc(lower(last))}${rare.length ? ': ' + esc(rare.slice(0, 5).map(c => c.name).join(', ')) + (rare.length > 5 ? ' and others' : '') : ''}.` : ''}</p><p>${lawLink}</p>`;
-  // Before and after the midpoint of the last ten full years, to show whether the top step moves with time.
-  const mid = ctx.last - 5, rowsOf = place ? groups.get(place.name) : base;
-  const early = stepCount(rowsOf.filter(r => year(r) && year(r) <= mid)), late = stepCount(rowsOf.filter(r => year(r) > mid));
-  const steady = early.n >= 50 && late.n >= 50 ? ` Dated up to ${mid}, ${percent(rate(early, last))} of such records report a ${esc(lower(last))}; dated since, ${percent(rate(late, last))}.` : '';
-  const heat = x => Math.min(1, (x || 0) / 40);
-  const cols = ['Country', 'Records', ...steps.map(s => esc(s)), 'Prison in the laws read'];
-  const body = countries.map(c => `<tr${place === c ? ' class="in-on"' : ''}><th scope="row">${button('where', place === c ? '' : c.name, esc(c.name), 'in-pick')}</th><td class="in-plain">${fmt(c.n)}</td>${steps.map(s =>
-    `<td style="--intensity:${heat(rate(c, s)).toFixed(3)}">${numberLink({layer: WATCHED, illegal: 'yes', country: c.name, step: s}, c.k[s], `${c.name}, ${s}, out of ${fmt(c.n)}`, percent(rate(c, s)))}</td>`).join('')}<td class="in-plain">${c.prison ? 'Yes' : '<span title="Not among the provisions found in the laws read; it may sit in a law outside the library">not in the laws read</span>'}</td></tr>`).join('');
-  return subTitle(title) + `<div id="lens-steps">${answer(said)}
-    <p class="in-caveat">Press and official records that use illegal, unregulated or similar words. A record counts for every step it reports, so the rows do not add up.</p>
-    <div class="in-split"><div class="in-plot"><ol class="in-ladder" aria-label="Share of records reporting each enforcement step">${ladder}</ol>
-      <div class="in-bottom"><span>${fmt(t.none)} of ${fmt(t.n)} records report none of these steps.${steady}</span></div></div>
-      <aside class="in-reading">${reading}</aside></div>
-    ${countries.length ? `<div class="in-subhead"><h3>Country by country</h3><p>Countries with at least 100 such records. Select a country to read its ladder.</p></div>` + table(cols, body, 'Enforcement steps by country', 'in-matrix in-steps') : ''}
-    ${more('How the steps are read, and what they cannot show', `<p>Seizure, arrest, case and fine are matched by rule in each record’s English title and summary, sentence by sentence. Wording that is negated (no arrests), possible (could be fined, up to five years) or only asked for (demanded the seizure) is skipped. A hand check of 180 matches found about one in ten wrong.</p>
-      <p>Convictions and sentences were read one by one${info.reviewed ? ` (list reviewed ${esc(dateLabel({date: info.reviewed}))})` : ''}. ${esc(info.about || '')}</p>
-      <p>A raid is reported the day it happens. A verdict comes years later and draws less coverage, and a summary may leave out a step its source reports. The figure shows what the record holds, not court statistics. “Prison in the law” marks countries whose laws in the Policies library provide prison for illegal extraction; elsewhere it may sit in a law outside the library.</p>`)}</div>`;
+  const most = maxBy(steps, rate), least = maxBy(steps, s => -rate(s));
+  const scale = Math.ceil(Math.max(...steps.map(rate), 1) / 10) * 10;
+  const law = place ? (place.prison ? `The laws read for ${esc(place.name)} provide prison.` : `The laws read for ${esc(place.name)} do not mention prison; another law may.`)
+    : `The laws of ${fmt(info.prison.length)} of ${fmt(info.lawsRead)} countries provide prison.`;
+  const ladder = steps.map(s => `<li><span class="in-step">${esc(s)}<small>${esc(STEP_NOTES[s] || '')}</small></span>
+    <span class="in-meter" aria-hidden="true"><i class="m1" style="width:${(rate(s) / scale * 100).toFixed(1)}%"></i></span>
+    <strong>${numberLink({...filter, step: s}, t.k[s], `${s}${place ? ', ' + place.name : ''}`, pct(rate(s)))}</strong></li>`).join('');
+  return subTitle(title, select('where', 'Country', [['', 'All countries'], ...countries.map(c => [c.name, c.name])], place?.name || '')) + `<div id="lens-steps">
+    ${answer(`<strong>${esc(most)}</strong> is reported most (${pct(rate(most))}) and <strong>${esc(lower(least))}</strong> least (${pct(rate(least))}). ${pct(share(t.none, t.n))} of records report no step at all.`)}
+    <div class="in-simple"><ol class="in-ladder" aria-label="Share of records reporting each enforcement step">${ladder}</ol></div>
+    <p class="in-caveat">Share of ${fmt(t.n)} press and official records${place ? ` from ${esc(place.name)}` : ''} on illegal or unregulated mining. ${law} <a href="${esc(href('/policies/insights'))}">See the laws</a></p></div>`;
 }
-
-function impactsView(ctx) {
-  return subTitle('What is extraction reported to damage?') + `<div id="lens-impacts">${matrix(ctx,'impacts')}<p class="in-caveat">These are keyword matches in topics and titles. They can include risk, prevention and mitigation as well as damage, and they show what sources report, not how often damage occurs.</p></div>`;
-}
-
-function regionThemes(ctx) {
-  return subTitle('How do themes vary by region?') + `<div id="lens-compare">${matrix(ctx,'compare')}</div>`;
+function enforcementTable(ctx) {
+  if (!ctx.enforcement?.steps?.length) return '';
+  const {steps} = ctx.enforcement, countries = enforcementCountries(ctx);
+  const body = countries.map(c => `<tr><th scope="row">${archive({...press, illegal:'yes', country:c.name}, esc(c.name))}</th><td class="in-plain">${fmt(c.n)}</td>${steps.map(s => { const x = share(c.k[s], c.n);
+    return `<td style="--intensity:${Math.min(1, x / 40).toFixed(3)}">${numberLink({...press, illegal:'yes', country:c.name, step:s}, c.k[s], `${c.name}, ${s}, out of ${fmt(c.n)}`, percent(x))}</td>`; }).join('')}<td class="in-plain">${c.prison ? 'Yes' : 'Not found'}</td></tr>`).join('');
+  return countries.length ? more('Enforcement by country', `<p>Countries with at least 100 press and official records on illegal or unregulated mining. “Not found” means the laws read here do not mention prison; another law may.</p>` +
+    table(['Country','Records',...steps.map(s => esc(s)),'Prison in the laws read'], body, 'Enforcement steps by country', 'in-matrix in-steps'), 'id="lens-steps-table"') : '';
 }
 
 // Share of each year's watch records carrying a theme. Shares, not counts, so that years with more
@@ -638,7 +635,7 @@ function outletsView(ctx, q) {
 
 const SECTIONS = {
   findings: [findings],
-  reported: [regionView, enforcementView, benefitsView, unepView],
+  reported: [topicsView, damageView, benefitsView, enforcementView, regionView, detailView],
   sources: [outletsView, comparison, coverageView],
   time: [themeYears, trends],
   places: [placeHistory, riversView],
@@ -672,11 +669,14 @@ export function insightsPage(view,state,stages,domains,downloadMix,mount={}) {
     <footer class="in-foot"><p>Counts refer to archive records. Several sources can cover the same event.</p>${next?`<a href="${tabLink(next[0])}">Next · ${next[1]} →</a>`:`<a href="${tabLink(tabs[0][0])}">${tabs[0][1]} →</a>`}</footer>
   </section>`;
   const root=view.querySelector('.insights'), sheet=root.querySelector('.in-sheet');
-  const redraw=()=>{sheet.innerHTML=draw(ctx,q);};
+  // Folded tables stay open when a filter redraws the section, and an address that names one opens it.
+  const unfold = ids => { for (const id of ids) sheet.querySelector(`details[id="${id}"]`)?.setAttribute('open',''); };
+  const redraw=()=>{ const open=[...sheet.querySelectorAll('details[id][open]')].map(d=>d.id); sheet.innerHTML=draw(ctx,q); unfold(open); };
   if (mount[tab]) { mount[tab](sheet); return; }
   redraw();
+  unfold([moved?.[1], q.lens && 'lens-regions']);
   // The page scrolls to the top after drawing, so move to the figure once that is done.
-  if (moved?.[1]) setTimeout(() => document.getElementById(moved[1])?.closest('.in-figure').scrollIntoView());
+  if (moved?.[1]) setTimeout(() => { const el = document.getElementById(moved[1]); (el?.closest('details') || el?.closest('.in-figure'))?.scrollIntoView(); });
   function update(key, value, previous) {
     if(key==='section'){ location.hash=tabLink(value); return; }
     if(key==='download'){
