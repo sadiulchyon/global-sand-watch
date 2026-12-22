@@ -12,7 +12,8 @@ const tabs = [
   ['time', 'Over time', 'M3 18l6-7 4 3 8-10m-6 0h6v6'],
   ['places', 'Places & rivers', 'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0ZM14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z'],
   ['volumes', 'Extraction figures', 'M3 20h18M5 16V9h3v7M11 16V4h3v12m3 0v-5h3v5'],
-  ['demand', 'Sand demand', 'M3 20h18M6 20l3-9h6l3 9M9 11l1.5-5h3L15 11']
+  ['demand', 'Sand demand', 'M3 20h18M6 20l3-9h6l3 9M9 11l1.5-5h3L15 11'],
+  ['countries', 'Compare countries', 'M3 4h7v16H3zM14 4h7v16h-7zM6 8h1m10 0h1']
 ];
 // Addresses used by earlier versions of this page: the section each now lives in, the figure to scroll to,
 // and the view of that figure to open.
@@ -642,10 +643,11 @@ const SECTIONS = {
   time: [themeYears, trends],
   places: [placeHistory, riversView],
   volumes: [scaleView, agreeView, measuresView, volumes],
-  demand: [overTime, recordsVsDemand]
+  demand: [overTime, recordsVsDemand],
+  countries: []   // drawn by compare.js through the mount callback
 };
 
-export function insightsPage(view,state,stages,domains,downloadMix) {
+export function insightsPage(view,state,stages,domains,downloadMix,mount={}) {
   const {anchor,params} = route();
   const moved = MOVED[anchor];
   const tab = moved ? moved[0] : valid(tabs,anchor);
@@ -671,6 +673,7 @@ export function insightsPage(view,state,stages,domains,downloadMix) {
   </section>`;
   const root=view.querySelector('.insights'), sheet=root.querySelector('.in-sheet');
   const redraw=()=>{sheet.innerHTML=draw(ctx,q);};
+  if (mount[tab]) { mount[tab](sheet); return; }
   redraw();
   // The page scrolls to the top after drawing, so move to the figure once that is done.
   if (moved?.[1]) setTimeout(() => document.getElementById(moved[1])?.closest('.in-figure').scrollIntoView());
