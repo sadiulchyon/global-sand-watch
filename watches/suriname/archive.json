@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "suriname",
  "records": [
   {
@@ -814,6 +814,104 @@
     "A20-fractieleider Steven Reyme wil dat de regering onderzoek doet naar de uitgifte van concessies"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SUR-018",
+   "title": "Stopzetting zandwinning Grankreek opgeheven: gemeenschap kondigt protest aan",
+   "titleEn": "Halt to sand extraction at Grankreek lifted: community announces protest",
+   "publisher": "de Ware Tijd",
+   "authors": "Edwien Bodjie",
+   "category": "News",
+   "date": "2026-09-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: vrijdag 25 september 2026",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Saramacca"
+   ],
+   "location": "Grankreek indigenous village, Saramacca",
+   "rivers": [
+    "Grankreek"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand extraction permits",
+    "indigenous land rights",
+    "community protest",
+    "lawsuit by operator",
+    "district commissioner"
+   ],
+   "summary": "The district commissioner of Saramacca lifted the temporary halt on sand extraction by a contractor in the living area of the indigenous village of Grankreek, after talks with ministries, the village and the company. Village head Angelique Palmtak said residents had asked for the permits to be revoked and would protest, starting with a barricade on the road leading to one of the pits. Digging began a year earlier and was stopped about five months later when the community acted; the operator then sued the government. Under the decision the company must withdraw that case within two working days. The village says hunting, fishing and farming are harmed and that it was not consulted beforehand.",
+   "hasLocalSummary": false,
+   "limitations": "The operator is not quoted. The sand comes from pits in the village area; the page does not say how close they are to the creek. English headline and summary are machine-assisted translations.",
+   "url": "https://dwtonline.com/stopzetting-zandwinning-grankreek-opgeheven-gemeenschap-kondigt-protest-aan/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "De zandafgravingen begonnen een jaar geleden",
+    "Ongeveer vijf maanden later",
+    "binnen twee werkdagen na dagtekening"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SUR-019",
+   "title": "VIDS luidt noodklok over zandafgravingen bij inheems dorp Grankreek",
+   "titleEn": "Association of village heads sounds the alarm over sand excavation at the indigenous village of Grankreek",
+   "publisher": "GFC Nieuws",
+   "authors": "Sheryl Dayene Gallant",
+   "category": "News",
+   "date": "2026-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 februari 2026",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Suriname"
+   ],
+   "basins": [
+    "guianas"
+   ],
+   "counties": [
+    "Saramacca"
+   ],
+   "location": "Grankreek indigenous village, south of the Vankweg, Saramacca",
+   "rivers": [
+    "Grankreek"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "indigenous land rights",
+    "sand extraction permits",
+    "prior consent",
+    "creek ecosystem",
+    "truck traffic"
+   ],
+   "summary": "The Association of Indigenous Village Heads in Suriname (VIDS) criticised sand excavation in and near the village of Grankreek in Saramacca district. According to the village council, a permit had already been granted for about 21 hectares, and a new application covered land south of the Vankweg that almost coincides with the residential area. Residents fear damage to ancestral land, a threat to the Grankreek and its ecosystem, dust, noise, damaged roads and unsafe heavy traffic. VIDS says the procedures went ahead without free, prior and informed consent, contrary to international obligations. The village demands that existing permits be withdrawn and new applications rejected.",
+   "hasLocalSummary": false,
+   "limitations": "Gives the position of the village and VIDS only; the permit holder and authorities are not quoted. The threat to the creek is the community's concern, not a measured effect. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gfcnieuws.com/vids-luidt-noodklok-over-zandafgravingen-bij-inheems-dorp-grankreek/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "een gebied van ongeveer 21 hectare"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -859,6 +957,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-9",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-8",
    "date": "2026-12-15",

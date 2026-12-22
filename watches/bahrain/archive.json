@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "watch": "bahrain",
  "records": [
   {
@@ -496,6 +496,52 @@
     "يحظر تصدير الرمال المستخرجة خارج مملكة البحرين إلا بموافقة مجلس الوزراء"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "BHR-011",
+   "title": "Premier orders to halt extraction of sea sand",
+   "titleEn": "Premier orders to halt extraction of sea sand",
+   "publisher": "News of Bahrain",
+   "authors": "Editorial Team",
+   "category": "News",
+   "date": "2019-09-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 1 September 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Bahrain"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Muharraq Governorate"
+   ],
+   "location": "Marine areas north of Muharraq and Jarada Island",
+   "rivers": [
+    "Persian Gulf"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "suspension order",
+    "environmental impact study",
+    "marine habitat",
+    "sand dredging"
+   ],
+   "summary": "Bahrain's Prime Minister, Prince Khalifa bin Salman Al Khalifa, ordered the authorities to stop sand extraction and prevent operations in the sea north of Muharraq and at Jarada Island until a study of the effects of digging and dredging on the marine environment is done. The report says the order followed appeals from sailors and diving enthusiasts who feared that sand suction was harming some marine areas. It presents the decision as part of the premier's concern for marine life and wildlife. The article gives no end date for the halt and does not name the companies working there.",
+   "hasLocalSummary": false,
+   "limitations": "Brief report of a government order; it gives no volumes, operators or study timetable, and whether the halt was enforced is not stated.",
+   "url": "https://www.newsofbahrain.com/en/article/premier-orders-to-halt-extraction-of-sea-sand-wk_post-56649",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -548,9 +594,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "News of Bahrain",
+   "url": "https://www.newsofbahrain.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-4",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-3",
    "date": "2026-12-10",

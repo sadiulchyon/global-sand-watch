@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "watch": "tajikistan",
  "records": [
   {
@@ -298,6 +298,55 @@
     "Наложены штрафы на общую сумму 12,6 тыс. сомони."
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "TJK-007",
+   "title": "В Согде зарегистрирован рост правонарушений в сфере охраны окружающей среды",
+   "titleEn": "Environmental offences on the rise in Sughd; illegal quarries on the Zarafshon river",
+   "publisher": "Avesta",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2011-05-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05.05.2011",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Tajikistan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Sughd"
+   ],
+   "location": "Penjikent and Ayni districts, Sughd",
+   "rivers": [
+    "Zarafshon"
+   ],
+   "materials": [
+    "sand",
+    "gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "enforcement",
+    "river quarries",
+    "fines"
+   ],
+   "summary": "The environmental protection office of Tajikistan's Sughd region told Avesta that 238 people were held administratively liable in the first quarter of the year for breaking environmental law. Fines of 226.5 thousand somoni were collected for breaches of the minerals law. A chief specialist of the office said housing and anniversary projects are being built in Penjikent and Ayni, but there are no official deposits there for mining building materials. People therefore extract unofficially: gravel and sand are taken from the Zarafshon river in quantity and illegal quarries operate, causing tangible harm to the environment, he said.",
+   "hasLocalSummary": false,
+   "limitations": "The liability and fine totals cover all environmental or mineral offences in the region, not only sand and gravel. English headline and summary are machine-assisted translations.",
+   "url": "https://avesta.tj/2011/05/05/v-sogde-zaregistrirovan-rost-pravonarushenij-v-sfere-ohrany-okruzhayushhej-sredy/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "238 человек привлечены к административной ответственности за нарушение действующего закона",
+    "взыскан штраф в размере 226,5 тыс. сомони"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -320,9 +369,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Avesta",
+   "url": "https://avesta.tj/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-3",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-2",
    "date": "2026-12-10",

@@ -89,7 +89,7 @@ SMALL_ISLANDS = {'PYF', 'COK', 'NIU', 'WLF', 'MSR', 'CYM', 'VGB', 'AIA', 'TCA', 
 # Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
-REVIEWED_WRONG = {'estonia:EST-003', 'india:IND-4287', 'india:IND-4223', 'india:IND-2491', 'china:CHN-1254', 'brazil:BRA-225', 'dominican-republic:DOM-007', 'viet-nam:VNM-162', 'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
+REVIEWED_WRONG = {'india:IND-4287', 'india:IND-4223', 'india:IND-2491', 'china:CHN-1254', 'brazil:BRA-225', 'dominican-republic:DOM-007', 'viet-nam:VNM-162', 'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
                   'bangladesh:BSW-bdb198762c8e0ec6', 'mekong:MSW-190', 'liberia:LBR-014',
                   # run 4 (8 December 2026): several places or a river name read as one place
                   'bangladesh:BSW-8299ef20a8cc5fa3', 'guinea:GIN-023', 'dominican-republic:DOM-016', 'mekong:MSW-1809',

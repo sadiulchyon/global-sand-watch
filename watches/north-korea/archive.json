@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "watch": "north-korea",
  "records": [
   {
@@ -408,6 +408,102 @@
     "how much sand each three-person team of students should collect"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "PRK-009",
+   "title": "S. Korea halts sand imports from N. Korea amid tension",
+   "titleEn": "S. Korea halts sand imports from N. Korea amid tension",
+   "publisher": "Yonhap News Agency",
+   "authors": "Sam Kim",
+   "category": "News",
+   "date": "2010-05-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: May 18, 2010",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "North Korea"
+   ],
+   "basins": [
+    "kp-coast"
+   ],
+   "counties": [
+    "South Hwanghae"
+   ],
+   "location": "Haeju, South Hwanghae",
+   "rivers": [
+    "Haeju coast",
+    "Yellow Sea"
+   ],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "sand trade",
+    "inter-Korean relations",
+    "sand imports",
+    "trade suspension"
+   ],
+   "summary": "South Korean companies suspended sand imports from North Korea as tension rose over the sinking of a South Korean warship, Yonhap reported. The Unification Ministry said seven companies had stopped sending cargo vessels to the North, and denied pressing them to do so; it had warned them about the safety of their employees. The ministry said the companies had brought more than 38 million tons of sand from North Korea since 2004, most of it from the western coastal city of Haeju. The trade was seen as a way of easing tension along the maritime border near the Yellow Sea.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the trade from the South Korean side; the page does not describe the dredging sites or their effects.",
+   "url": "https://en.yna.co.kr/view/AEN20100518007600315",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Seven South Korean companies have stopped sending cargo vessels to North Korea since Monday",
+    "have brought more than 38 million tons of sand from North Korea since 2004"
+   ],
+   "siteType": "Coast"
+  },
+  {
+   "id": "PRK-010",
+   "title": "해주·남포 등 7개 항만에 개성공단 접목… 해수부, 항만경제특구 구상",
+   "titleEn": "Seven ports including Haeju and Nampo to get Kaesong-style zones: ministry's port economic zone plan, with dredged sand imports considered",
+   "publisher": "New Daily",
+   "authors": "Lim Jeong-hwan",
+   "category": "News",
+   "date": "2018-09-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2018-09-27 18:22",
+   "studyPeriod": "Not specified",
+   "language": "Korean",
+   "countries": [
+    "North Korea"
+   ],
+   "basins": [
+    "kp-coast"
+   ],
+   "counties": [
+    "South Hwanghae"
+   ],
+   "location": "Haeju and Nampo ports and the Han River estuary",
+   "rivers": [
+    "Han River estuary",
+    "Haeju port",
+    "Nampo port"
+   ],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "dredging",
+    "sand imports",
+    "inter-Korean cooperation",
+    "sea sand"
+   ],
+   "summary": "South Korea's oceans minister, Kim Young-choon, told reporters that dredging North Korean harbours could supply sand to the South, New Daily reported. He said sea sand could not be taken from the North at random, but that experts consider the estuary at Haeju and Nampo ports must be dug out so that large ships can enter, and that the North's interest in dredging could meet the South's need for sea sand. On the Han River estuary, covered by the inter-Korean agreement, he said sand could be extracted and used by both sides where needed, after a basic survey. The paper noted hopes that this would ease the dispute over sea sand extraction in the South.",
+   "hasLocalSummary": false,
+   "limitations": "Describes ideas and plans, not extraction that has taken place. English headline and summary are machine-assisted translations.",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2018/09/27/2018092700188.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [],
+   "siteType": "Estuary"
   }
  ],
  "sources": [
@@ -440,9 +536,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Yonhap News Agency",
+   "url": "https://en.yna.co.kr/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "New Daily",
+   "url": "https://biz.newdaily.co.kr/",
+   "kind": "News",
+   "languages": [
+    "Korean"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-3",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-2",
    "date": "2026-12-10",
