@@ -8,8 +8,8 @@ Live site: https://sadiulchyon.github.io/global-sand-watch/
 |---|---|---|
 | **Bangladesh** | Ganges–Brahmaputra–Meghna; SE Bangladesh hill rivers | Hosted here: [data](watches/bangladesh/archive.json) (copied in on 7 December 2026) |
 | **Mekong** | Mekong | Hosted here: [data](watches/mekong/archive.json) (copied in on 7 December 2026) |
-| **Kenya** | Athi, Tana, Lake Victoria (KE), Rift Valley, Ewaso Ng'iro North, national | Hosted here: [plan](watches/kenya/collection-plan.json), [data](watches/kenya/archive.json), daily collector |
-| **Rwanda** | Nile and Congo headwaters, national | Hosted here: [plan](watches/rwanda/collection-plan.json), [data](watches/rwanda/archive.json), daily collector |
+| **Kenya** | Athi, Tana, Lake Victoria (KE), Rift Valley, Ewaso Ng'iro North, national | Hosted here: [plan](watches/kenya/collection-plan.json), [data](watches/kenya/archive.json) |
+| **Rwanda** | Nile and Congo headwaters, national | Hosted here: [plan](watches/rwanda/collection-plan.json), [data](watches/rwanda/archive.json) |
 | **Other hosted countries** (India, China, Viet Nam, the Philippines, Indonesia, Malaysia, Singapore, Taiwan, Nepal, Sri Lanka, Pakistan, the United States, Canada, Brazil, Italy, Spain, Portugal, Greece, Nigeria, Ghana, South Africa, Uganda, Tanzania, Cabo Verde, Argentina, Chile, Colombia, Ecuador, Peru, Mexico, Guatemala, Costa Rica, Jamaica, Morocco, Algeria, Mali, Benin, Cameroon, Myanmar, Thailand, and more as they are added) | Their river basins and coasts; see `public/watches.json`. Where the Mekong collection covers part of a country (China, Viet Nam, Myanmar, Thailand), the country collection covers the rest | Hosted here under `watches/<country>/`: seed collections built with [tools/press](tools/press/) |
 | **Research literature** | River basins and countries worldwide | Hosted here: [data](watches/literature/archive.json), built with [tools/literature](tools/literature/) (run by hand, not by a workflow) |
 
@@ -48,13 +48,13 @@ The site (`public/`) is a single page with four views, each with its own address
 Each hosted region has, under `watches/<id>/`:
 
 - `collection-plan.json`: scope, basin areas, counties/districts, rivers, search terms, sources, editorial notes;
-- `collector.json`: what the daily collector uses (basins, admin units, river vocabulary, searches, editorial prompt parts);
+- `collector.json`: what the collector uses (basins, admin units, river vocabulary, searches, editorial prompt parts);
 - `archive.json`: the region's records in the global schema, source registry and run history;
 - `collection-runs/`: the collector's audit logs (source-body hashes, date and figure quotes, outcomes).
 
 Kenya records are filed by the Water Resources Authority basin area of their named river and list the counties they name; Kenya-wide material goes to "Kenya (national scope)".
 
-`collector/collect.mjs` (adapted from the Mekong Sand Watch collector) runs from `.github/workflows/collect.yml` daily at 16:20 UTC, or by hand with `region`, `max_records` and `dry_run`. It searches (TinyFish), skips pages that robots.txt closes to `Claude-User`, reads each remaining original page (TinyFish, direct read, then a capped Firecrawl fallback), has Claude draft a record whose date and figure quotes must appear verbatim in the article, and requires a second Claude review before saving. It needs repository secrets `ANTHROPIC_API_KEY` and `TINYFISH_API_KEY` (`FIRECRAWL_API_KEY` optional); without them it fails safely and saves nothing.
+`collector/collect.mjs` (adapted from the Mekong Sand Watch collector) is run by hand from `.github/workflows/collect.yml` with `region`, `max_records` and `dry_run`. It searches (TinyFish), skips pages that robots.txt closes to `Claude-User`, reads each remaining original page (TinyFish, direct read, then a capped Firecrawl fallback), has Claude draft a record whose date and figure quotes must appear verbatim in the article, and requires a second Claude review before saving. It needs repository secrets `ANTHROPIC_API_KEY` and `TINYFISH_API_KEY` (`FIRECRAWL_API_KEY` optional); without them it fails safely and saves nothing.
 
 ## Press collections for more countries
 
@@ -69,7 +69,7 @@ python3 -I tools/literature/verify.py WORKDIR/press/india.json --pages WORKDIR/p
 python3 -I tools/press/import_press.py . WORKDIR
 ```
 
-These are seed collections, run by hand with AI agents. They are weighted toward outlets that can be read without a subscription or a browser and every record is accepted by the editor. To put a country on the daily collector, add it to the matrix in `.github/workflows/collect.yml`.
+These are seed collections, run by hand with AI agents. They are weighted toward outlets that can be read without a subscription or a browser and every record is accepted by the editor. A nightly run, on trial since December 2026, looks for newly published items: `tools/press/nightly.md`.
 
 ## Research literature layer
 
