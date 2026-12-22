@@ -11,7 +11,7 @@ Three kinds of source feed it:
 | Kind | Where it lives | How it changes |
 |---|---|---|
 | Bangladesh and Mekong | `watches/bangladesh/`, `watches/mekong/` (copied in on 7 December 2026; nothing is read from other sites) | by hand, like hosted countries |
-| Hosted countries (Kenya, Rwanda and 40 others) | `watches/<country>/` in this repository | seed collections run by hand with AI agents; a daily collector exists for some |
+| Hosted countries (Kenya, Rwanda and 40 others) | `watches/<country>/` in this repository | seed collections run by hand with AI agents; a nightly run on trial (`tools/press/nightly.md`) |
 | Research literature | `watches/literature/` | rebuilt by hand with `tools/literature/` |
 
 ## Layout
@@ -25,7 +25,8 @@ Three kinds of source feed it:
 - `watches/<id>/`: `archive.json`, `collector.json`, `collection-plan.json`, and `removed.json` where records were taken out.
 - `tools/press/`: country config (`regions.py`), agent brief (`brief.md`), `import_press.py`, `robots.py`, `exclude.py`, `remove.py`, `known_urls.py`.
 - `tools/literature/`: research-layer scripts and the shared page checker `verify.py`.
-- `collector/`: the daily collector (`.github/workflows/collect.yml`); needs API-key repository secrets.
+- `tools/press/nightly.md`, `nightly.py`, `nightly-log.json`: the nightly record run (owner, 22 December 2026): 11 daily countries plus one of seven world regions a night, on the owner's Mac; seven-night trial, each batch approved by the owner before it goes live.
+- `collector/`: an API-based collector (`.github/workflows/collect.yml`), run by hand only since 22 December 2026; needs API-key repository secrets, which are not set.
 - `docs/record-schema.md`: record format.
 - `.claude/`: the Impeccable design skill for Claude Code (`/impeccable critique`, `polish`, `audit` and others; Apache-2.0, from github.com/pbakaus/impeccable, added 12 December 2026), its subagents, and its design hook in `settings.json`. Not deployed. Update by copying the newer `.claude/skills/impeccable` from that repository.
 - `lenses/places.json`: approximate point per watch record (village, union, commune, sub-district, town or district named in `location`), built by `scripts/geo/match_places.py` from geoBoundaries and Natural Earth (see `scripts/geo/README.md`). `lenses/place-hints.json` holds, for records whose location field gives no point, the most specific place named in the record's own title and summary (read record by record; every name must appear in the record, which `check.mjs` tests). Re-run the matcher after imports (gazetteers are on the Mac under `.literature-work/geo/clean/`); read a sample of its report before committing.
