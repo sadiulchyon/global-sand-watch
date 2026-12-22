@@ -377,7 +377,9 @@
 
 /* How far enforcement goes: a ladder of steps, and the same steps by country. */
 .in-ladder { list-style: none; margin: 0; padding: 0; }
-.in-ladder li { display: grid; grid-template-columns: minmax(170px,29%) 1fr 58px; gap: 4px 18px; align-items: center; padding: 13px 10px; border-top: 1px solid var(--line); font-size: 13.5px; }
+.in-ladder li > * { display: grid; grid-template-columns: minmax(170px,29%) 1fr 58px; gap: 4px 18px; align-items: center; padding: 13px 10px; font-size: 13.5px; }
+.in-ladder li { border-top: 1px solid var(--line); }
+.insights .in-ladder a:hover { background: var(--quiet); text-decoration: none; }
 .in-ladder li:last-child { border-bottom: 1px solid var(--line); }
 .in-step { display: grid; font-weight: 600; color: var(--ink); }
 .in-step small { font-weight: 400; font-size: 11.5px; color: var(--muted); }
@@ -386,7 +388,7 @@
 .in-steps { min-width: 760px; }
 .in-steps td.in-plain { background: none; color: var(--text); }
 @media(max-width:620px) {
-  .in-ladder li { grid-template-columns: 1fr 58px; grid-template-areas: 'step pct' 'bar bar'; }
+  .in-ladder li > * { grid-template-columns: 1fr 58px; grid-template-areas: 'step pct' 'bar bar'; }
   .in-ladder .in-step { grid-area: step; } .in-ladder .in-meter { grid-area: bar; height: 10px; } .in-ladder strong { grid-area: pct; }
 }
 
@@ -409,12 +411,25 @@
 .in-regions td small { display: inline; }
 .in-folds .in-choice { display: block; margin-bottom: 12px; }
 .in-more { scroll-margin-top: 90px; }
+a.in-marker::after { content: ''; position: absolute; inset: -5px; }
+.in-near a.in-marker::after { inset: 0; }
+.in-track a.in-marker { position: absolute; top: 50%; translate: -50% -50%; margin-inline: 0; }
+.in-track a.in-marker:hover { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--ink); z-index: 1; }
+.in-simple .in-pair-row:not(.in-scale):hover, .in-regions tbody tr:hover { background: var(--quiet); }
+.in-regions td:has(.in-meter) a:hover { text-decoration: none; }
+.in-regions a:hover .in-meter i, .in-simple a:hover .in-meter i { filter: brightness(.82); }
+.in-action.in-sort { padding: 0; color: var(--muted); font-weight: 500; }
+.in-action.in-sort:is(.on, :hover) { color: var(--ink); }
+.in-tip { position: fixed; z-index: 60; max-width: 300px; padding: 8px 11px; border-radius: 7px; background: var(--ink); color: var(--paper); font: 500 12.5px/1.45 var(--sans); white-space: pre-line; pointer-events: none; }
 @media(max-width:620px) {
   .in-bar { grid-template-columns: 1fr 40px; padding: 9px 2px; }
   .in-bar .in-meter { grid-column: 1 / -1; grid-row: 2; height: 10px; }
   .in-simple .in-pair-row { grid-template-rows: auto 18px; }
   .in-regions, .in-regions tbody, .in-regions tr { display: block; }
-  .in-regions thead { display: none; }
+  .in-regions thead { display: block; }
+  .in-regions thead tr { display: flex; flex-wrap: wrap; gap: 4px 16px; background: var(--quiet); padding: 10px; }
+  .in-regions thead tr::before { content: 'Sort by'; color: var(--muted); }
+  .in-regions thead th { padding: 0; border: 0; min-width: 0; }
   .in-regions tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
   .in-regions tbody :is(td, th) { display: block; width: auto; border: 0; padding: 3px 0; }
   .in-regions td:has(.in-meter) { width: auto; }

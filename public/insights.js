@@ -26,7 +26,7 @@ const MOVED = {
 const NOT_RIVER = /coast|ocean|\bsea\b|marine|lake|gulf|bay\b|beach|island|not named|unspecified|various/i;
 const tallyBy = (rows, values) => { const m = new Map(); for (const r of rows) for (const v of values(r)) m.set(v, (m.get(v) || 0) + 1); return m; };
 const answer = html => `<p class="in-takeaway">${html}</p>`;
-const pct = n => n.toFixed(n < 10 ? 1 : 0) + '%';
+const pct = n => n === 0 ? '0%' : n.toFixed(n < 10 ? 1 : 0) + '%';
 const NEWS = {layer: WATCHED, category:'News'};
 const sources = {
   news: {name:'News', filter:NEWS},
@@ -47,6 +47,9 @@ const subTitle = (title, controls = '') => `<header class="in-figure-head"><h2>$
 const button = (param, value, label, cls = '') => `<button type="button" data-set="${param}" data-value="${esc(value)}" class="in-action ${cls}">${label}</button>`;
 const strip = (items, total) => `<span class="in-strip" aria-hidden="true">${items.map((v,i) => `<i class="m${i}" style="width:${share(v,total)}%"></i>`).join('')}</span>`;
 const table = (columns, body, label, extra = '') => `${extra==='in-matrix'?'<span class="in-scroll-tip">Scroll across for more regions →</span>':''}<div class="in-scroll" tabindex="0" role="region" aria-label="${esc(label)}"><table class="in-table ${extra}"><thead><tr>${columns.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div>`;
+// A mark or number that shows its counts on hover or focus and opens its records when selected.
+const tipLink = (filters, tip, inner, cls = '', attrs = '') => `<a href="${esc(href('/archive', filters))}" class="${cls}" data-tip="${esc(tip)}" ${attrs || `aria-label="${esc(tip)}"`}>${inner}</a>`;
+const ofTotal = (n, total, what = 'records') => `${fmt(n)} of ${fmt(total)} ${what} (${pct(share(n, total) || 0)})`;
 const noData = msg => `<p class="in-empty">${msg}</p>`;
 const years = (from, to) => Array.from({length:to - from + 1}, (_,i) => from + i);
 const annualTitle = (a, b) => `${a}–${b}`;
@@ -190,7 +193,7 @@ function benefitsView(ctx) {
   if (!rows.length) return head + noData('No reviewed benefit records.');
   const harm = count(reviewed, r => r.impacts.length), max = rows[0].n;
   return head + `<div id="lens-benefits">${answer(`${fmt(reviewed.length)} records report a benefit, most often <strong>${esc(rows[0].name.toLowerCase())}</strong> (${fmt(max)}). ${pct(share(harm,reviewed.length))} of them also mention damage.`)}
-    <div class="in-simple">${rows.map(r => `<a class="in-bar" href="${esc(href('/archive',{benefit:r.name}))}" title="${esc(r.description)}">
+    <div class="in-simple">${rows.map(r => `<a class="in-bar" href="${esc(href('/archive',{benefit:r.name}))}" data-tip="${esc(`${r.name}: ${fmt(r.n)} records\n${r.description}`)}">
       <span>${esc(r.name)}</span><span class="in-meter" aria-hidden="true"><i class="m1" style="width:${share(r.n,max)}%"></i></span><b>${fmt(r.n)}<span class="sr"> records</span></b></a>`).join('')}</div>
     <p class="in-caveat">Number of records, read by hand. One record can report several benefits.</p></div>`;
 }
@@ -400,59 +403,70 @@ const press = {layer:WATCHED}, studies = {layer:RESEARCH};
 const STAGE_TEXT = {Drivers:['Why sand is needed','drivers'], Extent:['How much is taken','extent'], Impacts:['What mining damages','impacts'], Management:['How mining is governed','management']};
 function pairChart(ctx, rows, first) {
   const top = Math.min(100, Math.max(20, Math.ceil(Math.max(...rows.flatMap(r => [r.w, r.l]))/20)*20));
-  const cell = (r, i) => { const n = i ? r.ln : r.wn;
-    return `<b class="${i ? 'in-b' : 'in-a'}"><span class="sr">${i ? 'Studies' : 'Press and official'} </span>${numberLink({...(i ? studies : press),...r.filter}, n, `${r.name}, ${i ? 'studies' : 'press and official'}`, pct(i ? r.l : r.w))}</b>`; };
+  const side = (r, i) => ({n: i ? r.ln : r.wn, x: i ? r.l : r.w, filter: {...(i ? studies : press), ...r.filter},
+    tip: `${r.name}\n${i ? 'Studies' : 'Press and official'}: ${ofTotal(i ? r.ln : r.wn, i ? r.lt : r.wt, i ? 'studies' : 'records')}`});
+  const cell = (r, i) => { const d = side(r, i); return `<b class="${i ? 'in-b' : 'in-a'}">${d.n ? tipLink(d.filter, d.tip, pct(d.x)) : `<span>${(i ? r.lt : r.wt) ? '0%' : '—'}</span>`}</b>`; };
+  const dot = (r, i) => { const d = side(r, i), at = `style="left:${d.x/top*100}%"`;
+    return !(i ? r.lt : r.wt) ? '' : d.n ? tipLink(d.filter, d.tip, '', `in-marker m${i}`, `${at} tabindex="-1"`) : `<i class="in-marker m${i}" ${at}></i>`; };
   return `<div class="in-simple"><div class="in-keyline">${mark(0,'Press and official records')}${mark(1,'Research studies')}</div>
     <div class="in-pair-row in-scale"><span>${first}</span>${axis(top)}<span class="in-a">Press</span><span class="in-b">Studies</span></div>
     ${rows.map(r => `<div class="in-pair-row"><span>${esc(r.name)}${r.note ? `<small>${esc(r.note)}</small>` : ''}</span>
-      <span class="in-track${Math.abs(r.w-r.l)/top < .025 ? ' in-near' : ''}" aria-hidden="true"><i class="in-range" style="left:${Math.min(r.w,r.l)/top*100}%;width:${Math.abs(r.w-r.l)/top*100}%"></i><i class="in-marker m0" style="left:${r.w/top*100}%"></i><i class="in-marker m1" style="left:${r.l/top*100}%"></i></span>${cell(r,0)}${cell(r,1)}</div>`).join('')}</div>`;
+      <span class="in-track${Math.abs(r.w-r.l)/top < .04 ? ' in-near' : ''}" aria-hidden="true">${r.lt && r.wt ? `<i class="in-range" style="left:${Math.min(r.w,r.l)/top*100}%;width:${Math.abs(r.w-r.l)/top*100}%"></i>` : ''}${dot(r,0)}${dot(r,1)}</span>${cell(r,0)}${cell(r,1)}</div>`).join('')}</div>`;
 }
-const pairRow = (ctx, name, filter, test, note = '') => {
-  const wn = count(ctx.watch, test), ln = count(ctx.literature, test);
-  return {name, note, filter, wn, ln, w: share(wn, ctx.watch.length) || 0, l: share(ln, ctx.literature.length) || 0};
+// Both charts can be read for one world region, chosen in either of them.
+const inRegion = (ctx, q) => { const region = valid(regionOptions, q.region);
+  return {region, watch: getRows(ctx.watch, region), literature: getRows(ctx.literature, region), pick: select('region','World region',regionOptions,region)}; };
+const pairRow = (g, name, filter, test, note = '') => {
+  const wn = count(g.watch, test), ln = count(g.literature, test), wt = g.watch.length, lt = g.literature.length;
+  return {name, note, filter: g.region ? {...filter, region: g.region} : filter, wn, ln, wt, lt, w: share(wn, wt) || 0, l: share(ln, lt) || 0};
 };
 const maxBy = (rows, value) => rows.reduce((a, b) => value(b) > value(a) ? b : a);
 
-function topicsView(ctx) {
-  const rows = ctx.stages.map(s => pairRow(ctx, STAGE_TEXT[s]?.[0] || s, {stage:s}, r => has(r,'stages',s), STAGE_TEXT[s]?.[1]));
+function topicsView(ctx, q) {
+  const g = inRegion(ctx, q);
+  const rows = ctx.stages.map(s => pairRow(g, STAGE_TEXT[s]?.[0] || s, {stage:s}, r => has(r,'stages',s), STAGE_TEXT[s]?.[1]));
   const w = maxBy(rows, r => r.w), l = maxBy(rows, r => r.l), least = maxBy(rows, r => -r.w);
   const name = r => `<strong>${esc(r.name.toLowerCase())}</strong>`;
-  return subTitle('What do the records talk about?') + `<div id="lens-topics">
+  return subTitle('What do the records talk about?', g.pick) + `<div id="lens-topics">
     ${answer(`${w === l ? `Press records and studies both talk most about ${name(w)} (${pct(w.w)} and ${pct(l.l)}).` : `Press and official records talk most about ${name(w)} (${pct(w.w)}). Studies talk most about ${name(l)} (${pct(l.l)}).`} The press says least about ${name(least)} (${pct(least.w)}).`)}
     ${pairChart(ctx, rows, 'Topic')}
-    <p class="in-caveat">Share of ${fmt(ctx.watch.length)} press and official records and ${fmt(ctx.literature.length)} studies. A record can cover several topics. Select a number to open its records. Topics follow <a href="https://doi.org/10.1029/2024RG000868">Park et al. (2026)</a>.</p></div>`;
+    <p class="in-caveat">Share of ${fmt(g.watch.length)} press and official records and ${fmt(g.literature.length)} studies${g.region ? ` on ${esc(g.region)}` : ''}. A record can cover several topics. Select a dot or number to open its records. Topics follow <a href="https://doi.org/10.1029/2024RG000868">Park et al. (2026)</a>.</p></div>`;
 }
 
 // Deaths and injuries come from the list read by hand (lenses/casualties.json); the other kinds are matched by rule.
 const DAMAGE = IMPACT_NAMES.map(name => name === 'Deaths and injuries' ? [name, {harm:'yes'}, r => r.harm.length] : [name, {impact:name}, r => has(r,'impacts',name)]);
-function damageView(ctx) {
-  const rows = DAMAGE.map(d => pairRow(ctx, ...d)).sort((a,b) => b.w - a.w);
+function damageView(ctx, q) {
+  const g = inRegion(ctx, q);
+  const rows = DAMAGE.map(d => pairRow(g, ...d)).sort((a,b) => b.w - a.w);
+  const enough = g.literature.length >= 20;   // too few studies to set beside the press
   const lean = maxBy(rows, r => r.l - r.w), away = maxBy(rows, r => r.w - r.l);
   const name = r => `<strong>${esc(r.name.toLowerCase())}</strong>`;
-  return subTitle('What damage is reported?') + `<div id="lens-damage">
-    ${answer(`${rows[0].l >= Math.max(...rows.map(r => r.l)) ? 'Both sources' : 'Press and official records'} name ${name(rows[0])} most.` +
-      (lean.l > lean.w && lean !== rows[0] ? ` Studies pay more attention to ${name(lean)} (${pct(lean.l)} against ${pct(lean.w)}).` : '') +
-      (away.w > away.l && away !== rows[0] ? ` The press pays more attention to ${name(away)} (${pct(away.w)} against ${pct(away.l)}).` : ''))}
+  return subTitle('What damage is reported?', g.pick) + `<div id="lens-damage">
+    ${answer(`${enough && rows[0].l >= Math.max(...rows.map(r => r.l)) ? 'Both sources' : 'Press and official records'} name ${name(rows[0])} most.` +
+      (enough && lean.l > lean.w && lean !== rows[0] ? ` Studies pay more attention to ${name(lean)} (${pct(lean.l)} against ${pct(lean.w)}).` : '') +
+      (enough && away.w > away.l && away !== rows[0] ? ` The press pays more attention to ${name(away)} (${pct(away.w)} against ${pct(away.l)}).` : ''))}
     ${pairChart(ctx, rows, 'Damage')}
     <p class="in-caveat">A mention can be a risk or a repair as well as damage done. It does not show how often damage occurs.</p></div>`;
 }
 
 // One line per region: how much of its press record is about illegal mining and damage, and the damage named most.
-function regionView(ctx) {
+const REGION_SORTS = [['n','Region'],['illegal','Illegal or unregulated'],['damage','Mentions damage'],['most','Damage named most']];
+function regionView(ctx, q) {
+  const sort = valid(REGION_SORTS, q.sort);
   const rows = WORLD_REGIONS.map(name => {
     const list = getRows(ctx.watch,name), rate = test => share(count(list,test),list.length) || 0;
     const [kind, filter, test] = maxBy(DAMAGE, d => rate(d[2]));
     return {name, n:list.length, illegal:rate(r => r.illicit), damage:rate(r => has(r,'stages','Impacts')), kind, filter, most:rate(test)};
-  }).filter(r => r.n).sort((a,b) => b.n - a.n);
-  const cell = (r, filter, x, label) => `<td><a href="${esc(href('/archive',{...press,region:r.name,...filter}))}" title="${esc(r.name)}, ${label}"><span class="in-meter" aria-hidden="true"><i class="m1" style="width:${x}%"></i></span><b>${pct(x)}</b></a></td>`;
+  }).filter(r => r.n).sort((a,b) => b[sort] - a[sort]);
+  const cell = (r, filter, x, label) => `<td>${tipLink({...press,region:r.name,...filter}, `${r.name}, ${label}: ${ofTotal(Math.round(x*r.n/100), r.n)}`, `<span class="in-meter" aria-hidden="true"><i class="m1" style="width:${x}%"></i></span><b>${pct(x)}</b>`)}</td>`;
   const body = rows.map(r => `<tr><th scope="row">${archive({...press,region:r.name},esc(r.name))}<small>${fmt(r.n)} records</small></th>
     ${cell(r,{illegal:'yes'},r.illegal,'illegal or unregulated')}${cell(r,{stage:'Impacts'},r.damage,'damage')}
-    <td>${archive({...press,region:r.name,...r.filter},esc(r.kind))} <small>${pct(r.most)}</small></td></tr>`).join('');
+    <td>${tipLink({...press,region:r.name,...r.filter}, `${r.name}, ${r.kind.toLowerCase()}: ${ofTotal(Math.round(r.most*r.n/100), r.n)}`, esc(r.kind))} <small>${pct(r.most)}</small></td></tr>`).join('');
   const big = rows.filter(r => r.n >= 200), ill = maxBy(big, r => r.illegal), dam = maxBy(big, r => r.damage);
   return subTitle('How do regions differ?') + `<div id="lens-by-region">
     ${answer(`Illegal or unregulated mining is mentioned most in <strong>${esc(ill.name)}</strong> (${pct(ill.illegal)}), and damage in <strong>${esc(dam.name)}</strong> (${pct(dam.damage)}).`)}
-    ${table(['Region','Illegal or unregulated','Mentions damage','Damage named most'],body,'Press and official records by region','in-regions')}
-    <p class="in-caveat">Share of each region’s press and official records.</p></div>`;
+    ${table(REGION_SORTS.map(([key,label]) => button('sort', key, `${label}<span aria-hidden="true">${key === sort ? ' ↓' : ''}</span>`, key === sort ? 'in-sort on' : 'in-sort')),body,'Press and official records by region','in-regions')}
+    <p class="in-caveat">Share of each region’s press and official records. Select a heading to sort, or a bar to open its records.</p></div>`;
 }
 
 // The full tables, folded under the charts.
@@ -493,9 +507,9 @@ function enforcementView(ctx, q) {
   const scale = Math.ceil(Math.max(...steps.map(rate), 1) / 10) * 10;
   const law = place ? (place.prison ? `The laws read for ${esc(place.name)} provide prison.` : `The laws read for ${esc(place.name)} do not mention prison; another law may.`)
     : `The laws of ${fmt(info.prison.length)} of ${fmt(info.lawsRead)} countries provide prison.`;
-  const ladder = steps.map(s => `<li><span class="in-step">${esc(s)}<small>${esc(STEP_NOTES[s] || '')}</small></span>
-    <span class="in-meter" aria-hidden="true"><i class="m1" style="width:${(rate(s) / scale * 100).toFixed(1)}%"></i></span>
-    <strong>${numberLink({...filter, step: s}, t.k[s], `${s}${place ? ', ' + place.name : ''}`, pct(rate(s)))}</strong></li>`).join('');
+  const ladder = steps.map(s => { const row = `<span class="in-step">${esc(s)}<small>${esc(STEP_NOTES[s] || '')}</small></span>
+    <span class="in-meter" aria-hidden="true"><i class="m1" style="width:${(rate(s) / scale * 100).toFixed(1)}%"></i></span><strong>${pct(rate(s))}</strong>`;
+    return `<li>${t.k[s] ? tipLink({...filter, step: s}, `${s}${place ? ', ' + place.name : ''}: ${ofTotal(t.k[s], t.n)}`, row) : `<div>${row}</div>`}</li>`; }).join('');
   return subTitle(title, select('where', 'Country', [['', 'All countries'], ...countries.map(c => [c.name, c.name])], place?.name || '')) + `<div id="lens-steps">
     ${answer(`<strong>${esc(most)}</strong> is reported most (${pct(rate(most))}) and <strong>${esc(lower(least))}</strong> least (${pct(rate(least))}). ${pct(share(t.none, t.n))} of records report no step at all.`)}
     <div class="in-simple"><ol class="in-ladder" aria-label="Share of records reporting each enforcement step">${ladder}</ol></div>
@@ -668,10 +682,19 @@ export function insightsPage(view,state,stages,domains,downloadMix,mount={}) {
     <section aria-label="${tabs[i][1]}" class="in-sheet"></section>
     <footer class="in-foot"><p>Counts refer to archive records. Several sources can cover the same event.</p>${next?`<a href="${tabLink(next[0])}">Next · ${next[1]} →</a>`:`<a href="${tabLink(tabs[0][0])}">${tabs[0][1]} →</a>`}</footer>
   </section>`;
-  const root=view.querySelector('.insights'), sheet=root.querySelector('.in-sheet');
+  const root=view.querySelector('.insights');
+  const tip = document.createElement('div'); tip.className='in-tip'; tip.hidden=true; tip.setAttribute('aria-hidden','true'); root.append(tip);
+  const showTip = e => { const el = e.target.closest?.('[data-tip]'); tip.hidden = !el; if (!el) return;
+    tip.textContent = el.dataset.tip;
+    const at = (el.querySelector('.in-meter i') || el).getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, at.left + at.width/2 - w/2)) + 'px';
+    tip.style.top = (at.top - h - 8 > 80 ? at.top - h - 8 : at.bottom + 8) + 'px'; };
+  for (const type of ['pointerover','focusin']) root.addEventListener(type, showTip);
+  for (const type of ['pointerleave','focusout']) root.addEventListener(type, () => { tip.hidden = true; });
+  const sheet=root.querySelector('.in-sheet');
   // Folded tables stay open when a filter redraws the section, and an address that names one opens it.
   const unfold = ids => { for (const id of ids) sheet.querySelector(`details[id="${id}"]`)?.setAttribute('open',''); };
-  const redraw=()=>{ const open=[...sheet.querySelectorAll('details[id][open]')].map(d=>d.id); sheet.innerHTML=draw(ctx,q); unfold(open); };
+  const redraw=()=>{ const open=[...sheet.querySelectorAll('details[id][open]')].map(d=>d.id); sheet.innerHTML=draw(ctx,q); unfold(open); tip.hidden=true; };
   if (mount[tab]) { mount[tab](sheet); return; }
   redraw();
   unfold([moved?.[1], q.lens && 'lens-regions']);
@@ -694,15 +717,16 @@ export function insightsPage(view,state,stages,domains,downloadMix,mount={}) {
     if(key==='units'||key==='measure'||key==='series')delete q.all;
     if(value) q[key]=value; else delete q[key];
     const control = previous.tagName==='SELECT'? '[data-param="'+key+'"]' : '[data-set="'+key+'"]';
+    const nth = [...sheet.querySelectorAll(control)].indexOf(previous);
     const offset = previous.getBoundingClientRect().top;
     const oldY=window.scrollY;
     history.replaceState(null,'',href('/insights/'+tab,q));
     redraw();
     const options=[...sheet.querySelectorAll(control)];
-    const active=options.find(el=>el.getAttribute('aria-pressed')==='true')||options.find(el=>el.dataset.value===value)||options[0];
+    const active=options.find(el=>el.getAttribute('aria-pressed')==='true')||options.find(el=>el.dataset.value===value)||options[previous.tagName==='SELECT'?nth:0]||options[0];
     if(active){
       active.focus({preventScroll:true});
-      if(key==='all' && !value && oldY>200)window.scrollBy(0,active.getBoundingClientRect().top-offset);
+      if((key==='all' && !value && oldY>200) || key==='region' || key==='sort')window.scrollBy(0,active.getBoundingClientRect().top-offset);
     }
   }
   root.addEventListener('change',e=>{if(e.target.dataset.param)update(e.target.dataset.param,e.target.value,e.target);});
