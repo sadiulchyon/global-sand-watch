@@ -501,21 +501,21 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   }
   // Time layer: the drawn map is restated in place for the records dated up to a year, so playing through the years
   // costs no redraw. Countries take the shade of their count so far; a dot shows from the first year a record names its
-  // place, in the bright colour in a year that names it and the plain one otherwise; rings, diamonds and river lines
+  // place and grows with its count; rings, diamonds and river lines
   // follow their counts. The first step also holds every earlier year. Leaving the layer is a redraw by the caller.
   // Played (owner, 22 December 2026): a place pops in at its record's date within the year, spread over `span`
-  // milliseconds, a place named again beats once, and a place whose year has passed cools to the plain colour;
-  // `intro` pops every place of the year, for the first step. Nothing fades or blurs: the motion is size and colour.
+  // milliseconds, and a place named again grows with one beat; `intro` pops every place of the year, for the first
+  // step. Nothing fades or blurs, and no colour marks the year: the motion is size only.
   // The dots of the layer are painted on a canvas over the map, since thousands of SVG circles changing every frame
   // are too slow; the circles stay in the SVG, unpainted, for the pointer, the keyboard and screen readers.
   const dotEls = new Map(sized.map(entry => [entry[0].dataset.id, entry]));
   const within = r => { const d = r.date || ''; return Math.min(.999, Math.max(0, ((+d.slice(5, 7) || 1) - 1) / 12 + ((+d.slice(8, 10) || 1) - 1) / 372)); };
-  const POP = 440, BEAT = 360, COOL = 520, PEAK = .38, NOW_SIZE = 1.4;
-  const states = new Map(dots.map(d => [d.site.k, {x: d.x, y: d.y, r: 0, kind: 0, shown: false, now: false, was: false, pop: 0, start: 0, cool: 0, sel: false}]));
+  const POP = 440, BEAT = 380, PEAK = .38;
+  // In the layer a dot's size carries the count more plainly than on the usual map, so a place can be seen to grow.
+  const timeSize = (n, width) => Math.min(3.8, 1.3 + .32 * Math.log2(WORLD.width / width)) * Math.min(3.2, 1 + .36 * Math.log2(n));
+  const states = new Map(dots.map(d => [d.site.k, {x: d.x, y: d.y, r: 0, r0: 0, kind: 0, shown: false, now: false, pop: 0, start: 0, sel: false}]));
   const order = [...states.values()];
   const lands = [...svg.querySelectorAll('.lands path')].map(el => ({el, name: el.dataset.id, n: +el.dataset.n, lv: level(+el.dataset.n)}));
-  const rgb = text => { const h = text.trim().replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) || 0); };
-  const mix = (a, b, t) => `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * t)).join(' ')})`;
   const ease = t => 1 - (1 - t) ** 3;
   let canvas = null, ctx = null, ink = null, hot = '', frameId = 0;
   const paint = t => {
@@ -524,33 +524,31 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
     ctx.clearRect(0, 0, W, H);
     const s = Math.max(cur[2] / W, cur[3] / H), ox = W / 2 - (cur[0] + cur[2] / 2) / s, oy = H / 2 - (cur[1] + cur[3] / 2) / s;
+    const thin = Math.min(1, Math.max(.62, W / 760));   // smaller dots on a phone's narrow map
     let busy = false, top = null;
-    const disc = (x, y, r, fill, line, width) => { ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = width; ctx.strokeStyle = line; ctx.stroke(); };
+    const disc = (x, y, r, fill, line, width) => { ctx.beginPath(); ctx.arc(x, y, r * thin, 0, 6.2832); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = width; ctx.strokeStyle = line; ctx.stroke(); };
+    // Two colours only (owner, 22 December 2026): press and official places, and research study sites; a place named by
+    // both keeps the press colour with a research ring. Time shows as motion and size: a place pops in when first named
+    // and grows, with one beat, when named again.
     for (const late of [false, true]) for (const d of order) {
       if (!d.shown || d.now !== late) continue;
       const x = d.x / s + ox, y = d.y / s + oy;
-      if (x < -12 || y < -12 || x > W + 12 || y > H + 12) continue;
+      if (x < -16 || y < -16 || x > W + 16 || y > H + 16) continue;
       if (d.sel || d.id === hot) { top = [d, x, y]; if (!d.sel) continue; }
-      const old = ink.old[d.kind ? 1 : 0], bright = ink.now[d.kind === 1 ? 1 : 0];
-      const edge = d.kind === 2 ? ink.ring : null;
-      let k = 1, fill = ink.css.old[d.kind === 1 ? 1 : 0], line = edge || ink.css.sea, width = edge ? 1.4 : .6;
-      if (d.now) {
-        const u = d.pop ? (t - d.start) / (d.pop === 1 ? POP : BEAT) : 1;
-        if (u < 1) busy = true;
-        if (u < 0) { if (d.pop === 1) continue; if (d.was) { k = NOW_SIZE; fill = ink.css.now[d.kind === 1 ? 1 : 0]; line = edge || ink.css.dark; width = edge ? 1.4 : .7; } }
-        else {
-          const peak = d.pop === 1 ? 2.6 : 1.9, from = d.pop === 1 ? 0 : d.was ? NOW_SIZE : 1;
-          k = u >= 1 ? NOW_SIZE : u < PEAK ? from + (peak - from) * ease(u / PEAK) : peak + (NOW_SIZE - peak) * ease((u - PEAK) / (1 - PEAK));
-          fill = u >= 1 ? ink.css.now[d.kind === 1 ? 1 : 0] : u < PEAK ? ink.css.flash : mix(ink.flash, bright, Math.min(1, (u - PEAK) / .3));
-          line = edge || ink.css.dark; width = edge ? 1.4 : .7;
+      let r = d.r;
+      if (d.pop) {
+        const u = (t - d.start) / (d.pop === 1 ? POP : BEAT);
+        if (u < 1) busy = true; else d.pop = 0;
+        if (u < 0) { if (d.pop === 1) continue; r = d.r0; }
+        else if (u < 1) {
+          const peak = d.pop === 1 ? 2.4 : 1.7, from = d.pop === 1 ? 0 : 1;
+          const k = u < PEAK ? from + (peak - from) * ease(u / PEAK) : peak + (1 - peak) * ease((u - PEAK) / (1 - PEAK));
+          r = (d.pop === 1 ? d.r : d.r0 + (d.r - d.r0) * Math.min(1, u / PEAK)) * k;
         }
-      } else if (d.cool) {
-        const v = (t - d.cool) / COOL;
-        if (v < 1) { busy = true; k = NOW_SIZE + (1 - NOW_SIZE) * ease(Math.max(0, v)); fill = mix(bright, old, Math.max(0, v)); } else d.cool = 0;
       }
-      disc(x, y, d.r * k, fill, line, width);
+      disc(x, y, r, ink.fill[d.kind === 1 ? 1 : 0], d.kind === 2 ? ink.fill[1] : ink.sea, d.kind === 2 ? 1.4 : .6);
     }
-    if (top) disc(top[1], top[2], top[0].r * (top[0].sel ? 1 : 1.5) + 1, '#fff', '#000', 1.8);   // the place under the pointer, or the selected one
+    if (top) disc(top[1], top[2], top[0].r * (top[0].sel ? 1 : 1.3) + 1, '#fff', '#000', 1.8);   // the place under the pointer, or the selected one
     return busy;
   };
   const frame = t => { frameId = 0; if (canvas?.isConnected && paint(t)) frameId = requestAnimationFrame(frame); };
@@ -604,9 +602,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     }
     // Colours come from the stylesheet (time-layer.css), so the Illegal and Deaths switches recolour the dots there.
     const style = getComputedStyle(svg), read = name => style.getPropertyValue(name).trim() || '#888888';
-    const names = {old: ['--t-old', '--t-old-study'], now: ['--t-now', '--t-now-study']};
-    ink = {css: {old: names.old.map(read), now: names.now.map(read), flash: read('--t-flash'), sea: read('--t-sea'), dark: '#161003'}, ring: read('--t-old-study')};
-    Object.assign(ink, {old: ink.css.old.map(rgb), now: ink.css.now.map(rgb), flash: rgb(ink.css.flash)});
+    ink = {fill: [read('--t-press'), read('--t-study')], sea: read('--t-sea')};
     if (index?.first !== first) index = indexTime(first);
     const at = Math.min(year, index.last), all = index.all.get(at) || tally([]), tt = country ? index.sub.get(at) || tally([]) : all;
     // Only what changed is written back: a step that touched every element would make the browser restyle them all.
@@ -624,7 +620,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
     const t = performance.now();
     let shownPlaces = 0, named = 0;
     for (const [id, entry] of dotEls) {
-      const el = entry[0], d = states.get(id), hidden = !d.shown || entering;
+      const el = entry[0], d = states.get(id), hidden = !d.shown || entering, before = d.r;
       let n = 0, studies = 0, on = false, when = 0;
       for (const [y, count, research, date] of index.sites.get(id) || []) {
         if (y > year) break;
@@ -633,19 +629,18 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
       }
       if (entering) { d.id = id; d.sel = el.classList.contains('sel'); d.n = -1; }
       if (entering || d.shown !== n > 0) el.classList.toggle('later', !n);
-      d.shown = n > 0; d.was = d.now && !hidden;
-      if (!n) { d.now = false; d.cool = 0; continue; }
+      d.shown = n > 0;
+      if (!n) { d.now = false; d.pop = 0; continue; }
       shownPlaces++; if (on) named++;
       d.pop = !animate || !on ? 0 : hidden || intro ? 1 : 2;
       d.start = d.pop ? t + when * span : 0;
-      d.cool = animate && d.was && !on ? t : 0;
-      d.now = on;
+      d.now = on; d.r0 = hidden ? 0 : before;
       if (n === d.n && studies === d.studies) continue;
       d.n = n; d.studies = studies;
       d.kind = studies === n ? 1 : studies ? 2 : 0;
       el.classList.toggle('study', d.kind === 1); el.classList.toggle('mixed', d.kind === 2);
       el.dataset.n = n; el.dataset.r = studies;
-      d.r = d.sel ? 5 : dotSize(n, vb[2]);
+      d.r = d.sel ? 5 : timeSize(n, vb[2]);
       if (!d.sel) { entry[1] = pixel * d.r; el.setAttribute('r', (entry[1] * shownK).toFixed(4)); }
     }
     repaint();

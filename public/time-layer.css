@@ -1,6 +1,6 @@
 /* Records over time, on stage (owner, 22 December 2026). While a year is shown the archive map takes the full width
    (the feed steps aside), turns dark so the dots stand out, carries the year and the running counts, and has the year
-   bars docked under it. Places pop in by size and colour only: nothing fades or blurs. Colours are set here once for
+   bars docked under it. Places pop in and grow by size only: nothing fades or blurs. Colours are set here once for
    both map colour sets (Teal, Sand); atlas.css keeps the idle year bar. To roll back, remove this file's link in
    index.html and restore the `.cmap.timed` rules in atlas.css. */
 .atlas { scroll-margin-top: 92px; }
@@ -17,7 +17,7 @@
 .atlas[data-time=on] {
   --t-sea: #0b181c; --t-land: #1a2a2e; --t-ink: #f1f7f5; --t-dim: #a7bcb9;
   --t-l1: #203c3d; --t-l2: #25504d; --t-l3: #2a645e; --t-l4: #2f786f; --t-l5: #378f83;
-  --t-now: #ffd83a; --t-old: #f0601a; --t-now-study: #9be9ff; --t-old-study: #2f80f5; --t-flash: #ffffff;
+  --t-press: #ff8a1f; --t-study: #4da6ff; --t-accent: #f6f1e7;
   --t-dock: #0f2024; --t-bar: #62cdbb;
 }
 html[data-map-palette=sand] .atlas[data-time=on] {
@@ -39,7 +39,7 @@ html[data-map-palette=sand] .atlas[data-time=on] {
 .cmap.timed .lands path.l3 { fill: var(--t-l3); }
 .cmap.timed .lands path.l4 { fill: var(--t-l4); }
 .cmap.timed .lands path.l5 { fill: var(--t-l5); }
-.cmap.timed .lands path.has:is(:hover,:focus-visible,.linked) { stroke: var(--t-now); stroke-width: 2px; }
+.cmap.timed .lands path.has:is(:hover,:focus-visible,.linked) { stroke: var(--t-accent); stroke-width: 2px; }
 .cmap.timed .lands [data-focus=true] { stroke: #9fd8cf; stroke-width: 1.4px; }
 .cmap.timed.local-map .lands path { fill: var(--t-land); }
 .cmap.timed.local-map .lands path[data-focus=true] { fill: var(--t-l1); }
@@ -53,15 +53,15 @@ html[data-map-palette=sand] .atlas[data-time=on] {
 .cmap.timed .noplace .hit { fill: var(--t-sea); fill-opacity: .82; stroke: none; }
 .cmap.timed .noplace .ring, .cmap.timed .noplace.study .ring { stroke: #e9dcf7; }
 .cmap.timed .noplace text, .cmap.timed .noplace.study text { fill: #f3ebfa; }
-.cmap.timed .noplace:is(:hover,:focus-visible,.sel) .ring { stroke: var(--t-now); }
+.cmap.timed .noplace:is(:hover,:focus-visible,.sel) .ring { stroke: var(--t-accent); }
 
-/* Places are painted on a canvas by map.js (`paint`): the plain colour for earlier years, the bright one for the year
-   shown, a little larger. A place named for the first time pops in, one named again beats once, and both cool to
-   the plain colour when their year has passed. The SVG circles stay, unpainted, for the pointer and the keyboard. */
+/* Places are painted on a canvas by map.js (`paint`) in two colours only (owner, 22 December 2026): press and official
+   places and research study sites. A place pops in when first named and grows when named again; no colour marks
+   the year. The SVG circles stay, unpainted, for the pointer and the keyboard. */
 .cmap.timed .site, .cmap.timed .sites .site:is(:hover,:focus-visible,.sel) { fill: transparent; fill-opacity: 0; stroke: none; opacity: 1; filter: none; }
 .the-map .time-dots { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.cmap.timed.illicit { --t-old: #e3203f; --t-old-study: #e3203f; --t-now: #ffc9d1; --t-now-study: #ffc9d1; }
-.cmap.timed.harm { --t-old: #8f8b84; --t-old-study: #8f8b84; --t-now: #ffffff; --t-now-study: #ffffff; }
+.cmap.timed.illicit { --t-press: #ff3b5c; --t-study: #ff3b5c; }
+.cmap.timed.harm { --t-press: #ece8e0; --t-study: #ece8e0; }
 
 /* The year and running counts, written on the map. */
 .time-read {
@@ -74,14 +74,13 @@ html[data-map-palette=sand] .atlas[data-time=on] {
 .time-read p { margin: 0; }
 .tr-line { font: 400 15px/1.3 var(--sans); color: #d3e2de; }
 .tr-total { font: 600 21px/1.2 var(--display); color: #fff; }
-.tr-new { margin-left: 10px; font-weight: 600; color: var(--t-now); }
+.tr-new { margin-left: 10px; font-weight: 600; color: #fff; }
 .tr-key { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 4px; font: 400 12px/1.4 var(--sans); color: var(--t-dim); }
 .tr-key span { display: inline-flex; align-items: center; gap: 6px; }
-.tr-key i { width: 9px; height: 9px; border-radius: 50%; background: var(--t-old); }
-.tr-key .k-now { background: var(--t-now); }
-.time-read[data-dots=study] { --t-old: var(--t-old-study); --t-now: var(--t-now-study); }
-.time-read[data-dots=illicit] { --t-old: #e3203f; --t-now: #ffc9d1; }
-.time-read[data-dots=harm] { --t-old: #8f8b84; --t-now: #ffffff; }
+.tr-key i { width: 9px; height: 9px; border-radius: 50%; background: var(--t-press); }
+.tr-key .k-study { background: var(--t-study); }
+.tr-key .k-illicit { background: #ff3b5c; }
+.tr-key .k-harm { background: #ece8e0; }
 /* Zoomed in, the map runs under the readout: a plain dark plate keeps it legible, and the year is smaller. */
 .map-stage:has(.the-map[data-detail=true]) .time-read { left: 12px; bottom: 12px; padding: 10px 14px 9px; border-radius: 10px; background: color-mix(in srgb, var(--t-sea) 88%, transparent); }
 .map-stage:has(.the-map[data-detail=true]) .tr-year { font-size: clamp(40px, 5.2vw, 68px); }
@@ -89,7 +88,7 @@ html[data-map-palette=sand] .atlas[data-time=on] {
 
 /* The year bars, docked under the map. */
 .atlas[data-time=on] .timeline {
-  --cyan: var(--t-bar); --sand: var(--t-now); --paper: var(--t-sea); --text: #f1f7f5; --muted: var(--t-dim); --line: #ffffff1f; --line-2: #ffffff3d; --panel-2: #ffffff1f;
+  --cyan: var(--t-bar); --sand: var(--t-accent); --paper: var(--t-sea); --text: #f1f7f5; --muted: var(--t-dim); --line: #ffffff1f; --line-2: #ffffff3d; --panel-2: #ffffff1f;
   grid-template-columns: auto minmax(0, 1fr) auto auto; padding: 12px 18px 9px; background: var(--t-dock); border-top: 1px solid #ffffff17;
 }
 .atlas[data-time=on] .tl-read { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -97,15 +96,15 @@ html[data-map-palette=sand] .atlas[data-time=on] {
 .atlas[data-time=on] .tl-bars i { transition: none; opacity: 1; }
 .atlas[data-time=on] .tl-bars i.on { background: var(--t-bar); }
 .atlas[data-time=on] .tl-bars i.off { background: #ffffff; opacity: .16; }
-.atlas[data-time=on] .tl-bars i.cur { background: var(--t-now); }
-.atlas[data-time=on] .tl-play { width: 42px; height: 42px; background: var(--t-now); border-color: var(--t-now); color: #1a1203; }
+.atlas[data-time=on] .tl-bars i.cur { background: var(--t-accent); }
+.atlas[data-time=on] .tl-play { width: 42px; height: 42px; background: var(--t-accent); border-color: var(--t-accent); color: #1a1203; }
 .atlas[data-time=on] .tl-play:hover, .atlas[data-time=on] .timeline[data-playing=true] .tl-play { background: #fff; border-color: #fff; color: #0b181c; }
 .atlas[data-time=on] .tl-play svg { width: 16px; height: 16px; }
 .tl-speed, .atlas[data-time=on] .tl-all { min-height: 32px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 8px; font: 500 13px var(--sans); color: var(--text); background: none; white-space: nowrap; cursor: pointer; }
 .tl-speed { min-width: 46px; font-variant-numeric: tabular-nums; }
 .tl-speed:hover, .atlas[data-time=on] .tl-all:hover { background: var(--panel-2); color: #fff; }
 .atlas[data-time=on] .timeline[data-ended=true] .tl-all { background: #f1f7f5; border-color: #f1f7f5; color: #0b181c; }
-.atlas[data-time=on] .tl-track:has(.tl-range:focus-visible) .tl-bars { outline-color: var(--t-now); }
+.atlas[data-time=on] .tl-track:has(.tl-range:focus-visible) .tl-bars { outline-color: var(--t-accent); }
 .atlas[data-time=on] .legend { background: var(--t-dock); border-top-color: #ffffff17; color: var(--t-dim); }
 .atlas[data-time=on] .legend b, .atlas[data-time=on] .legend.local-key b { color: #f1f7f5; }
 .atlas[data-time=on] .legend i { border-color: #ffffff26; }
