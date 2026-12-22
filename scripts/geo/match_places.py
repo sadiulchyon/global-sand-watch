@@ -49,7 +49,15 @@ ISO3 = {
  'Uruguay':'URY','Uzbekistan':'UZB','Vanuatu':'VUT','Viet Nam':'VNM','Zambia':'ZMB','Zimbabwe':'ZWE',
  'Austria':'AUT','Comoros':'COM','Czechia':'CZE','Denmark':'DNK','eSwatini':'SWZ','Ireland':'IRL','Latvia':'LVA',
  'Lithuania':'LTU','Moldova':'MDA','São Tomé and Príncipe':'STP','Slovakia':'SVK','Slovenia':'SVN','Sweden':'SWE',
- 'Switzerland':'CHE'}
+ 'Switzerland':'CHE',
+ # 22 December 2026
+ 'Antigua and Barbuda':'ATG','The Bahamas':'BHS','Bahamas':'BHS','Belarus':'BLR','Brunei':'BRN','Cyprus':'CYP','Egypt':'EGY','Equatorial Guinea':'GNQ',
+ 'Eritrea':'ERI','Estonia':'EST','Finland':'FIN','Greenland':'GRL','Guinea-Bissau':'GNB','Iceland':'ISL','Israel':'ISR','Jordan':'JOR',
+ 'Libya':'LBY','Luxembourg':'LUX','Malta':'MLT','Marshall Islands':'MHL','Micronesia':'FSM','Nauru':'NRU','Nicaragua':'NIC','Norway':'NOR',
+ 'Palau':'PLW','Palestine':'PSE','Papua New Guinea':'PNG','Solomon Islands':'SLB','Somalia':'SOM','Sudan':'SDN','Syria':'SYR','Tonga':'TON',
+ 'Tunisia':'TUN','Turkmenistan':'TKM','Venezuela':'VEN','Yemen':'YEM','French Polynesia':'PYF','New Caledonia':'NCL','Cook Islands':'COK',
+ 'Niue':'NIU','Wallis and Futuna':'WLF','Montserrat':'MSR','Cayman Islands':'CYM','British Virgin Islands':'VGB','Anguilla':'AIA',
+ 'Turks and Caicos Islands':'TCA'}
 
 ADMIN_WORDS = r"""village|villages|union|unions|upazila|upazilas|district|districts|division|divisions|province|provinces|
  commune|communes|ward|wards|county|counties|sub-county|subcounty|sub county|sub-counties|constituency|tehsil|tehsils|taluka|taluk|
@@ -66,9 +74,9 @@ SKIP_RE = re.compile(r'\b(national|nationwide|countrywide|various|several|unspec
 # Unit names in these geoBoundaries layers do not match their shapes (checked against Natural Earth towns), so they are not used.
 BAD_LAYERS = {('BFA', 'ADM3'), ('COG', 'ADM2'), ('NAM', 'ADM2'), ('MDG', 'ADM4'),
               # letters with diacritics lost in the source ("Kri63nky", "Doln  Srnie"), checked 9 December 2026
-              ('CZE', 'ADM3'), ('CZE', 'ADM4'), ('SVK', 'ADM2'), ('SVK', 'ADM3'), ('SVK', 'ADM4')}
+              ('CZE', 'ADM3'), ('CZE', 'ADM4'), ('SVK', 'ADM3'), ('SVK', 'ADM4')}
 # Countries whose first-level units are small enough to stand for a place (provinces of the Mekong countries).
-ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA', 'CZE'}
+ADM1_OK = {'VNM', 'KHM', 'LAO', 'THA', 'RWA', 'BDI', 'SLV', 'LKA', 'CZE', 'NRU', 'PLW', 'TON'}
 # "Olomouc region" means the region (kraj), which the place lists name differently from its capital city's district.
 REGION_ALIASES = {'CZE': {'usti nad labem': 'ustecky kraj', 'hradec kralove': 'kralovehradecky kraj', 'pardubice': 'pardubicky kraj',
     'liberec': 'liberecky kraj', 'olomouc': 'olomoucky kraj', 'zlin': 'zlinsky kraj', 'south moravia': 'jihomoravsky kraj',
@@ -76,10 +84,12 @@ REGION_ALIASES = {'CZE': {'usti nad labem': 'ustecky kraj', 'hradec kralove': 'k
     'plzen': 'plzensky kraj', 'pilsen': 'plzensky kraj', 'south bohemia': 'jihocesky kraj', 'south bohemian': 'jihocesky kraj',
     'vysocina': 'kraj vysocina', 'moravian-silesian': 'moravskoslezsky kraj', 'ostrava': 'moravskoslezsky kraj', 'karlovy vary': 'karlovarsky kraj'}}
 FAR_KM, HOMONYM_KM = 60, 40
+# Small island territories: a village name needs no district beside it.
+SMALL_ISLANDS = {'PYF', 'COK', 'NIU', 'WLF', 'MSR', 'CYM', 'VGB', 'AIA', 'TCA', 'NRU', 'PLW', 'KIR', 'TUV', 'TON'}
 # Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
-REVIEWED_WRONG = {'india:IND-4287', 'india:IND-4223', 'india:IND-2491', 'china:CHN-1254', 'brazil:BRA-225', 'dominican-republic:DOM-007', 'viet-nam:VNM-162', 'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
+REVIEWED_WRONG = {'estonia:EST-003', 'india:IND-4287', 'india:IND-4223', 'india:IND-2491', 'china:CHN-1254', 'brazil:BRA-225', 'dominican-republic:DOM-007', 'viet-nam:VNM-162', 'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
                   'bangladesh:BSW-bdb198762c8e0ec6', 'mekong:MSW-190', 'liberia:LBR-014',
                   # run 4 (8 December 2026): several places or a river name read as one place
                   'bangladesh:BSW-8299ef20a8cc5fa3', 'guinea:GIN-023', 'dominican-republic:DOM-016', 'mekong:MSW-1809',
@@ -88,6 +98,8 @@ REVIEWED_WRONG = {'india:IND-4287', 'india:IND-4223', 'india:IND-2491', 'china:C
                   'mekong:MSW-566', 'indonesia:IDN-041'}
 # Current or common names that the place lists hold under an older spelling (checked against the lists, 8 December 2026).
 ALIASES = {
+ 'BLR': {'mozyr': 'mazyr'}, 'SAU': {'al-makhwah': 'al mukhwah', 'makhwah': 'al mukhwah', 'muzahimiyah': 'al muzahimiyah'},
+ 'PYF': {'paopao': 'pao pao'},
  'BGD': {'bogura': 'bogra', 'moulvibazar': 'maulvibazar', 'chattogram': 'chittagong', 'cumilla': 'comilla', 'jashore': 'jessore',
          'barishal': 'barisal', 'chapainawabganj': 'nawabganj', 'chapai nawabganj': 'nawabganj'},
  'IND': {'trichy': 'tiruchirappalli', 'narmadapuram': 'hoshangabad', 'keonjhar': 'kendujhar', 'burdwan': 'barddhaman',
@@ -357,7 +369,7 @@ def place(location, C, iso):
         pool = scoped or cands
         if not pool: continue
         if any(km(pool[0][1:3], c[1:3]) > HOMONYM_KM for c in pool): pending.append((p, pool)); continue
-        if not scopes and all(c[0] in ('ADM4', 'ADM5') for c in pool): continue   # a village name with no district named: too risky
+        if not scopes and iso not in SMALL_ISLANDS and all(c[0] in ('ADM4', 'ADM5') for c in pool): continue   # a village name with no district named: too risky
         found.append((p, max(pool, key=lambda c: RANK[c[0]])))
     # Same name in several places: keep the one that lies near another place the text names.
     for p, pool in pending:
