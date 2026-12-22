@@ -313,7 +313,7 @@ for (const w of registry.watches.filter(w => w.hosted && existsSync(path.join(ro
 const html = read('public/index.html');
 const page = html + read('public/app.js') + read('public/insights.js');
 for (const id of ['lit-regions', 'lens-regions', 'lens-unep', 'lens-benefits', 'lens-enforcement', 'lens-rivers', 'lens-volumes', 'lens-gaps', 'export-ris', 'toast', 'detail']) ok(page.includes(`id="${id}"`), `page has #${id}`);
-for (const ref of ['styles.css', 'atlas.css', 'insights.css', 'policies.css', 'app.js', 'assets/mark.svg']) ok(html.includes(ref) && existsSync(path.join(root, 'public', ref)), `asset ${ref}`);
+for (const ref of ['styles.css', 'atlas.css', 'time-layer.css', 'insights.css', 'policies.css', 'app.js', 'assets/mark.svg']) ok(html.includes(ref) && existsSync(path.join(root, 'public', ref)), `asset ${ref}`);
 for (const mod of ['core.js', 'map.js', 'util.js', 'insights.js', 'benefit-map.js', 'analysis.js', 'policies.js', 'policy-data.js', 'policy-summary.js', 'papers.js']) ok(existsSync(path.join(root, 'public', mod)), `module ${mod}`);
 ok(existsSync(path.join(root, 'public/world-shapes.js')), 'world shapes built');
 

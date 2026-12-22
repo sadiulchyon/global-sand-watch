@@ -191,12 +191,8 @@ body:has(.archive) .foot-mark { background-image: linear-gradient(180deg, #31534
 .tl-all { min-height: 30px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 8px; font-size: 13px; color: var(--muted); white-space: nowrap; }
 .tl-all:hover { background: var(--panel-2); color: var(--text); }
 .tl-all[hidden] { display: none; }
+/* The map's look while a year is shown is in time-layer.css. */
 .cmap.timed .later { display: none; }
-.cmap.timed .lands path { transition: fill .45s; }
-.cmap.timed .site { transition: opacity .4s; }
-.cmap.timed .site:not(.now, .sel, :hover) { opacity: .3; }
-.cmap.timed .site.fresh { transform-box: fill-box; transform-origin: center; animation: site-in .55s cubic-bezier(.2, .7, .3, 1) both; }
-@keyframes site-in { from { transform: scale(3.4); opacity: 0; } 60% { opacity: 1; } }
 @media (max-width: 700px) {
   .timeline { grid-template-columns: auto minmax(0, 1fr) auto; padding-inline: 12px; }
   .tl-track { grid-column: 1 / -1; grid-row: 2; }
