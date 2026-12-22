@@ -1,8 +1,7 @@
 name: Collect hosted regions
 
 on:
-  schedule:
-    - cron: '20 16 * * *' # 16:20 UTC, before the 17:30 UTC sync-and-deploy
+  # No schedule since 22 December 2026: the API keys were never set, and the nightly run (tools/press/nightly.md) covers these countries.
   workflow_dispatch:
     inputs:
       region:
@@ -30,7 +29,7 @@ jobs:
     strategy:
       max-parallel: 1
       matrix:
-        region: ${{ fromJSON(github.event_name == 'workflow_dispatch' && format('["{0}"]', inputs.region) || '["kenya","rwanda"]') }}
+        region: ${{ fromJSON(format('["{0}"]', inputs.region)) }}
     steps:
       - uses: actions/checkout@v4
         with:

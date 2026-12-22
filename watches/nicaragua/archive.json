@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "nicaragua",
  "records": [
   {
@@ -195,6 +195,55 @@
     "En enero de 2026, el golpe finalmente alcanzó a Luna."
    ],
    "siteType": "inland pit"
+  },
+  {
+   "id": "NIC-005",
+   "title": "Llueven denuncias por saqueo de arena en la costa del Lago Cocibolca, sector de INTURISMO",
+   "titleEn": "Complaints pour in over sand taken from the shore of Lake Cocibolca, tourist centre sector",
+   "publisher": "La Verdad Nica",
+   "authors": "Augusto Cermeño",
+   "category": "News",
+   "date": "2011-06-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2011-06-13T15:26:36+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Nicaragua"
+   ],
+   "basins": [
+    "ni-rivers"
+   ],
+   "counties": [
+    "Granada"
+   ],
+   "location": "Tourist centre shore of Lake Cocibolca, Granada",
+   "rivers": [
+    "Lake Nicaragua"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "lakeshore sand removal",
+    "state port company",
+    "permits",
+    "shore erosion",
+    "industrial use"
+   ],
+   "summary": "Residents of Granada complained that sand was being taken from the shore of Lake Cocibolca at the tourist centre by trucks of the state port company, for 15 days in a row. The reporter saw gullies forming on the shore, and a worker estimated up to 15 trips a day. The manager of Granada's lake port said the sand was stored at a shipyard to clean the hulls of the company's vessels, not for sale or building. He said the environment ministry and municipality had authorised it and that it helped clear excess sand from the shore, but that nothing had been paid to the municipality for this site. The mayor said he was unaware of it.",
+   "hasLocalSummary": false,
+   "limitations": "No volume is given, and the permit was not seen by the reporter. The publication date appears only in the page's metadata. English headline and summary are machine-assisted translations.",
+   "url": "https://laverdadnica.com/llueven-denuncias-por-saqueo-de-arena-en-la-costa-del-lago-cocibolca-sector-de-inturismo/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "por 15 días consecutivos sacaron la arena",
+    "echan hasta 15 viajes en el día"
+   ],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -240,6 +289,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-5",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-4",
    "date": "2026-12-15",

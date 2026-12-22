@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "watch": "chad",
  "records": [
   {
@@ -491,6 +491,53 @@
     "dans le quartier Hilé Bornon, en face du centre culturel Don Bosco, dans le 7ème arrondissement"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "TCD-011",
+   "title": "Tandjilé : les abords du fleuve Logone mis à profit par des jeunes",
+   "titleEn": "Young people in Laï earn a living on the Logone, with boatmen ferrying gravel across the river",
+   "publisher": "Tchadinfos",
+   "authors": "La rédaction",
+   "category": "News",
+   "date": "2024-01-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15/01/2024",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Chad"
+   ],
+   "basins": [
+    "td-rivers"
+   ],
+   "counties": [
+    "Tandjilé"
+   ],
+   "location": "Laï, Tandjilé, Chad",
+   "rivers": [
+    "Logone"
+   ],
+   "materials": [
+    "gravel"
+   ],
+   "topics": [
+    "livelihoods",
+    "gravel transport",
+    "youth employment",
+    "flood season"
+   ],
+   "summary": "Tchadinfos reports on young people who work along the Logone River in Laï, capital of Tandjilé province, making bricks, growing vegetables, and transporting and selling gravel. When the river is high, vehicles cannot cross its bed to fetch gravel, so boatmen carry it instead. A seller said that filling one tipper truck takes 30 pirogue trips and that the load sells for 80,000 CFA francs. Hippopotamuses are described as the main obstacle to moving the gravel. The article presents these informal activities as a way for families to get by where jobs are scarce.",
+   "hasLocalSummary": false,
+   "limitations": "The page does not say exactly where the gravel is dug, only that vehicles normally cross the riverbed to bring it. The price is one seller's figure. English headline and summary are machine-assisted translations.",
+   "url": "https://tchadinfos.com/2024/01/15/tandjile-les-abords-du-fleuve-logone-mis-a-profit-par-des-jeunes/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "il faut 30 tours de pirogue. On vend à 80 000 F CFA"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -536,6 +583,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-5",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

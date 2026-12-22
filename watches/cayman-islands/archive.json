@@ -1,0 +1,80 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-22",
+ "watch": "cayman-islands",
+ "records": [
+  {
+   "id": "CYM-001",
+   "title": "Three marina plans for Brac",
+   "titleEn": "Three marina plans for Brac",
+   "publisher": "Cayman News Service",
+   "authors": "CNS",
+   "category": "News",
+   "date": "2014-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24/02/2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cayman Islands"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Cayman Brac"
+   ],
+   "location": "Salt Water Pond, Cayman Brac, Cayman Islands",
+   "rivers": [
+    "Salt Water Pond"
+   ],
+   "materials": [
+    "Sand",
+    "Rock",
+    "Marl"
+   ],
+   "topics": [
+    "seabed excavation",
+    "marina development",
+    "coastal works licence",
+    "coral reef",
+    "sand reuse"
+   ],
+   "summary": "Cayman's Cabinet was considering coastal works licences for three proposed marinas on Cayman Brac. The Salt Water Pond proposal includes an application to remove 167,000 cubic yards of marl, rock and sand from the sea bed, with 80,000 cubic yards to be used on site and 87,000 cubic yards for a new road. It would cut a channel through the fringing reef. The National Trust criticised it as potentially having a profoundly negative effect on the diving industry, and the environment department said several marinas were unlikely to be economically viable, favouring a site on the north coast.",
+   "hasLocalSummary": false,
+   "limitations": "The excavation was a proposal awaiting a Cabinet decision, for a marina rather than to supply sand; the share of sand in the total is not given.",
+   "url": "https://archive.caymannewsservice.com/2014/02/24/three-marina-plans-for-brac/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Three marina plans for Brac",
+    "remove 167,000 cubic yards of marl, rock and sand from the sea bed",
+    "80,000 cubic yards to be used on site and 87,000 cubic yards"
+   ],
+   "siteType": "seabed"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Cayman News Service",
+   "url": "https://archive.caymannewsservice.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-22-1",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

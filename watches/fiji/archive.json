@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "watch": "fiji",
  "records": [
   {
@@ -1687,6 +1687,52 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "estuary"
+  },
+  {
+   "id": "FJI-037",
+   "title": "We've got consent: Standard Concrete",
+   "titleEn": "We've got consent: Standard Concrete",
+   "publisher": "Islands Business",
+   "authors": "['Samisoni Pareti']",
+   "category": "News",
+   "date": "2019-06-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 14, 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Fiji"
+   ],
+   "basins": [
+    "fj-rivers"
+   ],
+   "counties": [
+    "Central Division"
+   ],
+   "location": "Wailiko River near Dakuinuku village, Sawakasa, Tailevu, Fiji",
+   "rivers": [
+    "Wailiko River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Extraction licence",
+    "Landowner consent",
+    "Access road",
+    "Land dispute"
+   ],
+   "summary": "The owner of Standard Concrete told Islands Business it had a lease for an access road at Sawakasa, Tailevu, that a landowning unit says was built without its consent and damaged its land. The company's chief executive said the private road would serve its extraction operations and that work resumed after a new lease from the iTaukei Land Trust Board; police at Korovou had stopped the work earlier that week, then let it continue. The dispute centres on a licence to extract sand and gravel from the Wailiko River, inland from Dakuinuku village. The company said most landowners had approved both the road and the river mining.",
+   "hasLocalSummary": false,
+   "limitations": "Mainly the company's side; the landowners' complaint was reported the day before. A later contempt ruling in the same dispute is held separately.",
+   "url": "https://islandsbusiness.com/news-break/we-ve-got-consent-standard-concrete/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1779,9 +1825,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Islands Business",
+   "url": "https://islandsbusiness.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-9",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-8",
    "date": "2026-12-14",

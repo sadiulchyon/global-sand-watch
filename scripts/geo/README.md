@@ -12,6 +12,10 @@ It is built by `match_places.py` from two open place lists that are not kept in 
 - Natural Earth 1:10m populated places (public domain), as `populated_places.tsv.gz` with columns name, nameascii,
   namealt, adm0_a3, adm1name, latitude, longitude.
 
+For small island territories geoBoundaries lacks or holds only thinly (French Polynesia, New Caledonia, Cook Islands, Niue,
+Wallis and Futuna, Montserrat, the Cayman and British Virgin Islands, Anguilla, Turks and Caicos, Greenland, Kiribati and
+others), village names come from Overture Maps divisions (release 2026-11-18, OpenStreetMap data, ODbL; 22 December 2026).
+
 GeoNames and the Wikidata query service are closed to `Claude-User` by robots.txt and are not used.
 
 ```sh

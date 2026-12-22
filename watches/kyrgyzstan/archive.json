@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "kyrgyzstan",
  "records": [
   {
@@ -1426,6 +1426,102 @@
     "Ранее Economist.kg писал , что в июне 2026 года на реке Кок-Арт выявили незаконную добычу ПГС"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "KGZ-030",
+   "title": "На машине МЧС вывозили гравий с приграничной территории",
+   "titleEn": "Emergencies ministry truck used to haul gravel from border area",
+   "publisher": "Vecherniy Bishkek",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2013-10-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 07 октября 2013",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "kg-other"
+   ],
+   "counties": [
+    "Chuy"
+   ],
+   "location": "Chu River, Kyrgyz-Kazakh border, Chuy region",
+   "rivers": [
+    "Chu"
+   ],
+   "materials": [
+    "gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "border river",
+    "enforcement",
+    "fines"
+   ],
+   "summary": "Border guards detained two Kyrgyz citizens in the area of the Chuy border detachment for breaking the rules of the state border, Vecherniy Bishkek reported, citing the State Border Service. The service said the pair were taking gravel out of the Chu river and selling it to local residents. During the detention it emerged that the gravel was being hauled on an official KamAZ truck belonging to the Ministry of Emergency Situations. The detainees were fined 20 calculation units under the administrative code.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a border service statement; the volume of gravel is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vb.kg/doc/246453_na_mashine_mchs_vyvozili_graviy_s_prigranichnoy_territorii.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "задержаны два гражданина Кыргызской Республики",
+    "задержанные оштрафованы на 20 расчетных показателей"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "KGZ-031",
+   "title": "Предприниматель за пять лет незаконно добыл гравий на сумму 9 млн сомов",
+   "titleEn": "Entrepreneur illegally extracted 9 million soms' worth of gravel over five years",
+   "publisher": "Vecherniy Bishkek",
+   "authors": "Svetlana Moiseeva",
+   "category": "News",
+   "date": "2015-04-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13 апреля 2015",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Jalal-Abad"
+   ],
+   "location": "Kok-Art River, Suzak district, Jalal-Abad region",
+   "rivers": [
+    "Kok-Art"
+   ],
+   "materials": [
+    "gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "corruption",
+    "criminal case",
+    "licensing"
+   ],
+   "summary": "Kyrgyzstan's state security committee said it had found officials of the emergencies ministry exceeding their powers in allocating a site on the Kok-Art river in Suzak district for gravel extraction and processing. According to the committee, the ministry's regional department gave the site to a private entrepreneur, who, in collusion with ministry staff, extracted and processed gravel without permits, in breach of the subsoil and licensing laws. An audit put the value of the gravel illegally extracted and sold from 2010 to 2014 at 9 million 151 thousand 900 soms. A criminal case was opened on 8 April 2015 and the investigation was continuing.",
+   "hasLocalSummary": false,
+   "limitations": "The allegations come from the investigating agency; no court outcome is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://www.vb.kg/doc/309926_predprinimatel_za_piat_let_nezakonno_dobyl_graviy_na_symmy_9_mln_somov.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "с 2010 по 2014 год составила 9 млн 151 тыс. 900 сомов",
+    "8 апреля 2015 года следственным отделом УГКНБ по Джалал-Абадской области возбуждено уголовное дело"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -1538,9 +1634,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Vecherniy Bishkek",
+   "url": "https://www.vb.kg/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-13",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-12",
    "date": "2026-12-13",

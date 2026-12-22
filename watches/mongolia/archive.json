@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "mongolia",
  "records": [
   {
@@ -609,6 +609,54 @@
     "Туул голын энгийн хамгаалалтын бүсээс элс, хайрга олборлож буй аж ахуйн нэгжүүд хэдийгээр тусгай зөвшөөрөл авсан хэдий ч нөхөн сэргээлт хийхгүй байна"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MNG-013",
+   "title": "Б.Жагар: Туул голынхоо амийг таслуулчихгүй юмсан",
+   "titleEn": "B. Jagar: Let us not cut the life of our Tuul River",
+   "publisher": "Zindaa.mn",
+   "authors": "Not stated",
+   "category": "Opinion",
+   "date": "2022-09-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2022 оны 09 сарын 27",
+   "studyPeriod": "Not specified",
+   "language": "Mongolian",
+   "countries": [
+    "Mongolia"
+   ],
+   "basins": [
+    "mn-rivers"
+   ],
+   "counties": [
+    "Ulaanbaatar"
+   ],
+   "location": "Tuul River, Khan-Uul district, Ulaanbaatar",
+   "rivers": [
+    "Tuul River"
+   ],
+   "materials": [
+    "gravel"
+   ],
+   "topics": [
+    "river protection",
+    "gravel licences",
+    "illegal extraction",
+    "rehabilitation",
+    "interview"
+   ],
+   "summary": "In an interview, a Khan-Uul district councillor who founded an NGO to save the Tuul River names gravel extraction among the reasons its flow is being interrupted. He says there are more than 100 gravel and crushed-stone plants and that the underlying problem is the granting of permits for common minerals in the Tuul basin. According to him, some people steal gravel with no permit at all, while some holders of a single licence rent it out to several companies and do no rehabilitation. He argues that construction is banned in the river's protection zone while permits for gravel and gold extraction continue to be given. Most of the interview concerns building and willow clearance along the river.",
+   "hasLocalSummary": false,
+   "limitations": "One councillor's account; the claims are not checked in the interview, which the site credits to another newspaper. English headline and summary are machine-assisted translations.",
+   "url": "https://news.zindaa.mn/4cfl",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "100 гаруй хайрга, дайрганы үйлдвэр байна"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -671,9 +719,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Zindaa.mn",
+   "url": "https://news.zindaa.mn/",
+   "kind": "Opinion",
+   "languages": [
+    "Mongolian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-5",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-4",
    "date": "2026-12-13",

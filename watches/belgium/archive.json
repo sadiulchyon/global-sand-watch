@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "belgium",
  "records": [
   {
@@ -886,6 +886,59 @@
     "in de controlezones 1, 2, 3, 4 en 5"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "BEL-020",
+   "title": "Zandwinning op zee: hoe werkt dat in de praktijk?",
+   "titleEn": "Sand extraction at sea: how does it work in practice?",
+   "publisher": "FPS Economy, Belgium (FOD Economie)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-02-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 februari 2021",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Belgium"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Belgian part of the North Sea"
+   ],
+   "location": "Belgian part of the North Sea",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Marine aggregates",
+    "Permits and licensing",
+    "Coastal protection",
+    "Monitoring"
+   ],
+   "summary": "Belgium's economy ministry explains how sand is dredged from sandbanks in the Belgian part of the North Sea. Extraction is allowed in five legal zones and requires a concession, and the minister sets a yearly maximum for each holder. In 2019, 16 ships took 3.5 million m3 of sand. Of this, 55 percent was landed in Belgian ports, 15 percent went to beaches and 30 percent was landed abroad. The construction sector uses 75 percent of the sand, mainly for concrete, asphalt and mortar. The ministry says it sharply cut the places open to extraction in 2021 to meet European environmental rules.",
+   "hasLocalSummary": false,
+   "limitations": "The regulator describes its own system; environmental effects are not quantified and individual companies are not named. English headline and summary are machine-assisted translations.",
+   "url": "https://news.economie.fgov.be/196032-zandwinning-op-zee-hoe-werkt-dat-in-de-praktijk/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "In 2019 werden 16 schepen ingezet",
+    "in totaal 3.5 miljoen m3 zand",
+    "15 % werd gebruikt voor het strand en 30 % werd gelost in het buitenland",
+    "55 % daarvan werd gelost in Belgische",
+    "de bouwsector 75 % van al het ontgonnen zeezand",
+    "vijf wettelijke zones afgebakend"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -1008,9 +1061,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "FPS Economy, Belgium (FOD Economie)",
+   "url": "https://news.economie.fgov.be/",
+   "kind": "Official",
+   "languages": [
+    "Dutch"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-6",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-5",
    "date": "2026-12-13",

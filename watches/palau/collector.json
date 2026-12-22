@@ -1,0 +1,44 @@
+{
+  "watch": "palau",
+  "country": "Palau",
+  "idPrefix": "PLW",
+  "label": "Palau",
+  "basins": [
+    {
+      "id": "pacific-small",
+      "name": "Smaller Pacific islands: beaches, lagoons and rivers"
+    }
+  ],
+  "counties": [
+    "Ngarchelong State (Babeldaob)"
+  ],
+  "adminLabel": "island",
+  "rivers": [
+    "Ngarchelong reefs"
+  ],
+  "categories": [
+    "News",
+    "Research",
+    "Official",
+    "Context"
+  ],
+  "searches": [
+    "Palau sand mining",
+    "illegal sand mining Palau river",
+    "sand mining Palau",
+    "dredging permit Palau"
+  ],
+  "historicalSearches": [
+    "Palau sand mining river",
+    "sand mining Palau"
+  ],
+  "focusedSearches": [
+    "Smaller Pacific islands: beaches, lagoons and rivers sand mining"
+  ],
+  "titleTerms": "sand|gravel|dredg|aggregate",
+  "scope": "Only include sources substantively about sand and gravel extraction in Palau. Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+  "basinRule": "File every record under pacific-small.",
+  "languageNote": "Translate a non-English headline into clear English, preserving the exact source headline in originalTitle.",
+  "unitsNote": "tonnes, cubic metres, truckloads and local currency, each with its time basis",
+  "nationalBasin": "pacific-small"
+}

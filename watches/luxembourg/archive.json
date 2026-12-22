@@ -1,0 +1,76 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-22",
+ "watch": "luxembourg",
+ "records": [
+  {
+   "id": "LUX-001",
+   "title": "Zehn Jahre Biodiversum: Wie aus einer Kiesgrube ein Naturparadies wurde",
+   "titleEn": "Ten years of the Biodiversum: how gravel pits beside the Moselle became a nature reserve",
+   "publisher": "Tageblatt",
+   "authors": "Marco Goetz",
+   "category": "Context",
+   "date": "2026-06-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-06-08T07:03:41+02:00",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Luxembourg"
+   ],
+   "basins": [
+    "lu-rivers"
+   ],
+   "counties": [
+    "Remich"
+   ],
+   "location": "Haff Réimech, Baggerweieren ponds, Remerschen, Schengen",
+   "rivers": [
+    "Moselle"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "former gravel extraction",
+    "wetland creation",
+    "nature reserve",
+    "visitor centre"
+   ],
+   "summary": "On the tenth anniversary of the Biodiversum visitor centre at Remerschen, the Luxembourg daily Tageblatt recalled that the Haff Réimech wetland owes its existence to gravel extraction. Its open water and reed belts, in the municipality of Schengen, are the result of decades of gravel digging along the Moselle. The former pits, known as the Baggerweieren, are now used by grebes, herons and many migrating birds, and the paper counts the area among the most important nature reserves in Luxembourg. The visitor centre has introduced people to the site since 2016.",
+   "hasLocalSummary": false,
+   "limitations": "The article gives no dates, volumes or operators for the gravel extraction and does not discuss its effects on the river or groundwater. English headline and summary are machine-assisted translations.",
+   "url": "https://www.tageblatt.lu/Luxemburg/Zehn-Jahre-Biodiversum-Wie-aus-einer-Kiesgrube-ein-Naturparadies-wurde-65365.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Ergebnis jahrzehntelangen Kiesabbaus entlang der Mosel",
+    "Seit 2016 bringt das Besucherzentrum Menschen"
+   ],
+   "siteType": "floodplain"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Tageblatt",
+   "url": "https://www.tageblatt.lu/",
+   "kind": "Context",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-22-1",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

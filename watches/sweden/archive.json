@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "watch": "sweden",
  "records": [
   {
@@ -486,6 +486,404 @@
    "collectedAt": "2026-12-14",
    "figureQuotes": [],
    "siteType": "seabed"
+  },
+  {
+   "id": "SWE-011",
+   "title": "Svar på riksdagsfråga 2017/18:1024 Sandsugning i Öresund",
+   "titleEn": "Swedish minister says one marine sand permit is in force and welcomes Danish search for alternatives to the Öresund",
+   "publisher": "Miljö- och energidepartementet (Ministry of the Environment and Energy), via Sveriges riksdag",
+   "authors": "Karolina Skog",
+   "category": "Official",
+   "date": "2018-03-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Stockholm den 21 mars 2018",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Öresund; Ystad",
+   "rivers": [
+    "Öresund",
+    "Baltic Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "cross-border dispute",
+    "permits",
+    "beach nourishment"
+   ],
+   "summary": "Asked what she would do to make Denmark end sand dredging in the Öresund, Sweden's environment minister Karolina Skog replied that such dredging is not banned in Sweden but needs permits under two laws, and that a permit may not be given where threatened or rare species could suffer. Only one Swedish permit was in force, allowing Ystad municipality to take sand to counter beach erosion. She said Swedish authorities now comment on Danish dredging cases, that Denmark tightened its impact assessment rules in 2017, and that she welcomed the Danish minister's January decision to look for extraction areas outside the Öresund.",
+   "hasLocalSummary": false,
+   "limitations": "A minister's reply giving the government's position; it has no extraction volumes. A similar reply to another member was given in December 2017. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/H5121024.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Under 2017 skärpte Danmark kraven",
+    "För närvarande finns bara ett gällande tillstånd i Sverige",
+    "undersöka alternativa områden till Öresund för sanduttag"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-012",
+   "title": "Interpellation 2016/17:589 Sandsugning i Öresund",
+   "titleEn": "Member of parliament presses Swedish minister over Danish sand dredging in the Öresund",
+   "publisher": "Sveriges riksdag (Swedish Parliament)",
+   "authors": "Jonas Jacobsson Gjörtler",
+   "category": "Official",
+   "date": "2017-08-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: \"datum\": \"2017-08-11 00:00:00\"",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Öresund: Köge Bugt, Lappegrunden and Disken",
+   "rivers": [
+    "Öresund"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "cross-border dispute",
+    "marine habitat",
+    "municipal letter"
+   ],
+   "summary": "In a formal question to the environment minister, a Swedish member of parliament, Jonas Jacobsson Gjörtler, asked what contact the government had had with Denmark over sand dredging in the Öresund. He wrote that Sweden banned it in 1982 while Denmark still allows it. He quoted a letter from the political leaders of Helsingborg and Helsingör, which said that large-scale extraction was under way in Köge Bugt in the south and at Lappegrunden and Disken in the north, although Swedish authorities had said no. The letter warned of severe and perhaps permanent damage to a strait with more than 140 species.",
+   "hasLocalSummary": false,
+   "limitations": "The claims of damage are those of the member and the two municipalities. The environment minister later said that sand dredging is not formally banned in Sweden but needs a permit. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/H410589.html",
+   "doi": "",
+   "evidenceUrl": "https://data.riksdagen.se/dokumentstatus/H410589.json",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Sverige förbjöd sandsugning redan 1982",
+    "fler än 140 arter av fisk",
+    "Köge Bugt i södra delen av Öresund samt i Lappegrunden och Disken"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-013",
+   "title": "Motion 2017/18:2012 Sandsugning i Öresund",
+   "titleEn": "Motion says sand dredging left deep dead pits on the Öresund seabed and asks for repairs",
+   "publisher": "Sveriges riksdag (Swedish Parliament)",
+   "authors": "Anders Hansson",
+   "category": "Official",
+   "date": "2017-10-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: \"datum\": \"2017-10-03 00:00:00\"",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Öresund: Lommabukten, north of Ven, and the Danish coast from Helsingör to Köge",
+   "rivers": [
+    "Öresund"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "seabed pits",
+    "oxygen depletion",
+    "restoration proposal"
+   ],
+   "summary": "A motion to the Swedish Parliament by Anders Hansson asked the government to open talks with Denmark on ending sand dredging in the Öresund and to have old dredging pits repaired. It says the pits, eight to ten metres deep, lie in Lommabukten, north of the island of Ven and along the Danish coast from Helsingör to Köge, and that dead organic matter collects in them until oxygen runs out. It proposes sucking out that material and refilling the pits with sand dredged from harbour channels. According to the motion, more than 300,000 cubic metres of sand were taken from the strait in 2016.",
+   "hasLocalSummary": false,
+   "limitations": "A politician's motion: the figures and effects are its own claims, with no source cited, and the text does not show how the Parliament voted. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/H5022012.html",
+   "doi": "",
+   "evidenceUrl": "https://data.riksdagen.se/dokumentstatus/H5022012.json",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "åtta till tio meter djupa",
+    "Under 2016 togs mer än 300 000 kubikmeter sand upp"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-014",
+   "title": "Näringsutskottets betänkande 1991/92:NU2 Utvinning av sand och olja på kontinentalsockeln",
+   "titleEn": "Committee report reviews Danish sand extraction on Sweden's Kattegat banks",
+   "publisher": "Sveriges riksdag (Swedish Parliament), Committee on Industry and Trade",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1991-11-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Stockholm den 5 november 1991",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Halland"
+   ],
+   "location": "Stora Middelgrund, Lilla Middelgrund and Rödebanke, Kattegat",
+   "rivers": [
+    "Kattegat"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "Danish companies",
+    "permits",
+    "fisheries conflict"
+   ],
+   "summary": "A Swedish parliamentary committee reported on sand extraction on Kattegat banks that came mostly under Swedish control through a 1985 agreement with Denmark. In 1986 the government allowed five Danish companies to take up to 320000 cubic metres a year from Stora Middelgrund and 280000 from Lilla Middelgrund until 30 September 1991. The geological survey said that about 265000 cubic metres in all were taken from the Swedish part of Stora Middelgrund from 1986 to autumn 1991, all for industry in Denmark. Two companies had applied for new permits; fisheries and nature agencies and Halland's county board opposed them or pointed to national conservation interests, while the survey thought extraction could be combined with fishing.",
+   "hasLocalSummary": false,
+   "limitations": "The decision on the new permits was still pending at the time. Volumes are those reported by the geological survey to the committee. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/GF01NU2.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "totalt 320000 m3 resp. 280000 m3 per år",
+    "t.o.m. den 30 september 1991",
+    "ca 265000 m3 sand",
+    "en överenskommelse mellan Danmark och Sverige år 1985",
+    "År 1986 lämnade regeringen tillstånd"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-015",
+   "title": "Näringsutskottets betänkande 1989/90:NU33 Sandtäkt i Öresund",
+   "titleEn": "Committee rejects call to stop sand dredging off the Falsterbo peninsula",
+   "publisher": "Sveriges riksdag (Swedish Parliament), Committee on Industry and Trade",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1990-03-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Stockholm den 22 mars 1990",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Västra Haken and Sandflyttan, off the Falsterbo peninsula, Öresund",
+   "rivers": [
+    "Öresund"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "glass and cement industry",
+    "coastal protection",
+    "permits"
+   ],
+   "summary": "A Swedish parliamentary committee recommended rejecting a motion to halt sand dredging off the Falsterbo peninsula, saying the Parliament cannot step into a single permit case. Two companies, AB Glassand and Ahlsell Mineral, were dredging at Västra Haken and Sandflyttan. Sand has been taken there since the early 1900s, mainly for glass and cement. Permits allowed 100,000 cubic metres a year at Sandflyttan, and a further permit from 1982 allowed 105,000. Actual extraction averaged 46,100 a year in the period 1985 to 1989. The county board said that effects on the beaches and natural values were not yet fully understood and asked for a wider monitoring programme.",
+   "hasLocalSummary": false,
+   "limitations": "Older scanned text with character-recognition errors in the units, read here as cubic metres. The report covers permits and policy and measures no effects itself. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/GD01NU33.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "sedan början av 1900-talet bedrivits sandtäkt",
+    "får sammanlagt 100 000 mJ sand per år utvinnas vid Sandflyttan",
+    "meddelat år 1982 och giltigt i tio år, medger utvinning av sammanlagt 105 000",
+    "under perioden 1985—1989 utvanns genomsnittligt 46 100"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-016",
+   "title": "Näringsutskottets betänkande 1991/92:NU24 Sandutvinning",
+   "titleEn": "Applications to extract sand from Kattegat banks withdrawn, Swedish committee reports",
+   "publisher": "Sveriges riksdag (Swedish Parliament), Committee on Industry and Trade",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1992-04-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Stockholm den 9 april 1992",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Halland"
+   ],
+   "location": "Stora Middelgrund and Lilla Middelgrund, Kattegat",
+   "rivers": [
+    "Kattegat"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "permit applications withdrawn",
+    "nature conservation",
+    "seabed mapping"
+   ],
+   "summary": "A Swedish parliamentary committee reported that the two companies seeking new permits to extract sand from the Kattegat banks had withdrawn their applications in autumn 1991, and that the government closed the cases in December 1991. The earlier permits held by five Danish companies had also run out that autumn. The committee said that the immediate threat to the area had therefore been averted, and recommended rejecting a motion asking for protection of marine sand deposits. It noted that the nature protection agency had declared Stora and Lilla Middelgrund to be of national interest in 1988.",
+   "hasLocalSummary": false,
+   "limitations": "The report gives no extraction volumes and does not state why the companies withdrew. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/GF01NU24.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Under hösten 1991 återtog emellertid de två företagen sina ansökningar",
+    "regeringen beslutade i december 1991 att avskriva ärendena",
+    "genom ett beslut år 1988 förklarat Stora och Lilla Middelgrund"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-017",
+   "title": "Motion 1990/91:N230 Utvinning av sand m.m. på den svenska kontinentalsockeln i Kattegatt",
+   "titleEn": "Motion says Danish sand extraction left craters and dead seabed in the Swedish Kattegat",
+   "publisher": "Sveriges riksdag (Swedish Parliament)",
+   "authors": "Jens Eriksson; Sven Eric Lorentzon",
+   "category": "Official",
+   "date": "1991-01-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Stockholm den 21 januari 1991",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Halland"
+   ],
+   "location": "Röde band and Stora Middelgrund, Kattegat",
+   "rivers": [
+    "Kattegat"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "marine sand extraction",
+    "seabed craters",
+    "oxygen depletion",
+    "fishing grounds"
+   ],
+   "summary": "Two members of the Swedish Parliament, Jens Eriksson and Sven Eric Lorentzon, asked that no new permits be given for foreign extraction of stone, sand and gravel on Sweden's part of the Kattegat seabed once the current ones ran out. Their motion explains that banks long used by Denmark had come under Swedish control when the boundary was drawn, and that Danish companies were given permits at Röde band and Stora Middelgrund for a transition period. It says large craters had formed where plant matter collects, causing oxygen loss and hydrogen sulphide and destroying fishing and breeding grounds. They also asked for a survey of the damage.",
+   "hasLocalSummary": false,
+   "limitations": "The damage is claimed by the motion's authors, who refer only to unnamed information. No volumes are given. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/GE02N230.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "har sandutvinningen orsakat stora skador",
+    "stora kratrar där växter och annat syreförbrukande material samlats"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "SWE-018",
+   "title": "Motion 2014/15:2971 Stranderosion",
+   "titleEn": "Motion asks Sweden to review state charges for seabed sand used on eroding beaches",
+   "publisher": "Sveriges riksdag (Swedish Parliament)",
+   "authors": "Anders Hansson and others",
+   "category": "Official",
+   "date": "2014-11-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: \"datum\": \"2014-11-06 00:00:00\"",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Sandhammar bank and Löderups strandbad, Ystad",
+   "rivers": [
+    "Baltic Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "seabed sand",
+    "state fees",
+    "coastal erosion"
+   ],
+   "summary": "A motion to the Swedish Parliament led by Anders Hansson asked for simpler handling of beach nourishment and a review of the state's right to charge municipalities for the sand. It says the government had allowed sand from Sandhammar bank to be brought back to the eroding shore at Löderups strandbad in Ystad, but that the municipality had to bear the whole cost and pay the state for sand taken from the seabed. The authors argue that this sand belongs to a cycle in which the sea repeatedly washes it away. They list several Skåne beaches, among them Skanör-Falsterbo and Åhus, as most exposed.",
+   "hasLocalSummary": false,
+   "limitations": "A political motion presenting its authors' case; it gives no volumes or fee amounts and does not show how the Parliament voted. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/H202971.html",
+   "doi": "",
+   "evidenceUrl": "https://data.riksdagen.se/dokumentstatus/H202971.json",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "återföring av sand från Sandhammars bank till kuststräckan vid Löderups strandbad i Ystad",
+    "staten har därför rätt till ersättning för den sand som återförs"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -568,9 +966,46 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Miljö- och energidepartementet (Ministry of the Environment and Energy), via Sveriges riksdag",
+   "url": "https://data.riksdagen.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sveriges riksdag (Swedish Parliament)",
+   "url": "https://data.riksdagen.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sveriges riksdag (Swedish Parliament), Committee on Industry and Trade",
+   "url": "https://data.riksdagen.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-7",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 8,
+   "note": "8 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-6",
    "date": "2026-12-14",

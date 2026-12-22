@@ -1,0 +1,81 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-22",
+ "watch": "palestine",
+ "records": [
+  {
+   "id": "PSE-001",
+   "title": "الاستيطان و سرقة المصادر الطبيعية في قطاع غزة",
+   "titleEn": "Settlement and the theft of natural resources in the Gaza Strip",
+   "publisher": "POICA",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2005-03-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 10, 2005",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Palestine"
+   ],
+   "basins": [
+    "ps-rivers"
+   ],
+   "counties": [
+    "Gaza Strip"
+   ],
+   "location": "Al-Mawasi (Deir al-Balah to Rafah shore), Beit Lahia and the Netzarim area, Gaza Strip",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand removal by trucks",
+    "coastal dunes",
+    "Israeli settlements",
+    "groundwater recharge",
+    "coastal landscape loss",
+    "sand sale"
+   ],
+   "summary": "POICA, a monitor of Israeli settlement activity, alleges that Israeli forces systematically removed yellow sand from the Gaza Strip. Its field visit counted 10 to 15 trucks a day under army protection near the Netzarim settlement. A table credited to the Palestinian State Information Service gives about 25 million cubic metres removed by 1994 from an area of 5212 dunums, including Beit Lahia, Khan Yunis, Rafah and Al-Mawasi. Gaza's sand and quarries directorate said the sand was sold at 10 shekels a cubic metre and put losses since the Oslo accord at roughly one and a half million cubic metres. The article warns of lost rainwater filtering, saltwater contact and damage to the coastal landscape.",
+   "hasLocalSummary": false,
+   "limitations": "Advocacy source; its volume figures come from Palestinian official bodies, use different periods and were not independently checked, and no Israeli response is included. English headline and summary are machine-assisted translations.",
+   "url": "https://poica.org/2005/03/الاستيطان-و-سرقة-المصادر-الطبيعية-في-ق/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "حجم الرمال المستنزفة من شاطئ قطاع غزة عام 1994",
+    "ما بين (10-15) شاحنة يوميا",
+    "حوالي 25 مليون متر مكعب من مساحة تقدر بـ5212 دونم",
+    "وبسعر 10 شيكل للكوب",
+    "بحوالي مليون ونصف المليون كوب من الرمال"
+   ],
+   "siteType": "coast"
+  }
+ ],
+ "sources": [
+  {
+   "name": "POICA",
+   "url": "https://poica.org/",
+   "kind": "Context",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-22-1",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}
