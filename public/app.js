@@ -511,6 +511,8 @@ function archivePage(params) {
           <div class="map-stage">
             <div class="the-map"></div><div class="tip" hidden></div>
             <label class="map-region"><span class="sr">Map region</span><select id="map-view">${VIEW_NAMES.map(([id, name]) => `<option value="${id}">${esc(name)}</option>`).join('')}</select></label>
+            <button type="button" class="time-start" title="Play the records year by year on the map"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z"/></svg><span></span></button>
+            <div class="time-read" hidden aria-hidden="true"><b class="tr-year"></b><p class="tr-line"><b class="tr-total"></b> <span class="tr-unit"></span><span class="tr-new"></span></p><p class="tr-key"><span><i class="k-now"></i><span class="k-year"></span></span><span><i class="k-old"></i>Earlier years</span></p></div>
             <div class="zoomer" role="group" aria-label="Zoom the map">
               <button type="button" data-zoom="in" aria-label="Zoom in" title="Zoom in">+</button>
               <button type="button" data-zoom="out" aria-label="Zoom out" title="Zoom out">−</button>
@@ -536,14 +538,15 @@ function archivePage(params) {
       </div>
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
-        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Illegal or unregulated keeps records whose title, summary or topics use such words (unlicensed, without a permit, smuggling, theft, mafia and similar), as red dots. It reflects the source's wording, not a legal finding. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year: dots from that year are bright, earlier ones faded. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
+        <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Illegal or unregulated keeps records whose title, summary or topics use such words (unlicensed, without a permit, smuggling, theft, mafia and similar), as red dots. It reflects the source's wording, not a legal finding. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year on a dark map: places named that year are bright, earlier ones plain. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
         <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Once a country is selected or the map is zoomed in, a basemap is drawn underneath, fitted to the Equal Earth frame: Street (OpenStreetMap, © OpenStreetMap contributors, ODbL), Terrain (OpenTopoMap, CC BY-SA) or Satellite (EOxCloudless 2024 by EOX, from Copernicus Sentinel-2 data, 10 m pixels, CC BY-NC-SA 4.0). Select the chosen one again to turn it off. Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
       </div>
       <div class="timeline" role="group" aria-label="Records over time">
         <button type="button" class="tl-play" aria-label="Play the records year by year" title="Play the records year by year"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="go" d="M4 2.5v11l9.5-5.5z"/><path class="hold" d="M3.5 2.5h3.2v11H3.5zM9.3 2.5h3.2v11H9.3z"/></svg></button>
         <p class="tl-read" aria-live="off"><b class="tl-year"></b><span class="tl-count"></span></p>
         <div class="tl-track"><div class="tl-bars" aria-hidden="true"></div><input type="range" class="tl-range" step="1" aria-label="Show records dated up to this year"><div class="tl-ticks" aria-hidden="true"></div></div>
-        <button type="button" class="tl-all" hidden>All years</button>
+        <button type="button" class="tl-speed" aria-label="Playing speed" title="Playing speed" hidden>1×</button>
+        <button type="button" class="tl-all" hidden><span aria-hidden="true">×</span> All years</button>
       </div>
     </section>
     <p class="map-hint"></p>
@@ -630,8 +633,13 @@ function archivePage(params) {
   let theMap;
   // Time layer (owner, 18 December 2026): the map restated for records dated up to a year, played or dragged along the
   // year bars. It changes the map only; the list keeps every record. Steps run from 2000, the first holding earlier years.
-  let tyear = /^\d{4}$/.test(params.year || '') ? +params.year : null, playing = 0, tl = null;
-  const timeline = $('.timeline', view);
+  // On stage (owner, 22 December 2026): while the layer is on, the feed steps aside so the map takes the full width, the
+  // map turns dark so the dots stand out, the year and running counts are written on the map, and the year bars dock
+  // under it. A year lasts longer the more records it holds; "All years" or Escape brings the usual map and feed back.
+  let tyear = /^\d{4}$/.test(params.year || '') ? +params.year : null, playing = 0, tl = null, speed = 1, intro = false, counted = 0, counting = 0;
+  const atlas = $('.atlas', view), timeline = $('.timeline', view), readout = $('.time-read', view), host = $('.the-map', view);
+  const size = () => host.clientWidth + 'x' + host.clientHeight;
+  let previous = '';
   const address = () => history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort,
     view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, base: baseMode, year: tyear ?? ''}));
   const drawTimeline = records => {
@@ -639,51 +647,111 @@ function archivePage(params) {
     let undated = 0, last = 0, first = 9999;
     for (const r of records) { const y = yearOf(r); if (!y) { undated++; continue; } by.set(y, (by.get(y) || 0) + 1); last = Math.max(last, y); first = Math.min(first, y); }
     timeline.hidden = !last;
+    $('.time-start', view).hidden = !last;
     if (!last) { tl = null; return; }
     const lo = Math.min(last, Math.max(2000, first)), counts = [];
     for (let y = lo; y <= last; y++) counts.push(y === lo ? [...by].reduce((sum, [k, n]) => sum + (k <= lo ? n : 0), 0) : by.get(y) || 0);
-    tl = {lo, hi: last, counts, undated, early: first < lo};
+    tl = {lo, hi: last, counts, undated, early: first < lo, top: Math.max(...counts)};
     if (tyear != null) tyear = Math.min(tl.hi, Math.max(tl.lo, tyear));
-    const top = Math.max(...counts), every = counts.length > 16 ? 5 : counts.length > 8 ? 2 : 1;
-    $('.tl-bars', timeline).innerHTML = counts.map(n => `<i style="--h:${(100 * n / top).toFixed(1)}%"></i>`).join('');
+    const every = counts.length > 16 ? 5 : counts.length > 8 ? 2 : 1;
+    $('.tl-bars', timeline).innerHTML = counts.map(n => `<i style="--h:${(100 * n / tl.top).toFixed(1)}%"></i>`).join('');
     $('.tl-ticks', timeline).innerHTML = counts.map((n, i) => `<span>${i === 0 || lo + i === last || ((lo + i) % every === 0 && i > 1 && last - lo - i > 1) ? lo + i : ''}</span>`).join('');
     Object.assign($('.tl-range', timeline), {min: lo, max: last});
+    $('.time-start span', view).textContent = lo === last ? `Play ${last}` : `Play ${lo}–${last}`;
   };
-  const showTime = (animate = true) => {
+  // The stage follows the layer: full-width map and docked year bars while a year is shown.
+  const stageTime = () => {
+    const on = tyear != null && Boolean(tl);
+    if ((atlas.dataset.time === 'on') === on) return;
+    atlas.dataset.time = on ? 'on' : 'off';
+    if (on) $('.map-frame', view).insertBefore(timeline, $('.legend', view)); else atlas.append(timeline);
+    readout.hidden = !on;
+  };
+  // The running total counts up over the step instead of jumping.
+  // The figure is written into one text node: replacing the node on every frame would make the browser restyle the page.
+  const figure = $('.tr-total', readout).appendChild(document.createTextNode(''));
+  const countTo = (to, ms) => {
+    const from = counted, t0 = performance.now();
+    cancelAnimationFrame(counting);
+    if (!ms) { counted = to; figure.data = fmt(to); return; }
+    const run = now => {
+      const k = Math.min(1, (now - t0) / ms);
+      counted = Math.round(from + (to - from) * k);
+      figure.data = fmt(counted);
+      if (k < 1 && figure.isConnected) counting = requestAnimationFrame(run);
+    };
+    counting = requestAnimationFrame(run);
+  };
+  // A year's time on screen: short for the thin early years, longer where the records crowd in.
+  const stepTime = () => tl ? (REDUCED ? 1200 : 380 + 620 * Math.sqrt(tl.counts[tyear - tl.lo] / tl.top)) / speed : 0;
+  const showTime = (animate = true, span = 0) => {
     if (!tl) return;
-    const on = tyear != null, at = on ? tyear - tl.lo : tl.counts.length - 1;
+    const on = tyear != null, at = on ? tyear - tl.lo : tl.counts.length - 1, ended = on && !playing && tyear >= tl.hi;
     timeline.dataset.on = String(on);
     timeline.dataset.playing = String(Boolean(playing));
+    timeline.dataset.ended = String(ended);
+    atlas.dataset.playing = String(Boolean(playing));
     const range = $('.tl-range', timeline), play = $('.tl-play', timeline);
     range.value = on ? tyear : tl.hi;
     range.setAttribute('aria-valuetext', on ? `Records to ${tyear}` : 'All years');
-    play.setAttribute('aria-label', playing ? 'Pause' : 'Play the records year by year'); play.title = play.getAttribute('aria-label');
+    play.setAttribute('aria-label', playing ? 'Pause' : ended ? 'Play again from the start' : 'Play the records year by year'); play.title = play.getAttribute('aria-label');
     $('.tl-bars', timeline).querySelectorAll('i').forEach((bar, i) => { bar.className = !on ? '' : i === at ? 'cur' : i < at ? 'on' : 'off'; });
-    const total = tl.counts.slice(0, at + 1).reduce((a, b) => a + b, 0), n = tl.counts[at];
+    const total = tl.counts.slice(0, at + 1).reduce((a, b) => a + b, 0), n = tl.counts[at], bucket = tyear === tl.lo && tl.early;
     $('.tl-year', timeline).textContent = on ? tyear : 'Over time';
-    $('.tl-count', timeline).textContent = on ? `${fmt(total)} ${total === 1 ? 'record' : 'records'} to ${tyear} · ${fmt(n)} ${tyear === tl.lo && tl.early ? `to ${tyear}` : 'that year'}` : 'Play or drag to see records by year';
+    $('.tl-count', timeline).textContent = on ? `${fmt(total)} ${total === 1 ? 'record' : 'records'} to ${tyear} · ${fmt(n)} ${bucket ? `to ${tyear}` : 'that year'}` : 'Play or drag to see records by year';
     $('.tl-all', timeline).hidden = !on;
+    $('.tl-speed', timeline).hidden = !on;
+    $('.tl-speed', timeline).textContent = `${speed}×`;
     if (!on) return;
-    theMap?.time(tyear, tl.lo, animate && !REDUCED);
-    $('.map-hint', view).textContent = `Map shows records dated to ${tyear}; bright dots are from ${tyear === tl.lo && tl.early ? `${tyear} or earlier` : 'that year'}. Dates are publication dates, and recent years are better covered online.${tl.undated ? ` ${fmt(tl.undated)} undated ${tl.undated === 1 ? 'record is' : 'records are'} left out.` : ''} The list below keeps all years.`;
+    const year = $('.tr-year', readout), moving = animate && !REDUCED;
+    if (year.textContent !== String(tyear)) {
+      year.textContent = tyear;
+      if (moving) year.animate([{transform: 'translateY(.14em)'}, {transform: 'none'}], {duration: 150, easing: 'ease-out'});
+    }
+    countTo(total, moving ? Math.max(200, span * .85) : 0);
+    $('.tr-unit', readout).textContent = `${total === 1 ? 'record' : 'records'} to ${tyear}`;
+    $('.tr-new', readout).textContent = bucket ? '' : `+${fmt(n)} in ${tyear}`;
+    $('.k-year', readout).textContent = bucket ? `Named to ${tyear}` : `Named in ${tyear}`;
+    readout.dataset.dots = f.harm ? 'harm' : f.illegal ? 'illicit' : f.layer === RESEARCH ? 'study' : '';
+    theMap?.time(tyear, tl.lo, {animate: moving, span: moving ? Math.max(0, span - 330) : 0, intro: moving && intro});
+    intro = false;
+    $('.map-hint', view).textContent = `Map shows records dated to ${tyear}; bright dots are places named ${bucket ? `in ${tyear} or earlier` : 'that year'}. Dates are publication dates, and recent years are better covered online.${tl.undated ? ` ${fmt(tl.undated)} undated ${tl.undated === 1 ? 'record is' : 'records are'} left out.` : ''} The list below keeps all years.`;
   };
-  const pause = () => { clearInterval(playing); playing = 0; };
-  const setYear = year => { pause(); const leaving = year == null && tyear != null; tyear = year; address(); if (leaving) drawMap(); else showTime(); };
+  const pause = () => { clearTimeout(playing); playing = 0; };
+  const setYear = year => { pause(); const turn = (year == null) !== (tyear == null); tyear = year; address(); if (turn) { drawMap(); if (year != null) reveal(); } else showTime(); };
+  // Bring the whole map on screen when the layer starts from further down the page.
+  const reveal = () => {
+    const box = atlas.getBoundingClientRect(), top = parseFloat(getComputedStyle(atlas).scrollMarginTop) || 0;
+    if (box.top < top - 4 || timeline.getBoundingClientRect().bottom > innerHeight) scrollTo({top: scrollY + box.top - top, behavior: REDUCED ? 'auto' : 'smooth'});
+  };
+  const tick = () => {
+    if (!tl || tyear == null || tyear >= tl.hi) { pause(); showTime(false); address(); return; }
+    tyear++;
+    const last = tyear >= tl.hi, span = stepTime();
+    playing = last ? 0 : setTimeout(tick, span);
+    showTime(true, span);
+    if (last) address();
+  };
+  const play = () => {
+    if (!tl) return;
+    if (playing) { pause(); showTime(false); address(); return; }
+    const entering = tyear == null, again = !entering && tyear >= tl.hi;
+    tyear = entering || again ? tl.lo : tyear + 1;
+    intro = entering || again;
+    const span = stepTime();
+    playing = tyear >= tl.hi ? 0 : setTimeout(tick, span + (entering ? 450 : 0));
+    if (entering) { drawMap(span); reveal(); } else showTime(true, span);
+    if (!playing) address();
+  };
   timeline.addEventListener('click', e => {
     if (!tl) return;
     if (e.target.closest('.tl-all')) { setYear(null); return; }
-    if (!e.target.closest('.tl-play')) return;
-    if (playing) { pause(); showTime(false); address(); return; }
-    if (tyear == null || tyear >= tl.hi) tyear = tl.lo; else tyear++;
-    playing = setInterval(() => {
-      if (!tl || tyear >= tl.hi) { pause(); showTime(false); address(); return; }
-      tyear++;
-      if (tyear >= tl.hi) pause();
-      showTime();
-      if (!playing) address();
-    }, REDUCED ? 1200 : 800);
-    showTime();
+    if (e.target.closest('.tl-speed')) { speed = speed === 1 ? 2 : speed === 2 ? .5 : 1; showTime(false); return; }
+    if (e.target.closest('.tl-play')) play();
   });
+  $('.time-start', view).addEventListener('click', () => { play(); $('.tl-play', timeline).focus({preventScroll: true}); });
+  const onEscape = e => { if (e.key === 'Escape' && tyear != null && !e.defaultPrevented && !document.querySelector('dialog[open]')) setYear(null); };
+  document.addEventListener('keydown', onEscape);
   $('.tl-range', timeline).addEventListener('input', e => setYear(+e.target.value));
   // Dots are on unless switched off (owner, 14 December 2026); press and official places and research study sites
   // have their own colour and switch (owner, 15 December 2026).
@@ -723,7 +791,7 @@ function archivePage(params) {
     update();
   };
   const feed = createFeed?.($('.archive', view), state, () => ({current, f, mview, mbox}));
-  const drawMap = () => {
+  const drawMap = (span = 0) => {
     const press = showPlaces() && f.layer !== RESEARCH, studies = showStudies() && f.layer !== WATCHED, places = press || studies;
     const sel = f.site === 'none' && f.country ? {kind: 'noplace', id: f.country} :
       f.site ? {kind: 'site', id: f.site} :
@@ -731,6 +799,10 @@ function archivePage(params) {
       f.basin ? {kind: 'basin', id: f.basin} :
       f.country ? {kind: 'country', id: f.country} : null;
     const matches = filterRecords(inView(state.records, mview), {...f, country: '', site: ''});
+    // The year bars are counted first: whether the layer is on decides how much room the map has.
+    drawTimeline(f.country ? matches.filter(r => r.countries.includes(f.country)) : matches);
+    stageTime();
+    previous = size();
     const onFrame = box => {
       mbox = box;
       if (!box && (mview !== 'world' || f.country)) {
@@ -785,8 +857,7 @@ function archivePage(params) {
     $('.map-hint', view).textContent = notes.join(' ') || (f.country ?
       'Select a basin or region to narrow the record list.' :
       'Select a country to explore its basins and mapped locations. Shading reflects reporting and research coverage.');
-    drawTimeline(f.country ? matches.filter(r => r.countries.includes(f.country)) : matches);
-    showTime(false);
+    showTime(span > 0, span);
     feed?.schedule();
   };
   const update = () => {
@@ -863,7 +934,7 @@ function archivePage(params) {
   const showColors = () => colors.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.colors === mapColors)));
   colors.addEventListener('click', e => {
     const value = e.target.closest('button')?.dataset.colors;
-    if (value) { applyMapColors(value); showColors(); }
+    if (value) { applyMapColors(value); showColors(); if (tyear != null) showTime(false); }
   });
   showColors();
   $('.read-map', view).addEventListener('click', e => {
@@ -873,7 +944,6 @@ function archivePage(params) {
     $('span', e.currentTarget).textContent = guide.hidden ? '+' : '−';
   });
   // Tie the comparison rows to their corresponding map features.
-  const atlas = $('.atlas', view);
   const highlight = (event, active) => {
     const item = event.target.closest('[data-rank], .lands .has, .pin[data-kind="basin"]');
     if (!item || (event.relatedTarget instanceof Node && item.contains(event.relatedTarget))) return;
@@ -940,19 +1010,15 @@ function archivePage(params) {
   });
   $('#export-ris', view)?.addEventListener('click', () => download(ris(current), 'application/x-research-info-systems;charset=utf-8', `global-sand-watch-${state.archive.updated}.ris`));
   update();
-  const host = $('.the-map', view);
-  const size = () => host.clientWidth + 'x' + host.clientHeight;
-  let previous = size();
   const resize = new ResizeObserver(() => {
-    if (host.clientWidth && size() !== previous) {
-      previous = size();
-      drawMap();
-    }
+    if (host.clientWidth && size() !== previous) drawMap();
   });
   resize.observe(host);
   return () => {
     clearTimeout(timer);
     pause();
+    cancelAnimationFrame(counting);
+    document.removeEventListener('keydown', onEscape);
     resize.disconnect();
     feed?.dispose();
   };
