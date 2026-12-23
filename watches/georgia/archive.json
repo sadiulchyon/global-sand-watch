@@ -3409,6 +3409,53 @@
     "მიმდინარე წლის 3 თებერვალს გაცემული ლიცენზიის საფუძველზე"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "GEO-069",
+   "title": "გარემოსდაცვითი ზედამხედველობის დეპარტამენტმა კახეთში ქვიშა-ხრეშის უკანონო მოპოვების ფაქტი გამოავლინა",
+   "titleEn": "Georgian inspectors report illegal sand and gravel extraction from the Kabali River bed in Kakheti",
+   "publisher": "Department of Environmental Supervision of Georgia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-12-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 დეკემბერი 2026",
+   "studyPeriod": "Not specified",
+   "language": "Georgian",
+   "countries": [
+    "Georgia"
+   ],
+   "basins": [
+    "ge-rivers"
+   ],
+   "counties": [
+    "Kakheti"
+   ],
+   "location": "Kabali village, Lagodekhi municipality, Kakheti",
+   "rivers": [
+    "Kabali River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal extraction",
+    "enforcement",
+    "riverbed extraction"
+   ],
+   "summary": "Georgia's environmental inspectorate reported a case of illegal extraction in Lagodekhi municipality. It said the offender used machinery to take 150 cubic metres of sand and gravel from the bed of the Kabali River, next to the village of Kabali. The agency said the case shows signs of a criminal offence and that it passed the file to the responsible authority. The notice warns that illegal digging can deform river beds, collapse banks, erode soil, flood settlements and lower water levels.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. A short agency notice; the person involved is not identified and the final penalty is not reported.",
+   "url": "https://des.gov.ge/Ge/News/Details/17244",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "უკანონოდ მოიპოვა 150 კუბური მეტრი მოცულობის ქვიშა-ხრეში"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3541,9 +3588,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Department of Environmental Supervision of Georgia",
+   "url": "https://des.gov.ge/",
+   "kind": "Official",
+   "languages": [
+    "Georgian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-12",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-11",
    "date": "2026-12-22",

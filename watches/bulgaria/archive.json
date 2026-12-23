@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "bulgaria",
  "records": [
   {
@@ -2069,6 +2069,54 @@
     "40-тонните камиони, превозващи инертни материали, са допринесли и за отлепването на метална фуга на моста над река Марица"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "BGR-045",
+   "title": "Разширение на действащ участък за изземване на наносни отложения с плаващи средства от възобновяемия запас на река Дунав в участък от км 490,500 до км 490,000",
+   "titleEn": "Bulgaria opens consultation on extending a Danube sand and gravel dredging section at Ruse",
+   "publisher": "Ministry of Environment and Water of Bulgaria",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-08-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Днес, 24.08.2026 г.",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Ruse"
+   ],
+   "location": "Ruse, Ruse Province",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "dredging",
+    "environmental screening",
+    "public consultation"
+   ],
+   "summary": "Bulgaria's environment ministry gave the public access to screening documents for a plan by the company DDF-Invest of Ruse to lengthen its dredging section on the Danube. The extension covers half a kilometre of river, ending at river kilometre 490. The company's attached application describes the deposits as sand and gravel, to be raised from the river bed by a floating bucket dredger. Interested people could send written opinions during the 14 days of public access. The ministry was still deciding whether a full environmental impact assessment is needed.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. The notice opens a consultation; no decision is reported. Sand and gravel are named in the application attached to the page, not in the notice text.",
+   "url": "https://www.moew.government.bg/bg/razshirenie-na-dejstvast-uchastuk-za-izzemvane-na-nanosni-otlojeniya-s-plavasti-sredstva-ot-vuzobnovyaemiya-zapas-na-reka-dunav-v-uchastuk-ot-km-490-500-do-km-490-000/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "в участък от км 490,500 до км 490,000",
+    "осигурява обществен достъп за период от 14 дни"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2291,9 +2339,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Environment and Water of Bulgaria",
+   "url": "https://www.moew.government.bg/",
+   "kind": "Official",
+   "languages": [
+    "Bulgarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-13",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-12",
    "date": "2026-12-15",

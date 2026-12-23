@@ -1318,6 +1318,55 @@
     "cca 90 m"
    ],
    "siteType": "floodplain deposit"
+  },
+  {
+   "id": "SVK-028",
+   "title": "Ťažba riečneho materiálu z vodného toku Ondava a Chotčianka – záväzné stanovisko",
+   "titleEn": "Prešov office says gravel-sand extraction from the Ondava and Chotčianka needs no water-objectives exemption",
+   "publisher": "Okresný úrad Prešov (Prešov District Office)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-04-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Prešov 28. 04. 2026",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Prešov"
+   ],
+   "location": "Tisinec, Stropkov District, Prešov Region",
+   "rivers": [
+    "Ondava",
+    "Chotčianka"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "riverbed extraction",
+    "binding opinion",
+    "water law",
+    "river islands"
+   ],
+   "summary": "The Prešov district office issued a binding opinion on a plan by the company PaD STAV to take gravel-sand from the beds of the Ondava and Chotčianka rivers. It concluded that no exemption from the water law's environmental objectives is needed before the activity is permitted. On the Ondava at Tisinec, the plan covers 500 metres of channel and could yield 300 cubic metres. Small islands in the channel would be removed, which the document says would reduce bank erosion. The material is meant for construction in Stropkov district.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. The opinion rests on the applicant's own documents and is not itself a permit. The Prešov office gave an earlier opinion on extraction from the same rivers in 2025, held as a separate record.",
+   "url": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_presov/odbor_starostlivosti_o_zivotne_prostredie/statna_vodna_sprava/16/2026/OSZP2_2026_056116_004.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "v celkovej dĺžke 500 bm je možné získať 300 m3 štrkopieskov"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1520,9 +1569,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Okresný úrad Prešov (Prešov District Office)",
+   "url": "https://www.minv.sk/",
+   "kind": "Official",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-9",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-8",
    "date": "2026-12-22",
