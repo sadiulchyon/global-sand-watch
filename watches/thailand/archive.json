@@ -4298,6 +4298,58 @@
     "1 บาทที่ลงทุน สามารถสร้างผลตอบแทนกลับเข้าสู่ระบบเศรษฐกิจได้ถึง 3.2 บาท"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "THA-089",
+   "title": "2 ตุลาคม 2565 โครงการเสริมทรายชายหาดจอมเทียน",
+   "titleEn": "Jomtien Beach sand filling: first phase about 85% done",
+   "publisher": "Office of Natural Resources and Environmental Policy and Planning (Thailand)",
+   "authors": "['Not stated']",
+   "category": "Official",
+   "date": "2022-10-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2022-10-02T09:35:00+07:00",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "th-other"
+   ],
+   "counties": [
+    "Chon Buri",
+    "Bang Lamung"
+   ],
+   "location": "Jomtien Beach, Pattaya, Chon Buri, Thailand",
+   "rivers": [
+    "Gulf of Thailand"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Tourism",
+    "Sand reserve"
+   ],
+   "summary": "A news note on the website of the Thai environmental planning office says that the Marine Department, after refilling 2.7 km of Pattaya Beach, is adding sand along 7.5 km of Jomtien Beach to widen it by 50 m. The first phase covers 3.5 km, had reached the mouth of Soi 10 and was about 85% done; it was expected to be finished in November 2022. A second phase of 3 km would follow, up to Pattaya Park beach. The department also plans to keep a reserve of sand to refill places washed away by rainwater.",
+   "hasLocalSummary": false,
+   "limitations": "A short progress note; the source of the sand, its volume and the cost are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.onep.go.th/2-%e0%b8%95%e0%b8%b8%e0%b8%a5%e0%b8%b2%e0%b8%84%e0%b8%a1-2565-%e0%b9%82%e0%b8%84%e0%b8%a3%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%aa%e0%b8%a3%e0%b8%b4%e0%b8%a1%e0%b8%97%e0%b8%a3%e0%b8%b2/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "โครงการเสริมทรายชายหาดพัทยา 2.7 กม.",
+    "โครงการเสริมทรายชายหาดจอมเทียนระยะทาง 7.5 กม. ขยายหน้าหาด 50 ม.",
+    "เฟสแรกในระยะทาง 3.5 กม.",
+    "หรือประมาณ 85% ในเฟสที่ 1 คาดว่าเฟสแรกจะแล้วเสร็จในเดือน พ.ย.65",
+    "เฟสที่ 2 ระยะทาง 3 กม."
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -4520,9 +4572,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Office of Natural Resources and Environmental Policy and Planning (Thailand)",
+   "url": "https://www.onep.go.th/",
+   "kind": "Official",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-20",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-19",
    "date": "2026-12-22",

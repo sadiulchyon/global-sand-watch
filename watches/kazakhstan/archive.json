@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "kazakhstan",
  "records": [
   {
@@ -2469,6 +2469,108 @@
     "по статье 334 УК РК"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "KAZ-051",
+   "title": "В Шымкенте на реке Аксу продолжается варварская добыча песка и гравия",
+   "titleEn": "Sand and gravel still being dug from the Aksu River in Shymkent, ecologist says",
+   "publisher": "Otyrar",
+   "authors": "['Ирина Казорина']",
+   "category": "News",
+   "date": "2020-03-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18.03.2020",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Shymkent"
+   ],
+   "location": "Aksu River, Shymkent, Kazakhstan",
+   "rivers": [
+    "Aksu",
+    "Badam",
+    "Boralday"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "River gravel quarrying",
+    "Fines",
+    "Fish habitat loss",
+    "Social media evidence"
+   ],
+   "summary": "Otyrar reports on a video, widely discussed online, that shows sand and gravel being dug from the Aksu River, part of which now lies within the city of Shymkent. The head of a conservation foundation, Konstantin Podushkin, said that he had been told that 3 quarries on the river had been closed and fined 50 and 70 million tenge, depending on the damage. He argued that the others carry on because the penalties are not enforced, and asked why machines are not seized. He says that gravel quarrying has already destroyed plant and fish life in the Badam and Boralday rivers.",
+   "hasLocalSummary": false,
+   "limitations": "Based largely on the posts of one environmental campaigner; the fines are second-hand. English headline and summary are machine-assisted translations.",
+   "url": "https://otyrar.kz/2020/03/v-shymkente-na-reke-aksu-prodolzhaetsya-varvarskaya-dobycha-peska-i-graviya/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "3 карьера на Аксу, входящей нынче в черту города, закрыты и наложены на них штрафы",
+    "50, 70 миллионов тенге в зависимости от причинённого ущерба"
+   ],
+   "siteType": "Riverbed"
+  },
+  {
+   "id": "KAZ-052",
+   "title": "Из-за незаконной добычи песка и гравия жители ЮКО рискуют остаться без воды",
+   "titleEn": "Illegal sand and gravel digging puts drinking water at risk in South Kazakhstan",
+   "publisher": "Otyrar",
+   "authors": "['Елена Бояршинова']",
+   "category": "News",
+   "date": "2016-07-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05.07.2016",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Turkistan Region"
+   ],
+   "location": "Aksukent, Sayram District, Turkistan Region, Kazakhstan",
+   "rivers": [
+    "Aksu"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal gravel extraction",
+    "Drinking water",
+    "Contracts terminated",
+    "Prosecutors",
+    "Fines"
+   ],
+   "summary": "Otyrar reports that councillors in the South Kazakhstan region demanded an end to illegal sand and gravel extraction, which they fear will leave Aksukent and nearby villages by the Aksu River without drinking water. The regional natural resources office has been responsible for guarding the subsoil since 2015. In that time contracts with 24 users were ended and 18 cases went to prosecutors. It also sent 58 notices to people digging illegally in Tolebi, Sayram and Ordabasy districts. Officials suggested lower fines, saying that the present ones are almost impossible to impose, and making local mayors answerable.",
+   "hasLocalSummary": false,
+   "limitations": "Reports a council committee meeting; the volume extracted and the evidence of harm to water supplies are not given. The region has since been renamed. English headline and summary are machine-assisted translations.",
+   "url": "https://otyrar.kz/2016/07/iz-za-nezakonnoj-dobychi-peska-i-graviya-zhiteli-yuko-riskuyut-ostatsya-bez-vody/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "перешла этому управлению в 2015 году",
+    "с 24 пользователями расторгнуты контракты, 18 дел переданы в прокуратуру",
+    "Отправлены 58 уведомлений тем, кто незаконно добывал строительные материалы"
+   ],
+   "siteType": "Riverbed"
   }
  ],
  "sources": [
@@ -2691,9 +2793,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Otyrar",
+   "url": "https://otyrar.kz/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-11",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-10",
    "date": "2026-12-15",

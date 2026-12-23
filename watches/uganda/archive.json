@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "uganda",
  "records": [
   {
@@ -3562,6 +3562,103 @@
     "The Ministry of Energy and Mineral Development is also developing the Building Substances Bill, 2025 that will regulate sand mining"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "UGA-085",
+   "title": "Experts Warn Of More Floods In Kasese",
+   "titleEn": "Experts Warn Of More Floods In Kasese",
+   "publisher": "Red Pepper",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2013-10-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: October 14, 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Kasese District"
+   ],
+   "location": "Nyakasanga, Kasese, Uganda",
+   "rivers": [
+    "River Nyamwamba"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Riverbank sand mining",
+    "Flood risk",
+    "Bridge damage",
+    "River course change",
+    "Livelihoods"
+   ],
+   "summary": "Red Pepper reports that environment officials in Kasese fear more floods if sand mining on the banks of the River Nyamwamba does not stop. A district report says that most of the sand used for building in Kasese town comes from the riverbanks and that the digging has made the river change its course. Floods in May had killed six people. The bridge between Nyakasanga and Rukooki is said to be at risk because sand is dug from under it. Miners work at night to avoid arrest. One of them said that he earns 40,000 to 60,000 shillings a day and has no other income. The municipal council decided in August to evict the miners, but had not done so.",
+   "hasLocalSummary": false,
+   "limitations": "The link between sand mining and flooding is the view of local officials; no measurements are given.",
+   "url": "https://redpepper.co.ug/experts-warn-of-more-floods-in-kasese/26040/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "floods ravaged the district leaving six people dead",
+    "he earns between 40,000 to 60,000 shillings every day"
+   ],
+   "siteType": "Riverbank"
+  },
+  {
+   "id": "UGA-086",
+   "title": "Parliament halts sand mining in Lwera",
+   "titleEn": "Parliament halts sand mining in Lwera",
+   "publisher": "93.3 KFM",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2016-10-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2016-10-19T11:15:46+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Kalungu District"
+   ],
+   "location": "Lwera wetland, Kalungu, Uganda",
+   "rivers": [
+    "Lake Victoria"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Temporary ban",
+    "Parliament",
+    "Fish farm licences",
+    "Wetland damage",
+    "Flood risk"
+   ],
+   "summary": "KFM reports that the natural resources committee of Uganda's Parliament announced a temporary ban on sand mining in the Lake Victoria wetlands while it investigates. The committee says that over 10 companies obtained licences for fish farming but turned to sand mining. Its chairperson said that the ban takes effect at once in Mpigi, Kalungu and Wakiso districts, until the National Environment Management Authority has checked the sites again. He added that mining in Lwera blocks the flow of water and puts the Kampala-Masaka highway at risk of flooding.",
+   "hasLocalSummary": false,
+   "limitations": "Short radio news item; the companies are not named or quoted. The date comes from the page source, as the page shows no publication date for the item.",
+   "url": "https://www.kfm.co.ug/parliament-halts-sand-mining-in-lwera/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "over 10 companies which obtained licenses into fish farming instead diverted into sand mining"
+   ],
+   "siteType": "Lakeshore wetland"
   }
  ],
  "sources": [
@@ -3814,9 +3911,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Red Pepper",
+   "url": "https://redpepper.co.ug/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "93.3 KFM",
+   "url": "https://www.kfm.co.ug/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-15",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-14",
    "date": "2026-12-15",

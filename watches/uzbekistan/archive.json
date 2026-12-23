@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "uzbekistan",
  "records": [
   {
@@ -3746,6 +3746,54 @@
     "Keça, 15 iyul kuni Örmon xöjaligi davlat qömitasi matbuot anjumani ötkazdi"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "UZB-076",
+   "title": "Незаконная добыча песчано-гравийной смеси нанесла Юкори-Чирчикскому району ущерб более чем на 4 миллиарда сумов",
+   "titleEn": "Illegal sand and gravel extraction near the Chirchik causes over 4 billion soums of damage",
+   "publisher": "Novosti Uzbekistana (nuz.uz)",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2025-04-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23.04.2025",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Uzbekistan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Tashkent Region"
+   ],
+   "location": "Nurafshon mahalla, Yukorichirchik District, Tashkent Region, Uzbekistan",
+   "rivers": [
+    "Chirchik"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Environmental damage",
+    "Inspection raid",
+    "Prosecutors"
+   ],
+   "summary": "The news site nuz.uz reports that an inspection by the Tashkent region ecology department and police found illegal extraction of sand and gravel near the Chirchik River in the Nurafshon mahalla of Yukorichirchik district. Machines without number plates were digging the material and loading it onto trucks. When officials tried to move the machines to an impound yard, the drivers ignored their orders and left. The damage to the environment was put at 4 billion 347 million soums. The case was sent to the regional prosecutor under the nature protection and subsoil laws.",
+   "hasLocalSummary": false,
+   "limitations": "Repeats an official statement; the volume extracted and the people responsible are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://nuz.uz/2025/04/23/nezakonnaya-dobycha-peschano-gravijnoj-smesi-nanesla-yukori-chirchikskomu-rajonu-ushherb-bolee-chem-na-4-milliarda-sumov/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "оценивается в 4 миллиарда 347 миллионов 712 тысяч 454 сумов"
+   ],
+   "siteType": "Riverbank"
   }
  ],
  "sources": [
@@ -3868,9 +3916,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Novosti Uzbekistana (nuz.uz)",
+   "url": "https://nuz.uz/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-13",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-12",
    "date": "2026-12-15",

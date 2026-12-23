@@ -77,7 +77,7 @@
         "ke-ewaso-ngiro-north",
         "ke-national"
       ],
-      "defaultBasin": "ke-athi",
+      "defaultBasin": "ke-national",
       "languages": [
         "English",
         "Swahili"
@@ -86,9 +86,10 @@
       "siteUrl": null,
       "repositoryUrl": null,
       "collectionPlan": "watches/kenya/collection-plan.json",
-      "collection": "Hosted by Global Sand and Gravel Watch. Seed collection of 19 November 2026 (sources read by AI research agents; dates and figures re-checked against each page), then a daily collector in this repository once its API keys are set. All records accepted by the editor.",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-11-19 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
       "hosted": true,
-      "archivePath": "watches/kenya/archive.json"
+      "archivePath": "watches/kenya/archive.json",
+      "region": "East Africa"
     },
     {
       "id": "rwanda",

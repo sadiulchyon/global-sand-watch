@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "egypt",
  "records": [
   {
@@ -384,6 +384,104 @@
     "أعمال التغذية بالرمال بمنطقة المعمورة قبل بداية موسم صيف 2027، وذلك ضمن مكونات مشروع"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "EGY-009",
+   "title": "بالصور- تفاصيل مشروع تغذية الشواطئ برمال من قاع البحر في الإسكندرية",
+   "titleEn": "Alexandria beaches to be refilled with sand from the seabed",
+   "publisher": "Masrawy",
+   "authors": "['محمد البدري', 'محمد عامر']",
+   "category": "News",
+   "date": "2026-11-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17/11/2026",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Egypt"
+   ],
+   "basins": [
+    "nile"
+   ],
+   "counties": [
+    "Alexandria"
+   ],
+   "location": "Sidi Gaber, Alexandria, Egypt",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Seabed sand",
+    "Coastal erosion",
+    "Corniche widening"
+   ],
+   "summary": "Masrawy reports that the governor of Alexandria announced the start of a national project to refill the beaches from Montaza to Sidi Gaber, and perhaps as far as Shatby, with sand from the seabed. The sand is to make up for beach lost to the widening of the Corniche and to erosion. It is part of a water ministry plan for the coast from Abu Qir to the Eastern Harbour, 8.50 kilometres long, with beaches at least 50 metres wide. Large pumps would draw the sand from the sea floor to the shore, which also keeps heavy trucks out of the city. The work is meant to be done before the next summer season.",
+   "hasLocalSummary": false,
+   "limitations": "Announcement by officials; the volume of sand, the dredging site at sea, the cost and an environmental assessment are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.masrawy.com/news/news_regions/details/2026/11/17/3080067",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "بطول يصل إلى 8.50 كيلومتر وبعرض لا يقل عن 50 متراً"
+   ],
+   "siteType": "Beach"
+  },
+  {
+   "id": "EGY-010",
+   "title": "وزير الرى: حماية شواطئ الإسكندرية بـ 750 مليون جنيه",
+   "titleEn": "Irrigation minister: 750 million pounds to protect the beaches of Alexandria",
+   "publisher": "Youm7",
+   "authors": "['أسماء نصار']",
+   "category": "News",
+   "date": "2016-07-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 يوليو 2016",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Egypt"
+   ],
+   "basins": [
+    "nile"
+   ],
+   "counties": [
+    "Alexandria"
+   ],
+   "location": "Bir Masoud, Alexandria, Egypt",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Submerged breakwaters",
+    "Coastal protection",
+    "Tourism"
+   ],
+   "summary": "Youm7 reports a visit by the irrigation minister to works that protect the coast of Alexandria between Bir Masoud and El Mahrousa. The head of the Shore Protection Authority said that the project has two submerged barriers with a total length of about 1600 metres, and that the beach behind them will be fed with sand to a width of about 30 metres. The first phase covers 2 kilometres and costs 250 million pounds. A second phase of 4 kilometres, from Sidi Gaber to El Silsila, was being studied at an estimated 500 million pounds, which brings the total to 750 million. Officials expect more visitors and jobs.",
+   "hasLocalSummary": false,
+   "limitations": "Based on officials; the source and volume of the sand are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.youm7.com/story/2016/7/26/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%89-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%B4%D9%88%D8%A7%D8%B7%D8%A6-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%A8%D9%80-750-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87/2816770",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "المرحلة الأولى بطول 2 كيلو متر لحمايه ساحل الإسكندرية واستعادة شواطئها بتكلفة 250 مليون جنيه",
+    "بطول 4 كيلومترات وبتكلفة تقديرية حوالى 500 مليون جنيه لتصل التكلفة فى المرحلتين إلى 750 مليون جنيه",
+    "حاجزين من الحواجز الغاطسة",
+    "بطول حـوالى 1600 متر",
+    "تغذية الشاطئ بالرمال خلف الحواجز الغاطسة بعرض حوالى 30 مترا"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -426,9 +524,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Masrawy",
+   "url": "https://www.masrawy.com/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Youm7",
+   "url": "https://www.youm7.com/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-4",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-3",
    "date": "2026-12-15",

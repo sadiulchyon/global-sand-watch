@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "pakistan",
  "records": [
   {
@@ -4274,6 +4274,53 @@
     "Section 144 on the lifting of sand and gravel in Malir district has been in force since years"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PAK-088",
+   "title": "Officials directed to protect natural beauty of Swat",
+   "titleEn": "Officials directed to protect natural beauty of Swat",
+   "publisher": "Dawn",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2021-01-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: January 27, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Pakistan"
+   ],
+   "basins": [
+    "indus"
+   ],
+   "counties": [
+    "Khyber Pakhtunkhwa"
+   ],
+   "location": "Saidu Sharif, Swat, Khyber Pakhtunkhwa, Pakistan",
+   "rivers": [
+    "Swat River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal gravel mining",
+    "Crushing plants",
+    "Enforcement",
+    "Landscape protection"
+   ],
+   "summary": "Dawn reports a meeting on illegal crushing plants and gravel mining in the Swat River, led by the commissioner of Malakand division. Officials said that several crushing plants stood in and around the river and that construction material was often dug there. The deputy commissioner of Swat said that about 63 plants had been identified for legal action. The commissioner told the mines and minerals department to prepare a plan, asked the district administration to support it, and said that illegal digging and crushing must stop at once.",
+   "hasLocalSummary": false,
+   "limitations": "Reports instructions given at a meeting, not their results; the plants are not listed, and the location given is the district seat.",
+   "url": "https://www.dawn.com/news/1603887",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "about 63 plants were identified in the district for taking legal action against them"
+   ],
+   "siteType": "Riverbed"
   }
  ],
  "sources": [
@@ -4459,6 +4506,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-15",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-14",
    "date": "2026-12-15",
