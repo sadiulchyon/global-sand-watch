@@ -89,7 +89,8 @@ SMALL_ISLANDS = {'PYF', 'COK', 'NIU', 'WLF', 'MSR', 'CYM', 'VGB', 'AIA', 'TCA', 
 # Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
-REVIEWED_WRONG = {  # 23 December 2026: first five lines, namesakes, offshore sites or a distant centre
+REVIEWED_WRONG = {  # 23 December 2026: first six lines, namesakes, offshore sites or a distant centre
+                  'argentina:ARG-068', 'brazil:BRA-281', 'india:IND-7342', 'india:IND-7352', 'poland:POL-052',
                   'south-korea:KOR-185', 'south-korea:KOR-189', 'south-korea:KOR-194', 'south-korea:KOR-196', 'south-korea:KOR-198', 'south-korea:KOR-199',
                   'taiwan:TWN-308', 'taiwan:TWN-309', 'taiwan:TWN-310', 'taiwan:TWN-285', 'taiwan:TWN-288', 'taiwan:TWN-292',
                   'taiwan:TWN-295', 'taiwan:TWN-296', 'mekong:MSW-2152', 'italy:ITA-233', 'india:IND-6216', 'bangladesh:BSW-b32c066de7a3f2c2',
