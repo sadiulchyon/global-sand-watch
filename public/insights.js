@@ -486,7 +486,7 @@ function themeYears(ctx, q) {
   const lead = maxBy(lines, l => rate(l.theme, full.length ? full : ys)), span = list => list.length > 1 ? `${list[0]}–${list.at(-1)}` : list[0];
   const said = `<strong>${esc(lead.name)}</strong> leads${lines.every(l => l === lead || l.pts.every((d,j) => d.p <= lead.pts[j].p)) ? ' every year' : ' overall'}. ` + (!change ? '' : Math.abs(change.b-change.a) < 5 ? `The mix has barely changed: no topic moved by more than ${Math.ceil(Math.abs(change.b-change.a))} percentage points between ${span(early)} and ${span(late)}.` :
     `${change.name === lead.name ? 'It' : `The largest change is in ${esc(change.name.toLowerCase())}, which`} went from ${pct(change.a)} in ${span(early)} to ${pct(change.b)} in ${span(late)}.`);
-  const narrow = innerWidth < 620, W = narrow ? 360 : 1000, H = narrow ? 300 : 360, L = narrow ? 32 : 44, R = narrow ? 92 : 170, T = 12, B = 28, fs = narrow ? 11 : 13;
+  const narrow = innerWidth < 620, W = narrow ? 360 : 1000, H = narrow ? 300 : 360, L = narrow ? 32 : 44, R = narrow ? 108 : 170, T = 12, B = 28, fs = narrow ? 11 : 13;
   const top = Math.max(10, Math.ceil(Math.max(...lines.flatMap(l => l.pts.map(d => d.p)))/10)*10), step = top > 50 ? 20 : 10;
   const X = y => L + (y-ys[0])/(ys.at(-1)-ys[0])*(W-L-R), Y = p => T + (1-p/top)*(H-T-B);
   const grid = Array.from({length:Math.floor(top/step)+1},(_,i)=>i*step).map(p => `<line x1="${L}" x2="${W-R}" y1="${Y(p)}" y2="${Y(p)}"/><text x="${L-7}" y="${Y(p)+4}" text-anchor="end">${p}%</text>`).join('') +
