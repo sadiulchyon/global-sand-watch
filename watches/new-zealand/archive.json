@@ -2477,6 +2477,59 @@
     "creating the beach would be about three times what"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "NZL-050",
+   "title": "Turning back the sands: $50m plan to stop a Napier beach washing away",
+   "titleEn": "Residents' $50m plan would use port dredgings to restore Napier's Westshore Beach",
+   "publisher": "1News (Local Democracy Reporting)",
+   "authors": "Linda Hall",
+   "category": "News",
+   "date": "2026-03-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Fri, Mar 6 (page shows \"Fri, Mar 6\"; its address carries 2026/03/06, which was a Friday; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Hawke's Bay"
+   ],
+   "location": "Westshore Beach, Napier, Hawke's Bay, New Zealand",
+   "rivers": [
+    "Hawke Bay"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Beneficial use of dredged sand",
+    "Coastal erosion",
+    "Public spending"
+   ],
+   "summary": "1News reports that Hawke's Bay Regional Council thinks a residents' plan to rebuild Westshore Beach in Napier with sand dredged by the port could work, but would need at least 15 years of commitment and up to $50 million. The port dredges 100,000 cubic metres of sand every two years and will move to yearly dredging. A council spokesperson says about 2 million cubic metres of sand is missing offshore and around 30,000 cubic metres washes away each year. For 39 years the councils have kept up a bank of fine gravel instead, which the residents' leader calls a waste of money.",
+   "hasLocalSummary": false,
+   "limitations": "The visible date shows no year; the page data gives 2026.",
+   "url": "https://www.1news.co.nz/2026/03/06/turning-back-the-sands-50m-plan-to-stop-a-napier-beach-washing-away",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "it would take at least 15 years of commitment and could require",
+    "an investment of up to $50 million. Andy Walker",
+    "the moment, the port dredges 100,000 cubic metres of sand every two years. In winter",
+    "is missing about 2 million cubic metres of sand in the area",
+    "area just offshore. Around 30,000 cubic metres washes away each year.",
+    "rocky, Westshore Beach. For 39 years,"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2609,9 +2662,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "1News (Local Democracy Reporting)",
+   "url": "https://www.1news.co.nz/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-14",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-13",
    "date": "2026-12-22",
