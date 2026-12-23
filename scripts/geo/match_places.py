@@ -599,6 +599,41 @@ def place_ita(location, C):
         return None if any(km(picked[0][1:3], e[1:3]) > FAR_KM for e in picked) else picked[0]
     return ('ADM2',) + provinces[0][1:] if provinces and not comuni else None
 
+# Records that name districts but get no single point above (several districts, or a district with places the lists lack)
+# get a point at the centre of each district named (owner, 23 December 2026). A part counts when it carries a district
+# word ("Patna district") or stands in a list closed by a plural ("Patna, Bhojpur and Rohtas districts"). Each must be a
+# district (ADM2, or a regency) found in one place only, inside the record's own states where it lists them; if any such
+# part cannot be found, or more than 12 are named, the record gets none. States, towns and villages are never used here.
+DISTRICT_ONLY = re.compile(r'\b(district|districts|county|counties|regency|regencies|zila|zilla)\b')
+DISTRICT_PLURAL = re.compile(r'\b(districts|counties|regencies)\b')
+def place_districts(location, C, iso, states=()):
+    if not location or iso in ('CHN', 'IDN') or iso in ADM1_COUNTIES: return []   # Chinese counties and Indonesian districts are third-level
+    location = re.sub(r'(?i)\bpolice district\b', 'police area', location)
+    location = re.sub(r'(?i)\bsub[- ]?(division|district)(s?)\b', r'sub\1\2', location)
+    if re.search(r'\b(eezs?|exclusive economic zones?)\b', norm(location)): return []
+    al, st = ALIASES.get(iso, {}), [norm(x) for x in states if x]
+    out = []
+    for chunk in re.split(r';', location):
+        plural = DISTRICT_PLURAL.search(norm(chunk))
+        for raw, p in split_parts(chunk):
+            worded = DISTRICT_ONLY.search(norm(raw))
+            if not p or not (worded or (plural and len(p.split()) <= 3)): continue
+            if not worded and (SKIP_RE.search(raw) or ADMIN_RE.search(norm(raw))): continue
+            if SKIP_RE.search(p): continue
+            if not worded and any(e[0] == 'ADM1' for e in C.exact.get(p, []) + C.units.get(p, [])): continue   # "..., Florida"
+            q = al.get(p, p) if p not in C.units else p
+            w = re.sub(r'\s+', ' ', ADMIN_RE.sub(' ', norm(raw))).strip(' -')
+            if STATE_DIRECTION.match(w) and w in C.units: q = w   # "East Godavari district"
+            if iso in COUNTRY_FORMS: q = country_form(raw, q, C, iso)
+            units = [e for e in C.units.get(q, []) if e[0] == 'ADM2']
+            if st and any(any(similar(e[3], x) for x in st) for e in units): units = [e for e in units if any(similar(e[3], x) for x in st)]
+            if not units or len({(round(e[1], 1), round(e[2], 1)) for e in units}) > 1: return []
+            e = units[0]
+            name = p.title() if q != p and al.get(p) == q else e[5]
+            if all(km(e[1:3], o[:2]) > 1 for o in out): out.append([round(e[1], 4), round(e[2], 4), 'district', name])
+    if len(out) == 1 and REGION_RE.search(norm(location)): return []   # "Mekong Delta: ..., Binh Thuy district": one of many places
+    return out if len(out) <= 12 else []
+
 def main():
     repo, geo = Path(sys.argv[1]), Path(sys.argv[2])
     report = Path(sys.argv[sys.argv.index('--report') + 1]) if '--report' in sys.argv else None
@@ -606,7 +641,7 @@ def main():
     idx = load(geo)
     hints_file = repo / 'lenses/place-hints.json'
     hints = json.loads(hints_file.read_text())['records'] if hints_file.exists() else {}
-    out, stats, lines = {}, defaultdict(lambda: [0, 0]), []
+    out, stats, lines, districts = {}, defaultdict(lambda: [0, 0]), [], {}
     for r in archive['records']:
         loc, hint = (r.get('location') or '').strip(), hints.get(r['gid'])
         if r['layer'] != 'Watch records' or not (loc or hint) or not r['countries'] or r['gid'] in REVIEWED_WRONG: continue
@@ -630,6 +665,11 @@ def main():
             if not hit and hint:
                 hit = place_ita(hint, idx[iso])
                 if hit: loc = 'HINT ' + hint
+        if not hit and iso in idx and loc:
+            pts = place_districts(loc, idx[iso], iso, states)
+            if pts:
+                districts[r['gid']] = pts
+                lines.append(f"{iso}\tdistricts\t{loc[:90]}\t=> " + '; '.join(x[3] for x in pts))
         if hit:
             # a district found under its older name ("Aurangabad") is shown as the record names it ("Chhatrapati Sambhajinagar")
             own = norm(re.sub(r'\([^)]*\)', ' ', hit[5]))
@@ -642,6 +682,7 @@ def main():
             lines.append(f"{iso}\t{LEVELS[hit[0]]}\t{loc[:90]}\t=> {hit[5]} ({hit[4] or '-'}, {hit[3] or '-'})")
     (repo / 'lenses').mkdir(exist_ok=True)
     (repo / 'lenses/places.json').write_text(json.dumps({'about': 'Approximate point for each watch record, matched by name from its location text to geoBoundaries admin units (CC BY 4.0) and Natural Earth populated places (public domain) by scripts/geo/match_places.py. A point marks the named unit, not the exact site.', 'records': dict(sorted(out.items()))}, ensure_ascii=False, separators=(',', ':')) + '\n')
+    (repo / 'lenses/place-districts.json').write_text(json.dumps({'about': 'Records that name districts but no single place: a point at the centre of each district named (geoBoundaries, CC BY 4.0), by scripts/geo/match_places.py.', 'records': dict(sorted(districts.items()))}, ensure_ascii=False, separators=(',', ':')) + '\n')
     lv = defaultdict(int)
     for v in out.values(): lv[v[2]] += 1
     summary = [f"placed {len(out)} of {sum(s[0] for s in stats.values())} records with location text or a place read from the text", 'by level: ' + ', '.join(f'{k} {v}' for k, v in sorted(lv.items(), key=lambda x: -x[1]))]

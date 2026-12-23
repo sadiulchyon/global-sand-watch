@@ -190,6 +190,9 @@ if (existsSync(placesPath)) {
   const placed = JSON.parse(read('lenses/places.json')).records;
   for (const [gid, p] of Object.entries(placed)) ok(Array.isArray(p) && Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180 && typeof p[2] === 'string' && typeof p[3] === 'string', `places: ${gid} has a point`);
   ok(archive.records.filter(r => r.place).length >= Object.keys(placed).length * .99, 'places merged into the archive');
+  const dPath = path.join(root, 'lenses/place-districts.json');
+  if (existsSync(dPath)) for (const [gid, pts] of Object.entries(JSON.parse(read('lenses/place-districts.json')).records))
+    ok(!placed[gid] && Array.isArray(pts) && pts.length >= 1 && pts.length <= 12 && pts.every(p => Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180 && p[2] === 'district' && typeof p[3] === 'string'), `district points: ${gid} has district centres and no single point`);
   if (existsSync(path.join(root, 'lenses/place-hints.json'))) {   // places read from each record's own text: every name must be in it
     const byGid = new Map(archive.records.map(r => [r.gid, r]));
     const plain = s => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ');
