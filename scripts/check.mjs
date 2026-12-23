@@ -314,7 +314,7 @@ const html = read('public/index.html');
 const page = html + read('public/app.js') + read('public/insights.js');
 for (const id of ['lit-regions', 'lens-regions', 'lens-unep', 'lens-benefits', 'lens-enforcement', 'lens-rivers', 'lens-volumes', 'lens-gaps', 'export-ris', 'toast', 'detail']) ok(page.includes(`id="${id}"`), `page has #${id}`);
 for (const ref of ['styles.css', 'atlas.css', 'time-layer.css', 'insights.css', 'policies.css', 'app.js', 'assets/mark.svg']) ok(html.includes(ref) && existsSync(path.join(root, 'public', ref)), `asset ${ref}`);
-for (const mod of ['core.js', 'map.js', 'util.js', 'insights.js', 'benefit-map.js', 'analysis.js', 'policies.js', 'policy-data.js', 'policy-summary.js', 'papers.js']) ok(existsSync(path.join(root, 'public', mod)), `module ${mod}`);
+for (const mod of ['core.js', 'map.js', 'util.js', 'insights.js', 'benefit-map.js', 'analysis.js', 'policies.js', 'policy-data.js', 'policy-summary.js', 'papers.js', 'about.js']) ok(existsSync(path.join(root, 'public', mod)), `module ${mod}`);
 ok(existsSync(path.join(root, 'public/world-shapes.js')), 'world shapes built');
 
 console.log(`${checks} checks passed · ${recs.length} records · ${archive.watches.filter(w => w.records).length} contributing watches`);
