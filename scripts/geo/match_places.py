@@ -90,7 +90,7 @@ SMALL_ISLANDS = {'PYF', 'COK', 'NIU', 'WLF', 'MSR', 'CYM', 'VGB', 'AIA', 'TCA', 
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
 REVIEWED_WRONG = {  # 23 December 2026: first two lines, namesakes, offshore sites or a distant centre
-                  'india:IND-5596', 'japan:JPN-046', 'united-states:USA-631', 'united-states:USA-652', 'india:IND-5748', 'india:IND-5768', 'india:IND-5829',
+                  'japan:JPN-056', 'japan:JPN-060', 'india:IND-5596', 'japan:JPN-046', 'united-states:USA-631', 'united-states:USA-652', 'india:IND-5748', 'india:IND-5768', 'india:IND-5829',
                   'india:IND-5873', 'india:IND-5777', 'canada:CAN-057', 'canada:CAN-058', 'chile:CHL-144', 'mexico:MEX-133', 'france:FRA-225',
                   'italy:ITA-212', 'south-korea:KOR-158', 'south-korea:KOR-160', 'south-korea:KOR-161', 'viet-nam:VNM-364', 'viet-nam:VNM-365',
                   'united-states:USA-240', 'china:CHN-1212', 'india:IND-4287', 'india:IND-4223', 'india:IND-2491', 'china:CHN-1254', 'brazil:BRA-225', 'dominican-republic:DOM-007', 'viet-nam:VNM-162', 'india:IND-582', 'mekong:MSW-934', 'bangladesh:BSW-a46fd83725401c48', 'india:IND-649', 'jamaica:JAM-009',
