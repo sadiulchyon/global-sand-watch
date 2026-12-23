@@ -193,6 +193,13 @@ if (existsSync(placesPath)) {
   const dPath = path.join(root, 'lenses/place-districts.json');
   if (existsSync(dPath)) for (const [gid, pts] of Object.entries(JSON.parse(read('lenses/place-districts.json')).records))
     ok(!placed[gid] && Array.isArray(pts) && pts.length >= 1 && pts.length <= 12 && pts.every(p => Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180 && p[2] === 'district' && typeof p[3] === 'string'), `district points: ${gid} has district centres and no single point`);
+  const oPath = path.join(root, 'lenses/place-overture.json');
+  if (existsSync(oPath)) {
+    const fold = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[đð]/g, 'd').replace(/ł/g, 'l').replace(/ø/g, 'o').replace(/ı/g, 'i').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, ' ').trim();
+    const byGid = new Map(archive.records.map(r => [r.gid, r]));
+    for (const [gid, p] of Object.entries(JSON.parse(read('lenses/place-overture.json')).records))
+      ok(!placed[gid] && Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180 && typeof p[3] === 'string' && fold(byGid.get(gid)?.location).includes(fold(p[3])), `Overture point: ${gid} is unplaced and its place is named in its location`);
+  }
   if (existsSync(path.join(root, 'lenses/place-hints.json'))) {   // places read from each record's own text: every name must be in it
     const byGid = new Map(archive.records.map(r => [r.gid, r]));
     const plain = s => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ');
