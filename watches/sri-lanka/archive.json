@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "watch": "sri-lanka",
  "records": [
   {
@@ -5292,6 +5292,101 @@
     "took legal action against 17 unauthorized sand storage yards operating in Kandakadu, Kinniya"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "LKA-112",
+   "title": "Extended beaches at the cost of coral reefs? - News Features",
+   "titleEn": "Extended beaches at the cost of coral reefs? Offshore sand pumped to Kalutara and Mount Lavinia",
+   "publisher": "Daily Mirror",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-04-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 April 2020",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [],
+   "location": "Calido Beach, Kalutara, Western Province, Sri Lanka",
+   "rivers": [
+    "Indian Ocean",
+    "Kalu Ganga"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Seabed sand",
+    "Reef impact",
+    "Coastal erosion"
+   ],
+   "summary": "Sri Lanka's Daily Mirror reports concern among environmentalists over a project that pumps offshore sand to the shore between Mount Lavinia and Angulana and at Calido Beach in Kalutara. It is estimated to cost approximately Rs. 890 million and was awarded to the Danish company Rohde Nielsen. A total of 300,000 cubic metres of sand will be used. An official says the work answers erosion near the Kalu Ganga mouth, and that fishermen who first protested against the pumping now want more of it.",
+   "hasLocalSummary": false,
+   "limitations": "Reef damage is a concern raised by critics, not a measured result. Unrecognised province names omitted: Western Province.",
+   "url": "https://www.dailymirror.lk/news-features/Extended-beaches-at-the-cost-of-coral-reefs/131-187341",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "The project is estimated to cost approximately Rs. 890 million and the contract",
+    "sea off Ratmalana. A total 300,000 cubic metres of sand will be used for the filling"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "LKA-113",
+   "title": "Project successful beyond expectations - Coast Conservation Dept - Front Page",
+   "titleEn": "Artificial beach at Mount Lavinia and Kalutara 'successful beyond expectations', department says",
+   "publisher": "Daily Mirror",
+   "authors": "Chaturanga Samarawickrama",
+   "category": "News",
+   "date": "2021-03-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 March 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [],
+   "location": "Mount Lavinia, Colombo, Western Province, Sri Lanka",
+   "rivers": [
+    "Indian Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Tourism",
+    "Project outcome"
+   ],
+   "summary": "Sri Lanka's Coast Conservation Department told the Daily Mirror that the artificial beach built along the coast south of Colombo had succeeded beyond expectations. The project made 2 km of beach at Calido Beach in Kalutara, a stretch between Ratmalana and Angulana, and 500 m at Mount Lavinia, where 150,000 m3 of sand was placed. It also aimed to create a 15 m beach at Wellawatte as the sand spread. The department says the beach may help tourism, and a hotel chef welcomed it.",
+   "hasLocalSummary": false,
+   "limitations": "The verdict of success comes from the department that ran the project. Unrecognised province names omitted: Western Province.",
+   "url": "https://dailymirror.lk/front-page/Project-successful-beyond-expectations-Coast-Conservation-Dept/238-208531",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "an artificial beach stretching 2 km made in",
+    "Ratmalana-Angulana stretch and 500 m in Mount Lavinia By Chaturanga Samarawickrama",
+    "sand engine method. 150,000 m3 of sand was placed on Mount Lavinia beach and is expected",
+    "project aimed to create a 15 m beach at Wellawatte through the sand"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -5517,6 +5612,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-16",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-20-15",
    "date": "2026-12-20",

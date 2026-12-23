@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "senegal",
  "records": [
   {
@@ -2387,6 +2387,57 @@
     "Les 16 m³ de sable de dune coûtent en moyenne nationale 79 226 FCFA, contre 88 836 FCFA au deuxième trimestre 2026 et 93 026 FCFA au troisième trimestre 2025."
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SEN-051",
+   "title": "Restaurer les plages et protéger le littoral pour relancer le tourisme et la pêche à Saly",
+   "titleEn": "Saly's beaches restored with sand and groynes to revive tourism and fishing",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2023-06-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01 juin 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Thiès"
+   ],
+   "location": "Saly, Mbour, Thiès, Senegal",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Tourism",
+    "Fishing communities",
+    "Foreign funding"
+   ],
+   "summary": "The World Bank looks back at the restoration of the beaches at Saly, a resort on Senegal's Petite Côte that lost its sand to erosion. The project restored 325,000 square metres of beach and built 19 groynes and breakwaters to hold 7 km of shore. The wider tourism and enterprise project had a budget of 74 million dollars. The Bank says hotels and fishing villages both benefited.",
+   "hasLocalSummary": false,
+   "limitations": "Written by the funder. The budget covers the whole project, not sand alone. English headline and summary are machine-assisted translations.",
+   "url": "https://www.banquemondiale.org/fr/news/feature/2023/06/01/beach-restoration-and-coastal-protection-to-revive-tourism-and-fishing-in-saly",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "a aidé à rétablir 325 000 m 2 de plages,",
+    "la construction de 19 épis et brise-lames pour stabiliser une",
+    "pour stabiliser une étendue de 7 km de plage contre",
+    "ans, assorti d'un budget de 74 millions de dollars est financé par"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2619,9 +2670,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://www.banquemondiale.org/",
+   "kind": "Context",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-11",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-10",
    "date": "2026-12-15",

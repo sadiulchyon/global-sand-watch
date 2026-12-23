@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "thailand",
  "records": [
   {
@@ -4102,6 +4102,53 @@
     "เนื้อที่ประมาณ 0-0-41 ไร่"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "THA-085",
+   "title": "6 มิถุนายน 2563 “อธิรัฐ” สั่งลุยเสริมทราย “หาดจอมเทียน” เสร็จ ธ.ค. 65 – สำนักงานนโยบายและแผนทรัพยากรธรรมชาติและสิ่งแวดล้อม",
+   "titleEn": "Pattaya Beach refill finished with 363,470 cubic metres of sand; Jomtien ordered next",
+   "publisher": "Office of Natural Resources and Environmental Policy and Planning (ONEP)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-06-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 6 มิถุนายน 2563 (Thai Buddhist calendar date on the page; Gregorian date converted by the research agent)",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "th-other"
+   ],
+   "counties": [
+    "Chon Buri"
+   ],
+   "location": "Pattaya Beach, Bang Lamung, Chon Buri, Thailand",
+   "rivers": [
+    "Gulf of Thailand"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Tourism"
+   ],
+   "summary": "A news digest on the site of Thailand's environmental policy office says the deputy transport minister ordered sand filling at Jomtien Beach to go ahead, after the earlier refill of neighbouring Pattaya Beach. The Pattaya work was completed on 28 February 2562 in the Thai calendar. It covered 28 km of shore, made the beach 35 metres wide and used 363,470 cubic metres of sand. The beach area grew by more than 98,000 square metres.",
+   "hasLocalSummary": false,
+   "limitations": "A digest of press coverage, not a technical report; the date is the one in its headline. The Thai year 2562 is 2019. English headline and summary are machine-assisted translations.",
+   "url": "https://www.onep.go.th/?p=9997",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "ซึ่งดำเนินการ แล้วเสร็จเมื่อวันที่ 28 ก.พ. 2562 ความยาว 2.8 ก.ม. ความกว้าง 35 ม. ปริมาณทราย 363,470 ลบ.ม.",
+    "เพิ่มขึ้นกว่า 98,000 ตร.ม"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -4317,6 +4364,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-18",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-17",
    "date": "2026-12-15",

@@ -14150,6 +14150,102 @@
     "Minggu (11/10/2026)"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "IDN-292",
+   "title": "Bagaimana Selamatkan Pantai Bali dari Abrasi?",
+   "titleEn": "How to save Bali's beaches from erosion? Japanese-funded sand filling moves to a second phase",
+   "publisher": "Mongabay Indonesia",
+   "authors": "Luh De Suriyani",
+   "category": "News",
+   "date": "2026-02-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17 Feb 2026",
+   "studyPeriod": "Not specified",
+   "language": "Indonesian",
+   "countries": [
+    "Indonesia"
+   ],
+   "basins": [
+    "id-coast"
+   ],
+   "counties": [
+    "Bali"
+   ],
+   "location": "Kuta Beach, Badung, Bali, Indonesia",
+   "rivers": [
+    "Indian Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Foreign funding",
+    "Tourism"
+   ],
+   "summary": "Mongabay Indonesia reports on erosion along Bali's beaches and on the second phase of a beach conservation project funded by Japan with 9.85 billion yen, about Rp1.08 trillion. It recalls that the first phase placed 520,000 cubic metres of sand at Kuta. Visitors to Kuta now find sandbags holding back freshly placed sand as waves remove it, and a masseur blames the airport reclamation nearby for the loss. (In the article, 'miliar' means billion.)",
+   "hasLocalSummary": false,
+   "limitations": "The cause of erosion given by the beach worker is an opinion. English headline and summary are machine-assisted translations.",
+   "url": "https://mongabay.co.id/2026/02/17/bagaimana-selamatkan-pantai-bali-dari-abrasi/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "dana sebesar Rp9,85 miliar yen atau sekitar Rp1,08 triliun untuk melanjutkan proyek",
+    "di Kuta dengan pengisian pasir sebanyak 520.000 meter kubik, pembangunan pemecah"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "IDN-293",
+   "title": "Tourists And Community Work To Revive Bali’s Iconic Kuta Beach",
+   "titleEn": "Kuta Beach to be refilled with sand from the sea off Jimbaran as volunteers shore it up",
+   "publisher": "The Bali Sun",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-10-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: October 21, 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Indonesia"
+   ],
+   "basins": [
+    "id-coast"
+   ],
+   "counties": [
+    "Bali"
+   ],
+   "location": "Kuta Beach, Badung, Bali, Indonesia",
+   "rivers": [
+    "Indian Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Seabed sand",
+    "Tourism"
+   ],
+   "summary": "The Bali Sun reports that residents and tourists joined with shovels to build a sand embankment at Kuta Beach while the area waits for a larger refill. The river basin agency plans sand filling along 5.5 kilometres in the Kuta and Seminyak areas, due to start at the end of October. About 610,000 cubic metres of sand will be taken from the sea off Jimbaran. Coastal erosion has troubled Kuta for decades and the beach was recently hit by high waves and tidal flooding.",
+   "hasLocalSummary": false,
+   "limitations": "Planned volume; the article does not report the amount placed.",
+   "url": "https://thebalisun.com/?p=49459",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Sand filling will be carried out for 5.5 kilometers. We will",
+    "area in Jimbaran. The volume of sand that will be taken is around 610,000 cubic meters"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -15352,9 +15448,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The Bali Sun",
+   "url": "https://thebalisun.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-17",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-16",
    "date": "2026-12-22",

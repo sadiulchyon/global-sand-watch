@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "watch": "cuba",
  "records": [
   {
@@ -563,6 +563,53 @@
     "Desde ese primer vertimiento de 1987, se han realizado otros, el más importante en 1998"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "CUB-012",
+   "title": "Cuba recupera playas en medio de la pandemia de COVID-19",
+   "titleEn": "Cuba rebuilds beaches while the pandemic keeps tourists away",
+   "publisher": "OnCuba News",
+   "authors": "Redacción OnCuba",
+   "category": "News",
+   "date": "2021-02-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: febrero 28, 2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Cuba"
+   ],
+   "basins": [
+    "cu-coast"
+   ],
+   "counties": [
+    "Ciego de Ávila"
+   ],
+   "location": "Cayo Paredón Grande, Ciego de Ávila, Cuba",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Tourism",
+    "Coastal erosion",
+    "Public works"
+   ],
+   "summary": "OnCuba News reports that Cuba used the fall in tourism during the pandemic to place sand on beaches at resorts such as Varadero with heavy machinery. The coastal engineering head of the state firm Inversiones Gamma says about 400 thousand cubic metres of sand went to Cayo Paredón Grande, off Ciego de Ávila. At Varadero, crews also demolished concrete structures that hindered the natural working of the beach.",
+   "hasLocalSummary": false,
+   "limitations": "Figures come from the company that does the work. English headline and summary are machine-assisted translations.",
+   "url": "https://oncubanews.com/?p=328146",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "año planean volcar alrededor de 400 mil metros cúbicos de arena en Cayo Paredón Grande, al norte"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -625,9 +672,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "OnCuba News",
+   "url": "https://oncubanews.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-6",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-5",
    "date": "2026-12-14",

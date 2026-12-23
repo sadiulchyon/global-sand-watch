@@ -1329,6 +1329,55 @@
     "mod 10,5 mio. m 3 i 2012"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "DNK-030",
+   "title": "Kystdirektoratet vil stoppe havets fråden med usædvanlige sandbunker",
+   "titleEn": "Danish Coastal Authority considers Dutch-style 'sand motors' to feed beaches",
+   "publisher": "Ingeniøren",
+   "authors": "Thomas Djursing",
+   "category": "News",
+   "date": "2011-04-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4. april 2011",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "dk-baltic"
+   ],
+   "counties": [
+    "Capital Region"
+   ],
+   "location": "Tisvildeleje, Gribskov, Capital Region, Denmark",
+   "rivers": [
+    "Kattegat"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Sand engine",
+    "Coastal erosion",
+    "Public spending"
+   ],
+   "summary": "Ingeniøren reports that the Danish Coastal Authority is considering the Dutch idea of a sand motor: one huge heap of sand placed at the end of a coast, which currents, waves and wind then spread along it. Denmark spends close to 86 million kroner a year on sand nourishment. For the stretch of about 20 kilometres between Tisvildeleje and Munkerup in Gribskov, the paper says the method could save around one million kroner a year. It could also leave more room for birds, seals and surfers.",
+   "hasLocalSummary": false,
+   "limitations": "An idea under study in 2011; the savings are estimates. English headline and summary are machine-assisted translations.",
+   "url": "https://ing.dk/artikel/kystdirektoratet-vil-stoppe-havets-fraaden-med-usaedvanlige-sandbunker",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Danmark årligt bruger knap 86 millioner kroner årligt på sandfodring og anden kystsikring",
+    "en strækning på cirka 20 kilometer mellem Tisvildeleje og Munkerup kan der spares",
+    "kan der spares omkring en million kroner om året, vurderer kystteknisk"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1421,9 +1470,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ingeniøren",
+   "url": "https://ing.dk/",
+   "kind": "News",
+   "languages": [
+    "Danish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-6",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-5",
    "date": "2026-12-22",

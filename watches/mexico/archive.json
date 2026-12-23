@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "watch": "mexico",
  "records": [
   {
@@ -5835,6 +5835,109 @@
    "collectedAt": "2026-12-19",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "MEX-117",
+   "title": "Mexican Caribbean Beach Restoration Project Begins - Cruise Industry News",
+   "titleEn": "Beach restoration begins at Cancún, Playa del Carmen and Cozumel",
+   "publisher": "Cruise Industry News",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2009-07-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: July 27, 2009",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Quintana Roo"
+   ],
+   "location": "Cancún, Benito Juárez, Quintana Roo, Mexico",
+   "rivers": [
+    "Caribbean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Seabed sand",
+    "Tourism",
+    "Public spending"
+   ],
+   "summary": "Cruise Industry News reports that Cancún, the Riviera Maya and Cozumel will have their beaches rebuilt before the winter season. The contractor Mexicana de Dragados plans to extract nearly 247 million cubic feet of sand from underwater in five months and spread it along an 11-mile stretch of shore. Cancún's beaches are to be 44 yards wide. The work is paid from a 900-million-peso (68-million-dollar) trust with federal, state and municipal money.",
+   "hasLocalSummary": false,
+   "limitations": "Trade press based on tourism promotion material; planned volumes.",
+   "url": "https://cruiseindustrynews.com/cruise-news/2009/07/72709-mexican-caribbean-beach-restoration-project-begins",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "sand to an 11-mile stretch of beachfront, helping the",
+    "next 10 years. In five months, Mexicana de",
+    "plans to extract nearly 247 million cubic feet of sand from underwater and use it",
+    "beaches will be 44 yards wide, Playa del",
+    "Commission by a 900-million-peso (68-million-dollar) trust with federal, state"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "MEX-118",
+   "title": "Avalan el rescate de arenales en zona exclusiva de Puerto Cancún",
+   "titleEn": "Mexico approves sand refill for a private stretch of beach at Puerto Cancún",
+   "publisher": "PorEsto",
+   "authors": "Elisa Rodríguez",
+   "category": "News",
+   "date": "2026-02-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 de Feb de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Quintana Roo"
+   ],
+   "location": "Puerto Cancún, Cancún, Benito Juárez, Quintana Roo, Mexico",
+   "rivers": [
+    "Caribbean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Permitting",
+    "Tourism",
+    "Coastal erosion",
+    "Dispute"
+   ],
+   "summary": "PorEsto reports that Mexico's environment ministry approved a beach project at Puerto Cancún. It would place 28 thousand cubic metres of sand to restore 785 metres of eroded shore, at a cost of 16 million pesos plus two million a year for upkeep. A much larger state plan, to restore 33 kilometres of beach at Cancún, Puerto Morelos, Playa del Carmen and Cozumel, is still awaiting a decision and is opposed by at least 20 environmental organisations.",
+   "hasLocalSummary": false,
+   "limitations": "The approval covers the private project only. English headline and summary are machine-assisted translations.",
+   "url": "https://www.poresto.com/quintana-roo/cancun/2026/2/28/avalan-el-rescate-de-arenales-en-zona-exclusiva-de-puerto-cancun.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Cancún, que contempla 28 mil metros cúbicos de arena para rehabilitar 785 metros de costa erosionada,",
+    "costa erosionada, con inversión de 16 millones de pesos. Doble alerta",
+    "de pesos más dos millones anuales para mantenimiento. En tanto,",
+    "la MIA para rehabilitar 33 kilómetros de arenales en",
+    "enfrenta reclamos de al menos 20 organizaciones ambientalistas que pidieron a"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -6317,9 +6420,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Cruise Industry News",
+   "url": "https://cruiseindustrynews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-16",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-19-15",
    "date": "2026-12-19",

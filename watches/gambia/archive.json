@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "gambia",
  "records": [
   {
@@ -2340,6 +2340,56 @@
     "According to Section 3 of the relevant environmental act"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "GMB-050",
+   "title": "Disappearing beaches in Gambia",
+   "titleEn": "Disappearing beaches in Gambia: half the sand of a $20 million refill was gone in two years",
+   "publisher": "Grist",
+   "authors": "Lynn Morris",
+   "category": "News",
+   "date": "2009-10-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Oct 30, 2009",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Gambia"
+   ],
+   "basins": [
+    "gm-coast"
+   ],
+   "counties": [
+    "West Coast"
+   ],
+   "location": "Kololi, Kombo North, West Coast Region, Gambia",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Tourism",
+    "Durability"
+   ],
+   "summary": "Grist reports from the Gambian coast, where tourism depends on beaches that are eroding. The country embarked on a $20 million beach replenishment project that left the beach more than 100 metres wide. After just two years half the sand had disappeared, and at one point only 26 metres remained. The article uses the case to ask how a poor country with an economy tied to its beaches can keep paying for sand that the sea removes.",
+   "hasLocalSummary": false,
+   "limitations": "The location is the main tourist strip where the works took place.",
+   "url": "https://grist.org/article/disappearing-beaches-in-gambia",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "ago, the government embarked on a $20 million beach replenishment project. Head of",
+    "creating a beach more than a 100 meters (328 feet) wide. After just",
+    "(328 feet) wide. After just two years half the sand had disappeared and now it",
+    "the work with just 26 meters (85 feet) between the"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2472,9 +2522,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Grist",
+   "url": "https://grist.org/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-8",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

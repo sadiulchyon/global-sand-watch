@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "watch": "malaysia",
  "records": [
   {
@@ -6329,6 +6329,104 @@
     "kita benarkan projek itu dijalankan dalam percubaan selama enam bulan"
    ],
    "siteType": "river channel"
+  },
+  {
+   "id": "MYS-133",
+   "title": "Projek kawalan hakisan selamatkan Pantai Tok Jembal",
+   "titleEn": "RM73.5 million erosion project with sand nourishment to save Tok Jembal beach",
+   "publisher": "Utusan Malaysia",
+   "authors": "Zaid Mohd Noor",
+   "category": "News",
+   "date": "2023-01-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30 Januari 2023",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-coast"
+   ],
+   "counties": [
+    "Terengganu"
+   ],
+   "location": "Tok Jembal Beach, Kuala Nerus, Terengganu, Malaysia",
+   "rivers": [
+    "South China Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Fishing communities",
+    "Public spending"
+   ],
+   "summary": "Utusan Malaysia reports on the second phase of erosion control at Tok Jembal beach in Kuala Nerus, Terengganu, with a budget of RM73.5 million. The works include a groyne of 180 metres, two revetments of 750 metres, a training wall of 50 metres, and beach sand nourishment. The article speaks of 4.4 kilometres of eroded shore. Officials say the project gives lasting protection to residents and fishermen.",
+   "hasLocalSummary": false,
+   "limitations": "The article gives the added beach space in cubic metres, which may be an error, so the figure is left out. English headline and summary are machine-assisted translations.",
+   "url": "https://www.utusan.com.my/nasional/2023/01/projek-kawalan-hakisan-selamatkan-pantai-tok-jembal/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "2 yang melibatkan peruntukan berjumlah RM73.5 juta memberi manfaat dan",
+    "melibatkan pembinaan sebuah terminal groyne sepanjang 180 meter, dua lapis lindung sepanjang 750 meter, pembinaan dinding latihan sepanjang 50 meter dan kerja penyuburan",
+    "pantai sepanjang pantai sepanjang 4.4 kilometer yang terhakis, selain menghasilkan"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "MYS-134",
+   "title": "RM1 juta diperlukan tambak hakisan pantai Teluk Batik",
+   "titleEn": "RM1 million needed to refill storm-eroded Teluk Batik beach",
+   "publisher": "Sinar Harian",
+   "authors": "Saifullah Ahmad",
+   "category": "News",
+   "date": "2025-11-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 November 2025",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-coast"
+   ],
+   "counties": [
+    "Perak"
+   ],
+   "location": "Teluk Batik Beach, Lumut, Manjung, Perak, Malaysia",
+   "rivers": [
+    "Strait of Malacca"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Storm damage",
+    "Coastal erosion",
+    "Public spending"
+   ],
+   "summary": "Sinar Harian reports that Malaysia's drainage and irrigation department estimates it needs RM1 million to refill Teluk Batik beach in Perak with sand, after storms and high waves from 23 to 25 November eroded it badly. About 200 metres of shoreline retreated. A member of the state government says the sand filling must be done quickly to restore the beach and keep visitors safe, and that a breakwater could be considered after further study.",
+   "hasLocalSummary": false,
+   "limitations": "An estimate made days after the storm; the work was not yet approved. English headline and summary are machine-assisted translations.",
+   "url": "https://www.sinarharian.com.my/article/758543/edisi/perak/rm1-juta-diperlukan-tambak-hakisan-pantai-teluk-batik",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "menganggarkan kos sebanyak RM1 juta diperlukan bagi melaksanakan kerja-kerja penambakan pasir di Pantai Teluk",
+    "dan gelora laut pada 23 hingga 25 November lalu. Exco Infrastruktur,",
+    "pantai sehingga menyebabkan kira-kira 200 meter garis pantai mengundur, selain menjejaskan"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -6574,6 +6672,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-14",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-19-13",
    "date": "2026-12-19",

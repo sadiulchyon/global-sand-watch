@@ -3361,6 +3361,107 @@
     "hearing at 10:30am on Wednesday 25th June 2025"
    ],
    "siteType": "lake bed"
+  },
+  {
+   "id": "GBR-071",
+   "title": "Next phase of beach management work gets underway",
+   "titleEn": "Kent council to move 142,000 tonnes of shingle between Hythe and Folkestone",
+   "publisher": "Folkestone & Hythe District Council",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-10-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 31 October 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "England"
+   ],
+   "location": "Hythe, Folkestone and Hythe, Kent, England, United Kingdom",
+   "rivers": [
+    "English Channel"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Shingle recycling",
+    "Flood protection",
+    "Public works"
+   ],
+   "summary": "Folkestone & Hythe District Council announces the next round of beach works between Fisherman's Beach in Hythe and Folkestone Harbour. From 4 November contractors will recycle and regrade shingle along the shore for up to eight weeks, moving 142,000 tonnes. The council says the work, carried out twice a year, shields the sea wall and helps protect more than 3,000 homes and businesses from flooding.",
+   "hasLocalSummary": false,
+   "limitations": "Shingle is moved along the same shore, not brought from elsewhere.",
+   "url": "https://www.folkestone-hythe.gov.uk/news/article/288/next-phase-of-beach-management-work-gets-underway",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "which will see 142,000 tonnes of shingle moved on this occasion, is carried",
+    "helping to protect more than 3,000 homes and businesses from",
+    "Folkestone Harbour on Monday 4 November – a process",
+    "a process that takes up to eight weeks to complete. This"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "GBR-072",
+   "title": "Whole load of heavy lifting for district's coastline",
+   "titleEn": "£2.35m secured to keep recycling shingle on the Hythe to Folkestone shore",
+   "publisher": "Folkestone & Hythe District Council",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-11-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 November 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "England"
+   ],
+   "location": "Hythe, Folkestone and Hythe, Kent, England, United Kingdom",
+   "rivers": [
+    "English Channel"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Shingle recycling",
+    "Flood protection",
+    "Public spending"
+   ],
+   "summary": "Folkestone & Hythe District Council reports that work has begun to recycle and regrade around 100,000 tonnes of shingle on the shore between Fisherman's Beach and Folkestone Harbour. It has been done twice a year since 2004 to shield the sea wall and helps protect more than 3,000 homes and businesses from flooding. The council says it secured £2.35m from the Environment Agency this year so that the programme can continue for the next five years.",
+   "hasLocalSummary": false,
+   "limitations": "Shingle is moved along the same shore, not brought from elsewhere.",
+   "url": "https://www.folkestone-hythe.gov.uk/news/article/379/whole-load-of-heavy-lifting-for-district-s-coastline",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "12 November 2025 Around 100,000 tonnes of shingle – the equivalent",
+    "to help protect more than 3,000 homes and businesses from",
+    "been carried out twice a year since 2004 to reduce the",
+    "We secured £2.35m of Environment Agency funding earlier this year",
+    "programme can continue for the next five years"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3653,9 +3754,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Folkestone & Hythe District Council",
+   "url": "https://www.folkestone-hythe.gov.uk/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-12",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-11",
    "date": "2026-12-22",

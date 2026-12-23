@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "france",
  "records": [
   {
@@ -10395,6 +10395,55 @@
     "les treize communes concernées et la Communauté d'agglomération de Lannion"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "FRA-223",
+   "title": "Dans le Sud-Ouest, un chantier de réensablement massif pour lutter contre l'érosion",
+   "titleEn": "Massive sand refill at Soulac-sur-Mer to slow erosion",
+   "publisher": "Linfodurable (with AFP)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-04-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10/04/2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "France"
+   ],
+   "basins": [
+    "fr-atlantic"
+   ],
+   "counties": [
+    "Nouvelle-Aquitaine"
+   ],
+   "location": "Soulac-sur-Mer, Gironde, Nouvelle-Aquitaine, France",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Dredging",
+    "Public spending"
+   ],
+   "summary": "Linfodurable and AFP report from the south beach of Soulac-sur-Mer, where two dredgers of the Danish firm Rohde Nielsen pump sand ashore through long pipes. The aim is to add some 200,000 m3 along one kilometre. The shore there retreats by up to eight metres a year and loses between 300 and 400,000 m3 of sand annually. The work costs some 3.5 million euros, paid mainly by the EU, the region and the state. An official calls it a test meant to lessen erosion, not to stop it.",
+   "hasLocalSummary": false,
+   "limitations": "Costs and volumes are planned figures for work in progress. English headline and summary are machine-assisted translations.",
+   "url": "https://www.linfodurable.fr/dans-le-sud-ouest-un-chantier-de-reensablement-massif-pour-lutter-contre-lerosion-55863",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "opération est d'injecter quelque 200.000 m3 de sable sur un kilomètre de long, alors que",
+    "que Soulac perd entre 300 à 400.000 m3 de sable annuellement.",
+    "semaines, va coûter quelque 3,5 millions d'euros, principalement financée"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -10877,9 +10926,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Linfodurable (with AFP)",
+   "url": "https://www.linfodurable.fr/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-14",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-13",
    "date": "2026-12-15",

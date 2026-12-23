@@ -2379,6 +2379,104 @@
     "approximately 1,500m3 per year on average from exposed gravel beaches"
    ],
    "siteType": "river bed"
+  },
+  {
+   "id": "NZL-048",
+   "title": "More sand given to coastal effort",
+   "titleEn": "Dunedin stockpiles free sand from a housing site to repair its southern beaches",
+   "publisher": "Otago Daily Times",
+   "authors": "Andrew Marshall",
+   "category": "News",
+   "date": "2021-09-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: September 21, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Otago"
+   ],
+   "location": "St Clair, Dunedin, Otago, New Zealand",
+   "rivers": [
+    "Pacific Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Land-sourced sand",
+    "Trucking"
+   ],
+   "summary": "The Otago Daily Times reports that about 8500cum of sand will be tipped at the end of Kettle Park, behind St Clair beach in Dunedin, for erosion protection and dune repair. About 8000cum was stored near Tahuna Park the month before. The sand is a gift to the city council from the developer of a housing site at Tomahawk. Moving it takes about 30 truckloads a day over several weeks.",
+   "hasLocalSummary": false,
+   "limitations": "The sand was stockpiled for later use on the dunes and beach.",
+   "url": "https://www.odt.co.nz/news/dunedin/more-sand-given-coastal-effort",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "to St Clair. About 8500cum of sand will be dumped at the western",
+    "This comes after about 8000cum of sand was stored next to the",
+    "Ocean Heights site, about 30 truckloads being transported every"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "NZL-049",
+   "title": "Why we're replenishing the Westshore Bund – and what happens next",
+   "titleEn": "Why Hawke's Bay council is again topping up the Westshore gravel bank",
+   "publisher": "Hawke's Bay Regional Council",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-11-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 November 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Hawke's Bay"
+   ],
+   "location": "Westshore Beach, Napier, Hawke's Bay, New Zealand",
+   "rivers": [
+    "Hawke Bay"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Gravel replenishment",
+    "Coastal erosion",
+    "Public works"
+   ],
+   "summary": "Hawke's Bay Regional Council explains its yearly top-up of the 750-metre gravel bank that protects homes at Westshore in Napier. Contractors place gravel and fine pebbles along the front and reshape it, starting on 25 November. The council's coastal specialist says waves push coarser gravel north and carry finer sediment offshore, so the bank must be refilled. Renourishing the beach with sand dredged from the port channel is another option, he says, but making the beach would cost about three times as much.",
+   "hasLocalSummary": false,
+   "limitations": "The council explains its own policy.",
+   "url": "https://www.hbrc.govt.nz/our-council/news/article/1929/why-were-rebuilding-the-westshore-bund-and-what-happens-next",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "mahi on the 750-metre gravel bund , which helps",
+    "Work starts on Wednesday 25 November . C ontractors",
+    "creating the beach would be about three times what"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2514,6 +2612,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-13",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-12",
    "date": "2026-12-22",

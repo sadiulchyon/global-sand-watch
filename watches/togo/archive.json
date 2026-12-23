@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "watch": "togo",
  "records": [
   {
@@ -1896,6 +1896,57 @@
     "devraient s’achever d’ici décembre 2026"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "TGO-040",
+   "title": "The Tamed Sea: An Alliance Restored With Coastal Communities",
+   "titleEn": "World Bank: rebuilt beaches protect Togo and Benin coast, and fish gather in the sand pits",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Context",
+   "date": "2024-06-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 6, 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Togo"
+   ],
+   "basins": [
+    "tg-coast"
+   ],
+   "counties": [
+    "Maritime"
+   ],
+   "location": "Aného, Lacs, Maritime Region, Togo",
+   "rivers": [
+    "Bight of Benin"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Seabed sand",
+    "Fishing communities",
+    "Foreign funding"
+   ],
+   "summary": "A World Bank feature describes the effects of the WACA coastal programme between Agbodrafo and Aného in Togo and across the border in Benin. The works span over 42 kilometres. The mayor of Grand-Popo says the sea has retreated by more than 200 metres and the beach now stretches over 5.3 kilometres. The Bank says 27,000 households are protected from flooding. A fisherman says fish now gather in the underwater pits dug to collect the sand used to rebuild the beaches.",
+   "hasLocalSummary": false,
+   "limitations": "Written by the funder; the benefits are claims by the Bank and by residents it interviewed.",
+   "url": "https://www.worldbank.org/en/news/feature/2024/06/06/the-tamed-sea-an-alliance-restored-with-coastal-communities",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "cross-border infrastructure projects, spanning over 42 kilometers, including breakwaters,",
+    "has receded by more than 200 meters, and we",
+    "larger beach that stretches over 5.3 kilometers long",
+    "the lives and livelihoods of 27,000 households, comprising about"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2108,9 +2159,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://www.worldbank.org/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-11",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-10",
    "date": "2026-12-14",

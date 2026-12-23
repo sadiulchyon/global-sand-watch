@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "benin",
  "records": [
   {
@@ -2612,6 +2612,57 @@
     "Vingtaine d’années environ"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "BEN-056",
+   "title": "Sand engine principles to replenish African coastline",
+   "titleEn": "Boskalis to build a sand engine and replenish beaches on the Togo-Benin coast",
+   "publisher": "Dutch Water Sector",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-04-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7 April 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Benin"
+   ],
+   "basins": [
+    "bj-rivers"
+   ],
+   "counties": [
+    "Mono"
+   ],
+   "location": "Togo border coast, Mono, Benin",
+   "rivers": [
+    "Bight of Benin"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Foreign funding",
+    "Sand engine"
+   ],
+   "summary": "Dutch Water Sector reports that the governments of Togo and Benin awarded Boskalis a contract to protect and replenish more than 40 kilometres of coast, paid for with World Bank financing. The contract is worth approximately EUR 55 million. It includes fifteen new groynes and a beach replenishment programme using more than one million cubic metres of sand. On the Benin side of the border a 6.4 million cubic metre sand engine will let the sea spread the sand along the coast.",
+   "hasLocalSummary": false,
+   "limitations": "Industry news based on the contractor's announcement. The article names no town, only the border area.",
+   "url": "https://www.dutchwatersector.com/node/2506",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "and replenishment of more than 40 kilometers of coastline. The project",
+    "a value of approximately EUR 55 million. Under the",
+    "Under the project, fifteen new groins will be constructed and six existing",
+    "take place using more than one million cubic meters of sand. Image The",
+    "the border, a 6.4 million cubic meter sand engine will be constructed."
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2734,9 +2785,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Dutch Water Sector",
+   "url": "https://www.dutchwatersector.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-8",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",
