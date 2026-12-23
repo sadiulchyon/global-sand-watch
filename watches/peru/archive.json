@@ -4331,6 +4331,102 @@
     "más de 120 familias que se benefician"
    ],
    "siteType": "Stream channel"
+  },
+  {
+   "id": "PER-089",
+   "title": "Denuncia penal para extractores ilegales",
+   "titleEn": "Criminal complaint against illegal sand extractors on the Huastilla stream",
+   "publisher": "Diario Voces",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-10-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: octubre 9, 2020",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "San Martín"
+   ],
+   "location": "Huastilla stream, Moyobamba, San Martín, Peru",
+   "rivers": [
+    "Huastilla"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand extraction",
+    "Arrests",
+    "Machinery immobilised",
+    "Environmental prosecution"
+   ],
+   "summary": "Environmental prosecutors in Moyobamba detained nine people found extracting sand without authorisation in areas next to the bed of the Huastilla stream. Officials also immobilised three front loaders and two trucks at the extraction sites. The prosecutor on duty said those detained would be investigated for alleged illegal non-metallic mining, which carries up to 6 years in prison. The operation followed complaints about extraction and covered four zones beside the stream. The article says sand was also being taken directly from the channel and loaded into a truck. Those detained were taken to the Moyobamba police station.",
+   "hasLocalSummary": false,
+   "limitations": "The people detained were under investigation, not convicted, so their names are left out here. English headline and summary are machine-assisted translations.",
+   "url": "https://diariovoces.com.pe/denuncia-penal-para-extractores-ilegales-quien-es-el-personaje-detras-de-toda-esta-esta-historia/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "siendo detenidas nueve personas, la inmovilización de tres cargadores frontales y dos camiones",
+    "se sanciona con hasta 6 años de prisión efectiva",
+    "La intervención tuvo lugar en cuatro zonas aledañas al cauce de la quebrada Huastilla"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "PER-090",
+   "title": "Sociedad civil de Rioja exige freno a la explotación de canteras en ríos del Alto Mayo mientras autoridades guardan silencio",
+   "titleEn": "Civil groups in Rioja demand a halt to quarrying in the rivers of the Alto Mayo",
+   "publisher": "Diario Voces",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-11-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: noviembre 13, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "San Martín"
+   ],
+   "location": "Río Negro source, Rioja, San Martín, Peru",
+   "rivers": [
+    "Negro"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "River aggregate extraction",
+    "Water supply",
+    "Civil society",
+    "Local government"
+   ],
+   "summary": "The Rioja defence front (FEDIR) wrote to the provincial mayor asking for an urgent meeting of authorities over the extraction of aggregates at the source of the Negro River, the main water source for thousands of families in the Alto Mayo. The group says extraction continues at the source despite commitments made at earlier meetings, and that it is causing irreversible damage to ecosystems and putting water security at risk. The provincial municipality had given no public answer, according to the article. The group warned that unregulated extraction affects the districts of Rioja, Posic and Yuracyacu and called for firm, coordinated action.",
+   "hasLocalSummary": false,
+   "limitations": "Presents the group's complaint; no extraction volumes or operators are given. English headline and summary are machine-assisted translations.",
+   "url": "https://diariovoces.com.pe/sociedad-civil-de-rioja-exige-freno-a-la-explotacion-de-canteras-en-rios-del-alto-mayo-mientras-autoridades-guardan-silencio/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "extracción indiscriminada de materiales agregados en la naciente del río Negro"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -4736,6 +4832,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-23",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-22",
    "date": "2026-12-23",

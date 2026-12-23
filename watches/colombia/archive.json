@@ -5043,6 +5043,100 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "River channel"
+  },
+  {
+   "id": "COL-105",
+   "title": "Video: ¡Es un hecho! Se inició la ampliación de playas en Bocagrande",
+   "titleEn": "Beach widening begins at Bocagrande in Cartagena",
+   "publisher": "El Universal",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-08-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16 AGO 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Bolívar"
+   ],
+   "location": "Bocagrande, Cartagena, Bolívar, Colombia",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Marine sand dredging",
+    "Coastal protection"
+   ],
+   "summary": "The consortium building Cartagena's coastal protection project started pumping sand onto beach 5 at Bocagrande, between streets 13 and 11, once the national environmental licensing authority had given its approval. The sand comes from an authorised area off Bocagrande about 1.5 kilometres from the coast, where a dredger lifts it and sends it ashore by pipeline. A tug, a survey launch and marker buoys support the work. The works director said a groyne and a breakwater were being built at the neighbouring beach as well, and that the work would be done in stages to limit the effect on people who live from tourism.",
+   "hasLocalSummary": false,
+   "limitations": "Based on statements by the contractor; the total volume of sand is not covered here. English headline and summary are machine-assisted translations.",
+   "url": "https://www.eluniversal.com.co/cartagena/video-es-un-hecho-se-inicio-la-ampliacion-de-playas-en-bocagrande-KH6999268",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "relleno hidráulico de la playa cinco -entre las calles 13 y 11 de Bocagrande-",
+    "polígono autorizado aproximadamente a 1,5 kilómetros de la costa",
+    "la playa cinco"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "COL-106",
+   "title": "Se suspenderá dragado para nuevas playas en obras costeras",
+   "titleEn": "Dredging for new Bocagrande beaches to be suspended",
+   "publisher": "El Universal",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-10-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 06 OCT 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Bolívar"
+   ],
+   "location": "Bocagrande, Cartagena, Bolívar, Colombia",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Marine sand dredging",
+    "Works suspended",
+    "Payment dispute"
+   ],
+   "summary": "Dredging for new beaches in Cartagena's coastal protection project was to stop from Saturday 7 October because work could not move on to a new section. The works director of the Proplaya consortium said sand filling of beach 5 at Bocagrande was being finished to widen the shore and that a pumping station was under construction. The consortium was waiting for the national disaster risk agency to pay a debt of about $6 mil millones (thousand million) pesos, and warned that it would have to suspend the works if the money did not come. Before moving on to beaches 3, 2 and 1, the newly formed beaches had to be opened for bathing.",
+   "hasLocalSummary": false,
+   "limitations": "Gives the contractor's position; the agency's reply is not included. English headline and summary are machine-assisted translations.",
+   "url": "https://www.eluniversal.com.co/cartagena/se-suspendera-dragado-para-nuevas-playas-en-obras-costeras-GM9196338",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "suspendido a partir de este sábado 7 de octubre",
+    "relleno de arena en la Playa 5",
+    "están por el orden de los $6 mil millones",
+    "los trabajos en las playas 3, 2 y 1"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -5378,6 +5472,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-23",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-22",
    "date": "2026-12-23",

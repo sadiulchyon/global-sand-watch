@@ -3016,6 +3016,57 @@
     "just 167 chum and two coho"
    ],
    "siteType": "Stream channel"
+  },
+  {
+   "id": "CAN-061",
+   "title": "Salmon, Gravel, and a Warning from Worth Creek",
+   "titleEn": "Salmon, Gravel, and a Warning from Worth Creek",
+   "publisher": "Watershed Watch Salmon Society",
+   "authors": "Lina Azeez and Meghan Rooney",
+   "category": "Context",
+   "date": "2025-06-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 3, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "fraser"
+   ],
+   "counties": [
+    "British Columbia"
+   ],
+   "location": "Worth Creek, Mission, British Columbia, Canada",
+   "rivers": [
+    "Worth Creek",
+    "Norrish Creek"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Gravel removal",
+    "Salmon habitat",
+    "Groundwater",
+    "Rail infrastructure"
+   ],
+   "summary": "Worth Creek, a small salmon stream east of Mission, British Columbia, dried up in December 2024 and left fertilised salmon eggs without water. The conservation group links this to gravel removal from nearby Norrish Creek, where CP Rail had been taking out large amounts since the floods of November 2021 to protect its line and reduce flood risk. A columnist and biologists who visited in early 2025 concluded that the gravel had been dug so deeply that the level of Norrish Creek had dropped, drawing down the groundwater that feeds smaller creeks. The article cites a 2022 report that had warned gravel removal could reduce groundwater flow.",
+   "hasLocalSummary": false,
+   "limitations": "Written by an advocacy group; the railway's response is not given and the volume removed is not stated.",
+   "url": "https://watershedwatch.ca/stories/salmon-gravel-and-a-warning-from-worth-creek/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "After the devastating floods in November 2021, CP Rail began removing large amounts of gravel from Norrish Creek",
+    "A 2022 report warned that gravel removal could reduce groundwater flow",
+    "Worth Creek in December 2024",
+    "But by late 2024, concerns were mounting that the gravel removal had gone too far. In early 2025"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3421,6 +3472,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-14",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-13",
    "date": "2026-12-23",

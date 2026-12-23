@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-23",
  "watch": "liberia",
  "records": [
   {
@@ -1664,6 +1664,99 @@
     "the agency’s national fiscal budget was again reduced by 40%"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "LBR-037",
+   "title": "Audit Report Reveals Communities at High Risk",
+   "titleEn": "'Illicit River Sand Mining': audit report finds communities at high risk",
+   "publisher": "Verity News",
+   "authors": "G. Watson Richards",
+   "category": "News",
+   "date": "2025-07-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: July 21, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [
+    "Montserrado"
+   ],
+   "location": "Caldwell, St. Paul River, Montserrado County, Liberia",
+   "rivers": [
+    "St. Paul"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River sand mining",
+    "Audit",
+    "Bank erosion",
+    "Royalties",
+    "Regulation"
+   ],
+   "summary": "A performance audit by Liberia's General Auditing Commission found unregulated river sand mining on a large scale, with collapsing banks and cracking homes along the St. Paul River. It blames gaps in the law, weak monitoring and a lack of qualified staff at the Ministry of Mines and Energy. In the report, 77% of residents interviewed said community leaders do not account for royalties received from mining companies. The auditors found firms working without valid licences, some close to bridges and highways, and sites without basic safety measures. They recommended halting sand mining near structures such as the Jamaica Road Bridge and Caldwell Road, and investigating unlicensed operators.",
+   "hasLocalSummary": false,
+   "limitations": "A press summary of the audit; the audit itself was not read for this record.",
+   "url": "https://verityonlinenews.com/illicit-river-sand-mining-audit-report-reveals-communities-at-high-risk/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "77% of residents interviewed claimed that community leaders fail to account for royalties"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "LBR-038",
+   "title": "Residents of District 6 Stage Peaceful Protest Against Beach Sand Mining in Wanba Town",
+   "titleEn": "Residents of District 6 Stage Peaceful Protest Against Beach Sand Mining in Wanba Town",
+   "publisher": "Verity News",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-05-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: May 26, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [
+    "Montserrado"
+   ],
+   "location": "Wanba Town, Montserrado County, Liberia",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand mining",
+    "Protest",
+    "Coastal erosion",
+    "Livelihoods"
+   ],
+   "summary": "Residents of the CV Community in Wanba Town marched to a beach sand mining site to protest against the digging, which they say brings flooding, weakens house foundations and harms marine life. Elders, young people, women's groups and environmental advocates took part. An organiser said mining trucks come every day and dig with no concern for the damage left behind, and a rights advocate asked the environment agency and the mines ministry to enforce the law. A representative of the local sand miners replied that mining is their only income and that they would comply if the government offered other work or set aside regulated mining zones.",
+   "hasLocalSummary": false,
+   "limitations": "Gives the claims of protesters and miners; no official reply is reported.",
+   "url": "https://verityonlinenews.com/residents-of-district-6-stage-peaceful-protest-against-beach-sand-mining-in-wanba-town/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Sand mining is our only source of income"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1816,9 +1909,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Verity News",
+   "url": "https://verityonlinenews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-10",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

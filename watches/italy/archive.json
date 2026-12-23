@@ -12192,6 +12192,103 @@
     "di ANDREA OLIVA Il 23 marzo prenderanno il via i lavori di prelievo dalla duna nella parte sud di Rimini, per il"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "ITA-247",
+   "title": "Ostia, terminata la prima fase di interventi per mitigare gli effetti dell'erosione costiera",
+   "titleEn": "Ostia: first phase of works against coastal erosion completed",
+   "publisher": "Regione Lazio",
+   "authors": "Regione Lazio",
+   "category": "Official",
+   "date": "2025-06-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18/06/2025",
+   "studyPeriod": "Not specified",
+   "language": "Italian",
+   "countries": [
+    "Italy"
+   ],
+   "basins": [
+    "it-tiber"
+   ],
+   "counties": [
+    "Lazio"
+   ],
+   "location": "Ostia, Rome, Lazio, Italy",
+   "rivers": [
+    "Tiber"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Dredged sand",
+    "Coastal erosion",
+    "Breakwaters"
+   ],
+   "summary": "The Lazio regional government announced the end of the first phase of works against coastal erosion at Ostia. They included more than 180mila (thousand) cubic metres of sand placed on the worst-eroded stretches of beach and the rebuilding of the submerged breakwater between the pier and the Canale dei Pescatori. The canal and the Fiumara Grande mouth of the Tiber were also dredged to help navigation. The regional councillor in charge said a second phase would start the following year and that a multi-year plan with European funds was being prepared for all eroded stretches of the Lazio coast.",
+   "hasLocalSummary": false,
+   "limitations": "The passage does not say how much of the sand came from each dredged area. English headline and summary are machine-assisted translations.",
+   "url": "https://regione.lazio.it/notizie/ostia-terminata-prima-fase-interventi-erosione",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "oltre 180mila metri cubi di ripascimento sui tratti di spiaggia maggiormente colpiti"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "ITA-248",
+   "title": "Vada e Punta Ala, la spiaggia rinasce. Lavori di corsa sulla costa massese",
+   "titleEn": "Vada and Punta Ala beaches restored; works rushed on the Massa coast",
+   "publisher": "La Nazione",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-06-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4 giugno 2022",
+   "studyPeriod": "Not specified",
+   "language": "Italian",
+   "countries": [
+    "Italy"
+   ],
+   "basins": [
+    "it-arno"
+   ],
+   "counties": [
+    "Tuscany"
+   ],
+   "location": "Punta Ala, Castiglione della Pescaia, Grosseto, Tuscany, Italy",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Marine sand dredging",
+    "Coastal erosion",
+    "Costs"
+   ],
+   "summary": "Tuscany finished restoring the beach at Punta Ala after 20 years of erosion. The work covered about 1.2 kilometres and used 90mila (thousand) cubic metres of marine sand taken in front of the port of Punta Ala, plus 15mila (thousand) cubic metres of quarried siliceous sand from the Po area. Groynes were rebuilt or added to hold it. The total cost was 2.85 million euros. The article contrasts this with Poveromo at Marina di Massa, where 100mila (thousand) cubic metres of sand brought from Viareggio were placed, but at least half was lost in the first real storm.",
+   "hasLocalSummary": false,
+   "limitations": "Covers three beaches; the record is placed at Punta Ala, where the sand sources are given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.lanazione.it/cronaca/ripascimento-toscana-1.7750446",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "dopo 20 anni di fenomeni erosivi",
+    "ripascimento protetto di circa 1,2 chilometri",
+    "Sono serviti 90mila metri cubi di sabbie provenienti da ambito marino",
+    "15mila metri cubi di sabbie silicee provenienti da cava terrestre",
+    "stato di 2,85 milioni di euro",
+    "Sono stati portati 100mila metri cubi di sabbia, da Viareggio"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -13104,9 +13201,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Regione Lazio",
+   "url": "https://regione.lazio.it/",
+   "kind": "Official",
+   "languages": [
+    "Italian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-23",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-22",
    "date": "2026-12-23",

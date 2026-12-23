@@ -3363,6 +3363,53 @@
     "debía realizarse en 180 días"
    ],
    "siteType": "River port"
+  },
+  {
+   "id": "ARG-070",
+   "title": "Continúa el malestar de los areneros",
+   "titleEn": "River sand producers in Misiones ask for better ports and access roads",
+   "publisher": "Primera Edición",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-08-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 agosto, 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Misiones"
+   ],
+   "location": "Santa Ana, Misiones, Argentina",
+   "rivers": [
+    "Paraná"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River sand extraction",
+    "Fees and royalties",
+    "Ports and infrastructure"
+   ],
+   "summary": "Boat owners who extract river sand in Misiones province say they are still waiting for the provincial mines director to answer requests made at the end of June. They want better ports, access roads and basic services at the sand depots, and easier access to fuel. One producer told a local radio station that they pay a sand extraction fee of $15 pesos per cubic metre and a further $22 per cubic metre for the mining waybill that goes with each truck. They ask that the waybill money be spent on works that help the activity. The article also mentions the state of the port at Santa Ana.",
+   "hasLocalSummary": false,
+   "limitations": "Gives the view of the producers; no reply from the mines office is reported. The river is named in the outlet's earlier report on the same request, not in this one. English headline and summary are machine-assisted translations.",
+   "url": "https://www.primeraedicion.com.ar/nota/100620983/continua-el-malestar-de-los-areneros-necesitamos-infraestructura-para-poder-trabajar/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "hoy es $15 pesos por metro cúbico",
+    "guía minera de $22 por metros cúbicos"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3818,6 +3865,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-18",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-17",
    "date": "2026-12-23",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "turkey",
  "records": [
   {
@@ -2918,6 +2918,103 @@
     "Antalya'nın Kemer ilçesindeki 5 yıldızlı Maxx Royal Kemer Otel'in plajı,"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "TUR-060",
+   "title": "Köylülerden Kum Ocağı Eylemi",
+   "titleEn": "Villagers protest against sand pits at Horoz",
+   "publisher": "Son Dakika",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2013-09-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 07.09.2013",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Niğde"
+   ],
+   "location": "Horoz, Ulukışla, Niğde, Turkey",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand pits",
+    "Protest",
+    "Stream bed damage",
+    "Drowning",
+    "Farmland dust"
+   ],
+   "summary": "Residents of Horoz village in Ulukışla district marched to demand the closure of sand pit sites, saying dust and mud were damaging their vegetable plots and orchards. A villager said the pits had been working for about 11 years and that the physical structure of the stream bed had been completely ruined. He said a child aged 9 had died 6 years earlier in water that collected in a pit dug for sand, and that the family's court case was still going on. According to him the pit was later sealed but work continued. There were two sites, he said, and a further one was planned.",
+   "hasLocalSummary": false,
+   "limitations": "Mostly the villagers' account. The stream is not named. English headline and summary are machine-assisted translations.",
+   "url": "https://www.sondakika.com/yerel/haber-koylulerden-kum-ocagi-eylemi-5031624/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Yaklaşık 11 yıldır kum ocağı şantiyesinin aktif olarak çalıştığını",
+    "çay yatağının fiziki yapısı tamamen bozuldu",
+    "6 yıl önce 9 yaşında çocuğumuzu kaybettik",
+    "İki şantiye var"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "TUR-061",
+   "title": "Derenin taşıyla ağacın kuşunu vurmaya son verin",
+   "titleEn": "Scientists criticise removal of Köprüçay sand and gravel for the Kasımlar dam",
+   "publisher": "soL Haber",
+   "authors": "Yusuf Yavuz",
+   "category": "News",
+   "date": "2015-01-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20.01.2015",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Isparta"
+   ],
+   "location": "Darıbükü, Sütçüler, Isparta, Turkey",
+   "rivers": [
+    "Köprüçay"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "River sand and gravel extraction",
+    "Dam construction",
+    "Riverbed lowering",
+    "Ecosystem damage"
+   ],
+   "summary": "Objections continued to the removal of sand and gravel from the Köprüçay River for building the Kasımlar dam and hydropower plant in Sütçüler district. Trucks had been carrying material for days from places near Darıbükü village. A lecturer at the Eğirdir fisheries faculty of Süleyman Demirel University said the removal breaks the law, and that builders cannot take sand and gravel from wherever they like. He said heavy extraction lowers river beds, creates meanders and damages ecosystems by removing the places where living things breed and feed, and linked recent floods to such interference with rivers.",
+   "hasLocalSummary": false,
+   "limitations": "The passage read gives the scientist's view and no volumes; no reply from the builder is quoted in it. English headline and summary are machine-assisted translations.",
+   "url": "https://haber.sol.org.tr/turkiye/derenin-tasiyla-agacin-kusunu-vurmaya-son-verin-105721",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Köprüçay nehrinin kum ve çakıllarının iş makineleriyle kamyonlara yüklenip taşınmasına"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3120,9 +3217,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Son Dakika",
+   "url": "https://www.sondakika.com/",
+   "kind": "News",
+   "languages": [
+    "Turkish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-17",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-16",
    "date": "2026-12-22",
