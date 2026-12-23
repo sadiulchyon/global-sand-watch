@@ -106,7 +106,9 @@ REVIEWED_WRONG = {  # 23 December 2026: first five lines, namesakes, offshore si
                   # 22 December 2026: several places far apart, or several sub-districts read as one of them
                   'belarus:BLR-006', 'tunisia:TUN-001', 'finland:FIN-005', 'north-korea:PRK-010', 'india:IND-3501', 'united-states:USA-470',
                   'indonesia:IDN-169', 'italy:ITA-148', 'india:IND-2498', 'india:IND-2745', 'india:IND-2420',
-                  'south-korea:KOR-099', 'india:IND-2407', 'mekong:MSW-942'}
+                  'south-korea:KOR-099', 'india:IND-2407', 'mekong:MSW-942',
+    'india:IND-6903', 'india:IND-6909', 'india:IND-6977', 'morocco:MAR-178', 'senegal:SEN-053', 'uzbekistan:UZB-077',   # round of 23 December 2026: wrong namesake, or several places
+}
 # Current or common names that the place lists hold under an older spelling (checked against the lists, 8 December 2026).
 ALIASES = {
  'BLR': {'mozyr': 'mazyr'}, 'SAU': {'al-makhwah': 'al mukhwah', 'makhwah': 'al mukhwah', 'muzahimiyah': 'al muzahimiyah'},
