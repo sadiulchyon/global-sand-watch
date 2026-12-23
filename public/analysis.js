@@ -48,14 +48,27 @@ export function countryMix(news, theme, last, span = 5, minimum = 10) {
   const rates = tagged.map((k, i) => share(k, totals[i]));
   // Recalculate the pooled change after dropping one country at a time.
   // Keep the same eligibility rule and the other countries' reports intact.
-  let influence = null;
   if (rows.length > 1) for (const r of rows) {
     const rest = r.n.map((n,i) => share(tagged[i] - r.hit[i], totals[i] - n));
     r.without = rest[1] - rest[0];
-    const effect = Math.abs(r.without - (rates[1] - rates[0]));
-    if (!influence || effect > influence.effect) influence = {row:r, effect};
   }
-  return {start, mid, last, totals, tagged, rates, fixed, rows, minimum, influence};
+  return {start, mid, last, totals, tagged, rates, fixed, rows, minimum};
+}
+
+// Every theme's change between two periods, with a plain verdict: is it larger than chance, does it keep its direction
+// with a fixed mix of countries, and does it keep it whichever single country is left out?
+export function themeShifts(news, themes, last, span = 5) {
+  const runs = themes.map(name => ({name, ...countryMix(news, name, last, span)}));
+  const {start, mid, totals: n} = runs[0];
+  const rows = runs.filter(m => m.rows.length).map(({name, tagged, rates, fixed, rows}) => {
+    const change = rates[1] - rates[0], held = fixed - rates[0], sign = Math.sign(change);
+    // The country whose removal cuts the change most.
+    const key = rows.filter(r => r.without != null).sort((a, b) => sign * (a.without - b.without))[0];
+    const error = Math.sqrt(rates.reduce((s, p, i) => s + p * (100 - p) / n[i], 0));
+    const verdict = Math.abs(change) < Math.max(1, 1.96 * error) ? 'small' : sign * held < .5 ? 'mix' : key && key.without * sign <= 0 ? 'one' : 'yes';
+    return {name, tagged, rates, change, held, verdict, driver: key?.name};
+  }).sort((a, b) => Math.abs(b.change) - Math.abs(a.change) || byName(a, b));
+  return {start, mid, last, n, rows};
 }
 
 // Reuse the Archive's coordinate key. No interpolation between publication years.
