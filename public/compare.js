@@ -93,6 +93,9 @@ function glance(A, B) {
     'Bars on this row compare counts; all other bars compare each country’s shares, so a large and a small archive can be read side by side.');
 }
 
+// Detail that not every reader needs, folded inside its section.
+const fold = (id, label, body) => `<details class="in-more" id="cx-fold-${id}"><summary>${label}</summary>${body}</details>`;
+
 function reported(A, B, layer) {
   const stages = shareRows(A, B, r => r.stages || [], STAGES, 'stage', layer);
   const impacts = shareRows(A, B, r => r.impacts || [], IMPACT_NAMES, 'impact', layer);
@@ -103,7 +106,7 @@ function reported(A, B, layer) {
   const block = (title, rows) => `<h3>${title}</h3>${pairs(rows.items, title)}`;
   return section('reported', 'What is reported',
     answer(`${gapSentence(A, B, impacts.gap, 'impact')} ${gapSentence(A, B, stages.gap, 'stage of the Park et al. (2026) pathway').replace('The widest gap is', 'Among pathway stages, it is')}`) +
-    block('Pathway stage', stages) + block('Reported impacts', impacts) + block('Environment', env) + block('Sand or gravel', mat) + block('Benefits', ben),
+    block('Pathway stage', stages) + block('Reported impacts', impacts) + fold('more', 'Environment, material and benefits', block('Environment', env) + block('Sand or gravel', mat) + block('Benefits', ben)),
     'Share of each country’s records. Stages, impacts, environments and materials are indexed by rule; benefits are a reviewed list. A record can carry several values.');
 }
 
@@ -137,8 +140,8 @@ function sources(A, B) {
   const lead = P => { const o = outs(P)[0]; return o ? `${esc(o[0])} (${fmt(o[1])})` : 'none'; };
   const said = `The largest single source is ${lead(A)} for ${esc(A.name)} and ${lead(B)} for ${esc(B.name)}. ${gapSentence({...A}, {...B}, mix.gap, 'source type')}`;
   return section('sources', 'Who reports it', answer(said) + pairs(mix.items, 'Source types') +
-    `<div class="cx-cols"><div class="cx-col">${list('a', outs(A), `${esc(A.name)}: top sources`)}${list('a', langs(A), 'Languages')}</div>
-      <div class="cx-col">${list('b', outs(B), `${esc(B.name)}: top sources`)}${list('b', langs(B), 'Languages')}</div></div>`);
+    fold('sources', 'Top sources and languages', `<div class="cx-cols"><div class="cx-col">${list('a', outs(A), `${esc(A.name)}: top sources`)}${list('a', langs(A), 'Languages')}</div>
+      <div class="cx-col">${list('b', outs(B), `${esc(B.name)}: top sources`)}${list('b', langs(B), 'Languages')}</div></div>`));
 }
 
 function overTime(A, B, last) {
@@ -166,9 +169,9 @@ function places(A, B, basinName) {
     {max: 100, note: 'share of records with a local named site'})];
   const r = P => rivers(P)[0];
   const said = [A, B].map(P => r(P) ? `${esc(r(P)[0])} is the river named most for ${esc(P.name)} (${fmt(r(P)[1])} records)` : `no river is named for ${esc(P.name)}`).join('; ') + '.';
-  const col = (P, cls) => `<div class="cx-col"><h4 class="cx-${cls}">${esc(P.name)}: rivers named most</h4>${list(P, rivers(P), cls, k => ({country: P.name, river: k}))}
-    <h4 class="cx-${cls}">Basins</h4>${list(P, basins(P), cls, k => ({country: P.name, basin: k}))}</div>`;
-  return section('places', 'Places and rivers', answer(said) + pairs(items, 'Mapped records') + `<div class="cx-cols">${col(A, 'a')}${col(B, 'b')}</div>`);
+  const cols = (title, of, link) => `<div class="cx-cols">${[[A, 'a'], [B, 'b']].map(([P, cls]) => `<div class="cx-col"><h4 class="cx-${cls}">${esc(P.name)}: ${title}</h4>${list(P, of(P), cls, link(P))}</div>`).join('')}</div>`;
+  return section('places', 'Places and rivers', answer(said) + cols('rivers named most', rivers, P => k => ({country: P.name, river: k})) +
+    fold('basins', 'Basins and mapped records', pairs(items, 'Mapped records') + cols('basins', basins, P => k => ({country: P.name, basin: k}))));
 }
 
 function research(A, B) {
@@ -186,7 +189,7 @@ function research(A, B) {
     `<li><button type="button" class="link" data-gid="${esc(r.gid)}">${esc(clip(r.titleEn || r.title, 110))}</button><span>${esc(yearOf(r) || '')} · ${fmt(r.citedBy)} citations</span></li>`).join('') || '<li class="cx-none">No papers</li>'}</ol></div>`;
   const per = P => P.watch.length && P.papers.length ? P.papers.length / P.watch.length * 100 : 0;
   const said = A.papers.length + B.papers.length ? `For every 100 press and official records there are ${per(A).toFixed(1)} research papers on ${esc(A.name)} and ${per(B).toFixed(1)} on ${esc(B.name)}.` : 'Neither country has research papers in the archive yet.';
-  return section('research', 'Research', answer(said) + pairs(items, 'Research papers') + `<div class="cx-cols">${list(A, 'a')}${list(B, 'b')}</div>`,
+  return section('research', 'Research', answer(said) + pairs(items, 'Research papers') + fold('papers', 'Most cited papers', `<div class="cx-cols">${list(A, 'a')}${list(B, 'b')}</div>`),
     'Citation counts are from OpenAlex. A paper naming several countries counts for each.');
 }
 
@@ -208,7 +211,7 @@ function policies(A, B) {
   const line = P => P.policy ? `${esc(P.name)} has ${fmt(P.docs.length)} documents ${dates(P)} and ${P.tools.length} of ${Object.keys(TOOLS).length} tools` : `${esc(P.name)} is not yet in the policy library`;
   const head = `<p class="cx-links">${[A, B].map((P, i) => P.policy ? `<a class="cx-${i ? 'b' : 'a'}" href="${esc(lib(P))}">${esc(P.name)}’s documents →</a>` : '').join('')}</p>`;
   return section('policies', 'Policies', answer(line(A) + '; ' + line(B) + '.') + head +
-    (types.length ? `<h3>Document types</h3>${pairs(typeRows, 'Document types')}<h3>Subjects covered</h3>${pairs(subjRows, 'Subjects')}<h3>Tools written into the rules</h3>${tools}` : ''),
+    (types.length ? `<h3>Tools written into the rules</h3>${tools}` + fold('documents', 'Documents by type and subject', `<h3>Document types</h3>${pairs(typeRows, 'Document types')}<h3>Subjects covered</h3>${pairs(subjRows, 'Subjects')}`) : ''),
     'Counts of documents in the Policies library. “Not found” means the tool was not found in the documents read; it may sit in a law outside the library.');
 }
 
@@ -253,7 +256,7 @@ export function showCompare(host, state, params, setParam) {
   root.className = 'compare';
   host.replaceChildren(root);
   const draw = () => {
-    const A = profile(a, ctx, layer), B = profile(b, ctx, layer);
+    const A = profile(a, ctx, layer), B = profile(b, ctx, layer), open = [...root.querySelectorAll('details[open]')].map(d => d.id);
     root.innerHTML = `<header class="in-figure-head"><h2>Two countries side by side</h2></header>
       <form class="cx-pick" aria-label="Countries to compare">
         <label class="cx-a"><span>Country A</span><select name="a">${opts(choice, a)}</select></label>
@@ -267,6 +270,7 @@ export function showCompare(host, state, params, setParam) {
       ${[A, B].filter(P => P.rows.length < FEW).map(P => `<p class="cx-few">${esc(P.name)} has ${P.rows.length ? 'only ' + fmt(P.rows.length) : 'no'} ${layer === RESEARCH ? 'research papers' : layer === WATCHED ? 'press and official records' : 'records'} here, so its shares can swing widely.</p>`).join('')}
       ${glance(A, B)}${reported(A, B, layer)}${enforcement(A, B)}${sources(A, B)}${overTime(A, B, last)}${places(A, B, basinName)}${research(A, B)}${policies(A, B)}${demand(A, B, ctx.demand)}
       <p class="cx-foot">Counts refer to archive records; several sources can cover the same event. The Records menu applies to What is reported, Over time and Places.</p>`;
+    for (const id of open) root.querySelector('#' + id)?.setAttribute('open', '');
   };
   draw();
   root.addEventListener('change', e => {
