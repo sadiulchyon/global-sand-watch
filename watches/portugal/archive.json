@@ -3957,6 +3957,103 @@
     "preferencial no Google Centenas de camiões percorrem diariamente a estrada entre"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "PRT-081",
+   "title": "INÍCIO DA ALIMENTAÇÃO ARTIFICIAL DE PRAIA Troço costeiro Cova-Gala – Costa de Lavos, Figueira da Foz",
+   "titleEn": "Dredged sand starts reaching Cova-Gala beach through a 1.1 km pipeline",
+   "publisher": "Agência Portuguesa do Ambiente",
+   "authors": "Agência Portuguesa do Ambiente",
+   "category": "Official",
+   "date": "2025-07-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16 JUL (Read by hand: 16 JUL; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Coimbra"
+   ],
+   "location": "Cova-Gala beach, Figueira da Foz, Coimbra",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Seabed dredging",
+    "Coastal works",
+    "Beach access"
+   ],
+   "summary": "The Portuguese environment agency said nourishment south of Figueira da Foz entered a new stage with sediment placed between groynes 5 and 4 of Cova-Gala beach. A pipeline 1.1 km long was installed at sea on 10 July to bring sand from the borrow area off Praia da Claridade. The first discharge was to finish by 24 July, and bathers were asked to keep off that stretch. The full works cover about 1,625 metres and about 3.3 million cubic metres, with about 1.8 million on the dry beach and 1.5 million under water.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://apambiente.pt/sites/default/files/_A_APA/Comunicacao/Media/NotasOCS2025/notaocs_79-2025_inicioalimentacaoartificialpraiafigueirafoz.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "na zona emersa entre os esporões 5 e 4 da praia da",
+    "proteger o litoral. A 10 de julho foi instalado no mar um pipeline com 1,1 km de comprimento que",
+    "com conclusão prevista até 24 de julho. Durante a",
+    "comprimento total de cerca de 1 625 metros. O volume",
+    "depositado é de aproximadamente 3,3 milhões de metros cúbicos, distribuindo-se pela",
+    "zona emersa (cerca de 1,8 milhões de m3) e submersa (1,5 milhões de m3). Suportada"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "PRT-082",
+   "title": "ALIMENTAÇÃO ARTIFICIAL DE PRAIA DA FIGUEIRA DA FOZ Esclarecimento APA",
+   "titleEn": "Environment agency explains why it chose nourishment over a fixed sand bypass at Figueira da Foz",
+   "publisher": "Agência Portuguesa do Ambiente",
+   "authors": "Agência Portuguesa do Ambiente",
+   "category": "Official",
+   "date": "2025-08-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 AGO (Read by hand: 28 AGO; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Coimbra"
+   ],
+   "location": "Figueira da Foz harbour bar, Coimbra",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Sand bypassing",
+    "Costs",
+    "Coastal management"
+   ],
+   "summary": "Responding to press coverage, the Portuguese environment agency said the nourishment under way south of Figueira da Foz is itself a way of passing sand around the harbour. It cites a 2021 University of Aveiro study that compared options, including a fixed mechanical bypass. That system would cost 18 million euros to build plus 53 million euros for 30 years of running and upkeep, at 2021 values, and would need permanent structures. The agency says the channel must be dredged in either case, and that sand reaching the southern beaches has the same origin and erodes in the same way.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://apambiente.pt/sites/default/files/_A_APA/Comunicacao/Media/NotasOCS2025/notaocs_98-2025_esclarecimento-apaintervencoesfigueira-da-foz.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "(elaborado pela Universidade de Aveiro/R5 2021) foram avaliadas,",
+    "custo de construção/instalação de 18 M €, ao que",
+    "e manutenção a 30 anos de 53 M €, totalizando 73M€,"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -4219,9 +4316,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Agência Portuguesa do Ambiente",
+   "url": "https://apambiente.pt/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-13",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-12",
    "date": "2026-12-23",
