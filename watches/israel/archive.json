@@ -152,6 +152,103 @@
     "(מ-1999)"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "ISR-004",
+   "title": "לא רק לחם חביתה: המהפך בחופי נתניה כולל טונות של חול חדש",
+   "titleEn": "First stage of Netanya cliff protection adds 200,000 cubic metres of sand",
+   "publisher": "Kipa",
+   "authors": "[\"ישועה תורג'מן\"]",
+   "category": "News",
+   "date": "2023-09-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05.09.23",
+   "studyPeriod": "Not specified",
+   "language": "Hebrew",
+   "countries": [
+    "Israel"
+   ],
+   "basins": [
+    "il-coast"
+   ],
+   "counties": [
+    "Central District"
+   ],
+   "location": "Netanya, Central District",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal protection",
+    "Cliff erosion",
+    "Costs"
+   ],
+   "summary": "Kipa reported that the first stage of the cliff protection project at Netanya had been completed. Six new breakwaters were built and the beach was fed with 200 thousand cubic metres of sea sand, at an estimated cost of about 100 million shekels. The work was carried out by the government company for the protection of the Mediterranean coastal cliffs, to weaken the waves that hit the cliff and move the waterline away from it. Six more breakwaters were to follow in a second stage, further south. The environment minister said the state must protect its coastal cliffs and was promoting similar works at other beaches.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.kipa.co.il/חדשות/1165297-0/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "הושלם השבוע וכלל בניית שישה שוברי גלים חדשים והזנת 200 אלף",
+    "שוברי גלים חדשים והזנת 200 אלף קוב חול בעלות של כ-100",
+    "חול בעלות של כ-100 מיליון שקלים. בשלב השני"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "ISR-005",
+   "title": "משנים את קו החוף בנתניה: הושלם פרויקט הגנת המצוק והרחבת החופים הגדול בישראל",
+   "titleEn": "Netanya cliff project finished with 250,000 cubic metres of sand from off Ashdod",
+   "publisher": "JDN",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-06-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: יוני 3, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Hebrew",
+   "countries": [
+    "Israel"
+   ],
+   "basins": [
+    "il-coast"
+   ],
+   "counties": [
+    "Central District"
+   ],
+   "location": "Netanya, Central District",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal protection",
+    "Cliff erosion",
+    "Seabed sand"
+   ],
+   "summary": "JDN reported that Israel's largest marine protection project had been completed and handed to the municipality of Netanya. Over about six years, 12 breakwaters with a total length of about 1,400 metres were built, and 250 thousand cubic metres of sand brought from the sea area of Ashdod were used to widen the beach. The project protects 3.5 kilometres of cliff and cost about 190 million shekels. It was led by the environment ministry and run by the government company for coastal cliff protection. The structures are meant to slow erosion of the cliff by waves and prevent sudden collapse of buildings on its edge.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.jdn.co.il/news/2664873/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "הציבור הרחב. הפרויקט, שנמשך כשש שנים ובוצע בהשקעה של",
+    "של פרויקט הדגל: 12 שוברי גלים חדשים: הוקמו לאורך",
+    "באורך כולל של כ-1,400 מטרים. 3.5 קילומטרים",
+    "של כ-1,400 מטרים. 3.5 קילומטרים של הגנה: שוברי הגלים",
+    "חוף שהורחבה באמצעות 250 אלף קוב חול ייפתחו בקרוב מחדש",
+    "ובוצע בהשקעה של כ-190 מיליון שקלים, הושלם תוך"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -184,9 +281,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kipa",
+   "url": "https://www.kipa.co.il/",
+   "kind": "News",
+   "languages": [
+    "Hebrew"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "JDN",
+   "url": "https://www.jdn.co.il/",
+   "kind": "News",
+   "languages": [
+    "Hebrew"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-3",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-2",
    "date": "2026-12-22",

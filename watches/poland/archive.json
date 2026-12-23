@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "watch": "poland",
  "records": [
   {
@@ -2091,6 +2091,98 @@
     "Mieszkańcy mają na to czas do 8 stycznia 2027 roku."
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "POL-043",
+   "title": "Charakterystyka planowanego przedsięwzięcia (decyzja nr 6/2026)",
+   "titleEn": "Project description for refilling the beach at Unieście with 260,000 cubic metres of seabed sand",
+   "publisher": "Regional Directorate for Environmental Protection in Szczecin (RDOŚ)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-06-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 czerwca 2026",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "pl-other"
+   ],
+   "counties": [
+    "West Pomeranian Voivodeship"
+   ],
+   "location": "Unieście, Mielno commune, Koszalin County, West Pomeranian Voivodeship",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal protection",
+    "Seabed sand",
+    "Environmental assessment"
+   ],
+   "summary": "This annex to an environmental decision of the Szczecin directorate describes a planned sand fill of the Baltic shore at Unieście, in Mielno commune. Sand would be spread along about 1300 metres of public beach, from the shallow nearshore to the foot of the dunes. A suction dredger would pump it ashore through closed pipelines. The project needs about 260 thousand cubic metres of sand from the seabed, taken from marine borrow fields at Mielno, Łazy, Kołobrzeg or Darłowo. The authority concluded that the scale of the work would not mean excessive use of natural resources, and expected noise and emissions only during construction.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.gov.pl/attachment/60bfabe1-fae1-45ef-9ca1-68f7a9ad7794",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "odkładu materiału piaszczystego na odcinku około 1300 m, w obrębie strefy od płytkiego",
+    "z dna morskiego w ilości ok. 260 tys. m3 . Ponadto wykorzystywane"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "POL-044",
+   "title": "Charakterystyka planowanego przedsięwzięcia (decyzja nr 7/2026)",
+   "titleEn": "Project description for refilling the beach at Pleśna with 180,000 cubic metres of seabed sand",
+   "publisher": "Regional Directorate for Environmental Protection in Szczecin (RDOŚ)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-06-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 czerwca 2026",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "pl-other"
+   ],
+   "counties": [
+    "West Pomeranian Voivodeship"
+   ],
+   "location": "Pleśna, Będzino commune, Koszalin County, West Pomeranian Voivodeship",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal protection",
+    "Seabed sand",
+    "Environmental assessment"
+   ],
+   "summary": "This annex to an environmental decision of the Szczecin directorate describes a planned sand fill of the Baltic shore at Pleśna, in Będzino commune. The work would cover 900 metres of public beach beside a military site. Material would be dredged from the seabed and spread on the shore. The project is expected to need about 180 thousand cubic metres of sand, drawn from marine borrow fields at Mielno, Łazy, Kołobrzeg or Darłowo. The document treats it as an artificial feeding of the sea shore and lists the land and water plots involved.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.gov.pl/attachment/86707a64-4239-4fea-8cad-8a60173c06cd",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "316,20 – 317,10, o długości 900 m, stanowiącym ogólnodostępną plażę zlokalizowaną",
+    "z dna morskiego w ilości ok. 180 tys. m3 . Ponadto wykorzystywane"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2393,9 +2485,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Regional Directorate for Environmental Protection in Szczecin (RDOŚ)",
+   "url": "https://www.gov.pl/",
+   "kind": "Official",
+   "languages": [
+    "Polish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-11",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-10",
    "date": "2026-12-15",

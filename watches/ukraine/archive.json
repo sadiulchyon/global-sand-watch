@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "watch": "ukraine",
  "records": [
   {
@@ -4285,6 +4285,55 @@
     "13 травня 2020 року цей же суд скасував арешт судна"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "UKR-089",
+   "title": "На одесские пляжи предстоит вернуть около 40 тыс. куб. м песка",
+   "titleEn": "Odesa beaches need about 40,000 cubic metres of sand after winter storms",
+   "publisher": "LB.ua",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2010-03-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19 березня 2010",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Ukraine"
+   ],
+   "basins": [
+    "ua-rivers"
+   ],
+   "counties": [
+    "Odesa Oblast"
+   ],
+   "location": "Lanzheron beach, Odesa, Odesa Oblast",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Storm damage",
+    "Costs"
+   ],
+   "summary": "LB.ua reported that about 40 thousand cubic metres of sand would have to be returned to the beaches of Odesa. The head of the city department responsible said winter storms had washed away 18% of the sand between Lanzheron and Arkadia and 30% from Arkadia to the 16th station, stripping Dolphin beach completely. On some beaches the amount of sand had doubled at the expense of neighbours. The city was to allocate 4.2 million hryvnias from its environmental fund and then hold a tender. Dredging would not start before 15 May, he said, because earlier work could destroy inshore fish during spawning.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://lb.ua/economics/2010/03/19/33005_na_odesskie_plyazhi_predstoit_vern.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "пляжи предстоит вернуть около 40 тыс. куб. м песка Підтримати УКР ENG",
+    "зимой 2009-2010 гг. было размыто 18% песчаной части на территории",
+    "Ланжерона до Аркадии и 30% - от Аркадии до 16 ст. Б. Фонтана.",
+    "будет выделено на восстановление пляжей 4,2 млн. грн. После исполкома",
+    "В. Соколов отметил, что до 15 мая работы вестись не будут,"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -4600,6 +4649,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-15",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-16-14",
    "date": "2026-12-16",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "watch": "turkey",
  "records": [
   {
@@ -2827,6 +2827,97 @@
     "Mehmet Özarslan'ın (17), yaklaşık 26 saat sonra cansız bedenine ulaşıldı"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "TUR-058",
+   "title": "Balıkesir Büyükşehir Belediyesi, Sarımsaklı Plajı’nın kumlarını kaldırım yapımında kullanıyor!",
+   "titleEn": "Sand from protected Sarımsaklı Beach used for paving, residents object",
+   "publisher": "Cumhuriyet",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-05-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25.05.2023",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Balıkesir Province"
+   ],
+   "location": "Sarımsaklı Beach, Ayvalık, Balıkesir Province",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand extraction",
+    "Protected area",
+    "Public works"
+   ],
+   "summary": "Cumhuriyet reported anger in Ayvalık over landscaping works by Balıkesir Metropolitan Municipality around Sarımsaklı Beach. According to the paper, sand taken from the beach itself, which should be protected, was used to fill the joints between paving stones on pavements, squares and walkways, and tracked diggers drove onto the beach. The Ayvalık Nature Platform said heavy machines were scooping up the sand and that it would not come back. Residents pointed out that the area is registered as a sustainable protection and controlled use zone and said works on 230 decares were damaging it shortly before the season.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.cumhuriyet.com.tr/cevre/balikesir-buyuksehir-belediyesi-sarimsakli-plajinin-kumlarini-kaldirim-yapiminda-kullaniyor-2084627",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Belediyesi tarafından Sarımsaklı Plajı’nın 230 dönümlük alanda başlayan çalışmaların bölgeye"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "TUR-059",
+   "title": "Maldivler değil Antalya",
+   "titleEn": "Kemer hotel covers its beach with imported quartz sand",
+   "publisher": "Posta (DHA)",
+   "authors": "['İbrahim Laleli']",
+   "category": "News",
+   "date": "2015-06-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 Haziran 2015",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Antalya Province"
+   ],
+   "location": "Kemer, Antalya Province",
+   "rivers": [],
+   "materials": [
+    "Quartz sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Imported beach sand",
+    "Tourism",
+    "Sand trade"
+   ],
+   "summary": "Posta, carrying a report by the DHA agency, described a five-star hotel in Kemer that covered its shingle beach with white quartz sand to resemble the Maldives. It said 20 tonnes of sand brought from abroad were spread over a beach of about 12 thousand square metres in work lasting 1 month. The head of the maritime company that did the work, who also chaired the Antalya branch of the chamber of shipping, said the method suits stony coves and hotel beaches with poor sand, and that white sand beaches had become an attraction. The article does not mention any permit or environmental assessment.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.posta.com.tr/galeri/maldivler-degil-antalya-288910",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "yakmayan ve vücuda yapışmayan 20 ton kum, yaklaşık 12 bin metrekarelik plaj alanına döküldü.",
+    "bir görünüme bürüdü. 1 ay süren çalışmanın ardından 5 yıldızlı",
+    "Antalya'nın Kemer ilçesindeki 5 yıldızlı Maxx Royal Kemer Otel'in plajı,"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3009,9 +3100,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Cumhuriyet",
+   "url": "https://www.cumhuriyet.com.tr/",
+   "kind": "News",
+   "languages": [
+    "Turkish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Posta (DHA)",
+   "url": "https://www.posta.com.tr/",
+   "kind": "News",
+   "languages": [
+    "Turkish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-16",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-16-15",
    "date": "2026-12-16",

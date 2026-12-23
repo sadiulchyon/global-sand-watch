@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "watch": "latvia",
  "records": [
   {
@@ -138,6 +138,105 @@
     "iegūti derīgie izrakteņi mazāk nekā 1000 kubikmetru apjomā"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "LVA-004",
+   "title": "Jūrmalā turpināsies kāpu stabilizēšanas darbi",
+   "titleEn": "Jūrmala continues to stabilise dunes with sand at Kaugurciems",
+   "publisher": "LSM.lv",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-02-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11. februāris, 2016",
+   "studyPeriod": "Not specified",
+   "language": "Latvian",
+   "countries": [
+    "Latvia"
+   ],
+   "basins": [
+    "lv-rivers"
+   ],
+   "counties": [
+    "Jūrmala"
+   ],
+   "location": "Kaugurciems, Jūrmala",
+   "rivers": [
+    "Lielupe"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Dunes",
+    "Coastal erosion",
+    "River mouth sand"
+   ],
+   "summary": "Latvian public media reported that Jūrmala had started new work to stabilise the dunes at Kaugurciems beach, planning to spread more than 3000 cubic metres of sand by the start of March. In the previous year more than 3700 cubic metres had been brought to the beach to make up for sediment lost in storms, and laid in a sloping layer 30 centimetres thick over about 500 metres. That sand came from within the city, from cleaning the mouth of the Lielupe River in the port area, so it closely matched the sand already on the beach. The council said the work was done without harming plants on the shore.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/jurmala-turpinasies-kapu-stabilizesanas-darbi.a168579/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "pludmalē plānots izvietot vairāk nekā 3000 kubikmetru smilšu. Jūrmalas pilsētas",
+    "gadā tika savests vairāk nekā 3700 kubikmetru smilšu, tās izklātas",
+    "smilšu, tās izklātas apmēram 500 metru garumā uz Jaunķemeru pusi",
+    "garumā uz Jaunķemeru pusi 30 centimetru biezā, slīpā slānī."
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "LVA-005",
+   "title": "Majoru pludmalē stiprina krasta kāpas",
+   "titleEn": "Sand from the Lielupe mouth strengthens dunes at Majori beach",
+   "publisher": "LV portāls (Jūrmala City Council)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2018-03-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23. martā, 2018",
+   "studyPeriod": "Not specified",
+   "language": "Latvian",
+   "countries": [
+    "Latvia"
+   ],
+   "basins": [
+    "lv-rivers"
+   ],
+   "counties": [
+    "Jūrmala"
+   ],
+   "location": "Majori, Jūrmala",
+   "rivers": [
+    "Lielupe"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Dunes",
+    "Coastal erosion",
+    "River mouth sand"
+   ],
+   "summary": "Jūrmala City Council announced that sand was being added to the dunes at Majori beach along a strip of about 740 metres, with work to last until mid-April. The sand comes from the mouth of the Lielupe River, where the bed is cleaned and deepened every year in the port area. The council said sand is placed where visitors put most pressure on the beach, because trampling destroys the plants that let dunes form naturally. Sand has been added at Majori since 2016, and at Kaugurciems, the stretch most exposed to erosion, since 2015. Willow plantings and wicker fences are also used to hold the sand.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://lvportals.lv/dienaskartiba/294397-majoru-pludmale-stiprina-krasta-kapas-2018",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "pludmalē smiltis piebērs aptuveni 740 metru garā joslā, posmā no",
+    "posmā notiek lēni. Kopš 2016. gada smiltis tiek piebērtas arī",
+    "kāpu stabilizēšanas darbi Jūrmalā kopš 2015. gada veikti Kaugurciema pludmalē,"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -170,9 +269,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "LSM.lv",
+   "url": "https://www.lsm.lv/",
+   "kind": "News",
+   "languages": [
+    "Latvian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "LV portāls (Jūrmala City Council)",
+   "url": "https://lvportals.lv/",
+   "kind": "Official",
+   "languages": [
+    "Latvian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-4",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-3",
    "date": "2026-12-14",

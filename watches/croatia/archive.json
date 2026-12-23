@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "watch": "croatia",
  "records": [
   {
@@ -1466,6 +1466,54 @@
     "uklanjanjem nanosa pijeska za potrebe osiguravanja protočnosti korita rijeke Drave i to u količini od 460.000 m3"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HRV-031",
+   "title": "Obavlja li se \"dohrana\" crikveničke plaže građevinskim otpadom? Evo što kaže dogradonačelnica Crnić",
+   "titleEn": "Crikvenica defends using Dubračina mouth material on its town beach",
+   "publisher": "Novi list",
+   "authors": "['Biljana Savić']",
+   "category": "News",
+   "date": "2020-05-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23. svibanj 2020",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "hr-coast"
+   ],
+   "counties": [
+    "Primorje-Gorski Kotar County"
+   ],
+   "location": "Gradska plaža, Crikvenica, Primorje-Gorski Kotar County",
+   "rivers": [
+    "Dubračina"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "River mouth sand",
+    "Public debate",
+    "Tourism"
+   ],
+   "summary": "Novi list reported a dispute over material spread on the main town beach in Crikvenica. Independent councillors objected that excavated construction material should not be used to feed the beach. Deputy mayor Silvija Crnić replied that the material was dredged several years earlier when the mouth of the Dubračina was deepened and had been stored since. She said it only fills the lower layers and covers coarse stone where the sea has lowered the beach by up to 80 centimetres, and that a layer of sand goes on top. The town said it spends almost 1.5 million kuna a year on average on maintaining the shore, most of it that year on this beach.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.novilist.hr/?p=79242",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "materijala da su denivelacije i do 80 centimetara. Ovaj materijal",
+    "dobra u prosjeku utroši gotovo 1,5 milijuna kuna. – Najveći"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1638,9 +1686,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Novi list",
+   "url": "https://www.novilist.hr/",
+   "kind": "News",
+   "languages": [
+    "Croatian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-11",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-10",
    "date": "2026-12-13",

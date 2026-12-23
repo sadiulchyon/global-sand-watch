@@ -975,6 +975,56 @@
     "Motsvarande siffra för piggvar var 58% och för rödspotta 60%"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "SWE-021",
+   "title": "Anmälan om vattenverksamhet: Småskalig strandfodring vid Strandbaden, Höganäs kommun",
+   "titleEn": "Höganäs notifies plan to feed Strandbaden beach with dredged harbour sand",
+   "publisher": "Höganäs Municipality (Sweco)",
+   "authors": "['Elin Olsson']",
+   "category": "Official",
+   "date": "2023-11-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2023-11-03",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Skåne County"
+   ],
+   "location": "Strandbaden, Höganäs Municipality, Skåne County",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Dredged sand reuse",
+    "Environmental permitting"
+   ],
+   "summary": "This notification, prepared for Höganäs Municipality, describes a small sand fill on the shore at Örestrand, south of the Strandbaden wood. About 3,000 cubic metres would be placed along 175 metres of beach, in a strip about 17 metres wide. The sand had been dredged from the entrance channel of the harbour and stored nearby. It would be moved 1.3 kilometres by lorry in about 240 trips, starting between January and March 2024. Parts of this coast have eroded increasingly since the seventies, and the sandy beach has gradually turned to gravel. Waves and currents are expected to spread the added sand along the shore.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.hoganas.se/download/18.30c5500e18bcc3ce0d06272/1700467178871/Strandfodring%20Strandbaden%20-%20Anm%C3%A4lan%20om%20vattenverksamhet.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "ger en sammanlagd volym på cirka 3 000 m3 . Figur 2.",
+    "som påverkas är cirka 17 m brett och 175 m långt. Den tillförda",
+    "lastbil/dumpers, en total sträcka på cirka 1,3 km. Angöring till",
+    "m3 sand resulterar i cirka 240 lastbilstransporter2 . Genomförandetiden",
+    "planeras att inledas under januari – mars 2024. Sanden hämtas",
+    "är utsatt för tilltagande erosion sedan 70-talet1, och den"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1097,9 +1147,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Höganäs Municipality (Sweco)",
+   "url": "https://www.hoganas.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-10",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-9",
    "date": "2026-12-22",
