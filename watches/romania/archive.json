@@ -6394,6 +6394,56 @@
     "Au fost verificați 9 agenți economici , fiind aplicate 6 sancțiuni contravenționale în valoare totală de 100.000 lei"
    ],
    "siteType": "River bed and terraces"
+  },
+  {
+   "id": "ROU-132",
+   "title": "Authorities Discover Illegal Gravel Extraction Along Siret River in Eastern Romania",
+   "titleEn": "Authorities Discover Illegal Gravel Extraction Along Siret River in Eastern Romania",
+   "publisher": "Deșteptarea",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-03-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 martie 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Bacău County"
+   ],
+   "location": "Buhoci, Bacău County",
+   "rivers": [
+    "Siret"
+   ],
+   "materials": [
+    "Aggregate (sand and gravel)"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Enforcement",
+    "Groundwater"
+   ],
+   "summary": "Deșteptarea reports that river basin inspectors caught unauthorised extraction of mineral aggregates at Buhoci in Bacău County on March 24. Private companies were involved, and the material was taken to a business in the same commune. Inspectors measured a worked area of about 6,400 square metres, from which an estimated 23,500 cubic metres had been removed. The digging cut into groundwater over about 1,000 square metres, and about 2,800 cubic metres of stripped soil lay in piles. The Siret River Basin Administration filed a criminal complaint.",
+   "hasLocalSummary": false,
+   "limitations": "The account comes from the basin authority; the companies are not quoted.",
+   "url": "https://www.desteptarea.ro/?p=466496",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "discovered the activity on March 24",
+    "approximately 6,400 square meters",
+    "an estimated 23,500 cubic meters of mineral aggregates",
+    "about 1,000 square meters",
+    "roughly 2,800 cubic meters"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -6949,6 +6999,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-21",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-20",
    "date": "2026-12-23",

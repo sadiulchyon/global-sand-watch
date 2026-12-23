@@ -19194,6 +19194,56 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "Seabed"
+  },
+  {
+   "id": "IDN-399",
+   "title": "10 Penambang Pasir Ilegal di Sungai Progo Diciduk Polisi",
+   "titleEn": "Ten illegal sand miners on the Progo River arrested by police",
+   "publisher": "Merdeka.com",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-07-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18 July 2019",
+   "studyPeriod": "Not specified",
+   "language": "Indonesian",
+   "countries": [
+    "Indonesia"
+   ],
+   "basins": [
+    "id-rivers"
+   ],
+   "counties": [
+    "Yogyakarta"
+   ],
+   "location": "Sentolo district, Kulon Progo regency",
+   "rivers": [
+    "Progo River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Enforcement",
+    "Arrests"
+   ],
+   "summary": "Merdeka.com reports that Yogyakarta police arrested ten people accused of mining sand without a permit in the Progo River in Sentolo district, using suction pumps. Police said the case came from two public reports and that four of the ten were detained. The suspects said they had worked for three months, but police judged from the seized equipment that the digging had gone on for years. The mining law cited allows up to ten years in prison and a fine of up to Rp10 billion. The environmental group Walhi said pump mining there keeps recurring and asked for closer supervision.",
+   "hasLocalSummary": false,
+   "limitations": "Police allegations at the time of arrest; the page does not report a trial. English headline and summary are machine-assisted translations.",
+   "url": "https://www.merdeka.com/peristiwa/10-penambang-pasir-ilegal-di-sungai-progo-diciduk-polisi.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "10 orang penambang pasir ilegal di Sungai Progo",
+    "berdasarkan dua laporan",
+    "Dari sepuluh orang tersebut yang ditahan hanya PY, SB, SW, dan SP",
+    "baru tiga bulan",
+    "dipenjara maksimal sepuluh tahun dan denda maksimal Rp10 miliar"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -20926,9 +20976,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Merdeka.com",
+   "url": "https://www.merdeka.com/",
+   "kind": "News",
+   "languages": [
+    "Indonesian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-23",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-22",
    "date": "2026-12-23",

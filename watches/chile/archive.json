@@ -9150,6 +9150,55 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "River bed"
+  },
+  {
+   "id": "CHL-188",
+   "title": "Municipalidad de San Felipe encabeza desalojo de terreno ocupado ilegalmente por Áridos Córdova en sector Tres Esquinas",
+   "titleEn": "San Felipe municipality leads eviction of aggregate company from the Aconcagua riverbed at Tres Esquinas",
+   "publisher": "G5noticias",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-05-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 mayo 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Valparaíso Region"
+   ],
+   "location": "Tres Esquinas sector, San Felipe",
+   "rivers": [
+    "Aconcagua River",
+    "Pocuro stream"
+   ],
+   "materials": [
+    "Aggregate (sand and gravel)"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Enforcement",
+    "River channel change"
+   ],
+   "summary": "G5noticias reports that the San Felipe municipality, with police and the provincial delegation, evicted the firm Áridos Córdova from about seven hectares of public land in the bed of the Aconcagua River. The site was used to process and sell aggregates. The municipality says the concession ended in March 2021 and the company stayed on without permits, commercial licences or tax payments. The water directorate had fined it more than 32 million pesos for altering and narrowing the channel, with work outside the allowed area, including in the Pocuro stream. Public bodies warned of a strangled channel and risks to infrastructure.",
+   "hasLocalSummary": false,
+   "limitations": "The account comes from the municipality; no reply from the company is reported. English headline and summary are machine-assisted translations.",
+   "url": "https://g5noticias.cl/?p=848264",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "cerca de siete hectáreas de bien nacional de uso público",
+    "término de su concesión en marzo de 2021",
+    "monto superior a los 32 millones de pesos"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -9765,6 +9814,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-30",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-29",
    "date": "2026-12-23",
