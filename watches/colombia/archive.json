@@ -4530,6 +4530,54 @@
    "collectedAt": "2026-12-22",
    "figureQuotes": [],
    "siteType": "river channel"
+  },
+  {
+   "id": "COL-094",
+   "title": "Anuncian acciones para reconstruir reconocida playa de Santa Marta desaparecida por erosión costera",
+   "titleEn": "Santa Marta prepares works to rebuild the vanished beach at Cabo Tortuga",
+   "publisher": "El Espectador",
+   "authors": "Hellen Lara",
+   "category": "News",
+   "date": "2026-04-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 de abril (page source gives datePublished 2026-04-27; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Magdalena"
+   ],
+   "location": "Cabo Tortuga, Santa Marta, Magdalena, Colombia",
+   "rivers": [
+    "Caribbean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Dredging",
+    "Emergency works"
+   ],
+   "summary": "El Espectador reports that works to bring sand back to Cabo Tortuga in Santa Marta will start between 27 April and 4 May, after months of alarm over the loss of its beach. A dredger has arrived and the district extended its declaration of public calamity to speed up the job. The plan is to recover close to 0.57 hectares of beach by redistributing more than 14 thousand cubic metres (of sand), which should also protect buildings.",
+   "hasLocalSummary": false,
+   "limitations": "Works had not started when the article appeared. English headline and summary are machine-assisted translations.",
+   "url": "https://www.elespectador.com/colombia/mas-regiones/anuncian-acciones-para-reconstruir-reconocida-playa-de-santa-marta-desaparecida-por-erosion-costera/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "pública para iniciar, entre el 27 de abril y el 4 de mayo, las obras",
+    "la restauración de cerca de 0,57 hectáreas de playa con la redistribución de más de 14 mil metros cúbicos de sedimento, con"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -4805,6 +4853,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-19",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-18",
    "date": "2026-12-22",
