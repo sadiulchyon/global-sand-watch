@@ -1,0 +1,134 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-22",
+ "watch": "cyprus",
+ "records": [
+  {
+   "id": "CYP-001",
+   "title": "Hatayı düzeltecekler diye sahili 2 kez talan ettiler",
+   "titleEn": "Municipal crew takes sand from turtle beach at Tatlısu, then puts it back",
+   "publisher": "Kıbrıs Gazetesi",
+   "authors": "['Erol Kanlıada']",
+   "category": "News",
+   "date": "2019-09-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18 Eylül 2019",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Cyprus"
+   ],
+   "basins": [
+    "med-islands"
+   ],
+   "counties": [
+    "Famagusta"
+   ],
+   "location": "Tatlısu beach, Tatlısu Special Environmental Protection Area, northern Cyprus",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand removal",
+    "Turtle nesting beach",
+    "Municipality",
+    "Protected area"
+   ],
+   "summary": "Kıbrıs Gazetesi reports that Tatlısu municipality workers drove machinery onto a protected turtle-nesting beach in northern Cyprus, scooped up sand and loaded it on a truck. After the head of the Biologists Association made the case public, the mayor said that the work had been done without his knowledge and ordered the four scoops of sand to be put back, so vehicles entered the beach twice. The director of the Environmental Protection Department said that no fine was issued because the mistake was admitted and corrected, but that a second case would bring legal action. The association said that turtle eggs and sea daffodils may have been harmed.",
+   "hasLocalSummary": false,
+   "limitations": "The place is in the northern part of Cyprus, not controlled by the Republic of Cyprus government. The amount of sand is small and harm to nests was not verified. English headline and summary are machine-assisted translations.",
+   "url": "https://kibrisgazetesi.com/hatay-dzeltecekler-diye-sahili-2-kez-talan-ettiler/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "sahilden alınan dört kepçe kumun yeniden yerine dökülmesi emrini verdi",
+    "sahile iki kez iş araçlarıyla girilerek, çifte zarar verilmiş oldu"
+   ],
+   "siteType": "Beach"
+  },
+  {
+   "id": "CYP-002",
+   "title": "Emlak Vergileri Belediyelere Can Suyu Olabilir…",
+   "titleEn": "Columnist criticises small fine after company takes tonnes of beach sand at Yeni İskele",
+   "publisher": "Havadis",
+   "authors": "['Mehmet Moreket']",
+   "category": "Opinion",
+   "date": "2018-03-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 Mart 2018",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Cyprus"
+   ],
+   "basins": [
+    "med-islands"
+   ],
+   "counties": [
+    "İskele"
+   ],
+   "location": "Yeni İskele beach, İskele, northern Cyprus",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand removal",
+    "Fine",
+    "Municipality",
+    "Enforcement"
+   ],
+   "summary": "In a separate item of his column in the newspaper Havadis, Mehmet Moreket criticises İskele municipality over a construction company that collected and carried away tonnes of sand from the shore at Yeni İskele, in northern Cyprus, and damaged the sea daffodils growing there. He writes that the company was said to have claimed that the municipality knew about it, and that the municipality acted only after the case reached the press. He calls the resulting fine of 500 lira comical and asks how the municipality had failed to see what citizens saw and photographed.",
+   "hasLocalSummary": false,
+   "limitations": "An opinion column whose main subject is property tax; the item on sand is one short section and neither the company nor the municipality is quoted. The place is in the northern part of Cyprus. English headline and summary are machine-assisted translations.",
+   "url": "https://www.havadiskibris.com/emlak-vergileri-belediyelere-can-suyu-olabilir/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Tonlarca kum çekildiği yetmezmiş gibi, kum zambakları da tarumar edildi",
+    "O da komik bir ceza 500 lira"
+   ],
+   "siteType": "Beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Kıbrıs Gazetesi",
+   "url": "https://kibrisgazetesi.com/",
+   "kind": "News",
+   "languages": [
+    "Turkish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Havadis",
+   "url": "https://www.havadiskibris.com/",
+   "kind": "Opinion",
+   "languages": [
+    "Turkish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-22-1",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

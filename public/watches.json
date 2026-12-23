@@ -3470,7 +3470,7 @@
       "siteUrl": null,
       "repositoryUrl": null,
       "collectionPlan": "watches/saint-lucia/collection-plan.json",
-      "collection": "Hosted by Global Sand and Gravel Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
       "hosted": true,
       "archivePath": "watches/saint-lucia/archive.json",
       "region": "Americas"
@@ -3773,7 +3773,7 @@
       "siteUrl": null,
       "repositoryUrl": null,
       "collectionPlan": "watches/lebanon/collection-plan.json",
-      "collection": "Hosted by Global Sand and Gravel Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-06 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
       "hosted": true,
       "archivePath": "watches/lebanon/archive.json",
       "region": "West Asia"
@@ -4815,6 +4815,156 @@
       "hosted": true,
       "archivePath": "watches/norway/archive.json",
       "region": "Europe"
+    },
+    {
+      "id": "libya",
+      "name": "Libya",
+      "prefix": "LBY",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Libya"
+      ],
+      "basins": [
+        "maghreb-other"
+      ],
+      "defaultBasin": "maghreb-other",
+      "languages": [
+        "Arabic"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/libya/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-22 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/libya/archive.json",
+      "region": "North Africa"
+    },
+    {
+      "id": "turks-and-caicos",
+      "name": "Turks and Caicos Islands",
+      "prefix": "TCA",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Turks and Caicos Islands"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/turks-and-caicos/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-22 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/turks-and-caicos/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "bahamas",
+      "name": "The Bahamas",
+      "prefix": "BHS",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "The Bahamas"
+      ],
+      "basins": [
+        "caribbean-small"
+      ],
+      "defaultBasin": "caribbean-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/bahamas/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-22 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/bahamas/archive.json",
+      "region": "Americas"
+    },
+    {
+      "id": "cyprus",
+      "name": "Cyprus",
+      "prefix": "CYP",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Cyprus"
+      ],
+      "basins": [
+        "med-islands"
+      ],
+      "defaultBasin": "med-islands",
+      "languages": [
+        "Turkish"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/cyprus/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-22 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/cyprus/archive.json",
+      "region": "Europe"
+    },
+    {
+      "id": "brunei",
+      "name": "Brunei",
+      "prefix": "BRN",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Brunei"
+      ],
+      "basins": [
+        "bn-coast"
+      ],
+      "defaultBasin": "bn-coast",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/brunei/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-22 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/brunei/archive.json",
+      "region": "Southeast Asia"
+    },
+    {
+      "id": "micronesia",
+      "name": "Micronesia",
+      "prefix": "FSM",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Micronesia"
+      ],
+      "basins": [
+        "pacific-small"
+      ],
+      "defaultBasin": "pacific-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/micronesia/collection-plan.json",
+      "collection": "Hosted by Global Sand Watch. Seed collection started 2026-12-22 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/micronesia/archive.json",
+      "region": "Oceania"
     },
     {
       "id": "literature",
@@ -7532,7 +7682,9 @@
         "Montserrat",
         "Anguilla",
         "British Virgin Islands",
-        "Cayman Islands"
+        "Cayman Islands",
+        "Turks and Caicos Islands",
+        "The Bahamas"
       ],
       "pin": [
         -61.5,
@@ -8433,7 +8585,8 @@
         "Malta"
       ],
       "covered": [
-        "Malta"
+        "Malta",
+        "Cyprus"
       ],
       "pin": [
         24.0,
@@ -8468,7 +8621,8 @@
         "Libya"
       ],
       "covered": [
-        "Tunisia"
+        "Tunisia",
+        "Libya"
       ],
       "pin": [
         10.2,
@@ -8527,7 +8681,8 @@
       "covered": [
         "Palau",
         "Nauru",
-        "French Polynesia"
+        "French Polynesia",
+        "Micronesia"
       ],
       "pin": [
         -160.0,
@@ -8585,6 +8740,23 @@
         61.0
       ],
       "note": "Gravel and sand taken from rivers such as the Glomma and Gudbrandsdalslågen, river deltas, fjords and the seabed."
+    },
+    {
+      "id": "bn-coast",
+      "name": "Brunei rivers and coast",
+      "short": "Brunei",
+      "region": "Southeast Asia",
+      "countries": [
+        "Brunei"
+      ],
+      "covered": [
+        "Brunei"
+      ],
+      "pin": [
+        114.7,
+        4.6
+      ],
+      "note": "River and sea sand extraction and sand imports."
     },
     {
       "id": "kh-coastal",

@@ -1,0 +1,79 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-22",
+ "watch": "brunei",
+ "records": [
+  {
+   "id": "BRN-001",
+   "title": "18 Mar 24 (Day 14)",
+   "titleEn": "Brunei ministry says all seven sand extraction companies at Sungai Paku, Telisai, were found in breach",
+   "publisher": "Community Hansard (Legislative Council of Brunei Darussalam, community edition)",
+   "authors": "['Not stated']",
+   "category": "Context",
+   "date": "2024-03-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18TH MARCH 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Brunei"
+   ],
+   "basins": [
+    "bn-coast"
+   ],
+   "counties": [
+    "Tutong"
+   ],
+   "location": "Sungai Paku, Telisai, Tutong District, Brunei",
+   "rivers": [
+    "Paku River",
+    "Tutong River",
+    "Danau River",
+    "Pepakan River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River pollution",
+    "Breaches of conditions",
+    "Flooding",
+    "Draft legislation"
+   ],
+   "summary": "In the Legislative Council of Brunei, member Awang Abdul Aziz bin Haji Hamdan asked about pollution from sand extraction at the Paku River, Telisai. He said that silt had made rivers shallow and turned the Pepakan and Danau rivers, once fishing places, into mud channels. For the Ministry of Development, the answer was that 7 companies were extracting sand and that all seven had been found in breach, including missing sediment controls that caused floods and water pollution, uncontrolled extraction, and damage to drains, highways and electrical pillars. Warnings were issued. The rivers are to be dredged, and stricter rules with fines were being drafted.",
+   "hasLocalSummary": false,
+   "limitations": "Read in an unofficial English translation of the Hansard on a volunteer community site, not the official record; the companies are not named and one passage gives the wrong district (Temburong).",
+   "url": "https://hansard.queeniecy.com/en/docs/hansard/2024/2024-03-18-morning",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "So far, there are 7 companies conducting sand extraction activities and so far",
+    "all seven companies have been found committing violations including the failure to provide a sediment control mechanism"
+   ],
+   "siteType": "River"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Community Hansard (Legislative Council of Brunei Darussalam, community edition)",
+   "url": "https://hansard.queeniecy.com/",
+   "kind": "Context",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-22-1",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "watch": "saint-lucia",
  "records": [
   {
@@ -218,6 +218,102 @@
     "So we have 10, all of them have been tampered with, All of them have been destroyed"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "LCA-006",
+   "title": "SLNT Moves To Save Pointe Sable Beach",
+   "titleEn": "National Trust moves to save Pointe Sable beach from vehicles and illegal sand mining",
+   "publisher": "The Voice",
+   "authors": "['Kingsley Emmanuel']",
+   "category": "News",
+   "date": "2017-03-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 18, 2017",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Vieux Fort"
+   ],
+   "location": "Pointe Sable beach, Vieux Fort, Saint Lucia",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Beach protection",
+    "Turtle nesting",
+    "Coastal erosion"
+   ],
+   "summary": "The Voice reports that the Saint Lucia National Trust has built a barrier and set up a plant nursery to protect Pointe Sable beach in Vieux Fort. Craig Henry, a programme officer of the Trust, said that illegal sand mining continues on the beach even though there are monitors. The Trust found a trench 12 feet long, 6 feet deep and 8 feet wide left by sand mining. He said that such digging destroys the beach, affects turtle nesting and damages infrastructure near the shore, and pointed to a concrete road next to the beach that was destroyed by the 2013 trough.",
+   "hasLocalSummary": false,
+   "limitations": "Based on one Trust officer; who mined the sand and how much was taken over time are not stated.",
+   "url": "https://thevoiceslu.com/2017/03/slnt-moves-save-pointe-sable-beach/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "a trench 12 feet long, 6 feet deep and 8 feet wide which occurred on the beach",
+    "was destroyed by the 2013 trough which devastated the island"
+   ],
+   "siteType": "Beach"
+  },
+  {
+   "id": "LCA-007",
+   "title": "Coconut Park at Sandy Beach Vieux Fort to be Rehabilitated",
+   "titleEn": "Coconut Park at Sandy Beach, Vieux Fort, to be restored after illegal sand mining and traffic",
+   "publisher": "The Voice",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2022-03-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 10, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Vieux Fort"
+   ],
+   "location": "Coconut Park, Sandy Beach, Vieux Fort, Saint Lucia",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Coastal erosion",
+    "Dune restoration",
+    "Beach protection"
+   ],
+   "summary": "The Voice publishes a notice from the Saint Lucia National Trust, which says that the Coconut Park area of Sandy Beach in Vieux Fort is wearing away and links this to heavy vehicle traffic and illegal sand mining. The Trust warns that, without action, the stretch faces severe erosion and costly repairs to the shore and the road beside it, as happened after the heavy rains of the 2013 Christmas Eve trough. With partner agencies it will carry out a rehabilitation plan agreed with the community in 2015, including restoring the sand dunes.",
+   "hasLocalSummary": false,
+   "limitations": "The Trust's own account; the amount of sand taken is not given.",
+   "url": "https://thevoiceslu.com/2022/03/coconut-park-at-sandy-beach-vieux-fort-to-be-rehabilitated/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "heavy rains brought about by the 2013 Christmas Eve trough",
+    "agreed upon by community stakeholders in 2015"
+   ],
+   "siteType": "Beach and dune"
   }
  ],
  "sources": [
@@ -260,9 +356,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "The Voice",
+   "url": "https://thevoiceslu.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-5",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

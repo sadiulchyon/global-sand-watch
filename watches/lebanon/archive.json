@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-22",
  "watch": "lebanon",
  "records": [
   {
@@ -518,6 +518,53 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "land pit"
+  },
+  {
+   "id": "LBN-012",
+   "title": "إنشاء محمية شاطىء صور: الخلفية، الدوافع، والنتائج",
+   "titleEn": "Creating the Tyre beach reserve: illegal sand extraction and the campaign that led to protection",
+   "publisher": "Legal Agenda",
+   "authors": "['ناتالي بكداش']",
+   "category": "Context",
+   "date": "2018-08-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2018-08-08",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Lebanon"
+   ],
+   "basins": [
+    "levant"
+   ],
+   "counties": [
+    "South Governorate"
+   ],
+   "location": "Tyre beach, Tyre, South Governorate, Lebanon",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand extraction",
+    "Coastal dunes",
+    "Nature reserve",
+    "Community opposition"
+   ],
+   "summary": "An article in Legal Agenda traces how the Tyre beach nature reserve in south Lebanon came about. It says that during the civil war and into the early nineties the southern shore of Tyre suffered illegal sand extraction, which removed dunes that had been a landmark and left deep pits along the beach in which some children drowned. Residents formed a committee for the beaches of Tyre, appealed to the president, filed a complaint against the extraction company and published articles questioning its licence. The author presents this opposition to sand removal as part of the background to the protection of the site.",
+   "hasLocalSummary": false,
+   "limitations": "A retrospective analysis; the article makes political allegations about the company's ownership that are not repeated here, and the volume extracted is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://legal-agenda.com/إنشاء‭-‬محمية‭-‬شاطىء‭-‬صور‭‬-ال/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "وفي خلال الحرب الأهلية ومطلع التسعينات، عانى ساحل صور الجنوبي من استخراجٍ غير شرعيٍ للرمال"
+   ],
+   "siteType": "Beach and dune"
   }
  ],
  "sources": [
@@ -600,9 +647,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Legal Agenda",
+   "url": "https://legal-agenda.com/",
+   "kind": "Context",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-4",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

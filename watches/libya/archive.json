@@ -1,0 +1,74 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-22",
+ "watch": "libya",
+ "records": [
+  {
+   "id": "LBY-001",
+   "title": "وزارة الاقتصاد توضح الملابسات حول شراء رمال من الشواطئ الليبية",
+   "titleEn": "Libyan Economy Ministry explains company request to buy sand from Libyan beaches",
+   "publisher": "Akhbar Libya 24",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2017-01-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 22 يناير، 2017",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Libya"
+   ],
+   "basins": [
+    "maghreb-other"
+   ],
+   "counties": [],
+   "location": "Libyan beaches, Mediterranean coast, Libya",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand sale",
+    "Permits",
+    "Environmental approval",
+    "Export demand"
+   ],
+   "summary": "The Libyan news agency reports a statement by the economy and industry minister of the interim government, Munir Asr, about Decision No. 56 of 2016, which set up a committee to meet a company that had applied to buy sand from Libyan beaches. According to the decision, sand is not a banned commodity and its use is governed by law. The company had to give the exact coordinates of the site and have samples taken before the file went to the mining corporation for approval. The decision says environmental approval was obtained to make sure that taking the sand would not affect the marine environment. An inspection company and security clearance were also required before the ministry could issue a final decision.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the ministry's account of its own decision; the beach concerned, the volume and whether any sand was sold are not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://akhbarlibya24.net/2017/01/22/وزارة-الاقتصاد-توضح-الملابسات-حول-شرا",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "بشأن القرار رقم “56” لسنة 2016 حول تشكيل لجنة للاجتماع بشركة",
+    "الرمال ليست سلعة محظور بيعها وهي تخضع لقانون ينظم استغلالها"
+   ],
+   "siteType": "Beach"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Akhbar Libya 24",
+   "url": "https://akhbarlibya24.net/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-22-1",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}
