@@ -7303,6 +7303,54 @@
     "saqueo indiscriminado de material pétreo del río de la comunidad"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MEX-147",
+   "title": "Robo de arena en Riviera Veracruzana ocurre desde hace año y medio, afirman",
+   "titleEn": "Sand has been taken from Riviera Veracruzana beaches for a year and a half, residents say",
+   "publisher": "Al Calor Político",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-04-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 02/04/2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Veracruz"
+   ],
+   "location": "Playa Dorada, Riviera Veracruzana, Alvarado, Veracruz",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Beach sand",
+    "Coastal erosion",
+    "Local complaints"
+   ],
+   "summary": "Residents of the Playa Dorada development in Alvarado said they had complained for more than a year and a half about sand being taken from nearby beaches with heavy machinery. They said the sea was gaining ground and feared for their homes. The neighbours' president said they had written to the municipality since November 2022, first about rubbish used as fill on the trucks' route and later about the sand, and to the federal environmental prosecutor on 27 October 2023, without result. The reporter saw loaded dump trucks and hundreds of square metres stripped of sand. State police checked the drivers' papers but took no action; the drivers said they worked for a building materials company and that the sand came from dunes.",
+   "hasLocalSummary": false,
+   "limitations": "The municipality and the federal agency are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.alcalorpolitico.com/informacion/robo-de-arena-en-riviera-veracruzana-ocurre-desde-hace-anio-y-medio-afirman-404411.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "llevan más de año y medio denunciando",
+    "desde noviembre del 2022, mandaron el primer oficio",
+    "con fecha 27 de octubre del 2023",
+    "cientos de metros cuadrados"
+   ],
+   "siteType": "Beach and coastal dunes"
   }
  ],
  "sources": [
@@ -7845,9 +7893,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Al Calor Político",
+   "url": "https://www.alcalorpolitico.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-21",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-20",
    "date": "2026-12-23",

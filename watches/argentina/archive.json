@@ -3410,6 +3410,53 @@
     "guía minera de $22 por metros cúbicos"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ARG-071",
+   "title": "La Provincia confirmó que la firma Arenera Vita no tiene permiso para operar en el río",
+   "titleEn": "Province confirms that Arenera Vita has no permit to operate in the Gualeguay River",
+   "publisher": "Análisis Digital",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-11-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 16 de Noviembre de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Entre Ríos"
+   ],
+   "location": "Pellegrini bridge, Gualeguay",
+   "rivers": [
+    "Gualeguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Permits",
+    "Community opposition",
+    "Bridge damage",
+    "River management"
+   ],
+   "summary": "Entre Ríos environment officials told residents of Gualeguay that the company Arenera Vita has no permit to extract sand from the Gualeguay River and must not work until its situation is put in order, according to a statement by a local environmental association. Residents said uncontrolled extraction upstream of the Pellegrini bridge had cost the city its only municipal bathing beach. They also raised the condition of the railway bridge at Paso de Alonso, where pillars on the left bank are broken. The provincial secretary said that sand companies working upstream of the Pellegrini bridge lack the necessary authorisations.",
+   "hasLocalSummary": false,
+   "limitations": "The account of the meeting comes from the association that took part in it; the company's reply is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.analisisdigital.com.ar/locales/2023/11/16/la-provincia-confirmo-que-la-firma-arenera-vita-no-tiene-permiso-para-operar-en",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "empresa Arenera Vita no tiene ningún permiso para la extracción de arena"
+   ],
+   "siteType": "River bed"
   }
  ],
  "sources": [
@@ -3865,6 +3912,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-19",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-18",
    "date": "2026-12-23",
