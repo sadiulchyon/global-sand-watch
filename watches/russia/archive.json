@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-23",
  "watch": "russia",
  "records": [
   {
@@ -5471,6 +5471,55 @@
    "collectedAt": "2026-12-15",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "RUS-113",
+   "title": "Право.ru: законодательство, судебная система, новости и аналитика. Все о юридическом рынке. - новости Право.ру",
+   "titleEn": "Irkutsk court orders firm to pay 66 million roubles for gravel dug from the Kuda river",
+   "publisher": "Pravo.ru",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2009-12-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 декабря 2009",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Russia"
+   ],
+   "basins": [
+    "ru-rivers"
+   ],
+   "counties": [
+    "Irkutsk Oblast"
+   ],
+   "location": "Khomutovo village, Irkutsk District, Irkutsk Oblast",
+   "rivers": [
+    "Kuda"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Court ruling",
+    "Illegal extraction",
+    "River restoration",
+    "Environmental damage"
+   ],
+   "summary": "Pravo.ru, citing the Prosecutor General's Office, reports that the Kirov district court in Irkutsk ordered the company Promtekhsnab to pay 66 million roubles to the Irkutsk district budget for harm to the Kuda river. Prosecutors found it had dug sand and gravel mix from the riverbed near Khomutovo without a water-use decision or subsoil licence. The company held a municipal contract to clear the channel, with the dug material counted as payment, but an arbitration court had already declared that contract invalid. More than 10 thousand tonnes of sand and gravel were taken and sold, according to the report.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://pravo.ru/news/view/22375/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "районного муниципального образования 66 миллионов рублей в счет компенсации вреда, причиненного реке",
+    "реки и продано более 10 тысяч тонн песка и гравия. Суд удовлетворил"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -6033,9 +6082,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Pravo.ru",
+   "url": "https://pravo.ru/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-13",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-12",
    "date": "2026-12-15",

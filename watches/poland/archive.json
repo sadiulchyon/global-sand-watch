@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "poland",
  "records": [
   {
@@ -2183,6 +2183,103 @@
     "z dna morskiego w ilości ok. 180 tys. m3 . Ponadto wykorzystywane"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "POL-045",
+   "title": "Plaża w Brzeźnie nie zostanie poszerzona. Urzędnicy tłumaczą, co jest powodem tej decyzji",
+   "titleEn": "Jelitkowo beach to get 400,000 cubic metres of port dredging sand as Brzeźno is dropped",
+   "publisher": "Radio Gdańsk",
+   "authors": "Marcin Lange",
+   "category": "News",
+   "date": "2019-05-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 maja 2019",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "pl-other"
+   ],
+   "counties": [
+    "Pomeranian Voivodeship"
+   ],
+   "location": "Jelitkowo beach, Gdańsk, Pomerania",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Harbour dredging",
+    "Coastal erosion",
+    "Tourism"
+   ],
+   "summary": "Radio Gdańsk reports that the Gdynia Maritime Office dropped its plan to widen the beach at Brzeźno in 2019 because bringing in the heavy equipment would be too hard and costly. Work at Jelitkowo was to begin on 1 June, placing 400 thousand cubic metres of sand along about 3 kilometres and widening the beach by 40 metres. That sand comes from modernising the entrance to the Northern Port in Gdańsk. About 2.5 million cubic metres in all were set aside for the year's nourishment on this coast.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://radiogdansk.pl/wiadomosci/2019/05/24/plaza-w-brzeznie-nie-zostanie-poszerzona-urzednicy-tlumacza-co-jest-powodem-tej-decyzji/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "78 – trafi 400 tysięcy metrów sześciennych piasku z modernizacji wejścia do Portu Północnego w Gdańsku. Dzięki",
+    "Dzięki temu plaża poszerzy się o 40 metrów. W sumie",
+    "refulacje przeznaczone zostanie ok. 2,5 mln metrów sześciennych piasku. Marcin Lange/mim",
+    "dwa tygodnie. Na około 3-kilometrowy odcinek między wejściami numer",
+    "Na początek jednak, 1 czerwca, rozpocznie się"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "POL-046",
+   "title": "Poszerzanie plaży w Gdyni Orłowie niemal zakończone. Wykonano już najważniejsze prace",
+   "titleEn": "Second stage at Orłowo ends, bringing seabed sand placed on the Gdynia beach to 250,000 cubic metres",
+   "publisher": "Radio Gdańsk",
+   "authors": "Radio Gdańsk",
+   "category": "News",
+   "date": "2023-01-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 stycznia 2023",
+   "studyPeriod": "Not specified",
+   "language": "Polish",
+   "countries": [
+    "Poland"
+   ],
+   "basins": [
+    "pl-other"
+   ],
+   "counties": [
+    "Pomeranian Voivodeship"
+   ],
+   "location": "Orłowo beach, Gdynia, Pomerania",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Seabed dredging",
+    "Coastal erosion",
+    "Coastal works"
+   ],
+   "summary": "Radio Gdańsk reports that the main work to widen the beach at Orłowo in Gdynia is finished. The Maritime Office said 250 thousand cubic metres of sand from the Baltic seabed were placed in two stages, the largest nourishment in Orłowo's history. The second stage used about 150 thousand cubic metres on the shore from the city theatre stage towards Sopot, after more than 100 thousand in the first. The work followed storm damage early the year before. The office expects it to slow landslips on the cliffs, and plans underwater sills to make the beach last longer.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://radiogdansk.pl/wiadomosci/trojmiasto/2023/01/26/poszerzanie-plazy-w-gdyni-orlowie-niemal-zakonczone-wykonano-juz-najwazniejsze-prace/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "dwóch etapów, odłożono łącznie 250 tys. m3 piasku. Było to",
+    "2021 roku. Wykorzystano ok. 150 tys. m3 piasku. Wcześniej, w",
+    "Orłowie. Wykorzystano wówczas ponad 100 tys. m3 piasku. Prace refulacyjne",
+    "na brzeg morski, w trakcie dwóch etapów, odłożono łącznie"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2498,6 +2595,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-12",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-11",
    "date": "2026-12-22",
