@@ -142,8 +142,9 @@ const overtureFile = path.join(root, 'lenses/place-overture.json');
 const overturePts = existsSync(overtureFile) ? JSON.parse(readFileSync(overtureFile, 'utf8')).records : {};
 for (const r of records) if (!r.place && r.layer === 'Watch records' && overturePts[r.gid]) r.place = overturePts[r.gid];
 // Places read in each record's saved source page, with the sentence that names them (lenses/place-page-hints.json).
-const pageFile = path.join(root, 'lenses/place-page-hints.json');
-const pagePts = existsSync(pageFile) ? JSON.parse(readFileSync(pageFile, 'utf8')).records : {};
+const pagePts = {};
+for (const f of ['lenses/place-page-hints.json', 'lenses/place-page-hints-2.json'])
+  if (existsSync(path.join(root, f))) Object.assign(pagePts, JSON.parse(readFileSync(path.join(root, f), 'utf8')).records);
 for (const r of records) if (!r.place && r.layer === 'Watch records' && pagePts[r.gid]?.point) r.place = pagePts[r.gid].point;
 // Study sites of the research papers: one or more points per paper, matched by scripts/geo/match_study_sites.py.
 // The first is the paper's place; `sites` lists them all where there are several.
