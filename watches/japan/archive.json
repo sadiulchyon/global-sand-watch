@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "japan",
  "records": [
   {
@@ -3285,6 +3285,58 @@
     "令和 5 年採取箇"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "JPN-065",
+   "title": "海岸保全対策",
+   "titleEn": "Shizuoka links Shimizu coast erosion to gravel extraction in the Abe River",
+   "publisher": "Shizuoka Prefecture, River Planning Division",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-03-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 更新日 2026年3月17日",
+   "studyPeriod": "Not specified",
+   "language": "Japanese",
+   "countries": [
+    "Japan"
+   ],
+   "basins": [
+    "jp-coast"
+   ],
+   "counties": [
+    "Shizuoka"
+   ],
+   "location": "Shimizu coast, Miho, Shimizu Ward, Shizuoka City",
+   "rivers": [
+    "Abe River",
+    "Tenryu River",
+    "Suruga Bay"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Coastal erosion",
+    "Beach nourishment",
+    "Sediment reuse"
+   ],
+   "summary": "Shizuoka Prefecture says on its coast protection page, updated on 17 March 2026, that gravel extraction in the Abe River was among the causes of erosion on the Shimizu coast, which once threatened the famous Hagoromo pine at Miho. The prefecture has since added sand and built structures there. In February two years earlier it named the beach in front of the pine an official coastal protection facility, which it calls the first such step by any prefecture, and in March of the next year it did the same for the beach from the Abe River mouth to the Shimizu boundary. On the eroding Enshunada coast it feeds beaches with soil dug from the Tenryu River and with sand that builds up around fishing ports.",
+   "hasLocalSummary": false,
+   "limitations": "The date is that of the page's last update; the page gives no extraction or nourishment volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://www.pref.shizuoka.jp/machizukuri/kasensabo/minato/1073913/index.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "安倍川における砂利採取などを要因として海岸侵食が進み",
+    "令和6年2月23日",
+    "令和7年3月21日",
+    "天竜川の掘削土砂や漁港等施設周辺の堆積土砂"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3807,9 +3859,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Shizuoka Prefecture, River Planning Division",
+   "url": "https://www.pref.shizuoka.jp/",
+   "kind": "Official",
+   "languages": [
+    "Japanese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-22",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-21",
    "date": "2026-12-22",
