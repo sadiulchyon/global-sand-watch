@@ -137,6 +137,10 @@ for (const r of records) {
   r.place = d[0];
   if (d.length > 1) r.sites = d;
 }
+// Records the place lists miss: one locality from Overture Maps that the record names (scripts/geo/overture_places.py).
+const overtureFile = path.join(root, 'lenses/place-overture.json');
+const overturePts = existsSync(overtureFile) ? JSON.parse(readFileSync(overtureFile, 'utf8')).records : {};
+for (const r of records) if (!r.place && r.layer === 'Watch records' && overturePts[r.gid]) r.place = overturePts[r.gid];
 // Study sites of the research papers: one or more points per paper, matched by scripts/geo/match_study_sites.py.
 // The first is the paper's place; `sites` lists them all where there are several.
 const studyFile = path.join(root, 'lenses/study-sites.json');

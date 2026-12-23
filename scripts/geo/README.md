@@ -73,3 +73,8 @@ python3 -I scripts/geo/match_study_sites.py . GEO_FOLDER NE_FOLDER --report repo
 ## District centres (23 December 2026)
 
 Owner's rule: a watch record that names one or more districts (or counties, regencies) but no single place gets a point at the centre of each district named, up to 12 (`place_districts` in `match_places.py`, written to `lenses/place-districts.json`, level "district"). Every named district must resolve to one unit, or the record gets none. Lists of provinces or states only, China and Indonesia, and records naming one district among a wider region stay unpinned. State centres are not used for watch records. `sync.mjs` merges the points as `place` plus `sites`.
+
+## Overture localities (23 December 2026)
+
+`overture_places.py` gives a point to watch records whose village or town is missing from geoBoundaries and Natural Earth, from Overture Maps divisions (locality and localadmin, release 2026-12-16.0, ODbL). A named place must match a locality in the record's country that lies in a district or state the record also names. Without such context, the locality must be the only one of that name, and its district or state must appear in the record's text. Records naming several places, plural districts or provinces, a stretch between places, or an EEZ get none. Hand-read exclusions are in `EXCLUDE`. Output is `lenses/place-overture.json`, which sync merges after `places.json` and `place-districts.json`. Run it after the matcher with the localities parquet (download steps are in the script's docstring; about 500 MB).
+
