@@ -2,7 +2,7 @@
 // Run before every build: node scripts/check.mjs
 import assert from 'node:assert/strict';
 import {countrySelection, comparisonRows, documentDate, indexPolicies, searchPolicies} from '../public/policy-data.js';
-import {compareThemes, countryMix, histories, benefitRows, extractionRows} from '../public/analysis.js';
+import {compareThemes, countryMix, themeShifts, histories, benefitRows, extractionRows} from '../public/analysis.js';
 import {readFileSync, existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -272,7 +272,13 @@ for (const w of registry.watches.filter(w => w.hosted && existsSync(path.join(ro
   const mix = countryMix([...early,...late,...excluded],'topic',2025);
   ok(mix.rows.length===2 && mix.rates[0]===25 && mix.rates[1]===75, 'fixed periods, single countries and minimum sample in both periods');
   ok(mix.fixed===25 && mix.rows.every(r=>r.without===0), 'changing sample weights alone leaves the standardized rate unchanged');
-  ok(mix.influence.effect===50 && !countryMix(early,'topic',2025).rows.length,'sensitivity and empty periods');
+  ok(!countryMix(early,'topic',2025).rows.length,'empty periods');
+  const verdict = (...groups) => themeShifts(groups.flat(),['topic'],2025).rows[0].verdict;
+  const tagged = (name, date, n, k) => Array.from({length:n}, (_,i) => ({countries:[name], date, themes: i<k?['topic']:[]}));
+  ok(verdict(early,late)==='mix','a change made by coverage alone does not hold');
+  ok(verdict(tagged('A','2016',500,100),tagged('A','2021',500,200),tagged('B','2016',500,100),tagged('B','2021',500,200))==='yes','a rise in every country holds');
+  ok(verdict(tagged('A','2016',500,100),tagged('A','2021',500,300),tagged('B','2016',500,100),tagged('B','2021',500,90))==='one','a rise in one country is named');
+  ok(verdict(tagged('A','2016',500,100),tagged('A','2021',500,110))==='small','a change within the noise is too small to tell');
   const pair = compareThemes(early,late,['absent','topic']);
   ok(pair[0].name==='topic' && pair[0].difference===50 && !compareThemes([],late,['topic']).length,'source differences use shares');
   const point = {place:[1,2,'town','Example'],countries:['A'],date:'2016'};
