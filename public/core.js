@@ -76,9 +76,75 @@ function corpus(r) {
   return c;
 }
 
+// Search terms (J. Best, 23 December 2026). Terms side by side must all appear, as with AND; OR means any of them; NOT
+// (capitals only, so titles pasted in still work) leaves records out; brackets group and quotes keep a phrase together.
+// AND binds tighter than OR. A term also matches inside a longer word, and one ending in -y matches its -ies plural.
+// Returns a test on normalized text, or null for an empty search. Half-typed searches ("death OR") are read without the
+// loose end, and AND/OR with nothing on one side is dropped.
+const OPERATOR = {and: '&', or: '|', '&&': '&', '||': '|'};
+function parseQuery(q) {
+  const tokens = [];
+  for (const [, phrase, bracket, word] of String(q ?? '').replace(/[“”„«»]/g, '"').matchAll(/"([^"]*)"?|([()])|([^\s()"]+)/g)) {
+    if (bracket) { tokens.push({op: bracket}); continue; }
+    const op = word && (word === 'NOT' ? '!' : OPERATOR[word.toLowerCase()]);
+    if (op) { tokens.push({op}); continue; }
+    const text = normalize(phrase ?? word);
+    if (!text) continue;
+    if (phrase !== undefined) { tokens.push({test: c => c.includes(text)}); continue; }
+    const plural = /[^aeiou\W]y$/.test(text) ? text.slice(0, -1) + 'ies' : '';
+    // One word can normalize to several (Vietnam: viet nam); each part must appear, as in earlier searches.
+    const parts = text.split(' ');
+    tokens.push({test: c => parts.every(t => c.includes(t)) || Boolean(plural) && c.includes(plural)});
+  }
+  let i = 0;
+  const either = () => {
+    const any = [];
+    for (;;) {
+      const t = all();
+      if (t) any.push(t);
+      if (tokens[i]?.op === '|') i++; else break;
+    }
+    return any.length > 1 ? c => any.some(t => t(c)) : any[0] || null;
+  };
+  const all = () => {
+    const every = [];
+    while (i < tokens.length && tokens[i].op !== '|' && tokens[i].op !== ')') {
+      if (tokens[i].op === '&') { i++; continue; }
+      const t = one();
+      if (t) every.push(t);
+    }
+    return every.length > 1 ? c => every.every(t => t(c)) : every[0] || null;
+  };
+  const one = () => {
+    const token = tokens[i++];
+    if (token.test) return token.test;
+    if (token.op === '!') {
+      while (tokens[i]?.op === '&') i++;
+      if (i >= tokens.length || tokens[i].op === '|' || tokens[i].op === ')') return null;
+      const t = one();
+      return t && (c => !t(c));
+    }
+    const t = either();   // an opening bracket
+    if (tokens[i]?.op === ')') i++;
+    return t;
+  };
+  const tests = [];
+  while (i < tokens.length) {
+    const t = either();
+    if (t) tests.push(t);
+    if (tokens[i]?.op === ')') i++;   // a closing bracket with no opening one
+  }
+  return tests.length ? c => tests.every(t => t(c)) : null;
+}
+let asked, answer = null;   // every record is tested against the same search, so the last one is kept
+export function queryTest(q) {
+  if (q !== asked) { answer = parseQuery(q); asked = q; }
+  return answer;
+}
+
 export function matches(r, f, skip) {
-  const terms = skip === 'q' ? [] : normalize(f.q).split(' ').filter(Boolean);
-  if (terms.length) { const c = corpus(r); if (!terms.every(t => c.includes(t))) return false; }
+  const found = skip === 'q' ? null : queryTest(f.q);
+  if (found && !found(corpus(r))) return false;
   const is = (key, test) => skip === key || !f[key] || test(f[key]);
   return is('watch', v => r.watch === v) &&
     is('layer', v => r.layer === v) &&

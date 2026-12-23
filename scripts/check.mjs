@@ -8,7 +8,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {adapt, stepsFor, riverFacet, themesFor, lensesFor, listsFor, environmentsFor, materialKindsFor, ENVIRONMENTS, MATERIAL_KINDS, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS, IMPACTS} from './adapters.mjs';
 import {normalize as normalizeFigure, SCALES} from '../public/extraction.js';
-import {UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, ris, safeUrl, sortRecords} from '../public/core.js';
+import {UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, queryTest, ris, safeUrl, sortRecords} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = p => readFileSync(path.join(root, p), 'utf8');
@@ -233,6 +233,22 @@ const recs = archive.records;
 ok(filterRecords(recs, {basin: 'mekong'}).every(r => r.basins.includes('mekong')) && filterRecords(recs, {basin: 'mekong', layer: 'Watch records'}).every(r => r.watch === 'mekong'), 'basin filter');
 ok(filterRecords(recs, {q: 'vietnam'}).length === filterRecords(recs, {q: 'Viet Nam'}).length, 'country aliases in search');
 ok(normalize('Tiền') === 'tien', 'diacritics folded');
+// Combined search terms (J. Best, 23 December 2026)
+const finds = (q, text) => { const t = queryTest(q); return !t || t(normalize(text)); };
+for (const [q, text, want] of [
+  ['death OR injury OR silicosis', 'Two deaths at a pit', true], ['death OR injury OR silicosis', 'A dredger seized', false],
+  ['death AND injury', 'Two deaths at a pit', false], ['death AND injury', 'A death and three injuries', true], ['death injury', 'A death and three injuries', true],
+  ['river erosion OR flood', 'Flood on the coast', true], ['river erosion OR flood', 'River traffic', false],
+  ['river (erosion OR flood)', 'Flood on the coast', false], ['river (erosion OR flood)', 'Flood on the river', true],
+  ['sand NOT gravel', 'Sand and gravel', false], ['sand AND NOT gravel', 'Sand only', true], ['sand NOT (gravel OR beach)', 'Beach sand', false],
+  ['“river sand”', 'Sand in the river', false], ['"river sand"', 'River sand taken', true], ['"injury"', 'Three injuries', false],
+  ['death OR', 'A dredger seized', false], ['OR death', 'A death', true], ['(death', 'A death', true], ['death)', 'A death', true], ['()', 'Anything', true], ['NOT', 'Anything', true], ['', 'Anything', true],
+  ['Vietnam OR Laos', 'Lao PDR', true], ['death or injury', 'Three injuries', true]
+]) ok(finds(q, text) === want, `search ${q || '(empty)'} on "${text}"`);
+{
+  const ids = q => new Set(filterRecords(recs, {q}).map(r => r.gid)), [a, b, any, both, not] = ['death', 'injury', 'death OR injury', 'death AND injury', 'death NOT injury'].map(ids);
+  ok(any.size === new Set([...a, ...b]).size && both.size === [...a].filter(x => b.has(x)).length && not.size === a.size - both.size && any.size > both.size, 'OR, AND and NOT agree with the separate searches');
+}
 const sorted = sortRecords(recs, 'newest');
 ok(sorted.findIndex(r => !r.date) === -1 || sorted.slice(sorted.findIndex(r => !r.date)).every(r => !r.date), 'undated records sort last');
 const fc = facetCounts(recs, {basin: 'gbm'}, 'basin', r => r.basins);

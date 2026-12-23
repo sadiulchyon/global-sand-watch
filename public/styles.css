@@ -236,7 +236,10 @@ dialog.field-view { width: min(1200px, 94vw); max-width: 94vw; max-height: 94vh;
 /* the archive search bar holds the sort menu */
 .sort-in select { border: 0; background: var(--panel-2); color: var(--text); font: 14px var(--sans); padding: 10px 12px; border-radius: 999px; cursor: pointer; }
 .archive .filters { margin-top: 40px; }
-.archive .arch-count { margin: 0 0 12px; }
+.archive .arch-count { margin: 0; }
+.arch-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; min-height: 40px; margin: 0 0 12px; }
+.archive .results { margin-top: 22px; }
+.search-tip { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
 .hero-foot { margin: clamp(28px, 4vw, 52px) auto 0; }
 .ticker { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; border-block: 1px solid var(--line-2); }
 .ticker div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 20px clamp(10px, 2.7vw, 36px); }

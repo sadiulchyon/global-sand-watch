@@ -2,7 +2,7 @@ import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
 import {showCompare} from './compare.js';
-import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
+import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, normalize, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
 // The feed can be disabled separately, leaving Option A and its original sidebar intact.
@@ -14,10 +14,12 @@ import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view'), dialog = $('#detail');
 const PAGE = 30;
-// Archive "Download CSV" button: hidden for now (owner, 15 December 2026). Set to true to show it again.
-const SHOW_CSV = false;
+// Archive CSV download of the records found (J. Best, 23 December 2026; hidden from 15 December). It is offered once a
+// search or filter narrows the archive, so the whole archive is not on offer. Set to false to hide it.
+const SHOW_CSV = true;
 // Archive "References (RIS)" button: hidden for now (owner, 16 December 2026). Set to true to show it again.
 const SHOW_RIS = false;
+const SEARCH_EXAMPLE = 'death OR injury OR silicosis';
 const ENVIRONMENTS = ['River', 'Estuary & delta', 'Coast & sea', 'Lake & wetland', 'Land pit', 'Not identified'], MATERIAL_KINDS = ['Sand', 'Gravel', 'Other or unspecified'];
 const STAGES = ['Drivers', 'Extent', 'Impacts', 'Management'], DOMAINS = ['Hydrogeomorphic', 'Ecological', 'Socio-economic'];
 
@@ -219,7 +221,7 @@ function home() {
       <div class="panels">${panels}</div>
     </section>`;
   // The menu links carry each section's one-line description as hover text; the archive one gives the live count.
-  $('header [data-nav="archive"]')?.setAttribute('title', `Explore ${fmt(r.length)} records on the map, search and sort them${SHOW_CSV || SHOW_RIS ? ', and export them' : ''}.`);
+  $('header [data-nav="archive"]')?.setAttribute('title', `Explore ${fmt(r.length)} records on the map, search and sort them${SHOW_CSV || SHOW_RIS ? ', and export what you find' : ''}.`);
   const rest = `
       <section class="field" aria-labelledby="field-title" hidden>
         <div class="wrap field-head"><h2 class="h-sub" id="field-title">From the field</h2>
@@ -539,7 +541,7 @@ function archivePage(params) {
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
         <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Illegal or unregulated keeps records whose title, summary or topics use such words (unlicensed, without a permit, smuggling, theft, mafia and similar), as red dots. It reflects the source's wording, not a legal finding. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year on a dark map: a dot appears when a place is first named and grows as more records name it, orange for press and official records, blue for research. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
-        <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use +/−, pinch, or Ctrl/⌘ with the scroll wheel. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Once a country is selected or the map is zoomed in, a basemap is drawn underneath, fitted to the Equal Earth frame: Street (OpenStreetMap, © OpenStreetMap contributors, ODbL), Terrain (OpenTopoMap, CC BY-SA) or Satellite (EOxCloudless 2024 by EOX, from Copernicus Sentinel-2 data, 10 m pixels, CC BY-NC-SA 4.0). Select the chosen one again to turn it off. Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
+        <div><h3>Navigation and sources</h3><p>Select a country or region to filter the list. Zoom and pan to change the map extent. Use the scroll wheel, +/− or pinch. The Equal Earth map uses Natural Earth boundaries and rivers (1:50 million). Once a country is selected or the map is zoomed in, a basemap is drawn underneath, fitted to the Equal Earth frame: Street (OpenStreetMap, © OpenStreetMap contributors, ODbL), Terrain (OpenTopoMap, CC BY-SA) or Satellite (EOxCloudless 2024 by EOX, from Copernicus Sentinel-2 data, 10 m pixels, CC BY-NC-SA 4.0). Select the chosen one again to turn it off. Place matches use geoBoundaries (CC BY 4.0) and Natural Earth.</p></div>
       </div>
       <div class="timeline" role="group" aria-label="Records over time">
         <button type="button" class="tl-play" aria-label="Play the records year by year" title="Play the records year by year"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="go" d="M4 2.5v11l9.5-5.5z"/><path class="hold" d="M3.5 2.5h3.2v11H3.5zM9.3 2.5h3.2v11H9.3z"/></svg></button>
@@ -551,11 +553,13 @@ function archivePage(params) {
     </section>
     <p class="map-hint"></p>
     <form class="filters" id="filters" role="search">
-      <p class="arch-count" id="result-count" aria-live="polite"></p>
+      <div class="arch-top"><p class="arch-count" id="result-count" aria-live="polite"></p>
+        ${SHOW_CSV ? '<button type="button" class="btn-line" id="export" hidden></button>' : ''}</div>
       <div class="search arch-search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-        <input name="q" type="search" placeholder="${phone() ? 'River, place or topic' : 'Rivers, places, publishers, topics'}" aria-label="Search the archive" value="${esc(f.q)}">
+        <input name="q" type="search" placeholder="${phone() ? 'River, place or topic' : 'Rivers, places, publishers, topics'}" aria-label="Search the archive" aria-describedby="search-tip" value="${esc(f.q)}">
         <label class="sort-in"><span class="sr">Sort</span><select id="sort" aria-label="Sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option><option value="river">River A–Z</option></select></label>
         <button type="submit">Search</button></div>
+      <p class="search-tip" id="search-tip">Combine terms with AND, OR, NOT, (brackets) or "quotes": <a href="${href('/archive', {q: SEARCH_EXAMPLE})}">${SEARCH_EXAMPLE}</a></p>
       <div class="arch-bar">
         ${MAIN.map(k => `<label class="pick"><span class="sr">${FACETS[k].label}</span><select name="${k}"></select></label>`).join('')}
         <button type="button" class="toggle" aria-expanded="${open}" aria-controls="more-filters">More filters <b></b></button>
@@ -565,9 +569,8 @@ function archivePage(params) {
         ${EXTRA.map(k => `<label${k === 'from' || k === 'to' ? ' class="yr-pick"' : ''}><span>${FACETS[k]?.label || (k === 'from' ? 'From year' : 'To year')}</span><select name="${k}"></select></label>`).join('')}
       </div>
     </form>
-    ${SHOW_CSV || SHOW_RIS ? `<div class="arch-tools">
+    ${SHOW_RIS ? `<div class="arch-tools">
       <span class="grow"></span>
-      ${SHOW_CSV ? `<button type="button" class="btn-line" id="export" aria-label="Download CSV"><span class="wide">Download </span>CSV</button>` : ''}
       ${SHOW_RIS ? `<button type="button" class="btn-line" id="export-ris" title="Reference-manager file (RIS) of the records in view" aria-label="References (RIS)"><span class="wide">References (</span>RIS<span class="wide">)</span></button>` : ''}
     </div>` : ''}
     <ol class="results" id="results"></ol>
@@ -628,7 +631,12 @@ function archivePage(params) {
     }).join('') || '<li class="empty">No records match. Try clearing a filter.</li>';
     $('#more', view).hidden = list.length <= shown;
     $('#more', view).textContent = `Show more (${fmt(list.length - shown)} remaining)`;
-    for (const b of view.querySelectorAll('#export, #export-ris')) b.disabled = !list.length;
+    const save = $('#export', view), refs = $('#export-ris', view);
+    if (save) {
+      save.hidden = !list.length || list.length === state.records.length;
+      save.textContent = `Download ${fmt(list.length)} ${list.length === 1 ? 'record' : 'records'} (CSV)`;
+    }
+    if (refs) refs.disabled = !list.length;
   };
   let theMap;
   // Time layer (owner, 18 December 2026): the map restated for records dated up to a year, played or dragged along the
@@ -1007,7 +1015,7 @@ function archivePage(params) {
   $('#more', view).addEventListener('click', () => { const before = shown; shown += PAGE; drawResults(before); });
   $('#export', view)?.addEventListener('click', () => {
     const rows = [CSV_COLUMNS.map(([h]) => h), ...current.map(r => CSV_COLUMNS.map(([, fn]) => fn(r)))];
-    download(csv(rows), 'text/csv;charset=utf-8', `global-sand-watch-${state.archive.updated}.csv`);
+    download(csv(rows), 'text/csv;charset=utf-8', `${['gsgw', slug(f.q), state.archive.updated].filter(Boolean).join('-')}.csv`);
   });
   $('#export-ris', view)?.addEventListener('click', () => download(ris(current), 'application/x-research-info-systems;charset=utf-8', `global-sand-watch-${state.archive.updated}.ris`));
   update();
@@ -1024,6 +1032,9 @@ function archivePage(params) {
     feed?.dispose();
   };
 }
+
+// A search as part of a file name.
+const slug = text => normalize(text).replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').slice(0, 60);
 
 function download(text, type, name) {
   const blob = new Blob([text], {type});

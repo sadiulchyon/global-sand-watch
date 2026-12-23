@@ -1,4 +1,4 @@
-import {normalize, dateLabel} from './core.js';
+import {normalize, dateLabel, queryTest} from './core.js';
 
 // Group the public document catalogue only. Title matches are search aids, not coding of legal provisions.
 const types = [
@@ -67,12 +67,12 @@ export function indexPolicies(countries) {
   })));
 }
 export function searchPolicies(index, filters) {
-  const terms = normalize(filters.q).split(' ');
+  const found = queryTest(filters.q);
   return index.filter(({country,doc,text})=>
     (!filters.country || country.id===filters.country) &&
     (!filters.type || doc.docType===filters.type) &&
     (!filters.status || (doc.status || 'Unknown')===filters.status) &&
     (!filters.language || doc.language===filters.language) &&
     (!filters.subject || (doc.subjects||[]).includes(filters.subject)) &&
-    terms.every(t=>text.includes(t)));
+    (!found || found(text)));
 }
