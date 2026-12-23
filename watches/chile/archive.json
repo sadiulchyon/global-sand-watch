@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "watch": "chile",
  "records": [
   {
@@ -6998,6 +6998,53 @@
     "presencia de una decena de plantas de áridos en una distancia menor a 12 kilómetros"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CHL-143",
+   "title": "Sentencia Rol R-71-2022",
+   "titleEn": "Environmental court annuls the fine on a Cautín River aggregate company and orders a new decision",
+   "publisher": "Tercer Tribunal Ambiental de Chile",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-12-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: veintiocho de diciembre de dos mil veintitrés (Date printed in words: veintiocho de diciembre de dos mil veintitrés = 28 December 2023; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Araucanía"
+   ],
+   "location": "Lautaro, Araucanía",
+   "rivers": [
+    "Cautín River"
+   ],
+   "materials": [
+    "Aggregate"
+   ],
+   "topics": [
+    "Court ruling",
+    "Sanction",
+    "Environmental permit"
+   ],
+   "summary": "Chile's Third Environmental Court partly accepted a claim by Áridos y Constructora San Vicente against a penalty imposed by the environment regulator over its extraction of aggregates from the Cautín River. The project provides for mechanical extraction over 6 years of at most 253,121 cubic metres, processed for construction. The court annulled the resolution of 17 November 2020 because the regulator had not weighed the company's earlier conduct, and told it to issue a new penalty decision that does so. It did not order the regulator to pay costs, finding that it had plausible grounds to litigate.",
+   "hasLocalSummary": false,
+   "limitations": "The judgment annuls the penalty for lack of reasoning on one factor; it does not clear the company. Later proceedings are not covered. The date is written in words in the judgment. English headline and summary are machine-assisted translations.",
+   "url": "https://3ta.cl/wp-content/uploads/2023/12/Sentencia-3TA-R-71-2022-28.12.23-52-P.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "por un periodo de 6 años, con un volumen máximo de extracción de 253.121 m3",
+    "2300, de 17 de noviembre de 2020"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -7480,9 +7527,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Tercer Tribunal Ambiental de Chile",
+   "url": "https://3ta.cl/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-24",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-20-23",
    "date": "2026-12-20",
