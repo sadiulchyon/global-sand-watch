@@ -143,6 +143,7 @@ for f in files:
             missing = [q for q in ([c.get('dateQuote')] if c.get('date') else []) + list(c.get('figureQuotes') or []) if q and norm(q) not in t and not ('":' in q and re.sub(r'\s', '', norm(q)) in tight)]
             nums = set(re.findall(r'\d[\d,.]*\d|\d', c.get('summary', '')))
             quoted = ' '.join(list(c.get('figureQuotes') or []) + [c.get('dateQuote') or '', c.get('title') or '', c.get('originalTitle') or ''])
+            quoted = ''.join(str(int(ch)) if ch.isdecimal() else ch for ch in quoted)   # Bengali, Devanagari and other local digits
             unbacked = sorted(n for n in nums if n.rstrip('.,') not in quoted and n.replace(',', '') not in quoted.replace(',', ''))
             if (pages / (cache_key(ev) + '.paywall')).exists(): entry['status'] = 'paywall'
             elif len(t) < 400: entry.update(status='thin', chars=len(t))

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "belgium",
  "records": [
   {
@@ -939,6 +939,55 @@
     "vijf wettelijke zones afgebakend"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "BEL-021",
+   "title": "Sustainable beach replenishment in Raversijde & Knokke, Belgium",
+   "titleEn": "1.4 million cubic metres of dredged sand for the beaches of Raversijde and Knokke",
+   "publisher": "Jan De Nul",
+   "authors": "Jan De Nul",
+   "category": "Project",
+   "date": "2021-03-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2021-03-05",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Belgium"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "West Flanders"
+   ],
+   "location": "Raversijde beach, Ostend, West Flanders",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Seabed dredging",
+    "Flood risk",
+    "Coastal protection"
+   ],
+   "summary": "The dredging company Jan De Nul describes its early 2021 work for the Flemish coastal agency MDK, which places 500,000 cubic metres of sand on Raversijde beach and dredges 900,000 cubic metres for Knokke. It says 4.5 kilometres of beach are restored in a matter of weeks under the Flemish coastal safety master plan, to protect low-lying land against storms and rising seas. The company states that its hopper dredger ran on biofuel and claims a 90% cut in carbon dioxide emissions. It adds that nourishment needs regular maintenance.",
+   "hasLocalSummary": false,
+   "limitations": "",
+   "url": "https://jandenul.com/node/747",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Europe Dredging Solutions In early 2021, the beaches",
+    "we are therefore depositing 500,000 cubic metres of sand on Raversijde beach to raise our",
+    "Knokke, we are dredging 900,000 cubic metres of sand for this purpose.",
+    "total, we are restoring 4.5 kilometres of beach length in a",
+    "has reduced its CO2 emissions by 90% and its NOx"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1071,9 +1120,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Jan De Nul",
+   "url": "https://jandenul.com/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-7",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-6",
    "date": "2026-12-22",

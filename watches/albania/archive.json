@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-23",
  "watch": "albania",
  "records": [
   {
@@ -1870,6 +1870,99 @@
     "duke marrë zhavorrin, procedohen penalisht 2 shtetas"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ALB-040",
+   "title": "Përpunonin inertet që merrnin pas gërryerjes së lumit Mat/ Arrestohen dy punonjës, shpallet në kërkimi administratori në Kurbin",
+   "titleEn": "Two plant workers arrested and 12 machines seized over aggregates dug from the Mat riverbed",
+   "publisher": "ABC News Albania",
+   "authors": "ABC News Albania",
+   "category": "News",
+   "date": "2024-03-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2 Mars, 2024",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Albania"
+   ],
+   "basins": [
+    "al-rivers"
+   ],
+   "counties": [
+    "Lezhë County"
+   ],
+   "location": "Milot, Kurbin, Lezhë County",
+   "rivers": [
+    "Mat"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Arrests",
+    "Equipment seizure"
+   ],
+   "summary": "ABC News Albania, citing police, reports that two workers were arrested and an administrator and another worker declared wanted after a raid on an aggregate processing business in Milot, Kurbin. Police said the plant handled material dug from the bed of the Mat river, in breach of the law and without the required documents. They seized 12 heavy items, listed as 5 lorries, 3 excavators, 2 loaders and 2 processing plants. The case, in an operation code-named Riverside, was passed on for further proceedings, and the police allegations had not been tested in court.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://abcnews.al/perpunonin-inertet-qe-merrnin-pas-gerryerjes-se-lumit-mat-arrestohen-dy-punonjes-shpallet-ne-kerkimi-administratori-ne-kurbin/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "e provës materiale 12 mjete të rënda (5 kamionë, 3 ekskavatorë, 2 fadroma dhe 2 impiante përpunimi inertesh) që i shërbenin",
+    "Mars, 2024 link Dy punonjës të një subjekti në Kurbin, Rexhep"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ALB-041",
+   "title": "Vlorë/ Merrte inerte nga lumi Shuchicë, sekuestrohet eskavatori",
+   "titleEn": "Excavator seized for digging aggregates from the Shushicë river at Drashovicë",
+   "publisher": "ABC News Albania",
+   "authors": "ABC News Albania",
+   "category": "News",
+   "date": "2023-04-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 Prill, 2023",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Albania"
+   ],
+   "basins": [
+    "al-rivers"
+   ],
+   "counties": [
+    "Vlorë County"
+   ],
+   "location": "Drashovicë, Vlorë, Vlorë County",
+   "rivers": [
+    "Shushicë"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Equipment seizure",
+    "Police"
+   ],
+   "summary": "ABC News Albania reports that police in Vlorë seized an excavator found working in the Shushicë river at the village of Drashovicë. According to the outlet's reporter, the machine was digging in the river and taking aggregates from its bed without the permit required. The short report does not say who owned the excavator, how much material had been taken or whether anyone was charged, and it gives no comment from the operator.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://abcnews.al/vlore-merrte-inerte-nga-lumi-shuchice-sekuestrohet-eskavatori/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2015,6 +2108,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-8",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",

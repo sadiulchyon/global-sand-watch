@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "china",
  "records": [
   {
@@ -91931,6 +91931,58 @@
     "2030 年 12 月 31 日"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CHN-1812",
+   "title": "预计2026年完工！“最美公路”将增10公里金色海岸线",
+   "titleEn": "Sand shipped from Guangdong to build ten kilometres of beach on Zhoushan island",
+   "publisher": "Zhoushan Evening News",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-01-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025年1月18日",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "cn-coast"
+   ],
+   "counties": [
+    "Zhejiang"
+   ],
+   "location": "Lianhua Bay beach, Putuo District, Zhoushan, Zhejiang",
+   "rivers": [
+    "East China Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal restoration",
+    "Marine sand trade"
+   ],
+   "summary": "Zhoushan has begun a coastal restoration project that will use about 480,000 tonnes of fine sand to form a beach nearly 10 kilometres long, Zhoushan Evening News reported on 18 January 2025. The sand is shipped from Guangdong and blown ashore through hoses from vessels moored in Lianhua Bay. At low tide workers lay a mat about 10 metres wide to hold the sand and then spread roughly 1 metre of it on top. Five beaches along the Luotang coast road will be restored, about 50 hectares in all; Lianhua Bay is the largest at 20.13 hectares. The site manager said that the mat slows the loss of sand to the tide. The whole project is due to finish around October 2026.",
+   "hasLocalSummary": false,
+   "limitations": "The place in Guangdong where the sand was dug is not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://epaper.wifizs.cn/files/Resource/szb/zswb/2025-01-18//02/03-c818b458-57a6-41a0-a71d-f97aa6f6cebd.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "大约总计需要48万吨细 沙",
+    "从广东海运 而来",
+    "铺开约10米 宽的沙肋软体排",
+    "修复面积约50公顷",
+    "面积达20.13公顷",
+    "预计2026年 10月左右全面完工",
+    "绵延近10公里"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -100573,9 +100625,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Zhoushan Evening News",
+   "url": "https://epaper.wifizs.cn/",
+   "kind": "News",
+   "languages": [
+    "Chinese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-60",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-59",
    "date": "2026-12-22",
