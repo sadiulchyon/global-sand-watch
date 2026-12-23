@@ -243,6 +243,54 @@
     "approximately 120 metres to the south of the site"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "IRL-006",
+   "title": "Rosslare residents warn properties at risk over erosion",
+   "titleEn": "Rosslare residents call for beach replenishment as erosion threatens homes",
+   "publisher": "RTÉ News",
+   "authors": "Marc O'Driscoll",
+   "category": "News",
+   "date": "2026-04-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 Apr 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ireland"
+   ],
+   "basins": [
+    "ie-rivers"
+   ],
+   "counties": [
+    "Wexford"
+   ],
+   "location": "Rosslare Strand, Wexford, Ireland",
+   "rivers": [
+    "Irish Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Public spending",
+    "Tourism"
+   ],
+   "summary": "RTÉ reports that residents of Rosslare in County Wexford fear their homes will not survive another winter of erosion after a run of storms. A hotel owner, who says he employs over 260 people, wants the state to go ahead with an investment of €7-12 million for beach replenishment and longer rock groynes. He says ministers told him that interim money is in place to protect the beach before the main project begins.",
+   "hasLocalSummary": false,
+   "limitations": "The cost is quoted by a hotel owner; the main project had not started.",
+   "url": "https://www.rte.ie/news/leinster/2026/0403/1566568-rosslare-wexford-erosion",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "We employ over 260 people here at",
+    "need that big investment of that €7-12 million on doing the beach replenishment and the rock"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -298,6 +346,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-6",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-5",
    "date": "2026-12-22",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "watch": "jamaica",
  "records": [
   {
@@ -2096,6 +2096,56 @@
    "collectedAt": "2026-12-18",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "JAM-044",
+   "title": "‘Not enough money’",
+   "titleEn": "Not enough money: Negril gets breakwaters instead of beach nourishment",
+   "publisher": "Jamaica Observer",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2014-08-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: August 5, 2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Jamaica"
+   ],
+   "basins": [
+    "jm-rivers"
+   ],
+   "counties": [
+    "Westmoreland"
+   ],
+   "location": "Long Bay, Negril, Westmoreland, Jamaica",
+   "rivers": [
+    "Caribbean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Public spending",
+    "Tourism",
+    "Dispute"
+   ],
+   "summary": "The Jamaica Observer reports that a plan to combine breakwaters and beach nourishment at Negril was cut back for lack of money. Consultants told a public meeting that the combination would cost US$21 million to US$28 million, against US$5.6 million for breakwaters alone. The fuller plan would have added sand along 30 metres at Long Bay and 20 metres at Bloody Bay. A hotel owner says breakwaters are a gamble and that he prefers nourishment as the more environmentally friendly course.",
+   "hasLocalSummary": false,
+   "limitations": "Nourishment was dropped from the plan, so no sand was placed.",
+   "url": "https://www.jamaicaobserver.com/2014/08/05/not-enough-money",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "downgraded from the US$21 million – US$28 million combination of breakwater and",
+    "the much cheaper US$5.6 million breakwater-only fix.",
+    "nourishment for the most threatened 30 metres on Long Bay and another 20 metres for Bloody Bay. But she"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2191,6 +2241,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-9",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-8",
    "date": "2026-12-18",
