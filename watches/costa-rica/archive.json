@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-23",
  "watch": "costa-rica",
  "records": [
   {
@@ -1785,6 +1785,105 @@
     "rendir este informe en un plazo de tres meses"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CRI-036",
+   "title": "Por 30 años más: Minería en Río Frío amenaza la vida comunitaria y al humedal de Caño Negro",
+   "titleEn": "Mining in the Frío River for 30 more years threatens community life and the Caño Negro wetland",
+   "publisher": "Surcos Digital",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-05-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2023-05-18T22:56:21+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Costa Rica"
+   ],
+   "basins": [
+    "cr-rivers"
+   ],
+   "counties": [
+    "Alajuela"
+   ],
+   "location": "Maquengal, Guatuso, Alajuela",
+   "rivers": [
+    "Frío River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Mining concession",
+    "Wetland impacts",
+    "Community opposition",
+    "Sedimentation"
+   ],
+   "summary": "The council of Guatuso approved a concession for non-metallic mining in the Frío River for 30 more years. Residents of Maquengal have complained for years about extraction from the river, which feeds the Caño Negro wetland, a Ramsar site. A community leader said unregulated mining is slowly killing the river and that the municipality does not monitor the companies. People in Caño Negro also say sand is now being taken from the river there, where sandbanks block boats and sediment is affecting the wetland.",
+   "hasLocalSummary": false,
+   "limitations": "The article gives the view of residents; the council and the concession holder are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://surcosdigital.com/por-30-anos-mas-mineria-en-rio-frio-amenaza-la-vida-comunitaria-y-al-humedal-de-cano-negro/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "una concesión de minería no metálica en el Río Frío por 30 años más"
+   ],
+   "siteType": "River channel"
+  },
+  {
+   "id": "CRI-037",
+   "title": "Areneros artesanales de Tempisque bajo amenaza de desplazamiento",
+   "titleEn": "Artisanal sand miners of the Tempisque under threat of displacement",
+   "publisher": "Surcos Digital",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-09-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2020-09-11T01:24:11+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Costa Rica"
+   ],
+   "basins": [
+    "cr-rivers"
+   ],
+   "counties": [
+    "Guanacaste"
+   ],
+   "location": "Filadelfia, Carrillo, Guanacaste",
+   "rivers": [
+    "Tempisque River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Artisanal mining",
+    "Mechanised concession",
+    "Livelihoods",
+    "River sand"
+   ],
+   "summary": "The artisanal sand miners' association of the Tempisque valley objected to a mechanised concession granted to the company Agregados de Filadelfia, between its own two river stretches worked under rights held since 2001. One artisanal concession allows 10 cubic metres of sand a day and the other 2000 cubic metres a year. The association says the company may take more than 10 thousand cubic metres a month, or 130 thousand a year, about 30 times as much. More than 100 families depend on the association, which fears its concessions will not be renewed.",
+   "hasLocalSummary": false,
+   "limitations": "The figures come from the association and an environmental federation; the company and the mining directorate are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://surcosdigital.com/areneros-artesanales-de-tempisque-bajo-amenaza-de-desplazamiento/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "sus dos tramos con derecho de extracción desde el año 2001",
+    "Una con derecho para extraer 10 metros cúbicos (m3) diarios de arena",
+    "otra para 2000 m3 anuales",
+    "más de 10 mil m3 mensuales (130 mil anuales)",
+    "extraer 30 veces más arena que a la Asociación",
+    "de la que dependen más de 100 familias"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -1887,9 +1986,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Surcos Digital",
+   "url": "https://surcosdigital.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-6",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-5",
    "date": "2026-12-12",

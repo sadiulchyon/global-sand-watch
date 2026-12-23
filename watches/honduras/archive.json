@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "watch": "honduras",
  "records": [
   {
@@ -1663,6 +1663,58 @@
     "dos empresas que realizan actividad de desasolvamiento en estos ríos estarían trabajando"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "HND-035",
+   "title": "Comunidades de Pespire no permitirán ningún tipo de extractivismo en el Río Chiquito",
+   "titleEn": "Communities of Pespire say they will not allow any extraction in the Chiquito River",
+   "publisher": "Defensores en Línea",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-12-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2016-12-12T17:35:45-06:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Choluteca"
+   ],
+   "location": "Cacautare, Pespire, Choluteca",
+   "rivers": [
+    "Chiquito River",
+    "Nacaome River"
+   ],
+   "materials": [
+    "Sand",
+    "Stone"
+   ],
+   "topics": [
+    "Community opposition",
+    "Groundwater",
+    "Mining concession",
+    "River dredging"
+   ],
+   "summary": "Four communities of Cacautare, in Pespire, Choluteca, said they would not allow a company to dredge the Chiquito River for sand, stone and other material. Their leaders met at Cantón Suyapa on 11 December. They fear for the shallow groundwater beside the river: wells there supply their villages, and two others yielding 120 and 180 gallons a minute supply the town of Pespire. According to the report, the company appears to hold a municipal and state permit for 10 years. Residents say people were misled into signing in support.",
+   "hasLocalSummary": false,
+   "limitations": "The report comes from a human rights organisation and does not quote the company. English headline and summary are machine-assisted translations.",
+   "url": "https://www.defensoresenlinea.com/comunidades-de-pespire-no-permitiran-ningun-tipo-de-extractivismo-en-el-rio-chiquito/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Cuatro comunidades de la aldea Cacautare",
+    "se reunieron el domingo 11 de diciembre",
+    "otros 2 pozos que generan 120 y 180 galones por minuto",
+    "por el término de 10 años"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -1735,9 +1787,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Defensores en Línea",
+   "url": "https://www.defensoresenlinea.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-12",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-11",
    "date": "2026-12-18",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "watch": "ecuador",
  "records": [
   {
@@ -1682,6 +1682,49 @@
     "construir uno nuevo cuyo costo bordea los USD 2 millones"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ECU-034",
+   "title": "Siguen extrayendo material petreo sin permiso en Vinces",
+   "titleEn": "Sand still being taken without a permit in Vinces",
+   "publisher": "Al Día",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-09-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2019-09-19T17:23:19-05:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Los Ríos"
+   ],
+   "location": "Río Nuevo, Vinces, Los Ríos",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Beach sand",
+    "Dust",
+    "Municipal enforcement"
+   ],
+   "summary": "The mayor of Vinces, in Ecuador's Los Ríos province, went to the Río Nuevo sector with the municipal commissioner and police after residents complained that people were driving dump trucks down to the beach and taking sand. He said the municipality would take firm action against anyone extracting sand from the canton's beaches without authorisation. He also complained that a few people profit while others fall ill from the dust raised by the trucks passing through the streets of the town.",
+   "hasLocalSummary": false,
+   "limitations": "A short report; the river and the amount of sand are not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://www.aldia.com.ec/siguen-extrayendo-material-petreo-sin-permiso-en-vinces/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "River beach"
   }
  ],
  "sources": [
@@ -1884,9 +1927,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Al Día",
+   "url": "https://www.aldia.com.ec/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-11",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-10",
    "date": "2026-12-18",

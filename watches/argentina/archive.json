@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "argentina",
  "records": [
   {
@@ -3267,6 +3267,102 @@
     "La presente autorización se extiende hasta el 1º de Diciembre"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "ARG-068",
+   "title": "Vecinos en alerta por obras y extracción de áridos sobre el río Anisacate",
+   "titleEn": "Residents on alert over works and aggregate extraction on the Anisacate River",
+   "publisher": "La Tinta",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-09-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2017-09-22T12:04:38+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Córdoba"
+   ],
+   "location": "Costa Azul, Anisacate, Córdoba",
+   "rivers": [
+    "Anisacate River"
+   ],
+   "materials": [
+    "Aggregate"
+   ],
+   "topics": [
+    "Community opposition",
+    "River works",
+    "Aggregate extraction",
+    "Flood defence"
+   ],
+   "summary": "Residents of the Costa Azul and Los Talas districts of Anisacate, Córdoba, organised against works by the company Canteras Defensa on the Anisacate River that began on 31 August. The provincial water resources office authorised the work to strengthen flood defences and widen the channel, and the company also planned to take aggregate for a project in Despeñaderos. On 18 September more than fifty residents met provincial and municipal officials. They objected to not being told in advance, to aggregate being removed for business and to trucks crossing their streets.",
+   "hasLocalSummary": false,
+   "limitations": "The page says \"áridos\" (aggregate) without separating sand from gravel; the company is not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://latinta.com.ar/2017/09/22/vecinos-alerta-obras-rio-anisacate/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "trabaja con maquinarias desde el 31 de agosto sobre el río Anisacate",
+    "el día lunes 18 de septiembre, más de cincuenta vecinos"
+   ],
+   "siteType": "River channel"
+  },
+  {
+   "id": "ARG-069",
+   "title": "Polémica por areneras que se resisten a su mudanza",
+   "titleEn": "Dispute over sand companies that resist moving",
+   "publisher": "Primera Edición",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2015-03-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2015-03-23T00:00:00+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Misiones"
+   ],
+   "location": "Posadas, Misiones",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River sand dredging",
+    "Relocation",
+    "Urban impacts",
+    "Truck traffic"
+   ],
+   "summary": "Companies that pump river sand for construction in Posadas, the capital of Misiones, are in dispute with the binational Yacyretá authority, which calls them intruders because they should have moved out of the city. Four of the seven companies had moved to Nemesio Parma, while three stayed in densely populated areas, including the river end of Centenario avenue. Ordinance 3,399 of May 2014 gave 180 days for the move, and the council later tried to extend it. Residents blame heavy sand trucks for damaged avenues and spills.",
+   "hasLocalSummary": false,
+   "limitations": "The river is not named in the article. English headline and summary are machine-assisted translations.",
+   "url": "https://www.primeraedicion.com.ar/nota/140976/polemica-por-areneras-que-se-resisten-a-su-mudanza/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Cuatro de las siete empresas areneras de Posadas sí se mudaron",
+    "mientras que otras tres permanecen en zonas altamente pobladas",
+    "la ordenanza número 3.399 -sancionada a finales de mayo de 2014-",
+    "debía realizarse en 180 días"
+   ],
+   "siteType": "River port"
   }
  ],
  "sources": [
@@ -3699,9 +3795,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "La Tinta",
+   "url": "https://latinta.com.ar/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Primera Edición",
+   "url": "https://www.primeraedicion.com.ar/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-17",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-16",
    "date": "2026-12-22",
