@@ -7040,6 +7040,100 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "River"
+  },
+  {
+   "id": "MYS-148",
+   "title": "Sand Mining Incident: Expert Proposes Dredging To Revive Sungai Sayong Pinang",
+   "titleEn": "Sand Mining Incident: Expert Proposes Dredging To Revive Sungai Sayong Pinang",
+   "publisher": "Bernama",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2026-01-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11/01/2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-rivers"
+   ],
+   "counties": [
+    "Johor"
+   ],
+   "location": "Kampung Orang Asli Sayong Pinang, Kota Tinggi, Johor, Malaysia",
+   "rivers": [
+    "Sungai Sayong Pinang",
+    "Johor River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Siltation",
+    "Water supply",
+    "Fisheries",
+    "River restoration"
+   ],
+   "summary": "Bernama reports that an expert at Universiti Teknologi Malaysia suggests careful dredging to help Sungai Sayong Pinang in Kota Tinggi recover. Silt filled the river after a bund at a sand mining pond burst on 31 October. Prof Mohd Fadhil Md Din said dredging can restore depth but needs a strict sediment plan so that it does not stir up new cloudiness. The incident cut water to more than 292,000 accounts in Johor, killed more than a ton of fish and cost about 150 fishermen their livelihood. Fishermen of an Orang Asli village said the river is now only thigh deep.",
+   "hasLocalSummary": false,
+   "limitations": "The report covers recovery proposals; the mine operator is not quoted and responsibility is not discussed in detail.",
+   "url": "https://www.bernama.com/en/news.php?id=2511139",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "occurred on Oct 31",
+    "affecting more than 292,000 accounts",
+    "more than a ton of fish",
+    "causing about 150 fishermen to lose their livelihood"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "MYS-149",
+   "title": "‘Kita ada pencuri royalti pasir di Melaka ini’",
+   "titleEn": "Former Melaka chief minister alleges that sea sand royalties were stolen",
+   "publisher": "Malaysia Dateline",
+   "authors": "['Arif Atan']",
+   "category": "News",
+   "date": "2021-11-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12/11/2021",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-coast"
+   ],
+   "counties": [],
+   "location": "Melaka coast, Melaka, Malaysia",
+   "rivers": [],
+   "materials": [
+    "Sea sand"
+   ],
+   "topics": [
+    "Royalties",
+    "Alleged corruption",
+    "Sea sand dredging",
+    "Politics"
+   ],
+   "summary": "The outlet reports claims by Idris Haron, a former chief minister of Melaka, that sand permit holders cheat the federal government of sea sand royalties. In an interview he said that the amount of sand taken from the seabed and placed on land is under-declared, and that almost hundreds of millions of ringgit in public money have been stolen. He also said he had been told that documents were burned to remove evidence, and called this a crime. He had told a later chief minister about the matter. He was a candidate in the state election of that month when he spoke.",
+   "hasLocalSummary": false,
+   "limitations": "Unproven claims made by a politician during an election campaign; no permit holder is named or quoted. English headline and summary are machine-assisted translations. Unrecognised state names omitted: Melaka.",
+   "url": "https://www.malaysiadateline.com/kita-ada-pencuri-royalti-pasir-di-melaka-ini/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Orang itu telah mencuri duit awam hampir ratusan juta ringgit"
+   ],
+   "siteType": "Seabed"
   }
  ],
  "sources": [
@@ -7342,9 +7436,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Malaysia Dateline",
+   "url": "https://www.malaysiadateline.com/",
+   "kind": "News",
+   "languages": [
+    "Malay"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-17",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-16",
    "date": "2026-12-23",

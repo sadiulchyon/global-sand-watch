@@ -8453,6 +8453,50 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "Beach"
+  },
+  {
+   "id": "MAR-178",
+   "title": "Le ministère de l’Equipement déclare la guerre aux carrières de sable",
+   "titleEn": "Morocco’s equipment ministry closes dozens of sand quarries after UN report",
+   "publisher": "Le360",
+   "authors": "['Hassan Benadad']",
+   "category": "News",
+   "date": "2019-07-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Le 03/07/2019 à 22h11",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Morocco"
+   ],
+   "basins": [
+    "ma-rivers"
+   ],
+   "counties": [],
+   "location": "Morocco (coast at Larache, Asilah, Mehdia and Safi)",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Quarry closures",
+    "Coastal erosion",
+    "Under-reporting",
+    "Enforcement"
+   ],
+   "summary": "A press review citing the daily Al Massae says Morocco’s equipment ministry, working with the interior ministry, closed dozens of sand quarries in under a week. Inspectors who made surprise visits found that far more sand was being taken than operators declared. The article links this overexploitation to erosion of the beaches at Larache, Asilah, Mehdia and Safi. Other operators were warned to respect their licence conditions, and more visits were planned. The closures followed a UN Environment report which, as the article gives it, says 10 million cubic metres of coastal sand are taken fraudulently in the country every year.",
+   "hasLocalSummary": false,
+   "limitations": "A second-hand account of another newspaper’s report; it does not list the quarries closed. English headline and summary are machine-assisted translations.",
+   "url": "https://fr.le360.ma/societe/le-ministere-de-lequipement-declare-la-guerre-aux-carrieres-de-sable-193653/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "fermé des dizaines de carrières de sable en l’espace de moins d’une semaine",
+    "10 millions de mètres cubes de sable"
+   ],
+   "siteType": "Beach or coast"
   }
  ],
  "sources": [
@@ -8775,9 +8819,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Le360",
+   "url": "https://fr.le360.ma/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-26",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-25",
    "date": "2026-12-23",

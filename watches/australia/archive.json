@@ -2391,6 +2391,56 @@
     "the project received AU$4.39 million"
    ],
    "siteType": "Beach"
+  },
+  {
+   "id": "AUS-050",
+   "title": "New beach for summer if storms stay away",
+   "titleEn": "New beach for summer if storms stay away",
+   "publisher": "MP News",
+   "authors": "['Mike Hast']",
+   "category": "News",
+   "date": "2015-09-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: September 21, 2015",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-southeast"
+   ],
+   "counties": [
+    "Victoria"
+   ],
+   "location": "Rosebud Beach, Rosebud, Victoria, Australia",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal protection",
+    "Groynes",
+    "Coastal erosion"
+   ],
+   "summary": "MP News reports that contractors for Victoria’s environment department have placed 5000 tonnes of sand on the eroded beach beside Rosebud pier and built three groynes to hold it. About 3000 cubic metres came from the excavation for a building development nearby, and 2000 cubic metres was taken from a sand spit at the western end of the beach. The new beach is 170 metres long and 15 metres wide. An earlier attempt in 2009 used imported sand behind a sandbag wall, but storms washed that sand away. The department has spent about $500,000 on the two attempts.",
+   "hasLocalSummary": false,
+   "limitations": "The article gives the total in tonnes and its parts in cubic metres, which do not match exactly.",
+   "url": "https://www.mpnews.com.au/2015/09/21/new-beach-for-summer-if-storms-stay-away/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "placed 5000 tonnes of sand on the beach and built three groynes",
+    "About 3000 cubic metres of sand came from excavation",
+    "2000 cubic metres is from a sand spit",
+    "a beach 170 metres long and 15 metres wide",
+    "The first attempt was in mid-2009",
+    "spent about $500,000 in two lots"
+   ],
+   "siteType": "Beach or coast"
   }
  ],
  "sources": [
@@ -2633,9 +2683,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "MP News",
+   "url": "https://www.mpnews.com.au/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-15",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-14",
    "date": "2026-12-23",

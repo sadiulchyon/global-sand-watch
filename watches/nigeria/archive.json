@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "nigeria",
  "records": [
   {
@@ -7333,6 +7333,49 @@
     "The EIA was submitted in 2011 and approved in 2013"
    ],
    "siteType": "Beach and nearshore seabed"
+  },
+  {
+   "id": "NGA-158",
+   "title": "How River Niger Is Unearthing Its Riches",
+   "titleEn": "How River Niger Is Unearthing Its Riches",
+   "publisher": "Daily Trust",
+   "authors": "['Shehu Abubakar']",
+   "category": "News",
+   "date": "2012-06-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Sun, 17 Jun 2012",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "niger"
+   ],
+   "counties": [],
+   "location": "Onitsha, Anambra State, Nigeria",
+   "rivers": [
+    "Niger River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River dredging",
+    "Construction demand",
+    "Livelihoods",
+    "Navigation"
+   ],
+   "summary": "A Daily Trust feature on the River Niger after its navigation channel was dredged says the main activity around Onitsha is the growing extraction of sharp sand by local dredgers. This work is older than the channel project, but it increased greatly afterwards, because dredgers could reach the river more easily and found better sand. An operator near the Onitsha bridge said his dredger pumps building sand through a pipe to the bank, where labourers load it onto tippers for construction sites. The sand goes as far as Awka. The article also describes barges, passenger boats and fishing along the river.",
+   "hasLocalSummary": false,
+   "limitations": "A travel feature about river transport as a whole; it gives no amount of sand and says little about permits or harm. Unrecognised state names omitted: Anambra State.",
+   "url": "https://dailytrust.com/how-river-niger-is-unearthing-its-riches/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -7818,6 +7861,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-18",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-17",
    "date": "2026-12-22",

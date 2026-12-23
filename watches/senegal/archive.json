@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "senegal",
  "records": [
   {
@@ -2490,6 +2490,56 @@
     "7 kilomètres, avec 4,5 km de rechargement."
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SEN-053",
+   "title": "Sable: Plus 2 millions de m3 extraits en 2021",
+   "titleEn": "Sand: more than 2 million cubic metres extracted in 2021",
+   "publisher": "Rewmi",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2022-04-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 avril 2022",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar",
+    "Thiès"
+   ],
+   "location": "Coast between Dakar and Thiès, Senegal",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Extraction volumes",
+    "Coastal sand",
+    "Quarry numbers",
+    "Official statistics"
+   ],
+   "summary": "Rewmi reports official figures showing that more than 2 million cubic metres of sand were extracted between Dakar and Thiès in 2021. The count covers declared activity at 15 quarries in Dakar and 18 authorised ones in Thiès. The article calls the plunder of coastal sand a real concern in Senegal. It also cites a study by the national statistics agency, which listed 38 sand extraction sites in seven regions of the country. In that study private quarries produced 55 per cent of the national output for 2017 and public ones 45 per cent.",
+   "hasLocalSummary": false,
+   "limitations": "Covers declared extraction only, and does not separate beach, dune and inland quarries. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rewmi.com/sable-plus-2-millions-de-m3-extraits-en-2021/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Entre Dakar et Thiès, plus de 2 millions m3 de sable ont été extraits en 2021",
+    "les 15 carrières dénombrées à Dakar et les 18 ayant bénéficié",
+    "38 unités d’extraction de sable répertoriées dans sept régions",
+    "5,67 milliards de francs Cfa en 2017",
+    "celle des carrières privées avec 55%, contre 45% pour les carrières publiques"
+   ],
+   "siteType": "Beach or coast"
   }
  ],
  "sources": [
@@ -2732,9 +2782,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Rewmi",
+   "url": "https://www.rewmi.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-13",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-12",
    "date": "2026-12-22",

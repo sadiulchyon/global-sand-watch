@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "tunisia",
  "records": [
   {
@@ -251,6 +251,56 @@
     "du port de Béni Khiar jusqu’au port d’Hammamet Sud sur une distance de 32 km, a atteint"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "TUN-006",
+   "title": "المنستير: انطلاق تنفيذ مشروع تغذية شاطئ القراعية بالرمال الاصطناعية",
+   "titleEn": "Beach nourishment begins at Qaraiya beach in Monastir",
+   "publisher": "African Manager",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2024-06-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 يونيو 2024",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Tunisia"
+   ],
+   "basins": [
+    "maghreb-other"
+   ],
+   "counties": [
+    "Monastir"
+   ],
+   "location": "Qaraiya beach, Monastir, Monastir Governorate, Tunisia",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Tourism",
+    "Coastal protection"
+   ],
+   "summary": "African Manager reports that Tunisia’s coastal protection agency, APAL, has started to add sand to Qaraiya beach in Monastir before the summer season. The beach has narrowed. It is about 700 metres long and will receive 15 thousand cubic metres of sand, which should make it between 12 and 25 metres wide depending on the stretch. The work belongs to a project costing about 4 million dinars that also covers Hammamet, with 15 thousand cubic metres, and the Casino beach in Sfax, with 22 thousand. The region had also provided 200 large bags to be filled with sand and laid as protection against winter erosion.",
+   "hasLocalSummary": false,
+   "limitations": "The report calls the material artificial sand and does not say where it comes from. English headline and summary are machine-assisted translations.",
+   "url": "https://ar.africanmanager.com/?p=444186",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "15 ألف متر مكعب من الرمال الاصطناعية",
+    "قرابة 700 متر خطي",
+    "بين 12 مترا و20 مترا و25 مترا",
+    "04 مليون دينار",
+    "ب22 ألف متر مكعب",
+    "200 كيس كبير الحجم"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -293,9 +343,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "African Manager",
+   "url": "https://ar.africanmanager.com/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-4",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-3",
    "date": "2026-12-22",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "uzbekistan",
  "records": [
   {
@@ -3794,6 +3794,58 @@
     "оценивается в 4 миллиарда 347 миллионов 712 тысяч 454 сумов"
    ],
    "siteType": "Riverbank"
+  },
+  {
+   "id": "UZB-077",
+   "title": "Добыча песка и гравия убивают реки Узбекистана",
+   "titleEn": "Senate faults cabinet for ignoring harm that sand and gravel mining does to rivers",
+   "publisher": "Nova24",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2023-08-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 6 августа 2023",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Uzbekistan"
+   ],
+   "basins": [
+    "uz-rivers"
+   ],
+   "counties": [],
+   "location": "Uzbekistan (national; Chirchik, Zarafshan and other rivers)",
+   "rivers": [
+    "Chirchik",
+    "Zarafshan",
+    "Akdarya",
+    "Kashkadarya",
+    "Sangzor",
+    "Karadarya"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Moratorium",
+    "Riverbed lowering",
+    "Bridges",
+    "Parliamentary oversight"
+   ],
+   "summary": "The outlet reports that Uzbekistan’s Senate, at its 43rd plenary session, criticised the cabinet’s reply to a parliamentary inquiry on sand and gravel mining in rivers. The question of a moratorium on industrial mining in the Chirchik, Zarafshan, Akdarya, Kashkadarya, Sangzor and Karadarya remained open. The outlet says these rivers have dropped by 5 metres, so that the supports of road bridges are exposed. Proposals for separate industrial zones and rules for taking back sites when licences end had not been prepared either. The Senate chair, Tanzila Narbaeva, asked how the matter could be ignored. The Senate passed another resolution.",
+   "hasLocalSummary": false,
+   "limitations": "The outlet takes a critical line; it does not say where or how the 5 metre figure was measured. English headline and summary are machine-assisted translations.",
+   "url": "https://nova24.uz/uzbekistan/dobycha-peska-i-graviya-ubivajut-reki-uzbekistana/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "На 43 пленарном заседании Сената",
+    "обмелели на 5 метров"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -3926,9 +3978,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Nova24",
+   "url": "https://nova24.uz/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-14",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-13",
    "date": "2026-12-22",

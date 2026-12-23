@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "uganda",
  "records": [
   {
@@ -3659,6 +3659,51 @@
     "over 10 companies which obtained licenses into fish farming instead diverted into sand mining"
    ],
    "siteType": "Lakeshore wetland"
+  },
+  {
+   "id": "UGA-087",
+   "title": "NEMA impounds Sand Mining equipment in Lwera Wetland",
+   "titleEn": "NEMA impounds Sand Mining equipment in Lwera Wetland",
+   "publisher": "Nexus Media",
+   "authors": "['Daphine Kamahoro']",
+   "category": "News",
+   "date": "2024-04-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: April 11, 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Mpigi District"
+   ],
+   "location": "Lwera wetland, Mpigi District, Uganda",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Enforcement",
+    "Equipment seizure",
+    "Wetland degradation",
+    "Flooding"
+   ],
+   "summary": "Nexus Media reports that Uganda’s environment authority, NEMA, impounded cars, trucks and tractors used to mine sand illegally in the Lwera wetland on the shore of Lake Victoria. Joshua Karamagi, who manages the Environment Protection Force, said the operation covered four sites. The aims were to seize machinery, take apart the mining sites, demolish structures in the wetland and arrest the owners for prosecution. He said the authority would work with local leaders to watch the sites afterwards. The outlet notes that builders like the coarse Lwera sand, while activists and officials say the mining degrades the wetland and leads to floods.",
+   "hasLocalSummary": false,
+   "limitations": "The site district is assumed from the usual location of the Lwera wetland, which spans several districts; owners and arrests are not detailed.",
+   "url": "https://nexusmedia.ug/nema-impounds-sand-mining-equipment-in-lwera-wetland/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "across four sites in Lwera"
+   ],
+   "siteType": "Wetland"
   }
  ],
  "sources": [
@@ -3931,9 +3976,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Nexus Media",
+   "url": "https://nexusmedia.ug/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-16",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-15",
    "date": "2026-12-22",
