@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "france",
  "records": [
   {
@@ -10589,6 +10589,103 @@
     "Valeur Valeur maximale de l’accord-cadre : 1,600,000 Euro 5.1.6 Informations générales"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "FRA-227",
+   "title": "Dossier loi sur l’eau – Rechargement de la plage du Valais",
+   "titleEn": "Saint-Brieuc plans to refill Valais beach with 2,000 cubic metres from a nearby sand spit",
+   "publisher": "Préfecture des Côtes-d'Armor",
+   "authors": "IDRA Environnement",
+   "category": "Official",
+   "date": "2024-01-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26/01/2024",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "France"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "Brittany"
+   ],
+   "location": "Plage du Valais, Saint-Brieuc, Côtes-d'Armor, Brittany, France",
+   "rivers": [
+    "Bay of Saint-Brieuc"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Permits and licensing",
+    "Sand spit removal",
+    "Water law"
+   ],
+   "summary": "A water-law application prepared for the town of Saint-Brieuc describes how the beach at Le Valais would be refilled. About 4,000 cubic metres of clean sediment would be dug from a sand spit covering some 4,800 square metres. Half of it, 2,000 cubic metres, would go directly onto about 6,900 square metres of beach in front of the Valais huts. The remaining sand would be drained beside the Chemin des Oiseaux and taken away by truck. The study compares the shore before and after the work with a numerical model.",
+   "hasLocalSummary": false,
+   "limitations": "The date is that of the final check printed in the report; the page gives no separate publication date. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cotes-darmor.gouv.fr/contenu/telechargement/67215/557845/file/E220601%20-%20Ville%20Saint-Brieuc%20-DLE-%20Rechargement%20Plage%20du%20Valais-01-2024.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "où sera effectué le terrassement des 4 000 m³ de sédiments non contaminés vis-à-vis des seuils",
+    "sur une superficie d’environ 4 800 m² ;  La",
+    "où sera réalisé le rechargement d’un volume de 2 000 m³ directement après le terrassement sur une emprise de 6 900 m² environ ;  La"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "FRA-228",
+   "title": "Appel d'offres : Travaux de dragage de l'embouchure de l'Hérault et de rechargement de la plage du Grau d'Agde, AGDE",
+   "titleEn": "Agde tenders dredging of the Hérault mouth, with the sand to refill Grau d'Agde beach",
+   "publisher": "Marchés Online",
+   "authors": "Communauté d'Agglomération Hérault Méditerranée",
+   "category": "News",
+   "date": "2026-05-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20/05/2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "France"
+   ],
+   "basins": [
+    "rhone"
+   ],
+   "counties": [
+    "Occitanie"
+   ],
+   "location": "Plage du Grau d'Agde, Agde, Hérault, Occitanie, France",
+   "rivers": [
+    "Hérault"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "River mouth dredging",
+    "Coastal protection",
+    "Public tenders"
+   ],
+   "summary": "The Hérault Méditerranée group of municipalities invited bids to dredge the mouth of the Hérault river and refill the beach at Grau d'Agde. The notice says the beach will be fed with the sand dredged where the river meets the sea, as part of a wider scheme to protect the Grau d'Agde shore. The contract is let under an adapted procedure and paid at unit prices. Bids were due by 15 June 2026.",
+   "hasLocalSummary": false,
+   "limitations": "A tender notice; no sand volume is given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.marchesonline.com/appels-offres/avis/travaux-de-dragage-de-l-embouchure-de-l-herault-et-de/ao-9603914-1",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "marché concerne le rechargement de la plage du Grau d'Agde avec le sable dragué au débouché de l'Hérault. Ces travaux",
+    "ligne : 20/05/2026 Limite de réponse : 15/06/2026 Travaux Publics Procédure"
+   ],
+   "siteType": "estuary"
   }
  ],
  "sources": [
@@ -11111,9 +11208,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Préfecture des Côtes-d'Armor",
+   "url": "https://www.cotes-darmor.gouv.fr/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Marchés Online",
+   "url": "https://www.marchesonline.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-16",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-15",
    "date": "2026-12-22",

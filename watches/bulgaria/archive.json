@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "bulgaria",
  "records": [
   {
@@ -2117,6 +2117,55 @@
     "осигурява обществен достъп за период от 14 дни"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BGR-046",
+   "title": "Отговор на уведомление за инвестиционно предложение „Изземване с плаващи средства на отложили се наносни материали от динамичните запаси на р. Дунав, в участъка от км 501.000 до км 500.200“",
+   "titleEn": "Environment ministry replies on Inert OOD plan to dredge sediment from the Danube at Ruse",
+   "publisher": "Ministry of Environment and Water of Bulgaria",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-12-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23.12.2025",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Ruse Province"
+   ],
+   "location": "Ruse, Ruse Province, Bulgaria",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "River dredging",
+    "Permits and licensing",
+    "Environmental impact assessment"
+   ],
+   "summary": "Bulgaria's environment ministry told the company Inert OOD that its plan to take deposited sediment from the Danube at Ruse must go through screening for an environmental impact assessment. The plan covers the stretch from kilometre 501,000 to kilometre 500,200, an area of 171,730 square metres marked out by the river maintenance agency. A bucket dredger would lift the material, and barges would carry it to a port plot owned by the company, where it would be unloaded and processed into aggregate. Trucks would then take the fractions away. An assessment of effects on Natura 2000 sites is also needed.",
+   "hasLocalSummary": false,
+   "limitations": "The letter gives no extraction volume. English headline and summary are machine-assisted translations.",
+   "url": "https://www.moew.government.bg/static/media/ups/articles/attachments/ОВОС-165%20Отговор%20на%20уведомление78b5591e401c36ad4d8270c2db60aa7a.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "публична държавна собственост, в участъка от км 501.000 до км 500.200",
+    "се извършва от участък с площ 171 730 м2, с координати",
+    "в границите на защитени зони – Натура 2000 места по смисъла"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2352,6 +2401,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-14",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-13",
    "date": "2026-12-22",

@@ -2538,6 +2538,100 @@
     "ακτογραμμή, παραμένει αμετακίνητη εδώ και έναν χρόνο. Σαν μάρτυρας"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "GRC-054",
+   "title": "Παράνομες αμμοληψίες από το Δήμο Ορεστιάδας",
+   "titleEn": "Councillor says Orestiada municipality is taking sand from the banks of the Ardas in breach of its terms",
+   "publisher": "Radio Evros",
+   "authors": "Not stated",
+   "category": "Opinion",
+   "date": "2015-03-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 Μαρτίου, 2015",
+   "studyPeriod": "Not specified",
+   "language": "Greek",
+   "countries": [
+    "Greece"
+   ],
+   "basins": [
+    "gr-rivers"
+   ],
+   "counties": [
+    "Eastern Macedonia and Thrace"
+   ],
+   "location": "Komara, Orestiada, Evros, Greece",
+   "rivers": [
+    "Ardas"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Permit violations",
+    "Riverbank erosion",
+    "River sand and gravel extraction",
+    "Local government"
+   ],
+   "summary": "Radio Evros publishes a councillor's statement that Orestiada municipality is breaking the environmental terms under which it takes sand from the Ardas at Komara. She says a regional decision of 2014 gave the municipality the right, which it passed to an inter-municipal company. The terms limit digging to 0.50 metres at a time and require marked boundaries. According to her, no stakes were set, sand is dug from the banks and not from mid-channel, and the river could shift course and damage nearby land.",
+   "hasLocalSummary": false,
+   "limitations": "One councillor's statement; the municipality's answer is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.radioevros.gr/paranomes-ammolipsies-apo-to-dimo-orestiadas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "αριθμ. Π-546/29-9-2014 απόφαση του Περιφερειάρχη ΑΜ-Θ,",
+    "βάθος της εκσκαφής δεν θα πρέπει να υπερβαίνει τα 0,50 μ κάθε φορά και προβλέπεται αυτή"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "GRC-055",
+   "title": "Παράνομη αμμοληψία στον Αχελώο",
+   "titleEn": "Loader driver arrested taking sand from the bed of the Acheloos",
+   "publisher": "AgrinioNews",
+   "authors": "AgrinioNews",
+   "category": "News",
+   "date": "2020-08-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: August 30, 2020",
+   "studyPeriod": "Not specified",
+   "language": "Greek",
+   "countries": [
+    "Greece"
+   ],
+   "basins": [
+    "gr-rivers"
+   ],
+   "counties": [
+    "Epirus"
+   ],
+   "location": "Georgios Karaiskakis, Arta, Epirus, Greece",
+   "rivers": [
+    "Acheloos"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Government enforcement",
+    "River sand and gravel extraction"
+   ],
+   "summary": "Police from the Georgios Karaiskakis station arrested a man driving a loader who was taking sand from the bed of the Acheloos river, AgrinioNews reports. Officers were following up a complaint. They found him loading the sand onto a truck of his own without a permit from the competent authority. The police also found that he held hunting guns whose licences had not been renewed. The report does not say how much sand was removed or give the name of the nearest village.",
+   "hasLocalSummary": false,
+   "limitations": "The exact stretch of river is not named; the location is the area of the police station. English headline and summary are machine-assisted translations.",
+   "url": "https://www.agrinionews.gr/paranomi-ammolipsia-ston-acheloo/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "εντοπίστηκε να προβαίνει σε παράνομη αμμοληψία από την κοίτη του ποταμού Αχελώου. Ο ημεδαπός"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2800,9 +2894,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Radio Evros",
+   "url": "https://www.radioevros.gr/",
+   "kind": "Opinion",
+   "languages": [
+    "Greek"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-9",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-8",
    "date": "2026-12-23",
