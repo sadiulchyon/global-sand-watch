@@ -4625,6 +4625,96 @@
     "en las visitas realizadas los días 25 de octubre y 13 de diciembre de 2024"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "COL-096",
+   "title": "Suspenden explotación ilegal de arena en Guaduas, Cundinamarca",
+   "titleEn": "Regional authority stops illegal sand extraction in a stream bed at San Juan de Remolino, Guaduas",
+   "publisher": "El Dorado Radio (Gobernación de Cundinamarca)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-06-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: junio 22, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Cundinamarca"
+   ],
+   "location": "San Juan de Remolino, Guaduas, Cundinamarca",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Subsistence mining",
+    "Road damage"
+   ],
+   "summary": "Colombia's regional environmental authority for Cundinamarca, CAR, suspended illegal sand extraction in the bed of a stream at San Juan de Remolino, in Guaduas, after finding machinery at work without permits, the departmental government's radio station reported. The person responsible had neither a mining title nor an environmental licence. He was registered as a subsistence miner, but CAR said that status covers only personal, manual work, without machinery or hired staff. Inspectors also found chains blocking passage and digging that had undercut part of the road across the stream, a danger to vehicles. CAR said it would check that work does not start again.",
+   "hasLocalSummary": false,
+   "limitations": "The stream is not named and no volume is given. English headline and summary are machine-assisted translations.",
+   "url": "https://eldoradoradio.cundinamarca.gov.co/noticias/ambiental/suspenden-explotacion-ilegal-de-arena-en-guaduas-cundinamarca/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "COL-097",
+   "title": "Gobernación del Atlántico iniciará en junio recuperación integral de las playas de Santa Verónica",
+   "titleEn": "Atlántico plans to refill the eroded beaches of Santa Verónica with quarried sand",
+   "publisher": "Gobernación del Atlántico",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-04-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 Abril 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Atlántico"
+   ],
+   "location": "Santa Verónica, Juan de Acosta, Atlántico",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Tourism"
+   ],
+   "summary": "The government of Atlántico department said works to stabilise two kilometres of eroded beach at Santa Verónica, in Juan de Acosta, would begin in June, once an environmental licence had been requested. The University of Magdalena compared three options. Filling the beach alone would take 400,000 cubic metres of sand and another 200,000 every five years. The recommended option combines two groynes with a fill of 350,000 cubic metres, using rock and sand that can be bought from quarries in Ciénaga, Magdalena. The governor said that the project would make the area a new model for tourism, and residents described seasons without any beach because of storm waves and hurricanes since 2010.",
+   "hasLocalSummary": false,
+   "limitations": "A plan; the page does not show whether the work was done. Volumes are written as in the source, with a point for thousands. The page is dated 12 April 2024, while its text carries the dateline 25 February 2024. English headline and summary are machine-assisted translations.",
+   "url": "https://www.atlantico.gov.co/index.php/noticias/gobernadora/23458-gobernacion-del-atlantico-iniciara-en-junio-recuperacion-integral-de-las-playas-de-santa-veronica",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "los dos kilómetros de playas del corregimiento de Santa Verónica",
+    "Son tres las alternativas que hemos analizado",
+    "se necesitan 400.000 metros cúbicos de arena y cada cinco años inyectarle 200.000 metros cúbicos más",
+    "la construcción de dos espolones y solo el relleno de la playa con 350.000 metros cúbicos de arena",
+    "el impacto de huracanes desde el 2010"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -4907,9 +4997,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Dorado Radio (Gobernación de Cundinamarca)",
+   "url": "https://eldoradoradio.cundinamarca.gov.co/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gobernación del Atlántico",
+   "url": "https://www.atlantico.gov.co/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-21",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-20",
    "date": "2026-12-22",

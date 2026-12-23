@@ -3220,6 +3220,53 @@
     "ubicado a 400 m aguas arriba de una de las canteras"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "ARG-067",
+   "title": "AUTORIZANDO AL DEPARTAMENTO EJECUTIVO A RETIRAR EL EXCEDENTE DE ARENA DEL PARQUE BALNEARIO MUNICIPAL",
+   "titleEn": "Rosario del Tala authorises removal of flood-deposited sand from its Gualeguay River bathing park",
+   "publisher": "Concejo Deliberante de Rosario del Tala",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-07-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 4 de Julio de 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Entre Ríos"
+   ],
+   "location": "Parque Balneario Dr. Delio Panizza, Rosario del Tala, Entre Ríos",
+   "rivers": [
+    "Gualeguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Municipal ordinance",
+    "Flood deposits",
+    "Protected area",
+    "Public works"
+   ],
+   "summary": "The council of Rosario del Tala, Entre Ríos, authorised the municipality, as an exception, to remove surplus sand left by recent floods of the Gualeguay River in the Dr. Delio Panizza bathing park. The park is a local nature reserve where taking sand is normally forbidden, except when floods leave excessive amounts on its streets and buildings. The ordinance notes that the build-up hinders levelling and that the municipality has been buying sand from quarries. Only municipal staff may remove the sand, it must go to municipal public works, and private plots may be touched only with the owners' written consent. The permission runs until 1 December.",
+   "hasLocalSummary": false,
+   "limitations": "The ordinance gives no volume and does not show how much sand was removed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rosariodeltala.gob.ar/sites/default/files/ord1904-autorizando_a_extraer_arena_del_rio_0.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "La presente autorización se extiende hasta el 1º de Diciembre"
+   ],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -3642,9 +3689,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Concejo Deliberante de Rosario del Tala",
+   "url": "https://www.rosariodeltala.gob.ar/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-16",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-15",
    "date": "2026-12-22",

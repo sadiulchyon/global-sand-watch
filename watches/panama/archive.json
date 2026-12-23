@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "watch": "panama",
  "records": [
   {
@@ -1724,6 +1724,53 @@
     "fueron detenidas 21 personas que se encontraban extrayendo arena de manera ilegal, en tres camiones volquetes"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "PAN-036",
+   "title": "REGIONAL DE PANAMÁ ESTE ATIENDE DENUNCIAS DE MINERIA Y TALA ILEGAL",
+   "titleEn": "Panama environment ministry finds unlicensed gravel extraction in the Tortí River, Chepo",
+   "publisher": "Ministerio de Ambiente (MiAmbiente)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-08-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7 agosto, 2020",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Panamá"
+   ],
+   "location": "Tortí, Chepo, Panamá",
+   "rivers": [
+    "Tortí River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Inspection",
+    "Environmental permits"
+   ],
+   "summary": "Staff of Panama's environment ministry in Panamá Este followed up a citizen's complaint and confirmed that gravel was being taken from the Tortí River, in the district of Chepo, without an approved environmental impact study. They found two trucks and a backhoe used for the work. The ministry said the activity breaks environmental rules and sent a report to its legal department to decide on administrative proceedings. The same notice covers two complaints of illegal logging elsewhere in Chepo and says that patrols with the border service would go on in protected, coastal and forest areas.",
+   "hasLocalSummary": false,
+   "limitations": "The notice gives no volume and does not report the outcome of the case. English headline and summary are machine-assisted translations.",
+   "url": "https://www.miambiente.gob.pa/regional-de-panama-este-atiende-denuncias-de-mineria-y-tala-ilegal/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "dos camiones de carga y una retro excavadora",
+    "atendió dos denuncias por tala ilegal"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1816,9 +1863,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministerio de Ambiente (MiAmbiente)",
+   "url": "https://www.miambiente.gob.pa/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-11",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-10",
    "date": "2026-12-18",
