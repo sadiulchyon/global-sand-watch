@@ -78,3 +78,7 @@ Owner's rule: a watch record that names one or more districts (or counties, rege
 
 `overture_places.py` gives a point to watch records whose village or town is missing from geoBoundaries and Natural Earth, from Overture Maps divisions (locality and localadmin, release 2026-12-16.0, ODbL). A named place must match a locality in the record's country that lies in a district or state the record also names. Without such context, the locality must be the only one of that name, and its district or state must appear in the record's text. Records naming several places, plural districts or provinces, a stretch between places, or an EEZ get none. Hand-read exclusions are in `EXCLUDE`. Output is `lenses/place-overture.json`, which sync merges after `places.json` and `place-districts.json`. Run it after the matcher with the localities parquet (download steps are in the script's docstring; about 500 MB).
 
+## Places from saved source pages (23 December 2026)
+
+`lenses/place-page-hints.json` lists, for watch records with no point, the most specific place the record's own saved source page names, with the sentence that names it. These were read record by record on the Mac from pages saved during collection, and no page was fetched again. `point` is the match in the place lists, or the district that holds the place. `noPoint` gives the reason a match was refused. Sync uses these points after the other place files.
+

@@ -193,6 +193,9 @@ if (existsSync(placesPath)) {
   const dPath = path.join(root, 'lenses/place-districts.json');
   if (existsSync(dPath)) for (const [gid, pts] of Object.entries(JSON.parse(read('lenses/place-districts.json')).records))
     ok(!placed[gid] && Array.isArray(pts) && pts.length >= 1 && pts.length <= 12 && pts.every(p => Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180 && p[2] === 'district' && typeof p[3] === 'string'), `district points: ${gid} has district centres and no single point`);
+  const pgPath = path.join(root, 'lenses/place-page-hints.json');
+  if (existsSync(pgPath)) for (const [gid, h] of Object.entries(JSON.parse(read('lenses/place-page-hints.json')).records))
+    ok(!placed[gid] && typeof h.sentence === 'string' && h.sentence.length > 10 && typeof h.place === 'string' && (!h.point || (Math.abs(h.point[0]) <= 90 && Math.abs(h.point[1]) <= 180 && typeof h.point[3] === 'string')), `page place: ${gid} is unplaced and keeps the page sentence that names it`);
   const oPath = path.join(root, 'lenses/place-overture.json');
   if (existsSync(oPath)) {
     const fold = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[đð]/g, 'd').replace(/ł/g, 'l').replace(/ø/g, 'o').replace(/ı/g, 'i').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, ' ').trim();
