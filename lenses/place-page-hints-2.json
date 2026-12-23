@@ -1,0 +1,4885 @@
+{
+ "about": "Second round of lenses/place-page-hints.json, in the same format: places for watch records that had no map point, read in their source pages (opened again on 23 December 2026 under the usual rules: robots.txt for Claude-User respected, one request a second per site, no archive copies or paywalled pages). Each entry gives the most specific place the page names for the record's own site, in Latin letters where the page uses another script, with the district and state only where the page or the record names them, the page's own words (an excerpt around the place name where the sentence is long; spaces normalised; names of private people replaced by […]) and the saved copy they came from (folder on the editor's Mac, not in this repository). 'point' is [latitude, longitude, level, matched name] from geoBoundaries (CC BY 4.0) or Natural Earth (public domain); it marks the named unit, or the larger unit holding the place where the place itself is not in the lists (never a state or province centre), not the exact site. Not yet read by the map: lenses/places.json is unchanged.",
+ "records": {
+  "algeria:DZA-091": {
+   "place": "Sidi Naâmane",
+   "state": "Tizi Ouzou",
+   "sentence": "La Dépêche de Kabylie Le pillage de sable se fait à grande échelle le long du lit de l’Oued Sébaou, notamment au niveau de la localité de Sidi Naâmane.",
+   "page": "t65/r2/pages/916dd01bf265a9a0.txt",
+   "point": [
+    36.7685,
+    3.9891,
+    "sub-district",
+    "Sidi Naamane"
+   ]
+  },
+  "algeria:DZA-106": {
+   "place": "Baghlia",
+   "sentence": "Actuellement, le lit de l’oued, qui est la limite naturelle de la ville de Baghlia, a atteint une profondeur de quinze mètres environ et offre l’image d’un paysage lunaire sur tout sa longueur.",
+   "page": "t65/r2/pages/494209f5fa18169a.txt",
+   "point": [
+    36.8003,
+    3.8825,
+    "sub-district",
+    "Baghlia"
+   ]
+  },
+  "argentina:ARG-035": {
+   "place": "between Vaqueros and La Caldera",
+   "state": "Salta",
+   "sentence": "Noticia: Inspeccionan la extracción de áridos en canteras ubicadas entre Vaqueros y La Caldera (current) Agenda Ciudadano Prensa Noticias Portada / Resumen de noticias Noticias Noticias por Organismos Histórico de Noticias Informes Especiales Agenda",
+   "page": "t65/r2/pages/38cb420b00c1c303.txt",
+   "point": [
+    -24.5624,
+    -65.43,
+    "district",
+    "La Caldera"
+   ]
+  },
+  "armenia:ARM-007": {
+   "place": "Martuni",
+   "sentence": "Martuni Area Residents Applying to Nikol Pashinyan To Have Permission To Develop Sand Pits - Ecolur News Analysis of Ecological Risks Films EcoAlarm Language",
+   "page": "t65/r2/pages/37b29bbffb047134.txt",
+   "point": [
+    40.0745,
+    45.2797,
+    "district",
+    "Martuni"
+   ]
+  },
+  "armenia:ARM-029": {
+   "place": "Araks",
+   "sentence": "Ավազով գերբեռնված ավտոմեքենաները վնասում են Արաքսի ճանապարհներն ու բնակիչների գույքը հայ Լրահոս Հետաքննություն Տեսանյութեր Քաղաքականություն Բնապահպանություն Տնտեսություն Իրավունք Առողջապահություն Հասարակություն",
+   "page": "t65/r2/pages/e5ccedc7e59ec573.txt"
+  },
+  "armenia:ARM-033": {
+   "place": "Ranchpar",
+   "sentence": "Ավազակույտերով է ծածկված նաև Ռանչպարի շրջակա վարելահողերի մի մասը.",
+   "page": "t65/r2/pages/47ca8044a0a12859.txt"
+  },
+  "austria:AUT-005": {
+   "place": "Bergheim",
+   "sentence": "Letzten Dezember entschied das Landesverwaltungsgericht über die Beschwerde der Marktgemeinde gegen den Bescheid der Bezirkshauptmannschaft in Sachen Schotterabbau am ehemaligen Landesgut in Bergheim.",
+   "page": "t65/r2/pages/7881066e3ab783b7.txt",
+   "point": [
+    48.3361,
+    14.0546,
+    "local unit",
+    "Feldkirchen an der Donau"
+   ]
+  },
+  "azerbaijan:AZE-026": {
+   "place": "Tangivan",
+   "sentence": "Lənkəran rayonunun Təngivan kəndinin sakinləri yaşadıqları ərazidə ekoloji terrorun hökm sürdüyünü deyir.",
+   "page": "t65/r2/pages/f6d2372e8ef4db69.txt",
+   "point": [
+    38.7718,
+    48.7358,
+    "district",
+    "Lankaran District"
+   ]
+  },
+  "bangladesh:BSW-60743ebde2a356ce": {
+   "place": "Chandichhara tea estate",
+   "district": "Chunarughat",
+   "sentence": "পরিবেশ বিপর্যয়ের এ ঘটনাটি ঘটছে হবিগঞ্জের চুনারুঘাট উপজেলায় রাষ্ট্রীয় মালিকানাধীন চণ্ডীছড়া চা-বাগানে।",
+   "page": "t65/r2/pages/60743ebde2a356ce.txt",
+   "point": [
+    24.1816,
+    91.5174,
+    "sub-district",
+    "Chunarughat"
+   ]
+  },
+  "bangladesh:BSW-6b9076b5809ff092": {
+   "place": "Jaintapur",
+   "district": "Sylhet",
+   "sentence": "একই সঙ্গে স্বচ্ছ প্রবাহ বজায় রাখতে সারী নদীর উৎসমুখের বাগচেরা থেকে পুটিখাল পর্যন্ত জৈন্তাপুর উপজেলার থুমারপুঞ্জি, দক্ষিণ কামরাঙ্গীখেল, জালিয়াখোলা, কালিঞ্জিবাড়ি, উত্তর কামরাঙ্গীখেল এলাকায় বালু, পাথর, কাঁকর, নুড়ি, কয়লাসহ সব ধরনের খনিজদ্রব্য উত্তোলন",
+   "page": "t65/r2/pages/6b9076b5809ff092.txt",
+   "point": [
+    25.1445,
+    92.0891,
+    "local unit",
+    "Jaintapur"
+   ]
+  },
+  "bangladesh:BSW-a46fd83725401c48": {
+   "place": "Paroikora",
+   "district": "Anwara",
+   "state": "Chattogram",
+   "sentence": "রবিবার (৬ ডিসেম্বর) দুপুরে উপজেলার পরৈকোড়া ইউনিয়নের পূর্ব কন্যারা টাঙ্গার পুল এলাকায় এ অভিযান পরিচালনা করেন উপজেলা সহকারী কমিশনার (ভূমি) ও নির্বাহী ম্যাজিস্ট্রেট মো.",
+   "page": "t65/r2/pages/a46fd83725401c48.txt"
+  },
+  "bangladesh:BSW-bc9871079ebaf145": {
+   "place": "Lamchar",
+   "district": "Ramganj",
+   "state": "Laxmipur",
+   "sentence": "Representative: The sand mining festival has been going on for a long month through dredging machines from the crop field in Lamchar Uni of Lamchar Uni of Ramganj Upazila in Laxmipur.",
+   "page": "t65/r2/pages/bc9871079ebaf145.txt",
+   "point": [
+    23.0517,
+    90.8541,
+    "local unit",
+    "Lamchar"
+   ]
+  },
+  "bangladesh:BSW-bdb198762c8e0ec6": {
+   "place": "Joyantipur",
+   "district": "Pirganj",
+   "state": "Rangpur",
+   "sentence": "রংপুরের পীরগঞ্জের করতোয়া নদীর জয়ন্তীপুর এলাকায় প্রায় ২৯ কোটি টাকা ব্যয়ে নির্মাণাধীন সেতুটির ভবিষ্যৎ নিয়ে শঙ্কিত হয়ে পড়েছেন স্থানীয় বাসিন্দারা।",
+   "page": "t65/r2/pages/bdb198762c8e0ec6.txt"
+  },
+  "bangladesh:BSW-fb752be521789057": {
+   "place": "Mohanpur",
+   "district": "Chandpur",
+   "sentence": "নৌ পুলিশ জানায়, মেঘনার মোহনপুরসহ বিভিন্ন স্থানে একটি চক্র বালু উত্তোলন করে আসছে।",
+   "page": "t65/r2/pages/fb752be521789057.txt",
+   "point": [
+    23.4079,
+    90.5636,
+    "local unit",
+    "Mohanpur"
+   ]
+  },
+  "bangladesh:BSW-fde7f1134cf6f36e": {
+   "place": "Kolatoli",
+   "district": "Cox's Bazar",
+   "sentence": "০৪ নভেম্বর ২০১০, ০৮: ৫৮ প্রথম আলোকে নির্ভরযোগ্য সূত্র হিসেবে পেতে হলে এখানে ক্লিক করুন কক্সবাজার সমুদ্রসৈকতের কলাতলী পয়েন্ট থেকে বালু তোলা হচ্ছে।",
+   "page": "t65/r2/pages/fde7f1134cf6f36e.txt",
+   "point": [
+    21.5056,
+    92.0347,
+    "sub-district",
+    "Cox's Bazar Sadar"
+   ]
+  },
+  "belarus:BLR-003": {
+   "place": "Pruzhany District",
+   "state": "Brest",
+   "sentence": "Возбуждено дело.\", \"keywords\": \"незаконная добыча песка, Пружанский район, новости Брестской области, ОБЭП Брест, нелегальный карьер, экологический ущерб, уголовное дело",
+   "page": "t65/r2/pages/2270db3320cdfe45.txt",
+   "point": [
+    52.6574,
+    24.4554,
+    "district",
+    "Pruzhany"
+   ]
+  },
+  "belize:BLZ-022": {
+   "place": "San Pedro",
+   "sentence": "Outrage over Illegal Dredging in San Pedro - Love FM",
+   "page": "t65/r2/pages/9a24eb2ef4243846.txt"
+  },
+  "belize:BLZ-031": {
+   "place": "Caye Caulker",
+   "sentence": "Our mining people are saying that the San Pedro Water Taxi, I don’t know the correct name, they usually dredge in and about where they operate in Caye Caulker and they usually would provide those materials and spoils to the village council for them to use how they see fit.",
+   "page": "t65/r2/pages/c9276ac8225aaf5d.txt"
+  },
+  "bhutan:BTN-001": {
+   "place": "Phuentsholing",
+   "sentence": "The Phuentsholing Thromde has awarded the site to CDCL for Phuentsholing Township Development Project and the AFCONS infrastructure Limited is working on the development of the project.",
+   "page": "t65/r2/pages/b523b08c6d5afa9f.txt",
+   "point": [
+    26.9187,
+    89.3944,
+    "district",
+    "Phuentsholing"
+   ]
+  },
+  "bhutan:BTN-004": {
+   "place": "Phuentsholing",
+   "sentence": "the minister of agriculture and forests to allow them to sell their stocked river bed materials (pebbles) after Phuentsholing Thromde gave a deadline to the companies earlier to clear the materials.",
+   "page": "t65/r2/pages/54ec842874eb98a1.txt",
+   "point": [
+    26.9187,
+    89.3944,
+    "district",
+    "Phuentsholing"
+   ]
+  },
+  "bhutan:BTN-009": {
+   "place": "Nanong",
+   "sentence": "Pema Gatshel, after running short of sand supply during the construction of chain-link fencing, the villagers of Nanong Gewog are preparing to form a community group to extract sand from the nearby Demri stream.",
+   "page": "t65/r2/pages/0668e98f1424e288.txt",
+   "point": [
+    27.1038,
+    91.4738,
+    "district",
+    "Nanong"
+   ]
+  },
+  "bhutan:BTN-026": {
+   "place": "Kailashwor hill",
+   "district": "Phuentsholing",
+   "sentence": "safety - The Bhutanese article The Phuentsholing Thromde is carrying out major river training works at the base of Kailashwor hill https://thebhutanese.bt/amochhu-being-dredged-for-phuentsholings-safety/ The Bhutanese https://thebhutanese.bt/wp-content/uploads/2017/02/q.jpg WordPress",
+   "page": "t65/r2/pages/0981faeb9928a5c2.txt",
+   "point": [
+    26.9187,
+    89.3944,
+    "district",
+    "Phuentsholing"
+   ]
+  },
+  "bhutan:BTN-038": {
+   "place": "Pelrithang Khamaed",
+   "district": "Gelephu",
+   "sentence": "Inspection finds non-compliance in dredging as cause of Pelrithang Khamaed flood - BBSCL Wednesday, December 23, 2026 GMC Contact Us About BBS Privacy & Policy ENG DZO",
+   "page": "t65/r2/pages/bde02626f7cd812a.txt",
+   "point": [
+    26.9196,
+    90.4846,
+    "district",
+    "Gelephu"
+   ]
+  },
+  "bhutan:BTN-039": {
+   "place": "Kisa and Kisaling",
+   "district": "Norbugang",
+   "state": "Samtse",
+   "sentence": "Besides losing a few lands to a flood last year, residents of Kisa and Kisaling villages in Norbugang gewog still live in constant fear of losing their homes to flood or erosion, especially around this time of the year.",
+   "page": "t65/r2/pages/8d9980bb4b323729.txt"
+  },
+  "bhutan:BTN-045": {
+   "place": "Norbugang",
+   "state": "Samtse",
+   "sentence": "en_US article Wanting a piece of everything - BBSCL The people in Norbugang Gewog in Samtse have denied public clearance for dredging Diana and Dipu River in the gewog.",
+   "page": "t65/r2/pages/4891d14002d8014e.txt"
+  },
+  "bhutan:BTN-047": {
+   "place": "Phuentsholing",
+   "sentence": "en_US article Illegal extraction along Amochu - BBSCL Illegal extraction of natural resources along Amochu in Phuentsholing by those from across the border is a common sight.",
+   "page": "t65/r2/pages/9cfad05332daed8e.txt",
+   "point": [
+    26.9187,
+    89.3944,
+    "district",
+    "Phuentsholing"
+   ]
+  },
+  "brazil:BRA-001": {
+   "place": "Jacuí River between Charqueadas and Triunfo",
+   "state": "Rio Grande do Sul",
+   "sentence": "Uma draga, embarcação responsável pela remoção de areia, foi apreendida na divisa dos municípios de Charqueadas e Triunfo por atuar em desconformidade com a licença de operação.",
+   "page": "t65/r2/pages/139a7facf82d8c92.txt",
+   "point": [
+    -29.9901,
+    -51.5562,
+    "district",
+    "Charqueadas"
+   ]
+  },
+  "brazil:BRA-055": {
+   "place": "Areia Branca",
+   "state": "Rio Grande do Norte",
+   "sentence": "Por Antonio Dias, Inter TV Costa Branca 21/01/2026 08h50 Atualizado 21/01/2026 A Polícia Militar Ambiental flagrou uma extração irregular de areia na Área de Proteção Ambiental (APA) Dunas do Rosado, em Areia Branca no litoral do Rio Grande do Norte.",
+   "page": "t65/r2/pages/62db543043be83ff.txt",
+   "point": [
+    -5.001,
+    -37.0461,
+    "district",
+    "Areia Branca"
+   ]
+  },
+  "brazil:BRA-058": {
+   "place": "Caio Prado",
+   "district": "Itapiúna",
+   "state": "Ceará",
+   "sentence": "A Polícia Federal prendeu duas pessoas em flagrante nesta quarta-feira (26/11), durante fiscalização ambiental às margens do Rio Choró, no distrito de Caio Prado, município de Itapiúna/CE.",
+   "page": "t65/r2/pages/0d132429e15add8e.txt",
+   "point": [
+    -4.5955,
+    -38.9517,
+    "district",
+    "Itapiúna"
+   ]
+  },
+  "brazil:BRA-069": {
+   "place": "Praia Norte",
+   "state": "Tocantins",
+   "sentence": "Ação Civil Pública contra […] , a fim de coibir a extração irregular de areia na cidade de Praia Norte .",
+   "page": "t65/r2/pages/3dd2a9d7766dce57.txt",
+   "point": [
+    -5.4748,
+    -47.782,
+    "district",
+    "Praia Norte"
+   ]
+  },
+  "brazil:BRA-081": {
+   "place": "Porto da Casca",
+   "district": "Cachoeira Grande",
+   "state": "Maranhão",
+   "sentence": "Fernando Berniz Aragão, titular da Comarca de Morros, realizou nesta segunda-feira, 10, uma inspeção no povoado Porto da Casca, município de Cachoeira Grande, para verificar denúncias de prejuízos causados pela retirada e transporte de areia na localidade.",
+   "page": "t65/r2/pages/43072ef7727db6d6.txt",
+   "point": [
+    -3.1452,
+    -43.9192,
+    "district",
+    "Cachoeira Grande"
+   ]
+  },
+  "brazil:BRA-082": {
+   "place": "Lagoa da Banana",
+   "district": "Caucaia",
+   "state": "Ceará",
+   "sentence": "quarta-feira (25/09), quatro homens, por extração ilegal de substância mineral - areia, sem autorização legal, na Lagoa da Banana, no município de Caucaia/CE, região metropolitana de Fortaleza/CE.",
+   "page": "t65/r2/pages/e07e079fdbca1caf.txt",
+   "point": [
+    -3.7836,
+    -38.8095,
+    "district",
+    "Caucaia"
+   ]
+  },
+  "brazil:BRA-088": {
+   "place": "Seropédica",
+   "state": "Rio de Janeiro",
+   "sentence": "combate a crimes ambientais resultou na prisão de 27 pessoas que faziam extração ilegal de areia do Rio Guandu, em Seropédica, na região metropolitana do Rio de Janeiro.",
+   "page": "t65/r2/pages/4ad69b6359fe2a79.txt",
+   "point": [
+    -22.7553,
+    -43.6985,
+    "district",
+    "Seropédica"
+   ]
+  },
+  "brazil:BRA-094": {
+   "place": "Divinópolis do Tocantins",
+   "state": "Tocantins",
+   "sentence": "uma ligação anônima, informado sobre uma extração irregular de areia às margens de um córrego na zona rural de Divinópolis, policiais do Batalhão de Polícia Militar Ambiental (BPMA) realizaram patrulhamentos na região e conseguiram localizar a extração irregular de areia,",
+   "page": "t65/r2/pages/b5b8b6151acaa068.txt",
+   "point": [
+    -9.6954,
+    -49.3544,
+    "district",
+    "Divinópolis do Tocantins"
+   ]
+  },
+  "brazil:BRA-150": {
+   "place": "Ribeirão das Neves",
+   "state": "Minas Gerais",
+   "sentence": "utilizado para remoção ilegal de areia (foto: PMMG/Divulgação) Uma operação de combate à extração ilegal de areia em Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, prendeu em flagrante, nesta segunda-feira (13/3), dois homens e uma mulher.",
+   "page": "t65/r2/pages/d53c6f168bc055a6.txt",
+   "point": [
+    -19.7796,
+    -44.0717,
+    "district",
+    "Ribeirão das Neves"
+   ]
+  },
+  "brazil:BRA-154": {
+   "place": "São José do Vale do Rio Preto",
+   "state": "Rio de Janeiro",
+   "sentence": "Polícia Ambiental embargaram, nesta segunda-feira (14), um local de extração ilegal de areia de rio no município de São José do Vale do Rio Preto, na região serrana do Rio de Janeiro.",
+   "page": "t65/r2/pages/d817caf75663a7c7.txt",
+   "point": [
+    -22.1698,
+    -42.9327,
+    "district",
+    "São José do Vale do Rio Preto"
+   ]
+  },
+  "brazil:BRA-157": {
+   "place": "Viamão",
+   "state": "Rio Grande do Sul",
+   "sentence": "Cargas de caminhões foram vistoriadas Um dos locais vistoriados A operação de fiscalização das extrações de areia pela Fepam, Promotoria de Justiça de Viamão e Comando Ambiental da Brigada Militar nos distritos de Águas Claras e Morro Grande, em Viamão, teve prosseguimento na última quinta-feira, 4.",
+   "page": "t65/r2/pages/aa1521e74874516f.txt",
+   "point": [
+    -30.1669,
+    -50.8694,
+    "district",
+    "Viamão"
+   ]
+  },
+  "brazil:BRA-173": {
+   "place": "Itapoá",
+   "state": "Santa Catarina",
+   "sentence": "adequações 03/12/2026 13:42 […] […] Compartilhe: Alargamento de praia ocorreu em Itapoá (Foto: NSC TV e Ricardo Rosa) “Lagoas” se formaram quatro meses após o fim das obras do maior alargamento de praia do Brasil , em Itapoá, no Litoral Norte",
+   "page": "t65/r2/pages/bf3f1d2fe88852cc.txt",
+   "point": [
+    -26.0828,
+    -48.6524,
+    "district",
+    "Itapoá"
+   ]
+  },
+  "brazil:BRA-175": {
+   "place": "Caratinga",
+   "sentence": "de exploração mineral pertencente à empresa devedora e que autoriza a lavra de areia em área de 22 hectares no município de Caratinga (MG).",
+   "page": "t65/r2/pages/db9f62554c712a2d.txt",
+   "point": [
+    -19.7121,
+    -41.8802,
+    "district",
+    "Caratinga"
+   ]
+  },
+  "bulgaria:BGR-018": {
+   "place": "Milevo",
+   "sentence": "Изземване на кариерни материали подкопа мост на река Марица Започна ремонт на съоръжението между селата Мирово и Милево край Чирпан 1 коментар 16 ноември 2020 15:47 Споделяне Изберете Mediapool.bg в Google Сн.",
+   "page": "t65/r2/pages/8590458a178d07d3.txt"
+  },
+  "bulgaria:BGR-029": {
+   "place": "Nesebar",
+   "sentence": "30 дка пясъчни дюни в Несебър се изпариха, няма виновен × Президентски избори 2026 Европейска столица на културата Евровизия 2027 Промо зона Практично Култура Здраве Политика",
+   "page": "t65/r2/pages/c53298551ea16179.txt",
+   "point": [
+    42.7665,
+    27.7276,
+    "district",
+    "Nesebar"
+   ]
+  },
+  "bulgaria:BGR-044": {
+   "place": "Ognyanovo",
+   "sentence": "Наука и култура Забавление СПОРТ NEWS България Области Общество Нова протестна готовност в пазарджишкото село Огняново Ако държавата не предприеме действия за разрешаване на проблема, жителите на Огняново ще възобновят протестите си Николета Стойчева - 26 ноември 2026",
+   "page": "t65/r2/pages/281fe90b724b49a8.txt"
+  },
+  "canada:CAN-020": {
+   "place": "Saint-François-Xavier-de-Brompton",
+   "state": "Quebec",
+   "sentence": "Informés du projet, le maire de Saint-François-Xavier-de-Brompton, Daniel Morin, et des membres du conseil municipal, se sont opposés à l’exploitation d’une gravière-sablière, ciblant au départ le volume indéfini d’extraction",
+   "page": "t65/r2/pages/e5c783998216bf15.txt"
+  },
+  "canada:CAN-023": {
+   "place": "Shawinigan",
+   "state": "Quebec",
+   "sentence": "La première étape du projet de sablière accessible par la rue de la Forteresse et le chemin des Dubois a été adoptée mardi soir par le conseil municipal de Shawinigan, malgré l’opposition d’un élu concernant le tracé retenu.",
+   "page": "t65/r2/pages/9567f5d6340fbd8e.txt",
+   "point": [
+    46.7118,
+    -72.8817,
+    "sub-district",
+    "Shawinigan"
+   ]
+  },
+  "canada:CAN-052": {
+   "place": "Pass Creek",
+   "sentence": "Gravel pit proposed north of Pass Creek",
+   "page": "t65/r2/pages/0644fa77ffae3093.txt"
+  },
+  "canada:CAN-053": {
+   "place": "Bearspaw",
+   "district": "Rocky View County",
+   "state": "Alberta",
+   "sentence": "About 25 people attended a meeting at the Bearspaw Lions Hall Thursday night to discuss Heidelberg Materials' proposed Scott Pit gravel operation in Bearspaw and concrete batch plant in south Cochrane.",
+   "page": "t65/r2/pages/217b57ba58355a5a.txt",
+   "point": [
+    51.2277,
+    -114.0638,
+    "sub-district",
+    "Rocky View County"
+   ]
+  },
+  "cape-verde:CPV-024": {
+   "place": "Fonte Vila beach",
+   "district": "São Filipe",
+   "sentence": "São Filipe: Apanha de areia na praia de Fonte Vila continua suspensa",
+   "page": "t65/r2/pages/b30e7a8263a1e629.txt",
+   "point": [
+    14.9228,
+    -24.4303,
+    "municipality",
+    "São Filipe"
+   ]
+  },
+  "cape-verde:CPV-048": {
+   "place": "Praia de Barril",
+   "district": "Tarrafal de São Nicolau",
+   "sentence": "São Nicolau: Munícipe do Tarrafal acusa autarquia de extrair areia de Praia de Barril",
+   "page": "t65/r2/pages/a83f5ba92c3bbfc8.txt",
+   "point": [
+    16.5955,
+    -24.3589,
+    "municipality",
+    "Tarrafal de São Nicolau"
+   ]
+  },
+  "central-african-republic:CAF-003": {
+   "place": "M'Poko river, Bangui-Fleuve",
+   "district": "Bimbo",
+   "sentence": "Au bord de la rivière M’Poko, dans la sous-préfecture de Bangui-Fleuve, les extracteurs de sable font face à une situation de plus en plus difficile en cette saison pluvieuse.",
+   "page": "t65/r2/pages/de7a82e2fec56c37.txt",
+   "point": [
+    4.3336,
+    18.4733,
+    "sub-district",
+    "Bimbo"
+   ]
+  },
+  "chad:TCD-004": {
+   "place": "Kohé",
+   "district": "Lac Iro",
+   "state": "Moyen-Chari",
+   "sentence": "Moyen-Chari : les autorités du département du Lac-Iro enquêtent sur l’exploitation d’un gisement de gravier à Kohé - Tchadinfos Une mission administrative conduite par le préfet du département du Lac-Iro, Mahamat Waziri, s’est rendue le mardi 9 juin 2026 dans le village",
+   "page": "t65/r2/pages/6ca3cd5bd4f4a8a9.txt",
+   "point": [
+    9.6034,
+    19.1984,
+    "district",
+    "Lac Iro"
+   ]
+  },
+  "chile:CHL-007": {
+   "place": "El Portal de Botrolhue",
+   "sentence": "Se trata del Comité de Adelanto El Portal de Botrolhue, que agrupa a 44 familias, y la comunidad mapuche Venancio Huenulao Epu, a la que pertenecen 20.",
+   "page": "t65/r2/pages/e25bb051c213b1af.txt"
+  },
+  "chile:CHL-083": {
+   "place": "El Palomar",
+   "district": "Copiapó",
+   "state": "Atacama",
+   "sentence": "equipo de asesores territoriales del servicio, realizaron una visita en terreno al Fundo Santa Teresa del sector de El Palomar en la ciudad, reuniéndose con los vecinos, quienes informaron, los problemas existentes, entre los que se encuentran la extracción ilegal de áridos, la",
+   "page": "t65/r2/pages/ee436e32cb5b8e86.txt",
+   "point": [
+    -27.317,
+    -69.8219,
+    "sub-district",
+    "Copiapó"
+   ]
+  },
+  "chile:CHL-084": {
+   "place": "Rinconada Rural",
+   "district": "Maipú",
+   "sentence": "condena por extracción ilegal de áridos: hijo de empresario es detenido por negarse a fiscalización en sector de Rinconada Rural Diario La Batalla de Maipú ® Noticias de Maipú y actualidad comunal Maipú, Santiago de Chile · 23 de diciembre de 2026 · 3:40 am ☁️ —° ⌄ Pronóstico de",
+   "page": "t65/r2/pages/360fad8ef3986898.txt",
+   "point": [
+    -33.507,
+    -70.8097,
+    "sub-district",
+    "Maipú"
+   ]
+  },
+  "chile:CHL-085": {
+   "place": "Rinconada de Maipú",
+   "district": "Maipú",
+   "sentence": "Rinconada de Maipú: En zona aledaña a Población Joaquín Olivares cierran faena ilegal de extracción de áridos.",
+   "page": "t65/r2/pages/8c9b87b57f31b34d.txt",
+   "point": [
+    -33.507,
+    -70.8097,
+    "sub-district",
+    "Maipú"
+   ]
+  },
+  "chile:CHL-093": {
+   "place": "Hualpén",
+   "state": "Biobío",
+   "sentence": "07:41 Se mantienen irregularidades por extracción de áridos en la ribera del río Bío Bío en Hualpén Manuel Cabrera Ruiz Periodista.",
+   "page": "t65/r2/pages/a854bc573732db2a.txt",
+   "point": [
+    -36.789,
+    -73.141,
+    "sub-district",
+    "Hualpén"
+   ]
+  },
+  "chile:CHL-096": {
+   "place": "Aucó stream",
+   "district": "Illapel",
+   "state": "Coquimbo",
+   "sentence": "Respecto al resultado de la visita inspectiva realizada atres puntos del estero Aucó, se constató la existencia de diversas extraccionesde aguas y áridos que deben ser contrastadas con la información con la quecuenta este Servicio, y una",
+   "page": "t65/r2/pages/3cea59d6ad190d63.txt",
+   "point": [
+    -31.5493,
+    -70.9704,
+    "sub-district",
+    "Illapel"
+   ]
+  },
+  "chile:CHL-107": {
+   "place": "San Fernando",
+   "state": "O'Higgins",
+   "sentence": "El alcalde de San Fernando, Pablo Silva Pérez, encabezó el pasado viernes un operativo de fiscalización a las empresas dedicadas a la extracción de áridos en la ribera del río Tinguiririca,",
+   "page": "t65/r2/pages/dc9c9f8b4c2f4598.txt",
+   "point": [
+    -34.7436,
+    -70.603,
+    "sub-district",
+    "San Fernando"
+   ]
+  },
+  "chile:CHL-111": {
+   "place": "El Roble bridge",
+   "sentence": "En el puente El Roble de la ruta N-48 , que une a las comunas Bulnes y Quillón, se realizó este sábado una protesta pacífica convocada por agrupaciones ambientalistas y comunidad en general para manifestar el rechazo a la extracción de áridos en el río Itata.",
+   "page": "t65/r2/pages/645012c53ac21e5a.txt",
+   "point": [
+    -36.8186,
+    -72.5019,
+    "sub-district",
+    "Quillón"
+   ]
+  },
+  "chile:CHL-113": {
+   "place": "Santa Juana",
+   "district": "San Ignacio",
+   "sentence": "Updated: 09:31 AM Cedida Los regantes del río Diguillín alertaron sobre severos perjuicios en el cauce natural y en las bocatomas debido la autorización de faenas de extracción de áridos en el sector Santa Juana, aguas arriba del Puente Urrutia, comuna de San Ignacio, cuyo límite con El Carmen es el eje del río.",
+   "page": "t65/r2/pages/8b4fe91daa36c011.txt",
+   "point": [
+    -36.8224,
+    -72.0295,
+    "sub-district",
+    "San Ignacio"
+   ]
+  },
+  "chile:CHL-117": {
+   "place": "Santa Juana and El Calvario",
+   "district": "San Ignacio",
+   "sentence": "19, 2025 10:20 AM Más de una treintena de vecinos de la comuna de San Ignacio, en los sectores de Santa Juana y El Calvario, denuncian la extracción ilegal de áridos desde el río Diguillín en la ribera norte, justo en el límite con El Carmen, lo que ha generado preocupación",
+   "page": "t65/r2/pages/a15765e50cdc84fc.txt",
+   "point": [
+    -36.8224,
+    -72.0295,
+    "sub-district",
+    "San Ignacio"
+   ]
+  },
+  "china:CHN-1049": {
+   "place": "Changsha",
+   "sentence": "”针对近期有群众反映长沙库区有吸砂船深夜非法吸砂的情况，昨日，市水政监察支队和市海事局开展联合执法，对湘江长沙库区水域(含湘江支流捞刀河、浏阳河等)的部分非法改装吸砂船进行了依法扣留。",
+   "page": "t65/r2/pages/e32f90fda27b8586.txt"
+  },
+  "china:CHN-1057": {
+   "place": "Qishan reservoir",
+   "district": "Taishan",
+   "state": "Guangdong",
+   "sentence": "岐山水库是台山市第四大水库，以灌溉为主，并实现防洪、发电和养鱼等综合利用，捍卫着下游三镇7万人口财产安全；2008年底大坝加固完工后，水库为清淤将采砂权外包，因水位、水质变化引来多方利益博弈，养鱼者被迫撤离，下游养殖场损失惨重，部分村庄农户也出现灌溉不足，生活用水困难的窘局……面对质疑，台山市水务局表示，清淤利大于弊，采砂经合法审批，年底采砂合同结束前将进行验收。",
+   "page": "t65/r2/pages/c86e20b7d9e79e04.txt",
+   "point": [
+    22.0733,
+    112.7242,
+    "sub-district",
+    "Taishan City"
+   ]
+  },
+  "china:CHN-1156": {
+   "place": "Zhouzhi",
+   "sentence": "记者 王健 摄 【点击查看其它图片】 渭河禁采令已下达一个多月，但河道周至段仍有30多条采砂船，挖掘机大肆挖砂的轰鸣声不绝于耳。",
+   "page": "t65/r2/pages/53258d955cefd445.txt",
+   "point": [
+    33.9509,
+    108.1079,
+    "sub-district",
+    "Zhouzhi County"
+   ]
+  },
+  "china:CHN-1212": {
+   "place": "Dongshan",
+   "state": "Fujian",
+   "sentence": "据调查，近三十年来东山海岸线后退了许多，个别地段后退了百余米，靠近苏峰山一带的沙滩现已没沙了，露出了黑色的泥土层，还出现了几段堤岸坍塌，由岸线蚀退造成的陆地消失，已超过一平方公里。",
+   "page": "t65/r2/pages/8ec22ce7578b7d95.txt"
+  },
+  "china:CHN-1236": {
+   "place": "Minzhong",
+   "district": "Zhongshan",
+   "state": "Guangdong",
+   "sentence": "“我们经调查发现，案发地洪奇沥水道民众沙仔段属于海域，涉案沙洲系该水道上一段自然形成的长条形沙洲，属于湿地，在调蓄洪水、涵养水源、降解污染物以及维护生态系统平衡等方面具有重要作用。",
+   "page": "t65/r2/pages/62df2c0f79871890.txt"
+  },
+  "china:CHN-126": {
+   "place": "Taiping",
+   "district": "Yanping",
+   "sentence": "经审查，2016年5月开始，林某某、张某甲、张某乙等人在没有取得《河道采砂许可证》的情况下，先后以每月人民币7000元至8000元不等的高额固定工资雇佣董某某、冯某某、潘某某、卞某某等人驾驶、操作“鑫顺668号”吸砂船进入闽江流域古田县黄田镇水域、水口镇水域、南平市延平区樟湖镇水域、太平镇水域等河道管理范围内进行非法采砂，并由吴某某等人驾驶船只帮助运输及销售开采的河砂。",
+   "page": "t65/r2/pages/56bb5d23cec31396.txt",
+   "point": [
+    26.585,
+    118.2433,
+    "sub-district",
+    "Yanping District"
+   ]
+  },
+  "china:CHN-220": {
+   "place": "Weizhou Island",
+   "district": "Beihai",
+   "state": "Guangxi",
+   "sentence": "目击 全岛十几处海滩布满坑洞 11月23日上午，记者来到涠洲岛公山、后背塘和石螺口的海滩边，看到沙滩上到处是不法分子盗砂后留下的坑洼，有的防护林因底部被掏空而倒伏。",
+   "page": "t65/r2/pages/eff5eb97b34ff039.txt"
+  },
+  "china:CHN-276": {
+   "place": "Laojiang village",
+   "district": "Leshan",
+   "state": "Sichuan",
+   "sentence": "钟欣 摄 中新网 成都6月11日电 (记者 刘忠俊)记者11日下午从四川乐山市高新区管委会和乐山市中区政府新闻办获悉，乐山市市中区水务局河道管理执法人员在协助高新区农村工作局在岷江老江坝河道依法查获非法抽砂船时，其中一只非法抽砂船撞上桥墩后发生倾翻，导致39岁的执法人员徐克强落水后失踪。",
+   "page": "t65/r2/pages/71cd708b957a3cfe.txt"
+  },
+  "china:CHN-284": {
+   "place": "Huidong",
+   "district": "Huizhou",
+   "state": "Guangdong",
+   "sentence": "为此，惠东成立打击河道非法采砂工作领导小组，近3个月来开展了30多次联合执法，共查扣非法装载河砂车辆40多辆、非法抽砂机3台，取缔3个非法盗采河砂点。",
+   "page": "t65/r2/pages/1f2405af880faac1.txt",
+   "point": [
+    23.0452,
+    114.9406,
+    "sub-district",
+    "Huidong County"
+   ]
+  },
+  "china:CHN-312": {
+   "place": "Xiangzhou",
+   "district": "Laibin",
+   "state": "Guangxi",
+   "sentence": "鏂伴椈 鍥剧墖 瑙嗛 字号： 小 中 大 正文 评论 广西河沙价格疑遭官员操纵 工商局：情况需调查 2013年07月31日 15:00 来源：广西新闻网 参与互动( 0 ) 行政力量操纵象州河沙价格？",
+   "page": "t65/r2/pages/9c8a2b50e787b0b7.txt",
+   "point": [
+    24.0184,
+    109.7576,
+    "sub-district",
+    "Xiangzhou County"
+   ]
+  },
+  "china:CHN-316": {
+   "place": "Laobao",
+   "district": "Sanjiang",
+   "sentence": "10月15日，为严厉打击柳州三江辖区内砂石采/运船舶违法违章营运行为，柳州海事局拉开了为期一个月的柳江河道采砂专项整治行动， 丁张平 摄 中新网 柳州10月15日电 (周潇男 丁张平 赵大超)广西柳州海事局三江海事处15日在柳州三江老堡水域设卡，当日截获9条非法采砂船只，拉开了对三江水域集中整治非法采沙行动的序幕。",
+   "page": "t65/r2/pages/17a3167d4c72080e.txt",
+   "point": [
+    25.7443,
+    109.4977,
+    "sub-district",
+    "Sanjiang Dong Autonomous County"
+   ]
+  },
+  "china:CHN-346": {
+   "place": "Hannan",
+   "district": "Wuhan",
+   "state": "Hubei",
+   "sentence": "今年3月初，武汉市公安局水上分局接到群众举报称，长江武汉段汉南水域有不法人员组织船队非法采砂。",
+   "page": "t65/r2/pages/6fa61cdaddb1bed2.txt",
+   "point": [
+    30.288,
+    114.0336,
+    "sub-district",
+    "Hannan District"
+   ]
+  },
+  "china:CHN-390": {
+   "place": "Hengyuan",
+   "district": "Jinxi",
+   "state": "Jiangxi",
+   "sentence": "江西金溪县：假期执法“不打烊” 非法采砂“无处藏” 发表时间：2023-10-08 分享到： 复制链接成功 □ 特约记者 严文辉 10月3日 9时左右 ，江西省 抚州市 金溪县水政监察大队值班人员接到群众举报，称有挖掘机在石门乡横源村汤家水横源港进行非法采砂 。",
+   "page": "t65/r2/pages/4e560eeee10a45a4.txt",
+   "point": [
+    27.9303,
+    116.7465,
+    "sub-district",
+    "Jinxi County"
+   ]
+  },
+  "china:CHN-407": {
+   "place": "Tongzhou",
+   "district": "Beijing",
+   "sentence": "评论 北京潮白河偷采砂半小时100方 老板被追究刑责 2014年04月23日 16:18 来源：法制晚报 参与互动( 0 ) 因身体原因取保候审的60岁的砂石厂老板受审认罪 摄/法制晚报记者洪雪 看到检查严，[…]晚上偷偷在通州潮白河采砂，30分钟就能采砂100立方米。",
+   "page": "t65/r2/pages/defea86c63363876.txt",
+   "point": [
+    39.8027,
+    116.7304,
+    "sub-district",
+    "Tongzhou District"
+   ]
+  },
+  "china:CHN-499": {
+   "place": "Guanzhou",
+   "district": "Zhijiang",
+   "sentence": "民警调查发现，该船2017年以来多次在长江枝江段关洲水域参与非法盗采江砂，所采江砂都运往了宜昌市某砂石有限公司码头，而在向该公司运输江砂的众多船舶中，名为“格林XX”的自卸式运输船是该码头股东之一黄某自有船舶。",
+   "page": "t65/r2/pages/ae699ce9844a2306.txt",
+   "point": [
+    30.4503,
+    111.7188,
+    "sub-district",
+    "Zhijiang City"
+   ]
+  },
+  "china:CHN-503": {
+   "place": "Dongyuan",
+   "district": "Heyuan",
+   "sentence": "河源海事局联合东源县水务局、东源县公安局、东源县柳城镇政府等职能部门对柳城砂石船停放点进行排查，并对无证砂船、采砂浮排装置进行查处，共查封无证砂船5艘、拆除无证砂船动力装置1艘、拆除采砂浮排装置的采砂装置2个。",
+   "page": "t65/r2/pages/1581e86227e2fd2f.txt",
+   "point": [
+    23.9299,
+    114.8122,
+    "sub-district",
+    "Dongyuan County"
+   ]
+  },
+  "china:CHN-536": {
+   "place": "Linwang",
+   "district": "Huoqiu",
+   "state": "Anhui",
+   "sentence": "小 中 大 正文 评论 村民采砂遭遇强行收费 收费已停止“卡点”还在 2013年07月08日 09:35 来源：中安在线 参与互动( 0 ) 一艘满载着河砂的船向下游开去 “三河尖，南小店，鸡叫狗咬听三县，”淮河支流史泉河临王段，河南省固始县、我省的霍邱县、阜南县在这里交界。",
+   "page": "t65/r2/pages/30b9eb6558e63c0a.txt",
+   "point": [
+    32.2647,
+    116.1864,
+    "sub-district",
+    "Huoqiu County"
+   ]
+  },
+  "china:CHN-546": {
+   "place": "Geqi",
+   "district": "Fuzhou",
+   "sentence": "记者与执法人员分批乘坐平底小船，穿过葛岐排涝站狭窄的空间进入港汊后，执法人员四处巡查，先后发现4艘非法采砂船躲藏在港汊内。",
+   "page": "t65/r2/pages/98c961b300db5bcf.txt"
+  },
+  "china:CHN-589": {
+   "place": "Miyun",
+   "district": "Beijing",
+   "sentence": "中国交通通信信息中心高级工程师、长期从事北京水资源考察的张峻峰表示，潮河是密云水库的重要水源地，其北京流域内明令禁止挖砂取石。",
+   "page": "t65/r2/pages/bb3cee02e43c6351.txt",
+   "point": [
+    40.5254,
+    116.9883,
+    "sub-district",
+    "Miyun District"
+   ]
+  },
+  "china:CHN-626": {
+   "place": "Xingtai Economic Development Zone",
+   "district": "Xingtai",
+   "state": "Hebei",
+   "sentence": "“亮剑”非法采砂 守护河道安宁_澎湃号·政务_澎湃新闻-The Paper 下载客户端 登录 无障碍 +1 “亮剑”非法采砂 守护河道安宁 2023-05-25 09:38 来源： 澎湃新闻·澎湃号·政务 字号 在邢台经济开发区沙河城南，有一条流淌了千年的大沙河，因河中多沙而得名，是重要的行洪河道之一。",
+   "page": "t65/r2/pages/dc518811fbb1681c.txt",
+   "point": [
+    37.1455,
+    114.153,
+    "sub-district",
+    "Xingtai County"
+   ]
+  },
+  "china:CHN-820": {
+   "place": "Fangshan",
+   "district": "Beijing",
+   "sentence": "■举报 白天黑夜接连盗采 近日，市民李女士反映称，房山区大石窝镇拒马河桥附近的河道中出现盗采砂石现象。",
+   "page": "t65/r2/pages/96e7da011f97fa9f.txt",
+   "point": [
+    39.7177,
+    115.8471,
+    "sub-district",
+    "Fangshan District"
+   ]
+  },
+  "china:CHN-831": {
+   "place": "Tiebanzhou",
+   "district": "Wuhan",
+   "state": "Hubei",
+   "sentence": "4月8日凌晨4时许，这只行踪诡秘的吸砂船在长江金口段铁板洲水域，被武汉水务执法人员擒获。",
+   "page": "t65/r2/pages/a517def9611c32ae.txt",
+   "point": [
+    30.2485,
+    114.3548,
+    "sub-district",
+    "Jiangxia District"
+   ]
+  },
+  "china:CHN-861": {
+   "place": "Guanyin",
+   "district": "Yunxi",
+   "state": "Hubei",
+   "sentence": "打好整治非法采砂攻坚战 两年前，郧西县观音镇某段江面上，采砂船、制砂船、运输船等船只云集，私挖滥采河砂现象时有发生，由此产生的废弃石头堆积成山，破坏了鱼类等水生生物赖以生存的自然环境，导致汉江河槽下切、岸滩崩塌、河道变窄，影响航行安全。",
+   "page": "t65/r2/pages/c0cbd5d862b12b6a.txt",
+   "point": [
+    33.0443,
+    110.1345,
+    "sub-district",
+    "Yunxi"
+   ]
+  },
+  "china:CHN-862": {
+   "place": "Jian'ge",
+   "state": "Sichuan",
+   "sentence": "广元市剑阁县鹤龄镇贾家咀，嘉陵江畔的采砂、运砂船 豪掷上亿元 竞拍取得河道采砂权 四川彦源商贸有限公司（下称彦源公司）位于剑阁县鹤龄镇贾家咀，紧靠过境的嘉陵江，距离剑阁县城2个小时、苍溪县城1个小时车程。",
+   "page": "t65/r2/pages/4653fc37ee6cb461.txt",
+   "point": [
+    31.9174,
+    105.4938,
+    "sub-district",
+    "Jiange County"
+   ]
+  },
+  "china:CHN-962": {
+   "place": "Jiacang No. 4 village",
+   "district": "Rizhao",
+   "sentence": "以虾池清淤为名，疯狂盗砂卖砂 2018年1月24日，日照市经济技术开发区党工委在对夹仓四村进行巡察时，收到有关该村党支部原委员尹衍军非法盗砂问题的举报信。",
+   "page": "t65/r2/pages/c79967fc7da1c463.txt"
+  },
+  "china:CHN-974": {
+   "place": "Guanzhou waters",
+   "district": "Anqing",
+   "sentence": "陈新德 摄 从2017年上半年开始，位于长江安徽安庆段官洲水域的江面上出现了一座“不夜城”，这里每到凌晨时分就灯火通明、机器轰鸣，集中于此往来作业的船舶不下20多艘，一片“繁荣”的景象。",
+   "page": "t65/r2/pages/47cffb9c74536ef0.txt"
+  },
+  "colombia:COL-017": {
+   "place": "Barragán",
+   "district": "Caicedonia",
+   "sentence": "ponga cuidado, dijo uno de los areneros.Miguel Alejandro Arismendi el presidente del sindicato de areneros de Barragán, informó que ellos tienen desde el 2001 una licencia hasta por 30 años, para extracción de material de arrastre en el río Barragán, en una extensión de",
+   "page": "t65/r2/pages/8190dee25966e336.txt",
+   "point": [
+    4.3089,
+    -75.8367,
+    "district",
+    "Caicedonia"
+   ]
+  },
+  "colombia:COL-043": {
+   "place": "Mompox",
+   "state": "Bolívar",
+   "sentence": "Así que es ese el ambiente en donde laboran unos doce trabajadores, a quienes llaman “areneros” y quienes hacen parte de un grupo de, más o menos, 120 hombres que extraen arena del lecho del río y que se localizan en dos puntos de Mompox: El Bosque-Santa Bárbara y el sector La Y.",
+   "page": "t65/r2/pages/503cbe534120e7bd.txt",
+   "point": [
+    9.1426,
+    -74.5451,
+    "district",
+    "Mompós"
+   ]
+  },
+  "comoros:COM-004": {
+   "place": "Pomoni",
+   "sentence": "de la population pour les constructions individuelles.\" Cette prospection a été faite dans la région de Pomoni. La production d'agrégats servant pour la construction est un vrai défi pour l'île d'Anjouan qui fait face à une forte érosion des sols.",
+   "page": "t65/r2/pages/25dd685f902e29fe.txt"
+  },
+  "costa-rica:CRI-029": {
+   "place": "Carrillo",
+   "state": "Guanacaste",
+   "sentence": "Concejo de Carrillo ratifica acuerdo que frena concesiones de extracción de arena en el Tempisque",
+   "page": "t65/r2/pages/6c35237ce530da34.txt",
+   "point": [
+    10.4611,
+    -85.6032,
+    "district",
+    "Carrillo"
+   ]
+  },
+  "costa-rica:CRI-031": {
+   "place": "Cóbano",
+   "state": "Puntarenas",
+   "sentence": "de Datos para Todos Opinión Search Portada » Costa Rica » Minería de amenaza agua y ecosistema del Río Ario en Cóbano, denuncia ACOT Últimas noticias Edicto Minería de amenaza agua y ecosistema del Río Ario en Cóbano, denuncia ACOT Redacción enero 10, 2024 12:16 pm Puntarenas,",
+   "page": "t65/r2/pages/85d108fea8d6d4ce.txt",
+   "point": [
+    9.695,
+    -85.1247,
+    "sub-district",
+    "Cobano"
+   ]
+  },
+  "costa-rica:CRI-034": {
+   "place": "Sarapiquí",
+   "state": "Heredia",
+   "sentence": "En el 2017 se publicó, en el diario oficial La Gaceta , el acuerdo en firme y por unanimidad del Concejo Municipal de Sarapiquí, se declaró una moratoria indefinida para la instalación de tajos, quebradoras y extracción de material minero en la cuenca del río.",
+   "page": "t65/r2/pages/c79edb3cdec2839c.txt",
+   "point": [
+    10.499,
+    -83.9946,
+    "district",
+    "Sarapiqui"
+   ]
+  },
+  "croatia:HRV-030": {
+   "place": "Petrijevci",
+   "sentence": "Riječ je o području uzvodno od Osijeka kod Petrijevaca u blizini novog mosta autoceste Osijek – Beli Manastir.",
+   "page": "t65/r2/pages/c34b2aa49afa7a38.txt",
+   "point": [
+    45.6072,
+    18.5321,
+    "district",
+    "Općina Petrijevci"
+   ]
+  },
+  "dominican-republic:DOM-029": {
+   "place": "Dunas de Baní",
+   "district": "Baní",
+   "sentence": "Le invitamos a leer: Medio Ambiente interviene extracción ilegal de materiales en Muchas Aguas, San Cristóbal Sobre Las Dunas de Baní: Decomisamos la arena extraída y detuvimos siete camiones por diferentes infracciones a la Ley 64-00 y a la disposición del Intrant que prohíbe la circulación de camiones los días feriados.",
+   "page": "t65/r2/pages/0a7e3d7d591eb8cd.txt",
+   "point": [
+    18.3369,
+    -70.3705,
+    "district",
+    "Baní"
+   ]
+  },
+  "dominican-republic:DOM-030": {
+   "place": "Las Calderas dunes",
+   "district": "Baní",
+   "state": "Peravia",
+   "sentence": "Medio Ambiente se querella contra propietario de ferretería que comercializaba arena de Las Dunas de Las Calderas (Baní) y cierra centro de acopio",
+   "page": "t65/r2/pages/2b4b2ce8472f9dba.txt",
+   "point": [
+    18.3369,
+    -70.3705,
+    "district",
+    "Baní"
+   ]
+  },
+  "dominican-republic:DOM-049": {
+   "place": "Bonao",
+   "sentence": "es_ES article Denuncian presunta extracción indiscriminada de materiales en el río Yuna, Bonao Comunidades de Bonao denuncian extracción ilegal de arena en el río Yuna y advierten grave daño ambiental y riesgo de inundaciones.",
+   "page": "t65/r2/pages/6fd7acd48bf27fe1.txt",
+   "point": [
+    18.9351,
+    -70.4519,
+    "district",
+    "Bonao"
+   ]
+  },
+  "dr-congo:COD-006": {
+   "place": "Idjwi",
+   "sentence": "Sud-Kivu : suspension de la commercialisation du sable du territoire d’Idjwi",
+   "page": "t65/r2/pages/5ea6f4911e86b379.txt",
+   "point": [
+    -2.0092,
+    29.0927,
+    "district",
+    "Idjwi"
+   ]
+  },
+  "dr-congo:COD-007": {
+   "place": "Idjwi",
+   "sentence": "Sud-Kivu : levée de la décision sur la suspension de l’exploitation du sable à Idjwi",
+   "page": "t65/r2/pages/5197e0736d025916.txt",
+   "point": [
+    -2.0092,
+    29.0927,
+    "district",
+    "Idjwi"
+   ]
+  },
+  "dr-congo:COD-029": {
+   "place": "Kasumbalesa",
+   "sentence": "Un mort dans un éboulement du sable blanc à Kasumbalesa - ACP",
+   "page": "t65/r2/pages/dbb72c5dfc8f8c0f.txt"
+  },
+  "dr-congo:COD-039": {
+   "place": "Kasindi-Lubiriha",
+   "district": "Beni",
+   "sentence": "Par ailleurs, l’extraction du sable dans la rivière Lubiriha demeure une source d’emploi pour de nombreux jeunes de Kasindi-Lubiriha.",
+   "page": "t65/r2/pages/5706548036ac9a23.txt"
+  },
+  "ecuador:ECU-023": {
+   "place": "Echeandía",
+   "state": "Bolívar",
+   "sentence": "Organización Territorial, Autonomía y Descentralización, el Gobierno Autónomo Descentralizado Municipal del cantón Echeandía, con la finalidad de regular, autorizar y controlar la explotación de áridos y pétreos en el cantón Echeandía, ve la necesidad de realizar la reforma",
+   "page": "t65/r2/pages/c5fefbb9d54d27db.txt",
+   "point": [
+    -1.4555,
+    -79.2627,
+    "district",
+    "Echeandia"
+   ]
+  },
+  "ecuador:ECU-024": {
+   "place": "Paute",
+   "sentence": "En Paute inquietan las regalías por la extracción de áridos y pétreos - Diario El Mercurio Noticias de última hora: Muere el icónico actor Clint Eastwood a los",
+   "page": "t65/r2/pages/8ec7e4b192fc22c8.txt",
+   "point": [
+    -2.7534,
+    -78.7418,
+    "district",
+    "Paute"
+   ]
+  },
+  "ecuador:ECU-026": {
+   "place": "Rircay irrigation canal",
+   "district": "Santa Isabel",
+   "state": "Azuay",
+   "sentence": "Acciones para proteger el canal de riego Rircay - Diario El Mercurio Noticias de última hora: Muere el icónico actor Clint Eastwood a los 96 años Ecuador habilita la renovación de la licencia de conducir",
+   "page": "t65/r2/pages/f9ee83a831824c29.txt",
+   "point": [
+    -3.2023,
+    -79.3635,
+    "district",
+    "Santa Isabel"
+   ]
+  },
+  "ecuador:ECU-028": {
+   "place": "Daule",
+   "sentence": "DAULE CAPÍTULO I ÁREAS EXTRACTIVAS, DE AMORTIGUAMIENTO Y DE EQUIPAMIENTO URBANO Artículo 1.- Áreas Extractivas del cantón Daule.- Créase cinco áreas para la extracción de materiales áridos y pétreos a cielo abierto, ubicadas en las parroquias La Aurora y Los Lojas, para la industria",
+   "page": "t65/r2/pages/d9457e99ee1ff9da.txt",
+   "point": [
+    -1.9008,
+    -79.9432,
+    "district",
+    "Daule"
+   ]
+  },
+  "ecuador:ECU-029": {
+   "place": "Ambato",
+   "state": "Tungurahua",
+   "sentence": "Ordenanza que la Comisión trató con responsabilidad asumiendo este tema. Señaló que en Ambato y la provincia hay la pequeña minería básicamente en lo lechos de los r í os y de las quebradas.",
+   "page": "t65/r2/pages/af490430bff79cdd.txt",
+   "point": [
+    -1.2784,
+    -78.7497,
+    "district",
+    "Ambato"
+   ]
+  },
+  "ecuador:ECU-030": {
+   "place": "Sígsig",
+   "sentence": "Ciudadana encargada de “Vigilar el control que ha realizado el Gobierno Autónomo Descentralizado (GAD) municipal de Sígsig a las concesiones mineras de áridos y pétreos, ubicados en el margen del río Santa Bárbara con jurisdicción en el cantón Sígsig”.",
+   "page": "t65/r2/pages/a068249059a92652.txt",
+   "point": [
+    -3.1298,
+    -78.8539,
+    "district",
+    "Sigsig"
+   ]
+  },
+  "ecuador:ECU-032": {
+   "place": "San José beach",
+   "district": "Montecristi",
+   "state": "Manabí",
+   "sentence": "Extracción de arena sin aparente control de playa San José genera críticas de ciudadanos en Manabí",
+   "page": "t65/r2/pages/63aeed19c7973fdc.txt",
+   "point": [
+    -1.1269,
+    -80.6964,
+    "district",
+    "Montecristi"
+   ]
+  },
+  "egypt:EGY-004": {
+   "place": "Lake Burullus",
+   "state": "Kafr el-Sheikh",
+   "sentence": "قوات أمن كفر الشيخ تلاحق سارقى رمال بحيرة البرلس - اليوم السابع",
+   "page": "t65/r2/pages/648cec962b4080e0.txt"
+  },
+  "el-salvador:SLV-003": {
+   "place": "San Rafael el Pedregal",
+   "district": "Rosario de La Paz",
+   "state": "La Paz",
+   "sentence": "La comunidad San Rafael el Pedregal, municipio de Rosario de La Paz, departamento de La Paz, es una de las comunidades que alberga a unas 25 familias, y se encuentra a un costado del río Jiboa, uno de los caudales más ricos en minerales pétreos que son explotados por empresas que fabrican materiales de construcción.",
+   "page": "t65/r2/pages/ff278ac24bd3e011.txt",
+   "point": [
+    13.4907,
+    -89.0146,
+    "district",
+    "El Rosario"
+   ]
+  },
+  "estonia:EST-001": {
+   "place": "Prangli",
+   "district": "Viimsi",
+   "sentence": "Pranglilased muretsevad süvendustööde pärast Küllike Rooväli 5.",
+   "page": "t65/r2/pages/8d17b94548433bae.txt",
+   "point": [
+    59.5177,
+    24.8634,
+    "district",
+    "Viimsi"
+   ]
+  },
+  "estonia:EST-002": {
+   "place": "Kloogaranna",
+   "sentence": "Kloogaranna liivaga täidetakse krunte Küllike Rooväli 7.",
+   "page": "t65/r2/pages/853ec1956c8b8946.txt"
+  },
+  "france:FRA-138": {
+   "place": "Saint-Joseph",
+   "state": "La Réunion",
+   "sentence": "Saint-Joseph : l'Autorité environnementale approuve l'exploitation du lit de la rivière des remparts annonces légales Annonces légales Avis & marchés publics",
+   "page": "t65/r2/pages/21df7b07df8bef03.txt"
+  },
+  "france:FRA-187": {
+   "place": "La Possession",
+   "state": "La Réunion",
+   "sentence": "Accueil A la une L'opération \"coup de poing\" de Vanessa Miranville contre les carrières sauvages La Possession - Ravine des Lataniers et Sainte-Thérèse L'opération \"coup de poing\" de Vanessa Miranville contre les carrières sauvages Publié le 12 novembre",
+   "page": "t65/r2/pages/34cf614960ae8b6f.txt"
+  },
+  "gabon:GAB-011": {
+   "place": "Kougouleu",
+   "sentence": "La rivière Kougouleu, qui a donné son nom au village et qui constitue depuis des générations une source essentielle de vie pour les populations, serait désormais quasiment à sec et son eau aurait considérablement changé d’aspect, à cause, pointe-ton, de l’exploitation du sable par un operateur économique.",
+   "page": "t65/r2/pages/84b19bd81b73a760.txt"
+  },
+  "gambia:GMB-002": {
+   "place": "Faraba Banta",
+   "sentence": "forces.” Members of Gambia’s Police Intervention Unit (PIU), a police paramilitary force, clashed with residents of Faraba Banta, 50 kilometers south of the capital, Banjul, after local residents blocked mining-related traffic.",
+   "page": "t65/r2/pages/396ba05b71dd3114.txt"
+  },
+  "germany:DEU-008": {
+   "place": "Mühldorf am Inn",
+   "sentence": "Landratsamt Mühldorf genehmigt Kiesabbau im Grundwasser: Das sind die Gründe",
+   "page": "t65/r2/pages/10abc632e0600119.txt",
+   "point": [
+    48.2393,
+    12.3818,
+    "sub-district",
+    "Mühldorf a. Inn"
+   ]
+  },
+  "germany:DEU-009": {
+   "place": "Wesel",
+   "sentence": "Kläger sind der Kreis Wesel mit den Städten Kamp-Lintfort, Rheinberg, Neukirchen-Vluyn, Alpen, Hünxe und Hamminkeln.",
+   "page": "t65/r2/pages/c9af142407d19cb8.txt",
+   "point": [
+    51.627,
+    6.6184,
+    "sub-district",
+    "Wesel"
+   ]
+  },
+  "germany:DEU-021": {
+   "place": "Forggensee",
+   "district": "Ostallgäu",
+   "sentence": "Besonders gravierend wirkt sich die erste Staustufe, der Forggensee, auf die Geschiebedurchlässigkeit aus.",
+   "page": "t65/r2/pages/dd81acee6399efbb.txt",
+   "point": [
+    47.7731,
+    10.639,
+    "sub-district",
+    "Ostallgäu"
+   ]
+  },
+  "germany:DEU-026": {
+   "place": "Glowe",
+   "state": "Mecklenburg-Vorpommern",
+   "sentence": "Das Schiff transportiert den Sand bis in die Tromper Wiek vor Glowe.",
+   "page": "t65/r2/pages/2b5f5f8edc517a69.txt"
+  },
+  "ghana:GHA-015": {
+   "place": "Agbazu",
+   "district": "Amasaman",
+   "state": "Greater Accra",
+   "sentence": "19, GNA – Sixteen drivers who allegedly undertook sand winning operations at Agbazu, near Amasaman without license, have been remanded by an Accra Circuit Court.",
+   "page": "t65/r2/pages/89b0cac12cc744a5.txt",
+   "point": [
+    5.713,
+    -0.3683,
+    "district",
+    "Ga West Municipal"
+   ]
+  },
+  "ghana:GHA-029": {
+   "place": "Samsam",
+   "sentence": "26, GNA – Residents of Samsam Odumase and other six surrounding communities in the Ga West Municipality are living in fear due to sand winning activities of gun-wielding land guards.",
+   "page": "t65/r2/pages/296be7264fe456c5.txt"
+  },
+  "ghana:GHA-037": {
+   "place": "Gonsie",
+   "state": "Greater Accra",
+   "sentence": "Greater Accra: 5 arrested for engaging in illegal sand winning at Gonsie",
+   "page": "t65/r2/pages/da7a46df31788d71.txt"
+  },
+  "ghana:GHA-042": {
+   "place": "Tefle",
+   "district": "South Tongu",
+   "state": "Volta",
+   "sentence": "21, GNA – Some residents of Tefle-Motoway a community near Sogakope in the South Tongu district of the Volta region, have appealed to the Assembly to intervene to stop sand mining along the Volta River at Tefle.",
+   "page": "t65/r2/pages/abc970bf7c313f3f.txt",
+   "point": [
+    5.9714,
+    0.6569,
+    "district",
+    "South Tongu"
+   ]
+  },
+  "ghana:GHA-127": {
+   "place": "Awutu Loye",
+   "district": "Awutu Senya West",
+   "state": "Central",
+   "sentence": "Share Share Share A 29-year-old man was shot dead, and one other wounded, after an attack by assailants at Awutu Loye in the Awutu Senya West Municipality of the Central Region.",
+   "page": "t65/r2/pages/0f1a58f9c55a4f29.txt",
+   "point": [
+    5.6339,
+    -0.5332,
+    "district",
+    "Awutu Senya"
+   ]
+  },
+  "ghana:GHA-148": {
+   "place": "Weija Dam",
+   "district": "Weija-Gbawe",
+   "state": "Greater Accra",
+   "sentence": "News Encroachment at Weija Dam buffer zone: Sanitation Minister halts sand winners February 22, 2022 2 minutes read Inset; Ms Cecilia Dapaah (right) talking to the Excavator operator",
+   "page": "t65/r2/pages/eb175e94f3270b99.txt",
+   "point": [
+    5.5495,
+    -0.3513,
+    "district",
+    "Weija Gbawe Municipal"
+   ]
+  },
+  "ghana:GHA-169": {
+   "place": "Cape Coast beach",
+   "district": "Cape Coast",
+   "state": "Central",
+   "sentence": "Some facilities that have been closed down due to the heavy tidal waves included Philip Quarcoo Boys School for the past one year and the Old Cape Coast High Court for almost 20 years, while the District Hospital, Bakano Police Station, Castle Beach Resort and Cape Coast Castle along the coastline are under serious threat.",
+   "page": "t65/r2/pages/05500ee765fed678.txt",
+   "point": [
+    5.1693,
+    -1.2947,
+    "district",
+    "Cape Coast Metropolitan"
+   ]
+  },
+  "guatemala:GTM-001": {
+   "place": "Santa Cruz Chinautla",
+   "district": "Chinautla",
+   "sentence": "Olvidados De acuerdo con dictamen del 2006 de la Coordinadora Nacional para la Reducción de Desastres (Conred) la falta de un plan de ordenamiento territorial y la extracción no controlada de recursos mineros (grava y arena) aceleran la erosión de la tierra en Santa Cruz Chinautla.",
+   "page": "t65/r2/pages/304fb9aa66adfd6f.txt",
+   "point": [
+    14.7273,
+    -90.4975,
+    "district",
+    "Chinautla"
+   ]
+  },
+  "guatemala:GTM-004": {
+   "place": "Santa Cruz Chinautla",
+   "district": "Chinautla",
+   "sentence": "Rosario López y López, forma parte de un colectivo de mujeres organizadas de Santa Cruz Chinautla en donde la resistencia antiminera se encuentra en una lucha contra dos areneras que han operado en el municipio desde hace 25 años.",
+   "page": "t65/r2/pages/2d7b448d8aeff1d2.txt",
+   "point": [
+    14.7273,
+    -90.4975,
+    "district",
+    "Chinautla"
+   ]
+  },
+  "guatemala:GTM-005": {
+   "place": "Santa Cruz Chinautla",
+   "district": "Chinautla",
+   "sentence": "Por Simón Antonio Ramón Hace una semana la población de Santa Cruz Chinautla, se enteró durante una citación en el Congreso que el Ministerio de Ambiente y Recursos (MARN) otorgó el 14 de octubre de 2024 una licencia ambiental",
+   "page": "t65/r2/pages/9faa315e1c238f09.txt",
+   "point": [
+    14.7273,
+    -90.4975,
+    "district",
+    "Chinautla"
+   ]
+  },
+  "guatemala:GTM-007": {
+   "place": "Santa Cruz Chinautla",
+   "district": "Chinautla",
+   "sentence": "Foto: Christian Gutiérrez Los vecinos de Santa Cruz Chinautla acusan a las areneras de extraer arena de los ríos, causando el debilitamiento de sus cuencas, provocando que los desechos sólidos sean arrastrados con mayor facilidad por los ríos.",
+   "page": "t65/r2/pages/d2cd30ee5805a2f5.txt",
+   "point": [
+    14.7273,
+    -90.4975,
+    "district",
+    "Chinautla"
+   ]
+  },
+  "guatemala:GTM-009": {
+   "place": "Santa Cruz Chinautla",
+   "district": "Chinautla",
+   "sentence": "pronunciamiento. Desde hace varios años, las autoridades ancestrales del pueblo maya Poqomam de Santa Cruz Chinautla mantienen una oposición abierta a la extracción industrial de arena y piedra en su territorio. Las comunidades han sostenido en diversas ocasiones",
+   "page": "t65/r2/pages/ba02866073b55af3.txt",
+   "point": [
+    14.7273,
+    -90.4975,
+    "district",
+    "Chinautla"
+   ]
+  },
+  "guatemala:GTM-010": {
+   "place": "Santa Cruz Chinautla",
+   "district": "Chinautla",
+   "sentence": "Por Simón Antonio Ramón Las comunidades Maya Poqomam de Chinautla retomaron la resistencia contra la extracción de arena en su comunidad, una operación minera que realizan dos empresas de manera ilegal tras vencerse su licencia de explotación en diciembre de 2021 y el 25 de junio de este año.",
+   "page": "t65/r2/pages/0d11b7e243914edb.txt",
+   "point": [
+    14.7273,
+    -90.4975,
+    "district",
+    "Chinautla"
+   ]
+  },
+  "guatemala:GTM-013": {
+   "place": "Santa Cruz Chinautla",
+   "district": "Chinautla",
+   "sentence": "La comunidad más afectada por las actividades extractivas, según las brigadas es Santa Cruz, Chinautla, pues de 150 familias que vivían a 500 metros de las areneras, solo quedan 20, el resto migró hacia otros lugares Durante una manifestación frente al",
+   "page": "t65/r2/pages/13510ea3a559e253.txt",
+   "point": [
+    14.7273,
+    -90.4975,
+    "district",
+    "Chinautla"
+   ]
+  },
+  "guatemala:GTM-016": {
+   "place": "Santa Cruz Chinautla",
+   "district": "Chinautla",
+   "sentence": "27 de julio se cumplió un mes desde que se instaló la resistencia de las comunidades del pueblo maya Poqomam de Chinautla, en la comunidad Santa Cruz, contra la extracción de materiales de construcción por parte de las empresas Arenera La Primavera y Piedrinera San Luis,",
+   "page": "t65/r2/pages/36e3770ad4e807d6.txt",
+   "point": [
+    14.7273,
+    -90.4975,
+    "district",
+    "Chinautla"
+   ]
+  },
+  "guinea:GIN-007": {
+   "place": "Télikôrô",
+   "district": "Kissidougou",
+   "sentence": "Apportant plus de précision sur cette affaire, Sidiki Mara, président de la jeunesse et par ailleurs, l’un des représentants de la communauté ayant signé ce fameux contrat d’extraction de sable dans le village de Télikôrô, nous explique comment selon lui « ils ont été piégés » : « Nous avons été trompés.",
+   "page": "t65/r2/pages/b491d018304773b9.txt",
+   "point": [
+    9.5563,
+    -10.0419,
+    "sub-district",
+    "Albadariah"
+   ]
+  },
+  "guinea:GIN-010": {
+   "place": "Pela",
+   "district": "Yomou",
+   "sentence": "De plus en plus de plaintes pour racket sont enregistrées contre les gardes forestiers de la part des habitants de Kilikpala, vivant essentiellement de l'extraction du sable, dans ce district de la sous-préfecture de Pela, elle-même située à mi-chemin entre N'Zérékoré et Yomou, dans le sud-est de la Guinée.",
+   "page": "t65/r2/pages/b4f0ac823df7162d.txt",
+   "point": [
+    7.6081,
+    -9.0668,
+    "sub-district",
+    "Pela"
+   ]
+  },
+  "guinea:GIN-016": {
+   "place": "Djomabanah",
+   "district": "Siguiri",
+   "sentence": "Siguiri: des chauffeurs s'affrontent dans une carrière à sable à Djomabanah, plusieurs blessés...",
+   "page": "t65/r2/pages/193cd8da07ed8407.txt",
+   "point": [
+    11.6792,
+    -9.4734,
+    "district",
+    "Siguiri"
+   ]
+  },
+  "guinea:GIN-032": {
+   "place": "Bourlemou",
+   "district": "Pita",
+   "sentence": "Selon le maire de la commune urbaine de Pita, la victime travaillait dans cette carrière de sables de Bourlemou située dans le secteur Wolarbhè, district de Bendougou relevant de la commune urbaine.",
+   "page": "t65/r2/pages/e4dddb9bb733499a.txt",
+   "point": [
+    10.8967,
+    -12.6358,
+    "district",
+    "Pita"
+   ]
+  },
+  "honduras:HND-021": {
+   "place": "Barrio Guacerique",
+   "district": "Comayagüela",
+   "sentence": "Central (AMDC) con el apoyo de policías militares, realizaban un operativo en la zona del Río Choluteca, barrio Guacerique, en la ciudad de Comayaguela, cuando observaron a orillas del río a varios individuos extrayendo y cargando arena de manera artesanal, en un vehículo",
+   "page": "t65/r2/pages/ef8547e508b39d0a.txt",
+   "point": [
+    14.1749,
+    -87.2511,
+    "district",
+    "Distrito Central"
+   ]
+  },
+  "honduras:HND-029": {
+   "place": "Las Delicias",
+   "district": "Juticalpa",
+   "state": "Olancho",
+   "sentence": "Volqueta quedó volcada en el río Tras recibir la alerta, elementos del Cuerpo de Bomberos se movilizaron hasta la playa del río Guayape, específicamente en el sector de Las Delicias, para atender el accidente y realizar las labores correspondientes.",
+   "page": "t65/r2/pages/a2f2d5f64fe8324d.txt",
+   "point": [
+    14.541,
+    -86.3153,
+    "district",
+    "Juticalpa"
+   ]
+  },
+  "iceland:ISL-004": {
+   "place": "Gáseyri",
+   "district": "Hörgársveit",
+   "sentence": "Benti fyrirtækið á að efnistaka hefði farið fram á Gáseyri frá árinu 1940 og þar sé að finna algjörlega sjálfbæra sandnámu sem endurnýi sig á nokkrum dögum.",
+   "page": "t65/r2/pages/2664ec6f08efcab3.txt",
+   "point": [
+    65.6461,
+    -18.5072,
+    "district",
+    "Hörgársveit"
+   ]
+  },
+  "iceland:ISL-006": {
+   "place": "Eyjafjarðarsveit",
+   "sentence": "=== PAGE 1 === Eyjafjarðarsveit Sigríður Kristjánsdóttir Skólatröð 9 601 Akureyri Reykjavík, 6.",
+   "page": "t65/r2/pages/08c3acf05de4cd7b.txt",
+   "point": [
+    65.303,
+    -18.1946,
+    "district",
+    "Eyjafjarðarsveit"
+   ]
+  },
+  "india:IND-080": {
+   "place": "Karhi",
+   "district": "Hasaud",
+   "state": "Chhattisgarh",
+   "sentence": "तीनों चेन माउंटेन मशीन जब्त(photo-patrika) CG News: छत्तीसगढ़ के जांजगीर- सक्ती जिले के हसौद तहसील क्षेत्र के महानदी करही में अवैध रूप से रेत उत्खनन जारी था।",
+   "page": "t65/r2/pages/ae85fb437ca8c8e2.txt",
+   "point": [
+    21.7118,
+    82.8579,
+    "village",
+    "Karhi"
+   ]
+  },
+  "india:IND-1364": {
+   "place": "Tajewala",
+   "district": "Khizrabad",
+   "state": "Haryana",
+   "sentence": "ने किया पत्थर का स्टॉक By Jagran Edited By: Published: Tue, 06 Mar 2018 01:23 AM (IST) संवाद सहयोगी, खिजराबाद : ताजेवाला, अराईयांवाला व खैरी बांस में अवैध खनन माफिया ¨सचाई विभाग क विभाग की जमीन पर माफिया ने किया पत्थर का स्टॉक संवाद सहयोगी, खिजराबाद : ताजेवाला, अराईयांवाला",
+   "page": "t65/r2/pages/90dbc30292594ed8.txt",
+   "point": [
+    30.2861,
+    77.5443,
+    "village",
+    "Tajewala (3)"
+   ]
+  },
+  "india:IND-1368": {
+   "place": "Rai Nangal",
+   "district": "Panipat",
+   "state": "Haryana",
+   "sentence": "40 एकड़ में रेत के अवैध खनन पर हाईकोर्ट का स्टे By Jagran Edited By: Published: Sat, 18 Jul 2020 07:10 AM (IST) यमुना खादर के राई नांगल गांव में किए जा रहे रेत के अवैध खनन पर हरियाणा एंड पंजाब हाईकोर्ट ने अगले आदेश तक रोक लगा दिया है।",
+   "page": "t65/r2/pages/24a0e2cf0f0ee4bc.txt"
+  },
+  "india:IND-1377": {
+   "place": "Nurpur",
+   "district": "Bhojpur",
+   "state": "Bihar",
+   "sentence": "हालांकि, नूरपुर में जिस घाट पर घटना हुई, वह कलस्टर नंबर 24 के अधीन आता है और वहां खनन के लिए लाइसेंस जारी किए गए हैं।",
+   "page": "t65/r2/pages/659bfd2472f72010.txt",
+   "point": [
+    25.6904,
+    84.5965,
+    "village",
+    "Nurpur"
+   ]
+  },
+  "india:IND-1399": {
+   "place": "Badpur",
+   "district": "Manda",
+   "state": "Uttar Pradesh",
+   "sentence": "मांडा क्षेत्र के बामपुर, बादपुर, नरवर चौकठा, महेवा कला, डेंगुरपुर गंगा किनारे और कछार पर अवैध बालू खनन के चलते बड़े बड़े गड्ढे हो गए हैं।",
+   "page": "t65/r2/pages/6576f67d36aea478.txt"
+  },
+  "india:IND-1404": {
+   "place": "Pendyala",
+   "sentence": "అధికారులు ఒక్కటై జరుపుతున్న ఇసుక అక్రమ తవ్వకాలను ర్యాంప్ కార్మికులు, స్థానికులు అడ్డుకున్న ఘటన గురువారం రాత్రి పెండ్యాల-కానూరు ర్యాంప్‌లో చోటుచేసుకుంది.",
+   "page": "t65/r2/pages/f6fdbf50bc1d1e55.txt",
+   "point": [
+    16.8816,
+    81.7424,
+    "village",
+    "Pendyala"
+   ]
+  },
+  "india:IND-1409": {
+   "place": "Guntupalli",
+   "sentence": "కోట్ల విలువైన ఇసుక అక్రమంగా తరలింపు పట్టించుకోని ఉన్నతాధికారులు ప్రశ్నించిన మ్యాక్స్ సొసైటీ అధ్యక్షురాళ్లకు హెచ్చరికలు గుంటుపల్లి ఇసుక రీచ్‌పై విచారణ చేసిన సబ్ కలెక్టర్",
+   "page": "t65/r2/pages/8082311b38219e9a.txt",
+   "point": [
+    16.5797,
+    80.5568,
+    "village",
+    "Guntupalle"
+   ]
+  },
+  "india:IND-1418": {
+   "place": "Ranjitpur",
+   "state": "Haryana",
+   "sentence": "रणजीतपुर के पास खनन माफिया ने श्मशान की भूमि को खोद डाला।",
+   "page": "t65/r2/pages/46eddab75caecbbd.txt"
+  },
+  "india:IND-1426": {
+   "place": "Behta",
+   "district": "Gonda",
+   "state": "Uttar Pradesh",
+   "sentence": "लखनऊ ब्यूरो गूगल में + फ़ॉलो करें लखनऊ ब्यूरो Updated Thu, 25 Jun 2020 10:21 PM IST विज्ञापन गोंडा में करनैलगंज बेहटा में गोंडा बाराबंकी की सीमा पर बसे ग्राम में बालू लेने जा रही ट्रैक्टर-ट् - फोटो : GONDA Link Copied करनैलगंज (गोंडा)।",
+   "page": "t65/r2/pages/f0c412835f3f7cf5.txt"
+  },
+  "india:IND-1432": {
+   "place": "Chandrayal",
+   "state": "Uttar Pradesh",
+   "sentence": "पड़ोहरा में बालू खनन से चंद्रायल व केन नदी का अस्तित्व खतरे में पड़ गया है।",
+   "page": "t65/r2/pages/70c44b1680dd3157.txt"
+  },
+  "india:IND-1443": {
+   "place": "Jogindernagar",
+   "state": "Himachal Pradesh",
+   "sentence": "अवैध खनन से खोखली हुई पुल की अप्रोच By Jagran Edited By: Published: Thu, 20 Jan 2022 06:13 PM (IST) उपमंडल जोगेंद्रनगर की ढेलू-डोहग सड़क पर सुक्कड़ खड्ड पर बन अवैध खनन से खोखली हुई पुल की अप्रोच संवाद सहयोगी, जोगेंद्रनगर : उपमंडल जोगेंद्रनगर की ढेलू-डोहग सड़क पर सुक्कड़ खड्ड पर बने पुल को अवैध खनन से खतरा पैदा हो गया है।",
+   "page": "t65/r2/pages/8e0c56bf70e97bdb.txt",
+   "point": [
+    31.9713,
+    76.7938,
+    "sub-district",
+    "Jogindarnagar"
+   ]
+  },
+  "india:IND-1569": {
+   "place": "Sholavaram",
+   "state": "Tamil Nadu",
+   "sentence": "EPS) Nirupama Viswanathan Updated on : 16 Dec 2020, 5:04 am 2 min read Copied CHENNAI: Residents of Sholavaram, Alamathi, New and Old Erumaivettipalayam villages claim that unbridled sand mining of Sholavaram lake is not only ruining the lake, but has also claimed",
+   "page": "t65/r2/pages/f493422b011e12c5.txt",
+   "point": [
+    13.24,
+    80.1615,
+    "village",
+    "Sholavaram"
+   ]
+  },
+  "india:IND-1627": {
+   "place": "Hadiwal",
+   "district": "Ludhiana",
+   "state": "Punjab",
+   "sentence": "forest guard The forest guard had noticed that a group of men were extracting sand from the river in Ludhiana’s Hadiwal village and raised an alarm Updated on: Jan 9, 2023, 03:09:10 IST By HT Correspondent , Ludhiana",
+   "page": "t65/r2/pages/2417d2111c279231.txt",
+   "point": [
+    30.9882,
+    76.0805,
+    "village",
+    "Hadiwal"
+   ]
+  },
+  "india:IND-1628": {
+   "place": "Fuladi Kantabania",
+   "district": "Balasore",
+   "state": "Odisha",
+   "sentence": "According to reports, around 10-12 sand mining mafias suddenly attacked the 32-year-old IAS officer in broad daylight while he was checking documents of a sand-laden truck near Fuladi Kantabania in Balasore district on Friday.",
+   "page": "t65/r2/pages/22cb9273fe9676b3.txt"
+  },
+  "india:IND-1688": {
+   "place": "Kathasangada",
+   "district": "Remuna",
+   "state": "Odisha",
+   "sentence": "by a local sand mafia head and his henchmen while inspecting a sand mining site on Budhabalanga riverbed near Kathasangada under Remuna tehsil in Balasore district Tuesday, police said.",
+   "page": "t65/r2/pages/38f1eb8319ee2d7f.txt"
+  },
+  "india:IND-1699": {
+   "place": "Kilipal",
+   "district": "Jagatsinghpur",
+   "state": "Odisha",
+   "sentence": "Focus on Kilipal sand ghat The crackdown focused on the Kilipal sand ghat along the Mahanadi, a location that has faced long-standing allegations of extensive illegal sand mining.",
+   "page": "t65/r2/pages/91fbe6f292986ca7.txt",
+   "point": [
+    20.3299,
+    86.3127,
+    "village",
+    "Kilipal"
+   ]
+  },
+  "india:IND-1703": {
+   "place": "Gilajodi",
+   "district": "Balasore",
+   "state": "Odisha",
+   "sentence": "row triggers late-night violence in Balasore village; miscreants resort to blank firing Tensions escalated in Gilajodi village, Balasore district, late Friday night as a violent clash erupted, reportedly due to longstanding enmities and sand mining disputes.",
+   "page": "t65/r2/pages/e8b043269698dff8.txt",
+   "point": [
+    21.7282,
+    87.1883,
+    "village",
+    "Gilajori"
+   ]
+  },
+  "india:IND-1706": {
+   "place": "Kilipal",
+   "district": "Tirtol",
+   "state": "Odisha",
+   "sentence": "Acting on complaints, authorities conducted a major crackdown November 25 near the Kilipal sand ghat on the Mahanadi river under Tirtol police limits.",
+   "page": "t65/r2/pages/2181067eb134bf9d.txt",
+   "point": [
+    20.3299,
+    86.3127,
+    "village",
+    "Kilipal"
+   ]
+  },
+  "india:IND-1709": {
+   "place": "Bhadeji",
+   "district": "Gaya",
+   "state": "Bihar",
+   "sentence": "The police team cordoned off and raided the sand ghat near Bakari Farm at Bhadeji village but the sand mafia, drivers and labourers fled seeing the police team, leaving behind 18 sand-laden tractors.",
+   "page": "t65/r2/pages/23d299b503b7da43.txt",
+   "point": [
+    24.7619,
+    85.0347,
+    "village",
+    "Bhadeja"
+   ]
+  },
+  "india:IND-1714": {
+   "place": "Marara",
+   "state": "Punjab",
+   "sentence": "Officials had then cited illegal mining as a major cause, with several families in Marara and adjoining villages losing their livelihood.",
+   "page": "t65/r2/pages/cfdbe62e6e3cb702.txt",
+   "point": [
+    32.175,
+    75.393,
+    "village",
+    "Marara"
+   ]
+  },
+  "india:IND-1715": {
+   "place": "Bareini Ghat",
+   "district": "Belaganj",
+   "state": "Bihar",
+   "sentence": "Published on: Apr 16, 2026, 21:32:15 IST By Prasun K Mishra , GAYA JI Share via Copy link Police on Thursday seized 11 sand-laden tractors and arrested a driver during raids in Bareini Ghat mining fields in Belaganj police station area of Gaya Ji district, officials said.",
+   "page": "t65/r2/pages/7bc245392019bc65.txt",
+   "point": [
+    24.9655,
+    84.99,
+    "local unit",
+    "Belaganj"
+   ]
+  },
+  "india:IND-1749": {
+   "place": "Gudibanda",
+   "state": "Telangana",
+   "sentence": "illegal sand mining operators, mines and geology minister KT Rama Rao on Thursday cancelled the operations at the Gudibanda sand reach in Mahbubnagar district and also suspended two officials for their failure to control them.",
+   "page": "t65/r2/pages/637b10d80f44bf53.txt"
+  },
+  "india:IND-1855": {
+   "place": "Pallisahi",
+   "district": "Dasrathpur",
+   "state": "Odisha",
+   "sentence": "Rajendra Prasad Mohapatra 31 Mar 2022 11:28 IST Mow Down Tehsildar Advertisment Dasrathpur Tehsildar had a narrow escape when a sand mafia allegedly tried to mow him down near Pallisahi sand ghat under Kasapa gram panchayat in Jajpur district on Tuesday.",
+   "page": "t65/r2/pages/c51e9d76852aa64e.txt"
+  },
+  "india:IND-201": {
+   "place": "Paaluran Padugai",
+   "district": "Kollidam",
+   "state": "Tamil Nadu",
+   "sentence": "By: Pramod Madhav Chennai , Jun 12, 2022 14:12 IST Last Updated Jun 12, 2022 14:12 IST Published by Gautham Balaji Jun 12, 2022 14:05 IST Villagers from Paaluran Padugai have alleged rampant sand mining corruption is taking place at Kollidam bay, which is a tributary of the river Cauvery.",
+   "page": "t65/r2/pages/2c5a5b50ac7c1772.txt"
+  },
+  "india:IND-2018": {
+   "place": "Ato Ghoki",
+   "district": "Niuland",
+   "state": "Nagaland",
+   "sentence": "(DC) Niuland has prohibited all mining activities of sand, sand gravel, boulder etc in and around the stretch of Ato Ghoki over (Zubza river) under Niuland District with immediate effect.",
+   "page": "t65/r2/pages/fd6967e8ff0d032d.txt"
+  },
+  "india:IND-2022": {
+   "place": "Jullang",
+   "district": "Itanagar",
+   "sentence": "In the course of the drive, the team seized vehicles involved in illegal mining activities from the Jullang riverbed near the Central Jail area.",
+   "page": "t65/r2/pages/ccc43706b0c866f3.txt"
+  },
+  "india:IND-2025": {
+   "place": "Naojan",
+   "district": "Sarupathar",
+   "state": "Assam",
+   "sentence": "Reportedly, the Dhansiri subdivision administration has not given any permission to dig sand from the River Dhansiri in the Naojan area but miscreants allegedly dig sand from the river during the day and also at night.",
+   "page": "t65/r2/pages/03423b3875976d30.txt"
+  },
+  "india:IND-2040": {
+   "place": "Khakora",
+   "district": "Chhatarpur",
+   "state": "Madhya Pradesh",
+   "sentence": "/ state यूपी पुलिस ने रेत माफियाओं को खदेड़ा, छतरपुर खनिज विभाग के हत्थे चढ़ा पूरा सिंडिकेट छतरपुर में धसान के खकोरा घाट पर मची भगदड़, रेत मफियाओं का सिंडिकेट हुआ बेनकाब, खनिज विभाग ने 3 लिफ्टर पकड़े छतरपुर खनिज विभाग की रेड ( ETV Bharat ) By ETV Bharat Madhya Pradesh",
+   "page": "t65/r2/pages/247703c67cf21573.txt"
+  },
+  "india:IND-2090": {
+   "place": "Rani",
+   "district": "East Kamrup",
+   "state": "Assam",
+   "sentence": "Assam: Illegal Sand Mining Thrives in Kopili River Near Rani Despite Government Crackdown",
+   "page": "t65/r2/pages/8e8881b2fce80245.txt"
+  },
+  "india:IND-2146": {
+   "place": "Nellore",
+   "state": "Andhra Pradesh",
+   "sentence": "Nellore: TDP seeks action on illegal sand mining in Penna",
+   "page": "t65/r2/pages/724d646e5739d92d.txt",
+   "point": [
+    14.44,
+    79.9899,
+    "town",
+    "Nellore"
+   ]
+  },
+  "india:IND-2169": {
+   "place": "Ramakona",
+   "district": "Saunsar",
+   "sentence": "Date :03-Aug-2024 Illegal sand excavation: Poclain machine seized; driver escapes Our Correspondent SAUNSAR, Illegal sand excavation is being done by using Poclain machines near Rohna mine Ret ghat in Kanhan river of Ramakona village through dumpers.",
+   "page": "t65/r2/pages/37ae13ab292def84.txt",
+   "point": [
+    21.7166,
+    78.8644,
+    "village",
+    "Ramakona"
+   ]
+  },
+  "india:IND-2341": {
+   "place": "Lataharana",
+   "district": "Kakatpur",
+   "state": "Odisha",
+   "sentence": "Bombs were allegedly hurled at Lataharana sand quarry.",
+   "page": "t65/r2/pages/ac75427b294ad785.txt",
+   "point": [
+    20.0124,
+    86.2232,
+    "village",
+    "Lataharan"
+   ]
+  },
+  "india:IND-242": {
+   "place": "Joganiya Mata",
+   "district": "Alot",
+   "state": "Madhya Pradesh",
+   "sentence": "Chambal Madhya Pradesh: Illegal Sand Mining Rampant In Chambal According to sources, mining operations near the Joganiya Mata pilgrim site involve the use of JCBs to extract sand directly from the riverbed.",
+   "page": "t65/r2/pages/e7e91c3a9ca27e05.txt",
+   "point": [
+    23.7403,
+    75.461,
+    "local unit",
+    "Alot"
+   ]
+  },
+  "india:IND-2434": {
+   "place": "Jambukanipalle",
+   "district": "PT Samudram",
+   "state": "Andhra Pradesh",
+   "sentence": "The court heard a public interest litigation filed by D Venkataramana and two others from Jambukanipalle village in PT Samudram mandal of Annamayya district alleging that sand was illegally being mined from the banks of Papagni.",
+   "page": "t65/r2/pages/0ec6081b6c050031.txt",
+   "point": [
+    13.7038,
+    78.1972,
+    "sub-district",
+    "Pedda Thippasamudram"
+   ]
+  },
+  "india:IND-2438": {
+   "place": "Nandankanan",
+   "district": "Bhubaneswar",
+   "state": "Odisha",
+   "sentence": "they tendered an unconditional apology for interfering with sand quarry operations in the Kuakhai river under Nandankanan police limits despite an interim order protecting the quarry permit holder.",
+   "page": "t65/r2/pages/bd70af9c465db7cc.txt"
+  },
+  "india:IND-2445": {
+   "place": "Adavisomanpalli",
+   "district": "Manthani",
+   "state": "Telangana",
+   "sentence": "By Raghu Paithari Published Date - 18 December 2025, 12:55 PM Peddapalli: Close on the heels of damage to the Thanugula check dam, another check dam constructed across the Manair river between Adavisomanpalli in Manthani mandal and PV Nagar in Malhar mandal of Jayashankar-Bhupalpally district was found damaged on Wednesday.",
+   "page": "t65/r2/pages/047ea4504cd95815.txt",
+   "point": [
+    18.624,
+    79.7801,
+    "village",
+    "Adavisomanpalle"
+   ]
+  },
+  "india:IND-247": {
+   "place": "Dudhnoi",
+   "state": "Assam",
+   "sentence": "Assam: Dudhnoi residents protest sand mining impact on water levels and livelihoods - Northeast India Today Aaj Tak GNTTV Lallantop Business Today Bangla Malayalam BT",
+   "page": "t65/r2/pages/1bd2a7c4205ae9e7.txt",
+   "point": [
+    25.9823,
+    90.8245,
+    "sub-district",
+    "Dudhnai"
+   ]
+  },
+  "india:IND-262": {
+   "place": "Jonnada",
+   "state": "Andhra Pradesh",
+   "sentence": "In the additional submissions made by the committee, it was mentioned that the representative from the MoEF&CC had observed the sand mining with JCBs is being done in Godavari river at Jonnada village in Alamuru mandal of Konaseema district on February 19 and the relevant photographs were made available to the NGT.",
+   "page": "t65/r2/pages/42632632a26cd12b.txt",
+   "point": [
+    16.7947,
+    81.8666,
+    "village",
+    "Jonnada"
+   ]
+  },
+  "india:IND-289": {
+   "place": "Kalyan",
+   "district": "Thane",
+   "state": "Maharashtra",
+   "sentence": "Quickreads Daily Digest Following Photos Games Crackdown on sand dredging: 2 barges, 2 suction pumps destroyed in Kalyan A team of revenue officials led by Kalyan and Dombivli tahsildar carried out a raid at Thane creek and found two barges using suction pumps for dredging",
+   "page": "t65/r2/pages/836bd1dad15f7533.txt",
+   "point": [
+    19.2649,
+    73.2035,
+    "local unit",
+    "Kalyan"
+   ]
+  },
+  "india:IND-301": {
+   "place": "Mathvarayapuram",
+   "district": "Coimbatore",
+   "state": "Tamil Nadu",
+   "sentence": "Officials probe sand mining plaint in Mathvarayapuram Panchayat based on farmers' allegation.",
+   "page": "t65/r2/pages/c893f90aaac40e38.txt"
+  },
+  "india:IND-323": {
+   "place": "Kaptipada",
+   "district": "Mayurbhanj",
+   "state": "Odisha",
+   "sentence": "Image used for representational purposes only Express News Service Updated on : 19 Dec 2024, 3:54 am 1 min read Copied BARIPADA: The inspector-in-charge (IIC) of Kaptipada police station sustained injuries after being attacked by the sand mafia at Dahisahi area here on Wednesday morning.",
+   "page": "t65/r2/pages/902fc59887a96820.txt",
+   "point": [
+    21.4474,
+    86.4305,
+    "local unit",
+    "Kaptipada"
+   ]
+  },
+  "india:IND-334": {
+   "place": "Sundarapur",
+   "district": "Kesariya",
+   "state": "Bihar",
+   "sentence": "File Photo (HT file) more Recounting her harrowing experience, district mining officer (DMO) Ragani Kumari told HT on phone that her team came under attack near Sundarapur village under Kesariya police station limits.",
+   "page": "t65/r2/pages/0f566cf69cae1b2d.txt"
+  },
+  "indonesia:IDN-024": {
+   "place": "Kampung Kalat",
+   "district": "Batam",
+   "state": "Kepulauan Riau",
+   "sentence": "(Foto: Istimewa) Batam - Dua orang penambang pasir ilegal di Kampung Kalat, Galang, Kota Batam, Kepulauan Riau (Kepri) ditangkap polisi.",
+   "page": "t65/r2/pages/ca1d0616f5532dcd.txt",
+   "point": [
+    1.0888,
+    104.035,
+    "district",
+    "Kota Batam"
+   ]
+  },
+  "indonesia:IDN-082": {
+   "place": "Karanganyar",
+   "district": "Boyolali",
+   "sentence": "Tersangka M diduga sebagai pengelola tambang galian C yang berada di Dukuh Tagung Gede, Desa Karanganyar.",
+   "page": "t65/r2/pages/c014c220a211ff13.txt",
+   "point": [
+    -7.4186,
+    110.6507,
+    "district",
+    "Boyolali"
+   ]
+  },
+  "indonesia:IDN-090": {
+   "place": "Cempaka",
+   "district": "OKU Timur",
+   "sentence": "(Foto: Istimewa/Pemprov Sumsel) Palembang - Gubernur Sumatera Selatan Herman Deru menghentikan dua truk pengangkut pasir yang diduga membawa muatan melebihi kapasitas saat melintas di wilayah Kecamatan Cempaka, perbatasan Ogan Komering Ulu (OKU) Timur dan Ogan Komering Ilir (OKI).",
+   "page": "t65/r2/pages/83ca2de333c8bf55.txt",
+   "point": [
+    -4.0689,
+    104.5679,
+    "district",
+    "Ogan Komering Ulu Timur"
+   ]
+  },
+  "indonesia:IDN-130": {
+   "place": "Kotari Baru",
+   "district": "Serdang Bedagai",
+   "sentence": "Warga Dusun IV Lembah Sari, Desa Kotari Baru, menyebut aktivitas penambangan berlangsung sejak pukul 04.00 pagi hingga menjelang siang.",
+   "page": "t65/r2/pages/96a609cb5007d655.txt",
+   "point": [
+    3.3664,
+    99.0605,
+    "district",
+    "Serdang Bedagai"
+   ]
+  },
+  "indonesia:IDN-145": {
+   "place": "Dobo",
+   "district": "Kepulauan Aru",
+   "state": "Maluku",
+   "sentence": "Tegaskan Larangan Penambangan Pasir dan Batu Ilegal Redaksi Malukupost 5 Agustus 2025 3 Desember 2025 23 Dilihat Dobo, MalukuPost.com – Bupati Kepulauan Aru, Timotius Kaidel, mengeluarkan kebijakan tegas untuk melindungi lingkungan pesisir Dobo dan sekitarnya melalui",
+   "page": "t65/r2/pages/97a7ae20a004a19d.txt",
+   "point": [
+    -6.5807,
+    134.2591,
+    "district",
+    "Kepulauan Aru"
+   ]
+  },
+  "indonesia:IDN-147": {
+   "place": "Air Padang",
+   "district": "Bengkulu Utara",
+   "sentence": "Padahal, Polres Bengkulu Utara sudah pasang papan peringatan di beberapa titik galian pasir Air Padang.",
+   "page": "t65/r2/pages/c0cbf6db3644a9c2.txt",
+   "point": [
+    -3.2329,
+    101.9929,
+    "district",
+    "Bengkulu Utara"
+   ]
+  },
+  "indonesia:IDN-248": {
+   "place": "Medan Tuntungan",
+   "district": "Medan",
+   "sentence": "Rugikan Negara Rp4,4 Miliar, Polrestabes Medan Buru Penadah Tambang Pasir Ilegal di Tuntungan  Halaman Utama vivanetworks  vivacoid JagoDangdut 100KPJ IntipSeleb VLIX Sahijab ANTV tvOne One Pride Oneprix siap Soccer gadget mindset",
+   "page": "t65/r2/pages/2a6823dd96a8fa0a.txt",
+   "point": [
+    3.6277,
+    98.668,
+    "district",
+    "Kota Medan"
+   ]
+  },
+  "indonesia:IDN-250": {
+   "place": "Medan Tuntungan",
+   "district": "Medan",
+   "sentence": "Penangkapan lima orang warga atas tudingan menambang pasir secara ilegal di aliran Sungai Belawan, Kecamatan Medan Tuntungan, Kota Medan, Sumatera Utara berbuntut panjang.",
+   "page": "t65/r2/pages/546275077e78b4b1.txt",
+   "point": [
+    3.6277,
+    98.668,
+    "district",
+    "Kota Medan"
+   ]
+  },
+  "indonesia:IDN-277": {
+   "place": "Pasie Jambak",
+   "district": "Padang",
+   "sentence": "Lokasi tambang pasir ilegal itu ada di Muaro Anai, Pasie Jambak, Kelurahan Pasie Nan Tigo, Kecamatan Koto Tangah, Kota Padang.",
+   "page": "t65/r2/pages/c43723b72421b7c3.txt",
+   "point": [
+    -0.8953,
+    100.4358,
+    "district",
+    "Kota Padang"
+   ]
+  },
+  "iran:IRN-047": {
+   "place": "Sangar",
+   "district": "Rasht",
+   "sentence": "تن شن‌ و ماسه غیرمجاز در شهرستان رشت فرمانده انتظامی رشت از کشف بیش از ۴۰ تن شن و ماسه فاقد مجوز دپو شده در بخش سنگر شهرستان رشت خبر داد و گفت: متهم ۴۱ ساله به منظور سیر مراحل قانونی به مرجع قضایی معرفی شد.",
+   "page": "t65/r2/pages/78fd8b71f083532f.txt",
+   "point": [
+    37.2743,
+    49.682,
+    "district",
+    "Rasht"
+   ]
+  },
+  "iran:IRN-066": {
+   "place": "Naqadeh",
+   "state": "West Azerbaijan",
+   "sentence": "متخلفان برداشت غیرمجاز شن و ماسه در نقده دستگیر شدند - خبرگزاری مهر",
+   "page": "t65/r2/pages/8454fe7c177355f8.txt",
+   "point": [
+    36.9769,
+    45.4434,
+    "district",
+    "Naghadeh"
+   ]
+  },
+  "iran:IRN-069": {
+   "place": "Kandal",
+   "district": "Bandar Khamir",
+   "state": "Hormozgan",
+   "sentence": "دستور توقف فوری برداشت غیرمجاز ماسه از ساحل «کندال» خمیر صادر شد - خبرگزاری مهر",
+   "page": "t65/r2/pages/cb3a973edadc352e.txt",
+   "point": [
+    27.2813,
+    55.4973,
+    "district",
+    "Khamir"
+   ]
+  },
+  "iran:IRN-075": {
+   "place": "Sangar",
+   "district": "Rasht",
+   "state": "Gilan",
+   "sentence": "مجاز از ۲ کارگاه در رشت رشت- فرمانده انتظامی رشت گفت: ۳۲۰ تن شن و ماسه بدون مجوز در بازرسی از ۲ کارگاه در بخش سنگر کشف شد.",
+   "page": "t65/r2/pages/b2147abea5691279.txt",
+   "point": [
+    37.2743,
+    49.682,
+    "district",
+    "Rasht"
+   ]
+  },
+  "iran:IRN-079": {
+   "place": "Yadegarlu",
+   "district": "Naqadeh",
+   "state": "West Azerbaijan",
+   "sentence": "پاسگاه شهید حنفی، مأموران متوجه برداشت غیرقانونی شن و ماسه از سواحل جنوبی پارک ملی دریاچه ارومیه در محدوده روستای یادگارلو شدند.",
+   "page": "t65/r2/pages/6e9a44c88991c1f4.txt",
+   "point": [
+    36.9769,
+    45.4434,
+    "district",
+    "Naghadeh"
+   ]
+  },
+  "iran:IRN-083": {
+   "place": "Miandoab",
+   "state": "West Azerbaijan",
+   "sentence": "معرفی ۲۵ عامل برداشت‌ غیرمجاز شن و ماسه به مراجع قضایی در میاندوآب باشگاه خبرنگاران جوان",
+   "page": "t65/r2/pages/a5e729546a24a49b.txt",
+   "point": [
+    36.9983,
+    46.5864,
+    "district",
+    "Miandoab"
+   ]
+  },
+  "iran:IRN-087": {
+   "place": "Hesar",
+   "sentence": "چهارشنبه ۰۶ اسفند ۱۴۰۴ - ۲۰:۴۶ کد خبر : ۵۷۲۸۳۰۱ به گزارش خبرگزاری صدا و سیمای آذربایجان غربی ؛ بهزاد شیرپنجه گفت: در پی پایش‌های مستمر و گشت‌زنی نیرو‌های یگان حفاظت، یک فرد که بدون اخذ مجوز قانونی اقدام به برداشت شن و ماسه از سواحل مشرف به روستای حصار در محدوده پارک ملی دریاچه ارومیه کرده بود، شناسایی و دستگیر شد.",
+   "page": "t65/r2/pages/3accea853263e0f1.txt"
+  },
+  "iran:IRN-089": {
+   "place": "Zahedan",
+   "state": "Sistan and Baluchestan",
+   "sentence": "‍ توقیف ماشین آلات متخلف برداشت غیر مجاز شن و ماسه از بستر رودخانه لار زاهدان باشگاه خبرنگاران جوان",
+   "page": "t65/r2/pages/17729ea5ca25a014.txt",
+   "point": [
+    29.6313,
+    60.192,
+    "district",
+    "Zahedan"
+   ]
+  },
+  "iran:IRN-129": {
+   "place": "Sangar",
+   "district": "Rasht",
+   "state": "Gilan",
+   "sentence": "برداشت غیرمجاز شن و ماسه در رشت نظر دادن اشتراک گذاری دانلود PDF یک دستگاه لودر برداشت غیرمجاز شن و ماسه در بخش سنگر شهرستان رشت توقیف شد.",
+   "page": "t65/r2/pages/e1a30567b10ad78a.txt",
+   "point": [
+    37.2743,
+    49.682,
+    "district",
+    "Rasht"
+   ]
+  },
+  "iran:IRN-135": {
+   "place": "Sangar",
+   "district": "Rasht",
+   "state": "Gilan",
+   "sentence": "برداشت غیرمجاز شن و ماسه در سنگر رشت باشگاه خبرنگاران جوان",
+   "page": "t65/r2/pages/b402454839504bdb.txt",
+   "point": [
+    37.2743,
+    49.682,
+    "district",
+    "Rasht"
+   ]
+  },
+  "iraq:IRQ-005": {
+   "place": "Goptapa",
+   "sentence": "Volunteer Partners Information & Resources > Photos & Films Experience Wilderness Trips Gravel Mining Case Study Goptapa Gravel Mines This is actually many gravel mine sites in the area of a major bend in the Lesser Zab River just north of the Village of Goptapa at the border",
+   "page": "t65/r2/pages/933078fcf95efcfd.txt"
+  },
+  "ireland:IRL-004": {
+   "place": "Dooey Beach",
+   "district": "Rosguill",
+   "state": "Donegal",
+   "sentence": "Advertisement Advertisement Activity at Dooey Beach on the Rosguill Peninsula is “harming the ecology and geography of this important natural amenity”, warns Independent Councillor Declan Meehan.",
+   "page": "t65/r2/pages/5df0e68ed6a66f99.txt"
+  },
+  "italy:ITA-019": {
+   "place": "Dosolo",
+   "district": "Mantova",
+   "sentence": "Con queste accuse la Guardia di finanza di Mantova ha arrestato, nel tardo pomeriggio di mercoledì, il comandante e il marinaio di una draga sorpresi a operare abusivamente nel comune di Dosolo.Denunciato anche il titolare dell’azienda per la quale lavorano.",
+   "page": "t65/r2/pages/206cbd1f0157436f.txt",
+   "point": [
+    44.9639,
+    10.6407,
+    "local unit",
+    "Dosolo"
+   ]
+  },
+  "italy:ITA-030": {
+   "place": "Cicerale",
+   "district": "Salerno",
+   "sentence": "Impianto di lavorazione ghiaia senza autorizzazioni: scatta il sequestro a Cicerale – Italia2news ULTIME NEWS!",
+   "page": "t65/r2/pages/294296e272c98d46.txt",
+   "point": [
+    40.3536,
+    15.1178,
+    "local unit",
+    "Cicerale"
+   ]
+  },
+  "italy:ITA-035": {
+   "place": "Catona",
+   "district": "Reggio Calabria",
+   "sentence": "Secondo l’accusa, i tre, affidatari di un subappalto per la sistemazione del Torrente Catona nell’ambito dei lavori di realizzazione della variante di collegamento S.Lucia-S.Roberto della Ss 670 , avrebbero artificiosamente rallentato i lavori",
+   "page": "t65/r2/pages/a7cadde6ab224409.txt",
+   "point": [
+    38.239,
+    16.0315,
+    "sub-district",
+    "Reggio di Calabria"
+   ]
+  },
+  "italy:ITA-054": {
+   "place": "Gualtieri",
+   "district": "Reggio Emilia",
+   "sentence": "it_IT article Multa per le escavazioni in Po Interrogazione dei 5 Stelle - Il Giornale del Po Gualtieri – “Che fine ha fatto la multa da quasi 10 milioni di euro che la Regione aveva comminato al Comune di Gualtieri e alla Bacchi Spa per l’estrazione",
+   "page": "t65/r2/pages/e18f11938ec68eb4.txt",
+   "point": [
+    44.8816,
+    10.6167,
+    "local unit",
+    "Gualtieri"
+   ]
+  },
+  "italy:ITA-063": {
+   "place": "Chia",
+   "sentence": "L’ultimo bottino arriva dalle spiagge di Chia, in Sardegna , dove due turisti francesi hanno prelevato ben 40 kg di sabbia bianca , stipandola in 14 bottiglie di plastica.",
+   "page": "t65/r2/pages/56734d85172fb43f.txt",
+   "point": [
+    38.9541,
+    8.8589,
+    "local unit",
+    "Domus de Maria"
+   ]
+  },
+  "italy:ITA-084": {
+   "place": "Forgaria nel Friuli",
+   "sentence": "Cronaca Basta frane e cedimenti: si sghiaia il Tagliamento Via libera al progetto dai Comuni di San Daniele e Forgaria.",
+   "page": "t65/r2/pages/bae6c1dff02cd378.txt",
+   "point": [
+    46.2307,
+    12.9898,
+    "local unit",
+    "Forgaria nel Friuli"
+   ]
+  },
+  "italy:ITA-116": {
+   "place": "Frigido river mouth",
+   "district": "Massa",
+   "sentence": "Fanno tappa alla foce del Frigido: lì la draga, da mesi, ha riportato in superficie milioni e milioni di granelli.",
+   "page": "t65/r2/pages/d414caebe73da0d4.txt",
+   "point": [
+    44.055,
+    10.1614,
+    "local unit",
+    "Massa"
+   ]
+  },
+  "italy:ITA-158": {
+   "place": "Fiumara Grande",
+   "district": "Fiumicino",
+   "sentence": "Fiumicino, al via i lavori straordinari di manutenzione dell'alveo del Tevere a Fiumara Grande - IlFaroOnline Chiudi Sezioni _",
+   "page": "t65/r2/pages/1e9af3638a82ff6b.txt",
+   "point": [
+    41.8877,
+    12.2284,
+    "local unit",
+    "Fiumicino"
+   ]
+  },
+  "italy:ITA-179": {
+   "place": "Varapodio",
+   "district": "Reggio Calabria",
+   "state": "Calabria",
+   "sentence": "Progetto: “Prelievo del materiale litoide lungo un tratto di alveo, sito nel Comune di Varapodio, del Torrente Calabrò” in località Foresta Pulpa del Comune di Varapodio (RC); Proponente: Città Metropolitana di Reggio Calabria - Settore 12 – Tutela del Territorio e dell’Ambiente Comune d’intervento: Varapodio (RC).",
+   "page": "t65/r2/pages/3877de845b249644.txt",
+   "point": [
+    38.309,
+    15.9962,
+    "local unit",
+    "Varapodio"
+   ]
+  },
+  "ivory-coast:CIV-002": {
+   "place": "Biétry",
+   "district": "Marcory",
+   "sentence": "La preuve, l’enquête publique du projet de remblayage hydraulique sur la baie lagunaire Biétry sur une superficie de 44 ha pour l’extension du village de Biétry , présenté par la société JAD Invest, a été annulée, sur décision du Ministère de l’Environnement",
+   "page": "t65/r2/pages/1830c27c4b319196.txt",
+   "point": [
+    5.3369,
+    -4.0135,
+    "sub-district",
+    "Abidjan"
+   ]
+  },
+  "ivory-coast:CIV-007": {
+   "place": "Piandrou-Oulayably",
+   "district": "Kouibly",
+   "sentence": "lors de la visite d'une excavation suspectée d'avoir servi à la recherche clandestine d'or dans une plantation à Piandrou-Oulayably.",
+   "page": "t65/r2/pages/876b5ed52aa80e9b.txt",
+   "point": [
+    7.2539,
+    -7.2492,
+    "sub-district",
+    "Kouibly"
+   ]
+  },
+  "ivory-coast:CIV-009": {
+   "place": "Norgo",
+   "district": "Ouangolodougou",
+   "sentence": "Côte d'Ivoire : Ouangolodougou, la carrière de sable de Norgo cause du récent conflit qui a enregistré 07 morts, désormais interdite d'accès aux populations - KOACI Créer votre compte Se Connecter",
+   "page": "t65/r2/pages/3aad458a1e22228d.txt",
+   "point": [
+    10.0007,
+    -5.1664,
+    "sub-district",
+    "Ouangolodougou"
+   ]
+  },
+  "jamaica:JAM-012": {
+   "place": "Swift River",
+   "state": "Portland",
+   "sentence": "He issued the warning this week during a tour of the Swift River Valley in Portland where he said there have been numerous reports of mining operations in the river valley.",
+   "page": "t65/r2/pages/28822044115670b8.txt"
+  },
+  "japan:JPN-020": {
+   "place": "Tachikawa",
+   "district": "Aizubange",
+   "state": "Fukushima",
+   "sentence": "４．採取時期：許可日から、令和９年２月２６日まで ５．採取場所 河沼郡会津坂下町立川地先（9.0k～9.8k） ※詳細は「図面」参照。",
+   "page": "t65/r2/pages/7eb1335ca623b739.txt",
+   "point": [
+    37.5687,
+    139.8008,
+    "district",
+    "Aizubange"
+   ]
+  },
+  "japan:JPN-025": {
+   "place": "Teshigawara",
+   "district": "Kamisato",
+   "state": "Saitama",
+   "sentence": "・募集期間：令和８年５月２０日（水）から令和８年６月１８日（木）１７時１５分まで ・募集箇所：埼玉県児玉郡上里町勅使河原地先 ・応募方法：応募要領をよくご確認のうえ、応募様式に必要事項を記入し、郵送･持参のいずれ かの方法により応募して下さい。",
+   "page": "t65/r2/pages/11bc7f392d850aeb.txt",
+   "point": [
+    36.2507,
+    139.135,
+    "district",
+    "Kamisato"
+   ]
+  },
+  "japan:JPN-032": {
+   "place": "Motonishi",
+   "district": "Monbetsu",
+   "state": "Hokkaido",
+   "sentence": "） ２ 採取予定場所 ： 北海道紋別市渚滑町元西地先（河川敷地） ３ 予 定 数 量 ： ３,２００m3 ４ 申 込 先 ： 網走開発建設部 遠軽開発事務所 河川課 住所 〒０９９－０４０４ 紋別郡遠軽町大通北７丁目 電話 ０１５８－４２－２１１２ ５ 応募資格等 ： 網走開発建設部のホームページに掲載する参加者募集要項（募集要項、箇所図、 申込書等様式を掲載）で御確認いただくか、上記「４ 申込先」までお問合せく ださい。",
+   "page": "t65/r2/pages/2b9dfa24d276e7fc.txt",
+   "point": [
+    44.2033,
+    143.2931,
+    "district",
+    "Mombetsu"
+   ]
+  },
+  "japan:JPN-033": {
+   "place": "Motonishi",
+   "district": "Monbetsu",
+   "state": "Hokkaido",
+   "sentence": "） ２ 採取予定場所 ： 北海道紋別市渚滑町元西地先（河川敷地） ３ 予 定 数 量 ： ５,０００m3 ４ 申 込 先 ： 網走開発建設部 遠軽開発事務所 河川課 住所 〒０９９－０４０４ 紋別郡遠軽町大通北７丁目 電話 ０１５８－４２－２１１２ ５ 応募資格等 ： 網走開発建設部のホームページに掲載する参加者募集要項（募集要項、箇所 図、申込書等様式を掲載）で御確認いただくか、上記「４ 申込先」までお問合 せください。",
+   "page": "t65/r2/pages/b0c5c2bf36dc66a4.txt",
+   "point": [
+    44.2033,
+    143.2931,
+    "district",
+    "Mombetsu"
+   ]
+  },
+  "japan:JPN-038": {
+   "place": "Hido",
+   "district": "Kamikawa",
+   "state": "Saitama",
+   "sentence": "２．公募箇所の概要 （１）河川の名称 利根川水系神流川 （２）掘削（採取）の場所 利根川水系神流川 ７．２ｋ～７．６ｋ付近 埼玉県児玉郡神川町肥土地先 （別添位置図、平面図及び現況写真のとおり） （３）掘削（採取）に係わる土地の面積 ３６，０００ 平方メートル （別添平面図のとおり） （４）掘削（採取）できる土砂等の数量 レキ質土 予定数量 １０，０００ 立方メートル なお、希望数量が上記数量に達しない場合でも応募は可能である。",
+   "page": "t65/r2/pages/0daa9aa3093329fa.txt",
+   "point": [
+    36.1607,
+    139.0655,
+    "district",
+    "Kamikawa"
+   ]
+  },
+  "kazakhstan:KAZ-020": {
+   "place": "Enbekshikazakh",
+   "state": "Almaty Region",
+   "sentence": "Фото: polisia.kz В Енбекшиказахском районе Алматинской области на территории одного из карьеров полиция установила незаконную добычу полезных ископаемых, передает NUR.KZ со ссылкой на МВД РК .",
+   "page": "t65/r2/pages/0600e2261894e709.txt",
+   "point": [
+    43.5196,
+    78.1846,
+    "district",
+    "Enbekshikazakhskiy"
+   ]
+  },
+  "kazakhstan:KAZ-044": {
+   "place": "Sauran",
+   "state": "Turkestan Region",
+   "sentence": "Архив Youtube О нас Реклама Контакты khabar.kz khabar.kz 24.kz Туркестанская область незаконная добыча гравия, Сауранский район гравий, незаконная добыча гравия 15 млн тенге, задержали троих подозреваемых добыча гравия, изъяли погрузчики и грузовики HOWO, уголовное дело",
+   "page": "t65/r2/pages/864639a448d8829d.txt",
+   "point": [
+    43.4181,
+    68.4312,
+    "district",
+    "Turkestan"
+   ]
+  },
+  "kenya:KSW-002": {
+   "place": "Mukogodo",
+   "district": "Laikipia North",
+   "state": "Laikipia",
+   "sentence": "Assistant commissioner Benedict Nduva said anyone caught harvesting sand will be prosecuted.The Yiaku community living on Kurikuri Group Ranch in Mukogodo division protested what they alleged was bias from the provincial administration.",
+   "page": "t65/r2/pages/2b63a6182c3286b8.txt",
+   "point": [
+    0.4241,
+    36.9372,
+    "district",
+    "Laikipia North"
+   ]
+  },
+  "kenya:KSW-005": {
+   "place": "Eselenkei River",
+   "district": "Kajiado",
+   "sentence": "The CC noted that the road which has not been completed had already developed potholes as trucks ferrying sand from Eselenkei River to Kajiado, Mashuuru, Loitoktok, Nairobi and other towns are normally loaded past the recommended weight.",
+   "page": "t65/r2/pages/7250345e7726e201.txt"
+  },
+  "kenya:KSW-151": {
+   "place": "Athi River",
+   "state": "Machakos",
+   "sentence": "Telegram Pinterest Email Copy Link Two men died after a wall collapsed on them while they were harvesting sand in Athi River South Sub-County, Machakos County, on Thursday.",
+   "page": "t65/r2/pages/b44d3d1bc46084a1.txt",
+   "point": [
+    -1.4602,
+    36.9486,
+    "sub-district",
+    "Athi River"
+   ]
+  },
+  "kenya:KSW-170": {
+   "place": "Mara-Siana",
+   "district": "Narok",
+   "sentence": "The Mara-Siana community voluntarily abandoned sand mining and moved out to pave the way for conservation.",
+   "page": "t65/r2/pages/728af4874961127d.txt"
+  },
+  "kenya:KSW-190": {
+   "place": "Nabuyole",
+   "district": "Webuye",
+   "state": "Bungoma",
+   "sentence": "Brian Wanyonyi (white) and a colleague working in a quarry next to River Nzoia at Nabuyole Falls.",
+   "page": "t65/r2/pages/7d3ffac2eec809ea.txt",
+   "point": [
+    0.6246,
+    34.703,
+    "district",
+    "Webuye West"
+   ]
+  },
+  "kuwait:KWT-005": {
+   "place": "Al Wafra",
+   "sentence": "Police in conjunction with municipal officials in Al Ahmadi governorate had apprehended the suspect, an African national, after he appeared with other accomplices in a video clip uploading the sand in the area of Al Wafra, the Interior Ministry said.",
+   "page": "t65/r2/pages/c77cf5fd787f093f.txt"
+  },
+  "kyrgyzstan:KGZ-020": {
+   "place": "Altymysh",
+   "district": "Kemin",
+   "sentence": "Полномочный представитель президента в Чуйской области Азамат Осмонов в ходе рабочей поездки по Кеминскому району посетил участок в русле реки Чу, расположенный по южной стороне села Алтымыш, где осуществлялась добыча песчано-гравийной смеси.",
+   "page": "t65/r2/pages/c1d86b5801258261.txt",
+   "point": [
+    42.8128,
+    76.3617,
+    "district",
+    "Kemin"
+   ]
+  },
+  "madagascar:MDG-006": {
+   "place": "Ambatolampy Tsimahafotsy",
+   "sentence": "Deux femmes ont perdu la vie dans les rizières d’Ambatolampy Tsimahafotsy, piégées dans une fosse de récupération de sable.",
+   "page": "t65/r2/pages/ca6b12c20e67e0f6.txt",
+   "point": [
+    -18.7856,
+    47.513,
+    "local unit",
+    "Ambatolampy Tsimahafotsy"
+   ]
+  },
+  "madagascar:MDG-008": {
+   "place": "Andohatapenaka",
+   "district": "Antananarivo",
+   "sentence": "Des habitants au bord du fleuve d'Ikopa à Andohatapenaka II sont sur leur garde.",
+   "page": "t65/r2/pages/2fb07f64f1780e2b.txt"
+  },
+  "malawi:MWI-011": {
+   "place": "Makombe",
+   "district": "Dowa",
+   "sentence": "The police, Kaponda said, have since issued instructions against mining the sand at the place which is located in the village of Makombe, saying the mine has been closed.",
+   "page": "t65/r2/pages/c7a3df71a7c1492d.txt"
+  },
+  "malawi:MWI-020": {
+   "place": "Chikanda",
+   "district": "Dowa",
+   "sentence": "The girls have been identified as […] (13) and […] (14) both from Chikanda village in the area of Traditional Authority Dzoole in Dowa District.",
+   "page": "t65/r2/pages/f4a010fe55d5fa0d.txt"
+  },
+  "malaysia:MYS-003": {
+   "place": "Tanjung Rhu",
+   "district": "Telok Panglima Garang",
+   "state": "Selangor",
+   "sentence": "Kapal yang berdaftar di Lome, Republik Togo, Afrika Barat dan disewakan oleh sebuah syarikat tempatan itu ditahan di kedudukan 1.7 batu nautika di perairan Tanjung Rhu, Telok Panglima Garang, dekat sini, lebih kurang jam 1.50 petang.",
+   "page": "t65/r2/pages/79bc7bf01b7862a6.txt",
+   "point": [
+    2.8289,
+    101.5015,
+    "district",
+    "Kuala Langat"
+   ]
+  },
+  "malaysia:MYS-070": {
+   "place": "Kampung Siputeh",
+   "district": "Selama",
+   "state": "Perak",
+   "sentence": "A A A Untuk berita terkini Sinar Harian, ikuti di Telegram dan TikTok kami IPOH - Kebimbangan penduduk Kampung Siputeh, Ulu Selama, di sini mengenai kegiatan mengambil pasir yang mahu dijalankan di Sungai Selama berhampiran kampung tersebut telah dimaklumkan kepada Menteri Besar, Datuk Seri Saarani Mohamad hari ini.",
+   "page": "t65/r2/pages/97e305a695c45416.txt"
+  },
+  "malaysia:MYS-128": {
+   "place": "Kuala Baru Setiu",
+   "district": "Setiu",
+   "state": "Terengganu",
+   "sentence": "13-Jun-2021, 10:18 13 Jun 2021, 10:18 Hakimie Amrie Hisamudin Share Ecoswed Initiative says the mining project at Kuala Baru Setiu has also affected endangered species such as green sea turtles and painted terrapins.",
+   "page": "t65/r2/pages/5d9cacc75122ff1d.txt",
+   "point": [
+    5.4489,
+    102.7886,
+    "district",
+    "Setiu"
+   ]
+  },
+  "maldives:MDV-034": {
+   "place": "Feevah",
+   "sentence": "Feevah Council Fined for Removing Sand and Gravel From the Beach - AO News English Edition Dhivehi Edition News Politics Lifestyle Reports Entertainment   News Feevah Council Fined for Removing Sand and Gravel From the Beach January 16, 2023 Aishath Fathuhy Sh.",
+   "page": "t65/r2/pages/6a0690afcd3ac109.txt"
+  },
+  "mali:MLI-019": {
+   "place": "Mahina",
+   "sentence": "Mahina : un jeune exploitant de sable périt dans un chavirement de pirogue - Studio Tamani - Informations, débats, magazines : toute l’actualité du Mali, en 5 langues Created with Sketch.",
+   "page": "t65/r2/pages/fa3bc556afcc47b5.txt",
+   "point": [
+    13.6061,
+    -10.7817,
+    "sub-district",
+    "Mahina"
+   ]
+  },
+  "mekong:MSW-1602": {
+   "place": "Koh Dach",
+   "district": "Chroy Changvar",
+   "state": "Phnom Penh",
+   "sentence": "ពលរដ្ឋ​រស់​នៅ​លើ​កោះដាច់​បារម្ភ​ពី​សុវត្ថិភាព ក្រោយ​ពី​ច្រាំង​ទន្លេ​មេគង្គ​បន្ត​បាក់​ស្រុត ដោយសារ​ការ​បូម​ខ្សាច់​កើនឡើង - ទូរទស្សន៍អាស៊ីសេរី ជម្លោះព្រំដែន នយោបាយ សិទ្ធិមនុស្ស",
+   "page": "t65/r2/pages/e9d22e00eff4ed6e.txt",
+   "point": [
+    11.6657,
+    104.9236,
+    "district",
+    "Chraoy Chongvar"
+   ]
+  },
+  "mekong:MSW-175": {
+   "place": "Karuo",
+   "district": "Chamdo",
+   "state": "Tibet",
+   "sentence": "” 对此，卡若区一方面责令 5 家砂石厂立即拆除采砂设备，进行生态修复；另一方面，向垃圾污染源中信建筑公司下达了整改通知书，要求其立即清理河床垃圾。",
+   "page": "t65/r2/pages/43bee50d79872089.txt",
+   "point": [
+    31.4555,
+    97.2371,
+    "sub-district",
+    "Karub District"
+   ]
+  },
+  "mekong:MSW-1980": {
+   "place": "Vinh Xuong",
+   "district": "Tan Chau",
+   "state": "An Giang",
+   "sentence": "On just a 300-meter section of the Tien River in Vinh Xuong Commune, Tan Chau Town, An Giang Province, bordering Cambodia, nearly one hundred barges and excavators owned by companies from across Vietnam spend their days hauling and moving sand.",
+   "page": "t65/r2/pages/053f7aa4e1013818.txt",
+   "point": [
+    10.8016,
+    105.1865,
+    "district",
+    "Tan Chau"
+   ]
+  },
+  "mekong:MSW-2017": {
+   "place": "Hòa Tân",
+   "district": "Cầu Kè",
+   "state": "Trà Vinh",
+   "sentence": "Riêng xã Hòa Tân (Cầu Kè, Trà Vinh) đã xử phạt 10 trường hợp khai thác cát không phép, với số tiền 50 triệu đồng (5 triệu đồng/trường hợp).",
+   "page": "t65/r2/pages/eea1a9ce534c5c6f.txt",
+   "point": [
+    9.8671,
+    106.0731,
+    "district",
+    "Cau Ke"
+   ]
+  },
+  "mekong:MSW-2042": {
+   "place": "Kut Lat",
+   "district": "Mueang Ubon Ratchathani",
+   "state": "Ubon Ratchathani",
+   "sentence": "นายชัชวาล กลิ่นกุหลาบ พร้อมกว่า 200 คน เข้ายื่นหนังสือต่อหัวหน้าศูนย์ดำรงธรรมจังหวัดอบุลราชธานี เพื่อคัดค้านกรณีสภาตำบลกุดลาด มีมติเห็นชอบอนุญาตให้ห้างหุ้นส่วนจำกัด อุบลศิริชัยก่อสร้าง ขยายเขตพื้นที่ดูดทรายในแม่น้ำมูลอีก 3 ไร่ ซึ่งเข้าใกล้ชุมชนมากขึ้น โดยอยู่ในพื้นที่ใน ต.กุดลาด",
+   "page": "t65/r2/pages/958c6ed05fb8d524.txt",
+   "point": [
+    15.2994,
+    104.8279,
+    "district",
+    "Mueang Ubon Ratchathani"
+   ]
+  },
+  "mekong:MSW-2068": {
+   "place": "Thới Trung islet",
+   "district": "Tân Phú Đông",
+   "state": "Tiền Giang",
+   "sentence": "bơm hút công suất lớn (3 phương tiện không biển kiểm soát) đã khai thác 700m 3 cát trái phép tại khu vực cù lao Thới Trung, thuộc thủy phận huyện Tân Phú Đông (Tiền Giang) giáp ranh huyện Bình Đại (tỉnh Bến Tre).",
+   "page": "t65/r2/pages/5e52263fb5ada9e7.txt",
+   "point": [
+    10.2527,
+    106.6668,
+    "district",
+    "Tan Phu Dong"
+   ]
+  },
+  "mekong:MSW-2090": {
+   "place": "Trung Nghĩa Đông",
+   "district": "Ngọk Bay",
+   "state": "Kon Tum",
+   "sentence": "quan, khẩn trương kiểm tra, xác minh tình trạng bơm hút cát có dấu hiệu trái phép trên sông Đăk Bla (đoạn qua thôn Trung Nghĩa Đông, xã Ngọk Bay).",
+   "page": "t65/r2/pages/af0113c8abaee9fa.txt",
+   "point": [
+    14.341,
+    107.975,
+    "district",
+    "Kon Tum"
+   ]
+  },
+  "mekong:MSW-2096": {
+   "place": "Cái Bè",
+   "state": "Tiền Giang",
+   "sentence": "khai thác cát sông của UBND huyện Long Hồ, tỉnh Vĩnh Long tuần tra trên tuyến sông Tiền, thuộc thủy phận huyện Cái Bè, tỉnh Tiền Giang, thì phát hiện […] cùng […] (37 tuổi, ngụ thị trấn Cái Bè, huyện Cái Bè, tỉnh Tiền Giang) đang khai thác cát sông trái",
+   "page": "t65/r2/pages/730038c774174d94.txt",
+   "point": [
+    10.3897,
+    105.94,
+    "district",
+    "Cai Be"
+   ]
+  },
+  "mekong:MSW-2097": {
+   "place": "Krông Ana",
+   "state": "Đắk Lắk",
+   "sentence": "Kỳ IV: “Cát tặc” bức tử sông Krông Nô Thứ ba, 24/06/2014 - 08:01 (Thanh tra)- Sông Krông Nô chảy qua huyện Krông Ana, Đắk Lắk với chiều dài khoảng 20km… thì đã có gần 18km được chính quyền sở tại cấp phép khai thác cát… Sự khai thác theo kiểu bát nháo, vắt kiệt tại đây",
+   "page": "t65/r2/pages/6c42b323e424cdbd.txt",
+   "point": [
+    12.489,
+    108.0453,
+    "district",
+    "Krong A Na"
+   ]
+  },
+  "mekong:MSW-2102": {
+   "place": "Nam Ka",
+   "sentence": "Một đoạn sông Krông Nô đi qua xã Nam Ka thường xuyên bị sạt lở vì nhiều nguyên nhân, trong đó có nguyên nhân lòng sông chịu cảnh khai thác cát liên tục quá mức, trong khi nguồn cát bổ sung bị chặn lại phía thượng nguồn hồ thủy điện.",
+   "page": "t65/r2/pages/770464a220ecdbec.txt",
+   "point": [
+    12.329,
+    108.2164,
+    "district",
+    "Lak"
+   ]
+  },
+  "mekong:MSW-2113": {
+   "place": "Ea Mao",
+   "district": "Tân Tiến",
+   "sentence": "Theo đó, hồi 14h15 ngày 27/11, Thủy đoàn I chủ trì, phối hợp với Phòng 8, Cục CSGT, Phòng CSGT và Phòng Cảnh sát kinh tế, Công an tỉnh Đắk Lắk và Công an xã Tân Tiến tiến hành kiểm tra tại khu vực mỏ Công ty cổ phần Vật liệu xây dựng Tây Nguyên, thuộc buôn Ea Mao, xã Tân Tiến, tỉnh Đắk Lắk.",
+   "page": "t65/r2/pages/3aee96ca2cb00513.txt"
+  },
+  "mekong:MSW-2118": {
+   "place": "Phước Long",
+   "district": "Giồng Trôm",
+   "state": "Bến Tre",
+   "sentence": "kinh tế, buôn lậu và môi trường - công an tỉnh Vĩnh Long tuần tra dọc tuyến sông Hàm Luông thuộc thủy phận xã Phước Long, tỉnh Vĩnh Long (xã Phước Long, huyện Giồng Trôm, tỉnh Bến Tre trước sáp nhập) đã phát hiện, bắt quả tang 1 ghe gỗ không biển số, có gắn thiết bị bơm",
+   "page": "t65/r2/pages/6cd557e5b4498f46.txt",
+   "point": [
+    10.1564,
+    106.4677,
+    "district",
+    "Giong Trom"
+   ]
+  },
+  "mekong:MSW-2132": {
+   "place": "Phú Ninh",
+   "district": "Tân Phú",
+   "sentence": "ngày 18/5/2026, Công an xã Tân Phú tổ chức tuần tra, kiểm soát trên tuyến sông Tiền, khi đến thủy phận thuộc ấp Phú Ninh, xã Tân Phú, Tổ công tác phát hiện 01 ghe sắt đang có hành vi khai thác cát sông trái phép nên tiến hành kiểm tra.",
+   "page": "t65/r2/pages/1874658bfb008e00.txt"
+  },
+  "mekong:MSW-2139": {
+   "place": "Tân Thành Bình",
+   "district": "Mỏ Cày Bắc",
+   "state": "Bến Tre",
+   "sentence": "tang Cao Hoàng Trung đang thực hiện hành vi khai thác cát trái phép trên tuyến sông Hàm Luông thuộc thủy phận xã Tân Thành Bình, huyện Mỏ Cày Bắc, tỉnh Bến Tre (nay là xã Tân Thành Bình, tỉnh Vĩnh Long).",
+   "page": "t65/r2/pages/376f0529ddc17b89.txt",
+   "point": [
+    10.1803,
+    106.2897,
+    "district",
+    "Mo Cay Bac"
+   ]
+  },
+  "mekong:MSW-2140": {
+   "place": "Phước Lý Nhì",
+   "district": "Quới Thiện",
+   "state": "Vĩnh Long",
+   "sentence": "Khi đến thủy phận thuộc ấp Phước Lý Nhì, xã Quới Thiện, tỉnh Vĩnh Long, Tổ tuần tra phát hiện ghe gỗ không biển số kiểm soát do N.V.Đ (sinh năm 1985, cư trú ấp Tân Thạnh, xã Phú Tân, tỉnh An Giang) và T.T.H (sinh năm 1984, cư trú ấp Tân Tiến, xã Tân Phú, tỉnh Tây Ninh) đang thực hiện hành vi khai thác cát sông trái phép.",
+   "page": "t65/r2/pages/d8febaf775dccd24.txt",
+   "point": [
+    10.0753,
+    106.1568,
+    "district",
+    "Vung Liem"
+   ]
+  },
+  "mekong:MSW-2141": {
+   "place": "An Hiệp",
+   "state": "Vĩnh Long",
+   "sentence": "Công an xã An Hiệp tăng cường xử lý các hành vi khai thác, tàng trữ, vận chuyển cát trái phép trên sông Hàm Luông - Công an tỉnh Vĩnh Long",
+   "page": "t65/r2/pages/da334e807b866c44.txt"
+  },
+  "mekong:MSW-2142": {
+   "place": "An Phú Tân",
+   "state": "Vĩnh Long",
+   "sentence": "Cảnh sát giao thông Công an tỉnh Vĩnh Long phối hợp Phòng Cảnh sát kinh tế Công an tỉnh Vĩnh Long và Công an xã An Phú Tân tổ chức tuần tra, kiểm tra trên sông Hậu.",
+   "page": "t65/r2/pages/beaad7302f8016c4.txt",
+   "point": [
+    9.8671,
+    106.0731,
+    "district",
+    "Cau Ke"
+   ]
+  },
+  "mekong:MSW-2148": {
+   "place": "Phú Túc",
+   "sentence": "Khoảng 20h, ghe di chuyển đến hàng đáy nằm cách bờ phía Vĩnh Long, thuộc xã Phú Túc, khoảng 300m.",
+   "page": "t65/r2/pages/8f491550360795c4.txt"
+  },
+  "mekong:MSW-350": {
+   "place": "Vinh Xuong",
+   "state": "An Giang",
+   "sentence": "A customs official in Vinh Xuong said around 30 companies from An Giang and other provinces have set up representative offices in the area to purchase Cambodian sand for infrastructure and construction projects. Multiple layers of agents are involved in the trade, contributing to price differences, the official added.",
+   "page": "t65/r2/pages/28430c4b28e00b95.txt",
+   "point": [
+    10.8016,
+    105.1865,
+    "district",
+    "Tan Chau"
+   ]
+  },
+  "mekong:MSW-356": {
+   "place": "Vinh Xuong",
+   "district": "Tan Chau",
+   "state": "An Giang",
+   "sentence": "volumes of sand have been imported into Vietnam from Cambodia On just a 300-meter section of the Tien River in Vinh Xuong Commune, Tan Chau Town, An Giang Province, nearly one hundred barges and excavators owned by companies from across Vietnam spend their days hauling and",
+   "page": "t65/r2/pages/10ac7350f1565a25.txt",
+   "point": [
+    10.8016,
+    105.1865,
+    "district",
+    "Tan Chau"
+   ]
+  },
+  "mekong:MSW-422": {
+   "place": "Châu Thành",
+   "state": "Hậu Giang",
+   "sentence": "Mekong Delta suffers from coastal erosion, landslides Landslides in the Mekong Delta causing serious erosion A group of local officials examine a land erosion site in Hậu Giang Province's Chau Thanh District in the Mekong Delta last week.",
+   "page": "t65/r2/pages/b6eb44af34f74869.txt"
+  },
+  "mekong:MSW-531": {
+   "place": "Tân Phú Đông",
+   "state": "Tiền Giang",
+   "sentence": "cửa Đại Thứ Hai, 06/02/2023, 21:56 (GMT+7) Theo dõi Báo Đồng Tháp trên (ABO) Ngày 6-2, Công an huyện Tân Phú Đông, tỉnh Tiền Giang cho biết, Tổ công tác đã tuần tra, mật phục phát hiện 3 phương tiện cùng với 6 người đang khai thác cát trên tuyến sông cửa",
+   "page": "t65/r2/pages/930570110dd6d018.txt",
+   "point": [
+    10.2527,
+    106.6668,
+    "district",
+    "Tan Phu Dong"
+   ]
+  },
+  "mekong:MSW-942": {
+   "place": "Chroy Changva",
+   "district": "Phnom Penh",
+   "sentence": "(Matt Blomberg/The Cambodia Daily) Home News News Shifting Sand and Lost Land in Chroy Changva April 11, 2014 by Matt Blomberg This time last year, villagers were pulling nets full of fish and piles of morning glory from the Chroy Changva wetlands.",
+   "page": "t65/r2/pages/b09af9eebdc2dccf.txt"
+  },
+  "mexico:MEX-063": {
+   "place": "Morro Blanco",
+   "state": "Baja California",
+   "sentence": "realizaron un Operativo en Zona de Playa y Zona Federal Marítimo Terrestre en un predio conocido como “Morro Blanco”, localizado a 137 km al sur del poblado de Bahía de Los Ángeles, en las costas del Golfo de California y al interior de la",
+   "page": "t65/r2/pages/1d5aa300e5a83ef9.txt"
+  },
+  "mexico:MEX-095": {
+   "place": "Calatraba",
+   "district": "Palenque",
+   "state": "Chiapas",
+   "sentence": "del mono saraguato, fue hallado muerto ayer lunes, con cinco impactos de bala en el cuerpo, en la comunidad de Calatraba, en el municipio de Palenque, Chiapas.",
+   "page": "t65/r2/pages/038f6407f3b02e12.txt",
+   "point": [
+    17.444,
+    -91.8126,
+    "district",
+    "Palenque"
+   ]
+  },
+  "mongolia:MNG-006": {
+   "place": "Khan-Uul",
+   "district": "Ulaanbaatar",
+   "sentence": "Хан-Уул дүүргийн XIII хороо буюу Био комбинат, Шувуун фабрикийн иргэдийн зүгээс шөнө дөлөөр хайрга, дайрга тээвэрлэж буй талаар удаа дараа гомдол гаргасаар иржээ.",
+   "page": "t65/r2/pages/a5cff605c909f3ef.txt",
+   "point": [
+    47.8085,
+    106.7193,
+    "district",
+    "Khan-Uul"
+   ]
+  },
+  "montenegro:MNE-006": {
+   "place": "Slatina",
+   "district": "Mojkovac",
+   "sentence": "\"On je ovo krivično djelo izvršio na način što je, kako se sumnja, u dužem vremenskom periodu vrsio eksploataciju riječnog nanosa - šljunka i pijeska, u mjestu Slatina, koji potiče iz rijeke Tare, bez odobrenja nadležnog organa\", saopštila je Uprava policije.",
+   "page": "t65/r2/pages/22d6b62597ec83e3.txt",
+   "point": [
+    42.9797,
+    19.4747,
+    "municipality",
+    "Mojkovac Municipality"
+   ]
+  },
+  "montenegro:MNE-029": {
+   "place": "Bojana",
+   "district": "Ulcinj",
+   "sentence": "Tužilaštvo istražuje krađu pijeska sa Bojane",
+   "page": "t65/r2/pages/298f521f66797e64.txt",
+   "point": [
+    41.9656,
+    19.2906,
+    "municipality",
+    "Ulcinj Municipality"
+   ]
+  },
+  "montenegro:MNE-038": {
+   "place": "Skakavac",
+   "district": "Berane",
+   "sentence": "Umjesto da sanira put kod Skakavca, Bemax vadi šljunak iz Lima",
+   "page": "t65/r2/pages/b3d17d9be79199d8.txt",
+   "point": [
+    42.8308,
+    19.8572,
+    "municipality",
+    "Berane Municipality"
+   ]
+  },
+  "morocco:MAR-002": {
+   "place": "Forêt Diplomatique",
+   "sentence": "ton ferme, dénoncent qu’elle qualifient d’extraction illégale et massive de sable dans la zone sensible de la Forêt Diplomatique et mettent en garde contre les conséquences économiques et environnementales de ce phénomène.** Dans ces correspondances, le syndicat évoque des pratiques",
+   "page": "t65/r2/pages/97cbb0404654b4da.txt",
+   "point": [
+    35.5673,
+    -5.891,
+    "district",
+    "Prefecture of Tangier - Assilah"
+   ]
+  },
+  "morocco:MAR-036": {
+   "place": "Houara beach",
+   "sentence": "ووفق المعطيات التي توصلت بها الجريدة، أوقف رجال الدرك الملكي شاحنة من الحجم الكبير تهم بسرقة كمية تقدر بحوالي 17 مترا مكعبا من رمال شاطئ هوارة في الساحل الفاصل بين طنجة وأصيلة.",
+   "page": "t65/r2/pages/6a963a707449c1de.txt",
+   "point": [
+    35.5673,
+    -5.891,
+    "district",
+    "Prefecture of Tangier - Assilah"
+   ]
+  },
+  "morocco:MAR-052": {
+   "place": "Sidi Taibi",
+   "district": "Kenitra",
+   "sentence": "الدرك الملكي يُحبط عملية سرقة كميات كبيرة من الرمال شارك ALALAM24.M الخميس 28 مارس 2024 العالم24 , في إطار حملات مكافحة سرقة الرمال التي تُلحق ضررًا كبيرًا بالبيئة والاقتصاد الوطني، تمكنت عناصر الدرك الملكي بمركز سيدي الطيبي، صباح اليوم الخميس موافق 28 مارس 2024، من إلقاء القبض على شخصين متلبسين بسرقة كميات مهمة من الرمال.",
+   "page": "t65/r2/pages/f93efb1f1f46323c.txt",
+   "point": [
+    34.5849,
+    -6.2611,
+    "district",
+    "Kenitra"
+   ]
+  },
+  "morocco:MAR-053": {
+   "place": "Moulay Bousselham",
+   "district": "Kenitra",
+   "sentence": "وحسب مصادر من منطقة مولاي بوسلهام، فإن الشاحنة المحملة بالرمال “المسروقة” كانت تسير بسرعة جنونية تفوق 140 كلم في الساعة، في طريق ضيقة وبها حفر، وذلك في تسابق مع الزمان، لتفادي وجود السدود القضائية لرجال الدرك التي تبدأ في مزاولة عملها في حدود الساعة السادسة صباحا، حسب ذات المصدر.",
+   "page": "t65/r2/pages/e69d31527091ca3b.txt",
+   "point": [
+    34.5849,
+    -6.2611,
+    "district",
+    "Kenitra"
+   ]
+  },
+  "morocco:MAR-058": {
+   "place": "Cala beach",
+   "district": "Moulay Bousselham",
+   "sentence": "C’est ainsi que les éléments de Gendarmerie royale de Moulay Bousselham en charge de surveiller les côtes de la zone ont repéré deux camions stationnés non loin d’une carrière de sable non autorisée sur la plage Cala.",
+   "page": "t65/r2/pages/2ff0d5f57b7e4d38.txt",
+   "point": [
+    34.5849,
+    -6.2611,
+    "district",
+    "Kenitra"
+   ]
+  },
+  "morocco:MAR-082": {
+   "place": "Diplomatic Forest",
+   "district": "Tangier",
+   "sentence": "إحباط سرقة رمال بالغابة الدبلوماسية الرئيسية سياسة جهات مجتمع اقتصاد حوادث السلطة الرابعة فن وثقافة تمازيغت رياضة صوت وصورة خارج الحدود تابعنا على : جميع الأخبار الأخبار الرئيسية‎ Hespress",
+   "page": "t65/r2/pages/47c8a5c23c9a518e.txt",
+   "point": [
+    35.5673,
+    -5.891,
+    "district",
+    "Prefecture of Tangier - Assilah"
+   ]
+  },
+  "mozambique:MOZ-035": {
+   "place": "Bazaruto archipelago",
+   "sentence": "Existindo uma proposta em curso para alterar os actuais limites do Parque, passando a incorporar todas as ilhas que compõem o arquipélago, para o presente plano, o Arquipélago do Bazaruto, será tratado como unidade integral do Parque.",
+   "page": "t65/r2/pages/91fb584b2c343fe1.txt"
+  },
+  "myanmar:MMR-033": {
+   "place": "Wae Gyi",
+   "district": "Monyo",
+   "state": "Bago",
+   "sentence": "႐ွိသလုိ ကန့္ကြက္တဲ့ ႐ြာသားေတြဟာလည္း ၀တၱရား ေနွာင့္ယွက္မႈနဲ့ တရားစြဲဆုိခံေနရပါတယ္။ ဧရာ၀တီျမစ္ကမ္းမွာ တည္ထားတဲ့ မိုးညိုျမို့နယ္ ၀ဲၾကီးနဲ့ လက္ပံသားေက်း႐ြာေတြမွာ စီးပြားျဖစ္သဲနဲ့ ေက်ာက္စရစ္ထုတ္တဲ့ ေမာ္ေတာ္ေတြဟာ ျမစ္ထဲကေန ေက်ာက္ေတြ စုပ္ယူတဲ့ အတြက္ ေျမလြွႊာေတြ ပ်က္စီးျပီး ျမစ္ကမ္းနံေဘးက",
+   "page": "t65/r2/pages/2d07a2372358ad2f.txt",
+   "point": [
+    18.1109,
+    95.4618,
+    "sub-district",
+    "Monyo"
+   ]
+  },
+  "namibia:NAM-003": {
+   "place": "Ondando",
+   "district": "Oniipa",
+   "sentence": "Environment and Tourism is set to charge and take to court two northern companies for illegally mining sand at a pit at Ondado at Oniipa.",
+   "page": "t65/r2/pages/bde2d8f2288fba21.txt"
+  },
+  "namibia:NAM-018": {
+   "place": "Oneeya",
+   "district": "Okalongo",
+   "state": "Omusati",
+   "sentence": "storm Home » Blog » Traditional authority in sand mining storm National 2022-07-15 2022-07-15 By Festus Hamalwa Oneeya – Residents of Oneeya village in the Okalongo constituency of Omusati have expressed frustration over sand mining activities in their area, which",
+   "page": "t65/r2/pages/4283ccc179aa7187.txt"
+  },
+  "namibia:NAM-024": {
+   "place": "Ondando C",
+   "district": "Oniipa",
+   "state": "Oshikoto",
+   "sentence": "This move comes following the environment ministry’s decision to suspend OTA’s mining licence at Ondando C burrow at Oniipa after it observed some irregularities, which led to a violation of the environmental clearance certificate.",
+   "page": "t65/r2/pages/bd999d3a0ca6505b.txt"
+  },
+  "namibia:NAM-027": {
+   "place": "Adhimbo",
+   "district": "Onethindi",
+   "state": "Oshikoto",
+   "sentence": "The Adhimbo sand mine is located a few kilometres east of Onethindi along the Ondangwa-Tsumeb main road.",
+   "page": "t65/r2/pages/cc345b03e6678bca.txt"
+  },
+  "namibia:NAM-043": {
+   "place": "Ondando C",
+   "district": "Oniipa",
+   "state": "Oshikoto",
+   "sentence": "MINING…COMMUNITY FIGHTS THE ONDONGA News 27 September 2021 By: Wonder Guchu and Leonard Haufiku The communities from Ondando C have requested that all illegal sand and gravel mining activities in Oniipa Constituency and Oshikoto region must be stopped, and environmental laws must",
+   "page": "t65/r2/pages/854824c3a0e1094c.txt"
+  },
+  "namibia:NAM-058": {
+   "place": "Groot Aub",
+   "sentence": "Sand miners who have been mining along the Groot Aub’s Usib River are allegedly on the verge of losing property to commercial banks, as they struggle to pay back loans for equipment, while many jobs have been lost.",
+   "page": "t65/r2/pages/d253bc25052cfba0.txt"
+  },
+  "nepal:NPL-049": {
+   "place": "Piparari",
+   "district": "Parsa",
+   "sentence": "Police Force personnel clashed with a group of Indian smugglers while they were mining sand from Auraha Stream in Piparari VDC, Parsa district, on Wednesday.",
+   "page": "t65/r2/pages/e11ac66943693116.txt"
+  },
+  "nepal:NPL-050": {
+   "place": "Golbazar",
+   "district": "Siraha",
+   "sentence": "Excavation begins before permitted date at Siraha’s Gagane Khola - OnlineKhabar English News Siraha, September 13 A contractor awarded a contract to extract riverbed materials from the Gagane Khola in Golbazar Municipality, Siraha, has reportedly carried out excavation several days before the permitted date.",
+   "page": "t65/r2/pages/29da883890747e67.txt",
+   "point": [
+    26.8144,
+    86.3463,
+    "sub-district",
+    "Golbazar"
+   ]
+  },
+  "nepal:NPL-058": {
+   "place": "Jagarnathpur",
+   "district": "Parsa",
+   "sentence": "The APF Spokesperson, DIG Raju Aryal, claims the clash ensued after the police personnel tried to block the smugglers from smuggling sand from the local Oriyakhola in Jagarnathpur rural municipality-1 of the district.",
+   "page": "t65/r2/pages/4fb68a778dc3bbfc.txt",
+   "point": [
+    27.1392,
+    84.7251,
+    "sub-district",
+    "Jagarnathpur"
+   ]
+  },
+  "nepal:NPL-081": {
+   "place": "Tilottama",
+   "district": "Rupandehi",
+   "sentence": "बुटवल उपमहानगरपालिका, तिलोत्तमा नगरपालिका, शुद्धोधन र सियारी गाउँपालिकाले मापदण्ड पालना गरी उत्खनन् गर्न र तोकिएको ठाउँमा घाटगद्दी गर्न ठेक्का लगाएका छन् ।",
+   "page": "t65/r2/pages/843fdb8c96ce2e81.txt",
+   "point": [
+    27.608,
+    83.4884,
+    "sub-district",
+    "Tillotama"
+   ]
+  },
+  "nepal:NPL-087": {
+   "place": "Lahan",
+   "district": "Siraha",
+   "sentence": "लहानस्थित झवाई खोलाबाट अनधिकृत रुपमा नदीजन्य सामग्री निकाल्न खोज्दा डिभिजन वन कार्यालय सिरहाले एउटा डोजर र दुईटा टिपर नियन्त्रणमा लिएको छ ।",
+   "page": "t65/r2/pages/a327626ff080d496.txt",
+   "point": [
+    26.7564,
+    86.4836,
+    "sub-district",
+    "Lahan"
+   ]
+  },
+  "nepal:NPL-173": {
+   "place": "Dhangadhimai",
+   "district": "Siraha",
+   "sentence": "धनगढीमाई नगरपालिका–१२ र १३ स्थित सर्रे खोला सामुदायिक वन क्षेत्र भित्रबाट विना इजाजत ढुङ्गा, गिटी, वालुवा उत्खनन गरिरहेको अवस्थामा गत १५ मंसिरमा जेसीबी र ७ वटा ट्याक्टरसहित केही व्यक्तिलाई वन कार्यालय र प्रहरी टोलीले पक्राउ गरेको थियो ।",
+   "page": "t65/r2/pages/7584ac573d4acbb7.txt",
+   "point": [
+    26.8104,
+    86.4161,
+    "sub-district",
+    "Dhangadhimai"
+   ]
+  },
+  "nepal:NPL-215": {
+   "place": "Jagarnathpur",
+   "district": "Parsa",
+   "sentence": "पर्सा जिल्लाको जगरनाथपुर गाउँपालिका वडा नं १ पिपलाडी बिसनपुर रहेको ओरिया खोलाबाट भारतीय पक्षले एकतर्फीरुपमा अवैध बालुवा उत्खनन गर्नेक्रम रोकिएको छैन ।",
+   "page": "t65/r2/pages/3bfb1ee2792d65f5.txt",
+   "point": [
+    27.1392,
+    84.7251,
+    "sub-district",
+    "Jagarnathpur"
+   ]
+  },
+  "nepal:NPL-224": {
+   "place": "Dhangadhimai",
+   "district": "Siraha",
+   "sentence": "म्याराडोनाको मृत्यु प्रकरण : उपचारमा संलग्न ६ स्वास्थ्यकर्मी दोषी ठहर, १० वर्षसम्म जेल सजाय अवैध उत्खनन् गरेको भन्दै धनगढीमाई नगरपालिकाका प्रशासकीय अधिकृतसहित १८ जनाविरुद्ध मुद्दा रातोपाटी संवाददाता बुधबार, ०४ पुस २०८०, २० : २१ रातोपाटी संवाददाता बुधबार, ०४ पुस २०८० सिरहा ।",
+   "page": "t65/r2/pages/d75787cdd0d449bb.txt",
+   "point": [
+    26.8104,
+    86.4161,
+    "sub-district",
+    "Dhangadhimai"
+   ]
+  },
+  "nepal:NPL-225": {
+   "place": "Karjanha",
+   "district": "Siraha",
+   "sentence": "उनीमाथि कर्जन्हा नगरपालिका १ बल्टीयास्थित चुरे वन क्षेत्र भित्रको कमला नदी बगरबाट अवैध रूपमा गिट्टी, बालुवा उत्खनन गरी खरिद बिक्रीमा संलग्न रहेको आरोप लागेको छ ।",
+   "page": "t65/r2/pages/e1050e927d592c32.txt",
+   "point": [
+    26.8679,
+    86.1818,
+    "sub-district",
+    "Karjanha"
+   ]
+  },
+  "nepal:NPL-246": {
+   "place": "Sunwal",
+   "district": "Nawalparasi West",
+   "sentence": "पश्चिम नवलपरासीको सुनवल नगरपालिकाले नदीजन्य सामग्रीको चोरी निकासी रोक्न ‘चोरी निकासी नियन्त्रण अभियान’ सञ्चालन गरेको छ ।",
+   "page": "t65/r2/pages/adfa8bf8a07352de.txt",
+   "point": [
+    27.6177,
+    83.6677,
+    "sub-district",
+    "Sunwal"
+   ]
+  },
+  "netherlands:NLD-040": {
+   "place": "Tweede Maasvlakte",
+   "district": "Rotterdam",
+   "sentence": "Ook onder water brengen we zand aan, dit wordt gestort op de zeebodem, ten westen van de Tweede Maasvlakte.",
+   "page": "t65/r2/pages/2e47d409a96fabff.txt",
+   "point": [
+    51.931,
+    4.4869,
+    "district",
+    "Rotterdam"
+   ]
+  },
+  "new-zealand:NZL-045": {
+   "place": "Clarkville",
+   "district": "Waimakariri",
+   "state": "Canterbury",
+   "sentence": "Environment Local Democracy Reporting Gravel truck nightmare: $100,000 to be spent on seeking a solution Thu, Dec 10 Clarkville residents protest the increase in gravel haulage trucks on their local roads earlier this year.",
+   "page": "t65/r2/pages/5d385b8f535dc358.txt",
+   "point": [
+    -43.2488,
+    172.3116,
+    "district",
+    "Waimakariri District"
+   ]
+  },
+  "nigeria:NGA-102": {
+   "place": "Ibagwa",
+   "state": "Akwa Ibom",
+   "sentence": "Residents in at least four villages in Ibagwa and Abak Usong Atai communities said the degradation has made them ‘seasonal migrants’ as their lands are often flooded and their farmland devastated.",
+   "page": "t65/r2/pages/d97d67d52ad369d6.txt",
+   "point": [
+    5.013,
+    7.7713,
+    "district",
+    "Abak"
+   ]
+  },
+  "nigeria:NGA-133": {
+   "place": "Lagasa",
+   "district": "Ibeju-Lekki",
+   "state": "Lagos",
+   "sentence": "Community protests illegal dredging activities in Lagos Anayo Ezugwu April 21, 2022 2 minute read Residents of a Lagas Community, a suburb of Ibeju Lekki Local Government, have protested against illegal dredging going on in the community.",
+   "page": "t65/r2/pages/15ec64d37cef7521.txt",
+   "point": [
+    6.4555,
+    3.9006,
+    "district",
+    "Ibeju Lekki"
+   ]
+  },
+  "pakistan:PAK-010": {
+   "place": "Deh Kand Jhang",
+   "district": "Malir",
+   "state": "Sindh",
+   "sentence": "However, the wide-scale extraction of gravel from the Deh Kand Jhang in Gadap area of Malir district has also become a grave ecological concern, which is believed to affecting the local waterbeds.",
+   "page": "t65/r2/pages/08c6c22670800fd4.txt",
+   "point": [
+    25.2014,
+    67.2411,
+    "sub-district",
+    "Gadap Town"
+   ]
+  },
+  "pakistan:PAK-013": {
+   "place": "Malir",
+   "district": "Karachi",
+   "state": "Sindh",
+   "sentence": "Mirwani’s letter submitted to the commissioner Karachi alleged that illegal sand and gravel excavation had resumed in various parts of District Malir.",
+   "page": "t65/r2/pages/23479c1040bab3aa.txt",
+   "point": [
+    24.8932,
+    67.2001,
+    "sub-district",
+    "Malir"
+   ]
+  },
+  "pakistan:PAK-031": {
+   "place": "Memon Goth",
+   "district": "Malir",
+   "state": "Sindh",
+   "sentence": "دونوں پولیس کی انتہائی مطلوب فہرست میں شامل تھے۔ ملزمان کے خلاف مقدمہ درج کر کے تفتیش کا دائرہ وسیع کر دیا گیا ہے۔ میمن گوٹھ پولیس نے دورانِ گشت کارروائی کرتے ہوئے ملیر ندی کے قریب سے غیر قانونی مٹی کی کھدائی اور ترسیل میں ملوث ملزم مجید اللہ ولد قربان علی کو گرفتار کیا۔ اس",
+   "page": "t65/r2/pages/0c5e84f58bbec2a1.txt",
+   "point": [
+    24.8932,
+    67.2001,
+    "sub-district",
+    "Malir"
+   ]
+  },
+  "pakistan:PAK-034": {
+   "place": "Malir",
+   "district": "Karachi",
+   "state": "Sindh",
+   "sentence": "کمشنر کراچی نے ڈسٹرکٹ ملیر میں 2 ماہ کے لیے ریتی اور بجری نکالنے پر دفعہ 144 نافذ کر دی۔ ) کمشنر کراچی سید حسن نقوی نے ڈسٹرکٹ ملیر میں بجری اور ریتی نکانے پر پابندی کا نوٹی فکیشن",
+   "page": "t65/r2/pages/7e6425dd227d10ba.txt",
+   "point": [
+    24.8932,
+    67.2001,
+    "sub-district",
+    "Malir"
+   ]
+  },
+  "pakistan:PAK-054": {
+   "place": "Kotli",
+   "sentence": "کشمیر: کوٹلی میں مزدور اپنے گدھوں سمیت سڑکوں پر نکل آئے،’روزگار چھینا جا رہا ہے‘",
+   "page": "t65/r2/pages/0503f81882731221.txt",
+   "point": [
+    33.4049,
+    73.9661,
+    "sub-district",
+    "KOTLI"
+   ]
+  },
+  "pakistan:PAK-055": {
+   "place": "Malir River",
+   "district": "Malir",
+   "state": "Sindh",
+   "sentence": "ٹیکنالوجی بزنس رائے بلاگ ویڈیوز آپ کا دن راؤ انوار کے روپوش ہوتے ہی ان کے کالے دھندے بھی بند راؤ انوار کے زیرِ سرپرستی ملیر ندی اور اس کے ملحقہ علاقوں سے ریتی، پتھر اور بجری چوری ہوتا تھا جو اب بند ہوگیا ہے ویب ڈیسک January 30, 2018 facebook",
+   "page": "t65/r2/pages/8970ec693f456e73.txt",
+   "point": [
+    24.8932,
+    67.2001,
+    "sub-district",
+    "Malir"
+   ]
+  },
+  "panama:PAN-001": {
+   "place": "Pacora beach",
+   "district": "Panamá",
+   "sentence": "julio, MiAMBIENTE, junto con la Policía Nacional y el Ministerio Público, llevó a cabo un operativo en la playa de Pacora, resultando en la detención de 12 personas y la confiscación de 5 camiones involucrados en la extracción ilegal de arena.",
+   "page": "t65/r2/pages/6c63d212a0d288e2.txt",
+   "point": [
+    9.1151,
+    -79.2427,
+    "sub-district",
+    "PACORA"
+   ]
+  },
+  "panama:PAN-015": {
+   "place": "Portobelo",
+   "state": "Colón",
+   "sentence": "Noris Karina Toribio, de la ANAM, realizó una inspección ocular en respuesta a los quejosos que viven alarmados porque con frecuencia se ven camiones articulados y volquetes que transportan materiales como arena y piedras desde las playas de Portobelo.",
+   "page": "t65/r2/pages/b79e575ec78890e3.txt",
+   "point": [
+    9.494,
+    -79.643,
+    "district",
+    "Portobelo"
+   ]
+  },
+  "panama:PAN-019": {
+   "place": "Pacora",
+   "district": "Panamá",
+   "sentence": "Radiografía de una playa que clama por auxilio: Pacora lunes 21 diciembre 2026 Cargando clima… NEWSLETTER Panamá Nacional Política Polígrafo Publicando Historia Información útil Mundo América Economía Deportes",
+   "page": "t65/r2/pages/21b209071173d07f.txt",
+   "point": [
+    9.1151,
+    -79.2427,
+    "sub-district",
+    "PACORA"
+   ]
+  },
+  "panama:PAN-021": {
+   "place": "Paso Ancho",
+   "district": "Tierras Altas",
+   "state": "Chiriquí",
+   "sentence": "presentó una solicitud de concesión al Ministerio de Comercio e Industrias que fue aprobada para la explotación de material metálico ( grava de río ) en una zona de 102.80 hectáreas, ubicadas en los corregimientos de Nueva California y Paso Ancho, donde también se podrían ver afectadas algunas fincas privadas.",
+   "page": "t65/r2/pages/4612ea41f587b85f.txt",
+   "point": [
+    8.7967,
+    -82.666,
+    "sub-district",
+    "Volcán"
+   ]
+  },
+  "panama:PAN-025": {
+   "place": "La Mesa de San Martín",
+   "sentence": "cerca de la cuenca 146 del río Pacora y otros afluentes mantiene en alerta a los residentes de la comunidad de La Mesa de San Martín y áreas aledañas, que ya en el pasado experimentaron falta de agua potable y contaminación de ríos y quebradas como consecuencia de esta",
+   "page": "t65/r2/pages/b268a0f1cf8ce6ef.txt"
+  },
+  "panama:PAN-026": {
+   "place": "Portobelo",
+   "state": "Colón",
+   "sentence": "Extracción ilegal de arena en Portobelo",
+   "page": "t65/r2/pages/68a210343248d479.txt",
+   "point": [
+    9.494,
+    -79.643,
+    "district",
+    "Portobelo"
+   ]
+  },
+  "panama:PAN-029": {
+   "place": "Alanje",
+   "state": "Chiriquí",
+   "sentence": "Las concesiones para la extracción de arena en el distrito de Alanje, que se dieron en pasadas administraciones ponen en pelig...",
+   "page": "t65/r2/pages/b17211e3ca2e5b38.txt",
+   "point": [
+    8.3819,
+    -82.6216,
+    "district",
+    "Alanje"
+   ]
+  },
+  "papua-new-guinea:PNG-003": {
+   "place": "Gabensis",
+   "district": "Huon Gulf",
+   "state": "Morobe",
+   "sentence": "I appeal to my community to form a ward disaster committee to help in such times.” Gabensis ward three youth president Steven Jim, was one who had lost his home during the flood.",
+   "page": "t65/r2/pages/b4d49778abd557ad.txt",
+   "point": [
+    -6.6819,
+    146.578,
+    "sub-district",
+    "Wampar Rural LLG"
+   ]
+  },
+  "paraguay:PRY-008": {
+   "place": "Tekohapoty",
+   "district": "Yasy Cañy",
+   "sentence": "Especialmente, los indígenas de la comunidad Tekohapoty lamentan la inacción del Ministerio Público y de la Secretaría del Ambiente (Seam) para salvar el arroyo donde se refugian en tiempos de calor y también utilizan sus aguas para lavar ropas.",
+   "page": "t65/r2/pages/e7227c09ebe007da.txt",
+   "point": [
+    -24.5626,
+    -55.8698,
+    "district",
+    "Yasy Kañy"
+   ]
+  },
+  "paraguay:PRY-042": {
+   "place": "Mayor Otaño",
+   "state": "Itapúa",
+   "sentence": "Itapúa Vecinos, estudiantes y una Junta de Saneamiento del distrito de Mayor Otaño, departamento de Itapúa, denuncian desde el 2019 la explotación irregular y desmedida de la duna de arena de Parejha, en la playa otañense sobre el río Paraná, por parte de una empresa privada, la Arenera Bernal.",
+   "page": "t65/r2/pages/ba3fb4aa8d9b6e27.txt",
+   "point": [
+    -26.2783,
+    -54.7689,
+    "district",
+    "Mayor Otaño"
+   ]
+  },
+  "paraguay:PRY-043": {
+   "place": "María Antonia",
+   "state": "Paraguarí",
+   "sentence": "Denuncian extracción irregular de arena del Tebicuary, en María Antonia - Nacionales - ABC Color ABC 23 de diciembre de 2026 Ir a ABC en el Este Madrugada ABC ABC TV de 00:00:00 a 04:59:00 Ver ABC TV Madrugada ABC ABC Cardinal",
+   "page": "t65/r2/pages/a974fdbfa6fbada8.txt"
+  },
+  "peru:PER-008": {
+   "place": "Machupicchu",
+   "district": "Urubamba",
+   "state": "Cusco",
+   "sentence": "autor del delito de contaminación, en la modalidad de minería ilegal agravada, dentro del santuario histórico de Machupicchu.",
+   "page": "t65/r2/pages/c2ce8b94909e61f9.txt",
+   "point": [
+    -13.2573,
+    -72.2887,
+    "district",
+    "Urubamba"
+   ]
+  },
+  "peru:PER-048": {
+   "place": "Paimas",
+   "district": "Ayabaca",
+   "sentence": "canteras de minería que contaminan río Quiroz 27/04/2018 • Redacción ProActivo Fiscal halló canteras en río Quiroz de Paimas.",
+   "page": "t65/r2/pages/2a2d0e1975824809.txt",
+   "point": [
+    -4.7142,
+    -79.8135,
+    "district",
+    "Ayabaca"
+   ]
+  },
+  "peru:PER-059": {
+   "place": "Kimbiri",
+   "sentence": "Enterados del problema, los funcionarios de la municipalidad de Kimbiri indicaron que la única entidad encargada de otorgar permisos para la extracción de agregados es la municipalidad, previa evaluación.",
+   "page": "t65/r2/pages/494a7b616daf9d61.txt",
+   "point": [
+    -12.3505,
+    -72.9235,
+    "district",
+    "La Convencion"
+   ]
+  },
+  "philippines:PHL-017": {
+   "place": "Marilog",
+   "district": "Davao City",
+   "sentence": "Patumbon Published on : Nov 20, 2024, 4:15 pm Copied A DAVAO City-based environmental group encourages the city government to expand its investigation into other areas along the Tamugan River following the arrest of 13 individuals involved in illegal quarrying activities in the Tamugan River in Marilog District.",
+   "page": "t65/r2/pages/1a039df2997755ba.txt",
+   "point": [
+    7.2644,
+    125.4189,
+    "sub-district",
+    "Davao City"
+   ]
+  },
+  "philippines:PHL-041": {
+   "place": "Malamba",
+   "district": "Davao City",
+   "sentence": "men allegedly involved in an illegal quarry operation were arrested during an entrapment operation in Barangay Malamba, Marilog District, Davao City.",
+   "page": "t65/r2/pages/b512901e5ac6aebb.txt",
+   "point": [
+    7.2644,
+    125.4189,
+    "sub-district",
+    "Davao City"
+   ]
+  },
+  "philippines:PHL-043": {
+   "place": "Marilog",
+   "district": "Davao City",
+   "sentence": "quarrying in Tamugan Thirteen individuals allegedly involved in illegal quarrying operations near the Tamugan River in Marilog District are facing legal charges after being arrested on Monday, November 18, 2024.",
+   "page": "t65/r2/pages/23125c28b30b89a6.txt",
+   "point": [
+    7.2644,
+    125.4189,
+    "sub-district",
+    "Davao City"
+   ]
+  },
+  "philippines:PHL-077": {
+   "place": "Pilaway",
+   "district": "Infanta",
+   "state": "Quezon",
+   "sentence": "a mini dump truck being driven by […] in Barangay Pilaway.",
+   "page": "t65/r2/pages/09bc74ded878ae35.txt",
+   "point": [
+    14.6756,
+    121.5483,
+    "sub-district",
+    "Infanta"
+   ]
+  },
+  "philippines:PHL-078": {
+   "place": "San Felipe",
+   "state": "Zambales",
+   "sentence": "(Photos from PAMALAKAYA) MANILA, Philippines—More than 300 Agoho trees that once lined the shores of San Felipe, Zambales, have been uprooted due to rapid coastal erosion, which a national fishers’ group blamed on ongoing dredging operations in the province.",
+   "page": "t65/r2/pages/917eebc3864737c7.txt",
+   "point": [
+    15.074,
+    120.1182,
+    "sub-district",
+    "San Felipe"
+   ]
+  },
+  "philippines:PHL-082": {
+   "place": "Poblacion",
+   "district": "Boljoon",
+   "state": "Cebu",
+   "sentence": "extracting sand and gravel illegally from a river in sitio Kalimang, Barangay Poblacion Boloab in the southern town of Boljoon around 10:50 am last Thursday.",
+   "page": "t65/r2/pages/f2bf940e0b13694c.txt",
+   "point": [
+    9.6409,
+    123.4453,
+    "sub-district",
+    "Boljoon"
+   ]
+  },
+  "philippines:PHL-104": {
+   "place": "Tagoloan",
+   "state": "Misamis Oriental",
+   "sentence": "538, the Philippine Veterans Investment Development Corporation (Phividec) Industrial Authority is a government-owned and controlled corporation (GOCC) that manages the 3,000-hectare property spanning 13 villages in two towns—Tagoloan and Villanueva.",
+   "page": "t65/r2/pages/d9b26e1e7fd61059.txt",
+   "point": [
+    8.5353,
+    124.7896,
+    "sub-district",
+    "Tagoloan"
+   ]
+  },
+  "philippines:PHL-106": {
+   "place": "Subang Daku",
+   "district": "Sogod",
+   "state": "Southern Leyte",
+   "sentence": "Mercado’s order for the police to arrest and detain 11 workers at a crushing plant for gravel and sand in Subang Daku, Sogod on Oct.",
+   "page": "t65/r2/pages/3c749d785414d650.txt",
+   "point": [
+    10.4486,
+    124.9955,
+    "sub-district",
+    "Sogod"
+   ]
+  },
+  "philippines:PHL-116": {
+   "place": "Marang-Marang",
+   "district": "Isabela City",
+   "sentence": "The Philippine Coast Guard (PCG) apprehends a motorboat and seize several sacks of sand for illegal quarrying in the waters of Marang-Marang village, Malamawi Island, Isabela City, the capital of Basilan province on Sunday, February 26, 2023.",
+   "page": "t65/r2/pages/10e2f82a990018f5.txt",
+   "point": [
+    6.6442,
+    121.9887,
+    "sub-district",
+    "City of Isabela"
+   ]
+  },
+  "poland:POL-015": {
+   "place": "Kuźnica",
+   "sentence": "Gorąca Linia Wasze Fakty Prześlij informacje Radio RMF24 PODCASTY SŁUCHAJ RMF24 Regiony Trójmiasto Plaża w Kuźnicy dwa razy szersza.",
+   "page": "t65/r2/pages/033279e70350df94.txt",
+   "point": [
+    54.7083,
+    18.6515,
+    "sub-district",
+    "Jastarnia"
+   ]
+  },
+  "poland:POL-036": {
+   "place": "Ustka",
+   "sentence": "P.Woś/Radio Gdańsk) Sto tysięcy metrów sześciennych piasku trafi dla plażę w Ustce.",
+   "page": "t65/r2/pages/4f0f73b3d6da18fd.txt",
+   "point": [
+    54.5755,
+    16.8606,
+    "sub-district",
+    "Ustka"
+   ]
+  },
+  "portugal:PRT-059": {
+   "place": "Ribeira Brava",
+   "state": "Madeira",
+   "sentence": "Francisco Ornelas, cidadão madeirense, está esta segunda-feira na praia da Ribeira Brava em acção de protesto contra a extracção de areia, aliás, noticiada pelo DIÁRIO no final da semana passada.",
+   "page": "t65/r2/pages/a5acaee85b28c98f.txt",
+   "point": [
+    32.7123,
+    -17.0087,
+    "district",
+    "Ribeira Brava"
+   ]
+  },
+  "romania:ROU-007": {
+   "place": "Eforie Sud",
+   "district": "Constanța",
+   "sentence": "Totul s-a întâmplat pe plaja din staţiunea Eforie Sud.",
+   "page": "t65/r2/pages/42be088d0544366a.txt",
+   "point": [
+    44.046,
+    28.6444,
+    "district",
+    "EFORIE"
+   ]
+  },
+  "romania:ROU-041": {
+   "place": "Tăut",
+   "district": "Bihor",
+   "sentence": "Comisarii Gărzii de Mediu l-au somat, din nou, pe patronul firmei care a deschis șantierul prima dată, să se prezinte la Oradea cu documente pentru exploatarea de la Tăut.",
+   "page": "t65/r2/pages/8065cdcafcae5800.txt",
+   "point": [
+    46.7083,
+    21.7886,
+    "district",
+    "Batar"
+   ]
+  },
+  "romania:ROU-051": {
+   "place": "Dumbrăveni",
+   "district": "Suceava",
+   "sentence": "Ultimele știri Actualitate • joi, 11 mai 2023 Sancțiuni Amenzi de peste 150.000 de lei la o balastieră din Dumbrăveni Sandrinio NEAGU Distribuie Amenzi de peste 150.000 de lei la o balastieră din Dumbrăveni Reprezentanții unei balastiere din Dumbrăveni au primit amenzi",
+   "page": "t65/r2/pages/1c120533cb8930f0.txt",
+   "point": [
+    47.668,
+    26.4339,
+    "district",
+    "DUMBRAVENI"
+   ]
+  },
+  "romania:ROU-069": {
+   "place": "Malu Mare",
+   "district": "Dolj",
+   "sentence": "Zeci de arbori au fost rași în Parcul Circului Uniunea Europeană interzice importul de produse provenite de pe terenuri defrişate Pe cursul râului Jiu, în dreptul comunei Malu Mare din județul Dolj, se află una din zonele cunoscute pentru activități repetate de exploatare neautorizată a agregatelor minerale.",
+   "page": "t65/r2/pages/a967ef659cc87cd0.txt",
+   "point": [
+    44.256,
+    23.8538,
+    "district",
+    "MALU MARE"
+   ]
+  },
+  "russia:RUS-002": {
+   "place": "Solikamsk",
+   "state": "Perm Krai",
+   "sentence": "Нарушения законодательства были выявлены Березниковской природоохранной прокуратурой в ходе проверки исполнения законодательства о недрах при добыче песка на Тетеринском месторождении в Соликамском городском округе.",
+   "page": "t65/r2/pages/39bf0a0a4ebfbfc7.txt",
+   "point": [
+    59.6424,
+    56.7374,
+    "district",
+    "Solikamsk"
+   ]
+  },
+  "russia:RUS-006": {
+   "place": "Tuapse",
+   "state": "Krasnodar Krai",
+   "sentence": "0 x Пенсионер незаконно вывез из реки гравий и песок на 1,8 млн рублей в Туапсе Андрей Нейжмак (Краснодарский край) Поделиться В Туапсинском районе перед судом предстанет 77‑летний местный житель, которого обвиняют в крупном хищении гравийно‑песчаной смеси.",
+   "page": "t65/r2/pages/f6723816e2e488b6.txt",
+   "point": [
+    44.2786,
+    39.1252,
+    "district",
+    "Tuapsinsky District"
+   ]
+  },
+  "russia:RUS-020": {
+   "place": "Zolotye Peski",
+   "district": "Ufa",
+   "state": "Bashkortostan",
+   "sentence": "Уголовное дело было возбуждено по факту хищения песчано-гравийной смеси в районе пляжа «Золотые пески» в Кировском районе Уфы.",
+   "page": "t65/r2/pages/8544fbb15e166530.txt",
+   "point": [
+    54.7919,
+    56.0381,
+    "town",
+    "Ufa"
+   ]
+  },
+  "russia:RUS-022": {
+   "place": "Kirovsky district",
+   "district": "Ufa",
+   "state": "Bashkortostan",
+   "sentence": "В Кировском районе Уфы незаконно добывается песчано-гравийная смесь",
+   "page": "t65/r2/pages/17c43943f91194d1.txt",
+   "point": [
+    54.7919,
+    56.0381,
+    "town",
+    "Ufa"
+   ]
+  },
+  "russia:RUS-034": {
+   "place": "Belidzhi",
+   "district": "Derbent",
+   "state": "Dagestan",
+   "sentence": "и МВД Дагестана выявили незаконную добычу песка на берегу Каспийского моря в Дербентском районе вблизи поселка Белиджи.",
+   "page": "t65/r2/pages/e6ebec0ddf346661.txt",
+   "point": [
+    42.0478,
+    48.1984,
+    "district",
+    "Derbentsky District"
+   ]
+  },
+  "russia:RUS-046": {
+   "place": "Morskoye",
+   "district": "Derbent",
+   "state": "Dagestan",
+   "sentence": "В ходе выездной проверки на побережье Каспийского моря вблизи села Морского выявлены факты незаконной добычи строительного песка.",
+   "page": "t65/r2/pages/e321b5b41fe4bf60.txt",
+   "point": [
+    42.0478,
+    48.1984,
+    "district",
+    "Derbentsky District"
+   ]
+  },
+  "russia:RUS-048": {
+   "place": "Khotylevo",
+   "state": "Bryansk",
+   "sentence": "0 x В Брянской области уникальные земли отдали под добычу песка Ирина Манаева (Брянск) Поделиться \"Тенишевские луга\" на Брянщине, под которыми найдена крупная стоянка неандертальцев, рискуют превратиться в пустыню - участок близ села Хотылево отдали под добычу песка.",
+   "page": "t65/r2/pages/6be5a6febd1a00ee.txt",
+   "point": [
+    53.3037,
+    34.6485,
+    "district",
+    "Bryansky District"
+   ]
+  },
+  "russia:RUS-049": {
+   "place": "Derbent",
+   "state": "Dagestan",
+   "sentence": "«Установлено, что с января по март 2022 года, являясь должностным лицом, действуя вопреки интересам службы, получал денежные средства от лиц, занимавшихся незаконным вывозом песка с побережья Каспийского моря в Дербентском районе.",
+   "page": "t65/r2/pages/fad6576f2d65e033.txt",
+   "point": [
+    42.0478,
+    48.1984,
+    "district",
+    "Derbentsky District"
+   ]
+  },
+  "russia:RUS-071": {
+   "place": "Aikino",
+   "district": "Ust-Vymsky",
+   "state": "Komi",
+   "sentence": "Земельный участок, на котором развернулась незаконная деятельность, не предназначен для организации работ по недропользованию, сообщили в республиканской прокуратуре по материалам проверки в Айкинском лесничестве Усть-Вымского района.",
+   "page": "t65/r2/pages/d2ed9650217bc244.txt",
+   "point": [
+    62.1949,
+    49.7845,
+    "district",
+    "Ust-Vymsky District"
+   ]
+  },
+  "russia:RUS-077": {
+   "place": "Belidzhi",
+   "district": "Derbent",
+   "state": "Dagestan",
+   "sentence": "Семь человек задержаны за незаконную добычу песка на побережье Каспийского моря в селе Белиджи Дербентского района, сообщает пресс-служба Минприроды Дагестана.",
+   "page": "t65/r2/pages/93a39c58d06fc190.txt",
+   "point": [
+    42.0478,
+    48.1984,
+    "district",
+    "Derbentsky District"
+   ]
+  },
+  "russia:RUS-081": {
+   "place": "Barsukovskaya",
+   "district": "Kochubeyevsky",
+   "sentence": "Возле станицы Барсуковской «АВА» по лицензии добывает известняк-ракушечник, а «СтройАрсеналСервис» и «Нерудстрой» - валунно-песчано-гравийную смесь, тоже по лицензии.",
+   "page": "t65/r2/pages/17de8f587edf3a83.txt",
+   "point": [
+    44.6359,
+    41.8892,
+    "district",
+    "Kochubeyevsky District"
+   ]
+  },
+  "russia:RUS-082": {
+   "place": "Kstovo",
+   "state": "Nizhny Novgorod",
+   "sentence": "Специалисты департамента Росприроднадзора по ПФО выявили факт незаконной добычи песка в пойме притоков Волги в Кстовском районе Нижегородской области, сообщили в пресс-службе ведомства.",
+   "page": "t65/r2/pages/151841e54965e610.txt",
+   "point": [
+    56.0563,
+    44.3147,
+    "district",
+    "Kstovsky District"
+   ]
+  },
+  "russia:RUS-084": {
+   "place": "Derbent",
+   "state": "Dagestan",
+   "sentence": "Вследствие незаконного вывоза песка на берегу Каспийского моря в Дербенте образовался котлован",
+   "page": "t65/r2/pages/b099329d4b3a46f3.txt",
+   "point": [
+    42.0478,
+    48.1984,
+    "district",
+    "Derbentsky District"
+   ]
+  },
+  "russia:RUS-095": {
+   "place": "Derbent",
+   "state": "Dagestan",
+   "sentence": "В Дербентском районе Республики Дагестан выявлен и пресечен факт незаконной добычи строительного песка на побережье Каспийского моря, сообщает Минприроды РД.",
+   "page": "t65/r2/pages/5134aa6f343cc812.txt",
+   "point": [
+    42.0478,
+    48.1984,
+    "district",
+    "Derbentsky District"
+   ]
+  },
+  "russia:RUS-096": {
+   "place": "Maly Chik",
+   "district": "Kochenevsky",
+   "state": "Novosibirsk",
+   "sentence": "Нарушения выявили возле деревни Малый Чик Коченёвского района после обращений местных жителей в 2023 году.",
+   "page": "t65/r2/pages/6e658c27dad07596.txt",
+   "point": [
+    55.0757,
+    81.9736,
+    "district",
+    "Kochenyovsky District"
+   ]
+  },
+  "serbia:SRB-027": {
+   "place": "Požarevac",
+   "sentence": "Tačan broj privatnih šljunkara koje rade na Velikoj Moravi kod Požarevca nije poznat, ali se procenjuje da ih ima preko 20.",
+   "page": "t65/r2/pages/6d4a2fed13d57543.txt",
+   "point": [
+    44.6663,
+    21.2006,
+    "district",
+    "Pozarevac City"
+   ]
+  },
+  "serbia:SRB-028": {
+   "place": "Aleksinac",
+   "sentence": "Zbog sumnje da je dve godine kao preduzetnik, a bez dozvole nadležnih, kopao pesak i šljunak u priobalju reke Južne Morave kod Aleksinca čime je napravio veštačko akumulaciono jezero i tako naneo štetu životnoj sredini na površini oko 23,5 hektara, uhapšen je 30-godišnji Aleksinčanin M.",
+   "page": "t65/r2/pages/770df2449e2900f4.txt",
+   "point": [
+    43.5187,
+    21.693,
+    "district",
+    "Aleksinac Municipality"
+   ]
+  },
+  "serbia:SRB-033": {
+   "place": "Aleksinac",
+   "sentence": "Nedozvoljenim vađenjem šljunka nastalo veštačko jezero kod Aleksinca, uhapšen osumnjičeni",
+   "page": "t65/r2/pages/0e3b93398743907e.txt",
+   "point": [
+    43.5187,
+    21.693,
+    "district",
+    "Aleksinac Municipality"
+   ]
+  },
+  "sierra-leone:SLE-001": {
+   "place": "Mahera",
+   "district": "Lungi",
+   "sentence": "As sand becomes more valuable, Sierra Leone’s Mahera Coast grows more vulnerable",
+   "page": "t65/r2/pages/1931863594d04405.txt"
+  },
+  "sierra-leone:SLE-015": {
+   "place": "Bureh Beach",
+   "sentence": "Tourism Minister Nabeela Tunis Calls For Action Against Illegal Sand Mining at Bureh Beach",
+   "page": "t65/r2/pages/3ed7bf6fa2986e55.txt",
+   "point": [
+    8.3257,
+    -13.0985,
+    "district",
+    "Western Area Rural"
+   ]
+  },
+  "sierra-leone:SLE-019": {
+   "place": "Taiama",
+   "district": "Kori",
+   "sentence": "NaCSA Commissioner Meets Bereaved Families Over Taiama Sand Mining Dispute",
+   "page": "t65/r2/pages/b09841b148e3d7f7.txt",
+   "point": [
+    8.2157,
+    -12.0971,
+    "sub-district",
+    "Kori"
+   ]
+  },
+  "sierra-leone:SLE-025": {
+   "place": "Lakka",
+   "district": "Western Area Rural",
+   "sentence": "Sand mining at Lakka and its environmental implications – Expo Media Group",
+   "page": "t65/r2/pages/d4487dac945b87cb.txt",
+   "point": [
+    8.3257,
+    -13.0985,
+    "district",
+    "Western Area Rural"
+   ]
+  },
+  "sierra-leone:SLE-027": {
+   "place": "Mahera",
+   "district": "Lungi",
+   "sentence": "She thanked participants for their presence and stressed that raising awareness on sand mining is critical, warning that its long-term effects are “dangerous and far-reaching.” Reflecting on a visit to Mahera community, she described it as Sierra Leone’s “gateway,” often the first impression for tourists entering the country.",
+   "page": "t65/r2/pages/1c6d29d302b35910.txt"
+  },
+  "sierra-leone:SLE-034": {
+   "place": "Funkia",
+   "district": "Goderich",
+   "sentence": "Human Corpses Washed Inside The Sea as Sand Miners Destroy Funkia Cemetery in Freetown",
+   "page": "t65/r2/pages/7437df6a98df9e74.txt",
+   "point": [
+    8.3257,
+    -13.0985,
+    "district",
+    "Western Area Rural"
+   ]
+  },
+  "sierra-leone:SLE-036": {
+   "place": "Lungi",
+   "district": "Kaffu Bullom",
+   "sentence": "Lungi Residents Worried about Uncontrolled Sand Mining",
+   "page": "t65/r2/pages/256e70bff502e124.txt",
+   "point": [
+    8.6225,
+    -13.1774,
+    "sub-district",
+    "Kaffu Bullom"
+   ]
+  },
+  "slovakia:SVK-006": {
+   "place": "Blatná na Ostrove",
+   "district": "Dunajská Streda",
+   "sentence": "K spáchaniu zločinu ohrozenia a poškodenia životného prostredia malo dôjsť v katastri obce Blatná na Ostrove v okrese Dunajská Streda.",
+   "page": "t65/r2/pages/15490af4fc09e790.txt",
+   "point": [
+    47.9725,
+    17.5843,
+    "district",
+    "Dunajská Streda District"
+   ]
+  },
+  "slovakia:SVK-009": {
+   "place": "Chľaba",
+   "sentence": "Obyvateľom neďalekej dedinky Chľaby sa plne naložené nákladiaky od začiatku nepozdávali.",
+   "page": "t65/r2/pages/7d3d6a76acc212b1.txt",
+   "point": [
+    47.834,
+    18.8119,
+    "sub-district",
+    "Chlaba"
+   ]
+  },
+  "slovenia:SVN-005": {
+   "place": "Stari Grad",
+   "district": "Krško",
+   "sentence": "Tako je vsaj v primeru zemljišča na območju gramoznice Stari Grad v občini Krško, odkup katerega bi glede na cenitev sodno zapriseženega cenilca Slovenijo lahko stal 3 milijone evrov oziroma več kot vsi odkupi zemljišč v okviru gradnje infrastrukture okoli HE Brežice skupaj.",
+   "page": "t65/r2/pages/eb17456fadd6114e.txt",
+   "point": [
+    45.9559,
+    15.463,
+    "district",
+    "Krško"
+   ]
+  },
+  "south-africa:ZAF-006": {
+   "place": "Newlands",
+   "district": "Polokwane",
+   "state": "Limpopo",
+   "sentence": "The excavation was one of several that had been dug by a contractor to obtain sand to repair the local road at the nearby village of Newlands.",
+   "page": "t65/r2/pages/28b8d45b522205f3.txt",
+   "point": [
+    -23.8911,
+    29.382,
+    "sub-district",
+    "Polokwane"
+   ]
+  },
+  "south-africa:ZAF-023": {
+   "place": "Aquadene",
+   "district": "Richards Bay",
+   "sentence": "tructure-and-threaten-delayed-aquadene-housing-development/', page_title: 'Illegal dumping and sand mining damage infrastructure and threaten delayed Aquadene Housing development",
+   "page": "t65/r2/pages/e129b80d420e4397.txt",
+   "point": [
+    -28.7311,
+    31.8793,
+    "sub-district",
+    "uMhlathuze"
+   ]
+  },
+  "south-africa:ZAF-065": {
+   "place": "Mhinga",
+   "district": "Collins Chabane",
+   "state": "Limpopo",
+   "sentence": "Communities are up in arms against a chief amid allegations of illegal sand mining and desecration of burial sites Mhinga, Limpopo.",
+   "page": "t65/r2/pages/3aaa4eaa4be98bb2.txt",
+   "point": [
+    -22.9886,
+    30.9734,
+    "sub-district",
+    "Collins Chabane"
+   ]
+  },
+  "south-africa:ZAF-097": {
+   "place": "Umzumbe River",
+   "sentence": "A case was opened at Saps Southport for Contravening the Minerals Act, after several trucks were found loading river sand at the Umzumbe River on September 7, 2020 without permits.",
+   "page": "t65/r2/pages/0e631deca22c9ce1.txt",
+   "point": [
+    -30.4863,
+    30.341,
+    "sub-district",
+    "Umzumbe"
+   ]
+  },
+  "south-korea:KOR-027": {
+   "place": "Sinpung",
+   "district": "Yecheon",
+   "sentence": "예천군 신풍지구 하상정비 공사장…규정어기고 선별기 비치 골재 반출 ▲ 골재 채취장으로 불·편법 운영되고 있는 예천군 지보면 낙동강 신풍지구 하상정비 공사장.",
+   "page": "t65/r2/pages/a52ddf86d130d619.txt",
+   "point": [
+    36.647,
+    128.4232,
+    "district",
+    "Yecheon-gun"
+   ]
+  },
+  "south-korea:KOR-039": {
+   "place": "Gopyeong",
+   "district": "Yecheon",
+   "sentence": "한편 편법으로 골재채취에 나서 말썽을 일으킨 H업체는 지난해 12월부터 올 3월까지 예천 보문면 고평지구 하상정비사업장에서 배출된 토석 19만7천㎥를 같은 방식으로 입찰받아 1㎥당 7천500원선에 안동·문경 등지 레미콘 업체에 팔았던 것으로 확인됐다.",
+   "page": "t65/r2/pages/6f0bafb896caadec.txt",
+   "point": [
+    36.647,
+    128.4232,
+    "district",
+    "Yecheon-gun"
+   ]
+  },
+  "south-korea:KOR-040": {
+   "place": "Watancheon",
+   "district": "Gochang",
+   "state": "North Jeolla",
+   "sentence": "고창군과 전남 영광군의 경계 하천인 와탄천에서 골재채취업자가 농업용수를 가둬두던 보를 일방적으로 개방해 고창지역 농민들이 물 부족을 호소하고 있다.",
+   "page": "t65/r2/pages/2315bf2cdda4aeae.txt",
+   "point": [
+    35.444,
+    126.6213,
+    "district",
+    "Gochang-gun"
+   ]
+  },
+  "south-korea:KOR-059": {
+   "place": "Jugam-ri",
+   "district": "Sangju",
+   "sentence": "상주시는 부산국토관리청의 위탁을 받아 중동면 죽암리 18만9천㎡ 터에 '도남지구골재야적장'을 설치해 2009년 3월부터 다음달 22일까지 낙동강 사업을 통해 모래 40만㎥를 채취해 보관하고 있다.",
+   "page": "t65/r2/pages/bf7e76e8f33bd269.txt",
+   "point": [
+    36.4237,
+    128.0681,
+    "district",
+    "Sangju-si"
+   ]
+  },
+  "south-korea:KOR-064": {
+   "place": "Ganghwa",
+   "sentence": "이전 기사보기 다음 기사보기 인천 강화 모래 채취 사업 시행사, 15억원 투입 ‘해역 이용 평가’ 착수 바로가기 복사하기 본문 글씨 줄이기 본문 글씨 키우기 스크롤 이동 상태바 홈 사회 인천 인천 강화 모래 채취 사업 시행사, 15억원 투입 ‘해역 이용 평가’ 착수 기자명 왕수봉 기자 입력 2024.09.28",
+   "page": "t65/r2/pages/dddbb4b403cfd636.txt",
+   "point": [
+    37.6905,
+    126.4536,
+    "district",
+    "Ganghwa-gun"
+   ]
+  },
+  "south-korea:KOR-080": {
+   "place": "Sinwon-ri",
+   "sentence": "결탁 의혹 섬진강 불법 매립, 광양시 공무원 업자측과 결탁 의혹 불법행위 이면에 골재 업자에 막대한 추가 이익 보장 의도 환경청 조사 이외에 광양시와 사법당국 엄정한 심판 목소리 높아 광양시 다압면 신원리 신기마을 일대 섬진강가에서 … tf.co.kr, Inc 더팩트 섬진강 불법 매립, 광양시 공무원 업자측과 결탁 의혹 - 전국",
+   "page": "t65/r2/pages/89b406fecb780e0a.txt",
+   "point": [
+    35.0262,
+    127.6533,
+    "district",
+    "Gwangyang-si"
+   ]
+  },
+  "south-korea:KOR-088": {
+   "place": "Yeoju",
+   "sentence": "여주보 공사 현장 인근에 마련된 이 적치장엔 준설 작업으로 퍼나른 모래와 흙이 30미터 높이로 쌓여있었다.",
+   "page": "t65/r2/pages/ed4909c93adcbde8.txt",
+   "point": [
+    37.2925,
+    127.6192,
+    "district",
+    "Yeoju"
+   ]
+  },
+  "spain:ESP-037": {
+   "place": "Güímar",
+   "state": "Tenerife",
+   "sentence": "(TSJC) ha ratificado la imposición de dos multas a una empresa que se dedicaba a extraer áridos de las canteras de Güímar.",
+   "page": "t65/r2/pages/061fc9c45cc6c36f.txt",
+   "point": [
+    28.2953,
+    -16.4324,
+    "sub-district",
+    "Güímar"
+   ]
+  },
+  "spain:ESP-051": {
+   "place": "Fuentebravía beach",
+   "sentence": "BOE-B-2015-8158 Resolución de la Autoridad Portuaria de la Bahía de Cádiz por la que se convoca licitación para la contratación de las obras del \"Dragado para la regeneración de la Playa de Fuentebravía (Cumplimiento D.I.A.",
+   "page": "t65/r2/pages/244bbb59c8ef0468.txt",
+   "point": [
+    36.6313,
+    -6.2351,
+    "sub-district",
+    "El Puerto de Santa María"
+   ]
+  },
+  "spain:ESP-094": {
+   "place": "Gandia",
+   "sentence": "Costes inicia una extracció de sorra d'urgència de la platja de Gandia per a regenerar les platges del nord i sud de la Safor Hoy hablamos de...",
+   "page": "t65/r2/pages/871b8af388745b4f.txt",
+   "point": [
+    38.9841,
+    -0.2153,
+    "sub-district",
+    "Gandia"
+   ]
+  },
+  "sri-lanka:LKA-042": {
+   "place": "Marawila",
+   "sentence": "12:14 PM COLOMBO (News 1st): A special team from the Geological Survey and Mines Bureau has left for the Marawila area to investigate reports of sand mining, the bureau said on Tuesday (Jan.",
+   "page": "t65/r2/pages/a3c41b4580747036.txt"
+  },
+  "sri-lanka:LKA-049": {
+   "place": "Kittaru Bridge",
+   "sentence": "According to the Director of Media of Sri Lanka Army the illegal sand mining operation was taking place close to Kittaru Bridge in Ella Kanthale located between Trincomalee and Habarana.",
+   "page": "t65/r2/pages/c57a35d70afc0318.txt",
+   "point": [
+    8.3461,
+    81.0559,
+    "sub-district",
+    "Kantale"
+   ]
+  },
+  "sri-lanka:LKA-056": {
+   "place": "Mulukkusetti",
+   "district": "Kinniya",
+   "sentence": "According to the Police, the officer, attached to the Special Task Force camp in Kantale, lost his life on July 12 while attempting to apprehend illegal sand smugglers in the Mulukkusetti area of the Kinniya Police Division.",
+   "page": "t65/r2/pages/b5af088509a9a5a4.txt",
+   "point": [
+    8.4345,
+    81.1616,
+    "sub-district",
+    "Kinniya"
+   ]
+  },
+  "sri-lanka:LKA-059": {
+   "place": "Galkiriyagama",
+   "sentence": "Print Edition - The Sunday Times, Sri Lanka A sand mining racket taking place in Galkiriyagama and Madatugama has destroyed the Kirawala Bridge along with the banks of the Dambulu Oya, alleyways and caused the uprooting of significant trees, residents claim.",
+   "page": "t65/r2/pages/c4379cdd0fffa6be.txt"
+  },
+  "suriname:SUR-001": {
+   "place": "Grankreek",
+   "district": "Saramacca",
+   "sentence": "Meer dan vijftig bewoners van het inheemse dorp Grankreek in het district Saramacca zijn vandaag in actie gekomen tegen zandafgravingsactiviteiten in hun woongebied.",
+   "page": "t65/r2/pages/004100b77c846545.txt",
+   "point": [
+    5.7198,
+    -55.6327,
+    "municipality",
+    "Saramacca"
+   ]
+  },
+  "suriname:SUR-002": {
+   "place": "Grankreek",
+   "district": "Saramacca",
+   "sentence": "Het hervatten van de zandafgravingen langs de Grankreek in Saramacca heeft opnieuw tot protest geleid.",
+   "page": "t65/r2/pages/c73210a603021de5.txt",
+   "point": [
+    5.7198,
+    -55.6327,
+    "municipality",
+    "Saramacca"
+   ]
+  },
+  "suriname:SUR-008": {
+   "place": "Grankreek",
+   "district": "Saramacca",
+   "sentence": "Grankreek eist intrekken vergunning voor zandafgraving – de Ware Tijd Actueel Politiek Economie Politioneel Venezuela OLIE EN GAS Cultuur Sport Opinie Achtergronden",
+   "page": "t65/r2/pages/e4111fb656b25062.txt",
+   "point": [
+    5.7198,
+    -55.6327,
+    "municipality",
+    "Saramacca"
+   ]
+  },
+  "sweden:SWE-007": {
+   "place": "Ystad Sandskog",
+   "district": "Ystad",
+   "sentence": "Since the summer, Ystad Sandskog has contained 80 000 cubic metres of fine, white sand.",
+   "page": "t65/r2/pages/077762f818ac3998.txt",
+   "point": [
+    55.481,
+    13.9224,
+    "district",
+    "Ystad"
+   ]
+  },
+  "taiwan:TWN-097": {
+   "place": "Douliu",
+   "district": "Yunlin",
+   "sentence": "溪床追盜砂 警騎倒賊車翻 時事新聞 / 編輯直送 摘錄自11月13日聯合報雲林報導 環境政策 雲林 濁水溪 土地利用 盜採砂石 收藏文章 複製連結 雲林縣濁水溪河床為國有土地，但長期被民眾耕作、盜採土石，縣府原計畫13日勘查，但斗六警分局12日上午查獲男子[…]、[…]涉嫌在當地盜挖土石，警方追捕時，[…]駕駛的砂石車因他心急加速逃逸而翻車，而騎機車追緝的警員黃瓘佑也人車倒地，兩人都沒受傷。",
+   "page": "t65/r2/pages/16c08f92c7f17987.txt",
+   "point": [
+    23.7065,
+    120.5601,
+    "district",
+    "Douliu"
+   ]
+  },
+  "tanzania:TZA-002": {
+   "place": "Vikawe Bondeni",
+   "district": "Kibaha",
+   "sentence": "Kiama October 17, 2026 1,654 KIBAHA: KIBAHA Municipal Council has banned sand mining in the Mpiji River valley at Vikawe Bondeni Street, Pangani Ward, to curb environmental degradation and protect the area from further damage.",
+   "page": "t65/r2/pages/0d590034f194c83d.txt",
+   "point": [
+    -6.692,
+    38.9137,
+    "district",
+    "Kibaha Urban"
+   ]
+  },
+  "tanzania:TZA-022": {
+   "place": "Uzi",
+   "sentence": "12:10 pm Wananchi wa Kijiji cha Uzi Kiswani, Mkoa wa Kusini Unguja, wameiomba Serikali ya Mapinduzi Zanzibar (SMZ) kupiga marufuku uchimbaji wa mchanga katika fukwe za bahari, wakieleza",
+   "page": "t65/r2/pages/5537ae822af30dba.txt"
+  },
+  "tanzania:TZA-023": {
+   "place": "Donge Muwanda",
+   "sentence": "Miti hiyo imepandwa katika eneo la Donge Muwanda jimbo la Tumbatu lenye ukubwa wa ekari 35.7 ikiwa ni maadhimisho ya kumbukumbu ya siku ya kuzaliwa ya Rais Samia.",
+   "page": "t65/r2/pages/4158b072769eba11.txt"
+  },
+  "tanzania:TZA-026": {
+   "place": "Kidoti",
+   "sentence": "The incident occurred in Kidoti village on November 9 during a police patrol aimed at preventing illegal sand mining, an activity linked to environmental degradation.",
+   "page": "t65/r2/pages/20e5c36ffc338e38.txt"
+  },
+  "tanzania:TZA-028": {
+   "place": "Kibiti",
+   "sentence": "likisafirisha mchanga mchanga kukwepa ushuru Na Mwamvua Mwinyi, JamhuriMedia, Pwani MKURUGENZI Mtendaji wa Halmashauri ya Wilaya ya Kibiti, Ramadhan Kimara, amekamata gari (lori)lililokuwa likisafirisha mchanga bila kuwa na risiti ya malipo ya ushuru, katika hatua ya kudhibiti upotevu wa",
+   "page": "t65/r2/pages/52d4c406dc69f129.txt",
+   "point": [
+    -7.9381,
+    38.6193,
+    "district",
+    "Rufiji"
+   ]
+  },
+  "tanzania:TZA-062": {
+   "place": "Kigamboni",
+   "state": "Dar es Salaam",
+   "sentence": "“The quarry collapsed on the trio when they were loading stone pebbles into a truck at the Kigamboni suburb,” said Fatma Nyangasa, the Kigamboni district commissioner.",
+   "page": "t65/r2/pages/675554fd7c330d70.txt",
+   "point": [
+    -6.976,
+    39.4062,
+    "district",
+    "Temeke"
+   ]
+  },
+  "thailand:THA-029": {
+   "place": "Nam Pua",
+   "district": "Wiang Sa",
+   "state": "Nan",
+   "sentence": "ตำรวจปราบปรามการกระทำความผิดเกี่ยวกับทรัพยากรธรรมชาติและสิ่งแวดล้อม (ปทส.) เข้าตรวจสอบบ่อดินผิดกฎหมายบริเวณหมู่ 1 ต.น้ำปัว อ.เวียงสา จ.น่าน หลังได้รับข้อมูลว่ามีการลักลอบเปิดขุดทรายขายมาเป็นเวลานาน ทำให้ที่ดินริมแม่น้ำน่าน ของชาวบ้านทรุดตัวและบางแห่งพังได้รับความเสียหาย ขณะเข้าตรวจสอพบคนงาน",
+   "page": "t65/r2/pages/85e589e50a3ae68b.txt"
+  },
+  "thailand:THA-037": {
+   "place": "Ban Huai Kaeo",
+   "district": "Wiang Sa",
+   "sentence": "นายก อบต.น้ำปั้ว พร้อมเจ้าหน้าที่ฝ่ายปกครอง-ตำรวจ สภ.เวียงสา ร่วมกันเข้าตรวจสอบพื้นที่การดูดทราย เขตหมู่ที่ 5 บ้านห้วยแก้ว ต.น้ำปั้ว อ.เวียงสา หลังได้รับการร้องเรียนว่ามีการลักลอบดูดทรายในพื้นที่สาธารณะ จากการเข้าตรวจสอบพบนายวัลนพ แปงสี อายุ 56 ปี อยู่บ้านเลขที่ 96/2 หมู่",
+   "page": "t65/r2/pages/6bfd917f6edc734d.txt",
+   "point": [
+    18.5583,
+    100.7129,
+    "district",
+    "Wiang Sa"
+   ]
+  },
+  "togo:TGO-033": {
+   "place": "Glidji",
+   "district": "Lacs",
+   "sentence": "PME Autres Economie Politique Société Sport Conseil des ministres Search for: Advertisements Home 2026 December Glidji : le NET exige la suspension de l’exploitation du sable dans la zone marécageuse Glidji : le NET exige la suspension de l’exploitation du sable dans la",
+   "page": "t65/r2/pages/be210dadf495aea5.txt",
+   "point": [
+    6.2956,
+    1.6548,
+    "district",
+    "Lacs"
+   ]
+  },
+  "uganda:UGA-033": {
+   "place": "Busaana",
+   "district": "Kayunga",
+   "sentence": "Topics You Might Like River Nile Kayunga District DISO illegal sand mining John Ssewanyana Busaana Sub-county Wetland encroachment environmental conservation He explained that the ongoing crackdown is part of the government’s broader campaign to restore degraded wetlands and protect natural resources from illegal exploitation.",
+   "page": "t65/r2/pages/79a14b74a99e1b51.txt",
+   "point": [
+    0.7788,
+    32.9916,
+    "local unit",
+    "Busaana"
+   ]
+  },
+  "uganda:UGA-035": {
+   "place": "Kituntu",
+   "district": "Mpigi",
+   "sentence": "Mpigi bans sand mining in Kituntu over road damage, residents’ complaints",
+   "page": "t65/r2/pages/036a73779b1a6654.txt",
+   "point": [
+    0.032,
+    31.9699,
+    "local unit",
+    "Kituntu"
+   ]
+  },
+  "uganda:UGA-072": {
+   "place": "Wasinga",
+   "district": "Mukono",
+   "sentence": "National News Mukono leaders fail to fight illegal sand mining Watchdog Uganda Published 7th September 2018 at 12:08 Share SHARE By Kalumba Ronald Mukono district heads have failed to fight illegal sand mining in Wasinga village,Mpunge sub-county.",
+   "page": "t65/r2/pages/54ec71fde5627fc7.txt",
+   "point": [
+    0.1039,
+    32.7257,
+    "local unit",
+    "Mpunge"
+   ]
+  },
+  "uganda:UGA-077": {
+   "place": "Lwera",
+   "sentence": "State House Anti-Graft team, NEMA crack Whip on Sand miners in Lwera wetland - Sabasaba Updates",
+   "page": "t65/r2/pages/6459f5fe88569f25.txt"
+  },
+  "uganda:UGA-078": {
+   "place": "Lukaya",
+   "sentence": "sand mine on April 5, 2023, in the Lwera wetlands near Lukaya, Uganda.",
+   "page": "t65/r2/pages/429fc63eff8c0407.txt",
+   "point": [
+    -0.1346,
+    31.8953,
+    "local unit",
+    "Lukaya Town Council"
+   ]
+  },
+  "uganda:UGA-084": {
+   "place": "Pachara",
+   "district": "Adjumani",
+   "sentence": "by PLEXII Downstream along the Asisi River in Pachara Sub- County Adjumani district, artisanal sand miners have dug the riverbed to extreme depths, leaving a nearly two-kilometres trail of destruction lined",
+   "page": "t65/r2/pages/2a89d3ad3d490d43.txt",
+   "point": [
+    3.464,
+    31.7951,
+    "local unit",
+    "Pacara"
+   ]
+  },
+  "ukraine:UKR-016": {
+   "place": "Desenka",
+   "district": "Kyiv",
+   "sentence": "Десенка затримано екс-директора приватної фірми - Новини та публікації - Київська міська прокуратура Київська міська прокуратура Офіційний веб-сайт Версія для друку 23.12.2026 08:42:39 Новини та публікації",
+   "page": "t65/r2/pages/951c59619afe5109.txt"
+  },
+  "ukraine:UKR-018": {
+   "place": "Vynohradiv",
+   "state": "Zakarpattia",
+   "sentence": "Фігурантам загрожує до 8 років ув’язнення Слідчі Головного управління Національної поліції в Закарпатській області завершили розслідування у справі щодо чотирьох закарпатців, які незаконно видобували піщано-гравійну суміш із берегів річки Тиса на околиці міста Виноградів.",
+   "page": "t65/r2/pages/a71ffade9617115a.txt",
+   "point": [
+    48.0695,
+    23.0542,
+    "district",
+    "Vynohradiv"
+   ]
+  },
+  "united-states:USA-049": {
+   "place": "Indian River Inlet",
+   "state": "Delaware",
+   "sentence": "A view east from the Indian River Inlet Bridge shows the different amounts of sand on the south and north sides of the inlet.",
+   "page": "t65/r2/pages/9c690d4413515d03.txt",
+   "point": [
+    38.661,
+    -75.39,
+    "district",
+    "Sussex"
+   ]
+  },
+  "united-states:USA-052": {
+   "place": "Columbia",
+   "sentence": "CSG Holdings is the former operator of Columbia Sand and Gravel, a sand and gravel mining facility on the banks of the Connecticut River.",
+   "page": "t65/r2/pages/8ec0faf60b70e902.txt",
+   "point": [
+    44.6894,
+    -71.3058,
+    "district",
+    "Coos"
+   ]
+  },
+  "united-states:USA-066": {
+   "place": "Avon",
+   "district": "Dare",
+   "state": "North Carolina",
+   "sentence": "Waterways Commission eyes Avon Harbor and Hatteras Harbor dredging projects, but challenges persist",
+   "page": "t65/r2/pages/20c8a07abe9db4fb.txt",
+   "point": [
+    35.7772,
+    -75.8561,
+    "district",
+    "Dare"
+   ]
+  },
+  "united-states:USA-073": {
+   "place": "TOBAY Beach",
+   "district": "Oyster Bay",
+   "sentence": "Authority Town Board Live Streaming Addresses/Phone Guide Contact Us Home News Major Sand Project Underway at TOBAY Beach to Restore Shoreline Major Sand Project Underway at TOBAY Beach to Restore Shoreline February 4, 2025 • News • Oyster Bay Town Supervisor Joseph",
+   "page": "t65/r2/pages/1b12054b5c4d541b.txt",
+   "point": [
+    40.7376,
+    -73.5863,
+    "district",
+    "Nassau"
+   ]
+  },
+  "united-states:USA-083": {
+   "place": "Cotuit",
+   "district": "Barnstable",
+   "sentence": "Season 2024- 2025 > Dredging Project Update 3: Cotuit Approach, Entrance, and Embayment Channel Dredging Project Update 3: Cotuit Approach, Entrance, and Embayment Channel Published on: November 5, 2024 Two",
+   "page": "t65/r2/pages/835dd8e02f894e54.txt",
+   "point": [
+    41.7234,
+    -70.2899,
+    "district",
+    "Barnstable"
+   ]
+  },
+  "united-states:USA-085": {
+   "place": "Chatham",
+   "district": "Barnstable",
+   "sentence": "Coordination with the Chatham Department of Public Works To maintain efficient operations, coordination with the Department of Public Works (DPW) is a critical part of this project.",
+   "page": "t65/r2/pages/31c6629089f2a36c.txt",
+   "point": [
+    41.7234,
+    -70.2899,
+    "district",
+    "Barnstable"
+   ]
+  },
+  "united-states:USA-192": {
+   "place": "Nenana",
+   "state": "Alaska",
+   "sentence": "The sand and gravel will be used for the proposed construction of the Nenana bridge abutment and the Tochaket Road.",
+   "page": "t65/r2/pages/f9366f1bebaaafe8.txt"
+  },
+  "united-states:USA-205": {
+   "place": "Elbow Lake",
+   "district": "Missoula",
+   "state": "Montana",
+   "sentence": "On Tuesday, Missoula County District Judge John Larson granted a preliminary injunction stopping all operations at the Elbow Lake gravel pit near the Clearwater Game Range and Clearwater Junction.",
+   "page": "t65/r2/pages/b6af30510591a327.txt",
+   "point": [
+    47.0365,
+    -113.9233,
+    "district",
+    "Missoula"
+   ]
+  },
+  "united-states:USA-240": {
+   "place": "Garden City and Surfside Beach",
+   "district": "Horry",
+   "state": "South Carolina",
+   "sentence": "__________________________________________________ FINAL ENVIRONMENTAL ASSESSMENT STORM DAMAGE REDUCTION PROJECT MYRTLE BEACH REACH 3 Garden City and Surfside Beach, South Carolina Reviewed and Adopted by Bureau of Ocean Energy Management Issuance of Noncompetitive Lease for Surfside Borrow Areas August 2016",
+   "page": "t65/r2/pages/fa311042b2aadb81.txt"
+  },
+  "united-states:USA-441": {
+   "place": "Eudora",
+   "district": "Douglas",
+   "state": "Kansas",
+   "sentence": "decided Wednesday not to vote on a proposed conditional use permit for a sand pit mining operation on a site near Eudora.",
+   "page": "t65/r2/pages/cd7b13810baa59fa.txt",
+   "point": [
+    38.8848,
+    -95.2929,
+    "district",
+    "Douglas"
+   ]
+  },
+  "united-states:USA-450": {
+   "place": "Llano",
+   "state": "Texas",
+   "sentence": "About a year ago, I was kayaking down the Llano River, about 80 miles west of Austin, Texas.",
+   "page": "t65/r2/pages/72d8677f6610866b.txt",
+   "point": [
+    30.7058,
+    -98.6843,
+    "district",
+    "Llano"
+   ]
+  },
+  "united-states:USA-456": {
+   "place": "Grand Encampment Island",
+   "state": "Wisconsin",
+   "sentence": "In the Upper Mississippi River: Dredge and Dewatering Wheel in Use for Grand Encampment Island Unloading - The Waterways Journal In the Upper Mississippi River: Dredge and Dewatering Wheel in Use for Grand Encampment Island Unloading - The Waterways Journal #IMX2023 is happening now in Nashville!",
+   "page": "t65/r2/pages/d8fda7cfd3390e89.txt",
+   "point": [
+    44.38,
+    -91.7546,
+    "district",
+    "Buffalo"
+   ]
+  },
+  "united-states:USA-473": {
+   "place": "Silver Beach County Park",
+   "state": "Michigan",
+   "sentence": "uncategorized MI, United States // USACE Army Corps seeing encouraging results from peninsula ‘experiment’ at Silver Beach this summer Posted on November 16, 2026 The U.S.",
+   "page": "t65/r2/pages/03568d15357eb144.txt",
+   "point": [
+    41.9547,
+    -86.4123,
+    "district",
+    "Berrien"
+   ]
+  },
+  "united-states:USA-498": {
+   "place": "Flagler Beach",
+   "district": "Flagler",
+   "sentence": "It also again amplifies a message county, Flagler Beach officials and beach advocates have been voicing for years: it isn’t futile to rebuild dunes and beaches.",
+   "page": "t65/r2/pages/fb68cb3dbe101ad4.txt",
+   "point": [
+    29.4617,
+    -81.3137,
+    "district",
+    "Flagler"
+   ]
+  },
+  "united-states:USA-500": {
+   "place": "Walton County",
+   "state": "Florida",
+   "sentence": "eroded beaches Posted on December 1, 2026 By James Nanzo Beach restoration along more than 18 miles of badly eroded Walton County shoreline is eligible for Florida funding.",
+   "page": "t65/r2/pages/05986371627f8657.txt",
+   "point": [
+    30.6435,
+    -86.17,
+    "district",
+    "Walton"
+   ]
+  },
+  "united-states:USA-505": {
+   "place": "Harrison County",
+   "state": "Mississippi",
+   "sentence": "uncategorized MS, United States // Project Updates & Industry Developments Beach replenishment project underway in Harrison County Posted on December 2, 2026 HARRISON COUNTY, Miss.",
+   "page": "t65/r2/pages/45a514dd4c1bb933.txt",
+   "point": [
+    30.513,
+    -89.1139,
+    "district",
+    "Harrison"
+   ]
+  },
+  "uzbekistan:UZB-031": {
+   "place": "Jomboy",
+   "sentence": "15:51 / 15.05.2025 10 376 1 min Jomboy tumanida fermer xöjaligi vakillari Oqdaryo daryosidan noqonuniy ravişda qum-şağal aralaşmasi qazib olgani aniqlandi.",
+   "page": "t65/r2/pages/2ebfcaa0141b2b56.txt",
+   "point": [
+    39.7475,
+    67.1207,
+    "district",
+    "Dzhambay"
+   ]
+  },
+  "uzbekistan:UZB-039": {
+   "place": "Jomboy",
+   "state": "Samarkand",
+   "sentence": "ортиқ зарар етказилди 3-саҳифа − 15 Май 2025 11:34 visibility 6594 timer 1 дақиқа Самарқанд вилоятининг Жомбой туманида ноқонуний қум-шағал қазиб олиниши оқибатида табиатга 137 миллиард сўмдан ортиқ зарар етказилди.",
+   "page": "t65/r2/pages/2b9f904598200901.txt",
+   "point": [
+    39.7475,
+    67.1207,
+    "district",
+    "Dzhambay"
+   ]
+  },
+  "uzbekistan:UZB-040": {
+   "place": "Qarshi",
+   "state": "Kashkadarya",
+   "sentence": "қум-шағал ўғрилари ушланди 3-саҳифа − 17 Февраль 2024 09:43 visibility 9856 timer 1 дақиқа Қашқадарё вилояти Қарши туманида қум-шағал аралашмасини ноқонуний қазиб олаётган шахслар аниқланди.",
+   "page": "t65/r2/pages/61d2202f8ab6b2c7.txt",
+   "point": [
+    38.7661,
+    65.778,
+    "district",
+    "Karshi"
+   ]
+  },
+  "uzbekistan:UZB-074": {
+   "place": "Mevazor",
+   "sentence": "Tadbir davomida Mevazor mahallasi hududidan oqib ötuvçi Çirçiq daryosining çap qirğoğida davlat raqam belgisi yeçib olingan transport vositasi yordamida qum-şağal aralaşmasi noqonuniy qazib olinayotgani aniqlandi.",
+   "page": "t65/r2/pages/dbe5edd30d685ace.txt",
+   "point": [
+    40.9212,
+    68.9696,
+    "district",
+    "Kuyichirchik"
+   ]
+  },
+  "vanuatu:VUT-007": {
+   "place": "Mele",
+   "sentence": "There are concerns that continuous removal of sand along the shores of Mele may result in further erosion of the coastline.",
+   "page": "t65/r2/pages/2cecfa6095cc2cb3.txt"
+  },
+  "venezuela:VEN-003": {
+   "place": "Las Morochas",
+   "district": "Acevedo",
+   "state": "Miranda",
+   "sentence": "Y es que, el río Las Morochas, del sector que lleva el mismo nombre, en el municipio Acevedo del estado Miranda, “no es ni la sombra de lo que era”, debido al daño ocasionado por la extracción de arena por parte de la Constructora Palacios Meléndez C.A.",
+   "page": "t65/r2/pages/ea7d409cf626c373.txt",
+   "point": [
+    10.2007,
+    -66.3132,
+    "district",
+    "Acevedo"
+   ]
+  },
+  "venezuela:VEN-004": {
+   "place": "Tovar",
+   "district": "Urdaneta",
+   "state": "Miranda",
+   "sentence": "arena, violando las vigentes Ley Orgánica del Ambiente y Ley Penal del Ambiente En la Colonia Mendoza, sector Tovar, parroquia Cúa, municipio Urdaneta del estado Miranda, subregión Valles del Tuy, pese a la resistencia de los consejos comunales, se comete un ecocidio",
+   "page": "t65/r2/pages/48bd203d044b02aa.txt",
+   "point": [
+    10.1141,
+    -66.9158,
+    "district",
+    "Urdaneta"
+   ]
+  },
+  "venezuela:VEN-005": {
+   "place": "Caucagua",
+   "district": "Acevedo",
+   "state": "Miranda",
+   "sentence": "brócoli, frijol, melón, pepino, ají, topocho, maíz y caraotas», detalló, en Caucagua.",
+   "page": "t65/r2/pages/2146af7a9c2edafe.txt",
+   "point": [
+    10.2007,
+    -66.3132,
+    "district",
+    "Acevedo"
+   ]
+  },
+  "venezuela:VEN-007": {
+   "place": "Los Samanes and Platanal",
+   "district": "Urdaneta",
+   "state": "Miranda",
+   "sentence": "canalización aprobado por el Ministerio de Ambiente para desviar el cauce del río Tuy de las comunidades Los Samanes y Platanal En vista a las denuncias que han realizado los campesinos que trabajan la tierra en las cercanías del río Tuy, en el municipio Urdaneta, sobre el desplazamiento",
+   "page": "t65/r2/pages/0f0c2ac20b5a4838.txt",
+   "point": [
+    10.1141,
+    -66.9158,
+    "district",
+    "Urdaneta"
+   ]
+  },
+  "venezuela:VEN-009": {
+   "place": "Araira",
+   "district": "Zamora",
+   "sentence": "Daños irreversibles Asimismo, el referido dirigente vecinal de Araira resaltó que con la extracción de este recurso esta empresa ha estado socavando el río dejando «casi a la intemperie debido a que ahora es más probable que éste se salga con mayor facilidad llevándose todo por su paso».",
+   "page": "t65/r2/pages/a0cb3c22ab6905c0.txt",
+   "point": [
+    10.4571,
+    -66.487,
+    "district",
+    "Zamora"
+   ]
+  },
+  "venezuela:VEN-010": {
+   "place": "La Calceta de Soapire",
+   "district": "Paz Castillo",
+   "sentence": "Los afectados denunciaron que desde hace 25 días, están sacando tierra de la quebrada Soapire y están profundizando demasiado el terreno, lo que puede ocasionar la pérdida de su cultivo.",
+   "page": "t65/r2/pages/d05b5200cc0fd7e7.txt",
+   "point": [
+    10.3203,
+    -66.6474,
+    "district",
+    "Paz Castillo"
+   ]
+  },
+  "venezuela:VEN-011": {
+   "place": "Santa Lucía",
+   "district": "Paz Castillo",
+   "sentence": "Temen emergencia en Santa Lucía por desvío del río Guaire - La Voz",
+   "page": "t65/r2/pages/e4c2b1051a78d12b.txt",
+   "point": [
+    10.3203,
+    -66.6474,
+    "district",
+    "Paz Castillo"
+   ]
+  },
+  "venezuela:VEN-012": {
+   "place": "Nueva Cúa",
+   "district": "Urdaneta",
+   "sentence": "proximidad del periodo de lluvia disparó el alerta entre vecinos del sector UD-Norte de Maderita de la parroquia Nueva Cúa en el municipio General Rafael Urdaneta, toda vez que un ramal del río Tuy atraviesa esta comunidad, luego que su cauce fuera desviado para la extracción",
+   "page": "t65/r2/pages/c0542be5c4ae10a6.txt",
+   "point": [
+    10.1141,
+    -66.9158,
+    "district",
+    "Urdaneta"
+   ]
+  },
+  "venezuela:VEN-014": {
+   "place": "Ave María",
+   "district": "Simón Bolívar",
+   "sentence": "Arenera responderá por daños ocasionados en Ave María - La Voz",
+   "page": "t65/r2/pages/69f7b81e3ee4a36e.txt",
+   "point": [
+    10.1755,
+    -66.732,
+    "district",
+    "Simón Bolívar"
+   ]
+  },
+  "venezuela:VEN-016": {
+   "place": "Tocorón",
+   "district": "Simón Bolívar",
+   "sentence": "asegura que solo puso en resguardo el patrimonio de la compañía El conflicto suscitado entre la arenera La Vega de Tocorón, municipio Simón Bolívar y las autoridades gubernamentales pica y se extiende, mientras las partes ofrecen versiones distintas de la situación.",
+   "page": "t65/r2/pages/13166f53eafb4f4a.txt",
+   "point": [
+    10.1755,
+    -66.732,
+    "district",
+    "Simón Bolívar"
+   ]
+  },
+  "venezuela:VEN-017": {
+   "place": "Caucagua",
+   "district": "Acevedo",
+   "state": "Miranda",
+   "sentence": "Comisión del Legislativo inspecciona riberas del Río Grande en Caucagua - La Voz",
+   "page": "t65/r2/pages/4ebad1f74f3a6062.txt",
+   "point": [
+    10.2007,
+    -66.3132,
+    "district",
+    "Acevedo"
+   ]
+  },
+  "venezuela:VEN-018": {
+   "place": "Cúa",
+   "district": "Urdaneta",
+   "state": "Miranda",
+   "sentence": "una medida de protección a los cultivos de los sectores Tovar, Las Mercedes, San Antonio, 19 de Abril y Mume de Cúa, en el municipio Urdaneta y ordenó al Ministerio del Ambiente de los Valles del Tuy, entregar la permisología de las empresas que extraen minerales no",
+   "page": "t65/r2/pages/3b4872a0aa0b1dc5.txt",
+   "point": [
+    10.1141,
+    -66.9158,
+    "district",
+    "Urdaneta"
+   ]
+  },
+  "venezuela:VEN-019": {
+   "place": "San Juan de Soapire",
+   "district": "Paz Castillo",
+   "state": "Miranda",
+   "sentence": "“No es justo lo que estamos pasando, por culpa de personas inescrupulosas quienes explotan la mina de arena sin dejar ningún beneficio colectivo a las comunidades, limitando el desarrollo de estos sectores”, destacó el vecino Juan Luis Gutiérrez, vocero del Consejo Comunal San Juan de Soapire.",
+   "page": "t65/r2/pages/5ba7a256825d53cf.txt",
+   "point": [
+    10.3203,
+    -66.6474,
+    "district",
+    "Paz Castillo"
+   ]
+  },
+  "venezuela:VEN-020": {
+   "place": "Las Morochas",
+   "district": "Acevedo",
+   "state": "Miranda",
+   "sentence": "WhatsApp Email Impresión Telegram Copy URL Añade Últimas Noticias a tu Google Los vecinos del caserío Las Morochas, ubicado en el municipio Acevedo, parroquia Capaya, estado Miranda, solicitan a las autoridades de los ministerios de Ecosocialismo, Comunas, Turismo,",
+   "page": "t65/r2/pages/3df015a3b0091bcc.txt",
+   "point": [
+    10.2007,
+    -66.3132,
+    "district",
+    "Acevedo"
+   ]
+  },
+  "venezuela:VEN-021": {
+   "place": "Macanao",
+   "sentence": "más de 17 mil árboles nativos para recuperar el bosque seco degradado por la minería de arena en la península de Macanao Destacadas",
+   "page": "t65/r2/pages/b5c26926546fa59b.txt",
+   "point": [
+    11.0025,
+    -64.2756,
+    "district",
+    "Península de Macanao"
+   ]
+  },
+  "viet-nam:VNM-042": {
+   "place": "Hương Hồ",
+   "district": "Huế",
+   "sentence": "Đây là khúc sông tại đoạn một bên bờ là địa phận phường Hương Hồ (thị xã Hương Trà) bờ bên kia thuộc địa phận phường Thủy Biều (thị xã Hương Thủy).",
+   "page": "t65/r2/pages/bfe734d8b405b3fe.txt",
+   "point": [
+    16.4014,
+    107.481,
+    "district",
+    "Huong Tra"
+   ]
+  },
+  "viet-nam:VNM-060": {
+   "place": "Văn Úc river mouth",
+   "district": "Kiến Hải",
+   "state": "Hải Phòng",
+   "sentence": "Kiểm tra, xác minh tình trạng \"cát tặc\" lộng hành ở cửa sông Văn Úc - Báo Người Lao Động",
+   "page": "t65/r2/pages/90be4923136e7e25.txt",
+   "point": [
+    20.6954,
+    106.5951,
+    "district",
+    "Tien Lang"
+   ]
+  },
+  "viet-nam:VNM-099": {
+   "place": "Tiên Quánh",
+   "state": "Nghệ An",
+   "sentence": "(sinh năm 1976) điều khiển, đang thực hiện hành vi khai thác cát trái phép trên sông Lam, đoạn giáp ranh bờ phải thôn Tiên Quánh, xã Đại Đồng và bờ trái thôn Chi Hồng, xã Thanh Chi, tỉnh Nghệ An.",
+   "page": "t65/r2/pages/335a5be4c90e9399.txt",
+   "point": [
+    18.7404,
+    105.2396,
+    "district",
+    "Thanh Chuong"
+   ]
+  },
+  "viet-nam:VNM-103": {
+   "place": "Hà Nha",
+   "district": "Đà Nẵng",
+   "sentence": "nhật, 06/12/2026 - 18:06 Chủ tịch xã ở Đà Nẵng mật phục bắt nhóm “cát tặc” Công Bính (Dân trí) - Chủ tịch UBND xã Hà Nha, thành phố Đà Nẵng cùng lực lượng chức năng mật phục, bắt quả tang hơn 10 người khai thác cát trái phép ven sông Vu Gia.",
+   "page": "t65/r2/pages/1bd2a185509a2aac.txt",
+   "point": [
+    15.843,
+    107.9743,
+    "district",
+    "Dai Loc"
+   ]
+  },
+  "viet-nam:VNM-162": {
+   "place": "Long Tân",
+   "district": "Nhơn Trạch",
+   "state": "Đồng Nai",
+   "sentence": "Tại xã Long Tân (Nhơn Trạch, Đồng Nai) có hàng chục héc-ta đất nông nghiệp bị sạt lở, trôi tuột xuống sông.",
+   "page": "t65/r2/pages/e07a20cbca091699.txt"
+  },
+  "viet-nam:VNM-171": {
+   "place": "Nhơn Hòa",
+   "state": "Bình Định",
+   "sentence": "Định phản đối nạn khai thác cát vì lo ngại sạt lở RFA 2018.06.18 Nhiều người dân ở khu vực Long Quang, phường Nhơn Hòa, thị xã Quy Nhơn, tỉnh Bình Định gần đây phản ánh tình trạng khai thác cát ồ ạt trên bờ sông Côn chạy qua khu vực gây sạt lở mạnh, hủy hoại hoa màu",
+   "page": "t65/r2/pages/8a4747444cb778cf.txt",
+   "point": [
+    13.8704,
+    109.0615,
+    "district",
+    "An Nhon"
+   ]
+  },
+  "viet-nam:VNM-208": {
+   "place": "Đức Minh",
+   "state": "Hà Tĩnh",
+   "sentence": "Theo dõi Báo Hà Tĩnh trên (Baohatinh.vn) - Trước tình trạng “cát tặc” hoành hành trên các tuyến sông thuộc xã Đức Minh (Hà Tĩnh), chính quyền địa phương đã tăng cường chốt chặn, tuần tra để lập lại kỷ cương trong quản lý tài nguyên.",
+   "page": "t65/r2/pages/ecb12913eebaa7af.txt",
+   "point": [
+    18.4955,
+    105.6063,
+    "district",
+    "Duc Tho"
+   ]
+  },
+  "viet-nam:VNM-265": {
+   "place": "Lục Lễ",
+   "district": "Tuy Phước Bắc",
+   "state": "Gia Lai",
+   "sentence": "Thời điểm đó, Công an tỉnh Gia Lai cho biết Công an xã Tuy Phước Bắc đang phối hợp với các đơn vị liên quan điều tra, làm rõ vụ khai thác cát trái phép tại đoạn sông Kôn thuộc thôn Lục Lễ.",
+   "page": "t65/r2/pages/e720f7b21f64273b.txt",
+   "point": [
+    13.8442,
+    109.1615,
+    "district",
+    "Tuy Phuoc"
+   ]
+  },
+  "viet-nam:VNM-271": {
+   "place": "Nam Sách",
+   "state": "Hải Dương",
+   "sentence": "“Cát tặc” lộng hành tại Nam Sách, Hải Dương",
+   "page": "t65/r2/pages/1297875678660c1a.txt",
+   "point": [
+    21.0147,
+    106.3371,
+    "district",
+    "Nam Sach"
+   ]
+  },
+  "viet-nam:VNM-280": {
+   "place": "Võ Cang",
+   "district": "Nha Trang",
+   "state": "Khánh Hòa",
+   "sentence": "Hiện trường hoạt động khai thác, vận chuyển cát trái phép quy mô lớn tại khu vực bờ sông thuộc Tổ dân phố Võ Cang của các đối tượng.",
+   "page": "t65/r2/pages/3348da138a6dd26a.txt",
+   "point": [
+    12.262,
+    109.1702,
+    "district",
+    "Nha Trang"
+   ]
+  },
+  "zimbabwe:ZWE-024": {
+   "place": "Sunway City",
+   "district": "Ruwa",
+   "state": "Harare",
+   "sentence": "On Monday, the PGHQ internal investigations team set a trap for the police officers in Sunway City, Ruwa.",
+   "page": "t65/r2/pages/ec69046e73f7dc23.txt",
+   "point": [
+    -17.8845,
+    31.2282,
+    "district",
+    "Ruwa"
+   ]
+  }
+ }
+}
