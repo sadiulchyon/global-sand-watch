@@ -109,6 +109,7 @@ REVIEWED_WRONG = {  # 23 December 2026: first six lines, namesakes, offshore sit
                   'indonesia:IDN-169', 'italy:ITA-148', 'india:IND-2498', 'india:IND-2745', 'india:IND-2420',
                   'south-korea:KOR-099', 'india:IND-2407', 'mekong:MSW-942',
     'india:IND-6903', 'india:IND-6909', 'india:IND-6977', 'morocco:MAR-178', 'senegal:SEN-053', 'uzbekistan:UZB-077',   # round of 23 December 2026: wrong namesake, or several places
+    'south-korea:KOR-262', 'south-korea:KOR-263', 'south-korea:KOR-264', 'south-korea:KOR-257', 'south-korea:KOR-256', 'bangladesh:BSW-407f74f307023857', 'india:IND-7363',   # round 5: offshore sites or a wrong namesake
 }
 # Current or common names that the place lists hold under an older spelling (checked against the lists, 8 December 2026).
 ALIASES = {
@@ -647,10 +648,12 @@ def main():
     idx = load(geo)
     hints_file = repo / 'lenses/place-hints.json'
     hints = json.loads(hints_file.read_text())['records'] if hints_file.exists() else {}
+    ov_file = repo / 'lenses/place-overture.json'   # placed from Overture localities (closer than a district or sub-district centre)
+    overture = json.loads(ov_file.read_text())['records'] if ov_file.exists() else {}
     out, stats, lines, districts = {}, defaultdict(lambda: [0, 0]), [], {}
     for r in archive['records']:
         loc, hint = (r.get('location') or '').strip(), hints.get(r['gid'])
-        if r['layer'] != 'Watch records' or not (loc or hint) or not r['countries'] or r['gid'] in REVIEWED_WRONG: continue
+        if r['layer'] != 'Watch records' or not (loc or hint) or not r['countries'] or r['gid'] in REVIEWED_WRONG or r['gid'] in overture: continue
         iso = ISO3.get(r['countries'][0])
         if not iso: continue
         stats[iso][0] += 1
