@@ -1,6 +1,7 @@
 import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
+import {showAbout} from './about.js';
 import {showCompare} from './compare.js';
 import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
@@ -1073,6 +1074,9 @@ function compareTab(sheet) {
 /* ---------- influential papers ---------- */
 function papersPage(params) { showPapers(view, state, params, setParam); }
 
+/* ---------- about ---------- */
+function aboutPage() { showAbout(view, state); }
+
 /* ---------- record dialog ---------- */
 const recordItem = r => `<li><button type="button" class="link" data-gid="${esc(r.gid)}">${esc(clip(r.titleEn || r.title, 110))}</button><span>${esc(state.watchById[r.watch]?.name || r.watch)} · ${esc(r.category)} · ${esc(dateLabel(r))}</span></li>`;
 
@@ -1169,7 +1173,7 @@ function playPage() {
   return () => { gone = true; stop?.(); };
 }
 
-const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], papers: [papersPage, 'Influential papers'], play: [playPage, 'River Patrol, a game']};
+const PAGES = {'': [home, ''], archive: [archivePage, 'Archive'], insights: [insightsPage, 'Insights'], policies: [policiesPage, 'Policies'], papers: [papersPage, 'Influential papers'], about: [aboutPage, 'About'], play: [playPage, 'River Patrol, a game']};
 // Addresses of the earlier one-page site: its section anchors, and filters or a record in the query string.
 const OLD_ANCHORS = {top: '/', map: '/archive', basins: '/archive/basins', lenses: '/insights', compare: '/insights/compare', archive: '/archive', method: '/'};
 function upgradeAddress() {
