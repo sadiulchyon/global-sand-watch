@@ -128,6 +128,15 @@ for (const r of records) { if (figuresBy.has(r.gid)) r.figures = figuresBy.get(r
 const placesFile = path.join(root, 'lenses/places.json');
 const places = existsSync(placesFile) ? JSON.parse(readFileSync(placesFile, 'utf8')).records : {};
 for (const r of records) { if (places[r.gid]) r.place = places[r.gid]; else delete r.place; delete r.sites; }
+// Records naming districts but no single place: a point at the centre of each district named (also match_places.py).
+const districtsFile = path.join(root, 'lenses/place-districts.json');
+const districtPts = existsSync(districtsFile) ? JSON.parse(readFileSync(districtsFile, 'utf8')).records : {};
+for (const r of records) {
+  const d = !r.place && r.layer === 'Watch records' ? districtPts[r.gid] : null;
+  if (!d?.length) continue;
+  r.place = d[0];
+  if (d.length > 1) r.sites = d;
+}
 // Study sites of the research papers: one or more points per paper, matched by scripts/geo/match_study_sites.py.
 // The first is the paper's place; `sites` lists them all where there are several.
 const studyFile = path.join(root, 'lenses/study-sites.json');

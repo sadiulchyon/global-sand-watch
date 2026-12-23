@@ -69,3 +69,7 @@ that Natural Earth admin-1 unit (Italian provinces grouped into regions), "state
 ```sh
 python3 -I scripts/geo/match_study_sites.py . GEO_FOLDER NE_FOLDER --report report.txt --overture overture-cache.json   # NE_FOLDER also needs admin_0 countries, admin_1 states, coastline and the river layers
 ```
+
+## District centres (23 December 2026)
+
+Owner's rule: a watch record that names one or more districts (or counties, regencies) but no single place gets a point at the centre of each district named, up to 12 (`place_districts` in `match_places.py`, written to `lenses/place-districts.json`, level "district"). Every named district must resolve to one unit, or the record gets none. Lists of provinces or states only, China and Indonesia, and records naming one district among a wider region stay unpinned. State centres are not used for watch records. `sync.mjs` merges the points as `place` plus `sites`.
