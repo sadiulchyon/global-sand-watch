@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "sri-lanka",
  "records": [
   {
@@ -5483,6 +5483,95 @@
     "around nine million cubic metres are mined illegally per year"
    ],
    "siteType": "Beach and riverbed"
+  },
+  {
+   "id": "LKA-116",
+   "title": "மட்டக்களப்பில் சட்டவிரோத மணல் அகழ்வு- இருவர் கைது!",
+   "titleEn": "Two arrested over illegal sand digging in river at Kiran, Batticaloa",
+   "publisher": "Athavan News",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2021-12-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2021/12/06",
+   "studyPeriod": "Not specified",
+   "language": "Tamil",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [],
+   "location": "Kiran, Valaichchenai, Batticaloa District, Sri Lanka",
+   "rivers": [],
+   "materials": [
+    "River sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Arrests",
+    "Vehicle seizure"
+   ],
+   "summary": "Athavan News reports that police arrested two people who had illegally dug river sand from the river at Kiran, within the Valaichchenai police division of Batticaloa District, and loaded it onto a heavy vehicle. The arrests were made in the early hours of a Monday. Police also recovered the heavy vehicles that the suspects had used to carry the sand. According to the police, steps were being taken to bring the two before a court. The report does not say how much sand was involved.",
+   "hasLocalSummary": false,
+   "limitations": "A brief police report; the river is not named and no quantity or outcome is given. English headline and summary are machine-assisted translations. Unrecognised province names omitted: Eastern Province.",
+   "url": "https://athavannews.com/2021/1254608",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "ஆற்று மணலை அகழ்ந்து, கனரக வாகனத்தில் ஏற்றிய இருவரை பொலிஸார் கைது செய்துள்ளனர்"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "LKA-117",
+   "title": "அக்கறையற்ற அரசியல்வாதிகள் சிலர் மணல் கொள்ளையர்களுக்கு உதவி செய்கின்றனர் – சாணக்கியன் காட்டம்",
+   "titleEn": "MP says some politicians help sand looters at Kiththul, Batticaloa",
+   "publisher": "Athavan News",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2021-06-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2021/06/17",
+   "studyPeriod": "Not specified",
+   "language": "Tamil",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [],
+   "location": "Kiththul, Chenkalady, Batticaloa District, Sri Lanka",
+   "rivers": [
+    "Vadichchal river"
+   ],
+   "materials": [
+    "River sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Fisheries",
+    "Agriculture",
+    "Community opposition",
+    "Political interference"
+   ],
+   "summary": "Athavan News reports that Batticaloa MP Shanakiyan Rasamanickam accused some politicians of helping sand looters in the name of development, during a visit to Kiththul in the Chenkalady division. Residents gave him a petition asking that sand lorries stop using their road. They say sand is dug day and night across the Vadichchal river with tractors and heavy vehicles, even during travel restrictions, which has made the river deeper and hurt fishing and farming. About 30 fishers and farmers had protested there some days earlier. They said they had faced the problem for three years and were attacked when they questioned the diggers. The MP promised to raise it with the district’s top official.",
+   "hasLocalSummary": false,
+   "limitations": "The claims come from the MP and from residents; those digging the sand and the authorities are not quoted. English headline and summary are machine-assisted translations. Unrecognised province names omitted: Eastern Province.",
+   "url": "https://athavannews.com/2021/1223214",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "சுமார் 30 மீனவர்கள் விவசாயிகள் குறித்த ஆற்றுப்பகுதியில்",
+    "கடந்த மூன்று வருடங்களாக இந்த பிரச்சினையை எதிர்நோக்கிவருவதாகவும்"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -5705,9 +5794,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Athavan News",
+   "url": "https://athavannews.com/",
+   "kind": "News",
+   "languages": [
+    "Tamil"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-18",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-17",
    "date": "2026-12-22",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "philippines",
  "records": [
   {
@@ -6699,6 +6699,53 @@
     "covering area of 21,410 hectares in the towns of Adams, Bangui and Pagudpud"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "PHL-140",
+   "title": "Padsan River, madalusan babaen iti Quarry Operation ti maysa a kompanya",
+   "titleEn": "Company plans sand extraction to improve flow of the Padsan River",
+   "publisher": "RMN Networks",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2020-01-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jan. 20, 2020",
+   "studyPeriod": "Not specified",
+   "language": "Ilocano",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Ilocos Norte"
+   ],
+   "location": "La Paz, Laoag City, Ilocos Norte, Philippines",
+   "rivers": [
+    "Padsan River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River dredging",
+    "Permits",
+    "Flood control",
+    "Community benefits"
+   ],
+   "summary": "RMN reports from Laoag that the Padsan River is to be cleared and its flow improved through sand extraction by the company China-Philippines Unified Enterprises. Its vice president said the firm had received an open quarry permit and was holding talks with the affected villages. The report recalls that Laoag City and San Nicolas flood partly because sand and stones have made the river shallow, and that the provincial governor allowed open quarrying from near the Laoag bypass bridge to Monroe Island in Barangay La Paz. The company gave gifts to 127 poor residents of three villages near the project and said work would start once its papers were complete.",
+   "hasLocalSummary": false,
+   "limitations": "The report rests on statements by the company; no resident or environmental agency is quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://rmn.ph/padsan-river-madalusan-babaen-iti-quarry-operation/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Umabot iti 127dagiti benepisiario a naikkan manipu iti Barangays 30-A, 33-A ken 33B"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -7171,9 +7218,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RMN Networks",
+   "url": "https://rmn.ph/",
+   "kind": "News",
+   "languages": [
+    "Ilocano"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-17",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-16",
    "date": "2026-12-22",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "thailand",
  "records": [
   {
@@ -4350,6 +4350,103 @@
     "เฟสที่ 2 ระยะทาง 3 กม."
    ],
    "siteType": "Beach"
+  },
+  {
+   "id": "THA-090",
+   "title": "ขุดลอกปากร่องน้ำ “บ้านกรูด”",
+   "titleEn": "Dredging the Ban Krut channel mouth",
+   "publisher": "Beach Lover",
+   "authors": "['Not stated']",
+   "category": "Context",
+   "date": "2025-11-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: November 1, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "th-other"
+   ],
+   "counties": [
+    "Prachuap Khiri Khan"
+   ],
+   "location": "Ban Krut beach, Bang Saphan District, Prachuap Khiri Khan, Thailand",
+   "rivers": [
+    "Khlong Krut"
+   ],
+   "materials": [
+    "Dredged sand"
+   ],
+   "topics": [
+    "Dredging",
+    "Beach nourishment",
+    "Jetties",
+    "Coastal engineering"
+   ],
+   "summary": "Beach Lover, a coastal research and outreach site, visited Ban Krut beach in Bang Saphan District in October 2025 and found the Marine Department dredging sand that had built up at the mouth of the Ban Krut channel. Machinery and a suction vessel were at work so that boats could pass and water could drain. The sand was pumped through a pipe over the jetty and sprayed onto the beach on the south side, behind a bund that kept it from flowing away. The channel is held by jetties 235 metres and 325 metres long, yet it still silts up often. The authors warn that the southern beach, an important tourist site, could suffer if the work is not done with care.",
+   "hasLocalSummary": false,
+   "limitations": "The site saw the work on foot and did not know what would be done with the sand afterwards. No volume is given. English headline and summary are machine-assisted translations.",
+   "url": "https://beachlover.net/dredging-bankrut-oct2025/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "ทอดยาวออกไปในทะเลด้านทิศตะวันออก 235 เมตร ด้านทิศตะวันตก 325 เมตร"
+   ],
+   "siteType": "Beach"
+  },
+  {
+   "id": "THA-091",
+   "title": "ชาวบ้านคุ้งตะเภาค้านอนุญาตดูดทราย กระทบระบบนิเวศ น้ำเปลี่ยนทิศกัดเซาะตลิ่งพัง",
+   "titleEn": "Khung Taphao villagers oppose sand dredging permit beside the Nan River",
+   "publisher": "Matichon",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2016-03-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29.03.16",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "chao-phraya"
+   ],
+   "counties": [
+    "Uttaradit"
+   ],
+   "location": "Moo 3, Khung Taphao, Mueang Uttaradit, Uttaradit, Thailand",
+   "rivers": [
+    "Nan River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Community opposition",
+    "Licensing",
+    "Riverbank erosion",
+    "Public land"
+   ],
+   "summary": "Matichon reports that about 50 villagers from Khung Taphao, in Mueang Uttaradit, gathered to oppose a sand dredging permit when a provincial committee came to inspect the site. An operator had asked to dredge sand on 2 rai of land beside the Nan River. The villagers said there had been no village hearing, that the municipal council had not backed the plan, and that the land is a public sandbar taken over as private property. A council member said dredging allowed for more than 10 years had changed the current, caused long stretches of bank to collapse and left channels several metres deep, where 3 children and one adult had drowned.",
+   "hasLocalSummary": false,
+   "limitations": "The claims about erosion and drownings are the villagers’; the operator is not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.matichon.co.th/region/news_87250",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "ชาวบ้านประมาณ 50 คน รวมตัวบริเวณจุดที่ทางคณะกรรมการลงพื้นที่",
+    "จำนวน 2 ไร่ ซึ่งอยู่ติดกับแม่น้ำน่าน",
+    "ที่ผ่านมากว่า 10 ปี เจ้าหน้าที่รัฐอนุญาตให้มีการดูดทราย",
+    "จมน้ำตายมาแล้วถึง 3 คน และยังมีผู้ใหญ่พลัดตกน้ำตายอีก 1 คน"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -4582,9 +4679,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Beach Lover",
+   "url": "https://beachlover.net/",
+   "kind": "Context",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Matichon",
+   "url": "https://www.matichon.co.th/",
+   "kind": "News",
+   "languages": [
+    "Thai"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-21",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-20",
    "date": "2026-12-22",

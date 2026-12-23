@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "kazakhstan",
  "records": [
   {
@@ -2571,6 +2571,52 @@
     "Отправлены 58 уведомлений тем, кто незаконно добывал строительные материалы"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "KAZ-053",
+   "title": "В Шымкенте предотвращена незаконная добыча гравия",
+   "titleEn": "Illegal gravel extraction stopped in Shymkent",
+   "publisher": "Otyrar",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2016-03-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 31.03.2016",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kazakhstan"
+   ],
+   "basins": [
+    "kz-other"
+   ],
+   "counties": [
+    "Shymkent"
+   ],
+   "location": "Badam River, Shymkent, Kazakhstan",
+   "rivers": [
+    "Badam River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Enforcement",
+    "Machinery seizure",
+    "Bridge damage"
+   ],
+   "summary": "Otyrar reports that staff of the Shymkent entrepreneurship department and inspectors stopped illegal sand digging on the bank of the Badam River during a surprise raid. A loader that was filling a truck with sand from the floodplain was held and was to be taken to an impound lot, while the driver escaped in the truck. Officials said those at work had no permit. Environmental inspectors told the outlet that gravel extraction on the Badam is strictly forbidden and that no body would license it. The raids were prompted by fears for the environment and also for the bridge on the road to Tashkent, whose supports have been badly washed out in recent years.",
+   "hasLocalSummary": false,
+   "limitations": "Gives the officials’ account only; the owner of the loader had not been identified and no quantity is stated. English headline and summary are machine-assisted translations.",
+   "url": "https://otyrar.kz/2016/03/v-shymkente-predotvrashhena-nezakonnaya-dobycha-graviya/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -2806,6 +2852,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-12",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-11",
    "date": "2026-12-22",
