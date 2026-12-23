@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "watch": "peru",
  "records": [
   {
@@ -3990,6 +3990,156 @@
     "0.0833% de la Unidad Impositiva Tributaria"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-082",
+   "title": "Ordenanza que norma la extracción de materiales de construcción ubicados en los álveos y cauces de los ríos y canteras naturales, localizadas en la jurisdicción de la Municipalidad Distrital de Curahuasi, provincia de Abancay - Región Apurímac",
+   "titleEn": "Curahuasi district sets rules and fees for taking sand and gravel from rivers, including the Apurímac",
+   "publisher": "Municipalidad Distrital de Curahuasi",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2015-03-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 31/03/2015",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Apurímac"
+   ],
+   "location": "Curahuasi, Abancay, Apurímac",
+   "rivers": [
+    "Apurímac River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Local ordinance",
+    "Permits",
+    "Extraction fees",
+    "Penalties"
+   ],
+   "summary": "This ordinance of the district of Curahuasi, in Abancay province, regulates permits for taking construction materials, among them sand, gravel, pebbles and cobbles, from river beds and natural quarries. It says the municipality may map the beaches on the left bank of the Apurímac River so that the deposits can be worked in a planned way, and seek new access roads to them. River material is charged per cubic metre at 20 soles for commercial users and 17 soles for local micro-businesses. Fines run from 1 tax unit for light breaches up to 50 tax units for very serious ones, and machinery and material taken illegally can be confiscated.",
+   "hasLocalSummary": false,
+   "limitations": "Text of the ordinance only; it gives no data on extraction. A further Curahuasi ordinance on the subject was published in December 2015. English headline and summary are machine-assisted translations.",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/1218289-1",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "Primer Nivel: 20 Nuevos Soles, para personas",
+    "Segundo Nivel: 17 Nuevos Soles, para micro empresarios del distrito de Curahuasi",
+    "de 01 UIT hasta 10 UIT",
+    "de 30 UIT hasta 50 UIT"
+   ],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "PER-083",
+   "title": "Establecen Régimen de Extracción de Materiales de Construcción, ubicados en los álveos, cauces de los ríos y canteras en la jurisdicción del distrito",
+   "titleEn": "Punta Hermosa district regulates extraction of sand, gravel and cobbles from river beds and quarries",
+   "publisher": "Municipalidad Distrital de Punta Hermosa",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2009-07-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10/07/2009",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Lima"
+   ],
+   "location": "Punta Hermosa, Lima",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Pebbles"
+   ],
+   "topics": [
+    "Local ordinance",
+    "Permits",
+    "Extraction fees",
+    "Penalties"
+   ],
+   "summary": "The coastal district of Punta Hermosa, in Lima, set conditions for extracting construction materials, among them sand, gravel, pebbles and cobbles, from river beds, channels and quarries. Applicants need a technical project with a geological evaluation, an environmental impact study and a closure plan. The fee is 0.0833% of a tax unit for each cubic metre taken, paid weekly. Extraction without a permit or outside the allowed zone brings fines from 1 to 10 tax units and up to 50 in the most serious cases, with confiscation of the material. The money collected counts as the municipality's own income.",
+   "hasLocalSummary": false,
+   "limitations": "Text of the ordinance only. It covers quarries as well as river beds and names no river. English headline and summary are machine-assisted translations.",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/369319-1",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "0.0833% del valor de una UIT vigente",
+    "Multas de 1 UIT hasta 10 UIT",
+    "Multas hasta 50 UIT y decomiso de material"
+   ],
+   "siteType": "riverbed"
+  },
+  {
+   "id": "PER-084",
+   "title": "Establecen régimen de extracción de materiales de construcción ubicados en los álveos o cauces de ríos, quebradas y canteras dentro de la jurisdicción del distrito",
+   "titleEn": "San Antonio district, Huarochirí, sets permits and fines for extracting material from river beds and quarries",
+   "publisher": "Municipalidad Distrital de San Antonio (Huarochirí)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2016-05-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15/05/2016",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Lima"
+   ],
+   "location": "San Antonio, Huarochirí, Lima",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Pebbles"
+   ],
+   "topics": [
+    "Local ordinance",
+    "Permits",
+    "Extraction fees",
+    "Penalties"
+   ],
+   "summary": "The district of San Antonio, in Huarochirí, set rules for taking construction materials, including sand, pebbles and cobbles, from the beds of rivers and ravines and from quarries in its territory. Applicants must state the type and volume of material, the channel and zone of extraction and the machinery, and commit to restoring the site. The one-off authorisation costs 2 tax units and the technical inspection 2.31% of a tax unit. Fines range from 1 to 10 tax units for light breaches up to 50 for very serious ones, where more than 15,000 cubic metres have been taken without authorisation, and the material is confiscated.",
+   "hasLocalSummary": false,
+   "limitations": "Text of the ordinance only. It covers quarries as well as river beds and names no river. English headline and summary are machine-assisted translations.",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/1378168-1",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-22",
+   "figureQuotes": [
+    "equivalente al 2.31% d la UIT vigente",
+    "2 UIT vigente a la fecha",
+    "multas de 1 UIT hasta 10 UIT y decomiso",
+    "multas hasta 50 UIT y decomiso de material",
+    "s de 15000 m3 de volumen"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -4342,9 +4492,46 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipalidad Distrital de Curahuasi",
+   "url": "https://busquedas.elperuano.pe/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipalidad Distrital de Punta Hermosa",
+   "url": "https://busquedas.elperuano.pe/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipalidad Distrital de San Antonio (Huarochirí)",
+   "url": "https://busquedas.elperuano.pe/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-22-21",
+   "date": "2026-12-22",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-19-20",
    "date": "2026-12-19",
