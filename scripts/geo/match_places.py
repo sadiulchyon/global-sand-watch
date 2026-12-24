@@ -90,6 +90,7 @@ SMALL_ISLANDS = {'PYF', 'COK', 'NIU', 'WLF', 'MSR', 'CYM', 'VGB', 'AIA', 'TCA', 
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
 REVIEWED_WRONG = {  # 23 December 2026: first six lines, namesakes, offshore sites or a distant centre
+                  'brazil:BRA-408', 'brazil:BRA-433', 'argentina:ARG-084',
                   'costa-rica:CRI-096', 'costa-rica:CRI-047', 'canada:CAN-069', 'united-states:USA-814', 'brazil:BRA-359',
                   'argentina:ARG-068', 'brazil:BRA-281', 'india:IND-7342', 'india:IND-7352', 'poland:POL-052',
                   'south-korea:KOR-185', 'south-korea:KOR-189', 'south-korea:KOR-194', 'south-korea:KOR-196', 'south-korea:KOR-198', 'south-korea:KOR-199',
