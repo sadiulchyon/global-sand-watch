@@ -1337,6 +1337,54 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "ETH-029",
+   "title": "Ethiopia - Second Adaptable Program Lending (APL2) for the Second Road Sector Development Support Program Project : environmental assessment (Vol. 8 of 9) : Environmental management plan for Assosa/Sherkole - Guba road",
+   "titleEn": "Contractor on the Sherkole to Blue Nile road takes gravel and boulders from the river bed in the dry season",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2010-03-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2010-03-09",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ethiopia"
+   ],
+   "basins": [
+    "et-rivers"
+   ],
+   "counties": [
+    "Benishangul-Gumuz"
+   ],
+   "location": "Blue Nile bridge site, Sherkole–Guba road, Benishangul-Gumuz",
+   "rivers": [
+    "Blue Nile"
+   ],
+   "materials": [
+    "Gravel",
+    "Boulders"
+   ],
+   "topics": [
+    "River gravel extraction",
+    "Road construction",
+    "Environmental safeguards",
+    "River morphology"
+   ],
+   "summary": "An environmental management plan for the Assosa, Sherkole and Guba road in western Ethiopia reports how the contractor, Sinohydro, met the conditions for digging material. It says boulders and stones for aggregate were being collected from the bed of the Blue Nile, following a rule that only large rivers and not small streams may be used. Digging was to be done in low-flow periods and without changing the river's hydrological profile, and the plan states that this was being complied with while gravel was taken from the bed. Extraction sites had been marked on the road's alignment map.",
+   "hasLocalSummary": false,
+   "limitations": "The compliance statements are the contractor's own and no volumes are given. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=12106101) gives the document date as \"2010-03-09T05:00:00Z\". No basin was given for this source, so it is filed under the national scope.",
+   "url": "https://documents1.worldbank.org/curated/en/700801468025162290/txt/E23920EA0v80REVISED0Box345637B01PUBLIC1.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "extracting gravel from the bed of the Blue Nile River"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -1459,9 +1507,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-5",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-4",
    "date": "2026-12-24",

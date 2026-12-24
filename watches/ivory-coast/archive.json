@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "ivory-coast",
  "records": [
   {
@@ -2041,6 +2041,54 @@
     "Refill a volume of 50,000 m3 of sediment on the upper beach"
    ],
    "siteType": "lagoon and beach"
+  },
+  {
+   "id": "CIV-043",
+   "title": "DEME team in Côte d’Ivoire has reached several key engineering milestones in the Grand Lahou Coastal Protection Project",
+   "titleEn": "New inlet opened and more than 1 million cubic metres of sand placed at Grand-Lahou, Ivory Coast",
+   "publisher": "DredgeWire",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-02-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Posted on February 18, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "basins": [
+    "ci-coast"
+   ],
+   "counties": [
+    "Lagunes"
+   ],
+   "location": "Lahou-Kpanda, Grand-Lahou, Ivory Coast",
+   "rivers": [
+    "Bandama River mouth",
+    "Tagba Lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Dredging",
+    "Coastal erosion",
+    "Coastal protection",
+    "Fisheries"
+   ],
+   "summary": "The dredging company DEME says its team has reached several milestones in the Grand Lahou coastal protection project in Ivory Coast. It opened a newly engineered inlet to stabilise water flows, closed the old, eroding inlet with a dredging vessel, and reclaimed more than 1 million cubic metres of sand to strengthen the natural barrier protecting the community of Lahou-Kpanda. Inside the lagoon, navigation channels and jetties were completed for local fishermen. The project is part of the West Africa coastal areas programme with the World Bank, and the company says it also includes turtle conservation. It does not say where the sand was dredged.",
+   "hasLocalSummary": false,
+   "limitations": "The contractor's own account; the names of the river mouth and lagoon come from other DEME and World Bank texts on the same project. DredgeWire is a dredging trade news site that republishes items from other outlets and companies; the date is its posting date.",
+   "url": "https://dredgewire.com/deme-team-in-cote-divoire-has-reached-several-key-engineering-milestones-in-the-grand-lahou-coastal-protection-project/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "reclaimed more than 1 million m³ of sand to reinforce the natural barrier protecting the community"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2323,9 +2371,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "DredgeWire",
+   "url": "https://dredgewire.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-10",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-9",
    "date": "2026-12-23",

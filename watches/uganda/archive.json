@@ -3888,6 +3888,106 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "UGA-092",
+   "title": "Uganda - Second Private Sector Export Competitiveness Project : environmental assessment",
+   "titleEn": "Illegal sand digging spreads across the Namanve swamp and former forest reserve on the edge of Kampala, 2004 study finds",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2004-02-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: FEBRUARY 27, 2004",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Wakiso District",
+    "Mukono District"
+   ],
+   "location": "Namanve swamp, Wakiso and Mukono districts",
+   "rivers": [
+    "Namanve swamp"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Wetland degradation",
+    "Livelihoods",
+    "Industrial development"
+   ],
+   "summary": "The environmental plan for the Kampala Industrial Business Park describes sand and gravel digging in the Namanve valley, a former forest reserve with papyrus swamps and flood plain. It says illegal sand extraction had gone on in several of the estates since the 1970s and had spread over the whole reserve with the building boom in Kampala. The authors estimated that more than 20 lorries of sand left the area each day. People interviewed treated the material as common property and said they dug it for income because other work was scarce. The study found sand mining in the swamp areas alongside farming, cattle grazing and brick making.",
+   "hasLocalSummary": false,
+   "limitations": "The scanned text has reading errors, and the estimate comes from a short survey.",
+   "url": "https://documents1.worldbank.org/curated/en/220531468781777792/txt/E936.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "more than 20 lorries of sand",
+    "illegal sand extraction has been going on since the 1970s"
+   ],
+   "siteType": "Floodplain or wetland"
+  },
+  {
+   "id": "UGA-093",
+   "title": "Uganda - Irrigation for Climate Resilience Project : Environmental Assessment - Additional Surveys and Assessments for Kabuyanda Irrigation Scheme on Biodiversity and Ecological Flow Management Plan",
+   "titleEn": "One in five households surveyed below the planned Kabuyanda dam digs sand for sale, ecological study finds",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-01-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2022-01-31",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Isingiro District"
+   ],
+   "location": "Mishumba stream, Kabuyanda, Isingiro District",
+   "rivers": [
+    "Mishumba stream",
+    "Kagera River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand mining livelihoods",
+    "Dam projects",
+    "Downstream water use",
+    "Environmental assessment"
+   ],
+   "summary": "Extra surveys for the Kabuyanda irrigation scheme in south-western Uganda asked people living downstream of the dam site how they use the Mishumba stream and its valley. Twenty-one per cent (21%) said they often mine sand for sale, against 4% who make bricks and 93% who grow crops along the river. The report says most of the downstream uses lie below the main confluence, where the stream to be dammed adds little to the flow towards the Kagera River, and so expects small effects on these users. Sand miners were among the community groups consulted.",
+   "hasLocalSummary": false,
+   "limitations": "Shares come from a small household sample; no amounts of sand are given. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=33745751) gives the document date as \"2022-01-31T05:00:00Z\".",
+   "url": "https://documents1.worldbank.org/curated/en/099135002252241023/txt/P1638360d525120bb081dd07ecb73ddd0e7.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "21% mine sand for sale frequently",
+    "brick making (4%) and sand mining (21%)",
+    "cultivation of food crops (93%) along the river"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -4200,9 +4300,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-19",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-18",
    "date": "2026-12-24",

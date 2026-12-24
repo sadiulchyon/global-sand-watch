@@ -2057,6 +2057,105 @@
     "oscila alrededor de los 16 millones de bolivianos"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "BOL-042",
+   "title": "ORDENANZA MUNICIPAL N° 102/07- A",
+   "titleEn": "Sucre council orders a push for an environmental audit of aggregate extraction along the Cachimayu River",
+   "publisher": "Gobierno Municipal de Sucre",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2007-07-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page:  (Read on the page: 'a los diez días del mes de julio del año dos mil siete' = 10 July 2007; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "Chuquisaca",
+    "Oropeza",
+    "Sucre"
+   ],
+   "location": "Charcoma, Cachimayu River, Sucre, Chuquisaca, Bolivia",
+   "rivers": [
+    "Cachimayu River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Municipal ordinance",
+    "Environmental audit",
+    "Community complaints",
+    "Infrastructure risk"
+   ],
+   "summary": "Sucre's municipal council passed an ordinance after rural communities complained of indiscriminate extraction of aggregates along the banks of the Cachimayu River. The council met in the community of Charcoma on 10 July 2007 and heard farm union leaders and local authorities, who said the digging put gabions, irrigation systems, private land and public works at risk in municipal districts 6, 7 and 8. It instructed the mayor to ask the departmental government for a technical environmental audit of the extraction. The ordinance cites Bolivia's 2006 law on aggregates.",
+   "hasLocalSummary": false,
+   "limitations": "The claims of damage are those of the communities and leaders heard by the council. The ordinance's date is written in words. English headline and summary are machine-assisted translations.",
+   "url": "https://gacetamunicipalsucre.gob.bo/docs/normas/ordenanza/35596/om-102-a-07.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "martes 10 de julio de 2007",
+    "Distritos Municipales 6, 7 y 8",
+    "Ley No. 3425 de 20 de junio de 2006"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "BOL-043",
+   "title": "Campesinos piden cuantificar los áridos en Cercado",
+   "titleEn": "Tarija farmers ask for a count of aggregates taken from the river basins of Cercado",
+   "publisher": "El País (Tarija)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-06-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12/06/2019",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "Tarija",
+    "Cercado"
+   ],
+   "location": "Santa Ana and Tolomosa, Cercado, Tarija, Bolivia",
+   "rivers": [
+    "Guadalquivir River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Farmers",
+    "Extraction volumes",
+    "Consultation",
+    "Oversight"
+   ],
+   "summary": "Farmers' leaders in Cercado province, Tarija, asked for a study to measure how much aggregate is taken in the municipality and for closer control of the companies involved. The head of the farmers' federation said communities were not consulted and that farmers had stopped works in the Santa Ana area. Santa Ana and Tolomosa are named as the most affected communities. Where communities agree to extraction, he said, companies or the municipality should pay for the material. The article recalls that crushing firms long ravaged the Guadalquivir River and were expelled, but residents say digging there goes on.",
+   "hasLocalSummary": false,
+   "limitations": "Claims by farmers and residents; no company or municipal official is quoted and no volume is given. English headline and summary are machine-assisted translations.",
+   "url": "https://elpais.bo/tarija/20190612_campesinos-piden-cuantificar-los-aridos-en-cercado.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -2269,9 +2368,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Gobierno Municipal de Sucre",
+   "url": "https://gacetamunicipalsucre.gob.bo/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-11",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-10",
    "date": "2026-12-24",

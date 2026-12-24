@@ -6695,6 +6695,56 @@
     "decreased by two-thirds of “natural” yields due to sand"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ZAF-138",
+   "title": "Land reclamation application in the Port of Durban",
+   "titleEn": "Durban port seeks about four million cubic metres of offshore sand to reclaim 22.4 hectares",
+   "publisher": "Maritime Review Africa",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-04-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Friday, April 10, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "South Africa"
+   ],
+   "basins": [
+    "za-east-coast"
+   ],
+   "counties": [
+    "KwaZulu-Natal"
+   ],
+   "location": "Point Precinct, Port of Durban, KwaZulu-Natal, South Africa",
+   "rivers": [
+    "Durban Bay",
+    "Indian Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Land reclamation",
+    "Dredging",
+    "Permit or licence",
+    "Port development"
+   ],
+   "summary": "South Africa's ports authority is seeking approval to reclaim 22.4 hectares inside the Port of Durban for a new container terminal, according to a gazetted application. The work would need approximately four million cubic metres of infill. The primary source would be an authorised sandwinning site offshore, near the port entrance; if more is needed the site may be extended or another found. The notice, issued under the coastal management law, opened a 60-day period for public comment. It accepts that dredging and infilling may disturb sediments, cloud the water and affect fish for a time. A separate environmental impact assessment is also required.",
+   "hasLocalSummary": false,
+   "limitations": "An application only; no approval had been given.",
+   "url": "https://maritimereview.co.za/Articles/ArtMID/397/ArticleID/2065/CategoryID/4/CategoryName/Ports/Land-reclamation-application-in-the-Port-of-Durban",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "seeking approval to reclaim 22.4 hectares of land within the Port of Durban",
+    "approximately four million cubic metres of infill material",
+    "60-day window period for public submissions"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -7377,9 +7427,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Maritime Review Africa",
+   "url": "https://maritimereview.co.za/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-17",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-16",
    "date": "2026-12-24",

@@ -5945,6 +5945,104 @@
     "une distance approximative de 1.8 km dans le secteur du centre du village"
    ],
    "siteType": "Beach nourishment"
+  },
+  {
+   "id": "CAN-121",
+   "title": "Dredging planned for Fraser River near Langley",
+   "titleEn": "Company applies to dredge about 100,000 cubic metres of sand and gravel from Langley Bar, Fraser River",
+   "publisher": "Langley Advance Times",
+   "authors": "Matthew Claxton",
+   "category": "News",
+   "date": "2026-08-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: August 11, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "fraser"
+   ],
+   "counties": [
+    "British Columbia"
+   ],
+   "location": "Langley Bar, Fraser River, between Langley and Maple Ridge, British Columbia",
+   "rivers": [
+    "Fraser River",
+    "Bedford Channel"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Dredging",
+    "Permit or licence",
+    "Fisheries",
+    "River navigation"
+   ],
+   "summary": "Sanscorp Products of Maple Ridge, British Columbia, has applied to dredge sand and gravel from a 22-hectare area of the Fraser River known as the Langley Bar, east of McMillan Island, a local newspaper reports. The plan is to remove about 100,000 cubic metres, described as continuing maintenance dredging for navigation. The company's management plan calls for a side scan survey to look for sturgeon just before work starts, watched by environmental professionals. Dredging has traditionally taken place between mid-June and the end of February. The provincial ministry responsible for water and land was taking public comments before deciding on the application.",
+   "hasLocalSummary": false,
+   "limitations": "An application, not an approval; what the material would be used for is not stated.",
+   "url": "https://langleyadvancetimes.com/2026/08/11/dredging-planned-for-fraser-river-near-langley/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "planning to dredge a 22-hectare area in the Fraser River",
+    "The plan is to remove about 100,000 cubic metres of material from the river"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "CAN-122",
+   "title": "Beach Nourishment Pilot Project at Dominion Beach",
+   "titleEn": "Cobble and gravel added to Dominion Beach, Nova Scotia, in a pilot against erosion",
+   "publisher": "Build Nova Scotia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-10-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-10-27T11:21:26+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "ca-other"
+   ],
+   "counties": [
+    "Nova Scotia"
+   ],
+   "location": "Dominion Beach, Dominion, Cape Breton, Nova Scotia",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Gravel",
+    "Cobble"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Pilot project",
+    "Monitoring"
+   ],
+   "summary": "Build Nova Scotia describes a beach nourishment pilot at Dominion Beach in Cape Breton, managed by its Sydney office for the provincial Department of Natural Resources. Construction began October 14, 2025. The project adds cobble and gravel to the southeastern end of the beach, after which monitoring will assess how well this approach preserves the beach and limits coastal erosion and breaches. A parking lot was closed and visitors were asked to avoid the eastern end while heavy machinery worked. Completion was expected by the middle of November.",
+   "hasLocalSummary": false,
+   "limitations": "The source and amount of cobble and gravel are not given. The page shows no visible publication date; the date is from the page's own publication data. Unrecognised province or territory names omitted: Cape Breton.",
+   "url": "https://buildns.ca/projects/beach-nourishment-pilot-project-at-dominion-beach/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Construction began October 14, 2025 on the beach nourishment pilot project"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -6497,9 +6595,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Build Nova Scotia",
+   "url": "https://buildns.ca/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-18",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-17",
    "date": "2026-12-24",
