@@ -1660,6 +1660,54 @@
     "dos cernidoras de gran tamaño"
    ],
    "siteType": "River bed"
+  },
+  {
+   "id": "BOL-034",
+   "title": "Evaluación ambiental de sitio específico: construcción obras hidráulicas de regulación para la cuenca del río Orckojahuira, distrito 13",
+   "titleEn": "Sand diggers work the banks of the upper Orkojahuira River in La Paz by hand and machine",
+   "publisher": "World Bank",
+   "authors": "Gobierno Autónomo Municipal de La Paz",
+   "category": "Project",
+   "date": "2022-12-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2022-12-31",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "La Paz"
+   ],
+   "location": "Upper Orkojahuira River, La Paz",
+   "rivers": [
+    "Río Orkojahuira"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "small-scale mining",
+    "mechanized extraction",
+    "urban river",
+    "trucks"
+   ],
+   "summary": "A municipal study for flood-control works on the Orkojahuira River in La Paz reports that sand and gravel are taken from its banks near the head of the basin. Sand diggers who work in the area, known as areneros, dig partly by hand and partly with machinery. They have dump trucks to carry the material away for sale. The study lists this among the natural resources of the project area in District 13, and names Bolivia's law on the use of sand, gravel and other aggregates among the rules that apply to the works.",
+   "hasLocalSummary": false,
+   "limitations": "A short passage in a design study; it gives no volumes and does not say whether the diggers hold permits. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099071923145069325/txt/P1658610cebae70ae0833604dd739f843e9.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "DISTRITO 13"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1862,9 +1910,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-9",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-8",
    "date": "2026-12-24",

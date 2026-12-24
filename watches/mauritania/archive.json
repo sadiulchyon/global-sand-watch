@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-24",
  "watch": "mauritania",
  "records": [
   {
@@ -833,6 +833,53 @@
     "sur des périodes de 42 semaines étalées sur deux ans"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "MRT-018",
+   "title": "Projet d'aménagement du littoral de Nouakchott : réhabilitation du cordon dunaire. Études d'impact environnemental et social, volume III",
+   "titleEn": "Sand taking wears down Nouakchott dune barrier as project plans to refill its breaches",
+   "publisher": "Société d'Aménagement du Littoral de Nouakchott (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-07-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2 Juillet 2025",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Mauritania"
+   ],
+   "basins": [
+    "mr-coast"
+   ],
+   "counties": [],
+   "location": "Nouakchott",
+   "rivers": [
+    "Atlantic coast at Nouakchott"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "coastal dune",
+    "sand taking",
+    "flood risk",
+    "borrow area",
+    "weak enforcement"
+   ],
+   "summary": "An impact study for repairs to the coastal dune at Nouakchott says sand taking, illegal building, animals and off-road driving damage the barrier every day. Together with crossings, sand digging and building created most of the gaps through which the sea can enter the city. The project would fill gaps covering about 285,886 square metres. The sand would come from an area of about 517,000 square metres on the beach that has built up just north of the Port of Friendship, where the study sees a risk of unstable ground. It warns that without stronger control, users of the beach will go on opening new gaps.",
+   "hasLocalSummary": false,
+   "limitations": "The project's own sand taking was planned, not done, when the study was written; no volume is quoted here. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099101725164538018/txt/P509153-c99d42c8-1cf0-4c49-a874-b35d2274f365.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "environ 285 886m²",
+    "environ 517 000 m²"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -975,9 +1022,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Société d'Aménagement du Littoral de Nouakchott (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-6",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-5",
    "date": "2026-12-14",

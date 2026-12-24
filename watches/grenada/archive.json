@@ -855,6 +855,53 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "GRD-019",
+   "title": "Environmental and Social Impact Assessment Grenada - Caribbean Regional Air Transport Connectivity (P172951)",
+   "titleEn": "Regulated sand mining goes on at Cato Beach and Long Beach beside Grenada airport, study says",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2020-03-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 12, 2020",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Grenada"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Saint George"
+   ],
+   "location": "Cato Beach, Point Salines",
+   "rivers": [
+    "Cato Beach",
+    "Long Beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "airport",
+    "regulation",
+    "shoreline protection"
+   ],
+   "summary": "An environmental study for Grenada's main airport at Point Salines says sand mining is still practised at Cato Beach and Long Beach, on the south-western edge of the airport land, and that the environment department regulates it. The bays and headlands there shelter the shore and have probably allowed sand to build up on both beaches. The study sets out terms for later work on coastal erosion around the airport. That work must take the effects of sand mining into account before any measures are proposed to slow land loss and protect nearby land and infrastructure.",
+   "hasLocalSummary": false,
+   "limitations": "The study gives no amounts and has not yet assessed how far sand mining adds to erosion there.",
+   "url": "https://documents1.worldbank.org/curated/en/616481584835915423/txt/Environmental-and-Social-Impact-Assessment-Grenada-Caribbean-Regional-Air-Transport-Connectivity-P172951.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -907,9 +954,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-6",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-5",
    "date": "2026-12-24",

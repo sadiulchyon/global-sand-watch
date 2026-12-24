@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-24",
  "watch": "madagascar",
  "records": [
   {
@@ -734,6 +734,54 @@
     "après les travaux de réhabilitation partielle du pont, il y a cinq ans"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MDG-017",
+   "title": "Plan de gestion environnementale sectoriel : pré-mobilisation",
+   "titleEn": "Builders in Fort-Dauphin have long dug river sand from the Efaho, ilmenite project plan says",
+   "publisher": "World Bank",
+   "authors": "QIT Madagascar Minerals S.A.",
+   "category": "Project",
+   "date": "2005-10-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 31 octobre 2005",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [
+    "Anosy"
+   ],
+   "location": "Efaho River between Soanierana and Ifarantsa, near Fort-Dauphin",
+   "rivers": [
+    "Efaho River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "construction sand",
+    "river terraces",
+    "water quality",
+    "mitigation",
+    "ilmenite project"
+   ],
+   "summary": "An environmental plan for the ilmenite project near Fort-Dauphin says local builders have for several years dug sand from the Efaho River, along the road between Soanierana and Ifarantsa, to make concrete. The sand lies in banks that form terraces along the river. The project needed river sand too, because sand of marine origin at its own site was not suitable for mixing with cement, and it planned to take an estimated 2,000 m3 by loader or excavator. The plan expects cloudier water for a time near the digging, and asks that the work be spread over several sites to avoid deep holes in the river bed.",
+   "hasLocalSummary": false,
+   "limitations": "The plan was written by the mining project itself; the volume (written 2,000 m3, meaning two thousand) is an estimate made before the work. The text is a scan with accented letters missing. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/842141468056637389/txt/E11180Vol101501obilisation01PUBLIC1.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "2.000 m3"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -809,6 +857,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-6",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-5",
    "date": "2026-12-14",

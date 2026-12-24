@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "saint-lucia",
  "records": [
   {
@@ -364,6 +364,96 @@
     "Nourishment of beach out to 1966-1981 shorelines (requires 30,000-40,000 m3 of sand"
    ],
    "siteType": "river mouth and beach"
+  },
+  {
+   "id": "LCA-009",
+   "title": "St. Lucia - Technical Assistance Water Sector Reform Project : environmental assessment",
+   "titleEn": "Report puts illegal beach sand mining in Saint Lucia at 23,313 m3 a year",
+   "publisher": "World Bank",
+   "authors": "The Nicholson Institute",
+   "category": "Official",
+   "date": "2001-03-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2001-03-02",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [],
+   "location": "Saint Lucia",
+   "rivers": [
+    "Beaches of Saint Lucia"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach loss",
+    "illegal mining",
+    "construction demand",
+    "coastal management"
+   ],
+   "summary": "An environmental study of Saint Lucia's water and sewerage sector lists beach loss among the island's main environmental problems. It says beaches have shrunk dramatically because sand is dug to supply a growing construction industry. Citing the national environmental action plan, it gives a conservative estimate of 23,313 m3 of sand mined illegally each year. The same list names forest clearing for farms, bare hillsides cut for housing, and pollution of rivers and coastal waters. Illegal sand mining is also given as an example of poor management of the coastal zone.",
+   "hasLocalSummary": false,
+   "limitations": "The estimate is quoted from the national environmental action plan, with no year or method given; no beach is named. The file itself gives no full date; the day is the document date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/454741468777259761/txt/multi0page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "A conservative estimate of illegal sand mining is placed at 23, 313 m3 per year"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "LCA-010",
+   "title": "Saint Lucia - Disaster Vulnerability Reduction Project : Environmental Assessment (Vol. 2 of 3) : Environmental and Social Impact Assessment for Consulting Services for Detailed Designs for the Construction of the Piaye Bridge",
+   "titleEn": "Sand and stone dug from the Piaye River banks raise fears of undermining a new bridge in Saint Lucia",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2020-03-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2020-03-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [],
+   "location": "Piaye",
+   "rivers": [
+    "Piaye River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "illegal mining",
+    "bridges",
+    "community views",
+    "livelihoods",
+    "state land"
+   ],
+   "summary": "A study for a new bridge over the Piaye River in Saint Lucia found piles of sand and stones dug from the river banks, meant for sale to local builders. The land belongs to the Crown and the digging is considered illegal. A dirt track beside the bridge is used mainly by the sand diggers, and the Crown fears that improving it for the building work would bring more frequent and larger digging, so it wants the track closed afterwards. People who were consulted asked for limits near the foot of the bridge, to reduce the risk of undermining it, though one suggestion was to allow controlled digging because some people live from it.",
+   "hasLocalSummary": false,
+   "limitations": "The study gives no amounts and names no diggers; it says closing off the sand banks is outside the project's scope. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/143771594627952870/txt/Environmental-and-Social-Impact-Assessment-for-Consulting-Services-for-Detailed-Designs-for-the-Construction-of-the-Piaye-Bridge.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -426,9 +516,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-7",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-6",
    "date": "2026-12-23",

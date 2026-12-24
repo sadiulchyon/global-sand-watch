@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-24",
  "watch": "trinidad-and-tobago",
  "records": [
   {
@@ -487,6 +487,51 @@
     "one of the main influences on coastal erosion is the quarrying of beaches and rivers for construction aggregate"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "TTO-011",
+   "title": "Trinidad and Tobago - Environmental Management Project",
+   "titleEn": "Tobago builders may be using beach sand faster than nature replaces it, 1995 project paper warns",
+   "publisher": "World Bank",
+   "authors": "World Bank staff",
+   "category": "Official",
+   "date": "1995-03-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: MARCH 6, 1995",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Trinidad and Tobago"
+   ],
+   "basins": [
+    "tt-coast"
+   ],
+   "counties": [
+    "Tobago"
+   ],
+   "location": "Tobago",
+   "rivers": [
+    "Beaches of Tobago"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "tourism",
+    "construction demand",
+    "environmental policy"
+   ],
+   "summary": "A World Bank paper on an environmental project in Trinidad and Tobago lists sand mining among the country's coastal problems. Builders in Tobago have long used beach sand. With tourism growing, it had been suggested that sand was being taken faster than nature puts it back, with a real danger of using up something that tourism depends on. The paper says further hotels and holiday flats could lead the building trade to wear away the very beaches that draw visitors. It also says that solids from sand and gravel pits reach streams and rivers. The project was meant to set up an environmental authority.",
+   "hasLocalSummary": false,
+   "limitations": "The paper names no single beach and gives no volumes; the rate of use is reported as a suggestion.",
+   "url": "https://documents1.worldbank.org/curated/en/725671468781495447/txt/multi0page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -529,9 +574,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-6",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-5",
    "date": "2026-12-14",

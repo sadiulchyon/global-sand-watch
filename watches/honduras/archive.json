@@ -2935,6 +2935,53 @@
     "no dejar montículos en el cauce del río"
    ],
    "siteType": "River channel"
+  },
+  {
+   "id": "HND-061",
+   "title": "Estudio de Evaluación de Impacto Ambiental y Social Preliminar y Anteproyecto de Plan de Gestión Ambiental y Social para mejoras a la Represa José Cecilio del Valle",
+   "titleEn": "A licensed sand company works the river bank above the José Cecilio del Valle dam, study says",
+   "publisher": "World Bank",
+   "authors": "Airtificial",
+   "category": "Project",
+   "date": "2020-02-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2020-02-10",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Francisco Morazán"
+   ],
+   "location": "El Tamarindo, La Venta, Francisco Morazán",
+   "rivers": [
+    "Río Nacaome"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "licensed extraction",
+    "dams",
+    "jobs",
+    "livelihoods",
+    "reservoir"
+   ],
+   "summary": "A study for raising the José Cecilio del Valle dam in southern Honduras describes a sand company, INDARZEL, working on the river bank in the flood zone near the hamlet of El Tamarindo, in La Venta. It holds a concession from the national geology and mining institute, along with an environmental licence and municipal permits. It gives work to people from La Venta, Reitoca and Curarén, and operating its machinery is one of the main occupations in El Tamarindo after farming. The larger reservoir would flood part of the ground where sand and gravel are dug, but the study says the work could move a few metres upstream.",
+   "hasLocalSummary": false,
+   "limitations": "The study was written for the dam project; it gives no amounts and does not assess the effect of the digging on the river. The file itself gives no full date; the day is the document date on the World Bank's record page. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/662501581315018286/txt/Environmental-and-Social-Impact-Assessment-Water-Security-in-the-Dry-Corridor-of-Honduras-P169901.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3027,9 +3074,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-15",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-14",
    "date": "2026-12-24",

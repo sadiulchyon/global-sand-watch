@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "nicaragua",
  "records": [
   {
@@ -244,6 +244,52 @@
     "echan hasta 15 viajes en el día"
    ],
    "siteType": "lake"
+  },
+  {
+   "id": "NIC-006",
+   "title": "Análisis Ambiental: Programa Nacional de Ordenamiento de la Propiedad Fase II",
+   "titleEn": "Uncontrolled digging of rock and sand has reduced Pantasma river to a gully, consultation hears",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2012-12-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2012-12-24",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Nicaragua"
+   ],
+   "basins": [
+    "ni-rivers"
+   ],
+   "counties": [
+    "Jinotega"
+   ],
+   "location": "Santa María de Pantasma",
+   "rivers": [
+    "River through Santa María de Pantasma"
+   ],
+   "materials": [
+    "Sand",
+    "Rock"
+   ],
+   "topics": [
+    "uncontrolled extraction",
+    "riverbank trees",
+    "public consultation",
+    "illegal activity"
+   ],
+   "summary": "At a public consultation for a land titling programme in Nicaragua, speakers from Santa María de Pantasma raised the state of the river that runs through the town. They said rock and sand are taken from its bed without control and that large trees along the banks have been cut, so that the river has shrunk to a gully. The reply recorded in the programme's environmental study was that laws expressly forbid such activity and that it should be reported to the authorities. The same meeting heard complaints about land given to former resistance groups and later sold.",
+   "hasLocalSummary": false,
+   "limitations": "The account comes from people at a meeting and was not checked in the study; it does not name the river or give amounts. The file itself gives no full date; the day is the document date on the World Bank's record page. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/371581468290988335/txt/NonAsciiFileName0.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -286,9 +332,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-6",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-5",
    "date": "2026-12-22",
