@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-24",
  "watch": "solomon-islands",
  "records": [
   {
@@ -189,6 +189,56 @@
    "collectedAt": "2026-12-11",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "SLB-005",
+   "title": "Tribes sign new pact with Hyundai",
+   "titleEn": "Tribes sign new pact with Hyundai",
+   "publisher": "Solomon Star",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2019-12-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 December 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Solomon Islands"
+   ],
+   "basins": [
+    "sb-coast"
+   ],
+   "counties": [
+    "Guadalcanal"
+   ],
+   "location": "Tina River, central Guadalcanal, Solomon Islands",
+   "rivers": [
+    "Tina River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Community agreements",
+    "Royalties",
+    "River sand and gravel",
+    "Dam construction"
+   ],
+   "summary": "The Solomon Star reported that seven tribes owning aggregate in the Tina River area of central Guadalcanal signed an agreement with Hyundai Engineering, builder of the Tina hydro dam. The company may collect, transport and use aggregates found along the river in front of Tina community, and will pay royalties. It will install and run a crusher plant and maintain a haul route, while the tribes form a company to obtain the licences and settle any disputes. Extraction was to run for four years, ending in December 2023. The paper cites company studies giving a source area of 482,200 cubic metres.",
+   "hasLocalSummary": false,
+   "limitations": "The article relies on the parties to the agreement. It does not say how much aggregate was later taken.",
+   "url": "https://www.solomonstarnews.com/tribes-sign-new-pact-with-hyundai/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "SEVEN tribes that owned aggregate resources in the Tina River area",
+    "The aggregate development period will be four years",
+    "lapse in December 2023",
+    "the total area for the source of aggregates is 482,200 cubic meters"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -211,9 +261,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Solomon Star",
+   "url": "https://www.solomonstarnews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-3",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-11-2",
    "date": "2026-12-11",

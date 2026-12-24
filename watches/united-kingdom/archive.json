@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "united-kingdom",
  "records": [
   {
@@ -4676,6 +4676,110 @@
     "the town centre 2005 to 2006 : Beach recharge scheme with approximately 130,000 cubic metres of sand deposited on the"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "GBR-098",
+   "title": "Item C1: Shingle recycling for the purpose of flood defence at Dungeness Borrow Pit - KCC/SH/0381/2011",
+   "titleEn": "Plan to dig shingle at Dungeness each winter to feed beaches guarding a nuclear site and Camber",
+   "publisher": "Kent County Council",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-01-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 January 2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "uk-rivers"
+   ],
+   "counties": [
+    "England",
+    "Kent"
+   ],
+   "location": "Dungeness borrow pit, Romney Marsh, Kent",
+   "rivers": [
+    "English Channel"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Shingle extraction",
+    "Protected area",
+    "Flood defence"
+   ],
+   "summary": "A report to Kent councillors dealt with a joint application by the Environment Agency and EDF Energy to take shingle from a borrow pit on the beach at Dungeness for 12 years, between October and March. EDF wanted up to 30,000 m³ a year to feed the beach in front of the Dungeness A and B power stations. The Environment Agency wanted up to 30,000 m³ at first, falling to at most 15,000 m³ a year from the third year, to keep the frontage that protects Camber. The report says 14,500 homes and 700 businesses in the area are at significant risk of flooding. The pit lies in a protected shingle landscape. Natural England did not object, subject to conditions, while Lydd Town Council asked for refusal.",
+   "hasLocalSummary": false,
+   "limitations": "This is the officers' report to the committee, not the decision.",
+   "url": "https://democracy.kent.gov.uk/documents/s44781/Item%20C1%20-%20Dungeness.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "at Dungeness point for a period of 12 years",
+    "EDF seek permission to extract up to 30,000m³ of shingle annually",
+    "reducing to a maximum of 15,000m³ annually from year 3 onwards",
+    "14,500 homes, 700 businesses and nationally important critical infrastructure"
+   ],
+   "siteType": "Beach"
+  },
+  {
+   "id": "GBR-099",
+   "title": "Clacton and Holland-on-Sea coast defence: Project Appraisal Report (Cabinet report)",
+   "titleEn": "Clacton and Holland-on-Sea look for 900,000 cubic metres of sand and shingle to rebuild their beaches",
+   "publisher": "Tendring District Council",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2013-05-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17 May 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "England",
+    "Essex"
+   ],
+   "location": "Clacton-on-Sea to Holland-on-Sea, Tendring, Essex",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coast defence",
+    "Dredged sand",
+    "Public funding"
+   ],
+   "summary": "Tendring council's cabinet was asked to choose how to protect more than 5 kilometres of coast between Clacton Pier and Holland Haven. The preferred option, costed at £30m, combines fishtail-shaped rock groynes with a mix of sand and shingle placed along the whole frontage. The report says work was under way to find licensed source areas able to supply 900,000 cubic metres of suitable material. It names the volume and unit price of that material as the greatest risk to the cost. A top-up of about 10% was expected every ten years, at an estimated £1.4m each time. The project report was due to go to the Environment Agency on 17 May 2013.",
+   "hasLocalSummary": false,
+   "limitations": "The date is that of the cabinet meeting and of the planned submission. The source of the sand is not named.",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/Data/Cabinet/201305171030/Agenda/att1378.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Due to the distance of the frontage (over 5 kilometres) small variations",
+    "Option3 £30m - Fishtail rock groynes with sand and shingle mix",
+    "suitable licensed source areas to provide the 900,000 cubic metres of material",
+    "a 10% ‘recharge’ would be required approximately every ten years",
+    "estimated to cost approximately £1.4m"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -5018,9 +5122,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kent County Council",
+   "url": "https://democracy.kent.gov.uk/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Tendring District Council",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-16",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-15",
    "date": "2026-12-23",

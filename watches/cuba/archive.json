@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "cuba",
  "records": [
   {
@@ -610,6 +610,55 @@
     "año planean volcar alrededor de 400 mil metros cúbicos de arena en Cayo Paredón Grande, al norte"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "CUB-013",
+   "title": "Varadero recibe la mayor cantidad de arena de su historia",
+   "titleEn": "Varadero receives the largest amount of sand in its history",
+   "publisher": "OnCuba News",
+   "authors": "Redacción OnCuba",
+   "category": "News",
+   "date": "2019-07-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: julio 30, 2019",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Cuba"
+   ],
+   "basins": [
+    "cu-coast"
+   ],
+   "counties": [
+    "Matanzas"
+   ],
+   "location": "Varadero beach, Cárdenas, Matanzas",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Offshore sand dredging",
+    "Tourism"
+   ],
+   "summary": "Sand placement began at Varadero, the main Cuban beach resort, in what OnCuba calls the largest amount in its history. The first phase is put at more than a million and a half cubic metres over 12.5 kilometres of beach, with a budget above 14 million pesos. Cuban equipment is doing such work for the first time. The first stretch, between the Ocean Vista Azul and Meliá Las Américas hotels, was to receive 153,000 cubic metres in 25 days. Between 2013 and 2017 the beach had been given 53,530 cubic metres. Officials describe the erosion there as moderate.",
+   "hasLocalSummary": false,
+   "limitations": "Volumes are plans at the start of the work. The article does not say where the sand was taken from. English headline and summary are machine-assisted translations.",
+   "url": "https://oncubanews.com/cuba/varadero-recibe-la-mayor-cantidad-de-arena-de-su-historia",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "El vertimiento está estimado en más de millón y medio de metros cúbicos en una primera fase",
+    "beneficiará en total a 12,5 kilómetros de la playa",
+    "cuenta con un presupuesto superior a los 14 millones de pesos",
+    "El estimado para este tramo es de 153.000 metros cúbicos en 25 días de trabajo",
+    "entre los años 2013 y 2017 ya recibió un volumen de 53.530 metros cúbicos de arena"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -685,6 +734,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-7",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-6",
    "date": "2026-12-22",

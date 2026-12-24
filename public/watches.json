@@ -4975,6 +4975,31 @@
       "region": "Oceania"
     },
     {
+      "id": "cook-islands",
+      "name": "Cook Islands",
+      "prefix": "COK",
+      "status": "live",
+      "adapter": "global-v1",
+      "countries": [
+        "Cook Islands"
+      ],
+      "basins": [
+        "pacific-small"
+      ],
+      "defaultBasin": "pacific-small",
+      "languages": [
+        "English"
+      ],
+      "archiveUrl": null,
+      "siteUrl": null,
+      "repositoryUrl": null,
+      "collectionPlan": "watches/cook-islands/collection-plan.json",
+      "collection": "Hosted by Global Sand and Gravel Watch. Seed collection started 2026-12-24 (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+      "hosted": true,
+      "archivePath": "watches/cook-islands/archive.json",
+      "region": "Oceania"
+    },
+    {
       "id": "literature",
       "name": "Research literature",
       "prefix": "LIT",
@@ -8691,7 +8716,8 @@
         "Palau",
         "Nauru",
         "French Polynesia",
-        "Micronesia"
+        "Micronesia",
+        "Cook Islands"
       ],
       "pin": [
         -160.0,

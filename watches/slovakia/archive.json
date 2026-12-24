@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "slovakia",
  "records": [
   {
@@ -1367,6 +1367,109 @@
     "v celkovej dĺžke 500 bm je možné získať 300 m3 štrkopieskov"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SVK-029",
+   "title": "Plán využívania ložiska nevyhradeného nerastu štrkopieskov Peder",
+   "titleEn": "Košice office clears groundwater test for a gravel-sand pit and future lake at Peder near the Bodva",
+   "publisher": "Okresný úrad Košice (via Slovak Environment Ministry notice board)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-11-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Košice 06. 11. 2026",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Košice"
+   ],
+   "location": "Peder and Žarnov, Košice-okolie District, Košice Region",
+   "rivers": [
+    "Bodva"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "permits",
+    "groundwater",
+    "pit lake",
+    "impact screening"
+   ],
+   "summary": "The Košice district office gave a binding opinion on a plan by Slovenské štrkopiesky to work a gravel-sand deposit at Peder and Žarnov. The extraction area covers 34.47 hectares, expected output is 200,000 tonnes a year and the wider deposit is estimated at about 5,484,000 cubic metres. Material would be dug above and below the water table, with the wet cut about 14 to 16 metres thick, leaving a lake of 26.13 hectares. The office expects only a local effect on groundwater, noting that level changes in the Bodva River influence it more than the pit would. It warned that exposed groundwater becomes more vulnerable to pollution.",
+   "hasLocalSummary": false,
+   "limitations": "The pit lies on alluvial land, not in the river; the opinion is one step before permitting. English headline and summary are machine-assisted translations.",
+   "url": "https://www.minzp.sk/files/sekcia-vod/uradna-tabula/plan-vyuzivania-loziska-nevyhradeneho-nerastu-strkopieskov-peder/plan-vyuzivania-loziska-nevyhradeneho-nerastu-strkopieskov-peder.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "má rozlohu 34,47 ha",
+    "200 000 ton",
+    "približne 5 484 000 m3 štrkopieskov",
+    "cca 14 – 16 m",
+    "s predpokladanou výmerou 26,13 ha"
+   ],
+   "siteType": "land pit"
+  },
+  {
+   "id": "SVK-030",
+   "title": "Ťažba riečneho materiálu z koryta toku Kysuca v rkm 19,1 – 19,3 v k. ú. Krásno nad Kysucou",
+   "titleEn": "Žilina office finds no water-law exemption needed to remove 3,445 m³ of river material from the Kysuca",
+   "publisher": "Okresný úrad Žilina (via Slovak Environment Ministry notice board)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-07-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28.07.2026",
+   "studyPeriod": "Not specified",
+   "language": "Slovak",
+   "countries": [
+    "Slovakia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Žilina"
+   ],
+   "location": "Krásno nad Kysucou, Kysuca river km 19.1 to 19.3, Žilina Region",
+   "rivers": [
+    "Kysuca"
+   ],
+   "materials": [
+    "River sediment",
+    "Gravel"
+   ],
+   "topics": [
+    "riverbed extraction",
+    "permits",
+    "water law",
+    "impact screening"
+   ],
+   "summary": "The Žilina district office issued a binding opinion on a request by the company LEVERS SLOVAKIA, received on 21 July 2026, to take river material from the bed of the Kysuca between river kilometres 19.1 and 19.3 at Krásno nad Kysucou. The expected volume is about 3,445 cubic metres. The office concluded that the work is not expected to alter the physical character of the Kysuca water body significantly, nor to cause a significant change in groundwater levels, so no exemption from environmental objectives is required under the Water Act. The applicant may now apply for a permit; the opinion itself does not authorise extraction. It notes that the river's ecological status is rated average.",
+   "hasLocalSummary": false,
+   "limitations": "An opinion before permitting; whether the material was later removed is not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://www.minzp.sk/files/sekcia-vod/uradna-tabula/tazba-riecneho-materialu-z-koryta-toku-kysuca/tazba-riecneho-materialu-k-u-krasno-nad-kysucou.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "približne 3 445 m³",
+    "v rkm 19,1 – 19,3",
+    "dňa 21. 07. 2026 žiadosť spoločnosti LEVERS SLOVAKIA",
+    "priemerný (3)"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1579,9 +1682,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Okresný úrad Košice (via Slovak Environment Ministry notice board)",
+   "url": "https://www.minzp.sk/",
+   "kind": "Official",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Okresný úrad Žilina (via Slovak Environment Ministry notice board)",
+   "url": "https://www.minzp.sk/",
+   "kind": "Official",
+   "languages": [
+    "Slovak"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-10",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-9",
    "date": "2026-12-22",

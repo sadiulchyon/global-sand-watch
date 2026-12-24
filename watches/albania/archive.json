@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "albania",
  "records": [
   {
@@ -2159,6 +2159,105 @@
     "of the rivers, for a period of time from November to April, but is"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ALB-046",
+   "title": "Shembja e rrugës në Librazhd ka izoluar juglindjen/ Malltezi: ANK dhe Salillari po shkatërrojnë lumin Shkumbin me lejen e Qeverisë",
+   "titleEn": "Albanian opposition official blames permitted gravel digging in the Shkumbin for the Librazhd road collapse",
+   "publisher": "Balkanweb",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 Shkurt, 2026",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Albania"
+   ],
+   "basins": [
+    "al-rivers"
+   ],
+   "counties": [
+    "Elbasan County"
+   ],
+   "location": "Dragostunjë, Librazhd",
+   "rivers": [
+    "Shkumbin"
+   ],
+   "materials": [
+    "Gravel",
+    "Aggregates"
+   ],
+   "topics": [
+    "Riverbed mining",
+    "Infrastructure damage",
+    "Permits and concessions",
+    "River erosion"
+   ],
+   "summary": "Jamarbër Malltezi, head of the environment department of Albania's opposition Democratic Party, said gravel digging in the bed of the Shkumbin had led to the collapse of the national road between Librazhd and Prrenjas at Dragostunjë, and to damage to the railway. He said the construction firms ANK, at Dragostunjë, and Salillari, in the Papër area of Elbasan, were extracting river aggregate with permits from the National Water Council. In his view the permits make the government responsible. He warned that stripping the river's natural gravel destroys the ecosystem, harms groundwater and deforms the banks. Balkanweb published his statement with documents and video.",
+   "hasLocalSummary": false,
+   "limitations": "The page reports a statement by an opposition politician. The companies' and the government's replies are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.balkanweb.com/?p=2918168",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Gërryerja e zhavorreve natyrore",
+    "kompaninë ANK, në Dragostunjë, dhe në Papër për Salillarin"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ALB-047",
+   "title": "‘Lumi Shkumbin po shkatërrohet’, eksperti për Report Tv: Inertet e marra mund të mbushin 400 pishina olimpike, rruga në Librazhd u dëmtua nga gërryerja",
+   "titleEn": "Geologist links the Librazhd road collapse to permits for 1 million cubic metres of aggregate from the Shkumbin",
+   "publisher": "Shqiptarja.com / Report TV",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-02-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-02-25",
+   "studyPeriod": "Not specified",
+   "language": "Albanian",
+   "countries": [
+    "Albania"
+   ],
+   "basins": [
+    "al-rivers"
+   ],
+   "counties": [
+    "Elbasan County"
+   ],
+   "location": "Librazhd–Prrenjas road, Shkumbin valley",
+   "rivers": [
+    "Shkumbin"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Riverbed mining",
+    "Infrastructure damage",
+    "River erosion",
+    "Permits and concessions"
+   ],
+   "summary": "A geologist told Report TV that aggregate extraction from the Shkumbin directly caused the damage to the Librazhd to Prrenjas road, which had cut off south-east Albania for 5 days. Three companies hold permits to take 1 million cubic metres of aggregate from the river until 2027, according to the broadcaster's own inquiry. The geologist said that would fill 400 Olympic pools. Removing so much material leaves a deep hollow in the bed, he explained, and the river then cuts into its banks to fill it, a process called regressive erosion. He said permits had been given without counting the environmental cost.",
+   "hasLocalSummary": false,
+   "limitations": "The link between extraction and the collapse is the geologist's view. The page names the material only as inert aggregate. English headline and summary are machine-assisted translations.",
+   "url": "https://shqiptarja.com/lajm/lumi-shkumbin-po-shkaterrohet-eksperti-per-report-tv-inertet-e-marra-mund-te-mbushin-400-pishina-olimpike-rruga-u-demtua-nga-gerryerja-reagimi-i-arrsh-zhgenjyes",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "me situatën e rrugës Librazhd-Prrenjas që prej 5 ditësh ka izoluar juglindjen, thotë gjeologu",
+    "kompanive kanë leje për të marrë e nxjerrë 1 milionë metër kub inerte nga lumi Shkumbin . --> “Me këtë sasi",
+    "Shkumbin . --> “Me këtë sasi mund të mbushen 400 pishina olimpike dhe kanë leje deri në vitin 2027.",
+    "400 pishina olimpike dhe kanë leje deri në vitin 2027. Në rast se kjo gjë nuk ndalet"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2311,9 +2410,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Balkanweb",
+   "url": "https://www.balkanweb.com/",
+   "kind": "News",
+   "languages": [
+    "Albanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Shqiptarja.com / Report TV",
+   "url": "https://shqiptarja.com/",
+   "kind": "News",
+   "languages": [
+    "Albanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-10",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-9",
    "date": "2026-12-23",

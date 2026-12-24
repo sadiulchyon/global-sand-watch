@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "dominican-republic",
  "records": [
   {
@@ -5037,6 +5037,52 @@
     "cargaban varios camiones de arena en el río Bajabonico, a su paso por el municipio de Imbert,"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "DOM-105",
+   "title": "Juan Dolio es ahora una alfombra blanca de cuatro kilómetros",
+   "titleEn": "Juan Dolio beach rebuilt with sand from the seabed near Isla Catalina",
+   "publisher": "Diario Libre",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2007-02-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: feb. 14, 2007",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Dominican Republic"
+   ],
+   "basins": [
+    "do-rivers"
+   ],
+   "counties": [
+    "San Pedro de Macorís"
+   ],
+   "location": "Juan Dolio beach, Guayacanes, San Pedro de Macorís",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Offshore sand dredging",
+    "Coastal erosion",
+    "Tourism"
+   ],
+   "summary": "Juan Dolio beach, on the Dominican south coast, was being rebuilt with sand dug from the seabed at Boquerón, between Isla Catalina and the La Romana coast. Diario Libre says the work remakes almost four kilometres of beach and adds between 45 and 50 metres of width. The tourism secretariat and a local tourism association backed the project. Works began by removing old groynes and artificial barriers. The environment secretariat approved the operation after studies set how much sand could be moved without harming the source area.",
+   "hasLocalSummary": false,
+   "limitations": "The article gives no sand volume, and the cost is missing from the text online. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariolibre.com/revista/juan-dolio-es-ahora-una-alfombra-blanca-de-cuatro-kilmetros-CLDL126260",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "rehacer casi cuatro kilómetros de arena en Juan Dolio y de agregar entre 45 y 50 metros a la playa",
+    "La arena vertida se extrae de Boquerón, situado en alta mar, entre la Isla Catalina y la costa romanense"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -5222,6 +5268,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-20",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-19",
    "date": "2026-12-23",

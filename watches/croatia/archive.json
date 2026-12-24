@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "croatia",
  "records": [
   {
@@ -1751,6 +1751,56 @@
     "iljunkom manjeg granulata"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "HRV-037",
+   "title": "Rješenje: Uklanjanje nanosa iz rijeke Save na lokaciji Siska rkm 587+554 do 591+350 u ukupnoj količini 7000 m3",
+   "titleEn": "Croatian county clears removal of 7000 m³ of sand from the Sava at Siska",
+   "publisher": "Sisačko-moslavačka županija",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2019-10-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Sisak, 29. listopada 2019. godine",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Sisak-Moslavina County"
+   ],
+   "location": "Siska, Sava km 587+554 to 591+350",
+   "rivers": [
+    "Sava"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River sand removal",
+    "Environmental assessment",
+    "Protected areas",
+    "Flood risk management"
+   ],
+   "summary": "Sisak-Moslavina County ruled that Croatia's water company, Hrvatske vode, may remove 7000 m³ of sand from the Sava at Siska, between river km 587+554 and 591+350, without a full assessment for the ecological network. The work belongs to the company's river maintenance programme for 2019 to 2022. It replaces an earlier site at Lonja Strmen, which was given up as a poor solution. Sediment may be taken only where it blocks the flow and endangers people or property. The company must warn nature inspectors two weeks ahead, photograph the site before and after, and stop within 200 m of any beaver lodge or dam. The ruling is valid for four years.",
+   "hasLocalSummary": false,
+   "limitations": "The ruling does not say what happens to the sand afterwards or whether the work was carried out. English headline and summary are machine-assisted translations.",
+   "url": "https://mail.smz.hr/images/stories/prostorno/2019/rjesenje_uklanjanje_nanosa.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Hrušćice. Predmetnim zahvatom je planirano uklanjanje pijeska iz rijeke Save u količini od 7000 m3 na lokaciji",
+    "nanosa iz rijeke Save na lokaciji Siska rkm 587+554 do 591+350 u ukupnoj količini 7000 m3“ ,",
+    "području zaštite od štetnog djelovanja voda 2019.-2022. za područje Vodnogospodarskog",
+    "radove u granicama od 200 m"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1953,9 +2003,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sisačko-moslavačka županija",
+   "url": "https://mail.smz.hr/",
+   "kind": "Official",
+   "languages": [
+    "Croatian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-14",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-13",
    "date": "2026-12-23",
