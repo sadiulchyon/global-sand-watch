@@ -2169,6 +2169,53 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "SLE-046",
+   "title": "Sierra Leone’s Beaches Face Growing Threat from Illegal Sand Mining",
+   "titleEn": "Illegal sand mining puts Lakka, John Obey and Bureh beaches at risk",
+   "publisher": "Sierraloaded",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 Dec 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [
+    "Western Area Rural"
+   ],
+   "location": "Lakka, John Obey and Bureh Beach, Freetown Peninsula",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Coastal erosion",
+    "Tourism",
+    "Extraction volumes"
+   ],
+   "summary": "Sierraloaded reports that illegal sand mining is raising the risk of erosion, flooding and property damage on Sierra Leone's coast, with Lakka, John Obey and Bureh Beach among the places under pressure. It cites a World Bank-supported investigation estimating that about 1.25 million cubic metres of sand are taken each year along the Freetown Peninsula and the Lungi-Mahera corridor. Beach businesses depend on visitors and could lose income. The report notes calls for the environment agency, councils and the tourism ministry to step up supervision and for alternatives to beach sand.",
+   "hasLocalSummary": false,
+   "limitations": "The report names no source for the calls to act, and the estimate comes from an earlier study.",
+   "url": "https://sierraloaded.sl/news/sierra-leones-beaches-face-growing-threat/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "about 1.25 million cubic metres of sand are extracted annually"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2334,6 +2381,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-12",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-11",
    "date": "2026-12-24",

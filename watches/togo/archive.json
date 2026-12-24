@@ -2038,6 +2038,51 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "TGO-043",
+   "title": "Savanes : Lentement, le pont de Bagname s’éffrite",
+   "titleEn": "Sand extraction deepens the river under the Bagname bridge in northern Togo",
+   "publisher": "Laabali",
+   "authors": "['Robert Douti']",
+   "category": "News",
+   "date": "2023-07-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published 31 juillet 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Togo"
+   ],
+   "basins": [
+    "volta"
+   ],
+   "counties": [
+    "Savanes"
+   ],
+   "location": "Bagname bridge, north of Korbongou, Tône, Savanes",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Bridge damage",
+    "Riverbed lowering",
+    "Local ban",
+    "Flooding"
+   ],
+   "summary": "Laabali reports that the bridge at Bagname, about five kilometres north of Korbongou in the Savanes region, is close to collapsing into the river. Floodwater has widened the river bed while sand extraction has let the river cut deeper, and repairs made the year before did not survive the latest heavy rains. The bridge is the only road link between the commune's main town and other villages. The local mayor said he had banned sand extraction in the river, but the report says it continues along nearby streams.",
+   "hasLocalSummary": false,
+   "limitations": "The page does not name the river. Some residents blame poor construction or other causes for the damage. English headline and summary are machine-assisted translations.",
+   "url": "https://laabali.com/post/9306/savanes-lentement-le-pont-de-bagname-seffrite/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "environ cinq kilomètres au Nord de Korbongou"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2270,9 +2315,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Laabali",
+   "url": "https://laabali.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-14",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-13",
    "date": "2026-12-24",

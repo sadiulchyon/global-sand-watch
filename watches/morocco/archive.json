@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "morocco",
  "records": [
   {
@@ -8973,6 +8973,52 @@
     "حوالي 20 شهرا من المشاورات"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "MAR-189",
+   "title": "البام يطالب بتحقيق برلماني في منح ترخيص سري لـ\"درابور\" لجرف رمال ساحل العرائش",
+   "titleEn": "Opposition party asks for parliamentary scrutiny of an environmental approval for sand dredging off Larache",
+   "publisher": "Al Omk",
+   "authors": "['جمال أمدوري']",
+   "category": "News",
+   "date": "2020-09-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 18 سبتمبر 2020",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Morocco"
+   ],
+   "basins": [
+    "ma-rivers"
+   ],
+   "counties": [
+    "Tanger-Tétouan-Al Hoceïma"
+   ],
+   "location": "Coast of Larache",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Dredging",
+    "Licensing",
+    "Environmental impact assessment",
+    "Fisheries",
+    "Parliament"
+   ],
+   "summary": "Al Omk reports that the parliamentary group of the Authenticity and Modernity Party asked for sand dredging on the Larache coast to be put back on the agenda of a fact-finding mission on quarries. The request followed a leaked decision by the energy and environment minister giving the company Drapor environmental approval for a marine sand quarry off Larache. The group said fishers and associations had objected and that official studies found dredging there a serious risk to the environment and fish stocks. The equipment minister had earlier halted sand dredging at Larache, Mehdia and Azemmour.",
+   "hasLocalSummary": false,
+   "limitations": "Gives a party's account of a leaked decision; the company's view is only mentioned. English headline and summary are machine-assisted translations.",
+   "url": "https://al3omk.com/581783.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -9338,6 +9384,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-29",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-28",
    "date": "2026-12-23",

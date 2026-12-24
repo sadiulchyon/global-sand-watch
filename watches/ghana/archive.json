@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "ghana",
  "records": [
   {
@@ -7836,6 +7836,53 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "GHA-174",
+   "title": "Sand mining in Adidome disrupts water treatment – GWL",
+   "titleEn": "Sand mining on the Volta at Adidome disrupts water treatment, utility says",
+   "publisher": "Ghana Business News",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-06-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jun 21, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ghana"
+   ],
+   "basins": [
+    "volta"
+   ],
+   "counties": [
+    "Volta"
+   ],
+   "location": "Adidome, Volta Region",
+   "rivers": [
+    "Volta River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Water supply",
+    "Water quality",
+    "Public health"
+   ],
+   "summary": "Ghana Business News carries a Ghana News Agency report in which Ghana Water Limited asks for an end to illegal sand winning along the Volta River at Adidome. The utility's regional manager said it may be adding significantly to poor raw water quality at the Agordome treatment plant, which serves Keta, Sogakope and Anloga. Between 15 and 19 June 2025 the plant lost 90 operating hours to repeated shutdowns. The plant has no sedimentation tank, and recent heavy rain had also raised turbidity.",
+   "hasLocalSummary": false,
+   "limitations": "The link to sand mining is the utility's view; heavy rain and missing treatment equipment also played a part.",
+   "url": "https://www.ghanabusinessnews.com/2025/06/21/sand-mining-in-adidome-disrupts-water-treatment-gwl/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Between June 15 and June 19 alone, we lost a total of 90 operational hours"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -8218,9 +8265,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ghana Business News",
+   "url": "https://www.ghanabusinessnews.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-19",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-18",
    "date": "2026-12-23",

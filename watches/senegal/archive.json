@@ -2687,6 +2687,52 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "coastal dune"
+  },
+  {
+   "id": "SEN-057",
+   "title": "Ses filaos abattus, ses terrains vendus aux riches : Le Lac ne voit plus la vie en rose",
+   "titleEn": "Felled trees, land sales and sand extraction threaten Lac Rose",
+   "publisher": "Walf NET",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-11-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: novembre 2, 2017",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar"
+   ],
+   "location": "Lac Rose (Lake Retba), Niague, Dakar region",
+   "rivers": [
+    "Lake Retba"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Coastal erosion",
+    "Deforestation",
+    "Land use",
+    "Licensing",
+    "Tourism"
+   ],
+   "summary": "Walf NET reports that the casuarina forest protecting Lac Rose, also called Lake Retba, is being cleared for private building plots. A hotel owner and vice-president of the local tourism body said public services had authorised the extraction of sea sand at the lake, and that machines flattened hectares of trees and dug holes that became ponds. He linked this to the sea advancing in several places. Residents quoted in the report also accuse politicians of taking land in the forest.",
+   "hasLocalSummary": false,
+   "limitations": "Accusations come from residents and business owners; no reply from the authorities is quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://walf-groupe.com/blog/2017/11/02/filaos-abattus-terrains-vendus-aux-riches-lac-ne-voit-plus-vie-rose/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -2949,9 +2995,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Walf NET",
+   "url": "https://walf-groupe.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-16",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-15",
    "date": "2026-12-24",
