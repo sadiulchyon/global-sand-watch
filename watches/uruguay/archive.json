@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "uruguay",
  "records": [
   {
@@ -1371,6 +1371,94 @@
     "unos 2.000 metros de arena por mes"
    ],
    "siteType": "Beach"
+  },
+  {
+   "id": "URY-028",
+   "title": "Extracción de arenas suspendida en el Yí: buscan preservar zona de Rebollo",
+   "titleEn": "Uruguay suspends sand extraction from the Yí River at Paraje Rebollo",
+   "publisher": "El Acontecer",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-07-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29/07/2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Durazno"
+   ],
+   "location": "Paraje Rebollo, Durazno, Uruguay",
+   "rivers": [
+    "Yí River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Suspension order",
+    "Recreation and tourism",
+    "Inspection"
+   ],
+   "summary": "Uruguay's national hydrography directorate provisionally suspended sand extraction from the Yí River at Paraje Rebollo, in Durazno, a stretch that has become popular for recreation and tourism. The resolution, signed by the directorate's head, tells its materials extraction department to keep up its usual inspections in the area. The request came from the environment committee of the Durazno departmental council, whose members were worried about the effect of extraction on the surroundings.",
+   "hasLocalSummary": false,
+   "limitations": "The article does not name the extraction firms or give volumes, and the resolution itself was not read. English headline and summary are machine-assisted translations.",
+   "url": "https://elacontecer.com.uy/sociedad/extraccion-de-arenas-suspendida-en-el-yi-buscan-preservar-zona-de-rebollo/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "River"
+  },
+  {
+   "id": "URY-029",
+   "title": "Orsi anunció que se prohibió actividad de areneras en el río Santa Lucía",
+   "titleEn": "Canelones mayor says sand firms are barred from working on the Santa Lucía River",
+   "publisher": "Diario La R",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-05-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17 de mayo de 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Canelones"
+   ],
+   "location": "Santa Lucía River, Canelones, Uruguay",
+   "rivers": [
+    "Santa Lucía River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Extraction ban",
+    "Water supply",
+    "Illegal extraction reports"
+   ],
+   "summary": "After a ministerial meeting on Uruguay's water supply crisis, the mayor of Canelones said sand firms had been barred from working on the Santa Lucía River. The step followed new reports of illegal extraction of sand and native woodland and of cuts to the river's flow.",
+   "hasLocalSummary": false,
+   "limitations": "The article gives only the mayor's statement; the ban's legal form, length and extent are not stated. English headline and summary are machine-assisted translations.",
+   "url": "https://grupormultimedio.com/orsi-anuncio-que-se-prohibio-actividad-de-areneras-en-el-rio-santa-lucia-id78894/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -1533,9 +1621,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Acontecer",
+   "url": "https://elacontecer.com.uy/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Diario La R",
+   "url": "https://grupormultimedio.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-15",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-14",
    "date": "2026-12-23",

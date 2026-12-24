@@ -2389,6 +2389,56 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "River bed, ravine and quarry"
+  },
+  {
+   "id": "ECU-049",
+   "title": "Denuncian extracción de arena sin aparente control de playa San José",
+   "titleEn": "Trucks take sand from San José beach in Manabí without visible control, residents say",
+   "publisher": "Manabí Noticias",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-01-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Ene 9, 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Manabí",
+    "Montecristi"
+   ],
+   "location": "San José beach, Montecristi, Manabí, Ecuador",
+   "rivers": [
+    "San José beach, Pacific Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand",
+    "Coastal damage",
+    "Construction quality",
+    "Enforcement gaps"
+   ],
+   "summary": "A chef who lives in southern Manabí said online that thousands of tonnes of sand are taken every day from San José beach, in Montecristi, and that he has seen it for nine years. A resident had written in 2021 that local villagers charge 3 dollars for each truckload. The environment ministry said that control of aggregates belongs to the municipality. A municipal official said the city had built checkpoints for heavy vehicles, but that the people who take the sand had destroyed them, and that a truck had been held some months earlier.",
+   "hasLocalSummary": false,
+   "limitations": "The claims come from social media posts; the tonnage is a resident's statement and not measured. English headline and summary are machine-assisted translations.",
+   "url": "https://manabinoticias.com/denuncian-extraccion-de-arena-sin-aparente-control-de-playa-san-jose/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "desde que llegué hace nueve años",
+    "cobran 3 dólares los comuneros por volquetada",
+    "pasado 4 de julio de 2021"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -2641,9 +2691,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Manabí Noticias",
+   "url": "https://manabinoticias.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-14",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-13",
    "date": "2026-12-24",
