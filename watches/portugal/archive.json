@@ -4926,6 +4926,56 @@
     "para os anos 2025 e 2026"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "PRT-101",
+   "title": "Declaração de Impacte Ambiental: Pedreira de Seixo e Areia Garcia Menino III",
+   "titleEn": "Portugal clears the Garcia Menino III sand and gravel pit near the Sado, with conditions on water",
+   "publisher": "Comissão de Coordenação e Desenvolvimento Regional do Alentejo",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-03-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24-03-2026",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Beja"
+   ],
+   "location": "Garcia Menino, Figueira de Cavaleiros, Ferreira do Alentejo",
+   "rivers": [
+    "Sado"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental assessment",
+    "Permits and concessions",
+    "Water resources"
+   ],
+   "summary": "The Alentejo regional authority gave a favourable environmental decision, with conditions, to the Garcia Menino III pebble and sand quarry, planned by Joaquim de Sousa Brito, SA. The site is on an estate about 2 km from Santa Margarida do Sado, in Ferreira do Alentejo. The company must get permits to draw water from the Sado river and to discharge waste water, record its use of river water every month, and keep digging from blocking the natural flow of rainwater towards the river. Groundwater must be sampled twice a year. Farmland reserve soils and land in the Odivelas irrigation scheme can only be used if their authorities agree.",
+   "hasLocalSummary": false,
+   "limitations": "The decision does not state the volume or area to be worked. It is an environmental decision, not the quarry licence. English headline and summary are machine-assisted translations.",
+   "url": "https://siaia.apambiente.pt/AIADOC/AIA3823/2026_03_24%20dia%203823202642785451.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Garcia Menino III",
+    "a cerca de 2 km da povoação de Santa Margarida do Sado",
+    "fazendo registos mensais",
+    "Duas campanhas semestrais"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -5228,9 +5278,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Comissão de Coordenação e Desenvolvimento Regional do Alentejo",
+   "url": "https://siaia.apambiente.pt/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-20",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-19",
    "date": "2026-12-24",

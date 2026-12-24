@@ -8997,6 +8997,52 @@
     "Kajian Kebersihan Tahun 2008 oleh Unit KMAM"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MYS-187",
+   "title": "Air Sungai Temiang berubah jadi keruh",
+   "titleEn": "Sand mine pond failure muddies Sungai Temiang in Seremban",
+   "publisher": "Sinar Harian",
+   "authors": "['Sarinah Mat Kasim']",
+   "category": "News",
+   "date": "2019-05-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 May 2019 7:59 am",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-rivers"
+   ],
+   "counties": [],
+   "location": "Taman Temiang Jaya, Seremban, Negeri Sembilan",
+   "rivers": [
+    "Sungai Temiang"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Water pollution",
+    "Turbidity",
+    "Settling pond failure",
+    "Regulation"
+   ],
+   "summary": "A sand mine near Taman Temiang Jaya in Seremban was the cause of muddy water in Sungai Temiang on 21 May 2019, a Negeri Sembilan state executive councillor said, as reported by Sinar Harian. An inspection by the state water regulator found that the bund of a settling pond holding silt from sand washing had burst after heavy rain on the night of 20 May, letting mud flow straight into the river. The operator began repairs the same day, but extraction carried on. The regulator suggested that the last pond before the river have a bund of rock or concrete instead of earth.",
+   "hasLocalSummary": false,
+   "limitations": "The page does not say whether the mine lies in the river itself or beside it, and names no operator. English headline and summary are machine-assisted translations. Unrecognised state names omitted: N, e, g, e, r, i, S, e, m, b, i, l, a, n.",
+   "url": "https://www.sinarharian.com.my/ampArticle/30230",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "pada 21 Mei lalu",
+    "hujan lebat pada malam 20 Mei"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -9372,6 +9418,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-20",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-19",
    "date": "2026-12-24",

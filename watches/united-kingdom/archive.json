@@ -4780,6 +4780,101 @@
     "estimated to cost approximately £1.4m"
    ],
    "siteType": "Beach"
+  },
+  {
+   "id": "GBR-100",
+   "title": "DFI/2022-0268 - EIR Request for all details held in relation to an Enforcement Notice regarding unauthorised sand & gravel extraction on Lough Neagh, that took effect on 07 May 2019, following an appeal to the PAC",
+   "titleEn": "Official register shows Lough Neagh sand dredging enforcement notice still marked pending",
+   "publisher": "Department for Infrastructure, Northern Ireland",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-11-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date published: 25 November 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "uk-rivers"
+   ],
+   "counties": [
+    "Northern Ireland"
+   ],
+   "location": "Lough Neagh",
+   "rivers": [
+    "Lough Neagh"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Enforcement",
+    "Unauthorised extraction",
+    "Lakebed dredging"
+   ],
+   "summary": "Northern Ireland's Department for Infrastructure released its papers on the enforcement notice against unauthorised sand and gravel extraction on Lough Neagh, which took effect on 7 May 2019 after an appeal to the Planning Appeals Commission. The attached register entry shows the notice was served on the lough's estate owner and on several sand companies. The commission refused planning permission on appeal and changed one part of the notice on the time allowed. Where the register should give the date on which the required steps were taken, it says only that this is pending. Later papers include letters extending the time limit for the companies.",
+   "hasLocalSummary": false,
+   "limitations": "The register and letters are in an attachment to the page cited here. The entry reflects the register as released in November 2022.",
+   "url": "https://www.infrastructure-ni.gov.uk/publications/dfi2022-0268-eir-request-all-details-held-relation-enforcement-notice-regarding-unauthorised-sand-gravel-extraction-lough-neagh-took-effect-07-may-2019-following-appeal-pac",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "took effect on 07 May 2019"
+   ],
+   "siteType": "lake"
+  },
+  {
+   "id": "GBR-101",
+   "title": "DFI/2023-0017 - EIR request for details of every breach of the planning conditions governing sand & gravel extraction at Lough Neagh since January 2021",
+   "titleEn": "Tracking alerts show barges pumping sand outside the permitted area of Lough Neagh",
+   "publisher": "Department for Infrastructure, Northern Ireland",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-03-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date published: 3 March 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United Kingdom"
+   ],
+   "basins": [
+    "uk-rivers"
+   ],
+   "counties": [
+    "Northern Ireland"
+   ],
+   "location": "Lough Neagh",
+   "rivers": [
+    "Lough Neagh"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Planning conditions",
+    "Monitoring",
+    "Enforcement",
+    "Lakebed dredging"
+   ],
+   "summary": "Northern Ireland's Department for Infrastructure released details of recorded breaches of the planning conditions for sand and gravel extraction at Lough Neagh since January 2021. The attached log lists alerts from the barges' electronic monitoring system. Most are described as pumping outside the extraction area, and the first few as potential cases. They name barges such as Bayshore, Coney Island, Sandpiper and The Tramp and start in February 2021 and run on through the next year, with many alerts about ten minutes apart on the same day. A later site visit also found that the emergency response plan was not available on the Sandpiper.",
+   "hasLocalSummary": false,
+   "limitations": "The alerts are system messages and the log does not say what the department decided about each one. The log is an attachment to the page cited here.",
+   "url": "https://www.infrastructure-ni.gov.uk/publications/dfi2023-0017-eir-request-details-every-breach-planning-conditions-governing-sand-gravel-extraction-lough-neagh-january-2021",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "since January 2021"
+   ],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -5142,9 +5237,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Department for Infrastructure, Northern Ireland",
+   "url": "https://www.infrastructure-ni.gov.uk/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-17",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-16",
    "date": "2026-12-24",

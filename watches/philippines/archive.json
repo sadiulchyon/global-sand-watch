@@ -8555,6 +8555,120 @@
     "he earns P150 for every boat load of sand"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PHL-178",
+   "title": "Zambales’ sand vanishes; resorts, homes at risk",
+   "titleEn": "Liwliwa resort loses shoreline as group questions tonnage dredged from the Santo Tomas River mouth",
+   "publisher": "Daily Tribune",
+   "authors": "['Sean A. Magbanua']",
+   "category": "News",
+   "date": "2026-09-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 September 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Z",
+    "a",
+    "m",
+    "b",
+    "l",
+    "e",
+    "s"
+   ],
+   "location": "Barangay Liwliwa, San Felipe, Zambales",
+   "rivers": [
+    "Santo Tomas River",
+    "Bucao River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Coastal erosion",
+    "Dredging",
+    "Tourism",
+    "Extraction amount",
+    "Calls for inquiry"
+   ],
+   "summary": "A resort in Liwliwa, San Felipe, Zambales, told the Daily Tribune that parts of its property had collapsed since early July and blamed sand dredging by about 12 vessels at a time. The Zambales Ecological Network, citing Philippine Ports Authority data, said 57.8 million metric tons of sand had been dredged from the mouth of the Santo Tomas River as of 31 July. The provincial government's figure was 4.8 million cubic meters, which the group put at roughly seven to eight million tons. It asked for a House inquiry. The government describes the work as river rehabilitation under a 2019 order.",
+   "hasLocalSummary": false,
+   "limitations": "The tonnage comes from an advocacy group citing port data and conflicts with the provincial figure. The cause of the erosion is disputed.",
+   "url": "https://tribune.net.ph/2026/09/09/zambales-sand-vanishes-resorts-homes-at-risk",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "about 12 dredging vessels operate in the area at a time",
+    "57.8-million metric tons of sand had been dredged from the mouth of the Santo Tomas River as of 31 July",
+    "4.8-million cubic meters",
+    "roughly seven to eight million metric tons",
+    "a 2019 Department of Environment and Natural Resources"
+   ],
+   "siteType": "River mouth and beach"
+  },
+  {
+   "id": "PHL-179",
+   "title": "Dike Collapse Worsens Coastal Erosion Crisis in Liwliwa",
+   "titleEn": "Dike sections fail at Sitio Liwliwa, San Felipe, on a shore said to be starved of sand by extraction",
+   "publisher": "Daily Tribune",
+   "authors": "['Sean A. Magbanua']",
+   "category": "News",
+   "date": "2026-09-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 September 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Z",
+    "a",
+    "m",
+    "b",
+    "l",
+    "e",
+    "s"
+   ],
+   "location": "Sitio Liwliwa, San Felipe, Zambales",
+   "rivers": [
+    "Santo Tomas River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Coastal erosion",
+    "Dredging",
+    "Quarrying",
+    "Tourism",
+    "Infrastructure damage"
+   ],
+   "summary": "Sections of the dike that residents of Sitio Liwliwa in San Felipe, Zambales, rely on against the Santo Tomas River and the sea have collapsed, and waves have washed away armor rocks laid by resort owners, the Daily Tribune reported. Fishers and ecology groups have long linked the vanishing shore to sand and gravel extraction upriver and offshore, which they say removes the sediment that used to feed the beach. Nine establishments reported damage, others lost up to 50 to 70 percent, and 200 workers were left idle. The mayor was away and had not yet answered questions.",
+   "hasLocalSummary": false,
+   "limitations": "Monsoon waves and cyclones also struck the coast; the link to extraction is the view of residents and groups.",
+   "url": "https://tribune.net.ph/2026/09/12/dike-collapse-worsens-liwliwa-coastal-crisis",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Nine establishments on ground zero reported damage",
+    "losses of up to 50 to 70 percent, resulting in 200 workers being idled"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -9110,6 +9224,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-21",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-20",
    "date": "2026-12-24",

@@ -3254,6 +3254,56 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "TZA-080",
+   "title": "Revised Environmental and Social Impact Assessment Higher Education for Economic Transformation Project (P166415)",
+   "titleEn": "Campus project in Simiyu plans up to 30,000 cubic metres of sand from the Walajulu River",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-04-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2024-04-23",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Tanzania"
+   ],
+   "basins": [
+    "tz-inland"
+   ],
+   "counties": [
+    "Simiyu Region"
+   ],
+   "location": "Walajulu River, Masewa ward, Bariadi, Simiyu Region",
+   "rivers": [
+    "Walajulu River",
+    "Duma River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Construction sand",
+    "River sand supply",
+    "Riverbank degradation",
+    "Environmental assessment"
+   ],
+   "summary": "An environmental assessment for a new campus in Simiyu, Tanzania, sets out where the building materials would come from. Sand would be taken from the Walajulu River in Masewa ward or the Duma River at Mwamondi village, and a table estimates 15,000 to 30,000 cubic metres from the Walajulu. The document warns that a ready market for sand and stone may encourage unauthorised digging by local artisans and so degrade land and river banks. It proposes buying from registered artisans, teaching good mining practice, setting aside places for sand and stone digging, and helping communities to plant trees along the river banks.",
+   "hasLocalSummary": false,
+   "limitations": "Quantities are planning estimates; the impact is rated low by the consultants. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=34306656) gives the document date as \"2024-04-23T04:00:00Z\".",
+   "url": "https://documents1.worldbank.org/curated/en/099042324102546410/txt/P16641516fbdf90cc18c03119b432f79912.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Sand will be obtained from the Walajulu River located at Masewa ward or the Duma River located at Mwamondi village",
+    "Walajulu 15,000- Trucks 30,000m3"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3549,6 +3599,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-11",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-10",
    "date": "2026-12-24",

@@ -2044,6 +2044,55 @@
     "quatre carrières dont trois pour le sable et graviers"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "COD-044",
+   "title": "Environmental and Social Impact Assessment Regional Disease Surveillance Systems Enhancement Project (REDISSE) Phase IV (P167817)",
+   "titleEn": "Sand for building work in Mbandaka is dug by hand from the beds of the Tshuapa and Congo rivers, study says",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-10-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2023-10-05",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "DR Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Équateur"
+   ],
+   "location": "Mbandaka, Équateur Province",
+   "rivers": [
+    "Tshuapa River",
+    "Congo River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Artisanal sand mining",
+    "River sand extraction",
+    "Livelihoods",
+    "Construction materials"
+   ],
+   "summary": "The impact study for a provincial public health laboratory in Mbandaka describes where the city's builders get their materials. It says mortar sand is worked by hand in the Tshuapa River and the Congo River, mainly along the river beds, and carried in dugout canoes to a port a few kilometres from the site. The sand is described as fine to medium and generally very clean. The study counts the project as a business opportunity for more than 100 people who extract sand along the rivers, from whom it could buy material. It also says the city's quarries operate by custom and are not official.",
+   "hasLocalSummary": false,
+   "limitations": "The study gives no volumes, and sand digging is a side topic of a building project study. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=34175608) gives the document date as \"2023-10-05T04:00:00Z\". English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099100523152534015/txt/P1678170485a5f0ae087b80531c5eed1078.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "plus de 100 personnes qui extraient du sable le long des rivières",
+    "Les gisements de sables exploités artisanalement sont dans la rivière Tshuapa"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -2166,9 +2215,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-7",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-6",
    "date": "2026-12-24",

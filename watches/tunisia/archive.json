@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "tunisia",
  "records": [
   {
@@ -402,6 +402,55 @@
     "pour un coût estimé à 85 millions de dinars et une durée de réalisation de 18 mois"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "TUN-009",
+   "title": "Tunisie: 154 plages tunisiennes sont inclues dans le Programme national de nettoyage mécanique cette année",
+   "titleEn": "Sand nourishment finished at Menzel Temime and Tabarka and still under way at Monastir",
+   "publisher": "La Presse (Tunis), via allAfrica",
+   "authors": "Abir Chemli",
+   "category": "News",
+   "date": "2026-04-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 15 Avril 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Tunisia"
+   ],
+   "basins": [
+    "maghreb-other"
+   ],
+   "counties": [
+    "Nabeul"
+   ],
+   "location": "Menzel Temime beach, Nabeul Governorate",
+   "rivers": [
+    "Mediterranean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Storm damage",
+    "Coastal management"
+   ],
+   "summary": "La Presse, carried by allAfrica, reports a radio interview with the head of Tunisia's national programme for mechanical beach cleaning. Speaking of beaches damaged by storms and bad weather in different regions, he said that adding sand had been completed on several of them, including Menzel Horr, Menzel Temime and Tabarka, and was continuing in other areas such as Monastir. The cleaning programme itself is to cover 154 beaches in the 2026 season, against 133 in earlier years, and is coordinated with the coastal protection agency, the tourism ministry and the municipalities.",
+   "hasLocalSummary": false,
+   "limitations": "Most of the article is about beach cleaning; the source and amount of the added sand are not given. English headline and summary are machine-assisted translations.",
+   "url": "https://fr.allafrica.com/stories/202604150575.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "154 plages tunisiennes seront inclues",
+    "seulement 133 plages ont été concernées",
+    "s'effectue en coordination entre l'Agence de Protection et d'Aménagement du Littoral",
+    "Pour la saison de 2026"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -474,9 +523,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "La Presse (Tunis), via allAfrica",
+   "url": "https://fr.allafrica.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-7",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-6",
    "date": "2026-12-23",

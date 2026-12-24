@@ -8394,6 +8394,58 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "NGA-181",
+   "title": "Dredging towns: Lagos's megacity dreams are killing its coastal towns",
+   "titleEn": "Ebute-Ilaje sand sellers describe life after Lagos destroyed their boats and ended their trade",
+   "publisher": "YNaija",
+   "authors": "Valentine Iwenwanne",
+   "category": "News",
+   "date": "2018-08-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: August 4, 2018",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "ng-lagos-coast"
+   ],
+   "counties": [
+    "Lagos"
+   ],
+   "location": "Ebute-Ilaje, Bariga, Lagos, Nigeria",
+   "rivers": [
+    "Lagos Lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand supply",
+    "Community impact",
+    "Livelihoods",
+    "Enforcement",
+    "Land reclamation"
+   ],
+   "summary": "A reporter's feature follows sand traders at Ebute-Ilaje, a waterfront community on the Lagos Lagoon where people lived from fishing, sand mining and dredging. Residents say that after the governor's visit in January 2016 they were given a stop-work order and then an eviction order, and that over 262 boats were destroyed, hitting over 2,000 families. A trader says her boats, each carrying 10 tons of sand, had earned her 30,000 naira a month. The head of a sand dealers' association says the site only sold sand, which was dug at Oreta, hours away by boat. The reporter saw machines pumping lagoon sand to a new jetty beside the settlement.",
+   "hasLocalSummary": false,
+   "limitations": "Mostly residents' accounts; the state's reply is not in the part read. The first part of a series.",
+   "url": "https://ynaija.com/dredging-long-read-lagos-megacity-dreams-is-killing-its-coastal-communities-part-1/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "On Saturday, January 30, 2016",
+    "the destruction of over 262 boats",
+    "the source of livelihood of over 2,000 families",
+    "each capable of carrying 10 tons of sands",
+    "I make 30,000 every month"
+   ],
+   "siteType": "lake"
   }
  ],
  "sources": [
@@ -8966,9 +9018,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "YNaija",
+   "url": "https://ynaija.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-26",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-25",
    "date": "2026-12-24",
