@@ -68,7 +68,7 @@ const searchCache = new WeakMap();
 function corpus(r) {
   let c = searchCache.get(r);
   if (!c) {
-    c = normalize([r.gid, r.title, r.titleEn, r.publisher, r.authors, r.summary, r.location,
+    c = normalize([r.gid, r.title, r.titleEn, r.publisher, r.authors, r.summary, r.abstractEn?.text, r.location,
       r.countries.join(' '), (r.counties || []).join(' '), r.rivers.join(' '), r.topics.join(' '), r.themes.join(' '),
       r.materials.join(' '), (r.stages || []).join(' '), (r.domains || []).join(' '), r.reported?.amount, r.doi].join(' '));
     searchCache.set(r, c);
@@ -222,6 +222,15 @@ export function csv(rows) {
   return '﻿' + rows.map(row => row.map(cell).join(',')).join('\r\n');
 }
 
+// Abstracts in English for papers not written in English (owner, 24 December 2026). A translated or reprinted abstract
+// is shown only where the paper's licence allows it; the rest get a fuller summary in the archive's own words.
+export const ABSTRACT_KINDS = {
+  translation: {label: 'Abstract in English (our translation)', note: 'Machine-assisted translation of the published abstract, made for this archive and not checked by the authors.'},
+  published: {label: 'Abstract in English (as published)', note: 'English abstract published with the paper.'},
+  summary: {label: 'What the abstract reports', note: 'A fuller machine-assisted summary of the abstract in our own words. The paper’s licence does not allow a translated abstract, or we found none stated.'}
+};
+export const LICENCES = {'cc-by': 'CC BY', 'cc-by-sa': 'CC BY-SA', 'cc-by-nc': 'CC BY-NC', 'cc-by-nc-sa': 'CC BY-NC-SA'};
+
 export const CSV_COLUMNS = [
   ['Global ID', r => r.gid], ['Watch', r => r.watch], ['Watch record ID', r => r.sourceId],
   ['World regions', r => (r.regions || []).join('; ')], ['Basins', r => r.basins.join('; ')], ['Countries', r => r.countries.join('; ')],
@@ -232,7 +241,7 @@ export const CSV_COLUMNS = [
   ['Stages', r => (r.stages || []).join('; ')], ['Impact domains', r => (r.domains || []).join('; ')], ['Stage and domain coding', r => r.frameworkSource || ''],
   ['Reported impacts (derived)', r => (r.impacts || []).join('; ')], ['Reported benefits (reviewed)', r => (r.benefits || []).join('; ')], ['UNEP 2026 fronts (derived)', r => (r.unep || []).join('; ')], ['Reported extraction', r => r.reported?.amount || ''], ['Listed in', r => (r.evidenceBase || []).join('; ')],
   ['Topics', r => r.topics.join('; ')], ['Materials', r => r.materials.join('; ')],
-  ['English summary', r => r.summary], ['Limitations', r => r.limitations],
+  ['English summary', r => r.summary], ['Abstract in English', r => r.abstractEn?.text || ''], ['Abstract in English: kind', r => r.abstractEn ? ABSTRACT_KINDS[r.abstractEn.kind].label : ''], ['Limitations', r => r.limitations],
   ['Review status', r => r.review], ['URL', r => r.url], ['DOI', r => r.doi]
 ];
 

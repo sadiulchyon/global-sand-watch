@@ -8,7 +8,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {adapt, stepsFor, riverFacet, themesFor, lensesFor, listsFor, environmentsFor, materialKindsFor, ENVIRONMENTS, MATERIAL_KINDS, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS, IMPACTS} from './adapters.mjs';
 import {normalize as normalizeFigure, SCALES} from '../public/extraction.js';
-import {UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, queryTest, ris, safeUrl, sortRecords} from '../public/core.js';
+import {ABSTRACT_KINDS, LICENCES, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, filterRecords, facetCounts, normalize, queryTest, ris, safeUrl, sortRecords} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = p => readFileSync(path.join(root, p), 'utf8');
@@ -35,6 +35,8 @@ for (const w of registry.watches) {
       ok(typeof r.review === 'string' && r.review && typeof r.summary === 'string' && r.summary.length > 40, `${r.id}: review and summary`);
       if (w.kind === 'literature') {
         ok(Array.isArray(r.evidenceBase) && r.evidenceBase.length, `${r.id}: says where the source was listed`);
+        const a = r.abstractEn;
+        ok(!a || (r.language !== 'English' && ABSTRACT_KINDS[a.kind] && a.text.length > 150 && (a.kind === 'summary' ? !a.licence : LICENCES[a.licence])), `${r.id}: abstract in English has a known kind, and a licence that allows it unless it is our own summary`);
         ok(!r.doi || /^10\.\d{4,9}\/\S+$/.test(r.doi), `${r.id}: DOI format`);
         ok(r.date === null || ['day', 'month', 'year'].includes(r.datePrecision), `${r.id}: date precision`);
         if (r.frameworkSource) ok(r.stages.every(x => stageNames.includes(x)) && r.domains.every(x => domainNames.includes(x)), `${r.id}: framework coding uses known stages and domains`);

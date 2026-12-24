@@ -2,7 +2,7 @@ import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
 import {showCompare} from './compare.js';
-import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, normalize, riverKey, ris, safeUrl, sortRecords} from './core.js';
+import {ABSTRACT_KINDS, LICENCES, FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, normalize, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
 // The feed can be disabled separately, leaving Option A and its original sidebar intact.
@@ -1148,6 +1148,7 @@ function detail(gid) {
     <h2 id="d-title">${esc(r.titleEn || r.title)}</h2>
     ${r.titleEn && r.titleEn !== r.title ? `<p class="orig">${esc(r.title)}</p>` : ''}
     <p class="summary">${esc(r.summary)}</p>
+    ${abstractBlock(r)}
     ${r.limitations ? `<div class="limits"><strong>Limitations</strong><p>${esc(r.limitations)}</p></div>` : ''}
     <p class="d-actions">${url ? `<a class="btn-glow" href="${esc(url)}" rel="noopener noreferrer" target="_blank">Read the original source ↗</a>` : '<span class="hint">No original link recorded.</span>'}
       <button type="button" class="btn-line" id="copy-link">Copy link to this record</button></p>
@@ -1159,6 +1160,16 @@ function detail(gid) {
   dialog.scrollTop = 0;
   dialog.dataset.gid = gid;
   setParam('record', gid);
+}
+
+// The abstract in English, for papers not written in English, with how it was made and the licence that allows it.
+function abstractBlock(r) {
+  const a = r.abstractEn;
+  if (!a) return '';
+  const {label, note} = ABSTRACT_KINDS[a.kind], name = LICENCES[a.licence];
+  const licence = name ? ` ${a.kind === 'translation' ? 'Original' : 'Abstract'} by ${esc(r.authors)}, licensed <a href="https://creativecommons.org/share-your-work/cclicenses/" rel="noopener noreferrer" target="_blank">${name}</a>${a.kind === 'translation' && name.endsWith('SA') ? '; this translation is under the same licence' : ''}.` : '';
+  return `<details class="abstract-en" open><summary>${esc(label)}</summary>${a.text.split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}
+      <p class="how">${esc(note)}${licence}</p></details>`;
 }
 
 function toast(text) {
