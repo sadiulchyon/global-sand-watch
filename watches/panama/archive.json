@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "panama",
  "records": [
   {
@@ -1771,6 +1771,100 @@
     "atendió dos denuncias por tala ilegal"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PAN-037",
+   "title": "EXTRACCION DE GRAVA DEL RIO CHIRIQUÍ VIEJO",
+   "titleEn": "Plan to take gravel from the Chiriquí Viejo River for the Paso Canoas to Piedra Candela road",
+   "publisher": "Ministerio de Ambiente de Panamá (environmental impact study files; ININCO, S.A.)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2022-08-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10/Agosto/2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Chiriquí"
+   ],
+   "location": "Renacimiento, Chiriquí",
+   "rivers": [
+    "Chiriquí Viejo River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental impact assessment",
+    "River gravel extraction",
+    "Road construction"
+   ],
+   "summary": "The company ININCO answered a second round of questions from Panama's environment ministry on its study for gravel extraction from the Chiriquí Viejo River in Renacimiento district. The gravel is for the road project from Paso Canoas to Río Sereno and Piedra Candela. The firm says it cut the area to be dug to about 14 hectares. Trucks would run on an embankment of some 3.578 kilometres built along the riverbed to reach the gravel bars, entering by a track once used by a hydroelectric plant.",
+   "hasLocalSummary": false,
+   "limitations": "The developer's own document, written during the ministry's review; it does not show whether the project was approved. English headline and summary are machine-assisted translations.",
+   "url": "https://documentoesia.miambiente.gob.pa/58879.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "El área total de extracción es de 14 hectáreas + 3,347.421 m2",
+    "Longitud total del camellón 3.578 kilómetros",
+    "2da Respuesta Aclaratoria"
+   ],
+   "siteType": "River channel"
+  },
+  {
+   "id": "PAN-038",
+   "title": "Ordenan suspender extracción de arena en finca de Chame",
+   "titleEn": "Environment ministry orders halt to sand extraction at Playa Caracol, Chame",
+   "publisher": "Panamá América",
+   "authors": "Eric Montenegro",
+   "category": "News",
+   "date": "2024-01-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 de Enero de 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Panamá Oeste"
+   ],
+   "location": "Playa Caracol, El Líbano, Chame, Panamá Oeste",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Extraction halted",
+    "Coastal sand",
+    "Enforcement",
+    "Environmental investigation"
+   ],
+   "summary": "Panama's environment ministry ordered a stop to sand extraction on a disputed private estate at Playa Caracol, in El Líbano, Chame district. Its regional director said inspectors found machinery and heaps of sand there and had opened an investigation. A group of people had complained to prosecutors in June 2023 about an alleged environmental crime at the site. The file includes a municipal permit for taking earth and a local fill material called tosca. Environmentalists say digging sand on the Chame coast puts people living near the beaches at risk.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.panamaamerica.com.pa/provincias/ordenan-suspender-extraccion-de-arena-en-finca-de-chame-1196337",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Para el mes de junio del 2023, un grupo de personas había denunciado",
+    "inspección a Playa Caracol, en donde ubicó maquinaria y pilas de arena"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -1873,9 +1967,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministerio de Ambiente de Panamá (environmental impact study files; ININCO, S.A.)",
+   "url": "https://documentoesia.miambiente.gob.pa/",
+   "kind": "Project",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-12",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-11",
    "date": "2026-12-22",
