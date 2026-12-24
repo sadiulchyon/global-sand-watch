@@ -220,6 +220,22 @@ function streetTiles([x0, y0, w, h], pixel, min = STREET_MIN_ZOOM, base = BASEMA
   return {z, tiles};
 }
 
+// A plain scroll over the map zooms it (J. Best, 23 December 2026), without trapping the page: scrolling down on the
+// whole world moves the page, sideways scrolls are left alone, and a scroll keeps what it started with, so neither a page
+// scroll that passes over the map nor a zoom that reaches the whole world changes over halfway. Kept outside the map
+// because each redraw makes a new one.
+let wheelAt = -1e9, wheelOwner = 'page';
+const WHEEL_PAUSE = 250;   // milliseconds without a wheel event that end a scroll
+function wheelZooms(e, zoomedIn) {
+  if (e.timeStamp - wheelAt > WHEEL_PAUSE) wheelOwner = e.deltaY && Math.abs(e.deltaY) >= Math.abs(e.deltaX) && !e.shiftKey && (e.deltaY < 0 || zoomedIn) ? 'map' : 'page';
+  wheelAt = e.timeStamp;
+  return wheelOwner === 'map';
+}
+addEventListener('wheel', e => {   // scrolls that begin elsewhere on the page
+  if (e.target.closest?.('.cmap')) return;
+  wheelAt = e.timeStamp; wheelOwner = 'page';
+}, {passive: true, capture: true});
+
 export function countryMap(host, {records, basins}, {layer = '', view = 'world', tip = null, selected = null, onPick = null, keys = true, places = false, placeLayers = {press: true, studies: true}, country = '', showBasins = true, showNoPlace = false, box = null, onFrame = null, streets = '', shade = null} = {}) {
   prepareMap();
   if (tip) tip.hidden = true;
@@ -353,7 +369,7 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   }
   const choose = el => { if (el) pick(el.classList.contains('sel') ? null : el); };
   // Free zoom: the frame moves on the drawn map straight away, eased towards its goal, and is handed to onFrame once it
-  // settles; onFrame redraws the markers for the new scale (null: back to the whole world). Buttons, Ctrl or ⌘ + scroll,
+  // settles; onFrame redraws the markers for the new scale (null: back to the whole world). Buttons, the scroll wheel,
   // a trackpad or two-finger pinch, a double click, and dragging to pan. While the frame moves, dots, diamonds, rings
   // and labels keep their size on screen, so nothing jumps when the redraw arrives.
   let cur = [...vb], dragged = false, timer, goal = null, raf = 0, last = 0, after = null;
@@ -424,11 +440,12 @@ export function countryMap(host, {records, basins}, {layer = '', view = 'world',
   const zoomAt = (factor, mx, my) => glide(scaled(factor, mx, my));
   if (onFrame) {
     svg.addEventListener('wheel', e => {
-      if (!e.ctrlKey && !e.metaKey) return;   // a plain scroll moves the page
+      const pinch = e.ctrlKey || e.metaKey;
+      if (!pinch && !wheelZooms(e, (goal || cur)[2] < (upright ? home[2] : WORLD.width) - .5)) return;
       e.preventDefault();
       const [mx, my] = toMap(e.clientX, e.clientY);
       const dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY;
-      zoomAt(Math.exp(Math.max(-120, Math.min(120, dy)) * .0045), mx, my);
+      zoomAt(Math.exp(Math.max(-120, Math.min(120, dy)) * (pinch ? .0045 : .003)), mx, my);
     }, {passive: false});
     svg.addEventListener('dblclick', e => { if (target(e.target)?.matches('.pin, .noplace, .site, .rrec')) return; const [mx, my] = toMap(e.clientX, e.clientY); zoomAt(e.shiftKey ? 2 : .5, mx, my); });
     const touches = new Map(); let prev = null, gap = 0;
