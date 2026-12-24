@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "kenya",
  "records": [
   {
@@ -9450,6 +9450,99 @@
     "issued the ban of sand harvesting along River Voi on December 2019 following floods"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "KSW-201",
+   "title": "Kenya - First Phase of the Water Security and Climate Resilience Project : Resettlement Plan (Vol. 2 of 6) : Resettlement action plan : Nzoia flood mitigation infrastructures",
+   "titleEn": "Nzoia flood dykes: resettlement plan keeps river access points for sand harvesters",
+   "publisher": "Ministry of Water and Sanitation, Kenya (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2018-05-05",
+   "dateKind": "Published",
+   "dateEvidence": "World Bank record page: 2018-05-05",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kenya"
+   ],
+   "basins": [
+    "ke-lake-victoria"
+   ],
+   "counties": [
+    "Siaya",
+    "Busia"
+   ],
+   "location": "Lower Nzoia River, Siaya and Busia counties",
+   "rivers": [
+    "Nzoia River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand harvesting",
+    "flood dykes",
+    "livelihoods",
+    "resettlement",
+    "river access"
+   ],
+   "summary": "The resettlement plan for new flood dykes along the lower Nzoia River names sand harvesters among the people affected, because the dykes could cut them off from the river bed. It describes self-help groups of sand traders made up of boat owners, harvesters and loading crews. Dyke works were expected to cause a temporary loss of business for these groups, whose members include young people, and for women who sell them food. The design adds vehicle access and crossing points so that harvesting can continue. For that reason the plan offers no payment for lost access to the river bed.",
+   "hasLocalSummary": false,
+   "limitations": "A plan written before construction; it does not say how much sand is dug or whether the promised access points were built. The file itself gives no full date; the day is the document date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/459431525755540655/txt/Resettlement-action-plan-Nzoia-flood-mitigation-infrastructures.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "KSW-202",
+   "title": "Kenya - Coastal Region Water Security and Climate Resilience Project : environmental assessment : Environmental and social impact assessment (ESIA)",
+   "titleEn": "Mwache Dam study: young people dig and sell sand from the Mwache riverbed, which the reservoir would disrupt",
+   "publisher": "Ministry of Environment, Water and Natural Resources, Kenya (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2014-06-20",
+   "dateKind": "Published",
+   "dateEvidence": "World Bank record page: 2014-06-20",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kenya"
+   ],
+   "basins": [
+    "ke-athi"
+   ],
+   "counties": [
+    "Kwale"
+   ],
+   "location": "Mwache River, Kinango, Kwale County",
+   "rivers": [
+    "Mwache River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand harvesting",
+    "dam",
+    "youth employment",
+    "sand dams",
+    "livelihoods"
+   ],
+   "summary": "The impact study for the Mwache Multipurpose Dam finds that most young people in the area gather building materials and harvest sand for a living. Sand left on the Mwache riverbed as rains subside is collected and sold to the construction industry. The study says harvesting in some higher stretches damages water sources, though digging has to wait for heavy rains to bring more sand. Residents feared the dam would end this income. The authors propose sand dams upstream that would trap silt and serve as approved harvesting points run by organised community groups, and suggest helping people sell sand that has built up at the dam site before construction.",
+   "hasLocalSummary": false,
+   "limitations": "A study written before construction; it does not measure how much sand is taken. The file itself gives no full date; the day is the document date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/407921468273050769/txt/E45940KWSCRP0200Box385268B00PUBLIC0.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -10012,9 +10105,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Water and Sanitation, Kenya (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Environment, Water and Natural Resources, Kenya (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-11",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-10",
    "date": "2026-12-22",

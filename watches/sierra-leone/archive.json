@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-23",
  "watch": "sierra-leone",
  "records": [
   {
@@ -1833,6 +1833,106 @@
     "In its November 2026 edition"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SLE-039",
+   "title": "Assessment of the Scale and Impact of Sand Mining on Select Tourism and Coastal Communities in Sierra Leone",
+   "titleEn": "World Bank assessment puts sand extraction around Freetown at 1.25 million cubic metres a year",
+   "publisher": "World Bank",
+   "authors": "World Bank",
+   "category": "Official",
+   "date": "2026-03-31",
+   "dateKind": "Published",
+   "dateEvidence": "World Bank record page: 2026-03-31",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [
+    "Western Area"
+   ],
+   "location": "Hamilton and John Obey beaches, Western Area Peninsula",
+   "rivers": [
+    "Atlantic beaches of the Western Area Peninsula",
+    "River sand of Port Loko District"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand mining",
+    "coastal erosion",
+    "tourism losses",
+    "informal work",
+    "sand governance"
+   ],
+   "summary": "The full World Bank study behind recent press coverage estimates sand supply in and around Freetown at 1.25 million cubic metres a year. River and beach sand shipped from Port Loko District makes up 56 percent, beach sand from the Western Area 24 percent, quarry dust 16 percent and Mahera beach sand 4 percent. Erosion is worst at the main mining sites, John Obey and Hamilton. About 60 percent of hotels between Lakka and Hamilton were reported lost or damaged. Beach mining also supports work: roughly 460 full-time jobs in key coastal zones and one depot, with sales of beach sand worth nearly US$5 million a year.",
+   "hasLocalSummary": false,
+   "limitations": "Estimates rest on short truck counts in late 2025 and interviews; the total includes quarry dust. Press reports on this study are already held (SLE-002, SLE-032). The file itself gives no full date; the day is the document date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/099709008202677209/txt/IDU-528095bf-dd6d-4751-a9c6-caf295a38752.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Total sand extraction is estimated at 1.25 million m³/year, with 56 percent imported river/beach sand from the Port Loko District",
+    "24 percent beach sand from the Western Area, 16 percent quarry dust, and 4 percent beach sand from Mahera",
+    "Approximately 60 percent of hotels in the Lakka–Hamilton corridor have been reported to be lost or damaged",
+    "directly supporting approximately 460 full-time equivalent (FTE) workers",
+    "(≈ US$4.97 million)"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "SLE-040",
+   "title": "Sierra Leone - Wetlands Conservation Project : environment and social management framework",
+   "titleEn": "Wetlands study: about 70 tons of sand a day bought from the bank at Tagrin Point in the Sierra Leone River estuary",
+   "publisher": "Government of Sierra Leone (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2011-01-07",
+   "dateKind": "Published",
+   "dateEvidence": "World Bank record page: 2011-01-07",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "basins": [
+    "sl-rivers"
+   ],
+   "counties": [
+    "Port Loko"
+   ],
+   "location": "Tagrin Point, Port Loko District",
+   "rivers": [
+    "Sierra Leone River estuary"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand mining",
+    "wetlands",
+    "youth employment",
+    "canoe transport"
+   ],
+   "summary": "The environmental framework for a wetlands conservation project describes large-scale sand mining along Tagrin Point, which it spells Targrin, in the Sierra Leone River estuary. It says many of the miners are unemployed, unskilled young people working out of Kissy Dock yard. They use large motorised canoes to carry sand from the bank at the point. An average of 70 tons is estimated to be bought each day, a figure given as a personal communication. Sand mining is also listed among the main activities of people living around the estuary, alongside boat building, oyster farming, salt processing and wood cutting.",
+   "hasLocalSummary": false,
+   "limitations": "The daily tonnage is a personal communication, not a measurement. The file gives only a month; the date is the disclosure date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/701361468101069058/txt/E26270REVISED010Box358316B01PUBLIC1.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "An average of 70 tons sand has been estimated to be bought per day"
+   ],
+   "siteType": "estuary"
   }
  ],
  "sources": [
@@ -1955,9 +2055,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Sierra Leone (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-9",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-8",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-23",
  "watch": "sao-tome-and-principe",
  "records": [
   {
@@ -1191,6 +1191,104 @@
     "tem a licença imediatamente suspensa pelo período de 2 anos"
    ],
    "siteType": "coastal"
+  },
+  {
+   "id": "STP-026",
+   "title": "Sao Tome and Principe - Second Adaptable Program Lending for Central African Backbone Project : environmental assessment (Vol. 1 of 2) : Environmental and social management framework",
+   "titleEn": "Submarine cable study records illegal sand mining at Praia Pomba and a visible loss of sand in three days",
+   "publisher": "Government of São Tomé and Príncipe (hosted by the World Bank)",
+   "authors": "Paul Scherzer (E&D Consulting Services)",
+   "category": "Official",
+   "date": "2011-01-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 31 January 2011",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "basins": [
+    "stp-coast"
+   ],
+   "counties": [],
+   "location": "Praia Pomba, São Tomé island",
+   "rivers": [
+    "Praia Pomba"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand mining",
+    "beach erosion",
+    "submarine cable",
+    "environmental assessment",
+    "turtle nesting"
+   ],
+   "summary": "The environmental and social framework for landing the Africa Coast to Europe submarine cable on São Tomé describes illegal sand mining at Praia Pomba, one of the possible landing beaches. Over three days during the site visit the beach lost a visibly noticeable amount of sand. The study says mining has left the beach rocky, with a fairly small sandy area, and that a cable laid there would probably become exposed. It therefore treats the site as less preferable and suggests bringing the cable ashore directly into the grounds of a nearby radio station. A tourism concession had also been granted at the beach in 2008.",
+   "hasLocalSummary": false,
+   "limitations": "A project study with one site visit; it does not measure the sand removed or say who removed it.",
+   "url": "https://documents1.worldbank.org/curated/en/469341468194354092/txt/E25950REV01pub1176521English1Final1.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "this beach lost a visibly noticeable quantity of sand over three days during the site visit",
+    "tourism enterprise concession which was granted in 2008"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "STP-027",
+   "title": "Roteiro de Base para Minimização da Extracção de Areias Costeiras em São Tomé e Príncipe",
+   "titleEn": "World Bank roadmap: about half of the sand used in São Tomé and Príncipe is taken illegally from the coast",
+   "publisher": "World Bank",
+   "authors": "João Lima Rego, Jorge de Brito, Joana Mira Veiga, João Moura",
+   "category": "Official",
+   "date": "2024-06-19",
+   "dateKind": "Published",
+   "dateEvidence": "World Bank record page: 2024-06-19",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "basins": [
+    "stp-coast"
+   ],
+   "counties": [],
+   "location": "Fernão Dias, São Tomé island",
+   "rivers": [
+    "Seabed off Fernão Dias",
+    "Beaches of São Tomé and Príncipe"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand mining",
+    "offshore sand dredging",
+    "quarry dust",
+    "coastal erosion",
+    "river mouth dredging"
+   ],
+   "summary": "A World Bank roadmap for cutting beach sand removal estimates that São Tomé and Príncipe uses about 60,000 cubic metres of sand a year. Roughly 30,000 cubic metres is assumed to be taken illegally, mostly from the coast. Legal supply comes from quarry dust, put at 15,000 cubic metres, and one sea dredger yielding about 12,000. The dredger works near Fernão Dias under an old concession held by a single company, and the study finds its operation and the quality of its sand are not checked. Sand cleared from river mouths is a small extra source. The roadmap recommends affordable alternatives and better building materials.",
+   "hasLocalSummary": false,
+   "limitations": "The authors call the figures rough estimates from interviews and literature, and assume illegal extraction equals formal production. The file itself gives no full date; the day is the document date on the World Bank's record page. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099841506192425069/txt/IDU-cf0850b7-50cd-4e4f-b53e-66095fddee3d.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "numa procura total de 60,000 m3/ano",
+    "Produção: 30,000 m3/ano",
+    "Produção: 15,000 m3/ano",
+    "12,000 m3/ano",
+    "dragagens marinhas continua a ocorrer junto a Fernão Dias"
+   ],
+   "siteType": "beach and seabed"
   }
  ],
  "sources": [
@@ -1243,9 +1341,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of São Tomé and Príncipe (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "Portuguese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-7",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-6",
    "date": "2026-12-13",

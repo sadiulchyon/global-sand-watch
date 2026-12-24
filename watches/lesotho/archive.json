@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-23",
  "watch": "lesotho",
  "records": [
   {
@@ -228,6 +228,52 @@
     "Rapelang Masiu, 21, and Teboho Seutloali 34, were mining sand along the Sebapala River bank"
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "LSO-006",
+   "title": "Lesotho - Second Water Sector Improvement Project : environmental assessment (Vol. 4 of 5) : Metolong dam environmental and social impact assessment volume 3 : annex to main report",
+   "titleEn": "Metolong Dam flow study finds sand mining wherever roads reach the Phuthiatsana River",
+   "publisher": "Government of Lesotho (hosted by the World Bank)",
+   "authors": "SMEC and Southern Waters",
+   "category": "Project",
+   "date": "2008-02-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 3 February 2008",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Lesotho"
+   ],
+   "basins": [
+    "ls-rivers"
+   ],
+   "counties": [
+    "Maseru"
+   ],
+   "location": "Phuthiatsana River below the Metolong gorge, near Thaba Bosiu",
+   "rivers": [
+    "Phuthiatsana River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand mining",
+    "river ecology",
+    "dam",
+    "environmental flow",
+    "water pollution"
+   ],
+   "summary": "The river-flow volume of the Metolong Dam impact study describes the Phuthiatsana River below the dam gorge as heavily used for grazing, crops and sand mining. Mining was apparent wherever a road gave access to the river. The authors list it, with extra sediment, channel cutting and the loss of bank plants, among the main causes of the reach's present ecological condition. At the study site, effects of sand mining there and upstream were seen in oil pollution and cloudier water, although overall water quality was still judged high. The river is deeply cut and carries a high load of sediment.",
+   "hasLocalSummary": false,
+   "limitations": "The scanned text is poorly read by machine. Sand mining is one of several pressures described and is not measured. The date is printed in the page footers.",
+   "url": "https://documents1.worldbank.org/curated/en/198181468089362869/txt/E19250vol1040BOX0327393B.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -280,9 +326,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Lesotho (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-5",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

@@ -2760,6 +2760,53 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "BEN-059",
+   "title": "Human interventions and climate change impacts on the West African Coastal Sand River : a preliminary quantitative assessment",
+   "titleEn": "Coastal study describes sand mining along West African shores and Benin's switch to rivers and lakes",
+   "publisher": "Deltares, for the World Bank",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2016-12-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 8 December 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Benin"
+   ],
+   "basins": [
+    "bj-rivers"
+   ],
+   "counties": [],
+   "location": "Abomey-Calavi, Sô-Ava, Ouidah and Sèmè-Kpodji, around Cotonou",
+   "rivers": [
+    "Rivers and lakes around Cotonou",
+    "Atlantic coast of Benin"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand mining",
+    "coastal erosion",
+    "beach sand ban",
+    "river sediment supply",
+    "construction sand demand"
+   ],
+   "summary": "A study for the World Bank of the sand moving along the coast from Ivory Coast to Benin includes a section on sand mining. It says digging beach and dune sand directly erodes many shorelines and remains very common although some countries banned it years ago. Most governments in the region are looking for other sand. Since 2008, it reports, Benin has dug sand at more than 30 places along rivers and lakes in Cotonou and the nearby towns of Abomey-Calavi, Sô-Ava, Ouidah and Sèmè-Kpodji. The authors caution that this also needs careful assessment, because rivers are a major source of sediment for the coast.",
+   "hasLocalSummary": false,
+   "limitations": "A regional modelling study; the section on Benin is short, names no single river and gives no volumes.",
+   "url": "https://documents1.worldbank.org/curated/en/637931515536662368/txt/122553-PUBLIC-Human-Interventions-and-Climate-Change-Impacts-on-the-West-African-Coast.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "since 2008, the government of Benin has begun digging up sand at more than 30 places along rivers and lakes"
+   ],
+   "siteType": "river and lake"
   }
  ],
  "sources": [
@@ -2912,9 +2959,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Deltares, for the World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-10",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-9",
    "date": "2026-12-23",

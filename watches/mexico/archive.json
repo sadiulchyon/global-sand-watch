@@ -7788,6 +7788,55 @@
     "continuaba con la extracción y comercialización de grava, arena y piedra utilizando maquinaria pesada"
    ],
    "siteType": "River bank"
+  },
+  {
+   "id": "MEX-157",
+   "title": "United Mexican States - Green and inclusive growth in Yucatan Peninsula",
+   "titleEn": "Cancún beach refill took about 3 million cubic metres of sand from banks in Mujeres Bay, World Bank study says",
+   "publisher": "World Bank",
+   "authors": "Ernesto Sánchez-Triana, Jack Ruitenbeek, Santiago Enriquez, Katharina Siegmann, John Pethick, Pasquale Scandizzo, Bjorn Larsen, Elena Strukova Golub",
+   "category": "Official",
+   "date": "2016-05-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: May 30, 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Quintana Roo"
+   ],
+   "location": "Cancún, Quintana Roo",
+   "rivers": [
+    "Mujeres Bay",
+    "Caribbean coast at Cancún"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "offshore sand dredging",
+    "coastal erosion",
+    "tourism"
+   ],
+   "summary": "A World Bank study of the Yucatán Peninsula reviews how eroding tourist beaches have been refilled. At Cancún, about 3 million cubic metres of sand was taken from the sand banks of Mujeres Bay and placed on the shore between Punta Cancún and Punta Nizuc. The authors say the site lies where sediment paths divide and that little is known about how the coast behaved afterwards. They warn that borrowing sand from the wrong side of a beach can worsen erosion, and criticise a plan at San Miguelito, between Puerto Morelos and Playa del Carmen, to dig a bank beside a coral reef just north of the beach.",
+   "hasLocalSummary": false,
+   "limitations": "The Cancún volume is cited from an earlier paper; the dates of the dredging are not given in the passage.",
+   "url": "https://documents1.worldbank.org/curated/en/113961468948999848/txt/AUS6091-REVISED-PUBLIC-YucatanICZMGIG.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "the 3 million cubic meter recharge at Cancun",
+    "Extraction was from the Mujeres Bay sand banks"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -8390,9 +8439,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-25",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-24",
    "date": "2026-12-23",

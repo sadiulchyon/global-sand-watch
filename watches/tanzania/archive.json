@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-23",
  "watch": "tanzania",
  "records": [
   {
@@ -2783,6 +2783,55 @@
     "Bonde la Wami-Ruvu Aprili, 2024 iliingia mkataba na Kampuni ya Meg Business Solution Limited"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TZA-070",
+   "title": "The Msimbazi Opportunity : Transforming the Msimbazi Basin into a Beacon of Urban Resilience (Vol. 4 of 4) : Volume C - Appendices",
+   "titleEn": "Msimbazi River plan proposes clearing 200,000 to 300,000 cubic metres of sediment a year and licensed commercial sand mining",
+   "publisher": "President's Office, Regional Administration and Local Government, Tanzania (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2019-01-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29 January 2019",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Tanzania"
+   ],
+   "basins": [
+    "tz-coastal"
+   ],
+   "counties": [
+    "Dar es Salaam"
+   ],
+   "location": "Lower Msimbazi River near Jangwani, Dar es Salaam",
+   "rivers": [
+    "Msimbazi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river dredging",
+    "sand mining regulation",
+    "flooding",
+    "river basin planning",
+    "construction sand demand"
+   ],
+   "summary": "Appendices to the Msimbazi Opportunity plan record what design workshops proposed for the river that floods central Dar es Salaam. One group concluded that 200,000 to 300,000 cubic metres of sediment must be cleared from the river bed every year until building control and tree planting upstream reduce the supply. Participants wanted flood works and sand mining handled together: a sand trap with commercial mining just before Jangwani bridge, licensed companies paying a fee and employing local people, and a central sand market. The river basin authority would set where and how much could be dug. The document notes high demand for sand in the city.",
+   "hasLocalSummary": false,
+   "limitations": "Workshop proposals, not decisions or measured extraction. The page writes thousands with a point (200.000).",
+   "url": "https://documents1.worldbank.org/curated/en/874531555397540840/txt/Volume-C-Appendices.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "concluding that 200.000 to 300.000 m3 sediment annually needs to be cleared out of the",
+    "A sand trap with commercial sand mining just before Jangwani bridge"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3005,9 +3054,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "President's Office, Regional Administration and Local Government, Tanzania (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-8",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-7",
    "date": "2026-12-14",

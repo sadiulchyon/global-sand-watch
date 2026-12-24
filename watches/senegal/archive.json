@@ -2540,6 +2540,58 @@
     "celle des carrières privées avec 55%, contre 45% pour les carrières publiques"
    ],
    "siteType": "Beach or coast"
+  },
+  {
+   "id": "SEN-054",
+   "title": "Étude d'impact environnemental et social des opérations de dragage en vue du rechargement en sable des plages de Saly",
+   "titleEn": "Impact study: 550,000 cubic metres of seabed sand off Pointe Sarène to refill the beaches of Saly",
+   "publisher": "APIX, Senegal (hosted by the World Bank)",
+   "authors": "Souleymane Niang, Lamine Diedhiou, Xavier Dolbeau",
+   "category": "Official",
+   "date": "2020-01-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 janvier 2020",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Thiès"
+   ],
+   "location": "Off Pointe Sarène and Saly, Mbour department",
+   "rivers": [
+    "Seabed off Pointe Sarène",
+    "Petite Côte"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "offshore sand dredging",
+    "environmental assessment",
+    "fishing",
+    "tourism"
+   ],
+   "summary": "The final impact study for refilling the beaches of the resort of Saly puts the sand needed at 550,000 cubic metres. It would be dredged from a zone of about 1 km² lying 16 km off Pointe Sarène, some 25 km from Saly, and spread along more than 6 km of shore already fitted with breakwaters and groynes. The study says trucking sand from land quarries was judged unacceptable because of traffic, safety and health effects. It finds no official fishing site within the dredging zone. Work would run day and night.",
+   "hasLocalSummary": false,
+   "limitations": "Written for the project's promoter before dredging began. The saved text file is garbled in places. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/542581583390235506/txt/Etude-dImpact-Environnemental-et-Social-des-Operations-de-Dragage-en-Vue-du-Rechargement-en-Sable-des-Plages-de-Saly.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Le volume de sable nécessaire est 550 000 m3",
+    "la zone de dragage, au large de Pointe Sarène, qui représente 1 km²",
+    "(à 25 km), sur Pointe Sarène (à 16 km)",
+    "soit un linéaire de plus de 6 km"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -2792,9 +2844,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "APIX, Senegal (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-14",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-13",
    "date": "2026-12-23",

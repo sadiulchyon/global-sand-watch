@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "saint-lucia",
  "records": [
   {
@@ -314,6 +314,56 @@
     "agreed upon by community stakeholders in 2015"
    ],
    "siteType": "Beach and dune"
+  },
+  {
+   "id": "LCA-008",
+   "title": "St. Lucia - Second Disaster Management Project : environmental assessment (Vol. 2 of 2) : Review of the Dennery works",
+   "titleEn": "Dennery coastal works: sand cleared from the river mouth would be placed on the village beach",
+   "publisher": "Government of Saint Lucia (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2004-02-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: February 10, 2004",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Lucia"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Dennery"
+   ],
+   "location": "Dennery village, east coast of Saint Lucia",
+   "rivers": [
+    "Dennery River",
+    "Dennery Bay"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "river mouth clearing",
+    "coastal protection",
+    "hurricanes",
+    "sediment quality"
+   ],
+   "summary": "An environmental review of coastal defences for the fishing village of Dennery recommends clearing sand from the mouth of the Dennery River and placing it on the beach in front of a new revetment. This is expected to give about 500 cubic metres of sand every 3 to 6 months. A sample from the river mouth was sent for laboratory testing because the river drains farmland and the sand could hold traces of pesticides. A larger option, restoring the beach to its 1966 to 1981 shoreline, would need 30,000 to 40,000 cubic metres of sand. The authors advise that, in the final design, spreading sand dug out for the revetment should replace dredging and nourishment.",
+   "hasLocalSummary": false,
+   "limitations": "A plan, not completed work. The scanned text has reading errors.",
+   "url": "https://documents1.worldbank.org/curated/en/432091468763843920/txt/E8940vol102010paper.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "This activity is expected to yield approximately 500 m3 of sand every 3 to 6 months",
+    "Nourishment of beach out to 1966-1981 shorelines (requires 30,000-40,000 m3 of sand"
+   ],
+   "siteType": "river mouth and beach"
   }
  ],
  "sources": [
@@ -366,9 +416,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Saint Lucia (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-6",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-5",
    "date": "2026-12-22",

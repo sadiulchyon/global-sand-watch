@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "watch": "saint-vincent",
  "records": [
   {
@@ -906,6 +906,56 @@
     "mainly in preparation for World Cup Cricket 2007"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "VCT-020",
+   "title": "St. Vincent and the Grenadines - Supplemental Financing to the Second Fiscal Reform and Resilience Development Policy Credit",
+   "titleEn": "World Bank credit paper: coastal sand mining banned everywhere but Rabacca, with mined volume down to zero",
+   "publisher": "World Bank",
+   "authors": "World Bank",
+   "category": "Official",
+   "date": "2021-05-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: May 28, 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Vincent and the Grenadines"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [],
+   "location": "Rabacca River, Saint Vincent",
+   "rivers": [
+    "Rabacca River",
+    "Coast of Saint Vincent"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand mining ban",
+    "sand imports",
+    "volcanic sediment",
+    "coastal erosion",
+    "policy reform"
+   ],
+   "summary": "A World Bank financing paper reports on Saint Vincent's phase-out of coastal sand mining. Cabinet banned it at every location except Rabacca, and the ban was in place by January 2021. The results table shows coastal sand mined in the country falling from 35,370 cubic metres in 2018 to none in 2021. Five private firms were licensed to import sand, though none had done so. Inland mining continued in the valleys feeding the Rabacca River, which volcanic flows had just damaged; the paper says the eruption might add sand there. It warns that rebuilding could raise demand and imports.",
+   "hasLocalSummary": false,
+   "limitations": "Figures come from a financing document's results table; how the volume was measured is not explained.",
+   "url": "https://documents1.worldbank.org/curated/en/742011624932126044/txt/St-Vincent-and-the-Grenadines-Supplemental-Financing-to-the-Second-Fiscal-Reform-and-Resilience-Development-Policy-Credit.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "35,370 m3 (2018)",
+    "0 m3 (2021)",
+    "were in place as of January 2021",
+    "granted to five private sector entities, though none of these companies have imported sand to date"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -938,9 +988,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-5",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-4",
    "date": "2026-12-18",

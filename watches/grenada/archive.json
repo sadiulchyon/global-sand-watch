@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-23",
  "watch": "grenada",
  "records": [
   {
@@ -763,6 +763,52 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "GRD-017",
+   "title": "Caribbean - Regional Communications Infrastructure Program Project : Environmental Assessment : Environmental and Social Impact Assessment for St. Vincent and the Grenadines and Grenada",
+   "titleEn": "Cable study finds illegal sand mining still going on at Conference beach, Grenada, a former leatherback nesting site",
+   "publisher": "Caribbean Regional Communications Infrastructure Program (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2019-12-04",
+   "dateKind": "Published",
+   "dateEvidence": "World Bank record page: 2019-12-04",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Grenada"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [],
+   "location": "Conference beach, east coast of Grenada",
+   "rivers": [
+    "Conference beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand mining",
+    "beach erosion",
+    "turtle nesting",
+    "submarine cable",
+    "environmental assessment"
+   ],
+   "summary": "An impact study for an undersea cable between Saint Vincent and Grenada examined Conference beach as a landing site. It records high-volume sand mining there in the past, with low-volume illegal mining still taking place. The access trail was badly rutted by heavy vehicles and the beach was visibly disturbed, although no trucks were present during the visit. The authors think the beach was once much wider. It used to be a major nesting beach for leatherback turtles, but nesting is now very low, which they consider most likely a result of continued erosion caused by past sand mining.",
+   "hasLocalSummary": false,
+   "limitations": "Based on a site visit and older literature; no amount of sand is given. The file gives only a month; the date is the disclosure date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/518661575524628107/txt/Environmental-and-Social-Impact-Assessment-for-St-Vincent-and-the-Grenadines-and-Grenada.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "with illegal low-volume mining still occurring"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -795,9 +841,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Caribbean Regional Communications Infrastructure Program (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-4",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",
