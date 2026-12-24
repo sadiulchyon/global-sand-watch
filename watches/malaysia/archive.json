@@ -7134,6 +7134,100 @@
     "Orang itu telah mencuri duit awam hampir ratusan juta ringgit"
    ],
    "siteType": "Seabed"
+  },
+  {
+   "id": "MYS-150",
+   "title": "Selepas tiga hari, jasad Muhammad Aqbar ditemui bawah pam menyedut pasir",
+   "titleEn": "Sand dredging worker found drowned under pump on the Kelantan River",
+   "publisher": "Astro Awani",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-11-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 03/11/2026",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-rivers"
+   ],
+   "counties": [
+    "Kelantan"
+   ],
+   "location": "Kampung Chekok, Serendah, Kota Bharu, Kelantan",
+   "rivers": [
+    "Kelantan River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Worker death",
+    "Sand dredging",
+    "Occupational safety"
+   ],
+   "summary": "A sand dredging worker, aged 35, who is believed to have slipped from a boat on the Kelantan River was found drowned on 3 November 2026. His body lay face down under a sand suction pump at Kampung Chekok, Serendah, about 20 kilometres from where he went missing. Villagers who had joined the search found him at about 8 in the morning and told the fire service, whose Ketereh station chief confirmed the find. Earlier reports said he had gone by boat with a friend on the Sunday to reach his workplace at the pump and fell in. The body was handed to the police for further action.",
+   "hasLocalSummary": false,
+   "limitations": "Single press report; the claims are those of the officials, residents and groups it quotes. The page does not name the dredging operator. English headline and summary are machine-assisted translations.",
+   "url": "https://www.astroawani.com/berita-malaysia/selepas-tiga-hari-jasad-muhammad-aqbar-ditemui-bawah-pam-menyedut-pasir",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Selasa. Muhammad Aqbar Che Abdullah, 35, ditemukan dalam keadaan",
+    "ditemukan lemas kira-kira 20 kilometer dari lokasi kejadian di",
+    "pam menyedut pasir kira-kira jam 8 pagi oleh penduduk kampung"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "MYS-151",
+   "title": "Stop sand dredging and mining works, say groups",
+   "titleEn": "Stop sand dredging and mining works, say groups",
+   "publisher": "Free Malaysia Today",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2016-12-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 Dec 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-coast"
+   ],
+   "counties": [
+    "Penang"
+   ],
+   "location": "Estuaries of Sungai Kelian and Sungai Kechil, Tanjung Bungah, Penang",
+   "rivers": [
+    "Sungai Kelian",
+    "Sungai Kechil"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Community opposition",
+    "Environmental assessment"
+   ],
+   "summary": "The Consumers Association of Penang and Sahabat Alam Malaysia criticised the Penang state government over sand dredging and mining at the estuaries of Sungai Kelian and Sungai Kechil in Tanjung Bungah. In a joint statement they said the work was destroying beaches and the coastline, and that they shared the concerns of residents and fishermen. The groups said the sand was being taken to improve a beach along a hotel stretch in another part of the island. They called on the drainage and irrigation department to stop at once, on the state to disclose its other dredging plans and any environmental impact assessment, and for the sand to be put back.",
+   "hasLocalSummary": false,
+   "limitations": "Single press report; the claims are those of the officials, residents and groups it quotes. The page carries no reply from the state government.",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2016/12/10/stop-sand-dredging-and-mining-works-say-groups",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "estuary"
   }
  ],
  "sources": [
@@ -7449,6 +7543,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-18",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-17",
    "date": "2026-12-23",
