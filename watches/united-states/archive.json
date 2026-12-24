@@ -38059,6 +38059,52 @@
     "cubic yards of sand will be deposited between 15th and 45th streets for beach replenishment completion in"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "USA-803",
+   "title": "'We are fighting Mother Nature': $2 million New York beach project offers temporary lifeline",
+   "titleEn": "Bailie Beach on Long Island to get 7,000 cubic yards of sand dredged from Mattituck Inlet",
+   "publisher": "The Cool Down",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-12-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: December 19, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "United States"
+   ],
+   "basins": [
+    "us-east"
+   ],
+   "counties": [
+    "New York"
+   ],
+   "location": "Bailie Beach, Mattituck, Long Island, New York, United States",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Dredging",
+    "Coastal erosion"
+   ],
+   "summary": "Bailie Beach at Mattituck, on Long Island Sound, is to receive 7,000 cubic yards of sand by January from a dredging operation by the Army Corps of Engineers in Mattituck Inlet, the site reports, citing NBC New York. The project will cost more than $2 million. Erosion over years has shrunk the beach, and a park district leader said some of the 30 homes on the bluffs above could be at risk if no more sand is added. The Corps' New York chief acknowledged that the added sand will bring only short-term relief.",
+   "hasLocalSummary": false,
+   "limitations": "The article relies on reporting by NBC New York. The volume is a planned amount.",
+   "url": "https://www.thecooldown.com/outdoors/bailie-beach-long-island-sand-restoration/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "7,000 cubic yards of sand by January from an Army Corps of Engineers dredging operation in Mattituck Inlet,",
+    "more than $2 million and will replace sand along",
+    "Some of the 30 homes on the bluffs above Bailie Beach could be at risk if more"
+   ],
+   "siteType": "coastal"
   }
  ],
  "sources": [
@@ -40404,6 +40450,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-36",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-35",
    "date": "2026-12-23",

@@ -2940,6 +2940,53 @@
     "zandsuppletie Terschelling-oost op 20 april 2026 Rijkswaterstaat.nl omarmt moderne"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "NLD-063",
+   "title": "Rijkswaterstaat versterkt kust Heemskerk vanaf april 2026",
+   "titleEn": "Rijkswaterstaat to place 400,000 cubic metres of North Sea sand on Heemskerk beach",
+   "publisher": "Rijkswaterstaat",
+   "authors": "Rijkswaterstaat",
+   "category": "Official",
+   "date": "2026-03-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 maart 2026",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Netherlands"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "North Holland"
+   ],
+   "location": "Heemskerk beach, North Holland, Netherlands",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Marine sand",
+    "Coastal protection"
+   ],
+   "summary": "The Dutch public works agency Rijkswaterstaat announced that from the end of April 2026 it would add 400,000 cubic metres of sand to the beach at Heemskerk, between beach poles 48 and 49.5, to maintain this part of the North Holland coast. Trailing suction hopper dredgers bring the sand from the North Sea, and it is pumped ashore through a pipeline and spread by bulldozers. The work was planned to last a few weeks and to run 24 hours a day, 7 days a week. The working area on the beach is closed for safety.",
+   "hasLocalSummary": false,
+   "limitations": "An announcement made before the work began; the North Sea extraction area is not named in the part read. English headline and summary are machine-assisted translations.",
+   "url": "https://www.rijkswaterstaat.nl/nieuws/archief/2026/03/rijkswaterstaat-versterkt-kust-heemskerk-vanaf-april-2026",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "400.000 m 3 zand aan op het strand,",
+    "tussen de strandpalen 48 en 49.5",
+    "7 dagen per week, 24 uur per dag gewerkt.",
+    "zand uit de Noordzee naar de kust. Door"
+   ],
+   "siteType": "coastal"
   }
  ],
  "sources": [
@@ -3125,6 +3172,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-14",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-13",
    "date": "2026-12-23",

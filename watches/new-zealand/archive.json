@@ -3521,6 +3521,60 @@
     "gravel must not be extracted between 1 September and 31 March to avoid the disturbance of bird"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "NZL-072",
+   "title": "Land Use Consent RM21.073.01",
+   "titleEn": "Otago council may take up to 50,000 cubic metres of gravel a year from eight listed waterways for flood control",
+   "publisher": "Otago Regional Council",
+   "authors": "Otago Regional Council",
+   "category": "Official",
+   "date": "2025-06-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Issued at Dunedin this 26th day of June 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Otago"
+   ],
+   "location": "Otago Region, New Zealand",
+   "rivers": [
+    "Pomahaka",
+    "Kauru",
+    "Taieri",
+    "Clutha/Mata-Au",
+    "Kakanui",
+    "Buckler Burn",
+    "Silver Stream"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Gravel extraction",
+    "Flood management",
+    "Resource consent"
+   ],
+   "summary": "A land use consent issued on 26 June 2025 lets Otago Regional Council alter and disturb river beds across the region for erosion control, flood management and vegetation control until 26 June 2030. Gravel may be extracted only from listed waterways, among them the Pomahaka, Kauru, Taieri, Clutha/Mata-Au and Kakanui rivers, the Buckler Burn near Glenorchy and Silver Stream. The total must not exceed 50,000 cubic metres per year. The gravel must not be used for commercial gain and must, as far as practicable, be reused for flood protection within the same catchment.",
+   "hasLocalSummary": false,
+   "limitations": "The consent sets limits; it does not say how much gravel has been taken.",
+   "url": "https://www.orc.govt.nz/media/qfwcx0ie/consent-rm2107301.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "accordance with this Consent must not exceed 50,000 cubic metres per year",
+    "For a term expiring 26 June 2030",
+    "Any gravel extracted must not be used for commercial gain and must as far as practicable be reused for flood"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3706,6 +3760,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-19",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-18",
    "date": "2026-12-23",
