@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-24",
  "watch": "cameroon",
  "records": [
   {
@@ -1699,6 +1699,98 @@
     "de la déclaration d’utilité publique d’un corridor de 500 mètres de part et d’autre des berges"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "CMR-036",
+   "title": "Etude d'impact environnemental cumulatif du projet hydroélectrique de Lom Pangar",
+   "titleEn": "Sanaga River: firms and small diggers extract sand along the whole riverbed, dam study says",
+   "publisher": "Electricity Development Corporation, Cameroon (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2011-05-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2011-05-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Cameroon"
+   ],
+   "basins": [
+    "cm-rivers"
+   ],
+   "counties": [],
+   "location": "Ebebda, Centre Region",
+   "rivers": [
+    "Sanaga River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "livelihoods",
+    "cumulative impacts",
+    "hydropower"
+   ],
+   "summary": "The cumulative impact study for the Lom Pangar dam in Cameroon says sand is being taken intensively along the whole bed of the Sanaga River, notably in the middle reach around Nachtigal and Ebebda. The sand is prized for building houses and other public and private works. Digging takes place in the river, mostly when the water level falls after the flood season. Two groups do the work: a few private companies and small independent diggers. The authors describe the trade as a source of income for people living beside the river. The dam would raise low-season levels, so diggers would face deeper sand and faster currents and need to adjust.",
+   "hasLocalSummary": false,
+   "limitations": "Short passages in a long study; no volumes are given. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/426921468012690068/txt/E25100v50P11400pport0final0mai02011.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "CMR-037",
+   "title": "Cameroon - Upstream Nachtigal Hydroelectric Project : environmental assessment",
+   "titleEn": "About 950,000 cubic metres of sand mined in 2013 from the Sanaga and Mbam rivers, study estimates",
+   "publisher": "Nachtigal Hydro Power Company (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2017-05-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2017-05-23",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cameroon"
+   ],
+   "basins": [
+    "cm-rivers"
+   ],
+   "counties": [],
+   "location": "Ebebda, Centre Region",
+   "rivers": [
+    "Sanaga River",
+    "Mbam River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "extraction volumes",
+    "sand depletion",
+    "livelihoods",
+    "hydropower",
+    "sandbanks"
+   ],
+   "summary": "The environmental study summary for Cameroon's Nachtigal dam estimates how much sand people dig from the Sanaga and Mbam rivers. From interviews, the authors put the 2013 total at 950,000 cubic metres a year over four stretches, with the most, 300,000, between Ebebda and the Mbam confluence. Volumes had grown fast and the number of quarries was rising. Sand stocks were running down: miners at Ebebda said it was harder to find each year, and sandbanks visible in old pictures had gone. Around Nachtigal, digging appeared balanced by new sand from upstream. The work is done by hand in several villages and employs hundreds of people.",
+   "hasLocalSummary": false,
+   "limitations": "Volumes are estimates from interviews; the authors say only the upward trend of their curve should be relied on. The file itself gives no full date; the day is the document date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/633281498549728453/txt/116787-EA-P157734-Box402915B-PUBLIC-Disclosed-6-26-2017.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "were estimated at 950,000 m3/year",
+    "confluence with the Ebebda Mbam 300 000",
+    "employing hundreds of people locally"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1891,9 +1983,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Electricity Development Corporation, Cameroon (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Nachtigal Hydro Power Company (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-8",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-7",
    "date": "2026-12-15",

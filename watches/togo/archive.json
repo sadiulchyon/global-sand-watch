@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "togo",
  "records": [
   {
@@ -1993,6 +1993,51 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "TGO-042",
+   "title": "Africa Region - West African Gas Pipeline Project : resettlement plan (Vol. 4 of 4) : Togo",
+   "titleEn": "Gas pipeline plan records beach sand digging and shrinking gravel work at Gbetsogbe, near Lomé port",
+   "publisher": "West African Gas Pipeline Company (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2004-06-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2004-06-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Togo"
+   ],
+   "basins": [
+    "tg-coast"
+   ],
+   "counties": [],
+   "location": "Gbetsogbe, Lomé",
+   "rivers": [
+    "Atlantic beach at Gbetsogbe"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "beach sand mining",
+    "gravel extraction",
+    "livelihoods",
+    "gas pipeline",
+    "unemployment"
+   ],
+   "summary": "The Togo resettlement plan for the West African Gas Pipeline describes how people in the coastal village of Gbetsogbe, beside Lomé's port, earn a living. Most households depend on fishing and vegetable plots, but sand is also dug on the beach and sold as building material. Gravel extraction is an important seasonal activity too. It had been declining for several years, leaving many of those who did it without work. The plan says none of these jobs gives a steady income, as fish catches are falling and farmland is short. The pipeline route crosses the area behind the beach.",
+   "hasLocalSummary": false,
+   "limitations": "A final draft of a household survey report; it gives no amounts of sand or gravel. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/313751468768550009/txt/RP2540VOL-04.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2215,9 +2260,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "West African Gas Pipeline Company (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-13",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-12",
    "date": "2026-12-23",

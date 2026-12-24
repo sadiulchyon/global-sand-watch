@@ -223,7 +223,7 @@ for key, cands in by_region.items():
     first = min((run['date'] for run in arc['runs']), default=TODAY)
     watch = {'id': key, 'name': cfg['label'], 'prefix': cfg['prefix'], 'status': 'live', 'adapter': 'global-v1', 'countries': [cfg['name']], 'basins': used, 'defaultBasin': cfg['national'],
              'languages': langs, 'archiveUrl': None, 'siteUrl': None, 'repositoryUrl': None, 'collectionPlan': f'watches/{key}/collection-plan.json',
-             'collection': f"Hosted by Global Sand Watch. Seed collection started {first} (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
+             'collection': f"Hosted by Global Sand and Gravel Watch. Seed collection started {first} (sources read by AI research agents; dates and figures re-checked against each page). All records accepted by the editor.",
              'hosted': True, 'archivePath': f'watches/{key}/archive.json', 'region': cfg['world']}
     ids = [w['id'] for w in reg['watches']]
     if key in ids: reg['watches'][ids.index(key)] = watch

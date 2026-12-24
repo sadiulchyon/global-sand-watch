@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "watch": "antigua-and-barbuda",
  "records": [
   {
@@ -288,6 +288,49 @@
     "suspend sand mining in Barbuda by December 2017"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "ATG-007",
+   "title": "Antigua and Barbuda - Recent economic performance and prospects",
+   "titleEn": "World Bank report calls illicit beach sand mining a severe threat to the shores of Antigua and Barbuda",
+   "publisher": "World Bank",
+   "authors": "World Bank",
+   "category": "Official",
+   "date": "1992-05-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: May 18, 1992",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Antigua and Barbuda"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [],
+   "location": "Barbuda",
+   "rivers": [
+    "Beaches of Barbuda"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal sand mining",
+    "beach erosion",
+    "turtle nesting",
+    "coastal management"
+   ],
+   "summary": "A World Bank economic report on Antigua and Barbuda includes a section on the coast. It says the country obtains most of its sand from Barbuda, where more than one place is suffering severe erosion from sand mining, and names the Dulcina resort as an example. Illicit digging of beach sand is described as a severe threat to the shoreline and to wildlife. At Jumby Bay it could harm sea turtles through loss of habitat. The report urges the government to put coastal management at the centre of its planning and to require impact assessments for tourism and other large projects.",
+   "hasLocalSummary": false,
+   "limitations": "A short passage in an economic report; no amounts of sand are given.",
+   "url": "https://documents1.worldbank.org/curated/en/518351468202750090/txt/multi0page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -340,9 +383,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-4",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-3",
    "date": "2026-12-18",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "benin",
  "records": [
   {
@@ -2807,6 +2807,54 @@
     "since 2008, the government of Benin has begun digging up sand at more than 30 places along rivers and lakes"
    ],
    "siteType": "river and lake"
+  },
+  {
+   "id": "BEN-060",
+   "title": "What can be done about West Africa’s disappearing sand?",
+   "titleEn": "World Bank note: Benin has dug sand at over 30 river and lake sites around Cotonou since 2008",
+   "publisher": "World Bank",
+   "authors": "World Bank",
+   "category": "Official",
+   "date": "2018-05-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2018-05-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Benin"
+   ],
+   "basins": [
+    "bj-rivers"
+   ],
+   "counties": [],
+   "location": "Cotonou and Abomey-Calavi",
+   "rivers": [
+    "Lakes and rivers around Cotonou",
+    "Atlantic coast of Benin"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "alternative sand sources",
+    "coastal sand mining ban",
+    "lagoon dredging",
+    "livelihoods"
+   ],
+   "summary": "A World Bank knowledge sheet on West Africa's shrinking beaches describes how Benin has looked for other sand since 2008. The government has dug sand at more than 30 places along rivers and lakes in Cotonou and nearby inland towns, including Abomey-Calavi, So-Ava, Ouidah and Sèmè-Kpodji. It judged inland sand easier to manage and less risky than coastal sand. The sheet warns that sites should be studied first so that limits can be set. It says diggers in Benin are paid between US$87 and US$125 on average per truckload, and that bans on coastal mining have pushed some of the work underground.",
+   "hasLocalSummary": false,
+   "limitations": "A short awareness sheet; the sites are not listed one by one. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/501101527764779933/txt/KS-What-can-be-done-about-West-Africas-disappearing-sand.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Since 2008, the government of Benin",
+    "more than 30 places along rivers and lakes in Cotonou",
+    "between US$87 and US$125 per truckload"
+   ],
+   "siteType": "lagoon"
   }
  ],
  "sources": [
@@ -2969,9 +3017,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-11",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-10",
    "date": "2026-12-23",

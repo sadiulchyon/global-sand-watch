@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "kenya",
  "records": [
   {
@@ -9543,6 +9543,106 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "KSW-203",
+   "title": "Tanzania - Lake Victoria Environmental Management Project : additional financing : environmental assessment (Vol. 4 of 12) : Ombeyi integrated wetland management plan",
+   "titleEn": "Ombeyi wetland plan lists unsustainable sand harvesting among threats to Kisumu County marsh",
+   "publisher": "Ministry of Environment, Water and Natural Resources, Kenya (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2015-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2015-02-24",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kenya"
+   ],
+   "basins": [
+    "ke-lake-victoria"
+   ],
+   "counties": [
+    "Kisumu"
+   ],
+   "location": "Ombeyi wetland, Kisumu County",
+   "rivers": [
+    "Ombeyi wetland"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand harvesting",
+    "wetland degradation",
+    "livelihoods",
+    "community management"
+   ],
+   "summary": "A management plan for the Ombeyi wetland in Kisumu County, western Kenya, was drawn up with people who live around it. In community meetings they named sand harvesting as one of the ways local people earn a living, beside farming, fishing, brick making and mat weaving. The same meetings listed unsustainable sand harvesting or mining among the threats to the marsh, together with farming along river banks, siltation, burning and overharvesting of papyrus and fish. Participants linked these problems to poverty and to little knowledge of wetland laws.",
+   "hasLocalSummary": false,
+   "limitations": "Based on what participants said; no amounts or exact digging sites are given. The file itself gives no full date; the day is the document date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/955041467980513750/txt/E4760-V4-P153466-Ombeyi-Box385446B-PUBLIC.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "wetland"
+  },
+  {
+   "id": "KSW-204",
+   "title": "Makueni County Peer-to-Peer Learning Visit : Learning Visit by Kwale, Narok, and Siaya County Representatives",
+   "titleEn": "Makueni sand authority reports rising sand revenue and less illegal harvesting, visitors told",
+   "publisher": "Adaptation Consortium (hosted by the World Bank)",
+   "authors": "Hausner Wendo",
+   "category": "Official",
+   "date": "2020-01-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2020-01-16",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kenya"
+   ],
+   "basins": [
+    "ke-athi"
+   ],
+   "counties": [
+    "Makueni"
+   ],
+   "location": "Makueni County",
+   "rivers": [
+    "Seasonal rivers of Makueni County",
+    "Kaiti River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand regulation",
+    "county revenue",
+    "benefit sharing",
+    "sand dams",
+    "illegal sand harvesting"
+   ],
+   "summary": "A report on a May 2019 visit by officials from three Kenyan counties sets out what they learned from Makueni's sand authority, created under a 2015 county law. The authority said it had greatly curbed illegal harvesting of river sand for use outside the county and improved compliance with licences. Income from the sand cess rose from 2 million in 2015/16 to 10 million in 2017/18 and 21 million by May 2019. Half of all sand revenue goes to a conservation fund, 25% to the authority, 20% to the county and 5% to the local community. River sand matters there because it stores water under dry riverbeds.",
+   "hasLocalSummary": false,
+   "limitations": "Results are the authority's own account; the report gives the revenue figures without naming the currency. The file itself gives no full date; the day is the document date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/696671579240216166/txt/Makueni-County-Peer-to-Peer-Learning-Visit-Learning-Visit-by-Kwale-Narok-and-Siaya-County-Representatives.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Activity Report May 2019",
+    "Makueni County Sand Conservation and Utilization Act, 2015",
+    "2015/16 – 2 Million, 2016/17 – 8Million, 2017/18- 10 Million, 2018/19 as at May 2019- 21 Million",
+    "50% of all revenue collected goes to the conservation fund",
+    "25% of the revenue is allocated to the Authority",
+    "20% goes to the county government as revenue",
+    "5% is allocated to the local community"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -10125,9 +10225,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Adaptation Consortium (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-12",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-11",
    "date": "2026-12-23",

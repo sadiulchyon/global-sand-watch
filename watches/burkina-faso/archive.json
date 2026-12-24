@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-24",
  "watch": "burkina-faso",
  "records": [
   {
@@ -870,6 +870,49 @@
     "Dans un communiqué en date du mardi 11 juillet 2023, parvenu à l'AIB"
    ],
    "siteType": "not stated"
+  },
+  {
+   "id": "BFA-019",
+   "title": "Avant-projet sommaire : étude d'impacts sur l'environnement",
+   "titleEn": "Sand dug from bed of Wemtenga stream in Ouagadougou would stop once the channel is lined",
+   "publisher": "Government of Burkina Faso (hosted by the World Bank)",
+   "authors": "BCEOM and SAHELCONSULT",
+   "category": "Official",
+   "date": "2001-02-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2001-02-28",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Burkina Faso"
+   ],
+   "basins": [
+    "volta"
+   ],
+   "counties": [],
+   "location": "Wemtenga, Ouagadougou",
+   "rivers": [
+    "Wemtenga stream"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "urban stream",
+    "block making",
+    "drainage works",
+    "livelihoods"
+   ],
+   "summary": "The impact study for turning the Wemtenga stream in Ouagadougou into a drainage canal records sand extraction in the low-water bed, along with block making, farming and vegetable gardens beside it. The stream was already badly worn, with deep erosion cuts in its banks that threatened crossings and some house plots; the study does not say that sand digging caused this. It says sand extraction and block making would not be able to continue in the sections of the canal lined with concrete. The study was prepared for a project to improve living conditions in the city.",
+   "hasLocalSummary": false,
+   "limitations": "The scanned text has lost many accented letters; no amounts or number of diggers are given. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/110431468020941995/txt/multi0page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "stream"
   }
  ],
  "sources": [
@@ -972,9 +1015,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Burkina Faso (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-4",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-06-3",
    "date": "2026-12-06",

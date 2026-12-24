@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "grenada",
  "records": [
   {
@@ -809,6 +809,52 @@
     "with illegal low-volume mining still occurring"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "GRD-018",
+   "title": "Grenada - Emergency Recovery and Disaster Management Project : environmental assessment",
+   "titleEn": "Coastal repair study: sand mining sped up erosion at Grand Mal beach, Grenada, before it was stopped",
+   "publisher": "Government of Grenada (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2000-02-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2000-02-29",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Grenada"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [
+    "Saint George"
+   ],
+   "location": "Grand Mal, Saint George",
+   "rivers": [
+    "Grand Mal beach",
+    "Fontenoy beach"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "sea defences",
+    "hurricane damage"
+   ],
+   "summary": "A study for repairing sea defences after a storm surge in Grenada describes the beaches at Fontenoy and Grand Mal, long used by local people for recreation and by fishers. It says these beaches had been eroding rapidly where sand mining took place, and that Grand Mal was the most seriously affected. Mining was no longer permitted in those areas. The surge had badly damaged the sea wall at Grand Mal. The authors regard the two beaches as among the best on that side of the island. The planned works would rebuild walls and add rock armour along the road.",
+   "hasLocalSummary": false,
+   "limitations": "A brief background passage; it gives no dates or amounts for the mining. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/410591468771252015/txt/multi-page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -851,9 +897,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Grenada (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-5",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-4",
    "date": "2026-12-23",

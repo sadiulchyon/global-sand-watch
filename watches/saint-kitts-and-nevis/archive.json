@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-24",
  "watch": "saint-kitts-and-nevis",
  "records": [
   {
@@ -412,6 +412,50 @@
    "collectedAt": "2026-12-09",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "KNA-010",
+   "title": "St. Kitts and Nevis - National environmental action plan",
+   "titleEn": "Environmental plan blames illegal beach sand removal for shoreline erosion in Saint Kitts and Nevis",
+   "publisher": "Government of Saint Kitts and Nevis (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1994-04-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 1994-04-30",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Saint Kitts and Nevis"
+   ],
+   "basins": [
+    "caribbean-small"
+   ],
+   "counties": [],
+   "location": "Beaches of Saint Kitts and Nevis",
+   "rivers": [
+    "Caribbean and Atlantic beaches of Saint Kitts and Nevis"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal beach sand mining",
+    "coastal erosion",
+    "flooding",
+    "fines",
+    "tourism"
+   ],
+   "summary": "The national environmental action plan of Saint Kitts and Nevis says sand had been dug from dunes and coastal ridges for building over a long period, and that beach erosion was seen at all these sites. Large-scale removal from beaches was strictly prohibited by law, but illegal removal had worn back the sandy shoreline, harmed recreation and left low coastal land more open to flooding by hurricane seas. The sand went into block making and concrete. The government planned stronger enforcement, higher fines, designated digging sites and a study of other building materials.",
+   "hasLocalSummary": false,
+   "limitations": "No single beach is named and no amounts are given. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/863381468763781336/txt/multi-page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -484,9 +528,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Saint Kitts and Nevis (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-4",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-3",
    "date": "2026-12-09",

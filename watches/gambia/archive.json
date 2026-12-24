@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "gambia",
  "records": [
   {
@@ -2572,6 +2572,103 @@
     "GACH shall pay TVDC D25 on each cubic meter of white sand transported"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "GMB-055",
+   "title": "Gambia, The - Trade Gateway Project ; environmental and social assessment (Vol. 1 of 2) : Final report",
+   "titleEn": "Study finds new sand pit in old dunes at Mandinari after mining was banned on the Atlantic coast",
+   "publisher": "Government of The Gambia (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2000-10-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2000-10-31",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Gambia"
+   ],
+   "basins": [
+    "gm-coast"
+   ],
+   "counties": [],
+   "location": "Mandinari, West Coast Region",
+   "rivers": [
+    "Gambia River at Mandinari",
+    "Atlantic beaches at Bijilo and Kartong"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand mining ban",
+    "mangroves",
+    "wildlife corridor",
+    "trucks",
+    "coastal erosion"
+   ],
+   "summary": "An environmental study for a trade zone in The Gambia visited a new sand pit beside the fishing harbour at Mandinari, on the river. Old dunes there had recently begun to be mined because sites on the southern Atlantic coast were closed to sand mining. Part of the pit was about 4 metres deep, and about 15 workers were loading a lorry. The authors say the pit blocks wildlife moving between two mangrove areas and could let salt water into the ground. No plan to restore the site existed. The study also notes that mining at Bijilo Beach was moved south to Kartong.",
+   "hasLocalSummary": false,
+   "limitations": "Based on one site visit; the volume taken is not given. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/860221468246015523/txt/multi0page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "with a depth of about 4 meters in the old sand dune",
+    "about 15 workers were busy loading a lorry"
+   ],
+   "siteType": "riverbank dunes"
+  },
+  {
+   "id": "GMB-056",
+   "title": "Gambia - Environmental action plan 1992-2001",
+   "titleEn": "1992 action plan: builders taking sand at Kololi starve beaches farther east on the Gambian coast",
+   "publisher": "Environment Unit, Ministry of Natural Resources and the Environment, The Gambia (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1992-05-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: MAY 7. 1992",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Gambia"
+   ],
+   "basins": [
+    "gm-coast"
+   ],
+   "counties": [
+    "West Coast"
+   ],
+   "location": "Kololi, West Coast Region",
+   "rivers": [
+    "Atlantic beach at Kololi"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "longshore drift",
+    "tourism",
+    "flooding"
+   ],
+   "summary": "The Gambia's first national environmental action plan links coastal erosion partly to the removal of beach material. Building contractors were taking sand from beaches on the Kololi coast. Because waves carry sand north-east from Fajara to Banjul, this left the beaches farther along with less of it. The plan says the shore from Kotu Point to Kololi Point had retreated by 1 to 2 metres a year over twenty years, as seen in air photographs, and that a beach hotel was seriously flooded in the 1990 rainy season. It asks for technical information to plan where sand and gravel may be dug.",
+   "hasLocalSummary": false,
+   "limitations": "The plan gives several causes of erosion, including new building and sea-level rise; no sand volumes are given.",
+   "url": "https://documents1.worldbank.org/curated/en/902961468771037580/txt/multi-page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "retreating at a rate of 1-2 metres per year for the past twenty years",
+    "during the 1990 rainy season"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2724,9 +2821,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of The Gambia (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Environment Unit, Ministry of Natural Resources and the Environment, The Gambia (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-10",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-9",
    "date": "2026-12-23",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "watch": "belize",
  "records": [
   {
@@ -1871,6 +1871,52 @@
     "We know there are about thirteen sites in total where they are extracting gravel and sand"
    ],
    "siteType": "mixed"
+  },
+  {
+   "id": "BLZ-041",
+   "title": "Belize - Transport Rehabilitation and Maintenance Project : environmental assessment (Vol. 1 of 2)",
+   "titleEn": "Drainage study lists uncontrolled beach sand mining among causes of erosion at Dangriga, Belize",
+   "publisher": "Government of Belize (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1999-11-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 1999-11-30",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Belize"
+   ],
+   "basins": [
+    "bz-rivers"
+   ],
+   "counties": [
+    "Stann Creek"
+   ],
+   "location": "Dangriga, Stann Creek District",
+   "rivers": [
+    "North Stann Creek",
+    "Caribbean coast at Dangriga"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "nearshore dredging",
+    "drainage"
+   ],
+   "summary": "An environmental assessment of drainage works in Belizean towns describes the shore at Dangriga. The seafront is fed by sediment from North Stann Creek, which the authors call very high quality, fairly coarse sand compared with other sources in Belize, and which was mined in the past. In recent decades beaches have narrowed at several places. Possible reasons given are severe storms, uncontrolled sand mining on the beach, dredging close to shore for material to raise land, and a large pier that interrupts the drift of sand along the coast. Several attempts had been made to build protection works.",
+   "hasLocalSummary": false,
+   "limitations": "Sand mining is one of several possible causes listed, not a measured finding. The text is a scan with reading errors. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/793591468743931045/txt/multi-page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1963,9 +2009,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Belize (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-7",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-6",
    "date": "2026-12-18",

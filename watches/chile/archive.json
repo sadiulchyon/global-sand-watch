@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "chile",
  "records": [
   {
@@ -9591,6 +9591,56 @@
     "en esta ocasión por 30 días corridos"
    ],
    "siteType": "Dune"
+  },
+  {
+   "id": "CHL-197",
+   "title": "Informe de fiscalización ambiental, requerimiento ingreso SEIA: Intervención Humedal Isla Teja Sur, DFZ-2018-1861-XIV-SRCA",
+   "titleEn": "Inspection finds unauthorised removal of river-bed material beside a wetland at Isla Teja, Valdivia",
+   "publisher": "Superintendencia del Medio Ambiente (SNIFA)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2018-06-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21-06-2018",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Los Ríos"
+   ],
+   "location": "Isla Teja, Valdivia, Los Ríos Region",
+   "rivers": [
+    "Calle Calle",
+    "Valdivia",
+    "Cruces"
+   ],
+   "materials": [
+    "River sediment"
+   ],
+   "topics": [
+    "Inspection",
+    "Unpermitted extraction",
+    "Wetlands",
+    "Environmental impact assessment"
+   ],
+   "summary": "Chile's environmental regulator inspected Isla Teja Sur in Valdivia after residents complained that material was being taken from the river bed beside a wetland under cover of mining concessions. Inspectors found a dock basin, heavy machinery for removing river material and a fresh pile that they estimated at more than 11 thousand cubic metres. That is below the 50 thousand cubic metres at which extraction from a watercourse must enter environmental assessment, so no such duty was found. They did find work in the channel of the Calle Calle River without permission from the water authority and without the maritime concession needed on a navigable river, and passed the case to those bodies and to the municipality.",
+   "hasLocalSummary": false,
+   "limitations": "The owner said the purpose was a marina, not the sale of material, and the report does not state the type of sediment. The date is that of the electronic signature. English headline and summary are machine-assisted translations.",
+   "url": "https://snifa.sma.gob.cl/General/Descargar/1104185922",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "lo que equivale a 11.775 m3 de material acopiado",
+    "cincuenta mil metros cúbicos (50.000 m³)"
+   ],
+   "siteType": "River bed and wetland"
   }
  ],
  "sources": [
@@ -10226,6 +10276,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-33",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-32",
    "date": "2026-12-23",
