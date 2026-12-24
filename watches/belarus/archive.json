@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "belarus",
  "records": [
   {
@@ -462,6 +462,109 @@
     "балансируем на грани рентабельности"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BLR-010",
+   "title": "«Золотые пески» для Бреста",
+   "titleEn": "'Golden sands' for Brest",
+   "publisher": "Vecherny Brest",
+   "authors": "Николай Рапанов",
+   "category": "News",
+   "date": "2025-04-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21/04/2025",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Belarus"
+   ],
+   "basins": [
+    "by-rivers"
+   ],
+   "counties": [
+    "Brest Region"
+   ],
+   "location": "Yamno river port, Brest District, Brest Region",
+   "rivers": [
+    "Mukhavets"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River ports",
+    "Dredging",
+    "Construction demand",
+    "Navigation"
+   ],
+   "summary": "On the first day of the navigation season on the Mukhavets River, 11 April 2025, a barge with 750 tonnes of sand arrived at the newly equipped port of Yamno near Brest, Vecherny Brest reports. The sand is for building firms in and around the city. The port's head, Dmitry Dron, said that at one barge a day the port could reach 350 thousand tonnes of sand extracted and unloaded a year, and that more barges are planned to meet road and construction needs. The port employs 62 people, and its quay, already 275 metres long, may be extended. The article notes a shortage of trained river workers, including dredger crews.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. The yearly volume is a plan stated by the port.",
+   "url": "https://vb.by/gazeta/repeticziya-udachi/zolotye-peski-dlya-bresta.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "11 апреля, во вновь обустроенный порт Ямно",
+    "баржа с 750 тоннами песка",
+    "разгрузку 350 тысяч тонн песка в год",
+    "заняты 62 сотрудника",
+    "в Беларуси (275 м)"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "BLR-011",
+   "title": "Как провожают пароходы…",
+   "titleEn": "How steamers are seen off",
+   "publisher": "Vecherny Brest",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-07-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05/07/2023",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Belarus"
+   ],
+   "basins": [
+    "by-rivers"
+   ],
+   "counties": [
+    "Brest Region"
+   ],
+   "location": "River waters in Zhabinka District, Brest Region",
+   "rivers": [
+    "Mukhavets"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River ports",
+    "Dredging",
+    "Sand sales",
+    "Construction demand"
+   ],
+   "summary": "The head of the Brest river port, Sergei Markuzov, told Vecherny Brest that extracting and selling sand is one of the port's main activities. He said that workers dig sand in three shifts, almost round the clock, from river waters in Zhabinka District, with a dredger working to a depth of up to ten metres. In his year in charge, he said, sand extraction, sales and cargo transport more than doubled. He argued that river sand contains no clay, while quarry sand may hold over ten per cent. It is sold from a store in Brest at 8.50 roubles a tonne, and some private buyers take 100 to 150 tonnes in a day.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations. Claims about quality come from the seller. The extraction reach is given only as river waters in Zhabinka District; the Mukhavets is named elsewhere in the article.",
+   "url": "https://vb.by/econom/business/kak-provozhayut-parohody.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Работники порта в три смены",
+    "производится на глубину до десяти метров",
+    "нам удалось более чем в два раза увеличить объем",
+    "может превышать десять процентов",
+    "Цена за тонну – 8.50 руб",
+    "по 100-150 тонн песка за один день"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -514,9 +617,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Vecherny Brest",
+   "url": "https://vb.by/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-5",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-4",
    "date": "2026-12-22",
