@@ -301,6 +301,59 @@
     "200 كيس كبير الحجم"
    ],
    "siteType": "Beach"
+  },
+  {
+   "id": "TUN-007",
+   "title": "Projet de protection du littoral de Bizerte",
+   "titleEn": "Bizerte coastal protection project",
+   "publisher": "Kapitalis",
+   "authors": "Lotfi Sahli",
+   "category": "Context",
+   "date": "2026-03-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 6 mars 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Tunisia"
+   ],
+   "basins": [
+    "maghreb-other"
+   ],
+   "counties": [
+    "Bizerte"
+   ],
+   "location": "Bizerte beach, Bizerte",
+   "rivers": [
+    "Mediterranean seabed off Metline",
+    "Gulf of Bizerte"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "marine sand",
+    "coastal protection",
+    "dredging"
+   ],
+   "summary": "A consultation meeting on 5 March 2026 set out the plan to protect the coast of Bizerte, in northern Tunisia, from marine erosion. The project is estimated at 100 million dinars, partly paid for with German and Dutch funds. Besides rock groynes and a breakwater, close to 900,000 cubic metres of sand are to be taken from the seabed off Demna, at Metline, about 12 miles from the site, to rebuild the beach. A trailing suction dredger with a capacity of 10,000 cubic metres would make up to 4 trips a day once the rock structures are stable. Wind fences are also planned on the natural dunes. Work began in September 2025 and is due to end in late June 2028.",
+   "hasLocalSummary": false,
+   "limitations": "Written from a project meeting; the figures are the project’s plans, not results. English headline and summary are machine-assisted translations.",
+   "url": "https://kapitalis.com/tunisie/2026/03/06/projet-de-protection-du-littoral-de-bizerte/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "une réunion de concertation s’est tenue le 5 mars 2026",
+    "dont le coût est estimé à 100 millions de dinars",
+    "près de 900 000 mètres cubes de sable seront prélevés au large de Demna, à Metline, situé à environ 12 miles du chantier",
+    "d’une capacité de 10 000 mètres cubes, qui effectuera jusqu’à 4 rotations par jour",
+    "avec une finalisation prévue fin juin 2028",
+    "septembre 2025, est fixée à 34 mois"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -353,9 +406,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kapitalis",
+   "url": "https://kapitalis.com/",
+   "kind": "Context",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-5",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-4",
    "date": "2026-12-23",

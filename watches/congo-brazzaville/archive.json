@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "congo-brazzaville",
  "records": [
   {
@@ -978,6 +978,53 @@
     "redevance de 5% du prix du mètre cube de sable pratiqué sur le marché"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "COG-021",
+   "title": "Journal officiel de la République du Congo N° 21-2018",
+   "titleEn": "Official Journal of Congo No. 21-2018: river sand quarry authorised at Djoumouna, Pool",
+   "publisher": "Secrétariat général du Gouvernement, République du Congo",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2018-05-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24 mai 2018",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Congo"
+   ],
+   "basins": [
+    "congo"
+   ],
+   "counties": [
+    "Pool"
+   ],
+   "location": "Djoumouna, Goma Tsé-Tsé, Pool",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand quarry",
+    "quarry licensing",
+    "royalties"
+   ],
+   "summary": "An order printed in the Official Journal of the Republic of the Congo of 24 May 2018 authorises the company Sithas Marcellin to run an industrial quarry of river sand at Djoumouna, in the sub-prefecture of Goma Tsé-Tsé, Pool department, for a renewable period of five years. The site covers less than 1 square kilometre. The company must report its output to the directorate general of mines every quarter and pay the state a royalty of 5% of the market price of a cubic metre of sand, as well as an annual surface fee. An environmental and social impact study must be submitted before commercial production, within 12 months. The permission is precarious and revocable, and may be withdrawn if work has not started after nine months.",
+   "hasLocalSummary": false,
+   "limitations": "The order calls the material river sand (“sable fluviatile”) but does not name the river. English headline and summary are machine-assisted translations.",
+   "url": "https://sgg.cg/JO/2018/congo-jo-2018-21.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "jeudi 24 mai 2018",
+    "inférieure à 1 km2",
+    "redevance de 5% du prix du mètre cube de sable pratiqué sur le marché",
+    "douze (12) mois"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1040,9 +1087,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Secrétariat général du Gouvernement, République du Congo",
+   "url": "https://sgg.cg/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-9",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-8",
    "date": "2026-12-22",

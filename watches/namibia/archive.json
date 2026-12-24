@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-23",
  "watch": "namibia",
  "records": [
   {
@@ -2769,6 +2769,58 @@
     "The Regulations are amended by the substitution for regulation 113"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "NAM-061",
+   "title": "Environmental management plan compliance report for river sand mining on Farm Osona No. 65",
+   "titleEn": "Environmental management plan compliance report for river sand mining on Farm Osona No. 65",
+   "publisher": "LM Environmental Consulting, for Namibia Construction (Pty) Ltd (Environmental Information Service Namibia)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2023-03-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 March 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Namibia"
+   ],
+   "basins": [
+    "na-other"
+   ],
+   "counties": [
+    "Otjozondjupa"
+   ],
+   "location": "Farm Osona No. 65, south-west of Okahandja, Otjozondjupa Region",
+   "rivers": [
+    "Swakop River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "environmental clearance",
+    "clearance renewal",
+    "riverbed sand mining",
+    "sand replenishment",
+    "construction supply"
+   ],
+   "summary": "The report supports renewal of the environmental clearance held by Namibia Construction for mining sand from the bed of the upper Swakop River on Farm Osona No. 65. It says the company mined about 100,000 m3 of river sand between 2014 and 2020, after an earlier period from 2011 to 2014, and that river flow refilled the mined-out areas. The original plan was for a further 320,000 m3 or so from about 180,000 m2. Sand is screened into sand and two stone sizes, with the stone and sand trucked to Okahandja and Windhoek. The previous clearance was granted on 5 June 2020 and ran to 5 June 2023.",
+   "hasLocalSummary": false,
+   "limitations": "Prepared by a consultant for the mining company; the outcome of the 2023 renewal application is not in the document.",
+   "url": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/1114_EMP_Sand%20mining%20Swakop%20River_Farm%20Osona%20No%2065.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "During the period 2014-2020, NC mined approximately 100,000 m3 of sand from the Swakop River",
+    "For the period between 2011 and 2014, Namibia Construction mined sand from an area in the upper reaches of the Swakop River",
+    "320,000 m3 of sand from this location and covering an area of about 180,000 square metres",
+    "granted by the Office of the Environmental Commissioner on 05 June 2020 and expires on 05 June 2023"
+   ],
+   "siteType": "riverbed"
   }
  ],
  "sources": [
@@ -2901,9 +2953,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "LM Environmental Consulting, for Namibia Construction (Pty) Ltd (Environmental Information Service Namibia)",
+   "url": "https://the-eis.com/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-8",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-12-7",
    "date": "2026-12-12",
