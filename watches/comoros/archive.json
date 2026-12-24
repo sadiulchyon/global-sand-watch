@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "comoros",
  "records": [
   {
@@ -982,6 +982,51 @@
    "collectedAt": "2026-12-22",
    "figureQuotes": [],
    "siteType": "Beach"
+  },
+  {
+   "id": "COM-022",
+   "title": "Cadre de gestion environnementale et sociale",
+   "titleEn": "Many women in the Comoros take and sell sea sand and pebbles for lack of other work, plan says",
+   "publisher": "Government of the Union of the Comoros (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-07-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2014-07-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Comoros"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [],
+   "location": "Comoros coast",
+   "rivers": [
+    "Coast of the Comoros"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "women miners",
+    "coastal erosion",
+    "livelihoods",
+    "pebbles",
+    "fisheries project"
+   ],
+   "summary": "The environmental framework for a fisheries project in the Comoros says a fairly large number of women take part in digging and selling marine sand and pebbles because they have few other ways to earn. The same is said of young street sellers, children and disabled people. The project was expected to support other sources of income and so reduce sand digging along the coast. The report also says coastal erosion, driven by waves and currents, is made worse by the removal of sand, pebbles, gravel and coral, by badly planned building on the shore and by the loss of plant cover.",
+   "hasLocalSummary": false,
+   "limitations": "A national document that names no single beach and gives no amounts. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/800541468202764357/txt/E46250V20FRENC0Box385306B00PUBLIC0.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "coast"
   }
  ],
  "sources": [
@@ -1064,9 +1109,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of the Union of the Comoros (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-7",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-6",
    "date": "2026-12-22",

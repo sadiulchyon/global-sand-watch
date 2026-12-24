@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "watch": "bolivia",
  "records": [
   {
@@ -1608,6 +1608,58 @@
     "Necesitamos que se perforen seis pozos profundos para regar"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BOL-033",
+   "title": "Instalan una procesadora de áridos clandestina en 2 ríos en Méndez",
+   "titleEn": "Suspected clandestine aggregate plant set up between two rivers in San Lorenzo, Tarija",
+   "publisher": "El Nacional (Tarija), republished by Equipo Nizkor",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2014-08-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 01ago14",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "Tarija"
+   ],
+   "location": "San Lorenzo, Méndez province, Tarija",
+   "rivers": [
+    "Grande",
+    "Calama"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "Unpermitted extraction",
+    "Local government",
+    "Community protest",
+    "Permits"
+   ],
+   "summary": "Residents of San Lorenzo, in Tarija department, reported an aggregate processing plant that seemed to have been set up without permission between the Grande and Calama rivers. Gravel, sand and stone were piled at the site beside two large screens, and residents said heavy machinery and large dump trucks were at work. They met urgently and demanded a public report from the authorities. The municipality, which is responsible for controlling the rivers, said it had granted no concession and would ask its environmental unit for information. Reporters saw trucks loading aggregates in the middle of the river about 500 metres from the plant.",
+   "hasLocalSummary": false,
+   "limitations": "The article is read in a republished copy. A later article on the same plant (9 August 2014, no environmental licence) is held separately. English headline and summary are machine-assisted translations.",
+   "url": "https://derechos.org/nizkor/bolivia/doc/tarija1051.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Instalan una procesadora de áridos clandestina en 2 ríos en Méndez",
+    "a unos 500 metros, ya en medio del río pudimos observar volquetas cargando áridos",
+    "dos cernidoras de gran tamaño"
+   ],
+   "siteType": "River bed"
   }
  ],
  "sources": [
@@ -1800,9 +1852,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Nacional (Tarija), republished by Equipo Nizkor",
+   "url": "https://derechos.org/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-8",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-7",
    "date": "2026-12-18",

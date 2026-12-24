@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-24",
  "watch": "burundi",
  "records": [
   {
@@ -2195,6 +2195,52 @@
     "Un peu plus haut, sur la route RN3"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BDI-046",
+   "title": "Etude d'une méthodologie d'évaluation de l'impact du Projet des Travaux Publics et de Création d'Emplois sur l'environnement",
+   "titleEn": "Sand and gravel dug daily from Muha River worsens erosion threatening bridges in Bujumbura",
+   "publisher": "Government of Burundi (hosted by the World Bank)",
+   "authors": "HYDROPLAN Ingenieur-Gesellschaft mbH",
+   "category": "Project",
+   "date": "2000-05-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2000-05-31",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Burundi"
+   ],
+   "basins": [
+    "bi-rivers"
+   ],
+   "counties": [],
+   "location": "Muha River, Bujumbura",
+   "rivers": [
+    "Muha River",
+    "Mpimba River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "bridge damage",
+    "riverbank erosion",
+    "livelihoods",
+    "Lake Tanganyika",
+    "urban rivers"
+   ],
+   "summary": "The environmental study of a public works programme in Burundi describes how stones, gravel and sand are dug every day by hand in the bed and on the banks of the Muha River in Bujumbura. Tipper trucks collect the material for building sites in the city, and the work brings income to people living beside the river. The study says it also causes and worsens erosion and pollutes the rivers and Lake Tanganyika. It blames digging for the collapse of the ISCAM bridge and says another bridge was close to falling. On national road RN7, gravel extraction had worn away the right bank near the Muha bridge.",
+   "hasLocalSummary": false,
+   "limitations": "The scanned text has lost many accented letters; no volumes are given. The file itself gives no full date; the day is the document date on the World Bank's record page. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/254431468743637453/txt/multi-page.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2297,9 +2343,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Burundi (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-8",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-7",
    "date": "2026-12-13",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "liberia",
  "records": [
   {
@@ -1803,6 +1803,51 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "LBR-040",
+   "title": "Liberia - West Africa Regional Fisheries Program - Africa Catalytic Growth Fund (ACGF) : environmental assessment : Environmental and social impact assessment",
+   "titleEn": "Communities around Lake Piso depend on it for sand mining as well as fishing, assessment says",
+   "publisher": "Ministry of Agriculture, Bureau of National Fisheries, Liberia (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2016-09-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2016-09-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [],
+   "location": "Lake Piso, Robertsport",
+   "rivers": [
+    "Lake Piso"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand mining",
+    "fishing",
+    "livelihoods",
+    "protected area"
+   ],
+   "summary": "The environmental assessment for a fish landing site at Robertsport, Liberia, says 38 communities with about 7,000 people in total depend on Lake Piso, a coastal lagoon of great value to wildlife. They use it for transport, for commercial and household fishing, and for mining sand for construction. The assessment calls these long-established uses and says the landing site works will not interfere with them. A local co-management association looks after fishing in the lake, but no similar arrangement for sand is described.",
+   "hasLocalSummary": false,
+   "limitations": "One passage in a study of a landing site; it does not say how much sand is taken or where. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/608541473165877368/txt/SFG2424-EA-P159912-Box396305B-PUBLIC-Disclosed-9-1-2016.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "some 38 communities, totaling about 7000 people"
+   ],
+   "siteType": "lagoon"
   }
  ],
  "sources": [
@@ -1975,9 +2020,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Agriculture, Bureau of National Fisheries, Liberia (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-12",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-11",
    "date": "2026-12-23",
