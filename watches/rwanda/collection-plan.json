@@ -1,179 +1,74 @@
 {
-  "watch": "rwanda",
-  "name": "Rwanda",
-  "status": "Seed collections of 19 November 2026: 99 records (rivers, wetlands, lakeshores and land sand pits); daily collector configured in watches/rwanda/collector.json.",
-  "recordSchema": "docs/record-schema.md (global-v1)",
-  "idPrefix": "RSW",
-  "interfaceLanguage": "English",
-  "sourceLanguages": [
-    "English",
-    "Kinyarwanda",
-    "French"
-  ],
-  "scope": "Construction-sand extraction and mining in Rwanda from rivers, wetlands and lakeshores and from land and hillside sand pits, with its licensing, cooperatives, enforcement, accidents and deaths in sand pits, livelihoods, prices and supply, construction demand and effects on riverbanks, wetlands, water quality and sedimentation. Each record states whether the site is a river, wetland, lakeshore or land pit. Exclude 3T/gold mineral mining unless the record concerns construction sand, stone quarries without sand, and Lake Kivu methane.",
-  "basins": [
-    {
-      "id": "rw-nile",
-      "districts": [
-        "Kigali (Gasabo, Kicukiro, Nyarugenge)",
-        "Kamonyi",
-        "Muhanga",
-        "Ruhango",
-        "Nyanza",
-        "Huye",
-        "Gisagara",
-        "Bugesera",
-        "Rwamagana",
-        "Kayonza",
-        "Kirehe",
-        "Ngoma",
-        "Nyagatare",
-        "Gatsibo",
-        "Musanze",
-        "Gakenke",
-        "Burera",
-        "Gicumbi"
-      ],
-      "rivers": [
-        "Nyabarongo",
-        "Akanyaru",
-        "Akagera",
-        "Mukungwa",
-        "Base",
-        "Muvumba",
-        "Mwogo",
-        "Mbirurume",
-        "Nyabugogo"
-      ]
-    },
-    {
-      "id": "rw-congo",
-      "districts": [
-        "Rubavu",
-        "Rutsiro",
-        "Karongi",
-        "Nyamasheke",
-        "Rusizi",
-        "Nyabihu"
-      ],
-      "rivers": [
-        "Sebeya",
-        "Rusizi",
-        "Koko",
-        "Kiwi",
-        "Lake Kivu shore"
-      ]
-    }
-  ],
-  "basinAssignment": "Assign a record by its named river; Lake Kivu and its tributaries go to the Congo basin. If only a district is named, use the basin holding most of that district and record the assumption in limitations.",
-  "searchTerms": {
-    "English": [
-      "sand mining",
-      "sand extraction",
-      "illegal sand mining",
-      "sand miners cooperative",
-      "sand mining licence",
-      "sand dredging",
-      "riverbank buffer",
-      "wetland sand"
-    ],
-    "Kinyarwanda": [
-      "umucanga",
-      "gucukura umucanga",
-      "abacukura umucanga",
-      "ubucukuzi bw'umucanga",
-      "ubucukuzi butemewe"
-    ],
-    "French": [
-      "extraction de sable",
-      "exploitation du sable",
-      "carrière de sable"
-    ]
+ "watch": "rwanda",
+ "name": "Rwanda",
+ "status": "Seed collection: 107 records gathered by AI research agents and checked against each source page. Not yet on the daily collector's schedule.",
+ "recordSchema": "docs/record-schema.md (global-v1)",
+ "idPrefix": "RSW",
+ "interfaceLanguage": "English",
+ "sourceLanguages": [
+  "English",
+  "Kinyarwanda",
+  "French"
+ ],
+ "scope": "Extraction of sand and gravel for construction, fill or land reclamation from river beds, banks and floodplains, lakes, estuaries, beaches, dunes and the seabed, with its governance (laws, licences, bans, court orders, enforcement), illegal mining and violence, deaths and livelihoods, prices and trade, and damage to rivers, groundwater, farmland, bridges and coasts. Excludes heavy-mineral sands, silica and frac sand, gold and gem mining, hard-rock quarries with no river link, and navigation dredging whose sand is not sold or used.",
+ "basins": [
+  {
+   "id": "rw-nile",
+   "name": "Nile headwaters (Rwanda)"
   },
-  "queryTemplates": [
-    "\"sand mining\" {district} Rwanda {year}",
-    "\"{river}\" sand mining",
-    "\"umucanga\" {district}",
-    "site:{domain} sand mining"
+  {
+   "id": "rw-congo",
+   "name": "Congo headwaters (Rwanda)"
+  },
+  {
+   "id": "rw-national",
+   "name": "Rwanda (national scope)"
+  }
+ ],
+ "basinAssignment": "Assign rw-congo to Lake Kivu, the Rusizi and their tributaries (Sebeya, Koko, Kiwi; Rubavu, Rutsiro, Karongi, Nyamasheke, Rusizi districts); assign rw-nile to the Nyabarongo, Akanyaru, Akagera, Mukungwa, Base, Muvumba and other rivers draining east (Kigali, Southern, Eastern and most of Northern Province); rw-national only for Rwanda-wide material. For districts on the Congo–Nile divide (e.g. Nyabihu, Ngororero, Nyamagabe, Nyaruguru), choose by the named river and state the assumption in limitations. For land or hillside sand pits, assign the basin of the district and say in limitations that the site is not a river or wetland.",
+ "searchTerms": {
+  "English": [
+   "sand mining Rwanda",
+   "sand miners cooperative"
   ],
-  "sources": [
-    {
-      "name": "The New Times",
-      "domain": "newtimes.co.rw",
-      "kind": "News",
-      "language": "English"
-    },
-    {
-      "name": "KT Press",
-      "domain": "ktpress.rw",
-      "kind": "News",
-      "language": "English"
-    },
-    {
-      "name": "Kigali Today",
-      "domain": "kigalitoday.com",
-      "kind": "News",
-      "language": "Kinyarwanda / English"
-    },
-    {
-      "name": "IGIHE",
-      "domain": "igihe.com",
-      "kind": "News",
-      "language": "Kinyarwanda / English / French"
-    },
-    {
-      "name": "Taarifa",
-      "domain": "taarifa.rw",
-      "kind": "News",
-      "language": "English"
-    },
-    {
-      "name": "Rwanda Broadcasting Agency",
-      "domain": "rba.co.rw",
-      "kind": "News (public broadcaster)",
-      "language": "Kinyarwanda / English"
-    },
-    {
-      "name": "Rwanda Mines, Petroleum and Gas Board",
-      "domain": "rmb.gov.rw",
-      "kind": "Official",
-      "language": "English"
-    },
-    {
-      "name": "Rwanda Environment Management Authority",
-      "domain": "rema.gov.rw",
-      "kind": "Official",
-      "language": "English"
-    },
-    {
-      "name": "Rwanda Water Resources Board",
-      "domain": "rwb.rw",
-      "kind": "Official",
-      "language": "English"
-    },
-    {
-      "name": "Official Gazette / Ministry of Justice",
-      "domain": "minijust.gov.rw",
-      "kind": "Official (legislation)",
-      "language": "Kinyarwanda / English / French"
-    },
-    {
-      "name": "Research (Google Scholar, University of Rwanda repository, African Journals Online)",
-      "domain": "",
-      "kind": "Research",
-      "language": "English"
-    }
+  "Kinyarwanda": [
+   "ubucukuzi bw'umucanga",
+   "gucukura umucanga"
   ],
-  "editorialNotes": [
-    "Follow the Bangladesh Sand Watch editorial policy: read the original body, quote date and figures verbatim, attribute allegations, keep district/sector/cell and named river or wetland.",
-    "Kinyarwanda headlines and summaries require native-language review before acceptance; keep the original title.",
-    "Licences and bans are often reported as announcements; record who announced what and when, without inferring enforcement.",
-    "Distinguish tonnes, cubic metres, truckloads and RWF amounts with their time basis."
-  ],
-  "firstMilestones": [
-    "Historical backfill of The New Times, KT Press and Kigali Today 2015–2026 for the Nyabarongo, Akanyaru and Sebeya.",
-    "Official baseline: RMB licensing notices, REMA and RWB riparian buffer guidance.",
-    "Daily collector with Kinyarwanda search terms, writing global-v1 records to watches/rwanda/archive.json in this repository."
-  ],
-  "hostedBy": "Global Sand Watch"
+  "French": [
+   "extraction de sable Rwanda"
+  ]
+ },
+ "sources": [
+  {
+   "name": "The New Times",
+   "kind": "News"
+  },
+  {
+   "name": "IGIHE",
+   "kind": "News"
+  },
+  {
+   "name": "KT Press",
+   "kind": "News"
+  },
+  {
+   "name": "Rwanda Mines, Petroleum and Gas Board",
+   "kind": "News"
+  },
+  {
+   "name": "REMA",
+   "kind": "News"
+  }
+ ],
+ "editorialNotes": [
+  "Read the original body, quote the date and every figure verbatim, attribute allegations, and keep the named river and administrative area.",
+  "Non-English headlines and summaries need native-language review before acceptance; the original title is kept.",
+  "Do not name private individuals accused of crimes unless the source is a court record or reports a conviction."
+ ],
+ "firstMilestones": [
+  "Wider coverage of local-language outlets and official documents.",
+  "Add this country to the daily collector once its API keys are set."
+ ],
+ "hostedBy": "Global Sand Watch"
 }

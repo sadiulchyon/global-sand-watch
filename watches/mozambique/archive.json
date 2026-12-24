@@ -2029,6 +2029,55 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "MOZ-044",
+   "title": "Mozambique - Greater Maputo Water Supply Expansion Project : environmental assessment (Vol. 4 of 12) : Environmental and social impact assessment",
+   "titleEn": "Licensed operators dig heavily for coarse sand in the Incomati River bed near Moamba, study says",
+   "publisher": "Water supply project, Republic of Mozambique (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2013-03-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2013-03-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Mozambique"
+   ],
+   "basins": [
+    "mz-other"
+   ],
+   "counties": [
+    "Maputo Province"
+   ],
+   "location": "Incomati River, north-west of Moamba",
+   "rivers": [
+    "Incomati River",
+    "Matola River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "concessions",
+    "water supply",
+    "bird habitat"
+   ],
+   "summary": "The impact study for the Greater Maputo water supply scheme describes sand digging along the planned pipeline route. Coarse sand for building is heavily excavated from the bed of the Incomati River at several points north-west of Moamba, under commercial licences. Other sand pits lie by the road from Matola-Gare to Moamba. The first two stand beside the Matola River and did not seem to be working, and three near Moamba were also out of use. Their sand went mainly to roads and landfill. The study counts sand extraction among the human pressures that may explain why the Incomati and Matola rivers hold fewer species than the Sabie.",
+   "hasLocalSummary": false,
+   "limitations": "No volumes or operators are named. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=17463064) gives the document date as \"2013-03-01T05:00:00Z\", and the first of the month may stand for the month only.",
+   "url": "https://documents1.worldbank.org/curated/en/937571468112452412/txt/E4157v40Mozamb0120201300Box374361B0.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "The first two sand mining areas are very close to Matola River",
+    "The remaining three sand mining areas are located near Moamba"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2181,9 +2230,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Water supply project, Republic of Mozambique (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-12",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-11",
    "date": "2026-12-24",

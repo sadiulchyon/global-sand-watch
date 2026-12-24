@@ -2083,6 +2083,55 @@
     "environ cinq kilomètres au Nord de Korbongou"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TGO-044",
+   "title": "Western Africa - West Africa Coastal Areas Resilience Investment Project : Environmental Assessment (Vol. 3 of 2) : Environmental and Social Impact Assessment for the Cross-Border Coastal Segment Protection Project Between Agbodrafo in Togo and Grand Popo in Benin",
+   "titleEn": "Coast protection from Agbodrafo to Grand-Popo to take more than 7 million m3 of sand from the seabed",
+   "publisher": "West Africa Coastal Areas Resilience Investment Project (WACA ResIP), Togo and Benin (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-01-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2022-01-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Togo"
+   ],
+   "basins": [
+    "tg-coast"
+   ],
+   "counties": [
+    "Maritime"
+   ],
+   "location": "Aného, Lacs prefecture",
+   "rivers": [
+    "Gulf of Guinea",
+    "Mono River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "seabed dredging",
+    "beach nourishment",
+    "coastal erosion",
+    "groynes"
+   ],
+   "summary": "The impact study for the joint Togo-Benin coast protection works between Agbodrafo and Grand-Popo sets out how much sand the project needs: 7,576,000 m3. The largest share, 6,400,000 m3, is for one mass sand deposit on the Benin side, and the rest goes between groynes, into lagoon arms and onto a sand ridge above the beach at Aného. Sand from land was compared with sand from the sea. The study prefers the seabed, because land sand is fine-grained, hard to haul and limited in supply. It says the contractor must carry out more surveys before work starts to confirm the quality and amount of the sand at the borrow sites offshore.",
+   "hasLocalSummary": false,
+   "limitations": "The dredging was planned; amounts are design figures for both countries together. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=33763386) gives the document date as \"2022-01-01T05:00:00Z\", and the first of the month may stand for the month only. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099225003212223988/txt/P1623370bab33f08d096620c85a10b407eb.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "7 576 000 m3",
+    "Dragage/rechargement massif Benin 6 400 000 m3"
+   ],
+   "siteType": "sea"
   }
  ],
  "sources": [
@@ -2325,9 +2374,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "West Africa Coastal Areas Resilience Investment Project (WACA ResIP), Togo and Benin (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-15",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-14",
    "date": "2026-12-24",

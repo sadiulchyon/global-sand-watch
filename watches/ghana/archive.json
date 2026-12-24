@@ -7883,6 +7883,99 @@
     "Between June 15 and June 19 alone, we lost a total of 90 operational hours"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GHA-175",
+   "title": "Ghana - Commercial Agriculture Project : resettlement policy framework",
+   "titleEn": "Sand digging along the Volta from Natriku to Volivo harms land and draws men from farming, plan says",
+   "publisher": "Ministry of Food and Agriculture, Ghana (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2011-12-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2011-12-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ghana"
+   ],
+   "basins": [
+    "volta"
+   ],
+   "counties": [
+    "Greater Accra"
+   ],
+   "location": "Volta River between Natriku and Volivo, Osudoku",
+   "rivers": [
+    "Volta River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "farmland",
+    "livelihoods",
+    "land tenure"
+   ],
+   "summary": "A resettlement framework for Ghana's commercial agriculture project reports concerns from the Osudoku area, near the lower Volta. It says sand winning along the river between Natriku and Volivo does great environmental damage to the communities and the natural vegetation. Men are also drawn away from farming to dig sand. The authors add that land security in these areas appears to contribute to the practice. The same section lists other pressures on farmland there, among them the spread of housing from Accra and Tema and the growing number of cattle, which break irrigation canals to reach water.",
+   "hasLocalSummary": false,
+   "limitations": "The same passage is repeated in the project's updated framework of 2018. No volumes are given. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=15762812) gives the document date as \"2011-12-01T05:00:00Z\", and the first of the month may stand for the month only.",
+   "url": "https://documents1.worldbank.org/curated/en/846991468030532998/txt/RP12470RP0P1140y0Framework0P1142640.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "GHA-176",
+   "title": "Africa Region - West African Gas Pipeline Project : environmental impact assessment (Vol. 6 of 8) : Ghana",
+   "titleEn": "Gas pipeline study records illegal sand and shingle digging on beaches at Tema and Aboadze",
+   "publisher": "West African Gas Pipeline Project (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2004-06-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2004-06-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ghana"
+   ],
+   "basins": [
+    "gh-coast"
+   ],
+   "counties": [
+    "Greater Accra"
+   ],
+   "location": "Kpone, near Tema",
+   "rivers": [
+    "Gulf of Guinea"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "beach sand mining",
+    "illegal mining",
+    "pipeline",
+    "shingle gathering"
+   ],
+   "summary": "The Ghana volume of the West African Gas Pipeline impact study describes how people use the two beaches where the pipeline would come ashore. Near Tema, local communities take sand and shingle from the upper part of the beach, which the study says is illegal. At Aboadze, beside the Takoradi power plant, sand winning and shingle gathering are the main activities on the beach. The study says that nationwide the banned practice continues on a small scale to supply makers of concrete blocks. It warns that digging at the Tema landing may no longer be possible once the pipe is laid, because it could expose the pipeline.",
+   "hasLocalSummary": false,
+   "limitations": "The Togo volume of the same study is already held as a separate record for Gbetsogbe; this one covers Ghana only. The text file is a final draft. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=5022011) gives the document date as \"2004-06-01T04:00:00Z\", and the first of the month may stand for the month only.",
+   "url": "https://documents1.worldbank.org/curated/en/505961468740181247/txt/E9810V60Ghana01Assessment0June02004.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "The major activities at the beach adjacent to the thermal plant are sand winning"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -8275,9 +8368,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Food and Agriculture, Ghana (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "West African Gas Pipeline Project (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-20",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-19",
    "date": "2026-12-24",

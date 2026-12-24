@@ -1848,6 +1848,100 @@
     "some 38 communities, totaling about 7000 people"
    ],
    "siteType": "lagoon"
+  },
+  {
+   "id": "LBR-041",
+   "title": "Afrique – Projet régional des pêches en Afrique de l’Ouest : étude environnementale et sociale",
+   "titleEn": "Intense sea sand digging threatens to erode King Gray fishing beach near Monrovia, study says",
+   "publisher": "West Africa Regional Fisheries Project (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2009-06-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2009-06-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [
+    "Montserrado"
+   ],
+   "location": "King Gray beach, near Monrovia",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "fishing",
+    "landing site"
+   ],
+   "summary": "An environmental study for the West Africa regional fisheries project visited fish landing sites in several countries, among them King Gray in Liberia. It found intense digging of sea sand there and calls it a threat that could bring coastal erosion. The beach serves 74 canoes and 200 women who process fish. The site has no mangroves or fish spawning grounds, so the study rates its natural value as ordinary. Later it warns that project building works could lead to excessive taking of sea sand along beaches, which would worsen the shore erosion already visible at sites such as King Gray and harm the surrounding environment.",
+   "hasLocalSummary": false,
+   "limitations": "The text file has lost its accented letters. The study covers several countries; only the King Gray passages are used here, and no volumes are given. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=10770754) gives the document date as \"2009-06-01T04:00:00Z\", and the first of the month may stand for the month only. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/892051468003037842/txt/E21970FR0West0Africa0regional0.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "74 pirogues et 200 femmes transformatrices de poisson"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "LBR-042",
+   "title": "Environmental and Social Impact Assessment Liberia Urban Resilience Project (P169718)",
+   "titleEn": "River sand mining seen along Stockton Creek between two Bushrod Island bridges weakens banks, study says",
+   "publisher": "Ministry of Public Works, Liberia (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-05-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2026-05-18",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Liberia"
+   ],
+   "basins": [
+    "lr-coast"
+   ],
+   "counties": [
+    "Montserrado"
+   ],
+   "location": "Stockton Creek between Jamaica Road Bridge and Caldwell Bridge, Bushrod Island, Monrovia",
+   "rivers": [
+    "Stockton Creek",
+    "St. Paul River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "bank instability",
+    "fish habitat",
+    "livelihoods",
+    "flood project"
+   ],
+   "summary": "An environmental study for drainage and flood works on northern Bushrod Island in Monrovia recorded active river sand mining along Stockton Creek, from Jamaica Road Bridge to Caldwell Bridge. It lists sand mining and small-scale fishing as the main ways people there live from the water. The study says the digging changes the creek bed, makes the water cloudier and disturbs places where fish and crustaceans spawn. It also links the digging to unstable banks and damaged habitat. At a meeting in Crab Hole, a community on the St. Paul River, residents named sand mining as a major problem. The works belong to the Liberia Urban Resilience Project.",
+   "hasLocalSummary": false,
+   "limitations": "The study gives no volumes or number of miners; effects on fish are the authors' assessment. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=40103699) gives the document date as \"2026-05-18T04:00:00Z\".",
+   "url": "https://documents1.worldbank.org/curated/en/099051826175529178/txt/P169718-2e7cec88-c2b7-42b0-9484-deeaf5b6ef95.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2030,9 +2124,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "West Africa Regional Fisheries Project (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Public Works, Liberia (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-13",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-12",
    "date": "2026-12-24",

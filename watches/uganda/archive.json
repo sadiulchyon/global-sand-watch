@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "uganda",
  "records": [
   {
@@ -3796,6 +3796,98 @@
     "In April this year, NEMA halted all illegal sand mining activities in Lwera"
    ],
    "siteType": "wetland"
+  },
+  {
+   "id": "UGA-090",
+   "title": "Environmental and Social Impact Assessment Uganda: Roads and Bridges in the Refugee Hosting Districts Project (P171339)",
+   "titleEn": "Local people dig and truck sand from the Kochi River near Koboko, road study says",
+   "publisher": "Uganda National Roads Authority (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-02-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2020-02-20",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Koboko"
+   ],
+   "location": "Kochi Bridge, Midia parish, Koboko District",
+   "rivers": [
+    "Kochi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "local supply",
+    "road construction",
+    "borrow site"
+   ],
+   "summary": "The impact study for upgrading the road from Koboko through Yumbe to Moyo in north-west Uganda looked for sand sites along the route. At the upper Kochi bridge near Juba village it found local people digging sand to supply building in the area, with an access road in place. Deposits were reported to be large and to stretch along the river. A second spot near the Kochi bridge was already a sand mine, where local transporters used an existing track to carry sand out. The national roads authority's Arua station recommended it because the track does not flood. The road would be 105 km long.",
+   "hasLocalSummary": false,
+   "limitations": "The study gives no volumes, and says little about effects of the digging on the river. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=31800677) gives the document date as \"2020-02-20T05:00:00Z\".",
+   "url": "https://documents1.worldbank.org/curated/en/434711582226174477/txt/Environmental-and-Social-Impact-Assessment-Uganda-Roads-and-Bridges-in-the-Refugee-Hosting-Districts-Project-P171339.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "105-KM KOBOKO"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "UGA-091",
+   "title": "Uganda - Integrated Water Management and Development Project : Environmental Assessment (Vol. 4 of 4) : Environmental and Social Impact Assessment for Karuma - Gulu Water Supply Project",
+   "titleEn": "Young and middle-aged men live off sand mining on the Oyitino River that will supply Gulu with water",
+   "publisher": "National Water and Sewerage Corporation, Uganda (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-06-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2020-06-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Uganda"
+   ],
+   "basins": [
+    "ug-rivers"
+   ],
+   "counties": [
+    "Gulu"
+   ],
+   "location": "Oyitino River, Gulu",
+   "rivers": [
+    "Oyitino River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "livelihoods",
+    "water supply",
+    "water source"
+   ],
+   "summary": "The impact study for the Karuma to Gulu water project in northern Uganda says sand is mined in Gulu municipality, especially upstream of the planned additional water source on the Oyitino River. The work gives a living to some young and middle-aged men. The Oyitino is the main source of raw water for the town, and its small reservoir has dried up in some dry spells. The project would bring water from the Nile at Karuma to make up the shortfall. The study does not say in this passage how much sand is taken or whether the digging harms the river or the reservoir.",
+   "hasLocalSummary": false,
+   "limitations": "Sand mining is described in one short passage; no volumes are given. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=32350072) gives the document date as \"2020-06-01T04:00:00Z\", and the first of the month may stand for the month only.",
+   "url": "https://documents1.worldbank.org/curated/en/929471598418857476/txt/Environmental-and-Social-Impact-Assessment-for-Karuma-Gulu-Water-Supply-Project.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -4088,9 +4180,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Uganda National Roads Authority (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "National Water and Sewerage Corporation, Uganda (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-18",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-17",
    "date": "2026-12-23",

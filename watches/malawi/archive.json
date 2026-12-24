@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-24",
  "watch": "malawi",
  "records": [
   {
@@ -1668,6 +1668,151 @@
    "collectedAt": "2026-12-08",
    "figureQuotes": [],
    "siteType": "lake"
+  },
+  {
+   "id": "MWI-036",
+   "title": "Malawi - First Phase of the Shire River Basin Management Program Project : environmental assessment (Vol. 1 of 5) : Final environmental and social impact assessment",
+   "titleEn": "Commercial sand mining is common at Lake Malombe, Liwonde Barrage study says",
+   "publisher": "Ministry of Water Development and Irrigation, Malawi (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2013-12-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 1, December 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malawi"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [
+    "Mangochi"
+   ],
+   "location": "Lake Malombe, Mangochi District",
+   "rivers": [
+    "Lake Malombe",
+    "Naliswe River",
+    "Shire River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "lake sand mining",
+    "barrage works",
+    "borrow site",
+    "fishing"
+   ],
+   "summary": "The environmental study for upgrading the Liwonde Barrage on the Shire River in Malawi says commercial sand mining, along with fishing, is common practice at Lake Malombe, which lies upstream. It gives no amounts. For the barrage works themselves, it names the Naliswe River, 6-8 km west of Liwonde on the way to Balaka, as a possible source of river sand. Other building material would come from the existing Naliswe stone quarry and from pits at Molipa and Chabwera, the study says. The lake is described as rich in nutrients, with farmers planting maize on its shores when floods go down.",
+   "hasLocalSummary": false,
+   "limitations": "Sand mining at the lake is stated in one sentence, with no operators or amounts; the river site was a proposal.",
+   "url": "https://documents1.worldbank.org/curated/en/615071468048891605/txt/E29190V10REVIS00Box385306B00PUBLIC0.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Naliswe River, 6-8 km west of Liwonde"
+   ],
+   "siteType": "lake shore"
+  },
+  {
+   "id": "MWI-037",
+   "title": "Malawi - Lilongwe Water and Sanitation Project : Environmental Assessment : Environmental and Social Impact Assessment for the Preparation of an Environmental and Social Management Plan for Priority Sewerage Rehabilitation",
+   "titleEn": "Residents of Kauma mine sand from the Lilongwe River as city rivers suffer bank erosion",
+   "publisher": "Lilongwe City Council / Lilongwe Water and Sanitation Project (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-12-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2020-12-04",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malawi"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [
+    "Lilongwe"
+   ],
+   "location": "Kauma, Lilongwe",
+   "rivers": [
+    "Lilongwe River",
+    "Lingadzi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "bank erosion",
+    "water quality",
+    "weak enforcement",
+    "livelihoods"
+   ],
+   "summary": "The impact study for sewer works at Kauma in Lilongwe says men there and in nearby areas earn cash by mining sand from the Lilongwe River and supplying it to builders. Fast growth of the city has raised demand for river sand. The study says rivers in and around Lilongwe face heavy sand mining, which has worn down river beds, eroded banks, eaten into river buffer strips and made the water dirtier. It finds it most worrying that mining goes on with little supervision by law enforcers, so that in some cases river channels have been destroyed. It tells the works contractor to buy sand only from licensed operators.",
+   "hasLocalSummary": false,
+   "limitations": "No volumes or number of miners are given. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=32786615) gives the document date as \"2020-12-04T05:00:00Z\".",
+   "url": "https://documents1.worldbank.org/curated/en/742921611904590464/txt/Environmental-and-Social-Impact-Assessment-for-the-Preparation-of-an-Environmental-and-Social-Management-Plan-for-Priority-Sewerage-Rehabilitation.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "river"
+  },
+  {
+   "id": "MWI-038",
+   "title": "Environmental and Social Impact Assessment Regional Climate Resilience Program for Eastern and Southern Africa 2 Project (RCRP2) (P181308)",
+   "titleEn": "Bridge project in Mangochi names three rivers as likely sources of sand",
+   "publisher": "Government of Malawi, Regional Climate Resilience Program (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-08-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2026-08-25",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malawi"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [
+    "Mangochi"
+   ],
+   "location": "Lungwena, Mangochi District",
+   "rivers": [
+    "Lungwena River",
+    "Nkuli River",
+    "Unga River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "bridge construction",
+    "construction supply",
+    "permits"
+   ],
+   "summary": "The impact study for replacing bridges in Mangochi District, Malawi, names the Lungwena, Nkuli and Unga rivers as the likely places to mine sand and draw water for the works. They lie 2 to 5 km from the bridge sites. The contractor would choose the exact points later and must first prepare a plan for riverbank extraction and get approval from the district council and the mines department. The study asks for care to avoid taking too much, and for control of silt and erosion where sand is dug. Mined areas would have to be restored after use.",
+   "hasLocalSummary": false,
+   "limitations": "This is planned extraction: the study gives no sand volume and the final sites were not yet chosen. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=40124254) gives the document date as \"2026-08-25T04:00:00Z\".",
+   "url": "https://documents1.worldbank.org/curated/en/099082526124526775/txt/P181308-320fc292-6ba7-47e6-afce-8bca901fdbc4.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "2 - 5 km"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1870,9 +2015,46 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Water Development and Irrigation, Malawi (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Lilongwe City Council / Lilongwe Water and Sanitation Project (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Malawi, Regional Climate Resilience Program (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-5",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 3,
+   "note": "3 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-08-4",
    "date": "2026-12-08",
