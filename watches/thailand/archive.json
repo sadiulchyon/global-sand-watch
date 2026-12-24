@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "thailand",
  "records": [
   {
@@ -4447,6 +4447,56 @@
     "จมน้ำตายมาแล้วถึง 3 คน และยังมีผู้ใหญ่พลัดตกน้ำตายอีก 1 คน"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "THA-092",
+   "title": "ตำแหน่งเรือดูดทรายที่แหลมสนอ่อน โครงการเติมทรายชายหาดสงขลา [15ก.พ.2563]",
+   "titleEn": "Songkhla beach refill stalls as the sand dredger leaves Laem Son On",
+   "publisher": "Beach Lover",
+   "authors": "['']",
+   "category": "News",
+   "date": "2020-02-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: February 17, 2020",
+   "studyPeriod": "Not specified",
+   "language": "Thai",
+   "countries": [
+    "Thailand"
+   ],
+   "basins": [
+    "th-other"
+   ],
+   "counties": [
+    "Songkhla"
+   ],
+   "location": "Laem Son On, Mueang Songkhla district, Songkhla",
+   "rivers": [
+    "Gulf of Thailand"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Marine dredging",
+    "Project delays",
+    "Coastal erosion"
+   ],
+   "summary": "Beach Lover, a coastal research and outreach site, visited Laem Son On in Songkhla on 15 February 2020 and found that the sand dredger supplying the Chalathat beach refill had gone and that the delivery pipes had been taken apart and stacked by the shore. The Marine Department project covers more than 5 kilometres from Kao Seng to the Golden Mermaid point and should have finished by the Thai calendar year 2561. After problems it switched from carrying sand by boat from Laem Son On to pumping it through more than 4 kilometres of steel pipe. The site says the contractor had been changed and faced daily fines, and might ask to cancel the work.",
+   "hasLocalSummary": false,
+   "limitations": "Site visit note by a coastal research and outreach site; the contractor's position is second-hand. Thai calendar years 2561 and 2563 are 2018 and 2020. No sand volume is given. English headline and summary are machine-assisted translations.",
+   "url": "https://beachlover.net/%e0%b8%95%e0%b8%b3%e0%b9%81%e0%b8%ab%e0%b8%99%e0%b9%88%e0%b8%87%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b8%ad%e0%b8%94%e0%b8%b9%e0%b8%94%e0%b8%97%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b9%81/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "[15ก.พ.2563]",
+    "ระยะทางกว่า 5 กิโลเมตร",
+    "ควรแล้วเสร็จตั้งแต่ปี 2561",
+    "ผ่านท่อเหล็กระยะทางกว่า 4 กิโลเมตร"
+   ],
+   "siteType": "coast"
   }
  ],
  "sources": [
@@ -4702,6 +4752,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-22",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-21",
    "date": "2026-12-23",

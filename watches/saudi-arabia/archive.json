@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "saudi-arabia",
  "records": [
   {
@@ -719,6 +719,52 @@
     "وجود 3 محاضر وتقارير"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SAU-016",
+   "title": "لجان وجولات مكثفة لمحاصرة لصوص الرمال بعسير",
+   "titleEn": "Committees and patrols pursue sand thieves in the wadis of Asir",
+   "publisher": "Al-Watan",
+   "authors": "Mohammed Al Omar",
+   "category": "News",
+   "date": "2021-11-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13 نوفمبر 2021",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "basins": [
+    "arabia"
+   ],
+   "counties": [
+    "Asir"
+   ],
+   "location": "Wadis of Al-Majardah and Bariq governorates, Asir region",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal extraction",
+    "inspection committees",
+    "wadi monitoring",
+    "penalties",
+    "permits"
+   ],
+   "summary": "Authorities foiled attempts to take sand from the wadis of Al-Majardah and Bariq governorates in Asir, Al-Watan reports. The head of the environment ministry's Asir branch, Abdullah Al-Wimni, said committees chaired by governorate representatives were following the issue in all governorates under circulars from the Interior Ministry and the regional emirate, making field tours and reporting offenders for penalties under the mining rules. A separate committee watches over wadis. Most offending sites lie outside built-up areas, and equipment used is seized. The article lists permit conditions, including a technical study and an environmental impact assessment, and fines of up to 100 thousand riyals imposed by inspectors.",
+   "hasLocalSummary": false,
+   "limitations": "No wadi is named and no volume is given. The article gives the fine ceiling without a currency; riyals assumed. Other arrests it lists, in Al-Kharj and Tabuk, are not tied to a wadi. English headline and summary are machine-assisted translations.",
+   "url": "https://www.alwatan.com.sa/article/1092313",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "عقوبة لا تزيد غراماتها على 100 ألف من مفتشي ضبط المخالفات"
+   ],
+   "siteType": "Wadi"
   }
  ],
  "sources": [
@@ -774,6 +820,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-5",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-4",
    "date": "2026-12-22",

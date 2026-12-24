@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "tajikistan",
  "records": [
   {
@@ -347,6 +347,55 @@
     "взыскан штраф в размере 226,5 тыс. сомони"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "TJK-008",
+   "title": "Ҳалокати як мард, ки сангу шағал бор мекард. Хисороти боришот ва селфароӣ дар ноҳияи Панҷ",
+   "titleEn": "Man digging stone and gravel in a channel killed by mudflow in Panj district",
+   "publisher": "Asia-Plus",
+   "authors": "Шаҳноз Ализода",
+   "category": "News",
+   "date": "2026-06-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 08.06.2026 15:30",
+   "studyPeriod": "Not specified",
+   "language": "Tajik",
+   "countries": [
+    "Tajikistan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Khatlon region"
+   ],
+   "location": "Panj district, Khatlon region",
+   "rivers": [],
+   "materials": [
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "Worker death",
+    "Mudflow",
+    "Extraction hazards",
+    "Floods"
+   ],
+   "summary": "A 52-year-old man who was digging and loading stone and gravel inside a watercourse in Panj district, Khatlon, was killed when a mudflow came down after heavy rain on 5 June 2026, Tajikistan's emergencies committee told Asia-Plus. A video shared on social networks shows at least four trucks and an excavator stuck in the flow; users said the drivers were trying to get their vehicles out of the water. The same mudflow damaged homes and fields in two villages of the district and left 70 hectares of cotton under water and silt.",
+   "hasLocalSummary": false,
+   "limitations": "The watercourse is not named; the page does not say whether the digging was permitted. English headline and summary are machine-assisted translations.",
+   "url": "https://asiaplus.news/tg/2026/06/08/halokati-yak-mard-ki-sangu-shaghal-bor-mekard-hisoroti-borishot-va-selfaroy-dar-nohiyai-panj",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "ноҳияи Панҷ як марди 52-сола",
+    "соати 15:40-и рӯзи 5-уми июн",
+    "дастикам 4 мошини боркаш ва як “экскватор”",
+    "70 гектар замини кишти пахтаи"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -382,6 +431,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-4",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-3",
    "date": "2026-12-22",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "palestine",
  "records": [
   {
@@ -55,6 +55,50 @@
     "بحوالي مليون ونصف المليون كوب من الرمال"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "PSE-002",
+   "title": "Abu Shaima'a accompanied by delegation of Marine Police paid a visit to Al-Shata'a police station",
+   "titleEn": "Gaza police discuss theft of rocks and gravel from the seashore",
+   "publisher": "Ministry of Interior and National Security, Gaza",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2011-02-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20 فبراير/شباط 2011",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Palestine"
+   ],
+   "basins": [
+    "ps-rivers"
+   ],
+   "counties": [
+    "Gaza"
+   ],
+   "location": "Gaza seashore, Al-Shati area",
+   "rivers": [],
+   "materials": [
+    "Gravel",
+    "Rock"
+   ],
+   "topics": [
+    "theft",
+    "marine police",
+    "coastal protection",
+    "prosecution"
+   ],
+   "summary": "The Interior Ministry in Gaza reported that a consultant to the interior minister, accompanied by a marine police delegation headed by a major, visited the Al-Shati police station to discuss the theft of rocks and gravel from the Gaza seashore. The station's director stressed that people stealing rocks and gravel would not be tolerated and must be caught and transferred to the prosecution. The consultant emphasised the need to preserve public property and environmental resources. The notice, written in English on an Arabic page, gives no quantity, exact stretch of shore or number of cases, and does not say what the material was used for.",
+   "hasLocalSummary": false,
+   "limitations": "Short notice from one party; no volume, site or case details.",
+   "url": "https://www.moi.gov.ps/Home/Post/24666",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -67,9 +111,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Interior and National Security, Gaza",
+   "url": "https://www.moi.gov.ps/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-2",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-1",
    "date": "2026-12-22",
