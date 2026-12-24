@@ -3457,6 +3457,49 @@
     "empresa Arenera Vita no tiene ningún permiso para la extracción de arena"
    ],
    "siteType": "River bed"
+  },
+  {
+   "id": "ARG-072",
+   "title": "Areneros piden que les aseguren la provisión de combustible",
+   "titleEn": "Sand producers on the Paraná in Misiones ask the province for secure fuel supply and better access roads",
+   "publisher": "Primera Edición",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2022-07-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 5 julio, 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Argentina"
+   ],
+   "basins": [
+    "ar-rivers"
+   ],
+   "counties": [
+    "Misiones"
+   ],
+   "location": "Misiones, Argentina",
+   "rivers": [
+    "Paraná"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River sand dredging",
+    "Industry demands"
+   ],
+   "summary": "Producers who dredge sand in Misiones wrote to the provincial director of mines and geology with a list of requests. They wanted the state oil company YPF to guarantee fuel so that they could keep taking sand for building works in the province. They asked that part of the money raised from mining transport papers and sand extraction go to repairing the access roads to sand yards and the sand boats. They also sought a fund to build new sand boats. They argued that taking sand from the Paraná River keeps it from drifting downstream and blocking the shipping route.",
+   "hasLocalSummary": false,
+   "limitations": "The report gives only the producers' side and no volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://www.primeraedicion.com.ar/nota/100612035/areneros-piden-que-les-aseguren-la-provision-de-combustible/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3912,6 +3955,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-20",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-19",
    "date": "2026-12-23",

@@ -7376,6 +7376,48 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "River"
+  },
+  {
+   "id": "NGA-159",
+   "title": "Ambode orders stoppage of sand dredging in Lagos State",
+   "titleEn": "Lagos governor orders sand dredgers to stop work and gives Ebute-Ilaje operators 72 hours to leave",
+   "publisher": "National Daily",
+   "authors": "Feyijimi Emmanuel",
+   "category": "News",
+   "date": "2016-02-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: February 2, 2016",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "ng-lagos-coast"
+   ],
+   "counties": [],
+   "location": "Ebute-Ilaje, Bariga, Lagos State, Nigeria",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Suspension order",
+    "Unlicensed operation"
+   ],
+   "summary": "Governor Akinwunmi Ambode of Lagos State ordered all sand dredgers on the waterways of the state to stop at once, and told those at Ebute-Ilaje to remove their equipment within 72 hours. The waterfront commissioner passed on the order to the dredgers. He said permits must be renewed every year but most operators had not done so for many years. The chairman of the local dredgers' association said they would obey but that moving over 100 machines would be hard. The order followed a clash between the communities of Folarin and Ebute-Ilaje over dredging sites.",
+   "hasLocalSummary": false,
+   "limitations": "The report does not say whether the order was carried out. Unrecognised state names omitted: Lagos State.",
+   "url": "https://nationaldailyng.com/ambode-orders-stoppage-of-sand-dredging-in-lagos-state/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "equipment from the environment within 72 hours. “The idea is to ensure adequate",
+    "of the dredging machines and we have over 100 operating machines. “Each of those machines costs N550,"
+   ],
+   "siteType": "lagoon"
   }
  ],
  "sources": [
@@ -7858,9 +7900,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "National Daily",
+   "url": "https://nationaldailyng.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-19",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-18",
    "date": "2026-12-23",

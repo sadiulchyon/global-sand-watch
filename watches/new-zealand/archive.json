@@ -3470,6 +3470,57 @@
     "More than 1 million cubic metres of gravel is removed from Canterbury rivers each year"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "NZL-071",
+   "title": "Application to Extend Consent Lapse Period",
+   "titleEn": "Otago council asks for two more years to start flood-control gravel digging in the Buckler Burn at Glenorchy",
+   "publisher": "Otago Regional Council",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-03-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 March 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Otago"
+   ],
+   "location": "Glenorchy, Queenstown-Lakes District, Otago, New Zealand",
+   "rivers": [
+    "Buckler Burn"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Flood control",
+    "Permit"
+   ],
+   "summary": "Otago Regional Council holds a consent to take gravel from the Buckler Burn at Glenorchy, mainly to protect against floods. It was first given to the Glenorchy Community Association in March 2021 and passed to the council in October 2023. Neither has dug any gravel under it, so it would lapse on 16 March 2026. The council asked for two more years. The consent allows up to 20,000 cubic metres a year from the true right bank, not within 5 metres of the water or below water level. Digging is barred from 1 September to 31 March to protect nesting birds.",
+   "hasLocalSummary": false,
+   "limitations": "This is the council's own application. The outcome is not stated.",
+   "url": "https://www.orc.govt.nz/media/5yql1ruz/otago-regional-council-variation-to-rm2033801-rm26130.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Council (as consent authority) on 16 March 2021. The purpose of the gravel extraction",
+    "was then transferred to the ORC on 26 October 2023 for a term expiring on 16 March 2031.",
+    "lapse date for the resource consent is therefore 16 March 2026. The purpose of this document is to",
+    "additional lapse period that is sought by the ORC is two years. === PAGE 10 === Buckler Burn Gravel",
+    "any location;  The gravel extracted must not exceed 20,000 m3 per year; and  The gravel must not be",
+    " The gravel must not be extracted with 5 m of the water’s edge nor below the level of water in",
+    "gravel must not be extracted between 1 September and 31 March to avoid the disturbance of bird"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3642,9 +3693,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Otago Regional Council",
+   "url": "https://www.orc.govt.nz/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-18",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-17",
    "date": "2026-12-23",

@@ -9199,6 +9199,52 @@
     "monto superior a los 32 millones de pesos"
    ],
    "siteType": "riverbed"
+  },
+  {
+   "id": "CHL-189",
+   "title": "Concejo aprueba por unanimidad la ordenanza de extracción de áridos",
+   "titleEn": "Chillán council approves new rules on taking sand and gravel from its rivers and pits",
+   "publisher": "La Discusión",
+   "authors": "Felipe Ahumada",
+   "category": "News",
+   "date": "2022-12-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Diciembre 13, 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Ñuble"
+   ],
+   "location": "Chillán, Ñuble, Chile",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Local ordinance",
+    "Regulation"
+   ],
+   "summary": "The council of Chillán approved without dissent a new ordinance on the extraction, processing, sale and transport of aggregates, in force from 1 January 2023. The old rules were about 21 years old. The new text has 52 articles and aims to protect rivers and gravel pits. It punishes taking more than the permit allows, changing river channels and moving loads without papers. Digging into river banks is banned, and concrete markers must show the edge of each site. It also stops one firm from asking for back-to-back permits. A councillor warned that without skilled inspectors the rules lose their point.",
+   "hasLocalSummary": false,
+   "limitations": "The rivers are not named. The report covers the vote, not how the rules worked. English headline and summary are machine-assisted translations.",
+   "url": "https://ladiscusion.cl/concejo-aprueba-por-unanimidad-la-ordenanza-de-extraccion-de-aridos/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Municipal, su vigencia arranca el 1 de enero de 2023, es decir cerca de 21 años después de",
+    "el 1 de enero de 2023, es decir cerca de 21 años después de la última vez que se",
+    "punto donde destacan, de un total de 52 artículos que componen la ordenanza: el 40, de"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -9814,6 +9860,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-31",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-30",
    "date": "2026-12-23",
