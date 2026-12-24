@@ -14,9 +14,9 @@ import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view'), dialog = $('#detail');
 const PAGE = 30;
-// Archive CSV download of the records found (J. Best, 23 December 2026; hidden from 15 December). It is offered once a
-// search or filter narrows the archive, so the whole archive is not on offer. Set to false to hide it.
-const SHOW_CSV = true;
+// CSV downloads, in the archive and in Insights: hidden for now (J. Best and owner, 24 December 2026) until it is decided
+// what to offer. Set to true to show them again; the archive's appears once a search or filter narrows the archive.
+const SHOW_CSV = false;
 // Archive "References (RIS)" button: hidden for now (owner, 16 December 2026). Set to true to show it again.
 const SHOW_RIS = false;
 const SEARCH_EXAMPLE = 'death OR injury OR silicosis';
@@ -294,7 +294,7 @@ async function fieldStrip(section) {
     at = (i + items.length) % items.length;
     const m = items[at];
     $('.fv-media', dlg).innerHTML = m.type === 'video'
-      ? `<video controls autoplay muted loop playsinline${m.poster ? ` poster="${esc(m.poster)}"` : ''} src="${esc(m.src)}" aria-label="${esc(m.caption)}"></video>`
+      ? `<video controls controlslist="nodownload" autoplay muted loop playsinline${m.poster ? ` poster="${esc(m.poster)}"` : ''} src="${esc(m.src)}" aria-label="${esc(m.caption)}"></video>`
       : `<img src="${esc(m.src)}" alt="${esc(m.caption)}">`;
     $('.fc-place', dlg).textContent = label(m);
     $('.fc-cap', dlg).textContent = m.caption;
@@ -1045,7 +1045,7 @@ function download(text, type, name) {
 
 /* ---------- insights ---------- */
 function insightsPage() {
-  showInsights(view, state, STAGES, DOMAINS, rows => download(csv(rows), 'text/csv;charset=utf-8', 'country-mix.csv'), {countries: compareTab});
+  showInsights(view, state, STAGES, DOMAINS, SHOW_CSV ? rows => download(csv(rows), 'text/csv;charset=utf-8', 'country-mix.csv') : null, {countries: compareTab});
 }
 
 /* ---------- policies ---------- */

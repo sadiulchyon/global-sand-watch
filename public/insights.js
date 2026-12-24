@@ -115,7 +115,7 @@ function timeDetail(ctx,q) {
   const body = rows.map(row => `<tr><th scope="row">${esc(row.name)}</th>${[0,1].map(i=>`<td>${percent(row.rate[i])}<small>${fmt(row.hit[i])} / ${fmt(row.n[i])}</small></td><td>${percent(100*row.weight[i])}</td>`).join('')}<td>${delta(row.rate[1]-row.rate[0])}</td><td>${row.without==null?'—':delta(row.without)}</td></tr>`).join('');
   return folds((rows.length ? more('One topic, country by country', select('theme','News topic',topics,theme) +
       `<p>The share of news reports went from ${percent(rates[0])} to ${percent(rates[1])} (${delta(rates[1]-rates[0])} percentage points). With each country kept at its earlier share of the news, the change is ${delta(fixed-rates[0])}. The last column shows the overall change if that country is left out.</p>` +
-      table(['Country',periods[0],'Share of news',periods[1],'Share of news','Change','Overall without it'],body,'Country rates and sample weights') + button('download','mix','Download source records ↓'), 'id="lens-mix-table"') : '') +
+      table(['Country',periods[0],'Share of news',periods[1],'Share of news','Change','Overall without it'],body,'Country rates and sample weights') + (ctx.canDownload ? button('download','mix','Download source records ↓') : ''), 'id="lens-mix-table"') : '') +
     more('How the check works',`<p><b>Sample.</b> News reports that name one country, from countries with at least ${minimum} such reports in each period. Both periods end before the archive’s update year.</p>
       <p><b>Too small to tell.</b> The change is under one percentage point, or smaller than about twice its standard error.</p>
       <p><b>Same mix.</b> Each country’s later rate is weighted by its earlier share of the news. A change marked “Coverage” reverses or falls below half a point under these weights.</p>
@@ -624,7 +624,7 @@ export function insightsPage(view,state,stages,domains,downloadMix,mount={}) {
   let q = moved ? {...(moved[2] || {})} : {...params};
   delete q.record;
   const {records,archive: data,benefits,registry} = state;
-  const ctx = {records, benefits, stages, domains, basins: registry.basins, figureInfo: data.figures, demand: data.demand, enforcement: data.enforcement, last: Number(data.updated.slice(0,4))-1,
+  const ctx = {records, benefits, canDownload: Boolean(downloadMix), stages, domains, basins: registry.basins, figureInfo: data.figures, demand: data.demand, enforcement: data.enforcement, last: Number(data.updated.slice(0,4))-1,
     watch: records.filter(r=>r.layer===WATCHED), literature:records.filter(r=>r.layer===RESEARCH),
     themes:unique(records.flatMap(facets)).sort()};
   for(const [key,s] of Object.entries(sources)) ctx[key] = filterRecords(records,s.filter);
@@ -661,6 +661,7 @@ export function insightsPage(view,state,stages,domains,downloadMix,mount={}) {
   function update(key, value, previous) {
     if(key==='section'){ location.hash=tabLink(value); return; }
     if(key==='download'){
+      if(!downloadMix)return;
       const theme = valid(ctx.themes.map(t=>[t,t]),q.theme||'Enforcement & penalties');
       const d = countryMix(ctx.news,theme,ctx.last,q.span==='3'?3:5);
       const data=d.rows.flatMap(r=>r.samples.flatMap((g,i)=>g.map(x=>[r.name,x.gid,year(x),x.themes.includes(theme)?1:0,r.weight[i],x.url])));
