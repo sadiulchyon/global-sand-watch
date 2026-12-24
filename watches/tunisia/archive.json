@@ -354,6 +354,54 @@
     "septembre 2025, est fixée à 34 mois"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "TUN-008",
+   "title": "Tunisie: Lancement de la « ceinture bleue », une initiative pour lutter contre l d'érosion côtière",
+   "titleEn": "Tunisia launches a 'blue belt' initiative against coastal erosion; sand to be placed on 9 km of Djerba's northern shore",
+   "publisher": "Tunis Afrique Presse (via allAfrica)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-02-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 Février 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Tunisia"
+   ],
+   "basins": [
+    "maghreb-other"
+   ],
+   "counties": [
+    "Medenine"
+   ],
+   "location": "Northern shore of Djerba island, Medenine governorate",
+   "rivers": [
+    "Mediterranean coast of Djerba"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "coastal erosion",
+    "coastal protection",
+    "public works"
+   ],
+   "summary": "At a workshop on Djerba island, a new coastal project was presented that would artificially refill beaches with sand along 9 km of the island's northern shore. The report puts the estimated cost at 85 million dinars and the working time at 18 months, with a start expected once financing procedures are complete. On the same visit to Medenine governorate, the environment minister announced a planned 'blue belt' partnership to shield the Tunisian coast from erosion after recent storm damage. He said the coastal agency APAL lacks the means to protect the shoreline alone and that the initiative was still at a preliminary stage.",
+   "hasLocalSummary": false,
+   "limitations": "The page does not say where the sand would come from or how much is needed. A plan awaiting finance, not completed work; most of the article concerns the wider initiative. English headline and summary are machine-assisted translations.",
+   "url": "https://fr.allafrica.com/stories/202602100159.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "rechargement artificiel des plages en sable sur une longueur de 9 km",
+    "pour un coût estimé à 85 millions de dinars et une durée de réalisation de 18 mois"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -416,9 +464,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Tunis Afrique Presse (via allAfrica)",
+   "url": "https://fr.allafrica.com/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-6",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-5",
    "date": "2026-12-23",

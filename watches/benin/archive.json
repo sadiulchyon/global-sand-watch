@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "benin",
  "records": [
   {
@@ -2663,6 +2663,103 @@
     "the border, a 6.4 million cubic meter sand engine will be constructed."
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "BEN-057",
+   "title": "SAND MOTOR PROTECTING COASTAL COMMUNITIES IN TOGO AND BENIN",
+   "titleEn": "Sand motor protecting coastal communities in Togo and Benin",
+   "publisher": "International Association of Dredging Companies (DFSI Magazine)",
+   "authors": "Bas Boerma",
+   "category": "Project",
+   "date": "2024-10-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2024-10-23T08:49:37+00:00",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Benin"
+   ],
+   "basins": [
+    "bj-rivers"
+   ],
+   "counties": [],
+   "location": "Atlantic coast of Benin at the Togo border",
+   "rivers": [
+    "Atlantic coast of Benin and Togo"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach nourishment",
+    "offshore sand dredging",
+    "coastal erosion",
+    "sand motor",
+    "local employment"
+   ],
+   "summary": "The dredging industry's magazine describes finished coastal works on the Togo and Benin border. It says the hopper dredger Willem van Oranje raised beaches with more than a million cubic metres of sand and built a sand motor of 6.4 million cubic metres on the Benin side, for currents to spread along the shore. The ship made 790 trips from an offshore borrow area. Fifteen new groynes were built and another six reinforced. The article says local residents were trained as surveyors and that tourism grew; it reports the last sand was placed in summer 2023. Funding came from the World Bank and the contractor was Boskalis.",
+   "hasLocalSummary": false,
+   "limitations": "Published by the dredging industry's association and quotes only the contractor; no independent check of the benefits or of effects at the seabed borrow area. The page prints 'Autumn 2024'; the exact date is from the page source.",
+   "url": "https://www.iadc-dredging.com/dfsi/sand-motor-protecting-coastal-communities-in-togo-and-benin/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "the beaches have been raised with more than a million cubic metres of sand",
+    "a sand motor consisting of 6.4 million cubic metres of sand has been created on the Benin side",
+    "made exactly 790 trips from the offshore sand borrow area to the coast",
+    "With the construction of 15 new groynes, and the reinforcement of another six",
+    "The final cubic metre of sand was applied to the beach in the summer of 2023"
+   ],
+   "siteType": "seabed"
+  },
+  {
+   "id": "BEN-058",
+   "title": "Esquisse termes des référence: études de faisabilité, conception technique, contrôle et surveillance des travaux d'aménagement et de stabilisation de la berge sud du fleuve Mono à Gbekon, commune de Grand-Popo",
+   "titleEn": "Draft terms of reference: feasibility studies and supervision for stabilising the south bank of the Mono River at Gbekon, Grand-Popo",
+   "publisher": "WACA Benin project, Ministry of Living Environment and Sustainable Development (hosted by the Nordic Development Fund)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2018-11-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Version du 30.11.2018",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Benin"
+   ],
+   "basins": [
+    "bj-rivers"
+   ],
+   "counties": [
+    "Mono"
+   ],
+   "location": "Gbekon, Grand-Popo commune, Mono department",
+   "rivers": [
+    "Mono River",
+    "Atlantic coast"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river dredging",
+    "beach nourishment",
+    "bank erosion",
+    "environmental assessment",
+    "coastal protection"
+   ],
+   "summary": "Draft terms of reference for consultants preparing bank works on the Mono River at Gbekon. The planned works include dredging the river to restore its natural bed, with the dredged material also used to rebuild the eroded bank, and refilling the beach with material dredged from a borrow area out at sea. The consultant must find borrow areas for fill sand, examine how much and what kind of sand they hold, and set out the impacts of any sand taken from the river bed. The study must also weigh the effect of dredging the river's small islands on its flow and suggest uses for sediment not suited to refilling. An environmental impact study is required before work starts.",
+   "hasLocalSummary": false,
+   "limitations": "A draft for tender, not evidence that dredging took place; no volumes are given. The document carries a version date, used here as its date. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ndf.int/media/publications/esquisse_tdr-etude_de_faisabilite_technique_et_environnementale_berge_sud_fleuve_mono_gbekon_controle_et_surveillance_des_travaux-3_2_2_0.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2795,9 +2892,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "International Association of Dredging Companies (DFSI Magazine)",
+   "url": "https://www.iadc-dredging.com/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "WACA Benin project, Ministry of Living Environment and Sustainable Development (hosted by the Nordic Development Fund)",
+   "url": "https://www.ndf.int/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-9",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-8",
    "date": "2026-12-22",
