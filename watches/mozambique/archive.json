@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-24",
  "watch": "mozambique",
  "records": [
   {
@@ -1983,6 +1983,52 @@
     "Estima-se que cerca de 100 camiões usam a estrada em causa diariamente."
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MOZ-043",
+   "title": "Integrated coastal zone management in Mozambique",
+   "titleEn": "Sand removed from Beira beaches for building listed among causes of serious erosion in 1996",
+   "publisher": "Government of Mozambique workshop proceedings (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1996-05-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 1996-05-10",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Mozambique"
+   ],
+   "basins": [
+    "mz-other"
+   ],
+   "counties": [
+    "Sofala"
+   ],
+   "location": "Beira, Sofala",
+   "rivers": [
+    "Beira seafront"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "dune loss",
+    "mangrove loss",
+    "urban planning"
+   ],
+   "summary": "Papers from a national workshop on Mozambique's coast say erosion in Beira had become a serious problem, with the sea damaging the coast road, houses and public buildings. The whole coast of the city was affected. Besides natural causes, the authors list the taking of sand from beaches for construction, poor upkeep of the sea wall, destruction of dunes and the trees on them, loss of mangrove in some areas, and public buildings put up at the edge of the ocean. They warn that the shrinking of the dunes, which protect the city, puts its future at risk.",
+   "hasLocalSummary": false,
+   "limitations": "Sand removal is one of several causes listed; no amounts are given. The file itself gives no full date; the day is the document date on the World Bank's record page.",
+   "url": "https://documents1.worldbank.org/curated/en/161241468779949540/txt/27579010paper.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -2125,9 +2171,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Mozambique workshop proceedings (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-11",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-10",
    "date": "2026-12-14",

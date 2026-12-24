@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "lesotho",
  "records": [
   {
@@ -274,6 +274,56 @@
    "collectedAt": "2026-12-23",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "LSO-007",
+   "title": "Lesotho - Second Water Sector Improvement Project : environmental assessment (Vol. 3 of 5) : Metolong dam environmental and social impact assessment volume 2 - annex to main report",
+   "titleEn": "Sand miners on the Phuthiatsana River fear Metolong Dam will cut supply and cost jobs",
+   "publisher": "Department of Water Affairs, Lesotho (hosted by the World Bank)",
+   "authors": "SMEC International",
+   "category": "Project",
+   "date": "2008-02-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2008-02-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Lesotho"
+   ],
+   "basins": [
+    "ls-rivers"
+   ],
+   "counties": [
+    "Maseru"
+   ],
+   "location": "Phuthiatsana River downstream of Metolong, Maseru District",
+   "rivers": [
+    "Phuthiatsana River",
+    "Mohokare River",
+    "Makhaleng River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sand miners",
+    "dam impacts",
+    "sediment supply",
+    "jobs",
+    "compensation"
+   ],
+   "summary": "Minutes of a meeting on 2 October 2006 record what a sand mining company feared from Lesotho's planned Metolong Dam. The company takes sand from the Phuthiatsana River and also from the Mohokare River, and sells it to households and builders. Its representatives said lower flow would mean less sand and lay-offs. Similar sand could be had from the Makhaleng River, but transport would cost more and buyers might be lost, so they asked for compensation if they had to move. They had not been told how the dam would affect their work and wanted a meeting of all sand miners on the river.",
+   "hasLocalSummary": false,
+   "limitations": "The company's own view; its representatives could not say how much sand was taken each day. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/659161468266139020/txt/E19250vol1030box0327393B.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Officeson October02,2006"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -336,9 +386,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Department of Water Affairs, Lesotho (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Project",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-6",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-5",
    "date": "2026-12-23",

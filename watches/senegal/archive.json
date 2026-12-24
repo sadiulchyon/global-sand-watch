@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "senegal",
  "records": [
   {
@@ -2592,6 +2592,101 @@
     "soit un linéaire de plus de 6 km"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "SEN-055",
+   "title": "Economic and spatial study of the vulnerability and adaptation to climate change of coastal areas in Senegal : synthesis report",
+   "titleEn": "Sand digging goes on at Yoff and Bargny beaches as residents back a ban, coastal study finds",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2013-08-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2013-08-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Dakar",
+    "Thiès"
+   ],
+   "location": "Bargny, Dakar Region",
+   "rivers": [
+    "Atlantic beaches at Yoff, Bargny and Ngaparou"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "public awareness",
+    "quarry closures",
+    "climate change"
+   ],
+   "summary": "A World Bank study of Senegal's coast says sand taken from beaches, for example at Yoff and Bargny, leaves less sand to rebuild the shore after storms. Field surveys found that local people understood the problem and favoured a total ban. Digging went on all the same, because people had no other way to meet their own needs, and a ministry awareness campaign had not yet had the expected results. Industrial digging was thought to have stopped, and the government had recently closed two sand quarries. At Ngaparou, sand taken from the beach was also said to help the sea move inland.",
+   "hasLocalSummary": false,
+   "limitations": "The study names rising sea level as the main cause of erosion; it gives no volume for beach sand digging. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/537811468305337766/txt/837830WP0P12030Box0382112B00PUBLIC0.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "recently closed down two sand extraction quarries"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "SEN-056",
+   "title": "Étude d'impact environnemental et social : aménagement du site de relogement de Diougop et libération de la bande des 20 mètres de la Langue de Barbarie",
+   "titleEn": "Dune sand digging has hollowed out the Diougop resettlement site near Saint-Louis",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2022-11-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2022-11-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Saint-Louis"
+   ],
+   "location": "Diougop, Saint-Louis",
+   "rivers": [
+    "Coastal dunes of Saint-Louis"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dune sand mining",
+    "unlicensed quarry",
+    "resettlement",
+    "habitat loss",
+    "coastal erosion"
+   ],
+   "summary": "An impact study for the Diougop site near Saint-Louis, where families moved from the eroding Langue de Barbarie are being rehoused, finds that digging dune sand has changed the shape of the land. A large basin now exposes the shelly layer below, so the hollows must be filled or levelled before houses can be built. Cart drivers dig the sand and use a track across the site to reach it, and the study describes an unlicensed sand quarry on the eastern side, deepest towards the south. It says the digging destroys habitat, along with wood cutting for charcoal, and that dune sand still supplies building work in nearby districts.",
+   "hasLocalSummary": false,
+   "limitations": "The study was made for a building project; it gives no volume of sand and does not date the quarry. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099711412222245728/txt/P1665380802abf05093090bfbda5dc13b4.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "coastal dune"
   }
  ],
  "sources": [
@@ -2857,6 +2952,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-15",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-14",
    "date": "2026-12-23",

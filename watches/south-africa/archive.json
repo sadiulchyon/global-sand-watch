@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "south-africa",
  "records": [
   {
@@ -6643,6 +6643,58 @@
     "during the period January 20 – 30, 2015"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ZAF-137",
+   "title": "Promoting green urban development in African cities : eThekwini, South Africa - urban environmental profile",
+   "titleEn": "Sand mining removes a third of river sediment in eThekwini and adds to beach erosion, profile says",
+   "publisher": "World Bank",
+   "authors": "World Bank",
+   "category": "Official",
+   "date": "2016-02-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2016-02-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "South Africa"
+   ],
+   "basins": [
+    "za-east-coast"
+   ],
+   "counties": [
+    "KwaZulu-Natal"
+   ],
+   "location": "Durban, KwaZulu-Natal",
+   "rivers": [
+    "Rivers of eThekwini",
+    "uMkhomazi River estuary"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "sediment supply",
+    "beach erosion",
+    "illegal sand mining",
+    "weak monitoring",
+    "vegetation loss"
+   ],
+   "summary": "An environmental profile of eThekwini, the municipality that includes Durban, says legal and illegal sand mining together remove one third of all sediment from its rivers. Less sand then reaches the coast, which adds to beach erosion. Sand mining and 12 large dams have cut the natural supply to the coast by two thirds. Citing a 2008 study by the research council CSIR, the profile says about R2.565 billion would be lost if sand mining stripped Durban's beaches. Current sand mining is largely unregulated, it says, and checks by the national minerals department appear to be absent. River banks stripped of plants are left open to erosion.",
+   "hasLocalSummary": false,
+   "limitations": "Figures are taken from earlier municipal and CSIR reports, some more than five years old at the time. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/312921468184169809/txt/103643-REVISED-PUBLIC-P148662-Report-eThekwini-UEP-Final-February-2016.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "remove one third of all sediment from rivers",
+    "the 12 large dams that have been constructed",
+    "R 2.565 billion, in 2008 dollars",
+    "decreased by two-thirds of “natural” yields due to sand"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -7328,6 +7380,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-16",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-15",
    "date": "2026-12-23",

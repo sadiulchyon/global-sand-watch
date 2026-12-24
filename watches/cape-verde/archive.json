@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-24",
  "watch": "cape-verde",
  "records": [
   {
@@ -3332,6 +3332,50 @@
     "licenciar britadeiras nas ilhas do Fogo, Sal e São Vicente"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "CPV-070",
+   "title": "Cabo Verde - Access to Finance for Micro, Small, and Medium Enterprises Project : Environmental Assessment : Environmental and Social Management Framework",
+   "titleEn": "Whole families dig beach sand in Cabo Verde and state bodies still buy it, framework says",
+   "publisher": "Ministry of Finance, Cabo Verde (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-02-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2021-02-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cape Verde"
+   ],
+   "basins": [
+    "cv-coast"
+   ],
+   "counties": [],
+   "location": "Cabo Verde beaches",
+   "rivers": [
+    "Beaches of Cabo Verde"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal beach sand mining",
+    "poverty",
+    "saltwater intrusion",
+    "weak enforcement",
+    "public purchasing"
+   ],
+   "summary": "An environmental framework for a business finance project in Cabo Verde describes sand taking from beaches as both a social and an environmental problem. Whole families do this heavy work because they have no other income or because it is a tradition, and salt water then gets into farmland. Laws against illegal digging, transport and sale of sand exist but are not applied, the document says, and many public bodies, even parts of the national government, still buy sand of illegal origin. Other sources, such as crushed rock sand, imports and offshore sand, are still small.",
+   "hasLocalSummary": false,
+   "limitations": "A short national passage in a finance project document; it names no beach and gives no amounts. The file gives only a month; the World Bank's record page shows the first or last day of that month, so the day is a filing convention.",
+   "url": "https://documents1.worldbank.org/curated/en/397491613373315895/txt/Environmental-and-Social-Management-Framework.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3474,9 +3518,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministry of Finance, Cabo Verde (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-10",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-9",
    "date": "2026-12-14",

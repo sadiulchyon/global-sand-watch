@@ -4658,6 +4658,103 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "River bed"
+  },
+  {
+   "id": "PER-096",
+   "title": "Establecen Régimen de Extracción de Materiales de Construcción ubicados en los álveos y cauces de los ríos en la jurisdicción del distrito (Ordenanza N° 013-2011-MDSDO-H)",
+   "titleEn": "Santo Domingo de los Olleros requires annual permits to take sand and gravel from its river beds",
+   "publisher": "El Peruano, Normas Legales",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2011-12-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28/12/2011",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Lima"
+   ],
+   "location": "Santo Domingo de los Olleros, Huarochirí, Lima",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Silt",
+    "Clay",
+    "Boulders"
+   ],
+   "topics": [
+    "Regulation",
+    "Permits",
+    "Municipal charges",
+    "River bank protection"
+   ],
+   "summary": "The district of Santo Domingo de los Olleros, in Huarochirí province, set rules for extracting construction materials that rivers carry and deposit in their beds, such as silt, clay, sand, gravel and boulders. Applicants must submit geological, mining and environmental studies, a closure plan, the volume to be taken and the coordinates of the extraction zones. Extraction may only follow the central axis of the channel, without affecting the banks, and can be suspended if it seriously pollutes the water or harms the channel, property or public safety. Holders pay 0.30 soles per cubic metre each month. Permits last up to 24 months and can be renewed.",
+   "hasLocalSummary": false,
+   "limitations": "No river is named. Accented letters are garbled in the page text. English headline and summary are machine-assisted translations.",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/733100-1",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "S/. 0.30 c",
+    "hasta por un periodo de veinticuatro (24) meses"
+   ],
+   "siteType": "River bed"
+  },
+  {
+   "id": "PER-097",
+   "title": "Aprueban Régimen de Extracción de Materiales de Construcción ubicados en los álveos, cauces de los ríos y canteras del distrito (Ordenanza N° 002-2010/MDPN)",
+   "titleEn": "Punta Negra approves rules for taking sand and aggregate from river beds and quarries",
+   "publisher": "El Peruano, Normas Legales",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2010-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 24/02/2010",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Lima"
+   ],
+   "location": "Punta Negra district, Lima",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Aggregate"
+   ],
+   "topics": [
+    "Regulation",
+    "Permits",
+    "Municipal charges",
+    "Local government"
+   ],
+   "summary": "The council of Punta Negra, a coastal district south of Lima, approved a regime for extracting construction materials, named as sand and mixed aggregate, from river beds, channels and quarries in the district. The rules have 22 articles and 4 complementary provisions, set out in an annex. The council cited national law under which district and provincial municipalities authorise the extraction of materials from river beds and collect the charge for it, which may not exceed the fee paid by holders of non-metallic mining concessions. The mayor may issue decrees to put the ordinance into effect.",
+   "hasLocalSummary": false,
+   "limitations": "The annex with the detailed rules is not on the page. No river is named. Accented letters are garbled in the page text. English headline and summary are machine-assisted translations.",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/460297-2",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "constituidos por 22 art",
+    "4 art"
+   ],
+   "siteType": "River bed and quarry"
   }
  ],
  "sources": [
@@ -5103,6 +5200,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-26",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-25",
    "date": "2026-12-24",
