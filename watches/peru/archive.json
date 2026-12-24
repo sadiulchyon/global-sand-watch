@@ -4427,6 +4427,53 @@
     "extracción indiscriminada de materiales agregados en la naciente del río Negro"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "PER-091",
+   "title": "ORDENANZA MUNICIPAL N° 006-2026-MDL",
+   "titleEn": "Layo district adopts rules for extracting building material from riverbeds and quarries",
+   "publisher": "Municipalidad Distrital de Layo",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-07-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Publicado el 20 de julio de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Peru"
+   ],
+   "basins": [
+    "pe-rivers"
+   ],
+   "counties": [
+    "Cusco",
+    "Canas",
+    "Layo"
+   ],
+   "location": "Layo, Canas, Cusco, Peru",
+   "rivers": [],
+   "materials": [
+    "Construction material"
+   ],
+   "topics": [
+    "Municipal ordinance",
+    "Regulation",
+    "Licensing"
+   ],
+   "summary": "The district municipality of Layo, in the province of Canas, Cusco, approved an ordinance that sets the rules for extracting construction material from the beds and channels of rivers and from quarries within the district. The regulation runs to four chapters and twenty-six articles, with three complementary provisions, two transitional ones and a final provision. The municipality published it on its website on 20 July 2026 with the full text attached as a file. The page gives only the approving article, so it does not list the fees, permits, volumes or penalties that the regulation sets.",
+   "hasLocalSummary": false,
+   "limitations": "No river is named. The attached ordinance text was not read. English headline and summary are machine-assisted translations.",
+   "url": "https://www.munilayo.gob.pe/documento/ordenanza-municipal-n-006-2026-mdl/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "que consta de cuatro Capítulos y veintiséis Artículos, tres Disposiciones Complementarias, dos disposiciones transitorias y una disposición final",
+    "Publicado el 20 de julio de 2026"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -4829,9 +4876,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipalidad Distrital de Layo",
+   "url": "https://www.munilayo.gob.pe/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-24",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-23",
    "date": "2026-12-23",

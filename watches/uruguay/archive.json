@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-23",
  "watch": "uruguay",
  "records": [
   {
@@ -1323,6 +1323,54 @@
     "no otorga permisos en la zona de costa del Río de la Plata, según una resolución de 1988."
    ],
    "siteType": "river"
+  },
+  {
+   "id": "URY-027",
+   "title": "La Renemar retomará su trabajo este mes para depositar arena en las playas",
+   "titleEn": "Paysandú's municipal sand dredge to return to work and refill the town's beaches",
+   "publisher": "El Telégrafo",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-10-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: octubre 22, 2020",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [
+    "Paysandú"
+   ],
+   "location": "Paysandú, Uruguay",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Dredging",
+    "Beach nourishment",
+    "Municipal supply",
+    "Extraction volume"
+   ],
+   "summary": "Paysandú's municipal suction dredge, the Renemar, was out of service while its sand pump was repaired, and its manager expected it to be back for the usual November work of putting sand on the town's beaches. He said the vessel holds all its permits, including one from the transport and public works ministry to extract material. It can carry up to 80 cubic metres of sand and also gravel, and the paper says it supplied the municipality with more than 20,000 cubic metres a year. Most goes to municipal works, which use about 2,000 metres of sand a month when the asphalt plant is running.",
+   "hasLocalSummary": false,
+   "limitations": "The article names the beaches but not the river the dredge works in; a subheading gives a higher yearly figure than the text. Numbers keep the source notation, in which a point marks thousands. English headline and summary are machine-assisted translations.",
+   "url": "https://www.eltelegrafo.com/2020/10/la-renemar-retomara-su-trabajo-este-mes-para-depositar-arena-en-las-playas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "puede cargar hasta 80 metros cúbicos de arena y también pedregullo",
+    "más de 20.000 metros cúbicos de arena y pedregullo",
+    "unos 2.000 metros de arena por mes"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -1475,9 +1523,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "El Telégrafo",
+   "url": "https://www.eltelegrafo.com/",
+   "kind": "News",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-14",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-15-13",
    "date": "2026-12-15",
