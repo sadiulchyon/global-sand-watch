@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-23",
  "watch": "hungary",
  "records": [
   {
@@ -825,6 +825,61 @@
     "a 781 résztvevő elsöprő többsége (több mint 87 százaléka) a bányanyitás ellen voksolt"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "HUN-018",
+   "title": "Maguknak ez aranybánya, nekünk meg egy kavicsbánya lesz - tiltakoznak a lakosok Madocsán",
+   "titleEn": "\"For you a gold mine, for us just a gravel pit\": residents protest in Madocsa",
+   "publisher": "Átlátszó",
+   "authors": "Katus Eszter",
+   "category": "News",
+   "date": "2023-03-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2023. március 17.",
+   "studyPeriod": "Not specified",
+   "language": "Hungarian",
+   "countries": [
+    "Hungary"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Tolna"
+   ],
+   "location": "Madocsa, Tolna County",
+   "rivers": [
+    "Danube"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Community opposition",
+    "Public hearing",
+    "Environmental assessment",
+    "Barge harbour",
+    "Groundwater"
+   ],
+   "summary": "Átlátszó reports from a public hearing held by the Tolna county government office on 16 February 2023 on a gravel pit planned near the Danube at Madocsa. The company Bet-Kavics wants to dig sandy gravel, mostly below groundwater, on almost 140 hectares and move it by conveyor to a barge harbour on the right bank about 900 metres to the south, in a Natura 2000 area. Its study foresees 1 million tonnes a year and reserves for about 42 years. Residents fear for farmland, water supplies, noise and traffic. In an earlier local referendum 1,179 people voted against a pit and 23 in favour, and the company had then said it would not go ahead.",
+   "hasLocalSummary": false,
+   "limitations": "The project's environmental figures come from a study ordered by the company; the outcome of the procedure is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://atlatszo.hu/orszagszerte/2023/03/17/maguknak-ez-aranybanya-nekunk-meg-egy-kavicsbanya-lesz-tiltakoznak-a-lakosok-madocsan/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "tartott közmeghallgatást is a Tolna Vármegyei Kormányhivatal 2023. február 16-án",
+    "A bányászati cég közel 140 hektár nagyságú bányatelken kavicsos homokot termelne ki",
+    "A bányatelektől délre, mintegy 900 méter távolságban a Duna jobb partján",
+    "mivel Natura 2000 területet érint",
+    "megközelítőleg 42 évi bányaművelésre elegendő",
+    "A bányából évente 1 millió tonna ásványi anyagot termelnének ki",
+    "23 igen ellenében 1179 darab nem szavazat érkezett"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -907,9 +962,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Átlátszó",
+   "url": "https://atlatszo.hu/",
+   "kind": "News",
+   "languages": [
+    "Hungarian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-5",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-09-4",
    "date": "2026-12-09",

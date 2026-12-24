@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "watch": "norway",
  "records": [
   {
@@ -505,6 +505,60 @@
     "Høringsfristen er 8. januar 2016"
    ],
    "siteType": "river deposit near channel"
+  },
+  {
+   "id": "NOR-011",
+   "title": "Søknad om tillatelse etter forurensningslovens § 29. Mottak av ikke forurensede gravemasser til oppstart av lukking og istandsetting - Heen grustak, Ringerike kommune",
+   "titleEn": "Application to take clean excavated soil at the Heen gravel pit, Ringerike",
+   "publisher": "Feste Nordøst AS, published by the County Governor (Statsforvalteren)",
+   "authors": "Not stated",
+   "category": "Project",
+   "date": "2020-01-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Dato: 22.01.2020",
+   "studyPeriod": "Not specified",
+   "language": "Norwegian",
+   "countries": [
+    "Norway"
+   ],
+   "basins": [
+    "no-rivers"
+   ],
+   "counties": [
+    "Buskerud"
+   ],
+   "location": "Heen, Hønefoss, Ringerike, Buskerud",
+   "rivers": [
+    "Ådalselva"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Permits",
+    "Pit restoration",
+    "Riverbank stability",
+    "Water quality",
+    "Community opposition"
+   ],
+   "summary": "Consultants for the operator of the Heen gravel pit applied to refill worked-out parts with 1,020,000 cubic metres of clean excavated soil. The pit lies east of the Ådalselva river, about 5 kilometres north of Hønefoss. Papers in the file put yearly extraction at about 250 thousand tonnes and the remaining sand and gravel at about 6.75 million tonnes. The attached mining concession of 28 November 2016 records objections. An environmental group said digging towards the Ådalselva had left a strip only five metres wide and warned of landslides and polluted drinking water. The county governor asked that the river be protected from runoff and pollution.",
+   "hasLocalSummary": false,
+   "limitations": "Figures are written as in the source, with a comma for decimals and a point for thousands. An application by the operator's consultants; the decision is not included. The pit is beside the river, not in it, and the objections are as summarised in the attached concession. English headline and summary are machine-assisted translations.",
+   "url": "https://www.statsforvalteren.no/contentassets/32a5ef426c65425481abf0a0900f1e7a/soknad---feste-nordost-as---heen-grustak.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "3: 700 000 m3 SUM: 1 020 000 m3",
+    "Grusuttaket ligger ca. 5 km nord for Hønefoss, øst for Ådalselva",
+    "Uttakets størrelse årlig: ca. 250.000 tonn",
+    "Uttakets størrelse totalt: ca 6,75 mill tonn",
+    "3503 HØNEFOSS Dato: 28.11.2016",
+    "nå igjen en smal arm på fem meter mot bebyggelse"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -517,9 +571,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Feste Nordøst AS, published by the County Governor (Statsforvalteren)",
+   "url": "https://www.statsforvalteren.no/",
+   "kind": "Project",
+   "languages": [
+    "Norwegian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-2",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-1",
    "date": "2026-12-22",

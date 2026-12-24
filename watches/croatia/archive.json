@@ -1655,6 +1655,102 @@
     "radovi ukljuduju samo dohranu"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "HRV-035",
+   "title": "Za namjeravani zahvat - uređenje obalnog pojasa sjeverno od luke Privlaka i uređenje obalnog pojasa na dijelu od ulice Grta do lučice Mletak, Općina Privlaka, Zadarska županija - nije potrebno provesti postupak procjene utjecaja na okoliš",
+   "titleEn": "Croatian ministry: no impact assessment needed for Privlaka coastal works with 81,390 m3 of beach fill",
+   "publisher": "Ministry of Environmental Protection and Green Transition, Croatia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-05-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Zagreb, 1 5. svibnja 2026. (the decision prints its date as \"Zagreb, 1 5. svibnja 2026.\" (spaces from the scan); read by hand as 2026-05-15; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "hr-coast"
+   ],
+   "counties": [
+    "Zadar County"
+   ],
+   "location": "Privlaka",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Environmental screening",
+    "Coastal works",
+    "Sand"
+   ],
+   "summary": "In a decision dated May 2026, Croatia's environment ministry finds that coastal works at Privlaka, Zadar County, do not need a full environmental impact assessment. Most of the works are in the sea. About 81,390 m3 of new material will be placed, which will change the shoreline, and excavation will produce about 3000 m3. The beach is to be filled with the excavated material and, where needed, with extra sand brought in, of the fine local type known as sabunara that is typical of the area. Groynes and an artificial islet are also planned. The ministry does not expect significant harm to the landscape.",
+   "hasLocalSummary": false,
+   "limitations": "Read from the machine-read text of a scanned decision; the source of the extra sand is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2026/20_05_2026_Rjesenje_obalni_pojas_Privlaka.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "nasipavati oko 81 390 m3 novog materijala",
+    "nastati oko 3000 m3 materijala",
+    "dodatni materijal pijeska sabunara"
+   ],
+   "siteType": "beach"
+  },
+  {
+   "id": "HRV-036",
+   "title": "Za namjeravani zahvat - uređenje javnih plaža Lovište i Mirce, Općina Orebić, Dubrovačko-neretvanska županija - nije potrebno provesti postupak procjene utjecaja na okoliš",
+   "titleEn": "Croatian ministry: no impact assessment needed for filling Lovište and Mirce beaches, Orebić",
+   "publisher": "Ministry of Environmental Protection and Green Transition, Croatia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-07-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Zagreb, 2 1 . srpnja 2026. (the decision prints its date as \"Zagreb, 2 1 . srpnja 2026.\" (spaces from the scan); read by hand as 2026-07-21; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "hr-coast"
+   ],
+   "counties": [
+    "Dubrovnik-Neretva County"
+   ],
+   "location": "Lovište beach, Orebić",
+   "rivers": [],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Environmental screening",
+    "Coastal works",
+    "Seabed habitat"
+   ],
+   "summary": "Croatia's environment ministry decided in July 2026 that works on the public beaches of Lovište and Mirce, in Orebić municipality, do not need a full environmental impact assessment. The plan describes covering rocky ground with fine-grained beach gravel and building groynes from large stones. The fill would cover 558.71 m2 at Lovište and 789.51 m2 at Mirce. At Lovište the works would take 415.93 m2 of marine habitat beyond the existing structures, while at Mirce the fill stays within its present footprint. The ministry expects fine particles to wash out during filling, but only locally and for as long as the works last.",
+   "hasLocalSummary": false,
+   "limitations": "Read from the machine-read text of a scanned decision; the source of the gravel is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2026/24_7_2026_rjesenje_plaze_loviste_mirce.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-23",
+   "figureQuotes": [
+    "Zagreb, 2 1 . srpnja 2026.",
+    "558,71 m2",
+    "789,51 m2",
+    "415,93 m2",
+    "iljunkom manjeg granulata"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1860,6 +1956,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-23-13",
+   "date": "2026-12-23",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-12",
    "date": "2026-12-23",
