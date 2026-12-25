@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "senegal",
  "records": [
   {
@@ -2781,6 +2781,54 @@
     "l’évolution du trait de côte de 2008 à 2023"
    ],
    "siteType": "Coast or beach"
+  },
+  {
+   "id": "SEN-059",
+   "title": "Rapport Etude d'Impact Environnementale et Sociale (EIES) des travaux physiques de restauration, protection et entretien de plages de Saly",
+   "titleEn": "First-phase study for Saly puts off dredging of 500,000 cubic metres of seabed sand until further studies",
+   "publisher": "HaskoningDHV UK Ltd. (hosted by the World Bank)",
+   "authors": "['Martine Leman', 'Al Assane Sene']",
+   "category": "Official",
+   "date": "2016-11-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date: 28 novembre 2016",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Senegal"
+   ],
+   "basins": [
+    "sn-coast"
+   ],
+   "counties": [
+    "Thiès"
+   ],
+   "location": "Saly beach, Mbour department, Thiès region",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Marine sand dredging",
+    "Coastal erosion",
+    "Environmental assessment"
+   ],
+   "summary": "The impact study for restoring the beaches of the Senegalese resort of Saly splits the work into two phases. The first would build 10 breakwaters and 5 groynes in the tourist zone, plus protection for the fishing village of Saly Niakh Niakhal. The second would dredge sand at sea to widen the hotel beaches, estimated at 500,000 cubic metres. Two possible dredging sites had been identified, but the study says more technical and environmental work was needed first, and that dredging could begin only after the World Bank had accepted a separate impact study. Later top-ups downstream of the last structure were put at 20 to 30 thousand cubic metres a year.",
+   "hasLocalSummary": false,
+   "limitations": "A plan made before the work; the volumes are estimates that later studies could change. The separate study of the marine sand source dates from 2020. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/961381482918271354/txt/SFG2789-EA-FRENCH-P146469-Box396342B-PUBLIC-Disclosed-12-26-2016.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Phase 1: financera les infrastructures de protection, y compris 10 brise-lames et 5 épis",
+    "estimé à 500000 m pour élargir les plages des hôtels",
+    "de l’ordre de 20.000 à 30.000m3/an",
+    "Deux sites potentiels de dragage en mer ont été identifiés"
+   ],
+   "siteType": "Beach and seabed"
   }
  ],
  "sources": [
@@ -3053,9 +3101,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "HaskoningDHV UK Ltd. (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-18",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-17",
    "date": "2026-12-24",

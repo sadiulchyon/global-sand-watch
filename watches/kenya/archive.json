@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "kenya",
  "records": [
   {
@@ -9779,6 +9779,55 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "KSW-208",
+   "title": "Lower Nzoia Irrigation Project: Resettlement Action Plan",
+   "titleEn": "Sand harvesters on the Nzoia river banks counted among those losing income to an irrigation scheme",
+   "publisher": "National Irrigation Board, Kenya (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2013-01-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 31st January 2013",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Kenya"
+   ],
+   "basins": [
+    "ke-lake-victoria"
+   ],
+   "counties": [
+    "Siaya"
+   ],
+   "location": "Simur Kondiek sub-location, Ugenya, Siaya County",
+   "rivers": [
+    "Nzoia"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Livelihoods",
+    "Riverbank sand harvesting",
+    "Resettlement",
+    "Compensation"
+   ],
+   "summary": "The resettlement plan for the Lower Nzoia irrigation scheme in western Kenya lists sand harvesters among the people whose income the works would affect. It says sand harvesting and brick making took place in particular pockets of the river banks, in the villages of Wadh Mbare and Ajuke in Simur Kondiek sub-location and Adeda, Nyadenda and Lwanga in Siranga sub-location, and were mostly done by young people. The plan treats sand harvesters and fishermen as vulnerable groups entitled to extra help. It sets aside KES 28,065,000 to restore livelihoods, worked out at KES 50,000 for each of about 564 vulnerable people, including fishermen, sand harvesters and landless labourers.",
+   "hasLocalSummary": false,
+   "limitations": "A resettlement plan, not a study of sand extraction. A 2015 study for the flood dykes on the same river names the same villages. It gives no amount of sand, no number of harvesters and no assessment of effects on the river.",
+   "url": "https://documents1.worldbank.org/curated/en/647951468041381728/txt/RP13950v10P11700WSCRP0RAP00013FEB13.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "approximately 564 vulnerable persons",
+    "KES 50,000 to each vulnerable household affected",
+    "a total of KES 28,065,000 for livelihood restoration"
+   ],
+   "siteType": "River bank"
   }
  ],
  "sources": [
@@ -10391,9 +10440,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "National Irrigation Board, Kenya (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-14",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-13",
    "date": "2026-12-24",

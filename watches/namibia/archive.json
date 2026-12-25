@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "namibia",
  "records": [
   {
@@ -2915,6 +2915,56 @@
     "Rundu Town Council intends to formalise sand mining operations occurring within its townlands boundaries"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "NAM-064",
+   "title": "Environmental Clearance Certificate: Sand Mining Activities in the Upper Reaches of the Swakop River on Farm Osona No. 65, Otjozondjupa Region",
+   "titleEn": "Environmental clearance and conditions for mining sand in the upper Swakop River on Farm Osona",
+   "publisher": "Office of the Environmental Commissioner, Ministry of Environment, Forestry and Tourism, Namibia (via Environmental Information Service Namibia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-06-05",
+   "dateKind": "Issued",
+   "dateEvidence": "Source page: 2020-06-05",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Namibia"
+   ],
+   "basins": [
+    "na-other"
+   ],
+   "counties": [
+    "Otjozondjupa"
+   ],
+   "location": "Upper Swakop River, Farm Osona No. 65, Okahandja, Otjozondjupa Region",
+   "rivers": [
+    "Swakop River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental clearance",
+    "Riverbed sand mining",
+    "Permit conditions",
+    "Groundwater",
+    "Rehabilitation"
+   ],
+   "summary": "Namibia's environmental commissioner cleared Namibia Construction to mine sand in the upper reaches of the Swakop River on Farm Osona for three years. The certificate sets conditions for sand and gravel mining. The company needs a valid permit from the relevant authority for mining in the riverbed. Sand must be taken in shallow layers so that pools do not form, and groundwater must not be exposed. The holder must keep an account of the sand mined and trucked out, work only in the daytime, and keep its pits away from highways, railway lines, reservoirs, canals and buildings. For every tree destroyed, two must be planted, preferably of native species. The conditions say manual mining is preferred to other methods.",
+   "hasLocalSummary": false,
+   "limitations": "Machine-read scan with some garbled words. It is the permit for the site whose later compliance report is also in this archive; it gives no volumes and does not show whether the conditions were met.",
+   "url": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/1114_ECC%20Old_Sand%20mining%20Swakop%20River_Farm%20Osona%20No%2065.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "This environmental clearance is valid for a period of 3 (three) years",
+    "Restricted working hours"
+   ],
+   "siteType": "Riverbed"
   }
  ],
  "sources": [
@@ -3057,9 +3107,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Office of the Environmental Commissioner, Ministry of Environment, Forestry and Tourism, Namibia (via Environmental Information Service Namibia)",
+   "url": "https://the-eis.com/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-10",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-9",
    "date": "2026-12-24",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "cameroon",
  "records": [
   {
@@ -1980,6 +1980,54 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "CMR-042",
+   "title": "Regional Environmental Assessment (REA) of the Kribi Region",
+   "titleEn": "Regional assessment describes sand digging on the beaches and river mouth at Kribi",
+   "publisher": "National Hydrocarbon Corporation (SNH), Cameroon (hosted by the World Bank)",
+   "authors": "['Royal Haskoning']",
+   "category": "Official",
+   "date": "2008-02-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 February 2008",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cameroon"
+   ],
+   "basins": [
+    "cm-rivers"
+   ],
+   "counties": [
+    "South"
+   ],
+   "location": "Nziou beach, Kribi, Ocean division, South region",
+   "rivers": [
+    "Kienke"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand mining",
+    "Coastal erosion",
+    "Livelihoods",
+    "Local government control"
+   ],
+   "summary": "A regional environmental assessment for the planned gas power project at Kribi describes how builders' sand was being taken from the coast. The main points were the estuary of the Kienke river, the beach south of Bongandoue and Nziou beach north of the town. Workers dug the beaches and sometimes took sand from the water at low tide. The report puts the workforce at 25 to 30 people and output at 5 to 20 trucks a day, between May and October each year. Transporters once ran the trade, but the urban municipality had taken control of it. The authors say the digging spoils the beach landscape and shrinks the beaches, and they recommend measures on coastal sand extraction to prevent degradation.",
+   "hasLocalSummary": false,
+   "limitations": "The assessment was prepared for a gas and power project and gives only a short account of sand extraction. The number of trucks is an estimate with no volume, and the text is a machine reading of a scanned report.",
+   "url": "https://documents1.worldbank.org/curated/en/959631468223787498/txt/E18210v140EA0P17332B01PUBLIC10paper.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "In total, 25 to 30 people work on the beaches",
+    "extract a volume of 5 to 20 trucks per day"
+   ],
+   "siteType": "Beach and estuary"
   }
  ],
  "sources": [
@@ -2232,9 +2280,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "National Hydrocarbon Corporation (SNH), Cameroon (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-11",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-10",
    "date": "2026-12-24",

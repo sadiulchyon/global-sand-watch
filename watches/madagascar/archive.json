@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "madagascar",
  "records": [
   {
@@ -963,6 +963,53 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "MDG-022",
+   "title": "Étude d'Impact Environnemental et Social (EIES) et Plan de Gestion Environnementale et Sociale (PGES): Réhabilitation du captage drainant, en renforcement de la station de production d'eau potable d'Ankadivoribe pour desservir la zone Sud",
+   "titleEn": "Water intake study finds sand digging cuts and fills the bed of the Sisaony at Ankadivoribe",
+   "publisher": "National Water Project, Madagascar (hosted by the World Bank)",
+   "authors": "['BRL Ingénierie']",
+   "category": "Official",
+   "date": "2026-06-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: PUBLIE LE 03 JUIN 2026",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Madagascar"
+   ],
+   "basins": [
+    "mg-rivers"
+   ],
+   "counties": [
+    "Analamanga"
+   ],
+   "location": "Ankadivoribe, Atsimondrano district, Analamanga",
+   "rivers": [
+    "Sisaony"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Channel incision",
+    "Water quality",
+    "Livelihoods",
+    "Drinking water supply"
+   ],
+   "summary": "An impact study for rebuilding a drinking-water intake at Ankadivoribe, south of Antananarivo, describes sand digging in the low-water bed of the Sisaony. Floods bring in sand and gravel that diggers then remove. The study says this changes the river for a time or in places, cutting the bed in some stretches and filling it in others, and adds to the suspended solids that give the water a poor quality rating. Digging and moving sand is listed among the main local occupations. Surveys for related schemes nearby put average monthly income from sand extraction at 305,000 ariary. The planned works would restrict access to the river bank, including sand-digging areas, during construction.",
+   "hasLocalSummary": false,
+   "limitations": "The study concerns a water intake and does not measure how much sand is removed. The income figure comes from surveys for neighbouring schemes. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099092426154035457/txt/P174477-35053101-b530-4053-b585-ebf7d0ec47cb.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Extraction de sable 305 000 Ar 305 000 Ar"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -1078,6 +1125,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-8",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-7",
    "date": "2026-12-24",
