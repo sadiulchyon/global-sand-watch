@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "chile",
  "records": [
   {
@@ -10816,6 +10816,55 @@
     "sólo Dowling y Schilling cuenta con permisos de extracción"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "CHL-222",
+   "title": "DECLARA LA EJECUCIÓN SATISFACTORIA DEL PROGRAMA DE CUMPLIMIENTO Y PONE TÉRMINO AL PROCEDIMIENTO ADMINISTRATIVO SANCIONATORIO",
+   "titleEn": "Chile’s environment regulator closes case against Minera Santa Laura over excess Maipo River aggregate extraction",
+   "publisher": "Superintendencia del Medio Ambiente",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-05-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 de mayo de 2022",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Santiago Metropolitan Region"
+   ],
+   "location": "Maipo River downstream of the Maipo bridge, San Bernardo, Santiago Metropolitan Region, Chile",
+   "rivers": [
+    "Maipo River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Enforcement",
+    "Excess extraction",
+    "Compliance programme",
+    "Discharge to river"
+   ],
+   "summary": "The environmental superintendency declared that Compañía Minera Santa Laura had carried out its compliance programme and ended the sanction case opened in October 2018. The company digs aggregates in the Maipo River channel at San Bernardo, in a sector between kilometres 8.0 and 10.5 downstream of the Maipo bridge. The charges were that it exceeded the monthly extraction rate authorised for July 2015, processed aggregates at a plant beside the extraction area against its approval, missed air quality monitoring, and had a channel outside the approved area. The case therefore ends without a fine, on the finding that the programme was fulfilled.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://snifa.sma.gob.cl/General/Descargar/2064500052235",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Extracción de áridos en Río Maipo Sector Km. 8.0 al 10.5 Aguas Abajo Puente Maipo",
+    "19 de octubre de 2018",
+    "Superar la tasa de extracción mensual autorizada para el mes de julio de 2015"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -11481,6 +11530,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-37",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-36",
    "date": "2026-12-24",

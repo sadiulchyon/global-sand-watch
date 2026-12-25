@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "panama",
  "records": [
   {
@@ -2108,6 +2108,101 @@
     "Grava de río El Bongo y Boquerón, Bugaba y Boquerón, Chiriquí 2 210.15 En evaluación"
    ],
    "siteType": "Nearshore seabed"
+  },
+  {
+   "id": "PAN-044",
+   "title": "Realizan inspección ocular ante posible contaminación del cauce de los ríos Cabobré y Pacora",
+   "titleEn": "Panama inspects the Cabobré River after a complaint of illegal extraction beside a bridge",
+   "publisher": "Ministerio de Ambiente de Panamá (MiAMBIENTE)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-08-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 agosto, 2021",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Panamá"
+   ],
+   "location": "Los Lotes, San Martín, Panamá, Panama",
+   "rivers": [
+    "Cabobré River"
+   ],
+   "materials": [
+    "Non-metallic mineral"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Inspection",
+    "Bridge risk",
+    "Public complaint"
+   ],
+   "summary": "After a citizen’s complaint, technical staff of Panama’s environment ministry inspected the Cabobré River at Los Lotes, in the San Martín township, where non-metallic mineral was allegedly being extracted illegally from the edges of the channel. They reported tyre tracks leading towards the foundations of the bridge over the river and evident excavations at its base. The ministry said it would prepare a technical report to open an investigation and determine how far residents of Los Lotes were responsible for the alleged extraction. The same visit checked turbid water reaching the Pacora River from a pipe, which the complaint links to a housing development.",
+   "hasLocalSummary": false,
+   "limitations": "The extraction is described as alleged, and the ministry does not say whether the mineral was sand, gravel or stone. English headline and summary are machine-assisted translations.",
+   "url": "https://miambiente.gob.pa/realizan-inspeccion-ocular-ante-posible-contaminacion-del-cauce-de-los-rios-cabobre-y-pacora/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [],
+   "siteType": "River"
+  },
+  {
+   "id": "PAN-045",
+   "title": "Consorcio Transcaribe y Meco incumplen con EIA",
+   "titleEn": "Road builders charged over gravel taken beside the Chiriquí Viejo River in Panama",
+   "publisher": "La Estrella de Panamá",
+   "authors": "Marlene Testa",
+   "category": "News",
+   "date": "2017-01-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11/01/2017",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Panama"
+   ],
+   "basins": [
+    "pa-rivers"
+   ],
+   "counties": [
+    "Chiriquí"
+   ],
+   "location": "Aserrío de Gariché, Bugaba, Chiriquí, Panama",
+   "rivers": [
+    "Chiriquí Viejo River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Prosecution",
+    "Road building",
+    "River diversion",
+    "Bank erosion",
+    "Unpermitted extraction"
+   ],
+   "summary": "Prosecutors in Chiriquí charged members of the firms Transcaribe Trading and Constructora Meco with an environmental offence over material dug for the road from Paso Canoas to Puerto Armuelles. The approved impact study foresaw 220,871 cubic metres of gravel from 44.75 hectares at Progreso, Barú. According to a lawyer for the complainant, about 400,000 cubic metres came instead from land at Aserrío de Gariché near the Chiriquí Viejo River, where a wall was built to divert the water. Prosecutors confirmed the wall had no authorisation. A forensic report found that it alters the natural channel and may cause erosion and landslides. The road contract was worth $114.0 million.",
+   "hasLocalSummary": false,
+   "limitations": "The larger volume is the claim of the complainant’s lawyer; the outcome of the case is not known. English headline and summary are machine-assisted translations.",
+   "url": "https://www.laestrella.com.pa/panama/nacional/meco-consorcio-incumplen-transcaribe-BULE65056",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "En un área de 44.75 hectáreas se extraerían 220,871 mts3 de grava",
+    "se extrájo el doble ( 400,000 mts3)",
+    "por un monto de $114.0 millones"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -2243,6 +2338,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-14",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-13",
    "date": "2026-12-24",

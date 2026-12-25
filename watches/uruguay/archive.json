@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "uruguay",
  "records": [
   {
@@ -1507,6 +1507,56 @@
     "por el término de tres meses"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "URY-031",
+   "title": "APROBACION DEL CUADRO DE VALORES PROPUESTO POR LA DIRECCION NACIONAL DE HIDROGRAFIA",
+   "titleEn": "Uruguay raises fees for digging sand, gravel and shell from public riverbeds and coasts by 5.01% from July 2025",
+   "publisher": "Ministerio de Transporte y Obras Públicas",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-07-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Promulgación: 01/07/2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Uruguay"
+   ],
+   "basins": [
+    "uy-rivers"
+   ],
+   "counties": [],
+   "location": "Public riverbeds, coasts and banks, Uruguay",
+   "rivers": [
+    "Río de la Plata"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Shell"
+   ],
+   "topics": [
+    "Royalties",
+    "Permit",
+    "Regulation",
+    "Suspended permits"
+   ],
+   "summary": "Uruguay’s transport and public works ministry approved new fees that its hydrography directorate charges for permits to extract sand, gravel and shell from public riverbeds, coasts and banks. Prices rise by 5.01% on those in force, based on price changes between October 2024 and April 2025, and apply from 1 July 2025. The smallest permits are for 25 cubic metres of sand, 10 of gravel, 15 of mixed sand and gravel, and 10 of shell, a level meant to cover the cost of regular inspections. Fees for the Atlantic Ocean and the Río de la Plata stay on the list although most permits there have been suspended.",
+   "hasLocalSummary": false,
+   "limitations": "The table of fees is an image and was not read. English headline and summary are machine-assisted translations.",
+   "url": "https://www.impo.com.uy/bases/resoluciones-mtop/SN20250707001-2025",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "corresponde un aumento de un 5,01% sobre los precios vigentes",
+    "octubre 2024 - abril 2025",
+    "25 m³ (veinticinco metros cúbicos) de arena, 10 m³ (diez metros cúbicos) de canto rodado, 15 m³ (quince metros cúbicos) de arena y canto rodado y 10 m³ (diez metros cúbicos) de conchilla",
+    "rigen a partir del 1° de julio de 2025"
+   ],
+   "siteType": "River and coast"
   }
  ],
  "sources": [
@@ -1699,9 +1749,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministerio de Transporte y Obras Públicas",
+   "url": "https://www.impo.com.uy/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-17",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-16",
    "date": "2026-12-24",

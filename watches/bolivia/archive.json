@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "bolivia",
  "records": [
   {
@@ -2156,6 +2156,104 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "River"
+  },
+  {
+   "id": "BOL-044",
+   "title": "AUTO AGROAMBIENTAL PLURINACIONAL S2ª Nº 010/2024",
+   "titleEn": "Bolivian court keeps halt on aggregate digging along the edge of the Arenales River in Omereque",
+   "publisher": "Tribunal Agroambiental de Bolivia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-03-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 7 de marzo de 2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "Cochabamba"
+   ],
+   "location": "Arenales River, Omereque, Campero province, Cochabamba, Bolivia",
+   "rivers": [
+    "Arenales River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Court ruling",
+    "Precautionary measures",
+    "Environmental licence",
+    "Tree clearing",
+    "Aggregate washing"
+   ],
+   "summary": "Bolivia’s agro-environmental court rejected an operator’s appeal and upheld measures ordered in October 2023 by the judge of Aiquile. The judge had halted aggregate extraction in the strip beside the Arenales River until the municipality of Omereque gives express permission, and halted washing of the material until the operator shows an environmental licence. The operator was also told to stop clearing trees and to remove the material piled around trunks within 5 days. The municipality had authorised extraction of 6,000 cubic metres inside the river, but not in the safety strip. The court held that digging could go on in the permitted area only until the licence was presented.",
+   "hasLocalSummary": false,
+   "limitations": "The ruling words the authorised amount as a “surface of 6000m3”. The parties’ names are left out. English headline and summary are machine-assisted translations.",
+   "url": "https://arbol.tribunalagroambiental.bo/consultas/web/index.php?r=site/visorresoluciondoshtml&idresolucion=9922",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "otorgando el plazo de 5 días",
+    "en una superficie de 6000m3, dentro del río Arenales",
+    "Auto Definitivo de 24 de octubre de 2023"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "BOL-045",
+   "title": "JUZGADO AGROAMBIENTAL DE QUILLACOLLO PROMUEVE CONCILIACIÓN EN CONFLICTO POR USO DE ÁRIDOS",
+   "titleEn": "Bolivian agro-environmental court hears a dispute over aggregate extraction in the Tapacarí basin and Rocha River",
+   "publisher": "Tribunal Agroambiental (Bolivia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-10-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17/10/2024",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Bolivia"
+   ],
+   "basins": [
+    "bo-rivers"
+   ],
+   "counties": [
+    "Cochabamba"
+   ],
+   "location": "Rocha River, Quillacollo, Cochabamba, Bolivia",
+   "rivers": [
+    "Rocha River",
+    "Tapacarí River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Conflict",
+    "Court conciliation",
+    "Irrigation",
+    "Local government"
+   ],
+   "summary": "The agro-environmental court in Quillacollo held a conciliation hearing on 16 October over what the tribunal calls excessive use of aggregates in the Tapacarí basin and the Rocha River, in Cochabamba. The departmental irrigation service (SEDERI) had asked for it. The departmental government, the municipalities of Sipe Sipe, Santivañez, Capinota and Tapacarí, and a regional union of irrigators from Itapaya took part. The judge said important decisions had been taken but would be considered at a further hearing, so the outcome was still open. He described the aim as settling the conflict peacefully for the benefit of all the communities affected.",
+   "hasLocalSummary": false,
+   "limitations": "A court press note; it does not say what the parties proposed, who extracts the material or how much. English headline and summary are machine-assisted translations.",
+   "url": "https://www.tribunalagroambiental.bo/2024/10/17/juzgado-agroambiental-de-quillacollo-promueve-conciliacion-en-conflicto-por-uso-de-aridos/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "ayer miércoles 16 de octubre"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -2378,9 +2476,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Tribunal Agroambiental de Bolivia",
+   "url": "https://arbol.tribunalagroambiental.bo/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Tribunal Agroambiental (Bolivia)",
+   "url": "https://www.tribunalagroambiental.bo/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-12",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-11",
    "date": "2026-12-24",
