@@ -25,6 +25,14 @@ export function worldRegion(basinRegion) {
   return WORLD_REGIONS.includes(name) ? name : '';   // "Global" and unknown names have no world region
 }
 
+// Global North: UNCTAD's developed economies (https://unctadstat.unctad.org/EN/Classifications/DimCountries_All_Hierarchy.pdf,
+// read 24 December 2026), under the names used in this archive. Every other country is counted as Global South.
+export const GLOBAL_NORTH = new Set(['Bermuda', 'Canada', 'Greenland', 'United States', 'Israel', 'Japan', 'South Korea', 'Australia', 'New Zealand',
+  'Albania', 'Andorra', 'Austria', 'Belarus', 'Belgium', 'Bosnia and Herzegovina', 'Bulgaria', 'Croatia', 'Cyprus', 'Czechia', 'Denmark', 'Estonia',
+  'Faroe Islands', 'Finland', 'France', 'Germany', 'Greece', 'Hungary', 'Iceland', 'Ireland', 'Italy', 'Kosovo', 'Latvia', 'Liechtenstein', 'Lithuania',
+  'Luxembourg', 'Malta', 'Moldova', 'Monaco', 'Montenegro', 'Netherlands', 'North Macedonia', 'Norway', 'Poland', 'Portugal', 'Republic of Serbia',
+  'Romania', 'Russia', 'San Marino', 'Serbia', 'Slovakia', 'Slovenia', 'Spain', 'Sweden', 'Switzerland', 'Ukraine', 'United Kingdom']);
+
 // UNEP (2026), Sand and Sustainability: An Essential Resource for Nature and Development, Executive Summary p. XIV:
 // "Closing them requires coordinated action across six fronts." Labels are the report's headings; each quote is the
 // first sentence under the heading. The matching rules are in scripts/adapters.mjs.

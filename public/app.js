@@ -2,6 +2,7 @@ import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
 import {showCompare} from './compare.js';
+import {drawBands, bandTips} from './bands.js';
 import {ABSTRACT_KINDS, LICENCES, FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, normalize, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
@@ -494,6 +495,7 @@ function archivePage(params) {
   // Mapped locations are shown from the start; basins and unmapped records wait for their switch. An explicit choice wins at every zoom.
   let placeMode = params.places || '', studyMode = params.studies || '';
   let noPlaceMode = params.noplace || '', basinMode = params.basins || '', baseMode = params.base || (params.streets === 'off' ? 'off' : '');
+  let bandMode = ['number', 'percent'].includes(params.bands) ? params.bands : '';   // latitude and longitude chart: closed, number or percent
   // Under the Research filter the country rings are on too: papers naming only a country show there (owner, 15 December 2026).
   const showNoPlace = () => noPlaceMode ? noPlaceMode === 'on' : f.site === 'none' || f.layer === RESEARCH;
   const showBasins = () => basinMode ? basinMode === 'on' : Boolean(f.basin);
@@ -536,8 +538,10 @@ function archivePage(params) {
           <span class="key-group" role="group" aria-label="Basemap, shown once zoomed in"><span class="key-head">Basemap</span><button type="button" class="key" data-key="base" data-base="street" aria-pressed="true" title="Once zoomed in, show an OpenStreetMap street map with English labels (towns, roads, rivers) under the map. Select again to turn off"><i aria-hidden="true"></i>Street</button><button type="button" class="key" data-key="base" data-base="hillshade" aria-pressed="false" title="Once zoomed in, show a plain light relief map (hill shading, water) under the map. Select again to turn off"><i aria-hidden="true"></i>Hillshade</button><button type="button" class="key" data-key="base" data-base="terrain" aria-pressed="false" title="Once zoomed in, show OpenTopoMap's terrain map (contours, hill shading) under the map. Select again to turn off"><i aria-hidden="true"></i>Terrain</button><button type="button" class="key" data-key="base" data-base="satellite" aria-pressed="false" title="Once zoomed in, show a cloud-free Sentinel-2 satellite mosaic (10 m pixels) under the map. Select again to turn off"><i aria-hidden="true"></i>Satellite</button></span>
         </div>
         <div class="map-colors" role="group" aria-label="Map colors"><span>Colors</span><button type="button" data-colors="teal">Teal</button><button type="button" data-colors="sand">Sand</button></div>
+        <button type="button" class="read-map" aria-expanded="false" aria-controls="map-bands" title="Plot the records in view by latitude and longitude">Latitude &amp; longitude <span aria-hidden="true">+</span></button>
         <button type="button" class="read-map" aria-expanded="false" aria-controls="map-guide">Map guide <span aria-hidden="true">+</span></button>
       </div>
+      <section class="bands" id="map-bands" aria-label="Records by latitude and longitude" hidden></section>
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
         <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Illegal or unregulated keeps records whose title, summary or topics use such words (unlicensed, without a permit, smuggling, theft, mafia and similar), as red dots. It reflects the source's wording, not a legal finding. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year on a dark map: a dot appears when a place is first named and grows as more records name it, orange for press and official records, blue for research. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
@@ -649,7 +653,7 @@ function archivePage(params) {
   const size = () => host.clientWidth + 'x' + host.clientHeight;
   let previous = '';
   const address = () => history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort,
-    view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, base: baseMode, year: tyear ?? ''}));
+    view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, base: baseMode, bands: bandMode, year: tyear ?? ''}));
   const drawTimeline = records => {
     const by = new Map();
     let undated = 0, last = 0, first = 9999;
@@ -692,8 +696,24 @@ function archivePage(params) {
   };
   // A year's time on screen: short for the thin early years, longer where the records crowd in.
   const stepTime = () => tl ? (REDUCED ? 1200 : 380 + 620 * Math.sqrt(tl.counts[tyear - tl.lo] / tl.top)) / speed : 0;
+  // The records in view by latitude and longitude, for the dots switched on and up to the year shown.
+  const bandsHost = $('#map-bands', view), bandsButton = $('[aria-controls=map-bands]', view);
+  const showBands = () => {
+    bandsHost.hidden = !bandMode;
+    bandsButton.setAttribute('aria-expanded', String(Boolean(bandMode)));
+    $('span', bandsButton).textContent = bandMode ? '−' : '+';
+    if (!bandMode) return;
+    drawBands(bandsHost, {records: current.filter(r => r.layer === RESEARCH ? showStudies() : showPlaces()), archive: state.records, yearOf, year: tl ? tyear : null, site: f.site, percent: bandMode === 'percent',
+      narrowed: current.length < state.records.length || !showStudies() || !showPlaces(), local: Boolean(f.country || f.site || f.basin || f.region || f.river || isRegionView(mview)), halves: !f.country && !(f.site && f.site !== 'none')});
+  };
+  bandTips(bandsHost);
+  bandsButton.addEventListener('click', () => { bandMode = bandMode ? '' : 'number'; showBands(); address(); });
+  bandsHost.addEventListener('click', e => {
+    const mode = e.target.closest('[data-bands]')?.dataset.bands;
+    if (mode) { bandMode = mode; showBands(); address(); }
+  });
   const showTime = (animate = true, span = 0) => {
-    if (!tl) return;
+    if (!tl) { showBands(); return; }
     const on = tyear != null, at = on ? tyear - tl.lo : tl.counts.length - 1, ended = on && !playing && tyear >= tl.hi;
     timeline.dataset.on = String(on);
     timeline.dataset.playing = String(Boolean(playing));
@@ -710,6 +730,7 @@ function archivePage(params) {
     $('.tl-all', timeline).hidden = !on;
     $('.tl-speed', timeline).hidden = !on;
     $('.tl-speed', timeline).textContent = `${speed}×`;
+    showBands();
     if (!on) return;
     const year = $('.tr-year', readout), moving = animate && !REDUCED;
     if (year.textContent !== String(tyear)) {
@@ -946,7 +967,7 @@ function archivePage(params) {
     if (value) { applyMapColors(value); showColors(); if (tyear != null) showTime(false); }
   });
   showColors();
-  $('.read-map', view).addEventListener('click', e => {
+  $('[aria-controls=map-guide]', view).addEventListener('click', e => {
     const guide = $('#map-guide', view);
     guide.hidden = !guide.hidden;
     e.currentTarget.setAttribute('aria-expanded', String(!guide.hidden));
