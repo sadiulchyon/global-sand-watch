@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "new-zealand",
  "records": [
   {
@@ -3774,6 +3774,56 @@
     "4 March 2019"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "NZL-077",
+   "title": "Gravel extraction curtailed",
+   "titleEn": "Gravel extraction curtailed",
+   "publisher": "Otago Daily Times (New Zealand)",
+   "authors": "Marjorie Cook",
+   "category": "News",
+   "date": "2008-12-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Sunday, December 21, 2008",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "New Zealand"
+   ],
+   "basins": [
+    "nz-rivers"
+   ],
+   "counties": [
+    "Otago"
+   ],
+   "location": "Cardrona River at the Ballantyne Road bridge, Wanaka, Otago",
+   "rivers": [
+    "Cardrona River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Permits and licences",
+    "River gravel extraction",
+    "Landscape protection",
+    "Community opposition"
+   ],
+   "summary": "Hearing commissioners for Queenstown Lakes District Council sharply reduced the plans of Wanaka Landfill Ltd to take and process gravel at the Cardrona River. Of two consents sought, they granted one for five years, against the 15 years requested, and refused the other. They held that the whole river is an outstanding natural landscape and that such industrial activity was no longer appropriate there. The company's director had told the hearing that gravel had been taken from the river for more than 40 years and that local demand for aggregate was growing. Neighbours had objected to dust, noise and visible works.",
+   "hasLocalSummary": false,
+   "limitations": "",
+   "url": "https://www.odt.co.nz/regions/queenstown-lakes/gravel-extraction-curtailed",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "considered two gravel extraction consents",
+    "granted one a limited, five-year consent and rejected the other entirely",
+    "wanted a 15-year operation",
+    "gravel had been extracted from the Cardrona River for more than 40 years"
+   ],
+   "siteType": "Riverbed"
   }
  ],
  "sources": [
@@ -3976,9 +4026,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Otago Daily Times (New Zealand)",
+   "url": "https://www.odt.co.nz/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-22",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-21",
    "date": "2026-12-24",
