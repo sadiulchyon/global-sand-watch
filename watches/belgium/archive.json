@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "watch": "belgium",
  "records": [
   {
@@ -1091,6 +1091,55 @@
     "in het Natura 2000 gebied SBZ-H Vlaamse Banken"
    ],
    "siteType": "Seabed"
+  },
+  {
+   "id": "BEL-024",
+   "title": "Update baggerwerken Blankenberge",
+   "titleEn": "About 40,000 m³ of sand from the Blankenberge harbour channel goes onto the beach next to it",
+   "publisher": "Agentschap Maritieme Dienstverlening en Kust (Flemish government)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-02-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Gepubliceerd op 27 februari 2023",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Belgium"
+   ],
+   "basins": [
+    "north-sea"
+   ],
+   "counties": [
+    "West Flanders"
+   ],
+   "location": "Blankenberge, West Flanders",
+   "rivers": [
+    "North Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Dredging",
+    "Beach nourishment"
+   ],
+   "summary": "The Flemish coastal agency said dredging of the channel to the Blankenberge marina would start in the week of 27 February 2023. Storms had again filled the western side with sand, leaving only a narrow passage for boats. About 40,000 m³ of sand was expected to be moved and pumped along the waterline of the beach east of the channel. The work was to take about four weeks. A 600-metre breakwater, due to be started later that year, is meant to keep more sand out of the harbour.",
+   "hasLocalSummary": false,
+   "limitations": "The figures are forecasts made before the work started. English headline and summary are machine-assisted translations.",
+   "url": "https://www.agentschapmdk.be/nl/nieuws/baggerwerken-blankenberge",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "De week van 27 februari starten de baggerwerken",
+    "40.000 m³ zand verplaatst worden",
+    "vermoedelijk vier weken duren",
+    "een constructie van 600 meter in zee",
+    "opgespoten vlak aan de waterkant van het strand"
+   ],
+   "siteType": "harbour and beach"
   }
  ],
  "sources": [
@@ -1243,9 +1292,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Agentschap Maritieme Dienstverlening en Kust (Flemish government)",
+   "url": "https://www.agentschapmdk.be/",
+   "kind": "Official",
+   "languages": [
+    "Dutch"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-9",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-8",
    "date": "2026-12-23",

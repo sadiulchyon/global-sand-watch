@@ -90,6 +90,7 @@ SMALL_ISLANDS = {'PYF', 'COK', 'NIU', 'WLF', 'MSR', 'CYM', 'VGB', 'AIA', 'TCA', 
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
 REVIEWED_WRONG = {  # 23 December 2026: first six lines, namesakes, offshore sites or a distant centre
+                  'argentina:ARG-107', 'peru:PER-102', 'canada:CAN-104', 'canada:CAN-107', 'canada:CAN-110',
                   'brazil:BRA-408', 'brazil:BRA-433', 'argentina:ARG-084',
                   'costa-rica:CRI-096', 'costa-rica:CRI-047', 'canada:CAN-069', 'united-states:USA-814', 'brazil:BRA-359',
                   'argentina:ARG-068', 'brazil:BRA-281', 'india:IND-7342', 'india:IND-7352', 'poland:POL-052',
@@ -112,6 +113,7 @@ REVIEWED_WRONG = {  # 23 December 2026: first six lines, namesakes, offshore sit
                   'south-korea:KOR-099', 'india:IND-2407', 'mekong:MSW-942',
     'india:IND-6903', 'india:IND-6909', 'india:IND-6977', 'morocco:MAR-178', 'senegal:SEN-053', 'uzbekistan:UZB-077',   # round of 23 December 2026: wrong namesake, or several places
     'south-korea:KOR-262', 'south-korea:KOR-263', 'south-korea:KOR-264', 'south-korea:KOR-257', 'south-korea:KOR-256', 'bangladesh:BSW-407f74f307023857', 'india:IND-7363',   # round 5: offshore sites or a wrong namesake
+    'china:CHN-2399', 'georgia:GEO-210', 'indonesia:IDN-487', 'japan:JPN-086', 'japan:JPN-096', 'japan:JPN-097', 'japan:JPN-099', 'japan:JPN-100', 'kazakhstan:KAZ-059', 'singapore:SGP-031', 'south-korea:KOR-286', 'south-korea:KOR-293', 'uzbekistan:UZB-099', 'viet-nam:VNM-537',   # 24 December 2026, Asia round: offshore sites, or several places far apart
 }
 # Current or common names that the place lists hold under an older spelling (checked against the lists, 8 December 2026).
 ALIASES = {

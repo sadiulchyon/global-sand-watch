@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "russia",
  "records": [
   {
@@ -5961,6 +5961,104 @@
     "может достигать и двух метров в год"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "RUS-123",
+   "title": "Следователи не нашли состава экологического преступления в деле об «островах на Волге»",
+   "titleEn": "Investigators find no environmental crime in the sand islands built on the Volga near Kazan",
+   "publisher": "Business Online",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2014-12-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 Декабря 2014",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Russia"
+   ],
+   "basins": [
+    "ru-european"
+   ],
+   "counties": [
+    "Tatarstan"
+   ],
+   "location": "Kuibyshev Reservoir near Zaymishche, Zelenodolsk District, Tatarstan",
+   "rivers": [
+    "Volga"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "dredging",
+    "criminal investigation",
+    "reservoir",
+    "community complaints"
+   ],
+   "summary": "Investigators checking the filling of the Volga shore in the Kuibyshev Reservoir, Zelenodolsk District, found no environmental crime within their remit. Citing experts, they said dredging and sand extraction there posed no real threat to residents' health and had only a minor effect on one part of the environment, destroying some plankton. They did find illegal tree felling and hydraulic placing of sand without the required permits, and passed the material to Tatarstan's interior ministry. Federal environmental officials had earlier said the company PSO Kazan extracted construction sand in protected shore zones in breach of its licence. Residents of Zaymishche had repeatedly protested against the works, which began in 2011.",
+   "hasLocalSummary": false,
+   "limitations": "Reports the investigators' conclusions as relayed by a news agency. English headline and summary are machine-assisted translations.",
+   "url": "https://www.business-gazeta.ru/news/121303",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Они начались еще в 2011 году",
+    "«гидронамыв песка без необходимой разрешительной документации»"
+   ],
+   "siteType": "lake"
+  },
+  {
+   "id": "RUS-124",
+   "title": "Шадриков заявил о существовании в РТ черного рынка добычи полезных ископаемых",
+   "titleEn": "Tatarstan ecology minister describes a black market in sand dredged from the Kama and reservoirs",
+   "publisher": "Business Online",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-01-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23 Января 2024",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Russia"
+   ],
+   "basins": [
+    "ru-european"
+   ],
+   "counties": [
+    "Tatarstan"
+   ],
+   "location": "Kama River near Betki village; reservoirs of Tatarstan",
+   "rivers": [
+    "Kama"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal extraction",
+    "dredging",
+    "black market",
+    "enforcement"
+   ],
+   "summary": "Tatarstan's ecology minister said a black market exists for commonly occurring minerals. He said 81 decisions on dredging were in force in the republic's reservoirs, but local councils reported none allowing use of the dredged bed material, which in practice is sold through trading companies. As an example he cited illegal sand extraction recorded near the village of Betki, with sand stored on the bank of the Kama without a licence or a permit for the floating crane. A criminal case was refused because sale of the material was not proven. In 2023 the ministry recorded 226 violations and filed 12 damage claims worth more than 55 million roubles.",
+   "hasLocalSummary": false,
+   "limitations": "The minister's statements; the 2023 totals cover all subsoil use, not only sand. English headline and summary are machine-assisted translations.",
+   "url": "https://m.business-gazeta.ru/news/620848",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "действует 81 решение на проведение дноуглубительных работ",
+    "в 2023 году минэкологии РТ было выявлено 226 нарушений",
+    "из которых 12 — о возмещении вреда на общую сумму более 55 млн рублей",
+    "вблизи села Бетьки зафиксирован факт незаконной добычи песка"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -6593,9 +6691,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Business Online",
+   "url": "https://www.business-gazeta.ru/",
+   "kind": "News",
+   "languages": [
+    "Russian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-15",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-14",
    "date": "2026-12-23",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "finland",
  "records": [
   {
@@ -651,6 +651,56 @@
     "noston merenpohjasta imuruoppaamalla 15 vuoden kuluessa"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "FIN-014",
+   "title": "Lausunto ympäristövaikutusten arviointiohjelmasta: Metsähallitus, Morenia, kiviaineksen ottaminen Porin ja Merikarvian edustan merialueelta",
+   "titleEn": "Merikarvia asks for its waters to be dropped from a seabed gravel plan off Pori",
+   "publisher": "Lounais-Suomen ympäristökeskus (Southwest Finland Regional Environment Centre)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2005-02-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Turku 21.2.2005",
+   "studyPeriod": "Not specified",
+   "language": "Finnish",
+   "countries": [
+    "Finland"
+   ],
+   "basins": [
+    "fi-rivers"
+   ],
+   "counties": [
+    "Satakunta"
+   ],
+   "location": "Sea area off Merikarvia, Oura archipelago, Satakunta",
+   "rivers": [
+    "Bothnian Sea"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Seabed extraction",
+    "Environmental assessment",
+    "Fish spawning",
+    "Municipal opposition"
+   ],
+   "summary": "Morenia, part of the state forestry enterprise Metsähallitus, planned to take about 3 million cubic metres of aggregate from the seabed off Pori and Merikarvia over 10 years for construction, concrete, roads and railways. In this statement the regional environment authority set out what the impact assessment had to cover. The municipality of Merikarvia asked for the area off its coast to be dropped. It said the site lies beside the Oura archipelago, where the shoal is in places under 5 metres deep and which belongs to the Natura network, and that herring and grayling spawn there. It also asked for the effects on about 1,500 holiday and tourism properties to be assessed. Fishing groups also submitted their views.",
+   "hasLocalSummary": false,
+   "limitations": "Statement on the assessment programme, an early stage; later documents on the same project are held separately. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ymparisto.fi/sites/default/files/documents/Morenia_Yhteysviranomaisen_lausunto_arviointiohjelmasta_korjattu.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "noin 3 miljoonan kuutiometrin kiviainesten oton merenpohjasta 10 vuoden kuluessa",
+    "Ouran matalikon syvyys on paikoin alle 5 metriä",
+    "rannikon noin 1500 loma- ja matkailukäyttöön rakennetut"
+   ],
+   "siteType": "Offshore"
   }
  ],
  "sources": [
@@ -756,6 +806,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-6",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-5",
    "date": "2026-12-23",

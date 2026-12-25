@@ -24,6 +24,7 @@ Every record in `public/data/archive.json` has this shape. Every collection (cou
 | `topics` | string[] | The watch's own topic labels. |
 | `themes` | string[] | Set by the aggregator from `topics`, `materials` and the English title. |
 | `summary` | string | English summary following the Bangladesh Sand Watch editorial policy (place, figures, attribution). |
+| `abstractEn` | object | Research papers not in English: the abstract in English. `kind` is `translation` (our full translation) or `published` (the journal's own English abstract), both only where the paper's `licence` allows it (CC BY, BY-SA, BY-NC, BY-NC-SA, as listed in OpenAlex), or `summary` (a fuller account in our own words, for all other papers). `text`, `licence`. Shown on the record, searched, and in the CSV; the indexes set by rule do not read it. |
 | `hasLocalSummary` | boolean | Legacy field; always false for records kept here. |
 | `limitations` | string | Source limits, allegations, translation status, assumptions. |
 | `url`, `doi` | string | Original source link; DOI without the `https://doi.org/` prefix. |

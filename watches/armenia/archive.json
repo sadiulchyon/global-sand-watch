@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "armenia",
  "records": [
   {
@@ -1703,6 +1703,54 @@
    "collectedAt": "2026-12-22",
    "figureQuotes": [],
    "siteType": "River"
+  },
+  {
+   "id": "ARM-037",
+   "title": "Illegal Sand Mining in Tavush: Systemic Failures in Environmental Oversight Exposed",
+   "titleEn": "Illegal Sand Mining in Tavush: Systemic Failures in Environmental Oversight Exposed",
+   "publisher": "Azat TV",
+   "authors": "Lianna Kirakosyan",
+   "category": "News",
+   "date": "2026-12-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 07/12/2026, 18:30",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Armenia"
+   ],
+   "basins": [
+    "am-rivers"
+   ],
+   "counties": [
+    "Tavush province"
+   ],
+   "location": "Mayisyan Bridge, Tavush province",
+   "rivers": [
+    "Aghstev"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Water use",
+    "Fines",
+    "Environmental inspection",
+    "Permit breach"
+   ],
+   "summary": "Armenia's Environmental and Mining Inspection Body penalised a sand extraction firm working near the Mayisyan Bridge in Tavush, Azat TV reports, citing factor.am. The inspectorate said the company had taken water for industrial use, without a permit, from a pit dug in a protected wet area of the Aghstev river basin. It also lacked survey documents needed to control the limits of digging and broke rules on subsoil extraction. The fine was 1.3 million drams, environmental damage was put at 122,254 drams, and the unlawful water use was suspended.",
+   "hasLocalSummary": false,
+   "limitations": "",
+   "url": "https://azat.tv/en/tavush-krivoyshin-illegal-water-extraction-fine/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "the company was fined a total of 1.3 million AMD",
+    "the state assessing environmental damage at 122,254 AMD"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1835,9 +1883,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Azat TV",
+   "url": "https://azat.tv/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-8",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-7",
    "date": "2026-12-22",

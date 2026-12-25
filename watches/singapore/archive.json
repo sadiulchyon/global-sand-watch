@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-24",
  "watch": "singapore",
  "records": [
   {
@@ -1407,6 +1407,51 @@
     "given that 97 per cent of our sand imports comes from Malaysia"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "SGP-031",
+   "title": "Singapore port authority's letter rejecting a claim of illegal sand imports",
+   "titleEn": "Singapore port authority's letter rejecting a claim of illegal sand imports",
+   "publisher": "Maritime and Port Authority of Singapore",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-08-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 11 AUGUST 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Singapore"
+   ],
+   "basins": [
+    "sg-imports"
+   ],
+   "counties": [
+    "Singapore"
+   ],
+   "location": "Tuas, Singapore",
+   "rivers": [],
+   "materials": [
+    "sand"
+   ],
+   "topics": [
+    "Sand imports",
+    "Land reclamation",
+    "Government reply",
+    "Import controls"
+   ],
+   "summary": "The Maritime and Port Authority of Singapore wrote to the French magazine L'Usine Nouvelle about its article of 5 May 2025 on the country's future megaport. The letter rejects what it calls a serious and baseless claim that Singapore had illegally imported sand from neighbouring countries. It says sand is imported on a commercial basis and that importers must obey the laws of the source countries, take sand only from areas where this is allowed, hold the proper export papers and permits, and follow local environmental rules. Where it applies, Singapore's agencies check that the source country's environmental approvals are in order before contractors may start importing. The authority asked for the letter to be printed in full.",
+   "hasLocalSummary": false,
+   "limitations": "The government's own statement; it gives no quantities, source countries or reclamation details. The article it answers was not read.",
+   "url": "https://www.mpa.gov.sg/api/media/c4f5da62-95ac-473d-b103-aeeb1e6a9976/request-for-publication-of-clarification-to-l-usine-nouvelle-article-singapour-les-ambitions-du-futur-megaport-5-may-2025.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "published in the L’Usine Nouvelle on 5 May 2025"
+   ],
+   "siteType": "not stated"
   }
  ],
  "sources": [
@@ -1569,9 +1614,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Maritime and Port Authority of Singapore",
+   "url": "https://www.mpa.gov.sg/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-5",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-10-4",
    "date": "2026-12-10",

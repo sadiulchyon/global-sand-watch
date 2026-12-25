@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-24",
  "watch": "mali",
  "records": [
   {
@@ -2718,6 +2718,59 @@
    "collectedAt": "2026-12-13",
    "figureQuotes": [],
    "siteType": "riverbank"
+  },
+  {
+   "id": "MLI-056",
+   "title": "Mali - Bamako Water Supply Project : Mali -Projet d'Adduction d'Eau potable pour la ville de Bamako",
+   "titleEn": "Kabala water intake to end sand digging at Kalabancoro on the Niger, where thousands work, study says",
+   "publisher": "Projet AEP Kabala, République du Mali (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2012-03-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2012-03-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Mali"
+   ],
+   "basins": [
+    "niger"
+   ],
+   "counties": [
+    "Koulikoro"
+   ],
+   "location": "Kalabancoro, Niger River, Bamako",
+   "rivers": [
+    "Niger River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "river sand mining",
+    "displacement of sand workers",
+    "women",
+    "fishing",
+    "water supply"
+   ],
+   "summary": "The impact study for Bamako's Kabala water scheme describes busy sand and gravel digging where the river intake and pumping station would stand at Kalabancoro. Divers load canoes, trucks collect on the bank, and around 24 operators work the site. Their association counted 3050 members in September 2011, and 90% of those who gather up and resell spilled sand are women. Residents said fishing had almost stopped because of the digging. The works would end extraction at the site, so the study asks for a new digging site to be laid out. Citing a 2011 research paper, it puts extraction between Kangaba and Koulikoro at 15 to 20 million m3 from 2000 to 2006.",
+   "hasLocalSummary": false,
+   "limitations": "The regional volume is quoted from another study. Closure of the site was planned, not reported as done. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=17296995) gives the document date as \"2012-03-01T05:00:00Z\", and the first of the month may stand for the month only. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/448591468052816278/txt/E41390Mali0Fre02013020130Box374330B.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "environ 24 opérateurs",
+    "au nombre de 3050 adhérents, selon le dernier recensement effectué au mois de septembre 2011",
+    "90% des personnes qui ramassent sont des femmes",
+    "de l’ordre de 15 à 20 millions de m3 entre 2000 et 2006",
+    "courant le mois de juin 2011"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2890,9 +2943,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Projet AEP Kabala, République du Mali (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-10",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-13-9",
    "date": "2026-12-13",

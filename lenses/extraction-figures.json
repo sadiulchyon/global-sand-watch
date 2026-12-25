@@ -328,7 +328,19 @@
     {"id":"LIT-1228","text":"an annual sediment mining of 16 million tons","place":"Shi-ting River","scale":"river","kind":"rate","v":16000000,"unit":"ton"},
     {"id":"LIT-1242","text":"an average annual rate of ~42 Mm3","place":"Tiền River and the Vietnamese Mekong Delta","scale":"delta","kind":"rate","v":42000000,"unit":"m3"},
     {"id":"LIT-1256","text":"estimated to remove 40 to 50 billion metric tons of sand each year","place":"World","scale":"world","kind":"rate","v":[40000000000,50000000000],"unit":"t"},
-    {"id":"LIT-1271","text":"In 2008, the dredged area totaled 137.9 km2, extracting 21.24 million tons of sand and gravel","place":"Licensed marine aggregate areas, UK waters","scale":"country","kind":"rate","v":21240000,"unit":"ton","years":[2008,2008],"act":"dredging","area":137900000}
+    {"id":"LIT-1271","text":"In 2008, the dredged area totaled 137.9 km2, extracting 21.24 million tons of sand and gravel","place":"Licensed marine aggregate areas, UK waters","scale":"country","kind":"rate","v":21240000,"unit":"ton","years":[2008,2008],"act":"dredging","area":137900000},
+    {"id": "LIT-1332", "text": "160,000万m3程度", "place": "Rivers of Japan", "scale": "country", "kind": "total", "v": 1600000000, "unit": "m3", "years": [1950, 1990], "note": "third of three values listed in the text, the one for river gravel extraction; 160,000 × 10,000 m3"},
+    {"id": "LIT-1365", "text": "total produksi hingga Januari 2015 adalah 11.513.972 m3", "place": "Banten Bay", "scale": "site", "kind": "total", "v": 11513972, "unit": "m3", "years": [2004, 2015], "note": "sea sand mined by one company; mining began in 2004"},
+    {"id": "LIT-1387", "text": "Between 1973 and 1987, 6.3 MCM of sand where placed on the beach from a series of nearshore borrow sites", "place": "Jupiter Island borrow sites, Florida", "scale": "site", "kind": "total", "v": 6300000, "unit": "m3", "years": [1973, 1987], "act": "dredging", "note": "sand taken for beach nourishment"},
+    {"id": "LIT-1428", "text": "190万m3/年程度", "place": "Yoshino River", "scale": "river", "kind": "rate", "v": 1900000, "unit": "m3", "years": [1965, 1999], "note": "last of four values listed in the text, the one for river gravel extraction; 190 × 10,000 m3"},
+    {"id": "LIT-1429", "text": "حدود 1500 تن شن و ماسه دانه‌‏بندی شده تولید", "place": "Nazlu Chay River, Ab-Band plant", "scale": "site", "kind": "day", "v": 1500, "unit": "t", "act": "production", "note": "one washing plant's graded output, set beside its daily feed in the abstract"},
+    {"id": "LIT-1431", "text": "بلغ قيمة الإنتاج الكلي (4050م3/يوم)", "place": "Koya District", "scale": "region", "kind": "day", "v": 4050, "unit": "m3", "act": "production"},
+    {"id": "LIT-1464", "text": "jumlah penambangan pasir sebesar 76680 m3/tahun", "place": "Progo River", "scale": "river", "kind": "rate", "v": 76680, "unit": "m3"},
+    {"id": "LIT-1530", "text": "about 50,000 tonnes of marine aggregate (sand and gravel)", "place": "Experimental site off North Norfolk", "scale": "site", "kind": "single", "v": 50000, "unit": "t", "act": "dredging"},
+    {"id": "LIT-1567", "text": "ويقدر المتوسط السنوي للكميات المستخرجة من الرمال بنحو 2.5 مليون طن", "place": "Bahrain, marine sand", "scale": "country", "kind": "rate", "v": 2500000, "unit": "ton", "act": "dredging"},
+    {"id": "LIT-1629", "text": "The loss of sand volume from the pit on the seafloor is approximately 1,900 m³", "place": "Pit off Sungap Island, Kyunggi Bay", "scale": "site", "kind": "single", "v": 1900, "unit": "m3"},
+    {"id": "LIT-1637", "text": "Volume penambangan tanpa memperhitungkan pasokan dari hulu adalah sebesar 344.486 m3", "place": "Gendol River upstream of sabo dam GE-D5", "scale": "reach", "kind": "single", "v": 344486, "unit": "m3", "note": "October 2019 to January 2020; without sediment supply from upstream"},
+    {"id": "LIT-1659", "text": "three huge sand pits with total volume of 7 × 10⁸ m3 has been formed", "place": "Middle shoal of Lingding Bay", "scale": "site", "kind": "single", "v": 700000000, "unit": "m3", "note": "three pits dug since 2008"}
   ],
   "excluded": [
     {"id":"LIT-0706","text":"350 truck loads per day","reason":"truck loads, no volume or mass unit"},
@@ -350,6 +362,7 @@
     {"id":"LIT-0802","text":"a total of 24.3 million cubic meters of sea sand","reason":"planned total of a collection project; no period stated"},
     {"id":"LIT-0940","text":"3.1 million yd³","reason":"cubic yards, a unit the lens does not hold; one borrow-area removal for nourishment"},
     {"id":"LIT-1036","text":"ten to twenty millions of cubic meters","reason":"projected demand, figure in words with no period"},
-    {"id":"LIT-1164","text":"(17,100 m3)","reason":"biennial amount compared with deposition; period of two years, not a yearly rate"}
+    {"id":"LIT-1164","text":"(17,100 m3)","reason":"biennial amount compared with deposition; period of two years, not a yearly rate"},
+    {"id": "LIT-1485", "text": "produksi Pasir pantai tahun 2008 mencapai 154,375,000 ton", "reason": "figure for one regency's beach sand is implausibly large and the thousands separator may be a decimal mark"}
   ]
 }

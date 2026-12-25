@@ -2,7 +2,8 @@ import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
 import {showCompare} from './compare.js';
-import {FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, normalize, riverKey, ris, safeUrl, sortRecords} from './core.js';
+import {drawBands, bandTips} from './bands.js';
+import {ABSTRACT_KINDS, LICENCES, FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, normalize, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
 const atlasEnabled = document.documentElement.dataset.homeAtlas === 'on';
 // The feed can be disabled separately, leaving Option A and its original sidebar intact.
@@ -14,9 +15,9 @@ import {esc, fmt, clip, href, route, RESEARCH, WATCHED, REDUCED} from './util.js
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view'), dialog = $('#detail');
 const PAGE = 30;
-// Archive CSV download of the records found (J. Best, 23 December 2026; hidden from 15 December). It is offered once a
-// search or filter narrows the archive, so the whole archive is not on offer. Set to false to hide it.
-const SHOW_CSV = true;
+// CSV downloads, in the archive and in Insights: hidden for now (J. Best and owner, 24 December 2026) until it is decided
+// what to offer. Set to true to show them again; the archive's appears once a search or filter narrows the archive.
+const SHOW_CSV = false;
 // Archive "References (RIS)" button: hidden for now (owner, 16 December 2026). Set to true to show it again.
 const SHOW_RIS = false;
 const SEARCH_EXAMPLE = 'death OR injury OR silicosis';
@@ -294,7 +295,7 @@ async function fieldStrip(section) {
     at = (i + items.length) % items.length;
     const m = items[at];
     $('.fv-media', dlg).innerHTML = m.type === 'video'
-      ? `<video controls autoplay muted loop playsinline${m.poster ? ` poster="${esc(m.poster)}"` : ''} src="${esc(m.src)}" aria-label="${esc(m.caption)}"></video>`
+      ? `<video controls controlslist="nodownload" autoplay muted loop playsinline${m.poster ? ` poster="${esc(m.poster)}"` : ''} src="${esc(m.src)}" aria-label="${esc(m.caption)}"></video>`
       : `<img src="${esc(m.src)}" alt="${esc(m.caption)}">`;
     $('.fc-place', dlg).textContent = label(m);
     $('.fc-cap', dlg).textContent = m.caption;
@@ -494,6 +495,7 @@ function archivePage(params) {
   // Mapped locations are shown from the start; basins and unmapped records wait for their switch. An explicit choice wins at every zoom.
   let placeMode = params.places || '', studyMode = params.studies || '';
   let noPlaceMode = params.noplace || '', basinMode = params.basins || '', baseMode = params.base || (params.streets === 'off' ? 'off' : '');
+  let bandMode = ['number', 'percent'].includes(params.bands) ? params.bands : '';   // latitude and longitude chart: closed, number or percent
   // Under the Research filter the country rings are on too: papers naming only a country show there (owner, 15 December 2026).
   const showNoPlace = () => noPlaceMode ? noPlaceMode === 'on' : f.site === 'none' || f.layer === RESEARCH;
   const showBasins = () => basinMode ? basinMode === 'on' : Boolean(f.basin);
@@ -536,8 +538,10 @@ function archivePage(params) {
           <span class="key-group" role="group" aria-label="Basemap, shown once zoomed in"><span class="key-head">Basemap</span><button type="button" class="key" data-key="base" data-base="street" aria-pressed="true" title="Once zoomed in, show an OpenStreetMap street map with English labels (towns, roads, rivers) under the map. Select again to turn off"><i aria-hidden="true"></i>Street</button><button type="button" class="key" data-key="base" data-base="hillshade" aria-pressed="false" title="Once zoomed in, show a plain light relief map (hill shading, water) under the map. Select again to turn off"><i aria-hidden="true"></i>Hillshade</button><button type="button" class="key" data-key="base" data-base="terrain" aria-pressed="false" title="Once zoomed in, show OpenTopoMap's terrain map (contours, hill shading) under the map. Select again to turn off"><i aria-hidden="true"></i>Terrain</button><button type="button" class="key" data-key="base" data-base="satellite" aria-pressed="false" title="Once zoomed in, show a cloud-free Sentinel-2 satellite mosaic (10 m pixels) under the map. Select again to turn off"><i aria-hidden="true"></i>Satellite</button></span>
         </div>
         <div class="map-colors" role="group" aria-label="Map colors"><span>Colors</span><button type="button" data-colors="teal">Teal</button><button type="button" data-colors="sand">Sand</button></div>
+        <button type="button" class="read-map" aria-expanded="false" aria-controls="map-bands" title="Plot the records in view by latitude and longitude">Latitude &amp; longitude <span aria-hidden="true">+</span></button>
         <button type="button" class="read-map" aria-expanded="false" aria-controls="map-guide">Map guide <span aria-hidden="true">+</span></button>
       </div>
+      <section class="bands" id="map-bands" aria-label="Records by latitude and longitude" hidden></section>
       <div class="map-guide" id="map-guide" hidden>
         <div><h3>Archive coverage</h3><p>Shading counts records that name each country. It reflects reporting and research coverage. Extraction volumes cannot be inferred from these counts. A record can appear under several countries or basins. Global records may name no country. Use the country filter to select small islands that are difficult to see at world scale.</p></div>
         <div><h3>Location detail</h3><p>Each dot marks a place named in a source, such as a town or district. Orange dots come from press and official records, blue dots are study sites named in research papers, and a blue ring around an orange dot means both name the place. Positions are approximate. Larger dots indicate more records at the same coordinates. Zoom in to separate nearby dots. The Material switches keep only records about sand or about gravel, on the map and in the list. Illegal or unregulated keeps records whose title, summary or topics use such words (unlicensed, without a permit, smuggling, theft, mafia and similar), as red dots. It reflects the source's wording, not a legal finding. Diamonds mark basins and regions. Dashed rings count records without mapped locations by country. At world scale, rings start at 10 records. Zoom in to see smaller totals. Play, or drag along the year bars, to see the records dated up to each year on a dark map: a dot appears when a place is first named and grows as more records name it, orange for press and official records, blue for research. Dates are publication dates, and recent years are better covered online, so the growth is not a measure of mining.</p></div>
@@ -649,7 +653,7 @@ function archivePage(params) {
   const size = () => host.clientWidth + 'x' + host.clientHeight;
   let previous = '';
   const address = () => history.replaceState(null, '', href('/archive', {...f, sort: sort === 'newest' ? '' : sort,
-    view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, base: baseMode, year: tyear ?? ''}));
+    view: mview === 'world' ? '' : mview, places: placeMode, studies: studyMode, noplace: noPlaceMode, basins: basinMode, base: baseMode, bands: bandMode, year: tyear ?? ''}));
   const drawTimeline = records => {
     const by = new Map();
     let undated = 0, last = 0, first = 9999;
@@ -692,8 +696,24 @@ function archivePage(params) {
   };
   // A year's time on screen: short for the thin early years, longer where the records crowd in.
   const stepTime = () => tl ? (REDUCED ? 1200 : 380 + 620 * Math.sqrt(tl.counts[tyear - tl.lo] / tl.top)) / speed : 0;
+  // The records in view by latitude and longitude, for the dots switched on and up to the year shown.
+  const bandsHost = $('#map-bands', view), bandsButton = $('[aria-controls=map-bands]', view);
+  const showBands = () => {
+    bandsHost.hidden = !bandMode;
+    bandsButton.setAttribute('aria-expanded', String(Boolean(bandMode)));
+    $('span', bandsButton).textContent = bandMode ? '−' : '+';
+    if (!bandMode) return;
+    drawBands(bandsHost, {records: current.filter(r => r.layer === RESEARCH ? showStudies() : showPlaces()), archive: state.records, yearOf, year: tl ? tyear : null, site: f.site, percent: bandMode === 'percent',
+      narrowed: current.length < state.records.length || !showStudies() || !showPlaces(), local: Boolean(f.country || f.site || f.basin || f.region || f.river || isRegionView(mview)), halves: !f.country && !(f.site && f.site !== 'none')});
+  };
+  bandTips(bandsHost);
+  bandsButton.addEventListener('click', () => { bandMode = bandMode ? '' : 'number'; showBands(); address(); });
+  bandsHost.addEventListener('click', e => {
+    const mode = e.target.closest('[data-bands]')?.dataset.bands;
+    if (mode) { bandMode = mode; showBands(); address(); }
+  });
   const showTime = (animate = true, span = 0) => {
-    if (!tl) return;
+    if (!tl) { showBands(); return; }
     const on = tyear != null, at = on ? tyear - tl.lo : tl.counts.length - 1, ended = on && !playing && tyear >= tl.hi;
     timeline.dataset.on = String(on);
     timeline.dataset.playing = String(Boolean(playing));
@@ -710,6 +730,7 @@ function archivePage(params) {
     $('.tl-all', timeline).hidden = !on;
     $('.tl-speed', timeline).hidden = !on;
     $('.tl-speed', timeline).textContent = `${speed}×`;
+    showBands();
     if (!on) return;
     const year = $('.tr-year', readout), moving = animate && !REDUCED;
     if (year.textContent !== String(tyear)) {
@@ -946,7 +967,7 @@ function archivePage(params) {
     if (value) { applyMapColors(value); showColors(); if (tyear != null) showTime(false); }
   });
   showColors();
-  $('.read-map', view).addEventListener('click', e => {
+  $('[aria-controls=map-guide]', view).addEventListener('click', e => {
     const guide = $('#map-guide', view);
     guide.hidden = !guide.hidden;
     e.currentTarget.setAttribute('aria-expanded', String(!guide.hidden));
@@ -1045,7 +1066,7 @@ function download(text, type, name) {
 
 /* ---------- insights ---------- */
 function insightsPage() {
-  showInsights(view, state, STAGES, DOMAINS, rows => download(csv(rows), 'text/csv;charset=utf-8', 'country-mix.csv'), {countries: compareTab});
+  showInsights(view, state, STAGES, DOMAINS, SHOW_CSV ? rows => download(csv(rows), 'text/csv;charset=utf-8', 'country-mix.csv') : null, {countries: compareTab});
 }
 
 /* ---------- policies ---------- */
@@ -1148,6 +1169,7 @@ function detail(gid) {
     <h2 id="d-title">${esc(r.titleEn || r.title)}</h2>
     ${r.titleEn && r.titleEn !== r.title ? `<p class="orig">${esc(r.title)}</p>` : ''}
     <p class="summary">${esc(r.summary)}</p>
+    ${abstractBlock(r)}
     ${r.limitations ? `<div class="limits"><strong>Limitations</strong><p>${esc(r.limitations)}</p></div>` : ''}
     <p class="d-actions">${url ? `<a class="btn-glow" href="${esc(url)}" rel="noopener noreferrer" target="_blank">Read the original source ↗</a>` : '<span class="hint">No original link recorded.</span>'}
       <button type="button" class="btn-line" id="copy-link">Copy link to this record</button></p>
@@ -1159,6 +1181,16 @@ function detail(gid) {
   dialog.scrollTop = 0;
   dialog.dataset.gid = gid;
   setParam('record', gid);
+}
+
+// The abstract in English, for papers not written in English, with how it was made and the licence that allows it.
+function abstractBlock(r) {
+  const a = r.abstractEn;
+  if (!a) return '';
+  const {label, note} = ABSTRACT_KINDS[a.kind], name = LICENCES[a.licence];
+  const licence = name ? ` ${a.kind === 'translation' ? 'Original' : 'Abstract'} by ${esc(r.authors)}, licensed <a href="https://creativecommons.org/share-your-work/cclicenses/" rel="noopener noreferrer" target="_blank">${name}</a>${a.kind === 'translation' && name.endsWith('SA') ? '; this translation is under the same licence' : ''}.` : '';
+  return `<details class="abstract-en" open><summary>${esc(label)}</summary>${a.text.split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}
+      <p class="how">${esc(note)}${licence}</p></details>`;
 }
 
 function toast(text) {

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-25",
  "watch": "el-salvador",
  "records": [
   {
@@ -1211,6 +1211,51 @@
     "Los habitantes de la comunidad El Transito 2 de Tonacatepeque, denunciaron"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "SLV-025",
+   "title": "FGR inicia investigación por extracción ilegal de arena en río Las Cañas",
+   "titleEn": "El Salvador’s attorney general opens an investigation into illegal sand extraction on the Las Cañas River",
+   "publisher": "Fiscalía General de la República (El Salvador)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-02-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: febrero 8, 2023",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "El Salvador"
+   ],
+   "basins": [
+    "sv-rivers"
+   ],
+   "counties": [
+    "San Salvador"
+   ],
+   "location": "Las Cañas River, Soyapango, San Salvador, El Salvador",
+   "rivers": [
+    "Las Cañas River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Criminal investigation",
+    "Infrastructure damage",
+    "Erosion"
+   ],
+   "summary": "The Attorney General’s Office of El Salvador opened an investigation into illegal sand extraction at several points on the Las Cañas River in Soyapango, together with the environment and public works ministries. It says the digging has damaged infrastructure of Ilopango International Airport and left homes at its edges at risk, and that early inquiries point to illegal charges for extracting sand with industrial machinery. A prosecutor said the excavations had caused erosion. The office was still checking whether the conduct could be punished as endangering property or as serious environmental damage.",
+   "hasLocalSummary": false,
+   "limitations": "An announcement at the start of an investigation; it names no suspects and gives no volumes or later outcome. English headline and summary are machine-assisted translations.",
+   "url": "https://www.fiscalia.gob.sv/fgr-inicia-investigacion-por-extraccion-ilegal-de-arena-en-rio-las-canas/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -1313,9 +1358,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Fiscalía General de la República (El Salvador)",
+   "url": "https://www.fiscalia.gob.sv/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-9",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-18-8",
    "date": "2026-12-18",

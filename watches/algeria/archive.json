@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "watch": "algeria",
  "records": [
   {
@@ -6325,6 +6325,98 @@
     "Depuis le début de cette année au moins 10 personnes"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "DZA-130",
+   "title": "Pillage de sable à Mostaganem : Deux pilleurs arrêtés en flagrant délit à Kheir-Eddine",
+   "titleEn": "Sand looting in Mostaganem: two people caught in the act at Kheir-Eddine",
+   "publisher": "Algerie360",
+   "authors": "['L. Ammar']",
+   "category": "News",
+   "date": "2018-08-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26 août 2018",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Algeria"
+   ],
+   "basins": [
+    "dz-rivers"
+   ],
+   "counties": [
+    "Mostaganem"
+   ],
+   "location": "Kheir-Eddine, Mostaganem province",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Arrests",
+    "Equipment seizure",
+    "Beach sand mining"
+   ],
+   "summary": "Gendarmes in the Algerian province of Mostaganem arrested two people for digging sand without a permit at the hamlet of El Alaoucha, in Kheir-Eddine commune, according to the news site. Acting on information from the Sayada brigade, officers found the pair using a mechanical digger, with a truck full of sand beside them. The digger and truck were seized and impounded at Sayada. The article says looting also continues on the province's beaches, above all at Sidi Lakhdar and Hadjadj. By day labourers work with shovels, it says, while the heaviest digging takes place after dark, when tractors and other vehicles collect the sand. People living nearby keep asking the authorities to stop it.",
+   "hasLocalSummary": false,
+   "limitations": "A single news report; no amount of sand and no court outcome are given. The article does not say whether the El Alaoucha site is on the beach or inland. English headline and summary are machine-assisted translations.",
+   "url": "https://www.algerie360.com/pillage-de-sable-a-mostaganem-deux-pilleurs-arretes-en-flagrant-delit-a-kheir-eddine/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "parvenus à arrêter deux individus"
+   ],
+   "siteType": "Not stated for the arrest site; beaches elsewhere"
+  },
+  {
+   "id": "DZA-131",
+   "title": "La Gendarmerie mène la guerre contre les pilleurs de sable",
+   "titleEn": "Gendarmerie wages war on sand looters: digging in the Oued Sebaou barred on the Boumerdès side",
+   "publisher": "La Dépêche de Kabylie",
+   "authors": "['Salim Haddou']",
+   "category": "News",
+   "date": "2008-08-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 août 2008",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Algeria"
+   ],
+   "basins": [
+    "dz-rivers"
+   ],
+   "counties": [
+    "Boumerdès"
+   ],
+   "location": "Oued Sebaou, Boumerdès province",
+   "rivers": [
+    "Sebaou"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Extraction ban",
+    "Policing",
+    "Beach sand mining"
+   ],
+   "summary": "The head of the gendarmerie in the Algerian province of Boumerdès told reporters that nobody was any longer allowed to dig sand from the Oued Sebaou, and that watch over the nearby beaches had been stepped up. He was speaking at a press briefing on the force's work in the first half of 2008, reports La Dépêche de Kabylie. The paper opens its report with this statement and puts sand looters in the headline, though the figures that follow cover crime in general, drug seizures and road accidents. It gives no separate count of sand cases, lorries stopped or people arrested for digging sand.",
+   "hasLocalSummary": false,
+   "limitations": "Only the opening statement concerns sand. The report does not say when the ban began, what legal order it rests on or how it was enforced. English headline and summary are machine-assisted translations.",
+   "url": "https://www.depechedekabylie.com/59023-la-gendarmerie-mene-la-guerre-contre-les-pilleurs-de-sable/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Selon le bilan du premier semestre 2008"
+   ],
+   "siteType": "River channel and beaches"
   }
  ],
  "sources": [
@@ -6520,6 +6612,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-21",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-20",
    "date": "2026-12-23",

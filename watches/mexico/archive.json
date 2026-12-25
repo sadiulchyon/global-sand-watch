@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "mexico",
  "records": [
   {
@@ -7837,6 +7837,52 @@
     "Extraction was from the Mujeres Bay sand banks"
    ],
    "siteType": "seabed"
+  },
+  {
+   "id": "MEX-158",
+   "title": "Proyecto de restauración de playas en Quintana Roo requiere nueva evaluación ambiental",
+   "titleEn": "Groups say Quintana Roo beach restoration needs a new environmental assessment",
+   "publisher": "Greenpeace México",
+   "authors": "Not stated",
+   "category": "Opinion",
+   "date": "2025-12-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: diciembre 22, 2025",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Mexico"
+   ],
+   "basins": [
+    "mx-rivers"
+   ],
+   "counties": [
+    "Quintana Roo"
+   ],
+   "location": "Cancún, Benito Juárez, Quintana Roo; also Puerto Morelos and Playa del Carmen",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Environmental assessment",
+    "Coastal erosion",
+    "Turtle nesting"
+   ],
+   "summary": "Civil society groups and academics asked the Mexican environment ministry to refuse an extension of the 2009 authorisation for restoring beaches in northern Quintana Roo. In a statement published by Greenpeace México, they say the state cannot rely on that permit to include Puerto Morelos and a further 33.5 km of coast, and that a new assessment is needed with up-to-date seabed surveys, coastal studies and sand volumes. They argue that no full public evaluation of the earlier project exists, that rapid sand loss at Playa del Carmen shows badly designed work can make erosion worse, and that nesting turtles and reefs are at risk.",
+   "hasLocalSummary": false,
+   "limitations": "A campaign statement; the state government's position is given only as the groups describe it. English headline and summary are machine-assisted translations.",
+   "url": "https://www.greenpeace.org/mexico/informacion-prensa/61993/proyecto-de-restauracion-de-playas-en-quintana-roo-requiere-nueva-evaluacion-ambiental/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "La MIA autorizada en 2009",
+    "la incorporación de 33.5 km adicionales de litoral"
+   ],
+   "siteType": "Beach"
   }
  ],
  "sources": [
@@ -8449,9 +8495,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Greenpeace México",
+   "url": "https://www.greenpeace.org/",
+   "kind": "Opinion",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-26",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-25",
    "date": "2026-12-23",

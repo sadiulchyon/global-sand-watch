@@ -1,0 +1,134 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-24",
+ "watch": "cook-islands",
+ "records": [
+  {
+   "id": "COK-001",
+   "title": "Letter: Loss of sand and Motu Toa",
+   "titleEn": "Letter: Loss of sand and Motu Toa",
+   "publisher": "Cook Islands News",
+   "authors": "Kelvin Passfield and another letter writer",
+   "category": "Opinion",
+   "date": "2023-07-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Monday 31 July 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cook Islands"
+   ],
+   "basins": [
+    "pacific-small"
+   ],
+   "counties": [
+    "Rarotonga"
+   ],
+   "location": "Motu Toa, airport coast, Rarotonga, Cook Islands",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach sand removal",
+    "Coastal erosion",
+    "Airport construction",
+    "Coastal change"
+   ],
+   "summary": "Two letters in the Cook Islands News discuss past sand removal on Rarotonga. Kelvin Passfield of Te Ipukarea Society accepts a correction that sand for the airport did not come from Muri, and argues that beach loss there is more likely a response to coastal building over 50 years. A second writer takes up the point that sand was taken near where Toa Petroleum now stands, where the islet Motu Toa used to be, probably in the early 1970s for airport construction. The writer says the islet later returned and was destroyed by Hurricane Val in 1991, so questions whether the removal alone explains its loss.",
+   "hasLocalSummary": false,
+   "limitations": "Readers' letters recalling events decades earlier; the amounts removed are not given and the accounts are not independently confirmed.",
+   "url": "https://cookislandsnews.com/?p=259370",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "coastal development along Muri that has occurred over the past 50 years",
+    "sand being removed for airport construction, which means probably 1970/73",
+    "before being demolished by Hurricane Val in 1991"
+   ],
+   "siteType": "beach, islet and lagoon"
+  },
+  {
+   "id": "COK-002",
+   "title": "Drastic action urged over Cooks' Muri lagoon",
+   "titleEn": "Drastic action urged over Cooks' Muri lagoon",
+   "publisher": "RNZ Pacific",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-03-30",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 30 March 2017",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Cook Islands"
+   ],
+   "basins": [
+    "pacific-small"
+   ],
+   "counties": [
+    "Rarotonga"
+   ],
+   "location": "Avana-Ngatangiia harbour, Muri lagoon, Rarotonga, Cook Islands",
+   "rivers": [
+    "Muri lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Lagoon dredging",
+    "Sedimentation",
+    "Water quality",
+    "Community concerns"
+   ],
+   "summary": "RNZ Pacific reported that a traditional leader in the Cook Islands wanted sand dredged at once from a silted channel into Rarotonga's Muri lagoon. Philip Nicholas, Manavaroa Mataiapo Tutara of Avana, said the Avana-Ngatangiia harbour was nearly filled with sand, affecting Muri, the local community and fishers. He said removing the sand would quickly improve the flushing of the lagoon, where algae had been spreading since late 2015. By his account some areas had gone from 4.5 metres to 1.5 metres deep. Consultants had been engaged to find a solution within 18 months, but he argued against waiting for another report.",
+   "hasLocalSummary": false,
+   "limitations": "This is one leader's proposal to remove sand to clear a channel. The article does not report that dredging took place.",
+   "url": "https://www.rnz.co.nz/international/pacific-news/327768/drastic-action-urged-over-cooks%27-muri-lagoon",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "which has been spreading in the tourist hotspot since late 2015",
+    "going from 4.5 metres to 1.5 metres deep in some areas",
+    "find a solution within 18 months"
+   ],
+   "siteType": "lagoon and harbour channel"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Cook Islands News",
+   "url": "https://cookislandsnews.com/",
+   "kind": "Opinion",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "RNZ Pacific",
+   "url": "https://www.rnz.co.nz/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  }
+ ],
+ "runs": [
+  {
+   "id": "seed-2026-12-24-1",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  }
+ ]
+}

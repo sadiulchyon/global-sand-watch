@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "austria",
  "records": [
   {
@@ -1464,6 +1464,56 @@
     "des Trockenrasens (20 Jahre würden wahrscheinlich nicht ausreichen)"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "AUT-031",
+   "title": "VwGH 99/10/0072: Räumung der Kiesfalle Thaler, Innkraftwerk Langkampfen",
+   "titleEn": "Court strikes down permit limiting dredging of a gravel trap in the Inn at Langkampfen",
+   "publisher": "Verwaltungsgerichtshof (Austrian Administrative Court), RIS",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "1999-09-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Entscheidungsdatum 20.09.1999",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Austria"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Tyrol"
+   ],
+   "location": "Kiesfalle Thaler, Langkampfen, Tyrol",
+   "rivers": [
+    "Inn"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Riverbed dredging",
+    "Hydropower",
+    "Permit appeal",
+    "Gravel trap"
+   ],
+   "summary": "Austria's administrative court annulled part of a nature conservation permit for a gravel trap in the river Inn above the Langkampfen power station. The trap holds about 130,000 m³ and catches bed material that would otherwise fill the deepened channel; an average year brings about 140,000 m³. The Tyrol government had treated the emptying of the trap by suction dredger as mining of mineral raw materials and limited it to 700,000 m³ until the end of 2004. The power company objected, saying it had asked for neither mining nor a ceiling. The court found procedural errors in the way the permit had been reasoned and set aside the whole passage on emptying the trap.",
+   "hasLocalSummary": false,
+   "limitations": "The dredging served the operation of the power station; the ruling does not say what the gravel was used for. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Vwgh/JWT_1999100072_19990920X00/JWT_1999100072_19990920X00.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Bei einem vorgesehenen Kiesfalleninhalt von ca. 130.000 m3",
+    "die in einem mittleren Jahr anfallende Geschiebemenge von ca. 140.000 m3",
+    "im Ausmaß von 700.000 m3 (140.000 m3 im Mitteljahr) mittels Saugbaggerung erteilt",
+    "erteilte Bewilligung wird bis zum 31. Dezember 2004 befristet"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -1566,9 +1616,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Verwaltungsgerichtshof (Austrian Administrative Court), RIS",
+   "url": "https://www.ris.bka.gv.at/",
+   "kind": "Official",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-8",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-7",
    "date": "2026-12-23",

@@ -880,6 +880,56 @@
     "environ 517 000 m²"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "MRT-019",
+   "title": "Etude d'impact environnemental et social de trois brèches à colmater sur le littoral nouakchottois et d'un ouvrage de franchissement",
+   "titleEn": "Nouakchott dune repairs to use marine sand taken north of the Port of Friendship quay",
+   "publisher": "Ministère de l’Environnement et du Développement Durable, Mauritania (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-09-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2023-09-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Mauritania"
+   ],
+   "basins": [
+    "mr-coast"
+   ],
+   "counties": [
+    "Nouakchott"
+   ],
+   "location": "Shore north of the main quay of the Port of Friendship (PANPA), Nouakchott",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand",
+    "dune breaches",
+    "coastal protection",
+    "borrow site"
+   ],
+   "summary": "An impact study for closing three breaches in the coastal dune at Nouakchott says the dykes would be built of marine sand mixed with shelly material. The marine sand would come from the stretch where sand piles up north of the main quay of the port, inside a mapped polygon. The shelly fill would come from a small-scale shell digging area 24 km south of the city. The works are meant to stop the sea entering the low-lying capital. The largest of the three gaps, breach 13, is listed at 613.92 metres long. The authors expect fairly large volumes of fill and heavy machinery, with effects on the shape of the dunes.",
+   "hasLocalSummary": false,
+   "limitations": "The study describes planned works and gives no total sand volume in the parts read. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=34189308) gives the document date as \"2023-09-01T04:00:00Z\", and the first of the month may stand for the month only. English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099103123122519722/txt/P1623370809f50060b53402d730436cabd.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "située au nord du quai principal",
+    "24 km au sud de Nouakchott",
+    "BR13 613,92",
+    "la zone des 3 brèches"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1032,9 +1082,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministère de l’Environnement et du Développement Durable, Mauritania (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-7",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-6",
    "date": "2026-12-24",

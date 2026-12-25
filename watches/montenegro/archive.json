@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "montenegro",
  "records": [
   {
@@ -2183,6 +2183,54 @@
     "од почетка године инспектори урадили 277 прегледа на рекама и утврдили бројне"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MNE-046",
+   "title": "Abazović: Podnosimo krivičnu prijavu protiv Podgorice, nismo daleko od angažmana vojske",
+   "titleEn": "Montenegro's outgoing prime minister announces criminal complaint against Podgorica over illegal gravel extraction",
+   "publisher": "Danas",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-01-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25.01.2023.",
+   "studyPeriod": "Not specified",
+   "language": "Serbian",
+   "countries": [
+    "Montenegro"
+   ],
+   "basins": [
+    "me-rivers"
+   ],
+   "counties": [
+    "Podgorica"
+   ],
+   "location": "Banks of the Morača, Podgorica",
+   "rivers": [
+    "Morača"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal gravel extraction",
+    "Enforcement",
+    "Water supply",
+    "Governance"
+   ],
+   "summary": "Outgoing prime minister Dritan Abazović said the government would file a criminal complaint against the capital, Podgorica, over illegal gravel extraction. He spoke after a session of Montenegro's national council against corruption. He said the city had failed to create the conditions for state inspectors to remove a company's facilities from the bank of the Morača. According to him, the extraction threatens the regional water system that supplies the coast, and the river would need 100 to 120 years to return to normal even if digging stopped at once. He added that some firms had shown interest in switching to quarries instead.",
+   "hasLocalSummary": false,
+   "limitations": "The page carries one side only: the prime minister's claims, without a reply from the city or the companies. English headline and summary are machine-assisted translations.",
+   "url": "https://www.danas.rs/svet/region/abazovic-podnosimo-krivicnu-prijavu-protiv-pogorice-nismo-daleko-od-angazmana-vojske/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "dobila novi Savet ministara „Biće potrebno 100 do 120 godina da se vrati u normalu“ On je naglasio",
+    "nelegalne eksploatacije šljunka"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2285,9 +2333,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/",
+   "kind": "News",
+   "languages": [
+    "Serbian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-11",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-10",
    "date": "2026-12-23",

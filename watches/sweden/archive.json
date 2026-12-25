@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "sweden",
  "records": [
   {
@@ -1025,6 +1025,54 @@
     "är utsatt för tilltagande erosion sedan 70-talet1, och den"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "SWE-022",
+   "title": "Svar på fråga 2017/18:454 av Magnus Manhammar (S) Sandsugningen i Östersjön",
+   "titleEn": "Minister: only Ystad has an active permit to dredge sea sand in Sweden",
+   "publisher": "Sveriges riksdag",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-12-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Stockholm den 27 december 2017",
+   "studyPeriod": "Not specified",
+   "language": "Swedish",
+   "countries": [
+    "Sweden"
+   ],
+   "basins": [
+    "se-baltic"
+   ],
+   "counties": [
+    "Skåne"
+   ],
+   "location": "Öresund and the Baltic Sea off Skåne",
+   "rivers": [
+    "Öresund",
+    "Baltic Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Marine sand extraction",
+    "Cross-border impact",
+    "Permits",
+    "Beach nourishment"
+   ],
+   "summary": "Asked in parliament what she would do to stop sand dredging by Denmark, Sweden's environment minister Karolina Skog said that dredging for sand is not banned in Sweden, although many people believe it is. It needs a permit under the environmental code and the continental shelf act, and a permit cannot be given where threatened species may be harmed. Only one permit was active, held by the municipality of Ystad, which may take sand to place on beaches against erosion. She said the Skåne county board and the environmental protection agency were in dialogue with Danish authorities on dredging in the Öresund, and that Denmark had tightened its rules on impact assessment in spring 2017.",
+   "hasLocalSummary": false,
+   "limitations": "The written answer gives the government's position and no volumes. English headline and summary are machine-assisted translations.",
+   "url": "https://data.riksdagen.se/dokument/h512454.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "Under våren 2017 har även Danmark skärpt kraven på miljökonsekvensbeskrivningar"
+   ],
+   "siteType": "Offshore"
   }
  ],
  "sources": [
@@ -1157,9 +1205,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sveriges riksdag",
+   "url": "https://data.riksdagen.se/",
+   "kind": "Official",
+   "languages": [
+    "Swedish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-11",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-10",
    "date": "2026-12-22",

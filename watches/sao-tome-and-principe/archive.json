@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "watch": "sao-tome-and-principe",
  "records": [
   {
@@ -1289,6 +1289,51 @@
     "dragagens marinhas continua a ocorrer junto a Fernão Dias"
    ],
    "siteType": "beach and seabed"
+  },
+  {
+   "id": "STP-028",
+   "title": "Environmental and Social Impact Assessment Sao Tome and Principe Transport Sector Development and Resilience Project (P512160)",
+   "titleEn": "Illegal sand mining drives erosion at Emilia Beach, where turtles nest, coastal road study says",
+   "publisher": "Government of São Tomé and Príncipe (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-12-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2025-12-12",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "basins": [
+    "stp-coast"
+   ],
+   "counties": [],
+   "location": "Emilia Beach, Lagarto Bay, São Tomé",
+   "rivers": [
+    "Gulf of Guinea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "illegal beach sand mining",
+    "coastal erosion",
+    "sea turtles",
+    "coastal road"
+   ],
+   "summary": "The impact study for rebuilding São Tomé's coastal road says illegal sand mining is a main cause, together with climate change, of erosion at Emilia Beach in Lagarto Bay. Sea turtles nest there, though it is not one of the island's main nesting sites, and the study says the loss of beach has helped reduce their numbers, along with hunting, disturbance and stray dogs. Across the country, widespread illegal digging of sand for construction, combined with stronger storm surges, has led to coastline loss of about 0.2-1.2 meters a year, the study says. That puts at risk roads and settlements, much of which lie on the shore.",
+   "hasLocalSummary": false,
+   "limitations": "The study does not say how much sand is taken or by whom; the erosion rate is quoted from an earlier source and covers the whole country. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=40075205) gives the document date as \"2025-12-12T05:00:00Z\".",
+   "url": "https://documents1.worldbank.org/curated/en/099121225132047670/txt/P512160-9b1e93ed-efc5-4116-9dc6-6328c430a904.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "coastline erosion of about 0.2-1.2 meters a year"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -1364,6 +1409,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-8",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-7",
    "date": "2026-12-23",

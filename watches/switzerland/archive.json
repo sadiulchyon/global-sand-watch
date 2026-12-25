@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-24",
  "watch": "switzerland",
  "records": [
   {
@@ -520,6 +520,57 @@
     "Die Korporation Uri soll somit eine Entschädigung von insgesamt 1'745'305 Franken erhalten"
    ],
    "siteType": "lake"
+  },
+  {
+   "id": "CHE-012",
+   "title": "Richtplanung Graubünden, Bergell: Materialabbau und Materialverwertung, Anpassungen 2009",
+   "titleEn": "Gravel works in the Bregaglia must stop taking gravel from the river Orlegna",
+   "publisher": "Kanton Graubünden, Amt für Raumentwicklung",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2010-09-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 8. November 2009/ 16. Sept. 2010",
+   "studyPeriod": "Not specified",
+   "language": "German",
+   "countries": [
+    "Switzerland"
+   ],
+   "basins": [
+    "ch-rivers"
+   ],
+   "counties": [
+    "Graubünden"
+   ],
+   "location": "Kieswerk Casaccia, Bregaglia, Graubünden",
+   "rivers": [
+    "Orlegna"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "River extraction",
+    "Concession ended",
+    "River restoration",
+    "Regional planning"
+   ],
+   "summary": "For many years the Casaccia gravel works in the Bregaglia valley took gravel and sand from the river Orlegna. This planning report explains why that is ending. Less bed material arrives because of a retention basin upstream at Maloja, and river authorities restricted the amounts in 2002. In November 2007 the canton cancelled the concession. To make up the shortfall, the works has in recent years taken material from streams near Pranzaira. A new pit at Crotto Albigna, with about 1 million m³ of material, is meant to replace the river as the source. Only a special sand for paving mortar may still be taken from the Orlegna, and the river reach is to be restored.",
+   "hasLocalSummary": false,
+   "limitations": "The document carries two dates; the later one is used. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gr.ch:443/DE/institutionen/verwaltung/dvs/are/KRIP/Maloja_10.908_ErlaeuternderBericht.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "restriktiven Regelung der Entnahmemengen aus der Orlegna (2002)",
+    "am 27. November 2007 die Konzession zur",
+    "hat das Kieswerk Casaccia aus Bächen im Raum Pranzaira in den letzten Jahren",
+    "In diesem Gebiet liegen rund 1 Mio. m3 Material"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -612,9 +663,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kanton Graubünden, Amt für Raumentwicklung",
+   "url": "https://www.gr.ch:443/",
+   "kind": "Official",
+   "languages": [
+    "German"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-6",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-5",
    "date": "2026-12-14",

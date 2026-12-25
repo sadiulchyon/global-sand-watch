@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "ireland",
  "records": [
   {
@@ -291,6 +291,58 @@
     "need that big investment of that €7-12 million on doing the beach replenishment and the rock"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "IRL-007",
+   "title": "Inspector's Report ABP-315323-22: quarry extension at Rangue and Knocknaboola, Killorglin",
+   "titleEn": "Inspector backs sand and gravel quarry extension beside a Kerry stream near Caragh Lake",
+   "publisher": "An Bord Pleanála",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-07-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17th July 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ireland"
+   ],
+   "basins": [
+    "ie-rivers"
+   ],
+   "counties": [
+    "Kerry"
+   ],
+   "location": "Rangue and Knocknaboola, Killorglin, Co. Kerry",
+   "rivers": [
+    "Glashacoomnafanida Stream",
+    "Castlemaine Harbour"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Quarry extension",
+    "Planning appeal",
+    "Stream protection",
+    "Protected area"
+   ],
+   "summary": "An inspector's report to Ireland's planning appeals board drafted a permission, with conditions, for a larger sand and gravel quarry near Killorglin after residents had appealed. Michael F. Quirke & Sons wants a new 16.75 hectare extraction area to supply its concrete works, taking about 100,000 m³ a year over 20 years. The Glashacoomnafanida Stream runs along the eastern edge of the site and drains to Castlemaine Harbour, a protected area. The plan keeps a 15 m buffer along the stream, and water pumped from the works continues to be discharged to it under licence. An existing condition caps material leaving the site at 800 tonnes per working day. Objectors raised traffic, groundwater and views from the Caragh Lake area.",
+   "hasLocalSummary": false,
+   "limitations": "An inspector's recommendation, not the board's final order.",
+   "url": "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/315/r315323.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "New 16.75 ha extraction area for quarrying of sand and gravel",
+    "stated to be 100,000 cu.m. per annum, giving average daily tonnage of 600-800 tonnes over a 20 year period",
+    "a total buffer zone of 15 m along the Glashacoomnafanida Stream",
+    "shall not exceed 800 tonnes per working day"
+   ],
+   "siteType": "Pit or quarry"
   }
  ],
  "sources": [
@@ -346,6 +398,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-7",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-6",
    "date": "2026-12-22",

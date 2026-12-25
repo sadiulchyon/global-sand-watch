@@ -1027,6 +1027,51 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "coast"
+  },
+  {
+   "id": "COM-023",
+   "title": "Environmental and Social Impact Assessment Comoros Solar Energy Access Project (P177646)",
+   "titleEn": "Sand shortage on Mohéli pushes builders to take banned marine sand, solar project study says",
+   "publisher": "Ministère de l'Energie, de l'Eau et des Hydrocarbures, Comoros (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-10-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2022-10-13",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Comoros"
+   ],
+   "basins": [
+    "wio-islands"
+   ],
+   "counties": [
+    "Mohéli"
+   ],
+   "location": "Fomboni, Mohéli",
+   "rivers": [
+    "Indian Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "marine sand",
+    "illegal extraction",
+    "beach erosion",
+    "sand shortage"
+   ],
+   "summary": "The impact study for a solar power project at Fomboni says the island of Mohéli is short of sand. To meet growing demand for building, residents increasingly take marine sand, including from the open sea. The study says this speeds up the retreat of beaches and erosion of the shore, which is why taking marine sand is banned throughout the Comoros. Some people carry on illegally in spite of the ban, so marine sand is not sold openly on the market. The study found no approved sand pit on Mohéli and tells the project to bring its building sand in from outside. The whole island is described as a protected area.",
+   "hasLocalSummary": false,
+   "limitations": "The study gives no volumes; its account of marine sand is general and names no single beach. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=33916837) gives the document date as \"2022-10-13T04:00:00Z\". English headline and summary are machine-assisted translations.",
+   "url": "https://documents1.worldbank.org/curated/en/099100310132269208/txt/P17764600e28e103909c9607a63aaa82709.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [],
+   "siteType": "sea"
   }
  ],
  "sources": [
@@ -1119,9 +1164,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministère de l'Energie, de l'Eau et des Hydrocarbures, Comoros (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-8",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-7",
    "date": "2026-12-24",

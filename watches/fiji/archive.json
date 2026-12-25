@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "watch": "fiji",
  "records": [
   {
@@ -1733,6 +1733,54 @@
    "collectedAt": "2026-12-22",
    "figureQuotes": [],
    "siteType": "river"
+  },
+  {
+   "id": "FJI-038",
+   "title": "Sigatoka River saga",
+   "titleEn": "Sigatoka River saga",
+   "publisher": "fijivillage",
+   "authors": "Vijay Narayan, Semi Turaga and Shanil Singh",
+   "category": "News",
+   "date": "2020-02-21",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 21/02/2020",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Fiji"
+   ],
+   "basins": [
+    "fj-rivers"
+   ],
+   "counties": [
+    "Western Division"
+   ],
+   "location": "Sigatoka River, Nadroga-Navosa, Fiji",
+   "rivers": [
+    "Sigatoka River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River dredging",
+    "Dredged material disposal",
+    "Vegetation loss",
+    "Community concerns"
+   ],
+   "summary": "Fijivillage reported a government briefing that a stockpile of sand linked to dying trees along the Sigatoka River came from flood-mitigation dredging by China Railway Company between 2016 and 2018, not from exploration by Magma Mines. The permanent secretary for waterways said the dredged material went to approved dump sites after an environmental assessment and landowner consent, and that vegetation would grow back. The minister, Mahendra Reddy, said villagers first agreed to the dumping, then objected, and the dredging stopped. An opposition member of parliament said a petition by 900 people raised concerns about food sources; the minister said such concerns should go to the ministry.",
+   "hasLocalSummary": false,
+   "limitations": "The page is a running file that also covers magnetite exploration, which is not summarised here. The volume of sand dredged is not given.",
+   "url": "https://www.fijivillage.com/news/-Sigatoka-River-saga-5srk29/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-24",
+   "figureQuotes": [
+    "dredging works conducted by China Railway Company between 2016 to 2018 for flood mitigation",
+    "the 900 people that signed SODELPA MP Viliame Gavoka"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1838,6 +1886,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-24-10",
+   "date": "2026-12-24",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-22-9",
    "date": "2026-12-22",
