@@ -1,0 +1,54 @@
+/* Records by latitude and longitude, under the archive map (bands.js). Press and research keep the map's dot colours. */
+.bands { --press: #b95729; --study: #2266cc; position: relative; padding: 16px 18px 14px; border-top: 1px solid var(--line); color: var(--text); font-size: 13px; }
+.bands-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap; }
+.bands h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--text); }
+.bands p { margin: 3px 0 0; color: var(--muted); line-height: 1.5; }
+.bands-mode { display: inline-flex; gap: 2px; padding: 2px; border: 1px solid var(--line-2); border-radius: 8px; }
+.bands-mode button { min-height: 30px; padding: 0 12px; border: 0; border-radius: 6px; background: none; color: var(--muted); font: 400 13px var(--sans); cursor: pointer; }
+.bands-mode button:hover { background: var(--panel-2); color: var(--text); }
+.bands-mode button[aria-pressed=true] { background: var(--text); color: var(--paper); }
+.bands-figs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); gap: 20px 34px; margin-top: 14px; }
+.bands-fig { margin: 0; min-width: 0; }
+.bands-fig figcaption { margin-bottom: 6px; font-weight: 600; }
+.bn-plot { position: relative; height: 290px; margin: 0 14px 22px 46px; font-variant-numeric: tabular-nums; }
+.bn-rows { position: absolute; inset: 0; display: flex; }
+.lat .bn-rows { flex-direction: column-reverse; }
+.bn { position: relative; flex: 1 1 0; min-width: 0; min-height: 0; display: flex; }
+.lat .bn { padding: 1px 0; }
+.lon .bn { flex-direction: column-reverse; padding: 0 1px; }
+.bn i { flex: none; }
+.lat .bn i { width: var(--v); }
+.lon .bn i { height: var(--v); }
+.lat .bn i:last-of-type { border-radius: 0 2px 2px 0; }
+.lon .bn i:last-of-type { border-radius: 2px 2px 0 0; }
+.bands i.press { background: var(--press); }
+.bands i.study { background: var(--study); }
+.bn.on { background: color-mix(in srgb, var(--text) 9%, transparent); }
+.bn u { position: absolute; background: var(--text); pointer-events: none; }
+.lat .bn u { left: var(--v); top: 0; bottom: 0; width: 2px; margin-left: -1px; }
+.lon .bn u { bottom: var(--v); left: 0; right: 0; height: 2px; margin-bottom: -1px; }
+.bn-grid span, .bn-zero { position: absolute; background: var(--line); }
+.lat .bn-grid span { left: var(--p); top: 0; bottom: 0; width: 1px; }
+.lon .bn-grid span { bottom: var(--p); left: 0; right: 0; height: 1px; }
+.bn-zero { background: none; border: 0 dashed var(--muted); font-weight: 400; }
+.lat .bn-zero { bottom: var(--p); left: 0; right: 0; border-top-width: 1px; }
+.lon .bn-zero { left: var(--p); top: 0; bottom: 0; border-left-width: 1px; }
+.bn-zero em { position: absolute; font-style: normal; font-size: 11px; line-height: 1.2; color: var(--muted); }
+.lat .bn-zero em { right: 0; top: 2px; }
+.lon .bn-zero em { top: 0; right: 5px; }
+.bn-deg span, .bn-val span { position: absolute; font-size: 11px; line-height: 1; color: var(--muted); white-space: nowrap; }
+.lat .bn-deg span { right: calc(100% + 7px); bottom: var(--p); transform: translateY(50%); }
+.lat .bn-val span { left: var(--p); top: calc(100% + 7px); transform: translateX(-50%); }
+.lon .bn-deg span { left: var(--p); top: calc(100% + 7px); transform: translateX(-50%); }
+.lon .bn-val span { right: calc(100% + 7px); bottom: var(--p); transform: translateY(50%); }
+.bands .bands-key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 10px; }
+.bands-key span { display: inline-flex; align-items: center; gap: 7px; }
+.bands-key i { width: 11px; height: 11px; border-radius: 2px; }
+.bands-key u { width: 2px; height: 13px; background: var(--text); }
+.bands-tip { position: absolute; z-index: 4; display: grid; gap: 1px; padding: 8px 11px; border-radius: 8px; background: var(--text); color: var(--paper); font-size: 12px; line-height: 1.45; pointer-events: none; white-space: nowrap; }
+@media (max-width: 760px) {
+  .bands { padding-inline: 12px; }
+  .bands-figs { grid-template-columns: minmax(0, 1fr); }
+  .bn-plot { height: 250px; margin-right: 18px; }
+  .lon .bn-plot { height: 180px; }
+}
