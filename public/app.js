@@ -704,7 +704,7 @@ function archivePage(params) {
     $('span', bandsButton).textContent = bandMode ? '−' : '+';
     if (!bandMode) return;
     drawBands(bandsHost, {records: current.filter(r => r.layer === RESEARCH ? showStudies() : showPlaces()), archive: state.records, yearOf, year: tl ? tyear : null, site: f.site, percent: bandMode === 'percent',
-      narrowed: current.length < state.records.length || !showStudies() || !showPlaces(), local: Boolean(f.country || f.site || f.basin || f.region || f.river || isRegionView(mview))});
+      narrowed: current.length < state.records.length || !showStudies() || !showPlaces(), local: Boolean(f.country || f.site || f.basin || f.region || f.river || isRegionView(mview)), halves: !f.country && !(f.site && f.site !== 'none')});
   };
   bandTips(bandsHost);
   bandsButton.addEventListener('click', () => { bandMode = bandMode ? '' : 'number'; showBands(); address(); });

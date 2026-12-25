@@ -7,6 +7,13 @@
 .bands-mode button { min-height: 30px; padding: 0 12px; border: 0; border-radius: 6px; background: none; color: var(--muted); font: 400 13px var(--sans); cursor: pointer; }
 .bands-mode button:hover { background: var(--panel-2); color: var(--text); }
 .bands-mode button[aria-pressed=true] { background: var(--text); color: var(--paper); }
+.bands-split { display: grid; gap: 4px; margin-top: 14px; }
+.bands .hv { display: grid; grid-template-columns: 92px minmax(0, 1fr) 52px; align-items: center; gap: 12px; padding: 3px 0; }
+.hv-bar { position: relative; display: flex; height: 16px; background: var(--panel-2); }
+.hv-bar i { flex: none; width: var(--v); }
+.hv-bar i:last-of-type { border-radius: 0 2px 2px 0; }
+.hv-bar u { position: absolute; left: var(--v); top: -2px; bottom: -2px; width: 2px; margin-left: -1px; background: var(--text); }
+.hv b { font-weight: 600; font-variant-numeric: tabular-nums; }
 .bands-figs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); gap: 20px 34px; margin-top: 14px; }
 .bands-fig { margin: 0; min-width: 0; }
 .bands-fig figcaption { margin-bottom: 6px; font-weight: 600; }

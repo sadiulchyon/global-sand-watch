@@ -1,6 +1,7 @@
 // Records by latitude and longitude (J. Best, 24 December 2026): the records in view, counted in 5-degree bands,
 // as a number or as a share of the mapped records in view. Opened by a button beside the map guide.
 import {esc, fmt, RESEARCH} from './util.js';
+import {GLOBAL_NORTH} from './core.js';
 
 export const STEP = 5;
 const AXES = {
@@ -29,6 +30,20 @@ export function countBands(records, site = '') {
         if (r.layer === RESEARCH) e.studies++;
         out[axis].set(v, e);
       }
+    }
+  }
+  return out;
+}
+
+// Records naming a country in the Global South, the North, or both (then counted in each), with or without a mapped place.
+export function countHalves(records) {
+  const out = {n: 0, south: {n: 0, studies: 0}, north: {n: 0, studies: 0}};
+  for (const r of records) {
+    if (!r.countries.length) continue;
+    out.n++;
+    for (const half of new Set(r.countries.map(c => GLOBAL_NORTH.has(c) ? 'north' : 'south'))) {
+      out[half].n++;
+      if (r.layer === RESEARCH) out[half].studies++;
     }
   }
   return out;
@@ -73,29 +88,43 @@ function chart(axis, now, full, all, {percent, local}) {
   </figure>`;
 }
 
+function split(now, full, all, percent) {
+  const base = (percent ? now.n : full.n) || 1;
+  const rows = [['south', 'Global South'], ['north', 'Global North']].map(([k, name]) => {
+    const e = now[k], a = all?.[k].n || 0, press = e.n - e.studies, pct = share(100 * e.n / (now.n || 1));
+    const tip = `${name}|${fmt(e.n)} ${e.n === 1 ? 'record' : 'records'} · ${pct}|${fmt(press)} press & official · ${fmt(e.studies)} research${all ? `|All records: ${share(100 * a / all.n)}` : ''}`;
+    return `<div class="hv bn" data-tip="${esc(tip)}"><span>${name}</span><div class="hv-bar" aria-hidden="true">${[[press, 'press'], [e.studies, 'study']].filter(([n]) => n).map(([n, c]) => `<i class="${c}" style="--v:${(100 * n / base).toFixed(2)}%"></i>`).join('')}${all ? `<u style="--v:${(100 * a / all.n).toFixed(2)}%"></u>` : ''}</div><b>${percent ? pct : fmt(e.n)}</b></div>`;
+  });
+  return `<div class="bands-split">${rows.join('')}</div>`;
+}
+
 const peak = bands => [...bands].reduce((a, b) => b[1].n > a[1].n ? b : a);
 let everything;   // the whole archive, counted once: the reference marks
 
 /* records: those in view. year: the year shown by the records-over-time layer, or null.
    narrowed: a filter is on. local: a country, region or place is selected, so the axes follow it. */
-export function drawBands(host, {records, archive, yearOf, year = null, site = '', percent = false, narrowed = false, local = false}) {
+export function drawBands(host, {records, archive, yearOf, year = null, site = '', percent = false, narrowed = false, local = false, halves = true}) {
   const full = countBands(records, site);
-  const now = year == null ? full : countBands(records.filter(r => { const y = yearOf(r); return y && y <= year; }), site);
-  if (everything?.from !== archive) everything = {from: archive, ...countBands(archive)};
+  const dated = year == null ? records : records.filter(r => { const y = yearOf(r); return y && y <= year; });
+  const now = year == null ? full : countBands(dated, site), sides = halves ? countHalves(dated) : null;
+  if (everything?.from !== archive) everything = {from: archive, ...countBands(archive), halves: countHalves(archive)};
   const all = percent && narrowed && !local ? everything : null;
   const modes = [['number', 'Number'], ['percent', 'Percent']].map(([k, t]) => `<button type="button" data-bands="${k}" aria-pressed="${(k === 'percent') === percent}">${t}</button>`).join('');
   let answer = 'No mapped records in this selection.';
+  const south = sides?.n ? `${share(100 * sides.south.n / sides.n)} name a Global South country.` : '';
   if (now.n) {
     const [la, a] = peak(now.lat), [lo, b] = peak(now.lon);
     answer = `Most records: ${bandName(la, 'lat')} (${share(100 * a.n / now.n)}) and ${bandName(lo, 'lon')} (${share(100 * b.n / now.n)}).${local ? '' : ` ${share(100 * now.north / now.n)} name a place north of the Equator.`}`;
   }
+  if (south) answer = `${south} ${answer}`;
   const kinds = [['press', 'Press &amp; official', records.some(r => r.layer !== RESEARCH)], ['study', 'Research', records.some(r => r.layer === RESEARCH)]].filter(k => k[2]);
   const focused = host.contains(document.activeElement) && document.activeElement.dataset.bands;
   host.innerHTML = `<div class="bands-head"><div><h3>Records by latitude and longitude${year == null ? '' : `, to ${year}`}</h3><p>${answer}</p></div>
       <div class="bands-mode" role="group" aria-label="Show as">${modes}</div></div>
-    ${full.n ? `<div class="bands-figs">${chart('lat', now, full, all, {percent, local})}${chart('lon', now, full, all, {percent, local})}</div>
-    <p class="bands-key">${kinds.map(([k, t]) => `<span><i class="${k}"></i>${t}</span>`).join('')}${all ? '<span><u></u>All records in the archive</span>' : ''}</p>` : ''}
-    <p class="bands-note">${STEP}° bands. ${fmt(now.n)} of ${fmt(year == null ? records.length : records.filter(r => { const y = yearOf(r); return y && y <= year; }).length)} records have a mapped place. Shows where records come from, not how much is mined.</p>
+    ${sides?.n ? split(sides, year == null ? sides : countHalves(records), all?.halves, percent) : ''}
+    ${full.n ? `<div class="bands-figs">${chart('lat', now, full, all, {percent, local})}${chart('lon', now, full, all, {percent, local})}</div>` : ''}
+    ${full.n || sides?.n ? `<p class="bands-key">${kinds.map(([k, t]) => `<span><i class="${k}"></i>${t}</span>`).join('')}${all ? '<span><u></u>All records in the archive</span>' : ''}</p>` : ''}
+    <p class="bands-note">${STEP}° bands. ${fmt(now.n)} of ${fmt(dated.length)} records have a mapped place.${sides?.n ? ' Global North: UNCTAD’s developed economies; South: all other countries.' : ''} Shows where records come from, not how much is mined.</p>
     <div class="bands-tip" hidden></div>`;
   if (focused) host.querySelector(`[data-bands=${focused}]`)?.focus({preventScroll: true});
 }
