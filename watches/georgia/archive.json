@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "georgia",
  "records": [
   {
@@ -10763,6 +10763,100 @@
     "მოქალაქემ 30 კუბური მეტრი ქვიშა-ღორღი სპეცილური ტექნიკით"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "GEO-212",
+   "title": "კახეთის რეგიონული სამმართველოს თანამშრომლებმა სასარგებლო წიაღისეულის უკანონო მოპოვების ფაქტი გამოავლინეს",
+   "titleEn": "Ten cubic metres of sand and gravel dug illegally from the Alazani River in Akhmeta",
+   "publisher": "Environmental Supervision Department (Georgia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-08-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 31 აგვისტო 2021",
+   "studyPeriod": "Not specified",
+   "language": "Georgian",
+   "countries": [
+    "Georgia"
+   ],
+   "basins": [
+    "ge-rivers"
+   ],
+   "counties": [
+    "Kakheti"
+   ],
+   "location": "Alazani River, Akhmeta Municipality, Kakheti, Georgia",
+   "rivers": [
+    "Alazani River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Enforcement",
+    "Seizure"
+   ],
+   "summary": "Officers of the Kakheti office of Georgia's Environmental Supervision Department found that a person had taken 10 cubic metres of sand and gravel from the Alazani River in Akhmeta Municipality without authorisation. They sealed the vehicle and drew up a report of an administrative offence.",
+   "hasLocalSummary": false,
+   "limitations": "Short enforcement notice; it does not give the fine or say how long digging had gone on. English headline and summary are machine-assisted translations.",
+   "url": "https://des.gov.ge/Ge/News/Details/9400",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "10 მ3 ინერტული მასალა (ქვიშა-ხრეში) უკანონოდ ჰქონდა მოპოვებული"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "GEO-213",
+   "title": "სენაკის მუნიციპალიტეტში სასარგებლო წიაღისეულის უკანონო მოპოვების ფაქტი გამოავლინეს",
+   "titleEn": "Tractor sealed after sand and gravel are dug from the Tekhura riverbank in Senaki",
+   "publisher": "Environmental Supervision Department (Georgia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-07-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 ივლისი 2021",
+   "studyPeriod": "Not specified",
+   "language": "Georgian",
+   "countries": [
+    "Georgia"
+   ],
+   "basins": [
+    "ge-rivers"
+   ],
+   "counties": [
+    "Samegrelo-Zemo Svaneti"
+   ],
+   "location": "Bank of the Tekhura River, Akhalsopeli village, Senaki Municipality, Georgia",
+   "rivers": [
+    "Tekhura River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Enforcement",
+    "Seizure"
+   ],
+   "summary": "A person used an excavator to dig 4 cubic metres of sand and gravel without authorisation from the bank of the Tekhura River at Akhalsopeli village in Senaki Municipality, western Georgia. Officers of the regional office of the Environmental Supervision Department found the digging, drew up a report and sealed the tractor.",
+   "hasLocalSummary": false,
+   "limitations": "Short enforcement notice; it does not give the fine or say how long digging had gone on. English headline and summary are machine-assisted translations.",
+   "url": "https://des.gov.ge/Ge/News/Details/9298",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "ექსკავატორის გამოყენებით 4 მ3 ქვიშა-ხრეში უკანონოდ მოიპოვა"
+   ],
+   "siteType": "Riverbank"
   }
  ],
  "sources": [
@@ -10925,9 +11019,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Environmental Supervision Department (Georgia)",
+   "url": "https://des.gov.ge/",
+   "kind": "Official",
+   "languages": [
+    "Georgian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-22",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-21",
    "date": "2026-12-24",

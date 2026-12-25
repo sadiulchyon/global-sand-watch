@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "turkey",
  "records": [
   {
@@ -3543,6 +3543,52 @@
     "at arabasıyla kum çeken 3 kişi"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "TUR-073",
+   "title": "Kum çekene komik ceza",
+   "titleEn": "Bill would raise the token fines for taking sand from rivers, lakes and the sea",
+   "publisher": "Milliyet",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2000-01-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2000-01-04T00:00:00+02:00",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [],
+   "location": "Turkey (national)",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Law and policy",
+    "Illegal mining",
+    "Fines",
+    "Fisheries"
+   ],
+   "summary": "Turkey's government sent parliament a bill to raise the penalties for taking sand, gravel and stone from rivers, lakes and the sea without permission. Milliyet reported that prison terms under the fisheries law in force since 1971 were being turned into fines and suspended, and that the fines, at 5 to 10 million lira, no longer deterred anyone. The bill set administrative fines of 1 billion lira for inland waters and 2 billion lira for the sea. The material would be seized and the work stopped, and courts could order offenders to restore the site at their own cost.",
+   "hasLocalSummary": false,
+   "limitations": "Reports a bill, not a law; the article does not say whether it passed. Amounts are in old lira. English headline and summary are machine-assisted translations.",
+   "url": "https://www.milliyet.com.tr/the-others/kum-cekene-komik-ceza-5334332",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Yürürlüğe 1971'de giren",
+    "para cezaları da 5 - 10 milyon lira düzeyinde kaldığı için",
+    "dökenlere bir milyar lira, bu işi denizlerden yapanlara da 2 milyar lira para cezası verilecek"
+   ],
+   "siteType": "Rivers, lakes and seabed"
   }
  ],
  "sources": [
@@ -3788,6 +3834,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-21",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-20",
    "date": "2026-12-24",

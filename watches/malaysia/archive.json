@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "malaysia",
  "records": [
   {
@@ -9043,6 +9043,109 @@
     "hujan lebat pada malam 20 Mei"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "MYS-188",
+   "title": "Warga emas didenda RM100,000 ekstrak pasir di tanah kerajaan",
+   "titleEn": "Man fined RM100,000 for taking sand from state land at Sungai Ara, Raub",
+   "publisher": "Kosmo",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-07-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-07-17T04:28:35+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-rivers"
+   ],
+   "counties": [
+    "Pahang"
+   ],
+   "location": "Sungai Ara, Mukim Gali, Raub, Pahang, Malaysia",
+   "rivers": [
+    "Sungai Ara"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Court ruling",
+    "Fines",
+    "Public revenue"
+   ],
+   "summary": "The Raub Sessions Court fined a 67-year-old man RM100,000 on 17 July 2025 for taking ordinary sand from state land at Sungai Ara, in Mukim Gali, without written permission. He pleaded guilty to the offence, committed on 9 December 2023, and would go to prison for six months if he failed to pay. The judge also ordered an excavator and two tipper trucks to be forfeited to the state of Pahang. The prosecutor said the digging had been done openly and had cost the state royalties. The land code allows a fine of up to RM500,000, up to five years in prison, or both.",
+   "hasLocalSummary": false,
+   "limitations": "The page places the offence on state land at Sungai Ara and does not say whether the sand came from the river bed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.kosmo.com.my/2025/07/17/warga-emas-didenda-rm100000-ekstrak-pasir-di-tanah-kerajaan/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "didenda RM100,000 oleh Mahkamah Sesyen Raub",
+    "pada 9 Disember 2023",
+    "67, mengaku bersalah",
+    "penjara enam bulan sekiranya tertuduh gagal membayar denda",
+    "sebuah jengkaut dan dua buah lori",
+    "hukuman maksimum denda RM500,000 atau penjara sehingga lima tahun"
+   ],
+   "siteType": "State land at Sungai Ara"
+  },
+  {
+   "id": "MYS-189",
+   "title": "Lelaki didenda RM50,000 lombong pasir sungai secara haram",
+   "titleEn": "Man fined RM50,000 for illegal river sand mining at Kampung Sungai Perdak, Bentong",
+   "publisher": "National Security Council of Malaysia (from Pahang Media)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-02-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2024-02-01T03:42:36+00:00",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-rivers"
+   ],
+   "counties": [
+    "Pahang"
+   ],
+   "location": "Kampung Sungai Perdak, Bentong, Pahang, Malaysia",
+   "rivers": [
+    "Sungai Perdak"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Court ruling",
+    "Fines",
+    "Equipment seizure"
+   ],
+   "summary": "The Raub Sessions Court fined a 53-year-old man RM50,000 after he pleaded guilty to illegally mining river sand at Kampung Sungai Perdak in Bentong in October of the previous year. He would serve 12 months in prison if he did not pay. State enforcement officers had raided the site at about 7 am and found two operators digging river sand with two excavators on state land. They said they were working on his orders. The judge also ordered all machinery seized to be forfeited to the Pahang government. The offence under the National Land Code carries a fine of up to RM500,000 or up to five years in prison.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://www.mkn.gov.my/web/ms/2024/02/01/lelaki-didenda-rm50000-lombong-pasir-sungai-secara-haram/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "denda berjumlah RM50,000",
+    "53, turut berdepan hukuman 12 bulan penjara",
+    "lebih kurang 7 pagi",
+    "menggunakan dua buah jengkaut",
+    "denda maksimum RM500,000 atau penjara maksimum lima tahun"
+   ],
+   "siteType": "River sand on state land"
   }
  ],
  "sources": [
@@ -9415,9 +9518,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "National Security Council of Malaysia (from Pahang Media)",
+   "url": "https://www.mkn.gov.my/",
+   "kind": "News",
+   "languages": [
+    "Malay"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-21",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-20",
    "date": "2026-12-24",

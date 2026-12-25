@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "australia",
  "records": [
   {
@@ -4009,6 +4009,110 @@
     "using an excavator three metres away from the river bank"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "AUS-083",
+   "title": "Clearing Permit Decision Report CPS 6604/3",
+   "titleEn": "Clearing permit 6604/3: Holcim sand mining at Warrawanda Creek extended to 2030",
+   "publisher": "Government of Western Australia, mines department (published by the Department of Water and Environmental Regulation)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-07-31",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Decision date: 31 July 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-other"
+   ],
+   "counties": [
+    "Western Australia"
+   ],
+   "location": "Warrawanda Creek, about 15.5 km south-east of Newman, Shire of Meekatharra, Western Australia",
+   "rivers": [
+    "Warrawanda Creek"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Permits and licensing",
+    "Riverbed mining",
+    "Vegetation clearing",
+    "Regulation"
+   ],
+   "summary": "Western Australia granted Holcim (Australia) an extension of its permit to clear native vegetation for sand mining at Warrawanda Creek, about 15.5 kilometres south-east of Newman. The permit covers up to 140.28 hectares and now runs to 31 July 2030. The report recalls that an earlier amendment had sought to let the company clear larger shrubs and trees; the department judged this would have a significant effect on streamside vegetation, land degradation and water quality because shrubs and small trees hold the riverbed, and allowed only a modified condition. Clearing of river red gums two metres or taller remains barred in mapped areas, and no clearing is allowed within 20 metres of a listed plant without approval. No submissions came in during the seven-day comment period.",
+   "hasLocalSummary": false,
+   "limitations": "The report gives the area to be cleared, not the amount of sand taken. The first permit for the site (2015) is a separate record.",
+   "url": "https://ftp.dwer.wa.gov.au/permit/6604/Permit/CPS%206604-3%20Holcim%20(Australia)%20Pty%20Ltd%20-%20Decision%20Report.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "approximately 15.5 kilometres southeast of Newman",
+    "clear up to 140.28 hectares of native vegetation",
+    "duration of the permit to 31 July 2030",
+    "no clearing within 20 metres of Ipomoea racemigera",
+    "trees two metres in height or greater",
+    "comment for a period of 7 days, and no submissions were received"
+   ],
+   "siteType": "Creek bed"
+  },
+  {
+   "id": "AUS-084",
+   "title": "Clearing Permit Decision Report CPS 4370/3",
+   "titleEn": "Clearing permit 4370/3: Yule River Sand Project extended for ten years",
+   "publisher": "Government of Western Australia, mines department (published by the Department of Water and Environmental Regulation)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-08-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Decision Date: 12 August 2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Australia"
+   ],
+   "basins": [
+    "au-other"
+   ],
+   "counties": [
+    "Western Australia"
+   ],
+   "location": "Yule River Sand Project (Mining Lease 47/1438), about 52 km south-west of Port Hedland, Western Australia",
+   "rivers": [
+    "Yule River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Permits and licensing",
+    "Riverbed mining",
+    "Vegetation clearing",
+    "Regulation"
+   ],
+   "summary": "Western Australia granted Dumpna Pty Ltd a further ten years, to 31 August 2031, on its permit to clear native vegetation for sand mining at the Yule River Sand Project, about 52 kilometres south-west of Port Hedland. The permit allows up to 40 hectares to be cleared within an area of 84.6 hectares. It was first granted on 28 July 2011 and extended once before, in 2016. The vegetation surveyed there includes river red gum woodland and paperbark and wattle scrub over grassland. The department found the environmental assessment unchanged from the earlier decisions. It noted two registered Aboriginal sites of significance inside the area and said the company is responsible for making sure they are not damaged.",
+   "hasLocalSummary": false,
+   "limitations": "The report gives the area to be cleared, not the amount of sand taken.",
+   "url": "https://files.dwer.wa.gov.au/permit/4370/Permit/CPS%204370-3%20Decision%20Report.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "approximately 52 kilometres south-west of Port Hedland",
+    "clear up to 40 hectares of native vegetation within an application area of 84.6 hectares",
+    "extending the permit duration by ten years, to 31 August 2031",
+    "on 28 July 2011 and allowed for the clearing of 40 hectares",
+    "CPS 4370/2 was granted on 18 August 2016",
+    "There are two registered Aboriginal Sites of Significance"
+   ],
+   "siteType": "River bed and banks"
   }
  ],
  "sources": [
@@ -4371,9 +4475,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Government of Western Australia, mines department (published by the Department of Water and Environmental Regulation)",
+   "url": "https://ftp.dwer.wa.gov.au/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-18",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-17",
    "date": "2026-12-24",

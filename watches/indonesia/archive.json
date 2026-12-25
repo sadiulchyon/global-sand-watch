@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "indonesia",
  "records": [
   {
@@ -27529,6 +27529,53 @@
     "dua unit tiang pondasi menjadi menggantung"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "IDN-574",
+   "title": "Tambang Pasir di Sungai Opak Ramai Lagi, Warga Khawatir Ekosistem Mangrove",
+   "titleEn": "Sand mining busy again at the mouth of the Opak River; residents fear for mangroves",
+   "publisher": "Suara Jogja",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2021-04-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2021-04-13T08:35:00+07:00",
+   "studyPeriod": "Not specified",
+   "language": "Indonesian",
+   "countries": [
+    "Indonesia"
+   ],
+   "basins": [
+    "id-rivers",
+    "id-coast"
+   ],
+   "counties": [],
+   "location": "Mouth of the Opak River at Samas Beach, Srigading, Sanden, Bantul Regency, Yogyakarta, Indonesia",
+   "rivers": [
+    "Opak River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Mangroves",
+    "Sea turtles",
+    "Saltwater intrusion"
+   ],
+   "summary": "Residents and fishers near Samas Beach in Bantul said unlicensed sand mining had picked up again at the mouth of the Opak River in April 2021. It had stopped for a time after a miner disappeared; his body had not been found. One resident said more than ten boats a day were working the sand bank on the west side of the mouth and feared damage to mangroves and to turtle nesting ground, and salt water reaching household wells. The head of Kretek sub-district said the number of miners had fallen and that the work would have to end once construction of the Kretek II bridge began.",
+   "hasLocalSummary": false,
+   "limitations": "Rests on statements by residents and local officials; no miner is quoted. English headline and summary are machine-assisted translations. Unrecognised province names omitted: Special Region of Yogyakarta.",
+   "url": "https://jogja.suara.com/read/2021/04/13/083500/tambang-pasir-di-sungai-opak-ramai-lagi-warga-khawatir-ekosistem-mangrove",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Setiap hari ada belasan perahu yang menambang gundukan pasir",
+    "pembangunan jembatan Kretek II"
+   ],
+   "siteType": "River mouth and beach"
   }
  ],
  "sources": [
@@ -29811,9 +29858,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Suara Jogja",
+   "url": "https://jogja.suara.com/",
+   "kind": "News",
+   "languages": [
+    "Indonesian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-27",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-26",
    "date": "2026-12-24",

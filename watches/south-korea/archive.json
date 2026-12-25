@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "south-korea",
  "records": [
   {
@@ -14842,6 +14842,54 @@
     "준설토 12 만 ㎥ 를 대상으로 한 매각 사업에서 8 억 4 천 1 백만 원"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "KOR-298",
+   "title": "인제 남북리 골재 1만6939㎥ 푼다…건설현장 숨통 틔우고 운송비까지 던다",
+   "titleEn": "Inje County digs and sells 16,939 cubic metres of stream sand and gravel at Nambuk-ri",
+   "publisher": "Seorak Times",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-04-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 기사입력 2025/04/10 [18:39]",
+   "studyPeriod": "Not specified",
+   "language": "Korean",
+   "countries": [
+    "South Korea"
+   ],
+   "basins": [
+    "kr-rivers"
+   ],
+   "counties": [
+    "Gangwon State"
+   ],
+   "location": "Nambuk-ri, Inje-eup, Inje County, Gangwon State, South Korea",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Sand supply",
+    "Public revenue",
+    "Flood risk reduction",
+    "Sand sales"
+   ],
+   "summary": "Inje County began supplying 16,939 cubic metres of stream aggregate from Nambuk-ri in Inje-eup in April 2025: 14,032 of sand and 2,907 of gravel. The county digs it on a site of 10,059 square metres and runs the sales yard itself, on weekdays until May. Sand is priced at 16,840 won a cubic metre and gravel at 6,020. The county presents the work as serving two ends: removing deposits so that water flows freely and the flood risk before the rainy season falls, and giving local building sites a steady supply with lower haulage costs.",
+   "hasLocalSummary": false,
+   "limitations": "The report says the aggregate comes from the stream bed but does not name the stream. English headline and summary are machine-assisted translations.",
+   "url": "http://www.seoraktimes.com/11721",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "모래 1만4032㎥와 자갈 2907㎥ 등 총 1만6939㎥의 골재를 공급",
+    "남북리 175-1번지 외 7필지, 1만59㎡ 부지에서 하천 골재를 채취해",
+    "1㎥ 기준 모래 1만6840원, 자갈 6020원"
+   ],
+   "siteType": "Stream bed"
   }
  ],
  "sources": [
@@ -15534,9 +15582,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Seorak Times",
+   "url": "http://www.seoraktimes.com/",
+   "kind": "News",
+   "languages": [
+    "Korean"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-25",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-24",
    "date": "2026-12-24",

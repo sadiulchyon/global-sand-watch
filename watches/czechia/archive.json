@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "czechia",
  "records": [
   {
@@ -3609,6 +3609,57 @@
     "dojde za cca 15 let"
    ],
    "siteType": "land pit"
+  },
+  {
+   "id": "CZE-083",
+   "title": "Rozsudek Městského soudu v Praze č. j. 15 A 57/2019 - 69 (pískovna Milhostov)",
+   "titleEn": "Prague court rejects suit over the Milhostov gravel-sand pit beside the protected Plesná floodplain",
+   "publisher": "Municipal Court in Prague",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2019-07-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Praha 23. července 2019",
+   "studyPeriod": "Not specified",
+   "language": "Czech",
+   "countries": [
+    "Czechia"
+   ],
+   "basins": [
+    "cz-rivers"
+   ],
+   "counties": [
+    "Karlovy Vary Region"
+   ],
+   "location": "Milhostov, Cheb District, Karlovy Vary Region",
+   "rivers": [
+    "Plesná"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Court rulings",
+    "Environmental screening",
+    "Permits and concessions"
+   ],
+   "summary": "The Municipal Court in Prague rejected a suit by a landscape protection group over the Milhostov gravel-sand pit, near the Plesná stream in western Bohemia. The quarry company wanted to switch from dry to wet processing of the material. The environment ministry had ruled that this needed no full impact assessment, and the court agreed that only the change in processing had to be judged. The group argued that a new settling basin lies only about 160 metres from the stream, and that its floodplain became a national natural monument in March 2017. Digging on 39 ha was cleared in 2004 and may go on until some time between 2020 and 2047.",
+   "hasLocalSummary": false,
+   "limitations": "This is one court ruling on the assessment procedure; a further appeal was possible and its outcome was not checked. The distance to the stream is the claimant’s statement. English headline and summary are machine-assisted translations.",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/435408",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "jímka je od koryta říčky Plesná vzdálena pouze cca 160 metrů",
+    "Bublák a niva Plesné v březnu 2017",
+    "z území 1,3 ha na území 39 ha",
+    "v roce 2004 bylo deklarováno",
+    "ukončení těžby v rozsahu let 2020-2047"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -3721,9 +3772,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipal Court in Prague",
+   "url": "https://vyhledavac.nssoud.cz/",
+   "kind": "Official",
+   "languages": [
+    "Czech"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-6",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-5",
    "date": "2026-12-24",

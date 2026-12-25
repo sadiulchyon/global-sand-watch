@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "kyrgyzstan",
  "records": [
   {
@@ -1613,6 +1613,55 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "reservoir"
+  },
+  {
+   "id": "KGZ-034",
+   "title": "ГКНБ заявил о передаче частниками государству бывшего завода ЖБИ и песчаного карьера. Фото",
+   "titleEn": "Sand pit beside the Naryn River and former concrete works returned to the state",
+   "publisher": "Kaktus Media",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2024-12-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2024-12-23T10:23:13+06:00",
+   "studyPeriod": "Not specified",
+   "language": "Russian",
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "basins": [
+    "aral"
+   ],
+   "counties": [
+    "Naryn Region"
+   ],
+   "location": "Zapin site, Naryn, Naryn Region, Kyrgyzstan",
+   "rivers": [
+    "Naryn River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Land rights",
+    "Riverside pits",
+    "Government action",
+    "Privatisation"
+   ],
+   "summary": "Kyrgyzstan's State Committee for National Security said that private owners had handed back to the state a former concrete works in Naryn and a sand pit lying along the Naryn River. According to the committee, the city hall had broken land law in 2002 when it assigned a plot of 6.6 hectares at the Zapin site, beside the river, to a joint-stock company, which later received a certificate of private ownership. The land is now back on the city's books. An appraisal valued the works and the pit together at 1.079 billion som. The company's position is not reported.",
+   "hasLocalSummary": false,
+   "limitations": "Account of the security service; the report gives no output for the pit. English headline and summary are machine-assisted translations.",
+   "url": "https://kaktus.media/doc/515126_gknb_zaiavil_o_peredache_chastnikami_gosydarstvy_byvshego_zavoda_jbi_i_peschanogo_karera._foto.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "в 2002 году мэрия Нарына",
+    "площадью 6,6 га, расположенный на участке \"Запин\" вдоль реки Нарын",
+    "составила 1 млрд 79 млн сомов"
+   ],
+   "siteType": "Riverside sand pit"
   }
  ],
  "sources": [
@@ -1748,6 +1797,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-15",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-14",
    "date": "2026-12-24",
