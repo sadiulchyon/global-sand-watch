@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "philippines",
  "records": [
   {
@@ -8669,6 +8669,55 @@
     "losses of up to 50 to 70 percent, resulting in 200 workers being idled"
    ],
    "siteType": "Beach"
+  },
+  {
+   "id": "PHL-180",
+   "title": "Provincial Ordinance No. 104-2003: An ordinance declaring the riverbanks within the Province of Pangasinan as protected areas and prohibiting extraction of sand and gravel, boulders, cobbles and other materials therefrom",
+   "titleEn": "Riverbank Protection Ordinance of 2003: Pangasinan bans sand and gravel extraction from riverbanks",
+   "publisher": "Sangguniang Panlalawigan, Province of Pangasinan (Philippines)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2003-10-03",
+   "dateKind": "Approved",
+   "dateEvidence": "Source page: held on October j, 2003 (the scan prints October 3, 2003; the text layer misreads the day; confirmed by hand on the page image; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Pangasinan"
+   ],
+   "location": "Riverbanks throughout Pangasinan Province",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Laws and regulation",
+    "River sand mining",
+    "Riverbank erosion",
+    "Penalties"
+   ],
+   "summary": "This provincial ordinance made the riverbanks of Pangasinan protected areas and outlawed taking sand, gravel and other quarry material from them or from a buffer of five metres on each side. The board argued that careless quarrying of riverbeds can shift a river's course and that floods may then wash away farmland on the banks. Penalties start at a fine of 500 pesos and rise, for repeat offenders, to as much as six months in prison and 5,000 pesos. Existing permits stayed valid until they expired, and extraction needed for drainage or flood prevention was exempt.",
+   "hasLocalSummary": false,
+   "limitations": "A scan read with OCR. The province-wide ordinance names no single river, and later amendments were not checked.",
+   "url": "https://www.pangasinan.gov.ph/wp-content/uploads/issuances/104-2003.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "meter buffer zone at both sides of the riverbanks",
+    "First Offense - Fine of P500",
+    "not more than six (6) months",
+    "P5,000.00"
+   ],
+   "siteType": "Riverbank"
   }
  ],
  "sources": [
@@ -9221,9 +9270,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Sangguniang Panlalawigan, Province of Pangasinan (Philippines)",
+   "url": "https://www.pangasinan.gov.ph/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-22",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-21",
    "date": "2026-12-24",

@@ -5435,6 +5435,109 @@
     "採取の目的は河口閉塞対策でした"
    ],
    "siteType": "Seabed"
+  },
+  {
+   "id": "JPN-107",
+   "title": "一級河川阿賀野川における河床掘削工事の代行を条件とした河川砂利等の採取希望者 公募要領",
+   "titleEn": "Niigata seeks gravel firms to excavate the Agano River bed in exchange for the material, 2024 round",
+   "publisher": "Niigata Regional Promotion Bureau, Niigata Prefecture",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-12-10",
+   "dateKind": "Application deadline (printed in the Japanese calendar)",
+   "dateEvidence": "Source page: 令和６年12月10日 (Japanese era date on the page (Reiwa 6 = 2024), confirmed by hand; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Japanese",
+   "countries": [
+    "Japan"
+   ],
+   "basins": [
+    "jp-rivers"
+   ],
+   "counties": [
+    "Niigata"
+   ],
+   "location": "Agano River upstream of Kanose Bridge, Aga Town, Niigata",
+   "rivers": [
+    "Agano River"
+   ],
+   "materials": [
+    "Gravel",
+    "Sand"
+   ],
+   "topics": [
+    "Dredging",
+    "Permits and licences",
+    "Flood control",
+    "Public tenders"
+   ],
+   "summary": "Niigata Prefecture invited registered gravel firms to dig out part of the Agano River bed on the prefecture's behalf and keep what they remove. The site is the reach of about 200 metres above Kanose Bridge in Aga Town, covering some 15,000 square metres. About 20,000 cubic metres of gravel and sandy soil are to be taken, to an average depth of 1.35 metres. The usual extraction fee is waived because the work counts as river maintenance. Stones over 300 millimetres must stay, and work on Sundays, holidays and after dark is banned.",
+   "hasLocalSummary": false,
+   "limitations": "A call for applicants dated only November 2024, so the application deadline is used as the date. The outcome is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.pref.niigata.lg.jp/uploaded/life/873615_2852975_misc.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "上流約200m",
+    "約15,000 平方メートル",
+    "約20,000 立方メートル",
+    "平均掘削深 1.35 メートル",
+    "粒径が300ミリメートルを超える転石",
+    "採取料を免除す"
+   ],
+   "siteType": "Riverbed"
+  },
+  {
+   "id": "JPN-108",
+   "title": "陳情第３０１１号 奄美群島海域における海砂採取の禁止を求める陳情書",
+   "titleEn": "Petition 3011 to the Kagoshima assembly: ban sea sand extraction around the Amami Islands",
+   "publisher": "Kagoshima Prefectural Assembly (Japan)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2021-02-17",
+   "dateKind": "Received",
+   "dateEvidence": "Source page: 令和３年２月１７日受理 (Japanese era date on the page (Reiwa 3 = 2021), confirmed by hand; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Japanese",
+   "countries": [
+    "Japan"
+   ],
+   "basins": [
+    "jp-coast"
+   ],
+   "counties": [
+    "Kagoshima"
+   ],
+   "location": "Waters off Aoku (Sumiyo), Amami Oshima, Kagoshima Prefecture",
+   "rivers": [
+    "Amami coastal waters"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sea sand extraction",
+    "Beach erosion",
+    "Community opposition",
+    "Sea turtles",
+    "World Heritage"
+   ],
+   "summary": "A petition accepted by the Kagoshima assembly asks for sea sand extraction to be banned off Aoku and across the waters of the Amami Islands. The petitioners say sand was taken off Katoku beach over a 10-year period and that dunes there were later eroded by two typhoons. They list 8 places where extraction continued, report that members of a fishing cooperative in Yamato village objected to work off Toen, and describe thinning beaches at Yoan and Tebiro, where rock is partly exposed at a turtle nesting site. They argue that the practice conflicts with the islands' bid for World Heritage status.",
+   "hasLocalSummary": false,
+   "limitations": "The text states the petitioners' views; the assembly's decision is not given. The date is that of receipt. English headline and summary are machine-assisted translations.",
+   "url": "https://www.pref.kagoshima.jp/aa02/gikai/koremade/r0301/documents/86412_20210301144118-1.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "海砂採取が10年間にわたり行われてきました",
+    "２つの台風により嘉徳砂丘の墓地近くまで浸食されました",
+    "８ヵ所（戸円沖"
+   ],
+   "siteType": "Seabed"
   }
  ],
  "sources": [
@@ -6207,9 +6310,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Niigata Regional Promotion Bureau, Niigata Prefecture",
+   "url": "https://www.pref.niigata.lg.jp/",
+   "kind": "Official",
+   "languages": [
+    "Japanese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Kagoshima Prefectural Assembly (Japan)",
+   "url": "https://www.pref.kagoshima.jp/",
+   "kind": "Official",
+   "languages": [
+    "Japanese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-28",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-27",
    "date": "2026-12-25",
