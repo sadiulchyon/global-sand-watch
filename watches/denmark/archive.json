@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "watch": "denmark",
  "records": [
   {
@@ -2159,6 +2159,103 @@
     "it’s five metres deep, and shortly it will be 10 metres deep"
    ],
    "siteType": "Seabed"
+  },
+  {
+   "id": "DNK-047",
+   "title": "Tilladelse til etablering af strand ved sandfodring som kystbeskyttelse ved matr. 8bb Hylleholt By, Hylleholt, 4654 Faxe Ladeplads",
+   "titleEn": "Danish coastal authority permits 62,000 cubic metres of sand to build a protective beach at Faxe Ladeplads",
+   "publisher": "Danish Coastal Authority (Kystdirektoratet)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-11-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13-11-2017",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "dk-baltic"
+   ],
+   "counties": [
+    "Zealand"
+   ],
+   "location": "Faxe Ladeplads, Hylleholt",
+   "rivers": [
+    "Faxe Bay"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Marine extraction",
+    "Permits"
+   ],
+   "summary": "The Danish Coastal Authority gave Faxe municipality permission in November 2017 to build a beach at Faxe Ladeplads by adding sand, as protection for the coast. The first fill may use 62,000 m3 of clean sand, pumped ashore through pipes. The applicant said this sand would come from designated extraction areas at sea, while later top-ups might use material cleared from the harbour's shipping channel. Top-ups are recommended every 5 years and expected to average 15 – 20,000 m3. Filling is banned in spring and in autumn months set out in the permit, and the owner must report each year where the sand came from.",
+   "hasLocalSummary": false,
+   "limitations": "A permit; the page does not show how much sand was finally placed or name the extraction area at sea. English headline and summary are machine-assisted translations.",
+   "url": "https://www.faxekommune.dk/sites/default/files/bilag/kystdirektoratets_tilladelse_til_strand.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "initialt sandfodres med 62.000 m3 sand",
+    "en gang hvert 5 år",
+    "mellem 15 – 20.000 m3"
+   ],
+   "siteType": "coast"
+  },
+  {
+   "id": "DNK-048",
+   "title": "Tilladelse til bypass efter kystbeskyttelsesloven med rent oprensningssand ved Faxe Ladeplads, Faxe Kommune",
+   "titleEn": "Danish coastal authority lets Faxe Kalk move up to 4,000 cubic metres of dredged sand a year past Faxe Ladeplads harbour",
+   "publisher": "Danish Coastal Authority (Kystdirektoratet)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-10-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 26-10-2017",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "dk-baltic"
+   ],
+   "counties": [
+    "Zealand"
+   ],
+   "location": "Faxe Ladeplads harbour channel",
+   "rivers": [
+    "Faxe Bay"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Dredging",
+    "Beach nourishment",
+    "Coastal erosion",
+    "Permits"
+   ],
+   "summary": "The Danish Coastal Authority permitted the company Faxe Kalk in October 2017 to dredge clean sand each year from the shipping channel into Faxe Ladeplads harbour and put it back into the coastal system. Up to about 4,000 m3 a year may be moved past the harbour or used as beach fill at an eroding plot nearby. Sand carried by the current collects in the channel, which is cleared regularly to keep its depth. The authority said returning the sand would keep it in the local sediment budget and help the shore. Work is banned in set periods of spring and autumn, and the company must report the yearly amount.",
+   "hasLocalSummary": false,
+   "limitations": "A permit; it does not show how much sand was moved. The application says only part of the dredged sediment is clean sand. English headline and summary are machine-assisted translations.",
+   "url": "https://www.faxekommune.dk/sites/default/files/bilag/bypass-tilladelse_2017_faxe_kalk.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "op til ca. 4.000 m3 rent oprensningssand",
+    "15. april til 01. juni og 01. august til 01. december"
+   ],
+   "siteType": "coast"
   }
  ],
  "sources": [
@@ -2311,9 +2408,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Danish Coastal Authority (Kystdirektoratet)",
+   "url": "https://www.faxekommune.dk/",
+   "kind": "Official",
+   "languages": [
+    "Danish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-10",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-23-9",
    "date": "2026-12-23",

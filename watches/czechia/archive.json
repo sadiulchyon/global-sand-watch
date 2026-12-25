@@ -3660,6 +3660,104 @@
     "ukončení těžby v rozsahu let 2020-2047"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "CZE-084",
+   "title": "Závěrečné stanovisko s návrhem opatření k nápravě ve věci záměru těžby štěrkopísku v sousedství prameniště",
+   "titleEn": "Czech ombudsman asks mining authority and ministry to review approval of gravel pit beside Morava water source",
+   "publisher": "Public Defender of Rights (Czechia)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2020-09-02",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2. září 2020",
+   "studyPeriod": "Not specified",
+   "language": "Czech",
+   "countries": [
+    "Czechia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Zlín"
+   ],
+   "location": "Uherský Ostroh, Zlín Region",
+   "rivers": [
+    "Morava"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Permits and concessions",
+    "Groundwater",
+    "Drinking water",
+    "Environmental assessment"
+   ],
+   "summary": "In a final opinion, the Czech ombudsman kept his criticism of how authorities handled a planned sand and gravel pit in the Morava River floodplain, next to a groundwater source that supplies drinking water to at least 130,000 people. The Czech Mining Authority had confirmed the mining area on 19 May 2020. The ombudsman said doubts about the legality of that decision remained and asked the head of the authority to open a review. He also asked the Environment Ministry to consider new expert findings and rethink its favourable assessment. The ministry had replied that a further hydrological review found no threat to the wells.",
+   "hasLocalSummary": false,
+   "limitations": "The published text replaces place names with letters; the site is identified from a web address in its footnotes and the case number of the ombudsman's earlier report. An opinion of the ombudsman is not binding. English headline and summary are machine-assisted translations.",
+   "url": "https://www.ochrance.cz/fileadmin/user_upload/ESO/6779-18-JCZ_ZSO.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "zásobující nejméně 130 000 obyvatel",
+    "ze dne 19. 5. 2020, kterým bylo potvrzeno rozhodnutí"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "CZE-085",
+   "title": "Rozsudek 11A 277/2010 - 35",
+   "titleEn": "Prague court annuls exemption that allowed gravel to be removed from the Bečva at Slavíč",
+   "publisher": "Municipal Court in Prague (Supreme Administrative Court database)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2013-10-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 23.října 2013",
+   "studyPeriod": "Not specified",
+   "language": "Czech",
+   "countries": [
+    "Czechia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Olomouc"
+   ],
+   "location": "Slavíč, near Hranice",
+   "rivers": [
+    "Bečva"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Court case",
+    "River extraction",
+    "Biodiversity",
+    "Flood protection"
+   ],
+   "summary": "The Municipal Court in Prague cancelled a Czech Environment Ministry decision that had upheld a nature-protection exemption for removing and carting away part of a gravel deposit in the Bečva River at Slavíč. The river authority Povodí Moravy wanted to dig out the deposit to turn the current away from the right bank, which was being undercut. A river conservation group, Unie pro řeku Moravu, sued over the effect on a protected gudgeon. The court accepted that flood and bank protection could outweigh nature protection, but found that the authorities had not properly examined whether another solution existed. The case went back to the ministry.",
+   "hasLocalSummary": false,
+   "limitations": "The ruling deals with the reasons given for the exemption and does not say how much gravel was involved or whether it was later removed. English headline and summary are machine-assisted translations.",
+   "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Index/552677",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "v odtěžení a odvezení části vzniklého nánosu řeky Bečvy",
+    "neexistuje jiné možné řešení předloženého záměru"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3782,9 +3880,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Public Defender of Rights (Czechia)",
+   "url": "https://www.ochrance.cz/",
+   "kind": "Official",
+   "languages": [
+    "Czech"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipal Court in Prague (Supreme Administrative Court database)",
+   "url": "https://vyhledavac.nssoud.cz/",
+   "kind": "Official",
+   "languages": [
+    "Czech"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-7",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-6",
    "date": "2026-12-25",
