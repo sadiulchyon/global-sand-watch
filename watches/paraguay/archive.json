@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "paraguay",
  "records": [
   {
@@ -4791,6 +4791,58 @@
     "A escasos 50 metros"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "PRY-100",
+   "title": "ARENERA",
+   "titleEn": "Riverside sand yard and extraction project at Villeta on the Paraguay River: preliminary environmental report",
+   "publisher": "Ministerio del Ambiente y Desarrollo Sostenible (MADES)",
+   "authors": "Daline Gómez (environmental consultant)",
+   "category": "Project",
+   "date": "2026-02-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page:  (13 February 2026 is printed on the ministry's project page https://www.mades.gov.py/expediente/arenera-extraccion-de-arena/ (last updated 'febrero 13, 2026'), read by hand; the PDF prints no full date.; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Paraguay"
+   ],
+   "basins": [
+    "py-rivers"
+   ],
+   "counties": [
+    "Central",
+    "Villeta"
+   ],
+   "location": "Villeta, Central Department, Paraguay",
+   "rivers": [
+    "Paraguay River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Environmental impact report",
+    "Sand yard",
+    "Employment",
+    "Dust and noise",
+    "Permitting"
+   ],
+   "summary": "A preliminary environmental report filed with Paraguay's environment ministry describes a sand extraction and storage business on a property of 2 hectares in Villeta, in the Central Department. The plan marks the extraction point in the river; Villeta lies on the left bank of the Paraguay River. A stockpile area takes up 7% of the site, and most of the rest is for moving and parking vehicles. The sand would be screened, moistened when needed and loaded onto trucks, without washing on an industrial scale or making concrete. The operator expects to employ 6 to 10 field workers and lists dust control, daytime working and separate handling of waste as mitigation.",
+   "hasLocalSummary": false,
+   "limitations": "The report prints no full date; 13 February 2026 is the date on the ministry's project page. It names the river only in its description of Villeta, and gives no volume. English headline and summary are machine-assisted translations.",
+   "url": "https://www.mades.gov.py/wp-content/uploads/2026/02/11815__2025__RIMA_ARENERA_VILLETA.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Superficie 2 Ha",
+    "Esta área constituye 0,14 ha del total del predio, lo que equivale al 7% de la superficie del proyecto",
+    "6 a 10 operarios",
+    "teniendo en cuenta que se encuentra en el río"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -4876,6 +4928,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-18",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-17",
    "date": "2026-12-24",

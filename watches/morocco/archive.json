@@ -9107,6 +9107,54 @@
    "collectedAt": "2026-12-25",
    "figureQuotes": [],
    "siteType": "beach"
+  },
+  {
+   "id": "MAR-192",
+   "title": "Drapor dans l’incertitude",
+   "titleEn": "Dredging firm Drapor's future uncertain as Sebou mouth sand contract nears its end",
+   "publisher": "Aujourd'hui le Maroc",
+   "authors": "Mohamed Badrane",
+   "category": "News",
+   "date": "2018-03-14",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 14 mars 2018",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Morocco"
+   ],
+   "basins": [
+    "ma-rivers"
+   ],
+   "counties": [
+    "Kénitra"
+   ],
+   "location": "Mouth of the Sebou River, Kénitra, Morocco",
+   "rivers": [
+    "Sebou River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sand dredging",
+    "Licence renewal",
+    "Coastal erosion",
+    "Construction demand"
+   ],
+   "summary": "The contract that lets the company Drapor dredge sand at the mouth of the Sebou River, near Kénitra, was due to expire in May 2018, Aujourd'hui le Maroc reported. The equipment ministry was said to be leaning against renewal, citing Moroccan law that bans sand dredging in shallow water; the minister would not say whether the contract would be extended. The paper recalls Moroccan studies that found severe environmental effects from dredging, including on the shoreline, and an earlier official study that put the building sector's sand needs at 20 million cubic metres a year and favoured dredged and crushed sand over dune sand.",
+   "hasLocalSummary": false,
+   "limitations": "The non-renewal is reported as the ministry's likely course, not a final decision. The studies are cited without names. English headline and summary are machine-assisted translations.",
+   "url": "https://aujourdhui.ma/actualite/drapor-dans-lincertitude",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "arrivera à expiration en mai prochain",
+    "20 millions de mètres cubes par an"
+   ],
+   "siteType": "Estuary"
   }
  ],
  "sources": [
@@ -9492,6 +9540,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-31",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-30",
    "date": "2026-12-25",

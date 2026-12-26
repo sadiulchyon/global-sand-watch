@@ -7165,6 +7165,116 @@
     "environ 240 000 m3"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "CAN-146",
+   "title": "Standing Committee on Fisheries and Oceans",
+   "titleEn": "Standing Committee on Fisheries and Oceans, evidence of June 6, 2006: officials questioned on Big Bar gravel removal in the Fraser River",
+   "publisher": "House of Commons of Canada",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2006-06-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Tuesday, June 6, 2006",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "fraser"
+   ],
+   "counties": [
+    "British Columbia"
+   ],
+   "location": "Big Bar, Fraser River near Chilliwack, British Columbia",
+   "rivers": [
+    "Fraser River"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Salmon habitat",
+    "River bar removal",
+    "Permits",
+    "Oversight"
+   ],
+   "summary": "Fisheries officials explain to a parliamentary committee how gravel digging at Big Bar, near Chilliwack, left salmon nests dry. The 2006 plan was to take about 400,000 cubic metres from the lower Fraser River at about five sites; about 245,000 were actually removed. A temporary causeway to Big Bar was finished on March 3 without the bridge first planned, because the current was judged too strong. The river then fell, the channel below lost water, and removal of the causeway began on March 11. A joint federal and provincial review was started on March 24. Members ask why river conditions were not modelled beforehand.",
+   "hasLocalSummary": false,
+   "limitations": "Testimony by the regulator while its own review was still under way.",
+   "url": "https://ourcommons.ca/DocumentViewer/en/39-1/FOPO/meeting-6/evidence",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "about 400,000 cubic metres of gravel in the lower Fraser River over about five gravel sites",
+    "about 245,000 cubic metres",
+    "completed on March 3",
+    "on March 11 we were decommissioning it",
+    "On March 24 we initiated a federal-provincial review",
+    "the 2006 lower Fraser River gravel operation"
+   ],
+   "siteType": "River"
+  },
+  {
+   "id": "CAN-147",
+   "title": "City awards $500,000 contract to Jake’s Construction to remove sediment from Vedder River for flood protection purposes; City seeks to reduce impact to pink salmon",
+   "titleEn": "City awards $500,000 contract to Jake’s Construction to remove sediment from Vedder River for flood protection purposes; City seeks to reduce impact to pink salmon",
+   "publisher": "Fraser Valley Today",
+   "authors": "Mike Vanden Bosch",
+   "category": "News",
+   "date": "2022-07-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Jul 23, 2022",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "fraser"
+   ],
+   "counties": [
+    "British Columbia"
+   ],
+   "location": "Vedder River, Chilliwack, British Columbia",
+   "rivers": [
+    "Vedder River",
+    "Vedder Canal"
+   ],
+   "materials": [
+    "Gravel"
+   ],
+   "topics": [
+    "Flood protection",
+    "River bar removal",
+    "Permits",
+    "Salmon habitat",
+    "Costs"
+   ],
+   "summary": "Chilliwack City Council approves a contract worth up to $500,000 to dig sediment out of the Vedder River and Canal. The floods of November 2021 left about 440,000 cubic metres, against less than 40,000 in a normal year. The city names 11 bars for removal, to be worked from August 1 to September 15 once federal and provincial approvals arrive. Staff hope to take the long-term average of about 55,000 cubic metres a year and to apply for another 110,000 in 2024. A councillor notes that contractors, who can resell the gravel, usually make money for the city instead of costing it.",
+   "hasLocalSummary": false,
+   "limitations": "Sites and volumes were plans awaiting approval.",
+   "url": "https://fraservalleytoday.ca/?p=4580",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "contract of up to $500,000",
+    "November 2021",
+    "440,000 cubic metres",
+    "less than 40,000 cubic metres",
+    "Eleven sediment removal sites",
+    "five provincial crown locations, five in Chilliwack, and one in Abbotsford",
+    "nearly 11 times",
+    "from August 1 until September 15",
+    "about 55,000 cubic metres of sediment per year",
+    "another 110,000 in 2024"
+   ],
+   "siteType": "River"
   }
  ],
  "sources": [
@@ -7787,9 +7897,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Fraser Valley Today",
+   "url": "https://fraservalleytoday.ca/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-21",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-20",
    "date": "2026-12-25",
