@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "romania",
  "records": [
   {
@@ -8829,6 +8829,54 @@
     "în special pe râurile Someş şi Şieu, zone protejate prin Sit Natura 2000"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ROU-182",
+   "title": "Patroni de balastiere din patru județe amendați drastic. Activități închise și dosare penale. Au adus prejudicii de 3.000.000 lei",
+   "titleEn": "Fourteen fines and two criminal complaints for gravel pits in the Jiu basin in November 2025",
+   "publisher": "Gorjeanul",
+   "authors": "Mihaela C. Horvath",
+   "category": "News",
+   "date": "2025-11-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19 noiembrie 2025",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [],
+   "location": "Gorj, Dolj, Mehedinți and Hunedoara counties, Romania",
+   "rivers": [
+    "Jiu"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Enforcement",
+    "Illegal extraction",
+    "Fines",
+    "Criminal complaints"
+   ],
+   "summary": "The Jiu basin water authority checked operators that dig mineral aggregates in Gorj and other counties between 4 and 18 November and gave 14 fines worth 530 thousand lei in total. It also filed two criminal complaints over extraction without a water management permit or a contract, with damage above 750 thousand lei, and stopped six activities. So far, the authority said, its fines had passed 4 million lei and its complaints concerned damage of more than 3 million lei. The inspection service has only 6 inspectors for 4 counties: Dolj, Gorj, Mehedinți and Hunedoara.",
+   "hasLocalSummary": false,
+   "limitations": "The page repeats a statement by the water authority and names no operators or exact sites. The material is named only as mineral aggregates. English headline and summary are machine-assisted translations.",
+   "url": "https://www.gorjeanul.ro/actualitate/realitatea-gorjeana/patroni-de-balastiere-din-patru-judete-amendati-drastic-activitati-inchise-si-dosare-penale-au-adus-prejudicii-de-3-000-000-lei/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "în perioada 4–18 noiembrie, fiind aplicate apoi 14 amenzi, în valoare totală de 530.000 lei",
+    "prejudiciul depășind 750.000 lei",
+    "amenzi de peste 4 milioane de lei, iar plângerile penale formulate vizează un prejudiciu de peste 3 milioane lei",
+    "doar 6 inspectori, care acoperă un teritoriu vast: 4 județe – Dolj, Gorj, Mehedinți și Hunedoara"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -9424,6 +9472,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-25",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-24",
    "date": "2026-12-24",
