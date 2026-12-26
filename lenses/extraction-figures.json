@@ -336,11 +336,21 @@
     {"id": "LIT-1429", "text": "حدود 1500 تن شن و ماسه دانه‌‏بندی شده تولید", "place": "Nazlu Chay River, Ab-Band plant", "scale": "site", "kind": "day", "v": 1500, "unit": "t", "act": "production", "note": "one washing plant's graded output, set beside its daily feed in the abstract"},
     {"id": "LIT-1431", "text": "بلغ قيمة الإنتاج الكلي (4050م3/يوم)", "place": "Koya District", "scale": "region", "kind": "day", "v": 4050, "unit": "m3", "act": "production"},
     {"id": "LIT-1464", "text": "jumlah penambangan pasir sebesar 76680 m3/tahun", "place": "Progo River", "scale": "river", "kind": "rate", "v": 76680, "unit": "m3"},
-    {"id": "LIT-1530", "text": "about 50,000 tonnes of marine aggregate (sand and gravel)", "place": "Experimental site off North Norfolk", "scale": "site", "kind": "single", "v": 50000, "unit": "t", "act": "dredging"},
+    {"id":"LIT-1530","text":"about 50,000 tonnes of marine aggregate (sand and gravel)","place":"Experimental site off North Norfolk","scale":"site","kind":"single","v":50000,"unit":"t","act":"dredging","same":"north-norfolk-1992"},
     {"id": "LIT-1567", "text": "ويقدر المتوسط السنوي للكميات المستخرجة من الرمال بنحو 2.5 مليون طن", "place": "Bahrain, marine sand", "scale": "country", "kind": "rate", "v": 2500000, "unit": "ton", "act": "dredging"},
     {"id": "LIT-1629", "text": "The loss of sand volume from the pit on the seafloor is approximately 1,900 m³", "place": "Pit off Sungap Island, Kyunggi Bay", "scale": "site", "kind": "single", "v": 1900, "unit": "m3"},
     {"id": "LIT-1637", "text": "Volume penambangan tanpa memperhitungkan pasokan dari hulu adalah sebesar 344.486 m3", "place": "Gendol River upstream of sabo dam GE-D5", "scale": "reach", "kind": "single", "v": 344486, "unit": "m3", "note": "October 2019 to January 2020; without sediment supply from upstream"},
-    {"id": "LIT-1659", "text": "three huge sand pits with total volume of 7 × 10⁸ m3 has been formed", "place": "Middle shoal of Lingding Bay", "scale": "site", "kind": "single", "v": 700000000, "unit": "m3", "note": "three pits dug since 2008"}
+    {"id": "LIT-1659", "text": "three huge sand pits with total volume of 7 × 10⁸ m3 has been formed", "place": "Middle shoal of Lingding Bay", "scale": "site", "kind": "single", "v": 700000000, "unit": "m3", "note": "three pits dug since 2008"},
+    {"id":"LIT-1733","text":"between 1955 and 1972 accounted for more than 7 million m3","place":"Drac, plain of Grenoble","scale":"reach","kind":"total","v":7000000,"unit":"m3","years":[1955,1972],"min":true},
+    {"id":"LIT-1737","text":"allowed maximum extraction volume of 432,600 cubic meters","place":"Rivers of southern Negros Occidental","scale":"region","kind":"single","v":432600,"unit":"m3","max":true,"act":"licensed"},
+    {"id":"LIT-1766","text":"Some 50 000 t of mixed aggregate were removed","place":"Experimental site off North Norfolk","scale":"site","kind":"single","v":50000,"unit":"t","act":"dredging","same":"north-norfolk-1992"},
+    {"id":"LIT-1798","text":"50 000 t of marine aggregate from the treatment site","place":"Experimental site off North Norfolk","scale":"site","kind":"single","v":50000,"unit":"t","act":"dredging","same":"north-norfolk-1992"},
+    {"id":"LIT-1791","text":"In spring 2007, about 100,000 m3 of sand were dredged from the area A","place":"Area A, northern Adriatic Sea","scale":"site","kind":"single","v":100000,"unit":"m3","act":"dredging","note":"spring 2007"},
+    {"id":"LIT-1901","text":"during the 3 years (1961-1963) was estimated to be about 6.0 × 10⁶m3","place":"Lower Fuji River","scale":"reach","kind":"total","v":6000000,"unit":"m3","years":[1961,1963]},
+    {"id":"LIT-1903","text":"approximately 20 million tonnes of resource dredged each year from English and Welsh waters","place":"English and Welsh waters","scale":"country","kind":"rate","v":20000000,"unit":"t","act":"dredging"},
+    {"id":"LIT-1935","text":"at least 1.4 million cubic meters of sand and gravel per year","place":"Lower Siret River, eleven operations","scale":"reach","kind":"rate","v":1400000,"unit":"m3","min":true},
+    {"id":"LIT-1943","text":"Yearly around 3 million m³ of marine sand is extracted in the Belgian part of the North Sea","place":"Belgian part of the North Sea","scale":"country","kind":"rate","v":3000000,"unit":"m3","act":"dredging"},
+    {"id":"LIT-1951","text":"between 1980 and 1995, 42 million tons of gravel were removed from the Russian River","place":"Russian River","scale":"river","kind":"total","v":42000000,"unit":"ton","years":[1980,1995]}
   ],
   "excluded": [
     {"id":"LIT-0706","text":"350 truck loads per day","reason":"truck loads, no volume or mass unit"},
@@ -363,6 +373,12 @@
     {"id":"LIT-0940","text":"3.1 million yd³","reason":"cubic yards, a unit the lens does not hold; one borrow-area removal for nourishment"},
     {"id":"LIT-1036","text":"ten to twenty millions of cubic meters","reason":"projected demand, figure in words with no period"},
     {"id":"LIT-1164","text":"(17,100 m3)","reason":"biennial amount compared with deposition; period of two years, not a yearly rate"},
-    {"id": "LIT-1485", "text": "produksi Pasir pantai tahun 2008 mencapai 154,375,000 ton", "reason": "figure for one regency's beach sand is implausibly large and the thousands separator may be a decimal mark"}
+    {"id": "LIT-1485", "text": "produksi Pasir pantai tahun 2008 mencapai 154,375,000 ton", "reason": "figure for one regency's beach sand is implausibly large and the thousands separator may be a decimal mark"},
+    {"id":"LIT-1709","text":"approximately 23–28 million tonnes","reason":"no period stated"},
+    {"id":"LIT-1750","text":"1.8 billion m 3","reason":"predicted sea sand export or extraction over ten years, not measured"},
+    {"id":"LIT-1815","text":"ca. 25 miljoen m3/jaar","reason":"adds sand extraction and beach nourishment together"},
+    {"id":"LIT-1838","text":"40,861.4 m3","reason":"adds lost and excavated material; no period stated"},
+    {"id":"LIT-1919","text":"4'000 tons of sand","reason":"load of one dredger run in a field test"},
+    {"id":"LIT-1866","text":"sand for building purposes 40 million m3; gravel 9 million m3","reason":"sums several countries and seas (North Atlantic, North Sea, Baltic Sea), a scale the lens does not hold"}
   ]
 }
