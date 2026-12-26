@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "watch": "ecuador",
  "records": [
   {
@@ -2439,6 +2439,106 @@
     "pasado 4 de julio de 2021"
    ],
    "siteType": "Beach"
+  },
+  {
+   "id": "ECU-050",
+   "title": "Ordenanza Municipal Cantón Limón Indanza: Que regula la explotación de materiales de construcción dentro de la jurisdicción cantonal",
+   "titleEn": "Limón Indanza canton ordinance on extraction of construction materials from rivers, streams and quarries",
+   "publisher": "Municipal government of Limón Indanza (Registro Oficial, via Oficial.ec)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2011-03-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 10 de Marzo de 2011",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Morona Santiago"
+   ],
+   "location": "Limón Indanza canton, Morona Santiago",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "Municipal ordinance",
+    "Permits",
+    "Fees",
+    "Ban on machinery",
+    "Community works"
+   ],
+   "summary": "The council of Limón Indanza, in the Amazon foothills, decided that nobody may take sand, gravel or stone from the banks, beaches and beds of rivers and streams, or from quarries, without its permission. Machines are banned on stretches that border or cross protected forest, tourist and archaeological areas and towns. There only local residents may collect material, by hand, for public works, housing and small tourist facilities in the same parish. Permit holders pay one US dollar for each cubic metre, and the money must be spent every six months on works in the parish the material came from. Fines run from five to ten basic wages.",
+   "hasLocalSummary": false,
+   "limitations": "The ordinance sets rules for the whole canton; it names no river and does not show how it was applied. English headline and summary are machine-assisted translations.",
+   "url": "https://www.oficial.ec/ordenanza-municipal-canton-limon-indanza-que-regula-explotacion-materiales-construccion-dentro",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "tasa equivalente a un dólar americano (1 USD) por cada metro cúbico",
+    "serán invertidos semestralmente en obras dentro del sector o parroquia",
+    "multas de cinco a diez salarios básicos unificados"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ECU-051",
+   "title": "Ordenanza Municipal Cantón El Pangui Para regular, autorizar y controlar la explotación de materiales áridos y pétreos que se encuentran en los lechos de los ríos, lagos, playas de mar, y canteras",
+   "titleEn": "El Pangui canton ordinance to regulate, authorise and control extraction of sand, gravel and stone from rivers, lakes, beaches and quarries",
+   "publisher": "Municipal government of El Pangui (Registro Oficial, via Oficial.ec)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2015-09-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 25 de Septiembre de 2015",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Ecuador"
+   ],
+   "basins": [
+    "ec-rivers"
+   ],
+   "counties": [
+    "Zamora Chinchipe"
+   ],
+   "location": "El Pangui canton, Zamora Chinchipe",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Stone"
+   ],
+   "topics": [
+    "Municipal ordinance",
+    "Permits",
+    "Royalties",
+    "Fines",
+    "Artisanal extraction"
+   ],
+   "summary": "The Amazonian canton of El Pangui set its own rules for taking sand, gravel and stone from riverbeds, lakes and quarries, replacing an earlier ordinance. Anyone extracting needs a municipal permit, and the municipality collects royalties. Hand diggers are treated as people working to subsist: they pay no royalties and may hold only one permit, for up to two years. Digging is banned in protected areas and within the town limits. Children may not work in extraction, and firms that break this rule pay a fine of ten basic monthly wages. Other breaches cost from 1 to 20 basic wages, doubled for repeat offenders.",
+   "hasLocalSummary": false,
+   "limitations": "The ordinance sets rules for the whole canton; it names no river and does not show how it was applied. English headline and summary are machine-assisted translations.",
+   "url": "https://www.oficial.ec/ordenanza-municipal-canton-pangui-regular-autorizar-controlar-explotacion-materiales-aridos-petreos",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "será de hasta dos años, previo informe técnico, económico, social y ambiental",
+    "multa equivalente a diez remuneraciones básicas unificadas",
+    "sancionadas con una multa de 1 a 20 remuneraciones mensuales básicas unificadas"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2701,9 +2801,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipal government of Limón Indanza (Registro Oficial, via Oficial.ec)",
+   "url": "https://www.oficial.ec/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipal government of El Pangui (Registro Oficial, via Oficial.ec)",
+   "url": "https://www.oficial.ec/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-15",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-14",
    "date": "2026-12-24",
