@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "bulgaria",
  "records": [
   {
@@ -3857,6 +3857,96 @@
     "около 100 декара"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "BGR-081",
+   "title": "Справка за постъпили сигнали на “Зелен телефон” през м. юни 2006 г.",
+   "titleEn": "Two calls in one month report sand digging where the Chaya meets the Maritsa",
+   "publisher": "Regional Inspectorate of Environment and Water, Plovdiv",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2006-06-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27.06.",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Plovdiv"
+   ],
+   "location": "Mouth of the Chaya at the Maritsa",
+   "rivers": [
+    "Chaya; Maritsa"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "River mining",
+    "Complaints"
+   ],
+   "summary": "The environmental hotline in Plovdiv took two calls in June 2006 about the place where the Chaya river joins the Maritsa. The first, on 5 June, said sand was being taken from the river and from the flood dyke. The second, on 27 June, said sand was being dug from the river bed and that a sorting plant had been set up there. The inspectorate passed both calls to the river basin directorate in Plovdiv, which is responsible for extraction from rivers.",
+   "hasLocalSummary": false,
+   "limitations": "The entry is a short summary of a citizen's call to an environmental hotline and of the first official response. It does not give the result of any check. The year is printed in the heading of the list. English headline and summary are machine-assisted translations.",
+   "url": "https://plovdiv.riew.gov.bg/files/file/zelen/zelen_2006-06.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "05.06. От река Чая и от дигата"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "BGR-082",
+   "title": "Справка за постъпили сигнали на “Зелен телефон” през м. февруари 2007 г.",
+   "titleEn": "Caller reports sand being trucked from the Chaya flood dyke near Plovdiv airport; inspectors find no one",
+   "publisher": "Regional Inspectorate of Environment and Water, Plovdiv",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2007-02-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19.02.07",
+   "studyPeriod": "Not specified",
+   "language": "Bulgarian",
+   "countries": [
+    "Bulgaria"
+   ],
+   "basins": [
+    "bg-other"
+   ],
+   "counties": [
+    "Plovdiv"
+   ],
+   "location": "Dyke of the Chaya near the airport, towards Katunitsa",
+   "rivers": [
+    "Chaya"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal extraction",
+    "Flood protection",
+    "Complaints"
+   ],
+   "summary": "A caller to the environmental hotline in Plovdiv reported that sand was being taken from the flood dyke of the Chaya river near the airport, on the way to the village of Katunitsa. The caller said it was leaving in large trucks towards the metal works. Inspectors went to the place at once but found no offender. The call is one line in the inspectorate's monthly list for February 2007, sent to the environment ministry, and the list records no further step on it.",
+   "hasLocalSummary": false,
+   "limitations": "The entry is a short summary of a citizen's call to an environmental hotline and of the first official response. The page names the alleged owner of the trucks; the name is left out here because no finding was made. English headline and summary are machine-assisted translations.",
+   "url": "https://plovdiv.riew.gov.bg/files/file/zelen/zelen_2007-02.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [],
+   "siteType": "riverbank"
   }
  ],
  "sources": [
@@ -4132,6 +4222,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-20",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-19",
    "date": "2026-12-25",

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "denmark",
  "records": [
   {
@@ -2256,6 +2256,59 @@
     "15. april til 01. juni og 01. august til 01. december"
    ],
    "siteType": "coast"
+  },
+  {
+   "id": "DNK-049",
+   "title": "Tilladelse til indvinding af råstoffer i bygherreområde 530-EA Grønnerevle Øst",
+   "titleEn": "Denmark permits seabed sand for the north Zealand coast from a new area off Hundested",
+   "publisher": "Danish Environmental Protection Agency (copy on the Gribskov Municipality site)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-02-04",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Den 4. februar 2025",
+   "studyPeriod": "Not specified",
+   "language": "Danish",
+   "countries": [
+    "Denmark"
+   ],
+   "basins": [
+    "dk-baltic"
+   ],
+   "counties": [
+    "Capital Region of Denmark"
+   ],
+   "location": "Area 530-EA Grønnerevle Øst, Hesselø Bay, about 2 km north of Hundested, Kattegat",
+   "rivers": [
+    "Hesselø Bay; Kattegat"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Marine extraction",
+    "Permits"
+   ],
+   "summary": "Denmark's environmental agency gave the coastal project Nordkystens Fremtid a permit to take sand and gravel from the seabed at Grønnerevle Øst, about 2 km north of Hundested in Hesselø Bay. The area covers 4.5 km2 and had not been dug before. The project applied for 870,000 m3 in all: about 387,000 m3 for a first beach fill and about 241,000 m3 for each of two later top-ups. The material is meant mainly for the shore between Kikhavn and Liseleje. The application says 10 to 11 million m3 will be needed on this coast within 30 to 50 years. The permit runs until March 2035 at the latest.",
+   "hasLocalSummary": false,
+   "limitations": "The amounts are those applied for, as described in the permit; the final limits are in an annex that was not read. The permit could be appealed until 4 March 2025. English headline and summary are machine-assisted translations.",
+   "url": "https://cdn1.gopublic.dk/gribskovkommune/Media/638791946948548985/Indvindingstilladelse%20530-EA%20Gr%C3%B8nnerevle%20%C3%98st_0.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "i alt 870.000 m3 sand og grus",
+    "ca. 387.000 m3 sand og grus",
+    "ca. 241.000 m3 sand og grus",
+    "areal på 4,5 km2",
+    "ca. 2 km nord for Hundested",
+    "30-50 år er behov for 10-11 mio. m3",
+    "senest den 5. marts 2035"
+   ],
+   "siteType": "seabed"
   }
  ],
  "sources": [
@@ -2418,9 +2471,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Danish Environmental Protection Agency (copy on the Gribskov Municipality site)",
+   "url": "https://cdn1.gopublic.dk/",
+   "kind": "Official",
+   "languages": [
+    "Danish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-11",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-10",
    "date": "2026-12-25",
