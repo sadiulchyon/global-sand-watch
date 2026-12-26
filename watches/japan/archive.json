@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "japan",
  "records": [
   {
@@ -5538,6 +5538,56 @@
     "８ヵ所（戸円沖"
    ],
    "siteType": "Seabed"
+  },
+  {
+   "id": "JPN-109",
+   "title": "鳥取沿岸の砂浜海岸復元・港内堆砂抑制に向けた技術検討委員会（第１回）議事録",
+   "titleEn": "Tottori experts weigh pumps and pipes to cut the cost of recycling harbour sand to Uradome beach",
+   "publisher": "Tottori Prefecture",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2012-11-07",
+   "dateKind": "Meeting date",
+   "dateEvidence": "Source page: 平成２４年１１月７日 (Heisei 24, month 11, day 7 = 2012-11-07; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Japanese",
+   "countries": [
+    "Japan"
+   ],
+   "basins": [
+    "jp-coast"
+   ],
+   "counties": [
+    "Tottori"
+   ],
+   "location": "Uradome coast and Tajiri port, Iwami town, Tottori",
+   "rivers": [
+    "Uradome Beach",
+    "Sea of Japan"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Dredging",
+    "Coastal erosion",
+    "Costs"
+   ],
+   "summary": "Minutes of a Tottori prefecture expert committee record how the prefecture digs sand that settles in its harbours and moves it to eroding beaches by land and sea every year. Officials said the work cost about 2,100 yen for each cubic metre. Harbours run by the prefecture handled 125,000 cubic metres in the previous fiscal year, and Tajiri port with the nearby Uradome coast in Iwami accounts for a large share of the budget. The committee was set up to see whether underwater sand pumps, pipelines and renewable power could do the job more cheaply. Members warned that the cost has to fall a long way for the work to last.",
+   "hasLocalSummary": false,
+   "limitations": "The figures were given orally by officials; the project had not been decided. English headline and summary are machine-assisted translations.",
+   "url": "https://www.pref.tottori.lg.jp/secure/763729/gijiroku.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "２１００円",
+    "１２５０００m3",
+    "２３年度"
+   ],
+   "siteType": "Harbour and beach"
   }
  ],
  "sources": [
@@ -6333,6 +6383,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-29",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-28",
    "date": "2026-12-25",

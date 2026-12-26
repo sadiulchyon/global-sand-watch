@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "china",
  "records": [
   {
@@ -128985,6 +128985,99 @@
     "规定县级水管单位具有10万立方米以下采砂量审批权限"
    ],
    "siteType": "River channel"
+  },
+  {
+   "id": "CHN-2541",
+   "title": "泰安市关于山东省第五生态环境保护督察组交办信访件办理情况（第14批）",
+   "titleEn": "Tai'an rejects claim of river sand theft at Dawen River barrage but reports digging beyond the study volume",
+   "publisher": "Tai'an Ecology and Environment Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-11-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 截至11月12日 (landing page of the bureau dated 2024-11-13; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "cn-yellow"
+   ],
+   "counties": [
+    "Shandong"
+   ],
+   "location": "Zhuanshe barrage, Dawen River, Feicheng, Tai'an, Shandong",
+   "rivers": [
+    "Dawen River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Governance",
+    "Dredging",
+    "Public revenue"
+   ],
+   "summary": "A letter to Shandong's environmental inspectors accused a city-owned river company in Feicheng of taking sand beyond the approved limits during the Zhuanshe barrage works on the Dawen River and at the Shangzhuanglu reservoir. Tai'an city's answer calls the claim untrue. It says the amount removed in the barrage project was close to the design volume but more than the sand mining study approved by the water bureau; the city says the excess was reported to it. The sand was sold at public auction and the money went to the public purse.",
+   "hasLocalSummary": false,
+   "limitations": "The document prints its day and month; the full date is on the bureau's page that links to it. The city is answering a complaint about its own company. English headline and summary are machine-assisted translations.",
+   "url": "https://sthjj.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=b8a979f464704820b846735ff278e6d7.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "该工程合计处置总量556万吨，折合317.7万方",
+    "比采砂可研报告超出45.06万方"
+   ],
+   "siteType": "River channel"
+  },
+  {
+   "id": "CHN-2542",
+   "title": "泰安市关于山东省第五生态环境保护督察组交办信访件办理情况（第16批）",
+   "titleEn": "Sand from Chaiwen River flood works at Tianbao sold through a state platform, Tai'an tells inspectors",
+   "publisher": "Tai'an Ecology and Environment Bureau",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2024-11-15",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 截至11月14日 (landing page of the bureau dated 2024-11-15; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Chinese",
+   "countries": [
+    "China"
+   ],
+   "basins": [
+    "cn-yellow"
+   ],
+   "counties": [
+    "Shandong"
+   ],
+   "location": "Dongyangshe village, Tianbao town, Tai'an, Shandong",
+   "rivers": [
+    "Chaiwen River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Governance",
+    "Dredging",
+    "Public revenue"
+   ],
+   "summary": "A caller told Shandong's environmental inspectors that the village secretary of Dongyangshe, in Tianbao town, was selling sand, gravel and soil under cover of a river clearing project. Tai'an city's answer says the works belong to the flood control project on the Chaiwen River. A sand mining study and a plan for handling the sand were approved on 3 November 2022 by the city water bureau and its river sand office. A state-owned platform handled the sand and all income went to the treasury, to pay for the project and public services. The city says the village helped with coordination and its secretary took no part in the works.",
+   "hasLocalSummary": false,
+   "limitations": "The document prints its day and month; the full date is on the bureau's page that links to it. The volume of sand is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://sthjj.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=ba5e1d31d175409792fef9a12570046a.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "2022年11月3日"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -140370,6 +140463,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-75",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-74",
    "date": "2026-12-25",
