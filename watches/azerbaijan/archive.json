@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "azerbaijan",
  "records": [
   {
@@ -2163,6 +2163,53 @@
     "ümumilikdə 6 milyon manatdan artıq ziyan vurulmasına"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "AZE-045",
+   "title": "Violation of the rules of use of river channels causes an environmental problem",
+   "titleEn": "Violation of the rules of use of river channels causes an environmental problem",
+   "publisher": "Small and Medium Business Development Agency of Azerbaijan",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2022-04-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 13.04.22",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Azerbaijan"
+   ],
+   "basins": [
+    "az-rivers"
+   ],
+   "counties": [
+    "Imishli District"
+   ],
+   "location": "Araz River, Imishli District, Azerbaijan",
+   "rivers": [
+    "Araz River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Quarry regulation",
+    "River channel change",
+    "Water quality"
+   ],
+   "summary": "State officials met quarry operators in Imishli to explain what the law asks of anyone digging in a river basin. A quarry needs the consent of three bodies: the ecology ministry, the emergency ministry and the state water company. The deputy head of the mineral resources agency said that many quarries had broken the rules and changed the flow. On the Araz, he said, the river is no longer in its place, and large lakes of saline water left by the digging threaten plants and animals. Operators were told to use renewable material without shifting the course.",
+   "hasLocalSummary": false,
+   "limitations": "The page speaks of quarries and inert materials in river basins and does not name sand or gravel; no volumes, quarry names or penalties are given.",
+   "url": "https://smb.gov.az/en/all-news/violation-of-the-rules-of-use-of-river-channels-causes-an-environmental-problem",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "it must have the consent of three government agencies"
+   ],
+   "siteType": "Riverbed"
   }
  ],
  "sources": [
@@ -2275,9 +2322,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Small and Medium Business Development Agency of Azerbaijan",
+   "url": "https://smb.gov.az/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-10",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-9",
    "date": "2026-12-24",

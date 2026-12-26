@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "morocco",
  "records": [
   {
@@ -9019,6 +9019,94 @@
    "collectedAt": "2026-12-24",
    "figureQuotes": [],
    "siteType": "seabed"
+  },
+  {
+   "id": "MAR-190",
+   "title": "كارثة بيئية.. حقوقيون يفضحون سرقة مافيات لرمال غابات وشواطئ العرائش خارج القانون",
+   "titleEn": "Activists denounce looting of sand from the forests and beaches of Larache, including Ras Rmel",
+   "publisher": "Madar21",
+   "authors": "هشام النباش",
+   "category": "News",
+   "date": "2023-03-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 مارس 2023 - 14:00",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Morocco"
+   ],
+   "basins": [
+    "ma-rivers"
+   ],
+   "counties": [
+    "Tanger-Tétouan-Al Hoceïma"
+   ],
+   "location": "Ras Rmel beach, Larache, Larache Province",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Beach sand mining",
+    "Coastal erosion",
+    "Community complaints",
+    "Policing"
+   ],
+   "summary": "Rights and environmental activists in Larache, on the Moroccan coast, told the news site Madar that unlawful sand pits are stripping the forests and beaches around the town. One activist said looters work by night at Sidi Abderrahim, Lixus and the beaches, pay no taxes, and have attacked people who raised the matter. He took its reporter to Ras Rmel beach, where he said repeated theft had lowered the sand so far that it would have to be brought from elsewhere to restore the beach. He acknowledged that the authorities had set up checkpoints to stop the trucks, but asked for those responsible to be arrested.",
+   "hasLocalSummary": false,
+   "limitations": "The account rests mainly on one activist, and the page carries no reply from the authorities. It gives no amounts. English headline and summary are machine-assisted translations.",
+   "url": "https://madar21.com/147878.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [],
+   "siteType": "beach"
+  },
+  {
+   "id": "MAR-191",
+   "title": "الدرك الملكي يشن حملة ضد استنزاف الرمال في \"قابوياوا\"",
+   "titleEn": "Gendarmes stop several trucks in a campaign against beach sand looting at Ras El Ma, Nador",
+   "publisher": "Nadorcity",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-04-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2025-04-09",
+   "studyPeriod": "Not specified",
+   "language": "Arabic",
+   "countries": [
+    "Morocco"
+   ],
+   "basins": [
+    "ma-rivers"
+   ],
+   "counties": [
+    "Oriental"
+   ],
+   "location": "Ras El Ma, Nador Province",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Beach sand mining",
+    "Policing",
+    "Seizure",
+    "Coastal protection"
+   ],
+   "summary": "Royal Gendarmerie units have begun an intensive campaign against the looting of beach sand at Ras El Ma, in the Moroccan province of Nador, Nadorcity reports. It followed growing complaints from residents and environmental activists, who warned that uncontrolled digging threatens the natural balance and damages coastal infrastructure. According to local sources, officers stepped up checks on the main roads into the town and recorded number plates to follow suspect trucks. Several trucks were stopped, large quantities of illegally extracted sand were seized, and an investigation was opened to identify those involved. Civil society groups asked for the measures to continue.",
+   "hasLocalSummary": false,
+   "limitations": "The page gives no number of trucks and no amount of sand. The date comes from the page source. English headline and summary are machine-assisted translations.",
+   "url": "https://www.nadorcity.com/%D8%A7%D9%84%D8%AF%D8%B1%D9%83-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%8A%D8%B4%D9%86-%D8%AD%D9%85%D9%84%D8%A9-%D8%B6%D8%AF-%D8%A7%D8%B3%D8%AA%D9%86%D8%B2%D8%A7%D9%81-%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D9%84-%D9%81%D9%8A-%D9%82%D8%A7%D8%A8%D9%88%D9%8A%D8%A7%D9%88%D8%A7_a142168.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -9381,9 +9469,36 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Madar21",
+   "url": "https://madar21.com/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Nadorcity",
+   "url": "https://www.nadorcity.com/",
+   "kind": "News",
+   "languages": [
+    "Arabic"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-30",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-29",
    "date": "2026-12-24",
