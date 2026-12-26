@@ -72,7 +72,7 @@ def river_names(names):
     out = []
     for x in names or []:
         x = clean(x)
-        if re.search(r'not named|unnamed|^(various|several|multiple)\b', x, re.I): continue
+        if re.search(r'not (explicitly )?named|unnamed|^(various|several|multiple)\b|\bno (single |individual |specific )?(river|village|site)|(names?|named) no\b|does not name', x, re.I): continue
         x = re.sub(r'\s*\([^)]*\)\s*$', '', x).strip()
         if x and x not in out: out.append(x)
     return out
@@ -141,7 +141,9 @@ for key, cands in by_region.items():
             if b in cfg['basins'] and b not in bs: bs.append(b)
         if not bs: bs = [cfg['national']]; notes.append('No basin was given for this source, so it is filed under the national scope.')
         admin, bad = [], []
-        for a in c.get('admin') or []:
+        names = c.get('admin') or []
+        if isinstance(names, str): names = re.split(r'\s*[;,]\s*', names)  # one string is a list of names, not letters
+        for a in names:
             a = clean(a)
             if not a: continue
             if not admin_ok: admin.append(a)

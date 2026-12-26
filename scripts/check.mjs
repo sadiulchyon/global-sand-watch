@@ -168,6 +168,14 @@ for (const [gid, h] of Object.entries(harmLens.records)) {
 }
 for (const gid of Object.keys(harmLens.setAside || {})) ok(!harmLens.records[gid], `casualties: ${gid} is not both kept and set aside`);
 ok(archive.records.filter(r => r.harm.length).length === Object.keys(harmLens.records).length, 'casualties merged into the archive');
+for (const [gid, m] of Object.entries(JSON.parse(read('lenses/material-confirmed.json')).records)) {
+  const r = archive.records.find(x => x.gid === gid);
+  ok(r && m.words && m.kinds.length && m.kinds.every(k => ['Sand', 'Gravel'].includes(k) && r.materialKinds.includes(k)), `material read in the source: ${gid} exists, keeps the page's words and carries the kinds`);
+}
+for (const [gid, c] of Object.entries(JSON.parse(read('lenses/tag-corrections.json')).records)) {
+  const r = archive.records.find(x => x.gid === gid);
+  ok(r && c.reason && Object.entries(c.remove || {}).every(([k, v]) => v.every(x => !r[k].includes(x))) && Object.entries(c.set || {}).every(([k, v]) => r[k] === v), `tag correction applied: ${gid}`);
+}
 const stepLens = JSON.parse(read('lenses/enforcement.json'));
 for (const [gid, s] of Object.entries(stepLens.records)) {
   const r = recordByGid.get(gid);

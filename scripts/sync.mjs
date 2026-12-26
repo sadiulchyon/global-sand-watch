@@ -12,7 +12,7 @@ import {createHash} from 'node:crypto';
 import {existsSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {adapt, stepsFor, STEPS, SENTENCE_STEP} from './adapters.mjs';
+import {adapt, stepsFor, STEPS, SENTENCE_STEP, MATERIAL_KINDS} from './adapters.mjs';
 import {readArchive, writeArchive} from './archive-data.mjs';
 import {sortRecords} from '../public/archive-parts.js';
 import {worldRegion} from '../public/core.js';
@@ -120,6 +120,19 @@ const lawInsights = existsSync(lawFile) ? JSON.parse(readFileSync(lawFile, 'utf8
 const lawCountry = id => { const f = path.join(root, 'policy/documents', id + '.json'); return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).country : null; };
 const lawIds = [...new Set(lawInsights.tools.flatMap(t => t.countries))];
 const prisonIds = lawInsights.tools.find(t => t.id === 'prison')?.countries || [];
+
+// Materials read in the source page where the record's own words name none (lenses/material-confirmed.json), and tags
+// a reader found wrong for one record (lenses/tag-corrections.json).
+const lens = f => { const p = path.join(root, 'lenses', f); return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')).records : {}; };
+const materialRead = lens('material-confirmed.json');
+const tagFixes = lens('tag-corrections.json');
+for (const r of records) {
+  const read = materialRead[r.gid]?.kinds;
+  if (read) r.materialKinds = MATERIAL_KINDS.filter(k => read.includes(k) || (k !== 'Other or unspecified' && r.materialKinds.includes(k)));
+  const fix = tagFixes[r.gid];
+  for (const [key, values] of Object.entries(fix?.remove || {})) r[key] = r[key].filter(v => !values.includes(v));
+  if (fix?.set) Object.assign(r, fix.set);
+}
 
 // Extraction figures: each research record's amount field read by hand into separate figures with unit, period and scale
 // (lenses/extraction-figures.json), so the Insights page can put them on common units (public/extraction.js).

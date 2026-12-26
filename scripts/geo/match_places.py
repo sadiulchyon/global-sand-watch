@@ -89,7 +89,10 @@ SMALL_ISLANDS = {'PYF', 'COK', 'NIU', 'WLF', 'MSR', 'CYM', 'VGB', 'AIA', 'TCA', 
 # Place names in these countries have one spelling, so the spelling-tolerant key is not used ("Charlestown" is not "Charleston").
 EXACT_SPELLING = {'USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL'}
 # Points found wrong when samples of a run were read by hand (run 3, 8 December 2026). Add to this list, never edit points.
-REVIEWED_WRONG = {  # 23 December 2026: first six lines, namesakes, offshore sites or a distant centre
+REVIEWED_WRONG = {  # first lines: 26 December 2026, a sweep of points against the stated province
+                  'north-korea:PRK-004', 'russia:RUS-024', 'el-salvador:SLV-017', 'ethiopia:ETH-016', 'ethiopia:ETH-017',
+                  'burundi:BDI-035', 'nepal:NPL-189', 'nepal:NPL-233', 'uzbekistan:UZB-014', 'uzbekistan:UZB-017',
+                   # 23 December 2026: first six lines, namesakes, offshore sites or a distant centre
                   'argentina:ARG-107', 'peru:PER-102', 'canada:CAN-104', 'canada:CAN-107', 'canada:CAN-110',
                   'brazil:BRA-408', 'brazil:BRA-433', 'argentina:ARG-084',
                   'costa-rica:CRI-096', 'costa-rica:CRI-047', 'canada:CAN-069', 'united-states:USA-814', 'brazil:BRA-359',
