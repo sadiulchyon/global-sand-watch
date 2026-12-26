@@ -5277,6 +5277,55 @@
    "collectedAt": "2026-12-25",
    "figureQuotes": [],
    "siteType": "River"
+  },
+  {
+   "id": "HND-109",
+   "title": "PLAN DE ARBITRIOS 2019",
+   "titleEn": "Roatán sets a fee per cubic metre of sea sand and bans sand removal in a protected area",
+   "publisher": "La Gaceta (Honduras)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2018-12-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 29 DE DICIEMBRE DEL 2018",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Honduras"
+   ],
+   "basins": [
+    "hn-rivers"
+   ],
+   "counties": [
+    "Islas de la Bahía"
+   ],
+   "location": "Roatán, Islas de la Bahía, Honduras",
+   "rivers": [
+    "Caribbean Sea"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Sea sand",
+    "Fees and royalties",
+    "Permits and licensing",
+    "Protected area"
+   ],
+   "summary": "Roatán's municipal tax plan for the coming year, printed in the national gazette, charges the lempira equivalent of 3 US dollars for each cubic metre of sea sand extracted or sold, and 1 dollar per cubic metre for other materials taken from specific sites. Works that involve dredging, earth moving or sand pay 5 percent of the project budget. All of this extraction needs a prior inspection, steps to prevent environmental harm and municipal permission. In a protected zone described in the same plan, taking natural materials such as sand, stones, shells or coral is banned indefinitely.",
+   "hasLocalSummary": false,
+   "limitations": "The plan sets charges and rules; it does not show how much sea sand is taken around the island. It appears inside a full gazette issue. English headline and summary are machine-assisted translations.",
+   "url": "https://www.enag.gob.hn/index.php/gaceta-digital/20181229-34832/download",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Se pagará el 5% (cinco por ciento) del presupuesto de la obra, cuando se trate de dragado movimiento de tierra, arena",
+    "equivalente de Tres Dólares ($ 3.00) en moneda nacional por metro cúbico por extracción o venta de arena de mar",
+    "equivalente de Un Dólares ($ 1.00) en moneda nacional por metro cúbico de otros materiales"
+   ],
+   "siteType": "Beach / coast"
   }
  ],
  "sources": [
@@ -5389,9 +5438,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "La Gaceta (Honduras)",
+   "url": "https://www.enag.gob.hn/",
+   "kind": "Official",
+   "languages": [
+    "Spanish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-19",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-18",
    "date": "2026-12-25",
