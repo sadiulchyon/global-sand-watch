@@ -2682,6 +2682,111 @@
     "oko 14 m do 30 m"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "HRV-056",
+   "title": "Rješenje o prihvatljivosti zahvata za okoliš: eksploatacija građevnog pijeska i šljunka na eksploatacijskom polju „Gat“, Grad Đurđevac",
+   "titleEn": "Croatia approves reopening of the Gat gravel pit in the Drava plain at Đurđevac, with 8.9 million m³ of reserves",
+   "publisher": "Ministry of Environmental Protection and Green Transition, Croatia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-08-11",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 1 1. kolovoza 2026 (Date read by hand; the PDF text splits the day number: \"1 1. kolovoza 2026\"; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Koprivnica-Križevci County"
+   ],
+   "location": "Gat, Đurđevac, Koprivnica-Križevci County",
+   "rivers": [
+    "Drava"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental impact assessment",
+    "Floodplain extraction",
+    "Pit lakes",
+    "Groundwater"
+   ],
+   "summary": "Croatia's environment ministry ruled that digging construction sand and gravel at the Gat field in Đurđevac is acceptable for the environment, subject to protection measures and monitoring. The field lies in river deposits of the Drava, which form a single gravel and sand aquifer. Earlier digging, which stopped in 2008, left two lakes of 13.45 and 14.58 ha. The reserves are put at 8,926,036 m³ and up to 250,000 m³ may be taken a year. One lake of 46.65 ha would remain, with shallow parts for wildlife. Trees and shrubs may be cleared only outside the bird breeding season.",
+   "hasLocalSummary": false,
+   "limitations": "The PDF is a scan with faulty text recognition; quotes keep its errors. The decision also gives a lower reserve figure after islands and shallows are left in place. English headline and summary are machine-assisted translations.",
+   "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Puo/13_08_2026_Rje%C5%A1enje_EP_Gat.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "prestalo 2008. godine",
+    "povriine 13,45 ha",
+    "povriine 14,58 ha",
+    "8.926.036 m3",
+    "od 250.000 m3",
+    "povriine 46,65 ha",
+    "aluvijalnih naslaga rijeke Drave"
+   ],
+   "siteType": "floodplain"
+  },
+  {
+   "id": "HRV-057",
+   "title": "Rješenje: eksploatacija građevnog pijeska i šljunka na budućem eksploatacijskom polju „Černjak“, Općina Sveti Đurđ",
+   "titleEn": "Croatia approves the new Černjak sand and gravel field near the Drava reservoirs at Sveti Đurđ",
+   "publisher": "Ministry of Environmental Protection and Green Transition, Croatia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-07-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 1 0. srpnja 2026 (Date read by hand; the PDF text splits the day number: \"1 0. srpnja 2026\"; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Varaždin County"
+   ],
+   "location": "Černjak, Sveti Đurđ, Varaždin County",
+   "rivers": [
+    "Drava"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental impact assessment",
+    "Floodplain extraction",
+    "Protected areas",
+    "Pit lakes"
+   ],
+   "summary": "Croatia's environment ministry found a new sand and gravel field at Černjak, in the municipality of Sveti Đurđ, acceptable for the environment under set protection measures and monitoring. The applicant is the company Trgograd. The field lies about 75 m from the Mura-Drava regional park and about 80 m from a protected nature area covering the Drava reservoirs; the ministry expects no significant effect on either. The digging will create a lake, and at least 10 % of its area should be shallow water 1-2 m deep. The whole field must be fenced.",
+   "hasLocalSummary": false,
+   "limitations": "The PDF is a scan with faulty text recognition; quotes keep its errors. English headline and summary are machine-assisted translations.",
+   "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Puo/1_7_2026_rjesenje_EP_cernjak.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "udaljenosti oko 75 m",
+    "udaljenosti oko 80 m od EP",
+    "minimalno 10 %",
+    "dubine l-2 m"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -2927,6 +3032,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-18",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-17",
    "date": "2026-12-25",
