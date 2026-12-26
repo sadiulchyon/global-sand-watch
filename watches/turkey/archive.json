@@ -3639,6 +3639,57 @@
     "Yazırlarkayası mevkisinin 2019 yılında 1. ve 3. derece arkeolojik sit alanı ilan edildiği"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "TUR-075",
+   "title": "Antalya Mahalleliden Kum Ocağı Eylemi",
+   "titleEn": "Gazipaşa residents protest at sand and gravel workings in the Bıçkıcı stream they blame for landslides",
+   "publisher": "Son Dakika (DHA)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-05-06",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 06.05.2017",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Antalya Province"
+   ],
+   "location": "Beyobası and Aydıncık, Gazipaşa, Antalya Province",
+   "rivers": [
+    "Bıçkıcı"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Protest",
+    "Bank erosion",
+    "Farmland loss",
+    "Illegal extraction allegations"
+   ],
+   "summary": "About 30 people from Beyobası and Aydıncık, on the Bıçkıcı stream in Gazipaşa, Antalya, protested against sand and gravel workings in the stream bed. They said the digging was causing landslides and erosion on the slope where their greenhouses stand, and asked for the workings to be removed. A local association head, also a member of the municipal council, claimed that material had been taken unlawfully for 25 years and to a depth of 25 metres. Another resident said the main water pipe to several neighbourhoods had broken 5 times because the bed had dropped. The report carries no reply from the operators.",
+   "hasLocalSummary": false,
+   "limitations": "The claims are those of the protesters; the operators and the authorities are not quoted. English headline and summary are machine-assisted translations.",
+   "url": "https://www.sondakika.com/guncel/haber-antalya-mahalleliden-kum-ocagi-eylemi-9583425/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "yaklaşık 30 kişi",
+    "25 yıldır yasa dışı olarak malzemeler alınıyor",
+    "25 metre derinliğe kadar",
+    "5 defa kırılmış"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3891,9 +3942,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Son Dakika (DHA)",
+   "url": "https://www.sondakika.com/",
+   "kind": "News",
+   "languages": [
+    "Turkish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-23",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-22",
    "date": "2026-12-25",
