@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "canada",
  "records": [
   {
@@ -7275,6 +7275,56 @@
     "another 110,000 in 2024"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "CAN-148",
+   "title": "Hickey’s Piper’s Hole Quarries",
+   "titleEn": "Two quarries proposed west of Piper's Hole River in Newfoundland, then withdrawn",
+   "publisher": "Government of Newfoundland and Labrador, Environmental Assessment Division",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2019-01-30",
+   "dateKind": "Registration date",
+   "dateEvidence": "Source page: January 30, 2019 – The undertaking was registered",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "ca-other"
+   ],
+   "counties": [
+    "Newfoundland and Labrador"
+   ],
+   "location": "West of Piper's Hole River, near Swift Current, Newfoundland and Labrador",
+   "rivers": [
+    "Piper's Hole River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Environmental impact assessment",
+    "Permits",
+    "Gravel quarrying"
+   ],
+   "summary": "Hickey's Contracting registered a plan for two aggregate quarries west of the Piper's Hole River, about 6.8 kilometres in a straight line northwest of Swift Current. One would cover 3.3 hectares and the other 0.53 hectares. The company would clear the ground, then dig, screen, stockpile and truck away the material; no drilling, blasting or crushing was planned. The province opened the plan to public comment until March 2019. The page records that the project was withdrawn in February 2020, about a year after it was registered.",
+   "hasLocalSummary": false,
+   "limitations": "The page speaks of aggregate materials and does not say how far the quarries would be from the river or why the plan was withdrawn.",
+   "url": "https://www.gov.nl.ca/eccc/projects/project-1998/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "construct and operate two quarries located approximately 6.8 kilometres (straight line) northwest from the community of Swift Current",
+    "One quarry will be 3.3 hectares and the other will be 0.53 hectares",
+    "March 7, 2019 – Deadline for public comments",
+    "February 17, 2020 – Project withdrawn"
+   ],
+   "siteType": "Floodplain"
   }
  ],
  "sources": [
@@ -7910,6 +7960,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-22",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-21",
    "date": "2026-12-25",

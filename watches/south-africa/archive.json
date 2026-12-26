@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "south-africa",
  "records": [
   {
@@ -6931,6 +6931,51 @@
     "3 years, in the Free State, KwaZulu-Natal, Northern Cape, Mpumalanga, Western Cape, Eastern Cape and Gauteng. The latest blitz in"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ZAF-143",
+   "title": "Sand mining has serious consequences",
+   "titleEn": "Letter: sand mining on the Mvoti River strips banks and dries out the river",
+   "publisher": "North Coast Courier",
+   "authors": "Paul Dutton",
+   "category": "Opinion",
+   "date": "2015-12-17",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: December 17, 2015",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "South Africa"
+   ],
+   "basins": [
+    "za-east-coast"
+   ],
+   "counties": [
+    "KwaZulu-Natal"
+   ],
+   "location": "Mvoti River, KwaDukuza, KwaZulu-Natal, South Africa",
+   "rivers": [
+    "Mvoti River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "River sand mining",
+    "Bank erosion",
+    "Water loss",
+    "Environmental damage"
+   ],
+   "summary": "In a letter to the North Coast Courier, environmental consultant Paul Dutton of Salt Rock sends pictures of sand mining on the Mvoti River and lists the harm he says it does. Digging along the edges of the river removes plants, so the banks erode and the channel silts up. Taking the sand away means the river holds less stored water, and the open pools left behind lose more water to evaporation. He adds that the mining spoils the look of the river and its value for recreation.",
+   "hasLocalSummary": false,
+   "limitations": "A short reader letter: it names no operator, amount or exact place, and gives no measurements.",
+   "url": "https://www.citizen.co.za/north-coast-courier/opinion-edition/2015/12/17/sand-mining-has-serious-consequences/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [],
+   "siteType": "River bank"
   }
  ],
  "sources": [
@@ -7646,6 +7691,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-20",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-19",
    "date": "2026-12-25",
