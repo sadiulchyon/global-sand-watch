@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "morocco",
  "records": [
   {
@@ -9155,6 +9155,50 @@
     "20 millions de mètres cubes par an"
    ],
    "siteType": "Estuary"
+  },
+  {
+   "id": "MAR-193",
+   "title": "Enquêter sur l’exploitation illégale du sable dans le Nord? Malgré leurs promesses électorales, des députés se ravisent",
+   "titleEn": "Members of parliament drop promised inquiry into illegal sand digging on the coast near Tetouan and M’diq",
+   "publisher": "Le360",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2023-11-05",
+   "dateKind": "published",
+   "dateEvidence": "Source page: Le 05/11/2023 à 20h31",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Morocco"
+   ],
+   "basins": [
+    "ma-rivers"
+   ],
+   "counties": [
+    "Tanger-Tétouan-Al Hoceïma"
+   ],
+   "location": "Mediterranean coast near Tetouan and M’diq, Tanger-Tetouan-Al Hoceima",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal sand mining",
+    "Coastal erosion",
+    "Governance",
+    "Parliament",
+    "Flood risk"
+   ],
+   "summary": "Environmental activists in northern Morocco ask why members of parliament gave up a plan for a parliamentary inquiry into illegal sand digging on the Mediterranean coast near Tetouan and M’diq, according to a press review of a report by the daily Al Akhbar. The deputies had first meant to visit the sites. Al Akhbar says the digging has gone on for several years and has left huge pits and trenches over a wide area, which threaten the environment and could bring flooding at high tide. Sand taken without permits often ends up in clandestine depots before being sold informally. The paper suggests electoral motives, and raises the possibility of links between party leaders and those who profit, while giving no concrete sign of them.",
+   "hasLocalSummary": false,
+   "limitations": "A press review of another newspaper’s report; the claims about politicians are allegations. English headline and summary are machine-assisted translations. English headline and summary are machine-assisted translations.",
+   "url": "https://fr.le360.ma/societe/enqueter-sur-lexploitation-illegale-du-sable-dans-le-nord-malgre-leurs-promesses-electorales-des_CIQJWLQO2ZDATNIXA35WIX6NEY/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [],
+   "siteType": "Coast"
   }
  ],
  "sources": [
@@ -9540,6 +9584,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-32",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-31",
    "date": "2026-12-25",
