@@ -8718,6 +8718,104 @@
     "P5,000.00"
    ],
    "siteType": "Riverbank"
+  },
+  {
+   "id": "PHL-181",
+   "title": "Use of backhoes in quarrying banned",
+   "titleEn": "Use of backhoes in quarrying banned",
+   "publisher": "The Freeman (Philstar)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2015-01-22",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: January 22, 2015",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Cebu"
+   ],
+   "location": "Sapangdaku River, Toledo City, Cebu",
+   "rivers": [
+    "Sapangdaku River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Regulation",
+    "Riverbed lowering",
+    "Infrastructure damage",
+    "Mining ban"
+   ],
+   "summary": "The Cebu Provincial Board passed a resolution banning backhoes in river quarrying, saying their uncontrolled use deepens river beds and widens river mouths. The author pointed to deep holes dug in the bed of the Sapangdaku River in Toledo City. Another board member said the damage had already brought down several footbridges and a spillway, and feared floods. The year before, the Toledo City Council had stopped all sand and gravel quarrying in the whole river for the next five years. The head of the provincial environment office welcomed the ban, which took effect at once, and said he would write to operators. He said the aim was to balance environmental protection with development.",
+   "hasLocalSummary": false,
+   "limitations": "A single local press report; the resolution itself was not read.",
+   "url": "https://www.philstar.com/cebu-news/2015/01/22/1415488/use-backhoes-quarrying-banned",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "for the next five years"
+   ],
+   "siteType": "River channel and banks"
+  },
+  {
+   "id": "PHL-182",
+   "title": "Oriental Mindoro Gov. defends dredging in Balete River",
+   "titleEn": "Oriental Mindoro Gov. defends dredging in Balete River",
+   "publisher": "DredgeWire",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2025-06-23",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 23, 2025",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Oriental Mindoro"
+   ],
+   "location": "Balete River, Gloria, Oriental Mindoro",
+   "rivers": [
+    "Balete River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Dredging",
+    "Community opposition",
+    "Flood control",
+    "Mangroves",
+    "Livelihoods"
+   ],
+   "summary": "The governor of Oriental Mindoro and a dredging company met residents of Gloria who believe that a plan to dredge the Balete River is really sand mining. The governor said the river mouth is clogged and that seven kilometres must be cleared to prevent floods. Residents fear for a prize-winning fish sanctuary, mangroves and their income from fishing. The company said it would take 1.8 million cubic metres of sand, not 38 million as some feared, and that the sand would go to the airport site in Bulacan. Agencies said dredging differs from mining. The governor promised other work and college scholarships during the six-month operation.",
+   "hasLocalSummary": false,
+   "limitations": "Read on a dredging trade site that republishes news; the original outlet was not read.",
+   "url": "https://dredgewire.com/oriental-mindoro-gov-defends-dredging-in-balete-river/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "seven kilometers of the river need to be cleared of accumulated sand",
+    "only 1.8 million cubic meters of sand will be extracted from the river, not 38 million cubic meters",
+    "during the six-month dredging operation"
+   ],
+   "siteType": "River channel and mouth"
   }
  ],
  "sources": [
@@ -9280,9 +9378,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "DredgeWire",
+   "url": "https://dredgewire.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-23",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-22",
    "date": "2026-12-25",
