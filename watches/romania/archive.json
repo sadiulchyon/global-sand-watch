@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "romania",
  "records": [
   {
@@ -10058,6 +10058,60 @@
     "o volă care încărca agregate minerale dintr-un depozit situat pe albia râului"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "ROU-207",
+   "title": "Firmele care exploatează ilegal resursele naturale au primit amenzi",
+   "titleEn": "Gravel operator on the Siret at Ionășești fined 80,000 lei for working without a water permit",
+   "publisher": "Bună Ziua Iași (BZI)",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-09-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05 sept. 2020",
+   "studyPeriod": "Not specified",
+   "language": "Romanian",
+   "countries": [
+    "Romania"
+   ],
+   "basins": [
+    "danube"
+   ],
+   "counties": [
+    "Galați County"
+   ],
+   "location": "Ionășești gravel pit, Galați County",
+   "rivers": [
+    "Siret"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Enforcement",
+    "Fines",
+    "Permits",
+    "Riverbed extraction"
+   ],
+   "summary": "Romania's national water agency fined companies more than 1 million lei in two months for extracting aggregates illegally from river banks and terraces. The largest fine given by the Prut-Bârlad basin administration, 80,000 lei, went to Redoxim 98 SRL, which works a gravel pit on the Siret river near Ionășești in Galați County. Inspectors found that the pit was operating without the required water management permit. Breaches were found at 35 per cent of the sites checked: digging sand and gravel without papers or outside the approved area, or not following the required methods. The checks were part of the joint BALASTIERA 2020 plan and also covered pits on the Moldova, Cracău and Ozana rivers.",
+   "hasLocalSummary": false,
+   "limitations": "Based on statements by the water authority; the company’s reply is not given. English headline and summary are machine-assisted translations.",
+   "url": "https://www.bzi.ro/controale-de-amploare-firmele-care-exploateaza-ilegal-resursele-naturale-in-balastiere-au-primit-amenzi-in-valoare-de-un-milion-de-lei-de-la-apele-romane-4019181",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "amenzi în valoare de peste 1 milion de lei",
+    "80 de mii de lei",
+    "la 35 la sută dintre acestea",
+    "BALASTIERA 2020",
+    "funcționa fără autorizația de gospodărire a apelor",
+    "Redoxim 98 SRL",
+    "05 sept. 2020"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -10700,9 +10754,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Bună Ziua Iași (BZI)",
+   "url": "https://www.bzi.ro/",
+   "kind": "News",
+   "languages": [
+    "Romanian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-27",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-26",
    "date": "2026-12-25",

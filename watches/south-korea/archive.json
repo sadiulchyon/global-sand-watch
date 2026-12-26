@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "south-korea",
  "records": [
   {
@@ -14935,6 +14935,59 @@
    "collectedAt": "2026-12-25",
    "figureQuotes": [],
    "siteType": "Seabed"
+  },
+  {
+   "id": "KOR-300",
+   "title": "어장 황폐화 vs 레미콘 가동 중단… 바닷모래 채취 갈등 심화",
+   "titleEn": "Fishers demand end to sea sand mining while Busan concrete plants plan a four-day stop",
+   "publisher": "NewDaily",
+   "authors": "임정환",
+   "category": "News",
+   "date": "2017-02-08",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2017-02-08 16:38",
+   "studyPeriod": "Not specified",
+   "language": "Korean",
+   "countries": [
+    "South Korea"
+   ],
+   "basins": [
+    "kr-coast"
+   ],
+   "counties": [
+    "South Gyeongsang"
+   ],
+   "location": "South Sea EEZ aggregate complex, about 70 km south-east of Tongyeong, South Gyeongsang",
+   "rivers": [
+    "South Sea EEZ",
+    "West Sea EEZ"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Fisheries",
+    "Sea sand mining",
+    "Supply shortage"
+   ],
+   "summary": "A fishers' committee met the press at the Busan fish market on 8 February 2017 and demanded a full stop to sea sand mining and restoration of the seabed. It said the government had dug more than a hundred million cubic metres from two offshore areas over the years, the larger part from the South Sea complex about 70 km south-east of Tongyeong and the rest from the West Sea complex. The South Sea permit ran out in January. Concrete makers in Busan said the lack of sand would force about 50 plants to stop together from 11 to 14 February, and that West Sea sand costs about twice as much.",
+   "hasLocalSummary": false,
+   "limitations": "The extraction totals are the fishers' committee's; the two area figures add up to slightly more than its total. English headline and summary are machine-assisted translations.",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2017/02/08/2017020810084.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "총 1억434만㎥",
+    "70㎞쯤 떨어진",
+    "6236만㎥",
+    "4259만㎥",
+    "오는 11~14일",
+    "50여개 공장",
+    "2배쯤"
+   ],
+   "siteType": "Offshore"
   }
  ],
  "sources": [
@@ -15647,9 +15700,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "NewDaily",
+   "url": "https://biz.newdaily.co.kr/",
+   "kind": "News",
+   "languages": [
+    "Korean"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-27",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-26",
    "date": "2026-12-25",

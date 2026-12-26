@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "philippines",
  "records": [
   {
@@ -8864,6 +8864,106 @@
     "covering an area of more than five (5) hectares"
    ],
    "siteType": "Lahar deposits in river systems"
+  },
+  {
+   "id": "PHL-184",
+   "title": "Capitol dads ban backhoes in Sapangdaku river quarrying",
+   "titleEn": "Capitol dads ban backhoes in Sapangdaku river quarrying",
+   "publisher": "Cebu Daily News",
+   "authors": "Melissa Q. Cabahug",
+   "category": "News",
+   "date": "2015-03-03",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: March 03,2015",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Cebu"
+   ],
+   "location": "Magdugo, Toledo City, Cebu",
+   "rivers": [
+    "Sapangdaku River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Regulation",
+    "Bank erosion",
+    "Permits"
+   ],
+   "summary": "The Cebu Provincial Board approved a resolution against using backhoes to quarry rivers, days after the Toledo City Council asked for a halt to quarrying in the Sapangdaku River at Magdugo for five years. The resolution's author said backhoes badly damage river banks and disturb residents at night. A city councillor told the board how sand and gravel quarrying had harmed the river and backed a plan to restore it. An official of the national mines bureau said some contractors still work without permits, and the bureau proposed a regulatory board. The provincial environment chief said the province had issued no permits for the river since June 2013.",
+   "hasLocalSummary": false,
+   "limitations": "The archive also holds other reports on quarrying in this river.",
+   "url": "https://cebudailynews.inquirer.net/52224/capitol-dads-ban-backhoes-in-sapangdaku-river-quarrying",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "for the next five years",
+    "June 2013"
+   ],
+   "siteType": "River channel"
+  },
+  {
+   "id": "PHL-185",
+   "title": "Inspection of quarry operations on",
+   "titleEn": "Negros Occidental to inspect mountain and river quarries after floods; two-year halt proposed",
+   "publisher": "Visayan Daily Star",
+   "authors": "Gilbert P. Bayoran",
+   "category": "News",
+   "date": "2021-01-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published on: 01/20/2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Negros Occidental"
+   ],
+   "location": "Enrique B. Magalona, Negros Occidental",
+   "rivers": [
+    "Imbang River",
+    "Madalag River",
+    "Malogo River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Flooding",
+    "Infrastructure damage",
+    "Permits",
+    "Dredging"
+   ],
+   "summary": "After flash floods in the 3rd district of Negros Occidental, the vice-governor said he would propose a two-year halt to quarrying there if inspections show it was a major cause. A board member said the district has about 200 mountain and river quarries, that a bridge in Manapla was reported damaged by erosion linked to quarrying, and that more than 1,000 applications for quarry permits are pending. Air and ground inspections would target illegal sites. The mayor of E.B. Magalona said a private company's delayed desilting of the Imbang, Madalag and Malogo rivers could start that month at the river mouths.",
+   "hasLocalSummary": false,
+   "limitations": "Covers mountain and river quarries together; the material is not specified.",
+   "url": "https://visayandailystar.com/inspection-of-quarry-operations-on/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "two-year suspension of quarry operations in the 3rd district",
+    "about 200 mountain and river quarry operations in the 3rd district alone",
+    "more than 1,000 pending applications for quarry permits"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -9446,9 +9546,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Visayan Daily Star",
+   "url": "https://visayandailystar.com/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-25",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-24",
    "date": "2026-12-25",

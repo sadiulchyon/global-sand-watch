@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "italy",
  "records": [
   {
@@ -20669,6 +20669,111 @@
     "228.023,42"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "ITA-417",
+   "title": "Intervento di regimazione e manutenzione idraulica sul torrente Cordevole, in località Mas, nei Comuni di Sedico e Sospirolo, mediante prelievo di materiale litoide per 4.962 mc",
+   "titleEn": "Veneto authorises removal of 4,962 cubic metres of river sediment from the Cordevole at Mas",
+   "publisher": "Regione del Veneto, Unità Organizzativa Genio Civile Belluno",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2018-09-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 20 settembre 2018",
+   "studyPeriod": "Not specified",
+   "language": "Italian",
+   "countries": [
+    "Italy"
+   ],
+   "basins": [
+    "it-adige-venetian"
+   ],
+   "counties": [
+    "Veneto"
+   ],
+   "location": "Mas, Sedico and Sospirolo, Belluno, Veneto",
+   "rivers": [
+    "Cordevole"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Riverbed extraction",
+    "Permits",
+    "Public revenue",
+    "River management"
+   ],
+   "summary": "The civil engineering office of the Veneto region in Belluno authorised the consortium C.R.I.BEL. to take 4,962 cubic metres of river sediment from the Cordevole at Mas, Sedico and Sospirolo, as channel regulation and maintenance. The application arrived on 2 August 2018. The consortium paid the region a fee of about twelve thousand euros and gave a guarantee for the same sum. The regional technical commission had found the work compatible with the river's regime. Conditions include digging in daylight only, with mobile machines, from the middle of the channel towards the banks, and keeping away from banks, bridges and hydraulic works. Pits and heaps in the channel are banned.",
+   "hasLocalSummary": false,
+   "limitations": "The decree speaks of 'materiale litoide', the Italian legal term for river sand, gravel and stones. It records the authorisation, not the amount finally removed. English headline and summary are machine-assisted translations.",
+   "url": "https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDecreto.aspx?id=378409",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "materiale litoide per 4.962 mc",
+    "mc. 4.962 x €/mc 2,48",
+    "€ 12.305,76",
+    "pervenuta in data 2.8.2018",
+    "materiali litoidi"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "ITA-418",
+   "title": "Intervento di regimazione e manutenzione idraulica sul fiume Piave, in località Rivalgo, nel Comune di Ospitale di Cadore, mediante prelievo di materiale litoide per 4.932 mc",
+   "titleEn": "Veneto authorises removal of 4,932 cubic metres of river sediment from the Piave at Rivalgo",
+   "publisher": "Regione del Veneto, Unità Organizzativa Genio Civile Belluno",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2018-10-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 09 ottobre 2018",
+   "studyPeriod": "Not specified",
+   "language": "Italian",
+   "countries": [
+    "Italy"
+   ],
+   "basins": [
+    "it-adige-venetian"
+   ],
+   "counties": [
+    "Veneto"
+   ],
+   "location": "Rivalgo, Ospitale di Cadore, Belluno, Veneto",
+   "rivers": [
+    "Piave"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Riverbed extraction",
+    "Permits",
+    "Public revenue",
+    "River management"
+   ],
+   "summary": "The civil engineering office of the Veneto region in Belluno authorised the consortium C.R.I.BEL. to take 4,932 cubic metres of river sediment from the Piave at Rivalgo, Ospitale di Cadore, as channel regulation and maintenance. The application arrived on 4 September 2018. The consortium paid the region a fee of about twelve thousand euros and gave a guarantee for the same sum. The regional technical commission had found the work compatible with the river's regime. The site lies in a Natura 2000 area, but no impact evaluation was required. Conditions include digging in daylight only, with mobile machines, from the middle of the channel towards the banks, and keeping away from banks, bridges and hydraulic works. Pits and heaps in the channel are banned.",
+   "hasLocalSummary": false,
+   "limitations": "The decree speaks of 'materiale litoide', the Italian legal term for river sand, gravel and stones. It records the authorisation, not the amount finally removed. English headline and summary are machine-assisted translations.",
+   "url": "https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDecreto.aspx?id=379435",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "materiale litoide per 4.932 mc",
+    "mc. 4.932 x €/mc 2,48",
+    "€ 12.231,36",
+    "pervenuta in data 4.9.2018",
+    "materiali litoidi",
+    "interessa un sito della Rete Natura 2000"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -21711,9 +21816,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Regione del Veneto, Unità Organizzativa Genio Civile Belluno",
+   "url": "https://bur.regione.veneto.it/",
+   "kind": "Official",
+   "languages": [
+    "Italian"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-33",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-32",
    "date": "2026-12-25",

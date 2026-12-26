@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "portugal",
  "records": [
   {
@@ -5417,6 +5417,55 @@
     "intervenção deste tipo sido efetuada em 2019. Prevista no"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "PRT-111",
+   "title": "Litoral algarvio está mais protegido e pronto para o Verão",
+   "titleEn": "Portugal finishes refilling 6.6 kilometres of Algarve beach and promises about 620,000 cubic metres more",
+   "publisher": "Governo de Portugal",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-05-26",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 2026-05-26 às 18h38",
+   "studyPeriod": "Not specified",
+   "language": "Portuguese",
+   "countries": [
+    "Portugal"
+   ],
+   "basins": [
+    "pt-estuaries"
+   ],
+   "counties": [
+    "Faro"
+   ],
+   "location": "Garrão beach, Almancil, Loulé, Faro",
+   "rivers": [
+    "Atlantic Ocean"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal protection"
+   ],
+   "summary": "Portugal's government said it had finished putting sand back on the coast between Quarteira and Garrão in the Algarve before the bathing season. The work covered about 6.6 kilometres and used as much sand as more than 140 thousand truckloads would carry. The beaches were Vale do Lobo, Garrão, Trafal, Forte Novo and Quarteira. The environment minister, who inspected the end of the work at Garrão, announced about 620,000 cubic metres more within 15 days for spots that still worry the authorities, such as Forte Novo. The Sustainable 2030 programme and the national Environmental Fund paid for the project.",
+   "hasLocalSummary": false,
+   "limitations": "A government news item. It does not say where the sand was dredged or what the work cost. English headline and summary are machine-assisted translations.",
+   "url": "https://portugal.gov.pt/gc25/comunicacao/noticias/litoral-algarvio-esta-mais-protegido-e-pronto-para-o-verao",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "Programa Sustentável 2030",
+    "cerca de 6,6 quilómetros desta frente costeira",
+    "mais de 140 mil camiões de material arenoso",
+    "cerca de 620 mil metros cúbicos de areia nos próximos 15 dias",
+    "Praia do Forte Novo"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -5752,6 +5801,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-22",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-21",
    "date": "2026-12-25",

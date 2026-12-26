@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "malaysia",
  "records": [
   {
@@ -9196,6 +9196,55 @@
     "sebelum PRU14"
    ],
    "siteType": "River bank"
+  },
+  {
+   "id": "MYS-191",
+   "title": "Nelayan buntu hasil tangkapan merudum",
+   "titleEn": "Penang fishers say sand dredging off Weld Quay has cut catches by as much as 80 percent",
+   "publisher": "Sinar Harian",
+   "authors": "Syajaratulhuda Mohd Rosli",
+   "category": "News",
+   "date": "2019-03-28",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 28 Mac 2019",
+   "studyPeriod": "Not specified",
+   "language": "Malay",
+   "countries": [
+    "Malaysia"
+   ],
+   "basins": [
+    "my-coast"
+   ],
+   "counties": [
+    "Penang"
+   ],
+   "location": "Weld Quay, George Town, Penang",
+   "rivers": [
+    "Penang coastal waters"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Fisheries",
+    "Sea sand mining",
+    "Water pollution"
+   ],
+   "summary": "More than 900 fishers in Penang say their catch has fallen by up to 80 percent because of sand dredging in the state's waters, Sinar Harian reports. The head of the state fishers' association said two dredgers had been working day and night off Weld Quay for two months and were stirring up polluted mud. He said fishers had not been told of any project, that complaints to the maritime agency had led nowhere, and that dredging stopped whenever officers came. He feared that sand was being stolen for a building project. The state environment councillor said Penang had approved no sand dredging there and would investigate.",
+   "hasLocalSummary": false,
+   "limitations": "The fishers' claims about the cause and the use of the sand were not confirmed. English headline and summary are machine-assisted translations.",
+   "url": "https://www.sinarharian.com.my/article/20595/edisi/utara/nelayan-buntu-hasil-tangkapan-merudum",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "Lebih 900 nelayan",
+    "merudum sehingga 80 peratus",
+    "dua kapal korek",
+    "sejak dua bulan lalu"
+   ],
+   "siteType": "Nearshore seabed"
   }
  ],
  "sources": [
@@ -9581,6 +9630,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-23",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-22",
    "date": "2026-12-25",
