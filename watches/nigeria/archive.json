@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "watch": "nigeria",
  "records": [
   {
@@ -8446,6 +8446,56 @@
     "I make 30,000 every month"
    ],
    "siteType": "lake"
+  },
+  {
+   "id": "NGA-182",
+   "title": "EKO ATLANTIC CITY DEVELOPMENT, LAGOS, NIGERIA",
+   "titleEn": "Eko Atlantic assessment: 90 million m3 of seabed sand dredged off Lagos to build a new city, 2018",
+   "publisher": "African Development Bank Group",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2018-12-14",
+   "dateKind": "Date on the document",
+   "dateEvidence": "Source page: 14 December 2018",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "ng-lagos-coast"
+   ],
+   "counties": [
+    "Lagos"
+   ],
+   "location": "Eko Atlantic, Victoria Island, Lagos, Nigeria",
+   "rivers": [
+    "Atlantic Ocean",
+    "Commodore Channel"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Marine sand dredging",
+    "Land reclamation",
+    "Environmental impact assessment",
+    "Coastal erosion"
+   ],
+   "summary": "The African Development Bank published the environmental summary for Eko Atlantic, a city being built on land reclaimed from the sea in front of Victoria Island. About 90 million cubic metres of medium to coarse sand would be dredged from borrow areas on the seabed off Lagos State to make some 900 hectares of land behind a sea wall. The document links the loss of the old Bar Beach to the harbour moles of Commodore Channel, which stop sand moving along the coast. It says the works should protect Victoria Island for good, but its analysis also predicts that the erosion pressure may move to the land east of the project.",
+   "hasLocalSummary": false,
+   "limitations": "A summary prepared for a lender by the project side, written after dredging had begun; it does not say how much sand had been dredged by then.",
+   "url": "https://www.afdb.org/fileadmin/uploads/afdb/Documents/Environmental-and-Social-Assessments/Nigeria_Eko_Atlantic_ESIA_ESMP_Summary.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "approximately 90 million m3 of sand, dredged offshore from the coast of Lagos State",
+    "approximately 900 ha of land",
+    "may continue to the land eastward of Eko Atlantic"
+   ],
+   "siteType": "Seabed"
   }
  ],
  "sources": [
@@ -9028,9 +9078,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "African Development Bank Group",
+   "url": "https://www.afdb.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-27",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-26",
    "date": "2026-12-24",

@@ -8964,6 +8964,57 @@
     "more than 1,000 pending applications for quarry permits"
    ],
    "siteType": "River channel"
+  },
+  {
+   "id": "PHL-186",
+   "title": "PEMO will not tolerate illegal quarry operations",
+   "titleEn": "PEMO will not tolerate illegal quarry operations",
+   "publisher": "Visayan Daily Star",
+   "authors": "Gilbert P. Bayoran",
+   "category": "News",
+   "date": "2021-04-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Published on: 04/10/2021",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Philippines"
+   ],
+   "basins": [
+    "ph-rivers"
+   ],
+   "counties": [
+    "Negros Occidental"
+   ],
+   "location": "Sitio Minaluwa, Barangay Tagucon, Kabankalan City, Negros Occidental",
+   "rivers": [
+    "Ilog River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Enforcement",
+    "Permits"
+   ],
+   "summary": "The Negros Occidental environment office said it had not issued any governor's permit covering the reservation of a state university in Kabankalan City. Checking the boundary along the Ilog River at Barangay Tagucon, it found illegal sand and gravel extraction on land covered only by an application, 100 metres from an approved permit area, and sent a notice of violation. On 23 March it also found a backhoe, several trucks and a screen for sand and gravel in the area, and issued another notice on 30 March. The university president said illegal quarrying had caused 5 million pesos of damage to the environment inside the reservation, which covers 4,653 hectares.",
+   "hasLocalSummary": false,
+   "limitations": "The operators' side is not reported.",
+   "url": "https://visayandailystar.com/pemo-will-not-tolerate-illegal-quarry-operations/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "located 100 meters from the approved permit",
+    "discovered on March 23 that a backhoe",
+    "on March 30",
+    "P5 million worth of destruction",
+    "total reservation area of 4,653 hectares"
+   ],
+   "siteType": "River bank"
   }
  ],
  "sources": [
@@ -9559,6 +9610,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-26",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-26-25",
    "date": "2026-12-26",
