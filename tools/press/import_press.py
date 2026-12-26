@@ -5,7 +5,7 @@ Usage: python3 -I tools/press/import_press.py REPO WORKDIR [--date YYYY-MM-DD]
 WORKDIR/press/*.json          candidate records written by research agents (schema in tools/press/brief.md)
 WORKDIR/press/reports/*.json  verify.py reports with the same file names; only records with status "ok" are imported
 
-Bangladesh candidates go to watches/bangladesh/ and candidates tagged with the mekong basin (or from Cambodia or Laos) to
+Bangladesh candidates go to watches/bangladesh/ and candidates tagged with the mekong basin (or from Cambodia or Laos, whose Ma River reach is tagged vn-other) to
 watches/mekong/: these two collections were copied in on 7 December 2026, are not in regions.py and keep their own id schemes
 (BSW- plus the first 16 hex digits of the SHA-256 of the URL; MSW- plus the next number). Only their archives and the watch's
 language list are changed.
@@ -34,7 +34,7 @@ problems = []
 SPECIAL = {
     'bangladesh': dict(name='Bangladesh', label='Bangladesh', prefix='BSW', basins=['gbm', 'se-bangladesh-hill-rivers'], national='gbm', admin=[], adminLabel='division',
                        remap={}, ids='sha256', lang={'Bengali': 'Bangla'}, countries={'Bangladesh': 'Bangladesh'}),
-    'mekong': dict(name='Mekong', label='Mekong', prefix='MSW', basins=['mekong'], national='mekong', admin=[], adminLabel='province', remap={}, ids='seq', lang={},
+    'mekong': dict(name='Mekong', label='Mekong', prefix='MSW', basins=['mekong', 'vn-other'], national='mekong', admin=[], adminLabel='province', remap={}, ids='seq', lang={},
                    countries={'Lao PDR': 'Lao PDR', 'Laos': 'Lao PDR', 'Cambodia': 'Cambodia', 'Thailand': 'Thailand', 'Viet Nam': 'Viet Nam', 'Vietnam': 'Viet Nam',
                               'China': 'China', 'Myanmar': 'Myanmar'}),
 }

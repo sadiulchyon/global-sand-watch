@@ -42,7 +42,8 @@
         "Viet Nam"
       ],
       "basins": [
-        "mekong"
+        "mekong",
+        "vn-other"
       ],
       "defaultBasin": "mekong",
       "languages": [
@@ -6025,16 +6026,18 @@
       "short": "Viet Nam other",
       "region": "Southeast Asia",
       "countries": [
-        "Viet Nam"
+        "Viet Nam",
+        "Lao PDR"
       ],
       "covered": [
-        "Viet Nam"
+        "Viet Nam",
+        "Lao PDR"
       ],
       "pin": [
         107.9,
         14.6
       ],
-      "note": "Ma, Ca, Huong, Vu Gia–Thu Bon, Tra Khuc, Ba and Dong Nai–Sai Gon rivers, sea sand, and national items not specific to the Mekong Delta."
+      "note": "Ma (with its reach in Laos), Ca, Huong, Vu Gia–Thu Bon, Tra Khuc, Ba and Dong Nai–Sai Gon rivers, sea sand, and national items not specific to the Mekong Delta."
     },
     {
       "id": "yangtze",
