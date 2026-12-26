@@ -7768,6 +7768,101 @@
    "collectedAt": "2026-12-25",
    "figureQuotes": [],
    "siteType": "River bed and banks"
+  },
+  {
+   "id": "LKA-167",
+   "title": "Sand mining threatens the Gal Oya Bridge",
+   "titleEn": "Sand mining threatens the Gal Oya Bridge",
+   "publisher": "AsiaNews",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2026-02-20",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: February 20, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [],
+   "location": "Gal Oya Bridge, Ampara District, Eastern Province, Sri Lanka",
+   "rivers": [
+    "Gal Oya"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Infrastructure damage",
+    "Permits",
+    "Bank erosion",
+    "Governance"
+   ],
+   "summary": "The Gal Oya Bridge in south-east Sri Lanka, opened in August 1953, is in danger because limits on nearby sand mining were relaxed, AsiaNews reported. Two of its pillars have been destroyed and five more are at risk, and residents say it shakes when heavy lorries cross. They say a two-kilometer zone without sand mining, set 15 years ago, has been cut to one kilometer. Farmers' groups allege that the change favours an agricultural cooperative close to the government. The mines bureau says it has limited digging in the river and passes the accumulated sand to the cooperative. The Ampara office is alleged to have collected money from 29 people for permits. Embankments and roads have fallen into the river.",
+   "hasLocalSummary": false,
+   "limitations": "The favouritism and payment claims are allegations by farmers' groups and are not answered in the report. Unrecognised province names omitted: Eastern Province.",
+   "url": "https://www.asianews.it/news-en/Sand-mining-threatens-the-Gal-Oya-Bridge-64889.html",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "in August 1953",
+    "15 years ago, a decision was made to maintain a two-kilometre buffer zone",
+    "collected money from 29 people"
+   ],
+   "siteType": "River channel"
+  },
+  {
+   "id": "LKA-168",
+   "title": "Four arrested for illegal sand mining",
+   "titleEn": "Four arrested for illegal sand mining in the Deduru Oya at Sippigalana and Weerakumandaluwa",
+   "publisher": "News 1st",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2020-01-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 05-01-2020 | 2:56 PM",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "basins": [
+    "lk-rivers"
+   ],
+   "counties": [
+    "North Western"
+   ],
+   "location": "Weerakumandaluwa, Chilaw, Puttalam District, North Western Province, Sri Lanka",
+   "rivers": [
+    "Deduru Oya"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal mining",
+    "Enforcement",
+    "Arrests",
+    "Boats"
+   ],
+   "summary": "Police arrested four people for illegal sand mining in the Deduru Oya, News 1st reported. According to the police, the arrests were made in the Sippigalana and Weerakumandaluwa stretches of the river, near Chilaw on the west coast. Two boats and the equipment used to dig the sand were seized, and the suspects were due before the Chilaw Magistrates Court the same day. The report adds that a court order already prohibits sand mining in the Deduru Oya, but that the station's correspondent said illegal mining still takes place there every day.",
+   "hasLocalSummary": false,
+   "limitations": "Short news report based on the police; the volume of sand taken is not given and the outcome in court is not reported.",
+   "url": "https://www.newsfirst.lk/2020/01/05/four-arrested-for-illegal-sand-mining",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Four people have been arrested for illegal sand mining in the Deduru Oya",
+    "Two boats and equipment used to excavate the sand were seized"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -8060,9 +8155,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "AsiaNews",
+   "url": "https://www.asianews.it/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-24",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-23",
    "date": "2026-12-25",
