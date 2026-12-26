@@ -5,7 +5,9 @@ Usage: python3 -I tools/press/known_urls.py REPO WORKDIR      (writes WORKDIR/pr
 import sys, json
 from pathlib import Path
 repo, work = Path(sys.argv[1]), Path(sys.argv[2])
-urls = {r.get('url') for r in json.loads((repo / 'public/data/archive.json').read_text())['records']}
+sys.path.insert(0, str(repo / 'scripts'))
+from archive_data import read_archive
+urls = {r.get('url') for r in read_archive(repo)['records']}
 for f in repo.glob('watches/*/removed.json'): urls |= {x['url'] for x in json.loads(f.read_text())}
 for f in list((work / 'press').glob('*.json')) + list((work / 'press/held').glob('*.json')):
     d = json.loads(f.read_text())

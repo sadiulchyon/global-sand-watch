@@ -5,7 +5,8 @@
 // Kept records go into lenses/casualties.json with the sentence that states the death or injury; the rules alone
 // are not precise enough to tag records (dead rivers, fish kills, death threats, laws on deaths, risk warnings).
 import fs from 'node:fs';
-const a = JSON.parse(fs.readFileSync(new URL('../../public/data/archive.json', import.meta.url)));
+import {readArchive} from '../../scripts/archive-data.mjs';
+const a = readArchive();
 const lens = JSON.parse(fs.readFileSync(new URL('../../lenses/casualties.json', import.meta.url)));
 const onlyNew = process.argv.includes('--new');
 const jsonAt = process.argv.indexOf('--json');

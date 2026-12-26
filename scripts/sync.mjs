@@ -1,4 +1,5 @@
-// Rebuild public/data/archive.json from the archives kept in this repository.
+// Rebuild the site's archive (public/data/archive-index.json and public/data/archive/) from the archives kept in this
+// repository. Also writes the whole archive to public/data/archive.json, which is not in version control.
 //
 //   node scripts/sync.mjs
 //
@@ -8,16 +9,20 @@
 // If one archive cannot be parsed, its records from the previous global archive
 // are kept and the watch is marked stale, so a single bad file never empties the archive.
 import {createHash} from 'node:crypto';
-import {existsSync, readFileSync, writeFileSync, mkdirSync} from 'node:fs';
+import {existsSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {adapt, stepsFor, STEPS, SENTENCE_STEP} from './adapters.mjs';
+import {readArchive, writeArchive} from './archive-data.mjs';
+import {sortRecords} from '../public/archive-parts.js';
 import {worldRegion} from '../public/core.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const registry = JSON.parse(readFileSync(path.join(root, 'public/watches.json'), 'utf8'));
-const outFile = path.join(root, 'public/data/archive.json');
-const previous = existsSync(outFile) ? JSON.parse(readFileSync(outFile, 'utf8')) : {records: [], watches: []};
+// The previous archive is needed only when a watch cannot be read. It may itself be unreadable after a merge conflict in
+// the generated files; those are then rebuilt whole.
+let previousArchive;
+const previous = () => previousArchive ||= readArchive();
 
 function load(watch) {
   if (!watch.archivePath) throw new Error('no archivePath');
@@ -55,8 +60,8 @@ for (const watch of registry.watches) {
     });
     console.log(`${watch.id}: ${adapted.length} records${excluded ? ` (${excluded} excluded by decision)` : ''}`);
   } catch (error) {
-    const kept = previous.records.filter(r => r.watch === watch.id);
-    const prior = previous.watches?.find(w => w.id === watch.id) || {};
+    const kept = previous().records.filter(r => r.watch === watch.id);
+    const prior = previous().watches?.find(w => w.id === watch.id) || {};
     records.push(...kept);
     watchStatus.push({...prior, ...base, records: kept.length, stale: true, error: String(error.message || error)});
     console.warn(`::warning::${watch.id}: ${error.message || error}; kept ${kept.length} previous records`);
@@ -171,7 +176,7 @@ for (const r of records) {
 const demandFile = path.join(root, 'lenses/sand-demand.json');
 const demand = existsSync(demandFile) ? JSON.parse(readFileSync(demandFile, 'utf8')) : null;
 
-records.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.gid.localeCompare(b.gid));
+sortRecords(records);
 const archive = {
   schemaVersion: 1,
   updated: now.slice(0, 10),
@@ -186,7 +191,6 @@ const archive = {
   ...(demand ? {demand} : {}),
   records
 };
-mkdirSync(path.dirname(outFile), {recursive: true});
-writeFileSync(outFile, JSON.stringify(archive) + '\n');
-console.log(`Wrote ${records.length} records from ${watchStatus.filter(w => w.records).length} watches; ${crossWatch} sources shared across watches.`);
+const parts = writeArchive(archive);
+console.log(`Wrote ${records.length} records from ${watchStatus.filter(w => w.records).length} watches; ${crossWatch} sources shared across watches; ${parts.length} files.`);
 if (watchStatus.some(w => w.stale)) process.exitCode = 0; // stale data is reported, not fatal

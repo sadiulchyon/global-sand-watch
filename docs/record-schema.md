@@ -1,6 +1,6 @@
 # Global record schema (global-v1)
 
-Every record in `public/data/archive.json` has this shape. Every collection (countries, the Bangladesh and Mekong collections, and the research-literature layer) stores its records directly in this shape in `watches/<id>/archive.json` as `{"schemaVersion": 1, "updated": "YYYY-MM-DD", "records": [...], "sources": [...], "runs": [...]}`.
+Every record in the site's archive (`public/data/archive/`, listed in `public/data/archive-index.json`) has this shape. Every collection (countries, the Bangladesh and Mekong collections, and the research-literature layer) stores its records directly in this shape in `watches/<id>/archive.json` as `{"schemaVersion": 1, "updated": "YYYY-MM-DD", "records": [...], "sources": [...], "runs": [...]}`.
 
 | Field | Type | Notes |
 |---|---|---|

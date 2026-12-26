@@ -2,7 +2,8 @@
 // Usage: node tools/benefits/candidates.mjs [--new]   (--new lists only records not yet in lenses/benefits.json)
 // Kept records go into lenses/benefits.json; the rules alone are not precise enough to tag records.
 import fs from 'node:fs';
-const a = JSON.parse(fs.readFileSync(new URL('../../public/data/archive.json', import.meta.url)));
+import {readArchive} from '../../scripts/archive-data.mjs';
+const a = readArchive();
 const reviewed = JSON.parse(fs.readFileSync(new URL('../../lenses/benefits.json', import.meta.url))).records;
 const onlyNew = process.argv.includes('--new');
 export const BENEFITS = [

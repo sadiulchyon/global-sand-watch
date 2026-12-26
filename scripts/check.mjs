@@ -3,8 +3,10 @@
 import assert from 'node:assert/strict';
 import {countrySelection, comparisonRows, documentDate, indexPolicies, searchPolicies} from '../public/policy-data.js';
 import {compareThemes, countryMix, themeShifts, histories, benefitRows, extractionRows} from '../public/analysis.js';
-import {readFileSync, existsSync} from 'node:fs';
+import {readFileSync, existsSync, readdirSync} from 'node:fs';
 import path from 'node:path';
+import {readArchive, hashOf} from './archive-data.mjs';
+import {PART_SIZE, splitRecords} from '../public/archive-parts.js';
 import {fileURLToPath} from 'node:url';
 import {adapt, stepsFor, riverFacet, themesFor, lensesFor, listsFor, environmentsFor, materialKindsFor, ENVIRONMENTS, MATERIAL_KINDS, SOURCE_LISTS, CATEGORIES, STAGES, DOMAINS, UNEP_FRONTS, IMPACTS} from './adapters.mjs';
 import {normalize as normalizeFigure, SCALES} from '../public/extraction.js';
@@ -65,7 +67,22 @@ for (const b of registry.basins) {
 }
 
 // Archive
-const archive = JSON.parse(read('public/data/archive.json'));
+const archive = readArchive();
+// The archive is kept in parts (public/archive-parts.js): the index lists every file, nothing is lost or left over, and
+// no file comes near GitHub's limit of 100 MB.
+{
+  const index = JSON.parse(read('public/data/archive-index.json'));
+  const expected = splitRecords([...archive.records]);
+  ok(index.parts.length === expected.length && expected.every((p, i) => index.parts[i].file === `archive/${p.name}.json`), 'archive parts: files are as split');
+  ok(readdirSync(path.join(root, 'public/data/archive')).filter(f => f.endsWith('.json')).length === index.parts.length, 'archive parts: no leftover files');
+  for (const [i, p] of index.parts.entries()) {
+    const text = read(`public/data/${p.file}`);
+    ok(hashOf(text) === p.hash, `${p.file}: hash matches the index`);
+    ok(p.records === expected[i]?.records.length && p.records <= PART_SIZE, `${p.file}: record count matches the index`);
+    ok(Buffer.byteLength(text) < 50e6, `${p.file}: under 50 MB`);
+  }
+  ok(archive.records.length === index.watches.reduce((n, w) => n + w.records, 0), 'archive parts: every record is in a file');
+}
 const watchIds = new Set(registry.watches.map(w => w.id));
 const gids = new Set();
 for (const r of archive.records) {

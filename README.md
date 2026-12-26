@@ -20,7 +20,7 @@ Global Sand and Gravel Watch reads nothing from other sites. Every collection li
 Node 22+; the site needs no packages.
 
 ```sh
-node scripts/sync.mjs     # watches/*/archive.json -> public/data/archive.json
+node scripts/sync.mjs     # watches/*/archive.json -> public/data/ (archive-index.json and archive/)
 node scripts/check.mjs    # validate registry, archives, adapters, collector helpers
 node scripts/serve.mjs    # http://127.0.0.1:4173/
 node scripts/build-pages.mjs   # static site in _site/

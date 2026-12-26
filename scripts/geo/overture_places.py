@@ -16,7 +16,8 @@ match_places.py and sync.mjs.
 import sys, json, gzip, csv, collections, math, re
 from pathlib import Path
 REPO, CLEAN, PARQUET = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
-sys.path.insert(0, str(REPO / 'scripts/geo'))
+sys.path[:0] = [str(REPO / 'scripts/geo'), str(REPO / 'scripts')]
+from archive_data import read_archive
 import match_places as M
 import pyarrow.parquet as pq
 EXCLUDE = {   # gid: reason, read by hand
@@ -24,7 +25,7 @@ EXCLUDE = {   # gid: reason, read by hand
     'cuba:CUB-010': 'beaches nationwide; Varadero is one example',
     'moldova:MDA-005': 'three separate stretches',
 }
-a = json.load(open(REPO / 'public/data/archive.json'))['records']
+a = read_archive(REPO)['records']
 want = set()
 for r in a:
     if r['layer'] == 'Watch records' and not r.get('place') and r.get('location'):
@@ -50,7 +51,7 @@ def km(a,b):
     return 6371*2*math.asin(math.sqrt(math.sin(math.radians(b[0]-a[0])/2)**2+math.cos(math.radians(a[0]))*math.cos(math.radians(b[0]))*math.sin(math.radians(b[1]-a[1])/2)**2))
 BIG = re.compile(r'\b(district|districts|county|counties|province|provinces|state|states|region|regions|division|divisions|prefecture|governorate|oblast|regency|department)\b')
 out, rep = {}, []
-a = json.load(open(REPO / 'public/data/archive.json'))['records']
+a = read_archive(REPO)['records']
 for r in a:
     if r['gid'] in EXCLUDE or r['layer'] != 'Watch records' or r.get('place') or not r.get('location') or not r.get('countries'): continue
     iso = M.ISO3.get(r['countries'][0]); c2 = i2.get(iso)

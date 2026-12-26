@@ -1,6 +1,7 @@
 import {cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
+import {readArchive} from './archive-data.mjs';
 import {fileURLToPath} from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const out = path.join(root, '_site');
@@ -20,7 +21,8 @@ for (const f of assets.filter(f => f.endsWith('.js'))) {
   writeFileSync(file, readFileSync(file, 'utf8').replace(/(from\s+'\.\/[\w-]+\.js)'/g, `$1?v=${v}'`).replace(/(import\('\.\.?\/[\w./-]+\.js)'\)/g, `$1?v=${v}')`));
 }
 // Feed updates track actual records, excluding timestamps that change on every rebuild.
-const archive = JSON.parse(readFileSync(path.join(out, 'data/archive.json'), 'utf8'));
+const archive = readArchive(out + path.sep);
+writeFileSync(path.join(out, 'data/archive.json'), JSON.stringify(archive) + '\n');   // one-file copy, for pages opened before a deploy and for checks
 const revision = createHash('sha256').update(JSON.stringify(archive.records)).digest('hex').slice(0, 20);
 writeFileSync(path.join(out, 'data/feed-version.json'), JSON.stringify({revision}));
 const index = path.join(out, 'index.html');

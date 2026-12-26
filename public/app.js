@@ -2,6 +2,7 @@ import {insightsPage as showInsights} from './insights.js';
 import {showPolicies} from './policies.js';
 import {showPapers} from './papers.js';
 import {showCompare} from './compare.js';
+import {joinArchive} from './archive-parts.js';
 import {drawBands, bandTips} from './bands.js';
 import {ABSTRACT_KINDS, LICENCES, FILTER_KEYS, setOutlets, CSV_COLUMNS, UNEP, IMPACT_NAMES, ENFORCEMENT_STEPS, WORLD_REGIONS, worldRegion, csv, dateLabel, facetCounts, filterRecords, normalize, riverKey, ris, safeUrl, sortRecords} from './core.js';
 // Set data-home-atlas="off" in index.html to restore the original two layouts.
@@ -36,7 +37,10 @@ const colorOf = r => GROUP_COLORS[groupOf(r)] || '#8d9c98';
 const state = {};
 
 async function load() {
-  const [registry, archive] = await Promise.all(['watches.json', 'data/archive.json'].map(u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(u); return r.json(); })));
+  const get = (u, cache) => fetch(u, {cache}).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+  const [registry, index] = await Promise.all(['watches.json', 'data/archive-index.json'].map(u => get(u, 'no-cache')));
+  // The hash in each address lets the browser reuse the parts that have not changed since the last visit.
+  const archive = joinArchive(index, await Promise.all(index.parts.map(p => get(`data/${p.file}?v=${p.hash}`, 'default'))));
   Object.assign(state, {registry, archive, records: archive.records, benefits: archive.benefits?.categories || []});
   state.watchById = Object.fromEntries(registry.watches.map(w => [w.id, w]));
   state.basinById = Object.fromEntries(registry.basins.map(b => [b.id, b]));
@@ -1310,5 +1314,5 @@ try {
   render();
 } catch (error) {
   console.error(error);
-  view.innerHTML = '<div class="load-error wrap" role="alert"><strong>The archive could not be loaded.</strong> Reload the page; if it persists, check <code>data/archive.json</code>.</div>';
+  view.innerHTML = '<div class="load-error wrap" role="alert"><strong>The archive could not be loaded.</strong> Reload the page; if it persists, check <code>data/archive-index.json</code>.</div>';
 }

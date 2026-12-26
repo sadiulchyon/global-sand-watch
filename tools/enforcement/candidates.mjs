@@ -7,8 +7,9 @@
 // alone are not precise enough: most matches describe what a law allows (up to five years in prison), a demand, a
 // remand in custody before trial, or a case about something other than extraction.
 import fs from 'node:fs';
+import {readArchive} from '../../scripts/archive-data.mjs';
 import {sentencesOf} from '../../scripts/adapters.mjs';
-const a = JSON.parse(fs.readFileSync(new URL('../../public/data/archive.json', import.meta.url)));
+const a = readArchive();
 const lensAt = new URL('../../lenses/enforcement.json', import.meta.url);
 const lens = fs.existsSync(lensAt) ? JSON.parse(fs.readFileSync(lensAt)) : {records: {}, setAside: {}};
 const onlyNew = process.argv.includes('--new');

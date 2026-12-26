@@ -1,4 +1,6 @@
 _site/
+# The whole archive in one file, written by scripts/sync.mjs for local tools; the parts are what is kept.
+public/data/archive.json
 .DS_Store
 node_modules/
 .claude/*

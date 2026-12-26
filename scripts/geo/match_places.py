@@ -648,7 +648,9 @@ def place_districts(location, C, iso, states=()):
 def main():
     repo, geo = Path(sys.argv[1]), Path(sys.argv[2])
     report = Path(sys.argv[sys.argv.index('--report') + 1]) if '--report' in sys.argv else None
-    archive = json.loads((repo / 'public/data/archive.json').read_text())
+    sys.path.insert(0, str(repo / 'scripts'))
+    from archive_data import read_archive
+    archive = read_archive(repo)
     idx = load(geo)
     hints_file = repo / 'lenses/place-hints.json'
     hints = json.loads(hints_file.read_text())['records'] if hints_file.exists() else {}
