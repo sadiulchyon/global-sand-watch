@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "namibia",
  "records": [
   {
@@ -2965,6 +2965,57 @@
     "Restricted working hours"
    ],
    "siteType": "Riverbed"
+  },
+  {
+   "id": "NAM-065",
+   "title": "Environmental Scoping Assessment (ESA) for the Municipal Council Sand Mining Borrow Pit Area, Across Nonidas Swakopmund",
+   "titleEn": "Environmental scoping assessment for Swakopmund council sand pits opened after river mining was stopped",
+   "publisher": "Municipality of Swakopmund (Environmental Information Service Namibia)",
+   "authors": "NCEL Geotechnical Consultants cc",
+   "category": "Official",
+   "date": "2024-02-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Date 18 Feb 2024",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Namibia"
+   ],
+   "basins": [
+    "na-other"
+   ],
+   "counties": [
+    "Erongo"
+   ],
+   "location": "Nonidas, Swakopmund, Erongo Region",
+   "rivers": [
+    "Swakop River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Environmental assessment",
+    "River mining stopped",
+    "Illegal mining",
+    "Rehabilitation",
+    "Municipal revenue"
+   ],
+   "summary": "A scoping assessment prepared for the Municipality of Swakopmund seeks environmental clearance for council sand pits covering 55.97 hectares at Nonidas. It says companies used to dig sand in the river at Swakopmund under council permits, but in 2016 the council saw that they were damaging the river and stopped all mining there at once. Some firms then received permits for Nonidas on condition that they restore their pits; the report says many left without doing so and that weak control on site led to illegal mining. A survey put the building sand still available at roughly 406,542 cubic metres. The consultants advise the council to charge N$49 per cubic metre, with a 10% rise every five years.",
+   "hasLocalSummary": false,
+   "limitations": "Consultant's report for the applicant. The pits lie outside the riverbed; the river is the source they replaced. The cover date is 18 February 2024, but the text also describes consultation in March 2024.",
+   "url": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/2829_ESA_Municipal%20Council%20sand%20mining%20borrow%20pit%20area_across%20Nonidas%20Swakopmund.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "entire sand mining borrow pits site measuring 55.97 hectares",
+    "in 2016, the Council observed that sand mining companies were causing damage to the river",
+    "there is roughly 406,542 m3 of available building sand",
+    "which is N$49/m3, with 10% increment every five years"
+   ],
+   "siteType": "land pit"
   }
  ],
  "sources": [
@@ -3117,9 +3168,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Municipality of Swakopmund (Environmental Information Service Namibia)",
+   "url": "https://the-eis.com/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-11",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-10",
    "date": "2026-12-25",

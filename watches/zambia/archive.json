@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-26",
  "watch": "zambia",
  "records": [
   {
@@ -1253,6 +1253,54 @@
     "On page 27, the report talks about curbing the illegal sand mining at Magoye River."
    ],
    "siteType": "riverbank"
+  },
+  {
+   "id": "ZMB-028",
+   "title": "Thursday, 12th October, 2023",
+   "titleEn": "National Assembly debates: minister links sand mining to siltation and floods on the Magoye River",
+   "publisher": "National Assembly of Zambia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2023-10-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Thursday, 12th October, 2023",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Zambia"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [
+    "Southern Province"
+   ],
+   "location": "Itebe Ward, Magoye, Southern Province",
+   "rivers": [
+    "Magoye River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Parliament",
+    "Flooding",
+    "Siltation",
+    "River banks",
+    "Awareness raising"
+   ],
+   "summary": "Answering the member for Magoye, a Zambian minister told the National Assembly what the government was doing about floods in Itebe Ward. He said sand mining adds to the silting of the river, which then overflows, and that sand miners were being told about this while the Magoye River was being desilted under a project run by the district disaster committee with a conservation organisation. The member asked how soon the government could persuade people to stop sand mining, which he said had broken the river banks, sent sand into the plains and cut off the flow of water. The minister replied that the work had already started and would be stepped up. He said flooding in such low-lying areas could be reduced but not prevented.",
+   "hasLocalSummary": false,
+   "limitations": "Statements made in parliament; no volumes, sites or enforcement figures are given.",
+   "url": "https://www.parliament.gov.zm/node/11577",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "given the contribution of sand mining to siltation of the river, which causes riverine flooding"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -1398,6 +1446,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-7",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-14-6",
    "date": "2026-12-14",

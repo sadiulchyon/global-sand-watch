@@ -8539,6 +8539,100 @@
    "collectedAt": "2026-12-26",
    "figureQuotes": [],
    "siteType": "Lagoon"
+  },
+  {
+   "id": "NGA-184",
+   "title": "FG okays ₦493bn for Kano–Katsina road, Carter Bridge construction",
+   "titleEn": "FG okays ₦493bn for Kano–Katsina road, Carter Bridge construction",
+   "publisher": "Blueprint",
+   "authors": "Abdullahi M. Gulloma",
+   "category": "News",
+   "date": "2025-08-13",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: August 13, 2025 Abdullahi M. Gulloma",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "ng-lagos-coast"
+   ],
+   "counties": [
+    "Lagos"
+   ],
+   "location": "Carter Bridge, Lagos",
+   "rivers": [
+    "Lagos Lagoon"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Bridge damage",
+    "Illegal sand mining",
+    "Infrastructure cost",
+    "Public works"
+   ],
+   "summary": "Nigeria's works minister said underwater inspections of Carter Bridge in Lagos in 2013 and 2019 found severe damage to its substructure, which he put down to illegal sand mining, erosion and corrosion of the piles and piers. The contractor in charge of underwater repairs advised that the bridge was past saving and should be replaced. The minister put the cost of a new bridge at about ₦359 billion and said talks on funding had begun with a bank. He reported similar underwater problems at the Third Mainland Bridge. The Federal Executive Council approved the hiring of specialist contractors to investigate and design repairs or replacements for both bridges.",
+   "hasLocalSummary": false,
+   "limitations": "The minister's statement as reported; the share of the damage due to sand mining is not separated from erosion and corrosion. The page does not name the lagoon, which is taken from the bridge's position.",
+   "url": "https://blueprint.ng/fg-okays-%E2%82%A6493bn-for-kano-katsina-road-carter-bridge-construction/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "underwater assessments of the Carter Bridge in 2013 and 2019 revealed severe damage",
+    "The cost of constructing a new Carter Bridge is estimated at about ₦359 billion"
+   ],
+   "siteType": "estuary"
+  },
+  {
+   "id": "NGA-185",
+   "title": "Lagos moves against illegal dredging, coastal erosion",
+   "titleEn": "Lagos moves against illegal dredging, coastal erosion",
+   "publisher": "News Agency of Nigeria",
+   "authors": "Aderonke Ojediran",
+   "category": "News",
+   "date": "2026-06-07",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: June 7, 2026",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Nigeria"
+   ],
+   "basins": [
+    "ng-lagos-coast"
+   ],
+   "counties": [
+    "Lagos"
+   ],
+   "location": "Lagos coastline, Lagos State",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Illegal dredging",
+    "Coastal erosion",
+    "Surveillance",
+    "Fishing",
+    "Community informants"
+   ],
+   "summary": "Lagos State's commissioner for waterfront infrastructure said the government had stepped up surveillance against illegal dredging along its 187-kilometre coast. He called such dredging a major threat to coastal communities, fishing and waterfront structures, and said it could hardly happen without some local people knowing. Some residents help the operators, he said, while others pass on information that lets the state find and stop them. He added that the more the seabed is disturbed, the further the fish move away, so fishermen travel farther and fish costs more. A Dutch consultancy hired by the state is finishing a pre-feasibility study of what causes the erosion, which is meant to guide future shoreline protection.",
+   "hasLocalSummary": false,
+   "limitations": "An official statement; no sites, operators, arrests or volumes are named, and the article speaks of dredging without stating the material.",
+   "url": "https://nannews.ng/lagos-moves-against-illegal-dredging-coastal-erosion/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "coastal degradation across its 187km coastline"
+   ],
+   "siteType": "coast"
   }
  ],
  "sources": [
@@ -9134,6 +9228,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-29",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-26-28",
    "date": "2026-12-26",
