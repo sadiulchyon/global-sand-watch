@@ -20,6 +20,7 @@ Every record in the site's archive (`public/data/archive/`, listed in `public/da
 | `counties` | string[] | Hosted regions: first-level admin units named in the source (Kenya counties, Rwanda districts). |
 | `studyPeriod` | string | Hosted regions: observation or project period, if stated. |
 | `rivers` | string[] | Named rivers, channels, wetlands or lakeshores. Omit when not named. |
+| `siteNotes` | string[] | Some Bangladesh records: site descriptions that used to sit in `rivers` (moved 26 December 2026). |
 | `materials` | string[] | `Sand`, `Gravel`, `Stone`, `Soil`, … |
 | `topics` | string[] | The watch's own topic labels. |
 | `themes` | string[] | Set by the aggregator from `topics`, `materials` and the English title. |
@@ -43,7 +44,7 @@ Every record in the site's archive (`public/data/archive/`, listed in `public/da
 | `place` | [lat, lon, level, name] | Set by the aggregator from `lenses/places.json` (watch records only): the admin unit or town the location text names (or, failing that, the place in `lenses/place-hints.json` read from the record's title and summary), matched by `scripts/geo/match_places.py`. Approximate; absent when no place could be matched safely. |
 | `impacts` | string[] | Set by the aggregator: reported impacts (erosion, bridges and roads, flooding, water, farmland and homes, fish and wildlife, deaths and injuries) matched by keyword rules over topics and titles. |
 | `environments` | string[] | Set by the aggregator: River, Estuary & delta, Coast & sea, Lake & wetland, Land pit, or Not identified. From `siteType` where it names one; otherwise keyword rules over title, topics, location, rivers and materials (a named river counts as River), then the summary. A record can have several. |
-| `materialKinds` | string[] | Set by the aggregator: Sand, Gravel (grains over 2 mm, so pebbles, cobbles, shingle and boulders count), or Other or unspecified (aggregates, stone, soil). From the record's own title, summary and topics only (not `materials`). |
+| `materialKinds` | string[] | Set by the aggregator: Sand, Gravel (grains over 2 mm, so pebbles, cobbles, shingle and boulders count), or Other or unspecified (aggregates, stone, soil). From the record's own title, summary and topics only (not `materials`), or, where those name neither, from the source page as listed with its words in `lenses/material-confirmed.json`. |
 | `unep` | number[] | Set by the aggregator: the six fronts for action (1–6) of UNEP's 2026 *Sand and Sustainability* report, matched by keyword rules. |
 
 Research-literature records (`watches/literature/archive.json`) also carry:

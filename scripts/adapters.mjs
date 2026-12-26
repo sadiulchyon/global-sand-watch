@@ -54,7 +54,9 @@ export const THEMES = [
 // own title, English title, summary or topics use illegal, unregulated or similar words. It reports the wording, not a
 // legal finding.
 export const ILLICIT = /illegal|illicit|unlawful|unauthori[sz]ed|unlicen[sc]ed|unpermitted|non-?permitted|unregulated|uncontrolled|clandestin|smuggl|\bthefts?\b|\bstolen\b|\bsteal(s|ing)?\b|\bloot|mafia|black market|without (a |any |valid |proper |the )?(permits?|licen[cs]es?|permission|authori[sz]ation|approval)|\bno (valid )?(permits?|licen[cs]es?)\b|(beyond|exceed\w*|outside) (the |its |their )?(permitted|licen[cs]ed|approved|allowed|authori[sz]ed)/i;
-export const illicitFor = r => ILLICIT.test([r.title, r.titleEn, r.summary, ...(r.topics || [])].filter(Boolean).join(' | '));
+// "Needs no permit" states an exemption, not a breach (accuracy audit, 26 December 2026).
+const NO_PERMIT_NEEDED = /\b(needs?|needed|requires?|required) no (permits?|licen[cs]es?)\b|\bno (permits?|licen[cs]es?) (is|are|was|were) (needed|required|necessary)\b/gi;
+export const illicitFor = r => ILLICIT.test([r.title, r.titleEn, r.summary, ...(r.topics || [])].filter(Boolean).join(' | ').replace(NO_PERMIT_NEEDED, ' '));
 // Enforcement steps a record reports (Insights, "How far does enforcement go?"): read by rule, sentence by sentence,
 // from the English title and summary. A step counts only where the sentence states it as done: wording that is
 // negated (no arrests), possible (could be fined, up to five years) or asked for (demanded the arrest of) is skipped.
@@ -123,6 +125,17 @@ export const IMPACTS = [
   ['Fish and wildlife', /\bfish(es|eries|ery|ing grounds?| stocks?| breeding)?\b|dolphin|turtle|gharial|crocodil|\bbirds?\b|wildlife|habitat|biodivers|mangrove|coral|seagrass|spawning/i],
   ['Deaths and injuries', /drown|killed|\bdeaths?\b|\bdead\b|\bdied\b|\bdies\b|injur|buried alive|crushed (to death|by|under)/i]
 ];
+// Words that name something other than damage are dropped before the impact rules read a record (accuracy audit,
+// 26 December 2026): a road only counts where the same topic or title says it was damaged or put at risk; flood
+// defences, floodplains and flood seasons are not floods; "State House" and "Wildlife Rescue Center" are names.
+const HARM_WORDS = /damag|destr|degrad|deteriorat|wreck|broke|\bbreak|ruin|collaps|crack|\btear|\btore|\btorn|sink|subsid|cave|wash|erod|erosion|undermin|threat|\brisk|danger|unsafe|weaken|\bcut|pothole|impassable|swallow|\blos[st]|loss|\bhit\b|harm|impact|infrastructure|vanish|fall|fell/i;
+const FLOOD_NAMES = /flood[- ]?(plains?|ways?|defen[cs]es?|control|protection|prevention|safety|management|recovery|relief|season|diversion|discharge|works|sediment|deposits?)|(post|after|before)[- ](the )?floods?|(reduc\w*|lower\w*|cut|prevent\w*) (the )?flood(ing| risks?)?/gi;
+const OTHER_NAMES = /\b(state|white|upper|lower|full) house\b|\b(tree|forest) plantations?\b|\bwildlife (rescue|department|service|warden|officials?|officers?|division|board)\b|\bfish(eries)? and wildlife (service|department|commission|agency)\b|\bfish river\b|\b(ministry|department|directorate|minister|bureau|secretary) (of|for) (agriculture|fisheries)[\w, ]*|\b(agriculture|fisheries) (ministry|department|minister|bureau|officials?|officers?)\b/gi;
+const impactText = part => {
+  let s = part.replace(OTHER_NAMES, ' ');
+  if (!HARM_WORDS.test(s)) s = s.replace(/\broads?\b/gi, ' ').replace(FLOOD_NAMES, ' ').replace(/\bfish (farm(s|ing)?|ponds?)\b/gi, ' ');
+  return s.replace(/flood[- ]?(plains?|ways?|season)/gi, ' ');
+};
 const tagsFor = (rules, corpus) => rules.filter(r => r.at(-1).test(corpus)).map(r => r[0]);
 export function lensesFor(record) {
   const corpus = [record.topics, record.titleEn || record.title].flat().filter(Boolean).join(' | ');
@@ -132,7 +145,7 @@ export function lensesFor(record) {
     domains: coded ? record.domains : tagsFor(DOMAINS, corpus),
     frameworkSource: coded ? record.frameworkSource : 'derived',
     unep: tagsFor(UNEP_FRONTS, corpus),
-    impacts: tagsFor(IMPACTS, corpus)
+    impacts: tagsFor(IMPACTS, [record.topics, record.titleEn || record.title].flat().filter(Boolean).map(impactText).join(' | '))
   };
 }
 
@@ -156,7 +169,10 @@ const ENV_RULES = [
 ];
 // Beaches and shores belong to the coast unless the text is about a lake (Lake Victoria's beaches, for instance).
 const SHORE = /\bbeach|shore/i;
+// Named sea channels and bays held in the river list are sea, not river; a marine police unit can patrol a river.
+const SEA_NAME = /\b(sandwip|kutubdia|mah?eshkhali|moheshkhali) (sea )?channel\b|\bbay of bengal\b|\barabian sea\b|\b(north|south|east|west|java|black|caspian|baltic|adriatic) (china )?sea\b|\b(atlantic|pacific|indian) ocean\b/i;
 function envMatches(text) {
+  text = text.replace(/\bmarine police\b/gi, ' ');
   const found = ENV_RULES.filter(([, re]) => re.test(text)).map(([name]) => name);
   if (SHORE.test(text) && !found.includes('Coast & sea') && !found.includes('Lake & wetland')) found.push('Coast & sea');
   return ENVIRONMENTS.filter(e => found.includes(e));
@@ -167,7 +183,9 @@ export function environmentsFor(record) {
   if (fromSite.length) return fromSite;
   const main = [record.title, record.titleEn, record.topics, record.location, record.rivers, record.materials].flat().filter(Boolean).join(' | ');
   let found = envMatches(main);
-  if (riverKey(record) && !found.includes('River')) found = ENVIRONMENTS.filter(e => e === 'River' || found.includes(e));
+  if ((record.rivers || []).some(v => SEA_NAME.test(v)) && !found.includes('Coast & sea')) found = ENVIRONMENTS.filter(e => e === 'Coast & sea' || found.includes(e));
+  const inland = {...record, rivers: (record.rivers || []).filter(v => !SEA_NAME.test(v))};
+  if (riverKey(inland) && !found.includes('River')) found = ENVIRONMENTS.filter(e => e === 'River' || found.includes(e));
   if (!found.length) found = envMatches(record.summary || '');
   return found.length ? found : ['Not identified'];
 }

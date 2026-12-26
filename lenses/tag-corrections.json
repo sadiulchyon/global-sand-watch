@@ -1,0 +1,60 @@
+{
+ "about": "Tags set by rule that a reader found wrong for one record, with the reason. sync.mjs applies them after the rules. Fix the rule instead where the same mistake repeats.",
+ "reviewed": "2026-12-26",
+ "records": {
+  "bangladesh:BSW-0f5ea3227535c12c": {
+   "remove": {
+    "environments": [
+     "River"
+    ]
+   },
+   "reason": "The Sandwip Channel is sea."
+  },
+  "china:CHN-706": {
+   "remove": {
+    "steps": [
+     "Case or charge"
+    ]
+   },
+   "reason": "The notice only threatens prosecution."
+  },
+  "india:IND-2206": {
+   "remove": {
+    "impacts": [
+     "Bridges, roads and embankments"
+    ]
+   },
+   "reason": "A rule about access roads, not damage."
+  },
+  "india:IND-2882": {
+   "remove": {
+    "steps": [
+     "Seizure"
+    ]
+   },
+   "reason": "The source only says a seizure could happen."
+  },
+  "paraguay:PRY-097": {
+   "set": {
+    "illicit": true
+   },
+   "reason": "The source describes irregular digging; only the permit wording was neutral."
+  },
+  "united-kingdom:GBR-060": {
+   "remove": {
+    "impacts": [
+     "Flooding"
+    ]
+   },
+   "reason": "The work protects against flooding."
+  },
+  "united-states:USA-958": {
+   "remove": {
+    "impacts": [
+     "Fish and wildlife"
+    ]
+   },
+   "reason": "The words are part of the name of a party to the case."
+  }
+ }
+}
