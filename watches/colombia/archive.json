@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "colombia",
  "records": [
   {
@@ -13170,6 +13170,54 @@
     "No. SCQ-134-1561 del 24 de noviembre de 2022"
    ],
    "siteType": "River"
+  },
+  {
+   "id": "COL-267",
+   "title": "AUTO DE INICIACIÓN TRÁMITE DE CESIÓN DE LICENCIA AMBIENTAL",
+   "titleEn": "CVC opens transfer of a licence to extract river material from the Cauca River at Cabuyas, Cartago",
+   "publisher": "Corporación Autónoma Regional del Valle del Cauca (CVC)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2017-08-16",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Santiago de Cali, 16 de agosto de 2017",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Colombia"
+   ],
+   "basins": [
+    "co-rivers"
+   ],
+   "counties": [
+    "Valle del Cauca"
+   ],
+   "location": "Cabuyas, Cauca village area, Cartago, Valle del Cauca",
+   "rivers": [
+    "Cauca River"
+   ],
+   "materials": [
+    "Alluvial river material"
+   ],
+   "topics": [
+    "Permits and licensing",
+    "River sand and gravel extraction"
+   ],
+   "summary": "The environmental authority CVC opened the procedure to transfer an environmental licence for extracting river-borne construction material from the Cauca River at the Cabuyas property, where the municipalities of Cartago and Ansermanuevo meet. The licence was granted to a private holder on 15 December 2008 for concession contract HH9-15084X, which covers 131 hectares. It had passed to three other people under a 2017 resolution, and they now asked CVC to approve a full transfer that adds a further holder. The applicants filed their papers in August 2016 and completed them in August 2017. CVC found the request in order and began its review.",
+   "hasLocalSummary": false,
+   "limitations": "The order only opens the review; it does not give the volume extracted or the outcome. English headline and summary are machine-assisted translations.",
+   "url": "https://www.cvc.gov.co/sites/default/files/Normatividad/Boletin_Actos_Administrativos_Ambientales/Actos_Administrativos_2017/Agosto-30-2017.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "de fecha 15 de diciembre de 2008 al Señor",
+    "Contrato de Concesión No.HH9-15084X, con extensión superficiaria de 131 hectáreas",
+    "con el número 58335 de 29 de agosto de 2016",
+    "de 8 de agosto de 2017"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -13625,6 +13673,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-34",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-33",
    "date": "2026-12-25",

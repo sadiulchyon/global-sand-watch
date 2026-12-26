@@ -7325,6 +7325,55 @@
     "February 17, 2020 – Project withdrawn"
    ],
    "siteType": "Floodplain"
+  },
+  {
+   "id": "CAN-149",
+   "title": "Rapport d’analyse environnementale pour le programme décennal de dragage d’entretien aux quais de l’Île-aux-Coudres et de Saint-Joseph-de-la-Rive",
+   "titleEn": "Sandbank beside the Île-aux-Coudres ferry wharf to be dredged under a ten-year programme",
+   "publisher": "Ministère du Développement durable, de l’Environnement et des Parcs, Quebec",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2009-08-18",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Le 18 août 2009",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Canada"
+   ],
+   "basins": [
+    "ca-other"
+   ],
+   "counties": [
+    "Quebec"
+   ],
+   "location": "Île-aux-Coudres, Quebec",
+   "rivers": [
+    "St. Lawrence River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Navigation dredging",
+    "Environmental impact assessment",
+    "Sediment disposal"
+   ],
+   "summary": "Quebec's environment ministry analysed a ten-year plan by the provincial ferry company to dredge its wharves at Île-aux-Coudres and Saint-Joseph-de-la-Rive on the St. Lawrence estuary. An average of 14 thousand cubic metres is already dredged each year at the island. A growing sandbank next to the marina breakwater now blocks the ferries and holds ice, so a further 50 thousand cubic metres was to be removed there in 2009. The sediment is mostly sand, between 80 and 95%. It has been dumped in open water for more than forty years. Reuse on beaches or on land was studied but judged hard to carry out.",
+   "hasLocalSummary": false,
+   "limitations": "The dredging is for navigation; the sand is dumped back into the estuary, not sold. English headline and summary are machine-assisted translations.",
+   "url": "https://www.environnement.gouv.qc.ca/evaluations/decret/2009/1042-2009.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "le secteur du banc de sable, avec un volume de 50 000 m3 à draguer",
+    "un volume moyen de 14 000 mètres cubes (m3) est dragué annuellement",
+    "constitués d’une forte proportion de sables (généralement entre 80 et 95 %)",
+    "Depuis plus de quarante ans, les sédiments dragués au quai de l’Île-aux-Coudres sont rejetés en eau libre"
+   ],
+   "siteType": "river estuary"
   }
  ],
  "sources": [
@@ -7957,9 +8006,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Ministère du Développement durable, de l’Environnement et des Parcs, Quebec",
+   "url": "https://www.environnement.gouv.qc.ca/",
+   "kind": "Official",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-23",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-26-22",
    "date": "2026-12-26",

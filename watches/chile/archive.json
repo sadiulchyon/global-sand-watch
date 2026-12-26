@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "chile",
  "records": [
   {
@@ -11759,6 +11759,108 @@
     "unos 7 millones de metros cúbicos de material"
    ],
    "siteType": "Floodplain"
+  },
+  {
+   "id": "CHL-241",
+   "title": "Notifica resolución de inicio de proceso de participación ciudadana en Declaración de Impacto Ambiental, proyecto: \"Continuidad operacional extracción de áridos RCA Nº 40/2019\" (Extracto)",
+   "titleEn": "Consultation opened on six more years of extraction from the Ñuble River at Huechupín, Chillán",
+   "publisher": "Diario Oficial de la República de Chile",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-01-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 de Enero de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "Ñuble"
+   ],
+   "location": "Huechupín, Chillán, Ñuble Region",
+   "rivers": [
+    "Ñuble River"
+   ],
+   "materials": [
+    "Aggregates"
+   ],
+   "topics": [
+    "Permits and licensing",
+    "River sand and gravel extraction",
+    "Public consultation"
+   ],
+   "summary": "The environmental assessment service in Ñuble opened 20 working days of public comment on a company's plan to widen its aggregate digging area in the bed of the Ñuble River at Huechupín, near Chillán. The area had been approved in 2019. The project would run for 6 years and yield 1,659,497 cubic metres of usable material out of 2,146,566 cubic metres to be moved. The rest is unusable material and topsoil. The stone would go to the company's crushing plant beside the site and be sold to others. No new plant or offices are planned, because the existing ones are already covered by the earlier approval.",
+   "hasLocalSummary": false,
+   "limitations": "Figures use the source's Spanish number style, with points for thousands. The notice opens public comment on the company's declaration; it is not a decision on the project. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/01/09/44344/01/2751385.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "por un plazo de 20 días hábiles, de acuerdo a lo establecido",
+    "Se proyecta una vida útil de 6 años, con un volumen total útil de extracción de 1.659.497 m³ dentro del cauce del río Ñuble",
+    "El volumen total de material removible se estima en 2.146.566 m³",
+    "Se ubicará en el sector Huechupin, comuna de Chillán",
+    "considerada en la resolución exenta Nº 40/2019"
+   ],
+   "siteType": "River channel"
+  },
+  {
+   "id": "CHL-242",
+   "title": "Ley núm. 21.800, regula la extracción de áridos y modifica los cuerpos legales que indica",
+   "titleEn": "Chile publishes Law 21,800 on aggregate extraction, with prison for repeat illegal digging",
+   "publisher": "Diario Oficial de la República de Chile",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2026-02-24",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Martes 24 de Febrero de 2026",
+   "studyPeriod": "Not specified",
+   "language": "Spanish",
+   "countries": [
+    "Chile"
+   ],
+   "basins": [
+    "cl-rivers"
+   ],
+   "counties": [
+    "National"
+   ],
+   "location": "National",
+   "rivers": [],
+   "materials": [
+    "Sand",
+    "Gravel",
+    "Aggregates"
+   ],
+   "topics": [
+    "Law and policy",
+    "Permits and licensing",
+    "Enforcement",
+    "Illegal or unregulated extraction"
+   ],
+   "summary": "Chile's official gazette published the country's law on aggregate extraction from natural channels and a regulated strip of one hundred metres beside them. Anyone wanting to dig needs permission from the municipality, given only after the hydraulic works directorate has approved the project technically. The directorate can declare zones closed to new extraction. Every load must have a certificate of origin, and selling without one brings a fine. People already penalised for the same conduct within the previous two years face prison if they again extract without a permit. Projects of up to 30 thousand cubic metres over their life have lighter technical requirements. The law takes effect one year after publication.",
+   "hasLocalSummary": false,
+   "limitations": "National law; it names no river. Detailed rules are left to a regulation still to be issued. English headline and summary are machine-assisted translations.",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/02/24/44384/01/2774335.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "cuya dimensión es de cien metros, medidos en terreno desde la línea de inundación",
+    "no supere los 30.000 metros cúbicos durante la vida útil del proyecto",
+    "más de una oportunidad por la misma conducta, dentro de los dos años anteriores",
+    "Esta ley entrará en vigencia un año después de su publicación",
+    "podrá declarar zonas de prohibición para nuevas extracciones de áridos en cauces naturales",
+    "LEY NÚM. 21.800"
+   ],
+   "siteType": "River channel"
   }
  ],
  "sources": [
@@ -12454,6 +12556,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-41",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-40",
    "date": "2026-12-25",
