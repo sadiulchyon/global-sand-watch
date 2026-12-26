@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "watch": "turkey",
  "records": [
   {
@@ -3690,6 +3690,57 @@
     "5 defa kırılmış"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TUR-076",
+   "title": "Muğla ili Milas ilçesi Dibekdere Mahallesi: I-A grubu kum-çakıl ocağı projesi, yazılı soru önergesi",
+   "titleEn": "MP asks why a sand and gravel quarry 40 metres from the Sarıçay was exempted again after a court annulled the first decision",
+   "publisher": "Grand National Assembly of Turkey (written question)",
+   "authors": "A member of parliament for Muğla",
+   "category": "Official",
+   "date": "2026-02-27",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 27 Şubat 2026",
+   "studyPeriod": "Not specified",
+   "language": "Turkish",
+   "countries": [
+    "Turkey"
+   ],
+   "basins": [
+    "tr-rivers"
+   ],
+   "counties": [
+    "Muğla"
+   ],
+   "location": "Dibekdere, Milas, Muğla, Turkey",
+   "rivers": [
+    "Sarıçay"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Permits",
+    "Environmental impact assessment",
+    "Court rulings",
+    "Groundwater"
+   ],
+   "summary": "A member of parliament for Muğla asked the environment minister to explain a sand and gravel quarry planned in the Sarıçay basin at Dibekdere, in Milas. The written question says the Council of State annulled the decision of 5 September 2023 that no environmental impact assessment was needed, yet a new procedure for the same quarry began on 8 January 2025 and ended in the same exemption. According to the question, court experts had found faulty reserve figures and missing groundwater data, and warned that digging could lower the water level of the stream and pollute groundwater. The site lies about 40 metres from the Sarıçay, near olive groves and wells.",
+   "hasLocalSummary": false,
+   "limitations": "The page is a question by an opposition member of parliament; it does not include the ministry's answer. The scanned text spells the stream's name imperfectly. English headline and summary are machine-assisted translations.",
+   "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/7f88ee95-0ebf-4997-838d-f77354418cde.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "edilen 05.09.2023 tarihli",
+    "08.01.2025 tarihinde yeniden",
+    "yaklaşık 40 metre mesafede",
+    "I-A grubu kum-çakıl ocağı projesine"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -3952,9 +4003,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Grand National Assembly of Turkey (written question)",
+   "url": "https://cdn.tbmm.gov.tr/",
+   "kind": "Official",
+   "languages": [
+    "Turkish"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-24",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-25-23",
    "date": "2026-12-25",

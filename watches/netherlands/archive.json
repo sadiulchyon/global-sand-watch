@@ -8439,6 +8439,58 @@
     "2 september 2014"
    ],
    "siteType": "floodplain"
+  },
+  {
+   "id": "NLD-179",
+   "title": "Besluit Ontgrondingenwet: project Fluvia Tiel in de Kleine Willemspolder",
+   "titleEn": "Gelderland permits side channels in the Waal floodplain at Tiel that yield 212,500 m³ of sand and clay",
+   "publisher": "Provincie Gelderland (official external annexes, officiele-overheidspublicaties.nl)",
+   "authors": "Gedeputeerde Staten van Gelderland",
+   "category": "Official",
+   "date": "2017-05-09",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 9 mei 2017",
+   "studyPeriod": "Not specified",
+   "language": "Dutch",
+   "countries": [
+    "Netherlands"
+   ],
+   "basins": [
+    "nw-europe"
+   ],
+   "counties": [
+    "Gelderland"
+   ],
+   "location": "Kleine Willemspolder, Tiel, Gelderland, Netherlands",
+   "rivers": [
+    "Waal"
+   ],
+   "materials": [
+    "Sand",
+    "Clay"
+   ],
+   "topics": [
+    "Permits",
+    "River widening",
+    "Floodplain excavation",
+    "Reuse of material"
+   ],
+   "summary": "The province of Gelderland granted a contractor an excavation permit for the Fluvia Tiel project in the Kleine Willemspolder, a floodplain of the Waal between the built-up area of Tiel, the Amsterdam-Rhine Canal and the river. A sandy side channel joined to the river downstream and a much longer channel in several sections will be dug over 5 hectares, to lower flood risk, reduce seepage in the town and create nature. The applicant expects 212,500 m³ of sand and clay to come free. Most of it, 200,000 m³, will be used within the project; the other 12,500 m³ is unsuitable and will be taken away.",
+   "hasLocalSummary": false,
+   "limitations": "The purpose is flood safety and nature, not aggregate supply, and the document does not separate sand from clay. Volumes are the applicant's estimates. English headline and summary are machine-assisted translations.",
+   "url": "https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2017-22234/currentItem",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "212.500m3 zand en klei",
+    "oppervlakte van 5 ha",
+    "200.000m3) in het project gebruikt",
+    "overige 12.500m3 betreft niet toepasbare specie",
+    "een uiterwaard van de Waal"
+   ],
+   "siteType": "floodplain"
   }
  ],
  "sources": [
@@ -8721,9 +8773,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Provincie Gelderland (official external annexes, officiele-overheidspublicaties.nl)",
+   "url": "https://repository.officiele-overheidspublicaties.nl/",
+   "kind": "Official",
+   "languages": [
+    "Dutch"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-22",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-26-21",
    "date": "2026-12-26",
