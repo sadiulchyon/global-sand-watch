@@ -84372,6 +84372,103 @@
     "28/08/2026"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "VNM-1760",
+   "title": "Phó Chủ tịch UBND tỉnh Nguyễn Thiên Văn kiểm tra các mỏ vật liệu xây dựng thông thường",
+   "titleEn": "Dak Lak vice chairman inspects a 70-hectare Da Rang River sand mine among sites meant for construction",
+   "publisher": "Bao Dak Lak",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2025-10-05",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 17:02, 05/10/2025",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "vn-other"
+   ],
+   "counties": [
+    "Dak Lak"
+   ],
+   "location": "Da Rang River, Tay Hoa commune, Dak Lak (formerly Phu Yen)",
+   "rivers": [
+    "Da Rang"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Licensing",
+    "Governance",
+    "Restoration"
+   ],
+   "summary": "A Dak Lak vice chairman inspected mines for ordinary building materials in the east of the province on 5 October 2025, the provincial newspaper reported. They included a building sand mine on the Da Rang River in Tay Hoa commune, covering 70.48 hectares with a forecast reserve of 2 million cubic metres; the other sites were for stone and fill. The environment department said that the mines broadly met planning, legal and reserve requirements and that the rights were auctioned openly. The vice chairman said that mining must go with environmental protection and restoration of the land afterwards, and asked for closer checks and the withdrawal of licences from firms that break the rules.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://baodaklak.vn/kinh-te/202510/pho-chu-tich-ubnd-tinh-nguyen-thien-van-kiem-tra-cac-mo-vat-lieu-xay-dung-thong-thuong-08a0c3c/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "Chiều 5/10",
+    "diện tích 70,48 ha, trữ lượng dự báo 2 triệu m³"
+   ],
+   "siteType": "river"
+  },
+  {
+   "id": "VNM-1761",
+   "title": "Xã Sơn Hòa: Tăng cường quản lý, bảo vệ tài nguyên khoáng sản",
+   "titleEn": "Son Hoa commune waits for three auctioned sand mines, two of them on the Ba River, to open",
+   "publisher": "Bao Dak Lak",
+   "authors": "['Not stated']",
+   "category": "News",
+   "date": "2026-10-29",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 06:07, 29/10/2026",
+   "studyPeriod": "Not specified",
+   "language": "Vietnamese",
+   "countries": [
+    "Viet Nam"
+   ],
+   "basins": [
+    "vn-other"
+   ],
+   "counties": [
+    "Dak Lak"
+   ],
+   "location": "Ba River at Thanh Hoi village, Son Hoa commune, Dak Lak (formerly Phu Yen)",
+   "rivers": [
+    "Ba"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Licensing",
+    "Governance",
+    "Supply shortage"
+   ],
+   "summary": "Son Hoa commune is stepping up checks on illegal digging while asking for faster permits for its sand mines, Dak Lak newspaper reported in October 2026. The province has recognised auction results for 3 sand mines there. One on the Ba River at Thanh Hoi village, 9 hectares, has a licence for 40 thousand cubic metres a year and awaits a land lease. Another on the Ba River covers 10 hectares and a third, at Mac Han village, 5.7 hectares; both still need licences. A vice chairman said that small-scale digging of sand and gravel for personal use could still occur, that staff are few and hold several jobs, and that demand for building and farm levelling is large.",
+   "hasLocalSummary": false,
+   "limitations": "English headline and summary are machine-assisted translations.",
+   "url": "https://baodaklak.vn/kinh-te/202610/xa-son-hoa-tang-cuong-quan-ly-bao-ve-tai-nguyen-khoang-san-0132ba3/",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "có 3 mỏ vật liệu xây dựng (cát)",
+    "diện tích 9 ha",
+    "40.000 m3/năm",
+    "diện tích 10 ha",
+    "diện tích 5,7 ha"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -85604,9 +85701,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Bao Dak Lak",
+   "url": "https://baodaklak.vn/",
+   "kind": "News",
+   "languages": [
+    "Vietnamese"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-46",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 2,
+   "note": "2 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-26-45",
    "date": "2026-12-26",
