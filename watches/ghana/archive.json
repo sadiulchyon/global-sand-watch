@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "ghana",
  "records": [
   {
@@ -7976,6 +7976,49 @@
     "The major activities at the beach adjacent to the thermal plant are sand winning"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "GHA-177",
+   "title": "Stakeholder and political economy analysis for Ghana",
+   "titleEn": "Miners take about 285,376 m3 of sand a year from six beaches between Elmina and Moree, World Bank study says",
+   "publisher": "World Bank",
+   "authors": "Not stated",
+   "category": "News",
+   "date": "2017-06-01",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2017-06-01 (the first of the month may stand for the month only)",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Ghana"
+   ],
+   "basins": [
+    "gh-coast"
+   ],
+   "counties": [],
+   "location": "Beaches between Elmina and Moree, Central Region",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "beach sand mining",
+    "coastal erosion",
+    "illegal mining",
+    "institutions"
+   ],
+   "summary": "A study of who holds power over Ghana's coast, written for the World Bank, says beach sand mining is illegal but has become a profitable business for many. It repeats an earlier research estimate that commercial miners take 285,376 cubic meters of sand a year from six beaches between Elmina and Moree. Mining of sand and stone upsets the balance of sediment along the shore, the study says, and is driven mainly by strong demand for housing in communities near the coast. The report looks at the public bodies whose decisions affect coastal erosion.",
+   "hasLocalSummary": false,
+   "limitations": "The amount comes from earlier research cited in the study, not from new measurement. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=29934189) gives the document date as \"2017-06-01T04:00:00Z\", and the first of the month may stand for the month only. Unrecognised region names omitted: Central Region.",
+   "url": "https://documents1.worldbank.org/curated/en/778981527774405683/txt/Stakeholder-and-political-economy-analysis-for-Ghana.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "285,376 cubic meters of sand are mined annually from six beaches"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -8388,9 +8431,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "World Bank",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "News",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-21",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-20",
    "date": "2026-12-24",

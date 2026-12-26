@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "malawi",
  "records": [
   {
@@ -1813,6 +1813,55 @@
     "2 - 5 km"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "MWI-039",
+   "title": "Malawi - Second Additional Financing for the Third Social Action Fund Project : environmental assessment (Vol. 56 of 56) : Environmental and Social Management Plan for Zomba district council",
+   "titleEn": "Sand digging for school houses wears away river banks in Zomba, council plan warns",
+   "publisher": "Zomba District Council, Malawi (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2012-07-25",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: World Bank record page: 2012-07-25",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Malawi"
+   ],
+   "basins": [
+    "zambezi"
+   ],
+   "counties": [
+    "Zomba"
+   ],
+   "location": "Thondwe River, Zomba District",
+   "rivers": [
+    "Thondwe River",
+    "Likangala River",
+    "Namadzi River",
+    "Naisi River",
+    "Sunuzi River"
+   ],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "river sand mining",
+    "bank erosion",
+    "siltation",
+    "school building"
+   ],
+   "summary": "An environmental plan by Zomba District Council in Malawi covers teachers' houses built at a string of schools. For many of them it names sand mining as a cause of more scouring and, in time, erosion of soils beside the river. The rivers listed include the Thondwe, Likangala, Namadzi, Naisi, Chifule and Sunuzi. The plan says this erosion leads to silting of water reservoirs along the rivers. Its answer is to plant trees along the stretches of river that lie within each school's area, a task given to school management committees and village natural resources committees. At one school the sand came from pits beside a road, which were to be filled in.",
+   "hasLocalSummary": false,
+   "limitations": "The plan is a set of short tables; it gives no amounts of sand. The file itself prints no full date; the World Bank record page (https://search.worldbank.org/api/v3/wds?format=json&fl=docdt,display_title,count,txturl&id=16541968) gives the document date as \"2012-07-25T04:00:00Z\".",
+   "url": "https://documents1.worldbank.org/curated/en/465981468271490288/txt/E30420v560P1310losed0702501200Zomba.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -2045,9 +2094,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "Zomba District Council, Malawi (hosted by the World Bank)",
+   "url": "https://documents1.worldbank.org/",
+   "kind": "Official",
+   "languages": [
+    "English"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-6",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-5",
    "date": "2026-12-24",

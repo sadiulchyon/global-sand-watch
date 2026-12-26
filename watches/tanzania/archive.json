@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "tanzania",
  "records": [
   {
@@ -3304,6 +3304,57 @@
     "Walajulu 15,000- Trucks 30,000m3"
    ],
    "siteType": "river"
+  },
+  {
+   "id": "TZA-081",
+   "title": "Tanzania - Dar es Salaam Metropolitan Development Project : Environmental assessment (Vol. 7 of 7) : Environmental impact statement of the proposed rehabilitation improvement of surface water drainage system in Temeke municipality, Dar Es Salaam region",
+   "titleEn": "Temeke counted some 211 heavy trucks a day hauling sand and gravel, partly from Kizinga and Mzinga",
+   "publisher": "Prime Minister's Office, Regional Administration and Local Government, Tanzania (hosted by the World Bank)",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2014-11-12",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 12 November 2014",
+   "studyPeriod": "Not specified",
+   "language": "English",
+   "countries": [
+    "Tanzania"
+   ],
+   "basins": [
+    "tz-coastal"
+   ],
+   "counties": [
+    "Dar es Salaam"
+   ],
+   "location": "Mzinga, Temeke, Dar es Salaam",
+   "rivers": [
+    "Kizinga River",
+    "Mzinga River"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "river sand mining",
+    "sand transport",
+    "land degradation",
+    "enforcement"
+   ],
+   "summary": "The environmental study for new storm drains in Temeke, Dar es Salaam, describes sand digging as one of the two main extraction activities in the municipality. Sand for building is taken from old sand deposits, from several rivers and streambeds, and around built-up areas including Vijibweni, Charambe, Mbagala, Yombo Vituka, Kizinga and Mzinga. The study cites an estimate that in 2009/2010 about 211 heavy trucks a day carried away sand and gravel, with loads averaging 8-10 tons. It says certain areas had been set aside for digging and legal action taken against people breaking the rules. It also blames sand extraction for lost land, felled trees and soil erosion.",
+   "hasLocalSummary": false,
+   "limitations": "The study lists Kizinga and Mzinga as places; that sand there comes from the rivers of the same names is likely but not stated. The truck count was several years old.",
+   "url": "https://documents1.worldbank.org/curated/en/759501468165856630/txt/E47070V70AFR0E00Box385405B00PUBLIC0.txt",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "In 2009/2010 it estimated that about 211 heavy duty trucks",
+    "averaging 8-10 tons",
+    "There are two main extraction activities"
+   ],
+   "siteType": "river"
   }
  ],
  "sources": [
@@ -3599,6 +3650,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-12",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-11",
    "date": "2026-12-24",

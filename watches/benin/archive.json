@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "watch": "benin",
  "records": [
   {
@@ -3000,6 +3000,58 @@
     "runs parallel to the coast for a length of 5 kilometers"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "BEN-064",
+   "title": "Fin des travaux de protection de la côte: Grand-Popo retrouve la quiétude",
+   "titleEn": "Coastal works at Grand-Popo end after 6.4 million cubic metres of sand are placed on the shore",
+   "publisher": "La Nation (Benin)",
+   "authors": "Fulbert Adjimehossou",
+   "category": "News",
+   "date": "2023-06-19",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: 19 juin 2023",
+   "studyPeriod": "Not specified",
+   "language": "French",
+   "countries": [
+    "Benin"
+   ],
+   "basins": [
+    "bj-rivers"
+   ],
+   "counties": [
+    "Mono"
+   ],
+   "location": "Louis-Condji to Agoué, Grand-Popo, Mono Department",
+   "rivers": [],
+   "materials": [
+    "Sand"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Coastal erosion",
+    "Coastal protection",
+    "Lagoon filling"
+   ],
+   "summary": "Works to protect the western coast of Benin, near the border with Togo, are 99% complete, La Nation reports after a visit by the minister on 16 June 2023. The beach was refilled with 6.4 million cubic metres of sand, which rebuilt a strip just over 5 km long and 200 m wide between Louis-Condji and Agoué. An arm of the lagoon at the border was filled with 100,000 m3 of sediment, and the spaces between groynes took another 35,000 m3. The coast had been eroding by about 15 metres a year. The project, shared with Togo and the World Bank, is put at about 63 million euros.",
+   "hasLocalSummary": false,
+   "limitations": "The page does not say where the sand was dredged. It relies on the ministry and the project team. English headline and summary are machine-assisted translations.",
+   "url": "https://lanation.bj/articles/fin-des-travaux-de-protection-de-la-cote-grand-popo-retrouve-la-quietude",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-25",
+   "figureQuotes": [
+    "Nous sommes à 99 % de taux de réalisation",
+    "vendredi 16 juin dernier, sur place pour apprécier les impacts",
+    "du rechargement massif effectué avec 6 400 000 m3 de sable",
+    "un espace de 5,3 km de long sur 200 m de large entre Louis-Condji et Agoué",
+    "le comblement du bras lagunaire avec 100 000 m3 de sédiments",
+    "le remplissage des casiers (35 000 m3)",
+    "avec une vitesse d'érosion d'environ 15 mètres par an",
+    "pour un coût estimé à 63,4 millions d'euros"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3192,9 +3244,26 @@
    ],
    "status": "Page read",
    "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
+  },
+  {
+   "name": "La Nation (Benin)",
+   "url": "https://lanation.bj/",
+   "kind": "News",
+   "languages": [
+    "French"
+   ],
+   "status": "Page read",
+   "note": "Selected pages read during the seed collection; source-wide coverage has not been measured."
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-25-14",
+   "date": "2026-12-25",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-24-13",
    "date": "2026-12-24",
