@@ -3087,6 +3087,56 @@
     "od 30 dana od dana objave"
    ],
    "siteType": "beach"
+  },
+  {
+   "id": "HRV-064",
+   "title": "Informacija o zahtjevu za ocjenu o potrebi procjene utjecaja na okoliš uređenja plaže Pical u Poreču, Istarska županija",
+   "titleEn": "Poreč hotel beach Pical to be covered with 50 cm of sand over a pebble layer",
+   "publisher": "Ministry of Environmental Protection and Green Transition, Croatia",
+   "authors": "Not stated",
+   "category": "Official",
+   "date": "2025-04-10",
+   "dateKind": "Published",
+   "dateEvidence": "Source page: Zagreb, 1 0. travnja 2025 (text layer splits the day: \"1 0. travnja 2025\" is 10 April 2025; confirmed by hand)",
+   "studyPeriod": "Not specified",
+   "language": "Croatian",
+   "countries": [
+    "Croatia"
+   ],
+   "basins": [
+    "hr-coast"
+   ],
+   "counties": [
+    "Istria County"
+   ],
+   "location": "Pical beach, Poreč, Istria County",
+   "rivers": [
+    "Adriatic Sea"
+   ],
+   "materials": [
+    "Sand",
+    "Gravel"
+   ],
+   "topics": [
+    "Beach nourishment",
+    "Environmental screening",
+    "Coastal works"
+   ],
+   "summary": "The hotel company Valamar Riviera plans to turn the beach in front of the Pical hotel in Poreč into a sandy beach. A ministry notice opening an environmental screening says the existing beach is about 210 m long and covers about 3,560 m2, of which 2,500 m2 are worn concrete platforms. New groynes would form a cove. Builders would then lay a base of clean stone, a 30 cm layer of pebbles and a top layer of sand 50 cm thick, on land and in the sea. The notice warns that waves may carry the sand away, so the beach will need topping up and maintenance.",
+   "hasLocalSummary": false,
+   "limitations": "A notice that a screening has opened, not a decision (a scanned decision of September 2025 could not be read). It does not say where the sand comes from or how much is needed. The date is printed as '1 0. travnja 2025' in the PDF text layer, which has scanning errors. English headline and summary are machine-assisted translations.",
+   "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2025/16_4_2025_Informacija_Uredenje_plaze_Pical_Porec.pdf",
+   "doi": "",
+   "review": "Accepted",
+   "reviewDetail": "Seed collection: an AI research agent read the source; the page was re-downloaded and the quoted date and every quoted figure matched verbatim before import",
+   "collectedAt": "2026-12-26",
+   "figureQuotes": [
+    "ukupne duZine oko 210 m",
+    "oko 3560 m2 od dega 2500 m2",
+    "oblutak u debljini od 30 cm",
+    "pijesak u debljini 50 cm"
+   ],
+   "siteType": "beach"
   }
  ],
  "sources": [
@@ -3352,6 +3402,13 @@
   }
  ],
  "runs": [
+  {
+   "id": "seed-2026-12-26-21",
+   "date": "2026-12-26",
+   "kind": "Seed collection",
+   "added": 1,
+   "note": "1 records gathered by AI research agents; each source page was re-downloaded and the quoted date and figures matched verbatim before import. Owner review pending."
+  },
   {
    "id": "seed-2026-12-26-20",
    "date": "2026-12-26",
